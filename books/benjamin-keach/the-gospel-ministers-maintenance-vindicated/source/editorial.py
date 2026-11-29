@@ -78,9 +78,12 @@ EPUB = {"title": "The Gospel Minister’s Maintenance Vindicated", "author": "Be
         "file": "the-gospel-ministers-maintenance-vindicated.epub",
         "front": "ebook-front.html", "cover": "cover.typ",
         "before": ["chapters/typ/foreword.typ"],
-        "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["the-gospel-ministers-maintenance-vindicated.typ"]
-COVERS = ["cover.typ"]
+        "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "the-gospel-ministers-maintenance-vindicated-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html",
+                   "before": ["chapters/modern/foreword.typ"]}}
+PRINT = ["the-gospel-ministers-maintenance-vindicated.typ", "the-gospel-ministers-maintenance-vindicated-modern.typ"]
+COVERS = ["cover.typ", "cover-modern.typ"]
 SIDE_BY_SIDE = {"before": ["chapters/typ/foreword.typ"]}
 QUOTE_BLOCK = True
 
