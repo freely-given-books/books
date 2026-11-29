@@ -9,7 +9,8 @@
 // planting of them" (Part II). The ox of 1 Cor 9:9 was set aside by the editor: a verse
 // twisted today to defend simony. ChatGPT engraving (fgbooks-generated-art "Gospel
 // Minister (vineyard)"), coloured, then extended to the left for the wrap ("... (vineyard,
-// wrap)"); art/wrap.sh warms its paper to cream (art/wrap.jpg). art/plate.jpg is the
+// wrap)"); art/wrap.py washes the sky pale blue, greens the grass and warms the rest to
+// cream (art/wrap.jpg), the editor 2026-11-29. art/plate.jpg is the
 // framed front-only version tried first.
 //
 // ./fgb build gives the cover its compiled interior's page count and trim,
