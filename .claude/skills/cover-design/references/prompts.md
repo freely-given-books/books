@@ -295,3 +295,17 @@ and one small highlight, no pattern or lettering on the bottle, no label.
 ```
 (With the fixed composition and style paragraphs, plus "Simple and
 uncluttered, lightly drawn, at least two-thirds of the image white paper".)
+
+**The Gospel Minister's Maintenance Vindicated** (Keach, 1 Cor 9:7 with Isa 5:1-2: "The
+plants are the Lord's, but he useth ministers' hands in the planting of them"; the ox of
+1 Cor 9:9 set aside by the editor, a verse twisted today to defend simony). Worked first
+time, black and white and a ChatGPT colouring of the same lines (2026-11-29):
+
+```
+A small hillside vineyard enclosed by a low dry-stone wall, as in Isaiah 5: a few
+rows of old, well-tended grapevines on wooden stakes, heavy with ripe clusters of
+grapes among broad leaves. In the near row a plain wooden pruning knife and a
+wicker basket half full of picked grapes rest on the ground at the foot of a vine,
+as if the vinedresser has just stepped away. A simple stone watchtower stands small
+at the top of the slope behind. Warm, still late-summer light. No people.
+```
