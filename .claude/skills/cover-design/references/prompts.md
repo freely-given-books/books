@@ -309,3 +309,17 @@ wicker basket half full of picked grapes rest on the ground at the foot of a vin
 as if the vinedresser has just stepped away. A simple stone watchtower stands small
 at the top of the slope behind. Warm, still late-summer light. No people.
 ```
+
+Keach's wrap: the coloured vineyard given back to ChatGPT with this, and accepted as it came:
+
+```
+Extend this image to the left so it becomes a wide landscape, about 4:3. Keep the
+existing picture exactly as it is on the right-hand side, unchanged. On the new left
+side, continue the same hillside: the dry-stone wall running on, a few more rows of
+staked vines growing sparser and smaller toward the far left, then open grassy
+slope. Keep the new left side quiet and light, with mostly open sky and little
+detail, because text will be set over it. The same steel-engraving linework and the
+same light colouring (soft greens, purple grapes, pale straw ground). No people, no
+new buildings, no text.
+```
+It came back 1448x1086 (about 124 ppi across the wrap; upscaled 2x): ask for the largest size.
