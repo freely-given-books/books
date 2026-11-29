@@ -48,9 +48,14 @@
   accent: gold,
   label: gold,
   paper: rgb("#121A2E"),
-  epigraph: [
+  // the back quotes the edition it is on: the Classic as printed, the Modern in its
+  // own wording (chapters/modern/chapter-02.typ), the editor 2026-11-29
+  epigraph: if edition == none [
     The plants are the Lord’s, but he useth ministers’ hands in the planting of
     them; and none planteth a vineyard but in expectation of some fruit from thence.
+  ] else [
+    The plants are the Lord’s, but he uses ministers’ hands in planting them; and
+    no one plants a vineyard except in expectation of some fruit from it.
   ],
   epigraph-source: [The Gospel Minister’s Maintenance Vindicated, Part II],
 )
