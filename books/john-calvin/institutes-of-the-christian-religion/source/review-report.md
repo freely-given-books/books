@@ -2,11 +2,11 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 2803 |
-| punctuation | 2474 |
-| emendation | 1114 |
+| spelling | 2820 |
+| punctuation | 2486 |
+| emendation | 1120 |
 | case | 208 |
-| spacing | 138 |
+| spacing | 141 |
 | note | 39 |
 | italic | 19 |
 | grammar | 10 |
@@ -270,6 +270,8 @@
 - [vol-2/book-2-chapter-04.typ] Chap . → Chapter
 - [vol-2/book-2-chapter-04.typ] nn → 
 - [vol-2/book-2-chapter-05.typ note] ˆ → a
+- [vol-2/book-2-chapter-05.typ note] . chap → ch
+- [vol-2/book-2-chapter-05.typ] sal vation → salvation
 - [vol-2/book-2-chapter-05.typ] Psal . → Ps
 - [vol-2/book-2-chapter-05.typ] Psal . → Ps
 - [vol-2/book-2-chapter-05.typ] i5 → 15
@@ -315,13 +317,14 @@
 - [vol-2/book-2-chapter-08.typ note] Chap . → Chapter
 - [vol-2/book-2-chapter-08.typ note] Chap . → Chapter
 - [vol-2/book-2-chapter-08.typ note] Chap . → Chapter
-- [vol-2/book-2-chapter-08.typ note] Chap . 17 → Chapter 18
+- [vol-2/book-2-chapter-08.typ note] Chap . → Chapter
 - [vol-2/book-2-chapter-08.typ note] lˆ → la
 - [vol-2/book-2-chapter-08.typ note] ˆ → à
 - [vol-2/book-2-chapter-08.typ note] 88 → 83
 - [vol-2/book-2-chapter-08.typ note] . 142 → 143
 - [vol-2/book-2-chapter-08.typ note] Is . → Isa
 - [vol-2/book-2-chapter-08.typ note] 57 → 58
+- [vol-2/book-2-chapter-08.typ] 15 → 50
 - [vol-2/book-2-chapter-08.typ] Refutation drawn , 1 . From a consideration of the whole Decalogue . 2 . The testimony of an Apostle . 3 . The authority of Christ . 4 . The nature and majesty of God . 5 . The sentence pronounced against sin . Conclusion . → 
 - [vol-2/book-2-chapter-08.typ] 59 . → 
 - [vol-2/book-2-chapter-08.typ] has → hath
@@ -330,6 +333,7 @@
 - [vol-2/book-2-chapter-08.typ] Mt . → Matt
 - [vol-2/book-2-chapter-08.typ] Mt . → Matt
 - [vol-2/book-2-chapter-08.typ] Mt . → Matt
+- [vol-2/book-2-chapter-08.typ] OFANYTHING → OF ANYTHING
 - [vol-2/book-2-chapter-08.typ] has → hath
 - [vol-2/book-2-chapter-08.typ] Mt . → Matt
 - [vol-2/book-2-chapter-08.typ] does → doth
@@ -388,6 +392,7 @@
 - [vol-2/book-2-chapter-11.typ] Mt . → Matt
 - [vol-2/book-2-chapter-11.typ] Mt . → Matt
 - [vol-2/book-2-chapter-11.typ] has → hath
+- [vol-2/book-2-chapter-11.typ] husband man → husbandman
 - [vol-2/book-2-chapter-11.typ] clay → day
 - [vol-2/book-2-chapter-12.typ note] Mt . → 11:25; Matt
 - [vol-2/book-2-chapter-12.typ] the → i.e.
@@ -434,6 +439,7 @@
 - [vol-2/book-2-chapter-16.typ] id → is
 - [vol-2/book-2-chapter-16.typ] Mt . → Matt
 - [vol-2/book-2-chapter-16.typ] has → hath
+- [vol-2/book-2-chapter-16.typ] being → being “
 - [vol-2/book-2-chapter-16.typ] has → hath
 - [vol-2/book-2-chapter-16.typ] Is . → Isa
 - [vol-2/book-2-chapter-16.typ] Is . → Isa
@@ -1462,6 +1468,7 @@
 - [vol-2/book-2-chapter-01.typ] . → 
 - [vol-2/book-2-chapter-01.typ] – → -
 - [vol-2/book-2-chapter-01.typ] . → 
+- [vol-2/book-2-chapter-01.typ] ; → .
 - [vol-2/book-2-chapter-01.typ] . → 
 - [vol-2/book-2-chapter-01.typ] . → 
 - [vol-2/book-2-chapter-01.typ] . → 
@@ -1471,6 +1478,7 @@
 - [vol-2/book-2-chapter-02.typ note] . → 
 - [vol-2/book-2-chapter-02.typ] – → -
 - [vol-2/book-2-chapter-02.typ] – → -
+- [vol-2/book-2-chapter-02.typ] , → .
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
@@ -1481,6 +1489,8 @@
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
+- [vol-2/book-2-chapter-02.typ] . → 
+- [vol-2/book-2-chapter-02.typ] , → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
@@ -1491,6 +1501,7 @@
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] ) → ).
+- [vol-2/book-2-chapter-02.typ] , → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
@@ -1665,6 +1676,7 @@
 - [vol-2/book-2-chapter-07.typ] . → 
 - [vol-2/book-2-chapter-07.typ] . → 
 - [vol-2/book-2-chapter-07.typ] . → 
+- [vol-2/book-2-chapter-08.typ note] . → 
 - [vol-2/book-2-chapter-08.typ note] — → –
 - [vol-2/book-2-chapter-08.typ note] . → 
 - [vol-2/book-2-chapter-08.typ note] . → 
@@ -1778,6 +1790,9 @@
 - [vol-2/book-2-chapter-09.typ] . → 
 - [vol-2/book-2-chapter-10.typ note] . → 
 - [vol-2/book-2-chapter-10.typ note] . → 
+- [vol-2/book-2-chapter-10.typ note] , → ;
+- [vol-2/book-2-chapter-10.typ note] , → :
+- [vol-2/book-2-chapter-10.typ note] ; → .
 - [vol-2/book-2-chapter-10.typ note] — → -
 - [vol-2/book-2-chapter-10.typ note] . → 
 - [vol-2/book-2-chapter-10.typ] – → -
@@ -1847,6 +1862,7 @@
 - [vol-2/book-2-chapter-11.typ] . → 
 - [vol-2/book-2-chapter-11.typ] . → 
 - [vol-2/book-2-chapter-11.typ] . → 
+- [vol-2/book-2-chapter-11.typ] , → 
 - [vol-2/book-2-chapter-11.typ] . → 
 - [vol-2/book-2-chapter-11.typ] . → 
 - [vol-2/book-2-chapter-11.typ] . → 
@@ -1932,6 +1948,7 @@
 - [vol-2/book-2-chapter-14.typ] . → 
 - [vol-2/book-2-chapter-14.typ] . → 
 - [vol-2/book-2-chapter-14.typ] . → 
+- [vol-2/book-2-chapter-14.typ] . → 
 - [vol-2/book-2-chapter-15.typ] – → -
 - [vol-2/book-2-chapter-15.typ] . → 
 - [vol-2/book-2-chapter-15.typ] . → 
@@ -1979,6 +1996,7 @@
 - [vol-2/book-2-chapter-16.typ] . → 
 - [vol-2/book-2-chapter-16.typ] . → 
 - [vol-2/book-2-chapter-16.typ] . → 
+- [vol-2/book-2-chapter-16.typ] “ → 
 - [vol-2/book-2-chapter-16.typ] . → 
 - [vol-2/book-2-chapter-16.typ] . → 
 - [vol-2/book-2-chapter-16.typ] . → 
@@ -3748,7 +3766,7 @@
 - honour → honor (×221)
 - favour → favor (×151)
 - Saviour → Savior (×104)
-- chap → ch (×101)
+- chap → ch (×100)
 - labour → labor (×91)
 - baptised → baptized (×78)
 - Isaiah → Isa (×65)
@@ -3907,6 +3925,7 @@
 - gravity → pravity (×2)
 - harbour → harbor (×2)
 - hesitations → hesitation, (×2)
+- however → however, (×2)
 - humours → humors (×2)
 - indeed → indeed, (×2)
 - judgments → judgment, (×2)
@@ -3957,7 +3976,9 @@
 - 10 → 10.
 - 10 → 10:
 - 12 → 12.
+- 13 → 13.
 - 20 → 20)
+- 24 → 24.
 - 28 → 28.
 - 30 → 30.
 - 4 → 4.
@@ -3967,6 +3988,7 @@
 - Ambrose → Ambros
 - Andy → And,
 - Apostles → Apostle,
+- Arbit → Arbit.
 - Aristoeratie → Aristocratie,
 - Asian → Asia,
 - Athanasuis → Athanasius
@@ -3984,11 +4006,14 @@
 - Certainly → Certain
 - Chalcedony → Chalcedon
 - Christi → Christo
+- Church → Church,
 - Cleres → Clercs
 - Come → Comme
 - Commandment → Commandment.
+- Conscio → Concio
 - Curios → Curius
 - Daniel → Dan
+- Dist → Dist.
 - Diu → Dieu
 - Divinté → Divinité
 - Doctrine → Doctrina
@@ -4030,6 +4055,7 @@
 - Lateral → Lateran
 - Latin → Latin,
 - Lawgivers → Lawgiver,
+- Liber → Liber.
 - Libertine → Elibertine
 - Lig → Lib
 - Lords → Lord,
@@ -4049,6 +4075,8 @@
 - Nicidenitas → Nicodemitas
 - Not → No
 - Nothings → Nothing,
+- Pelag → Pelag.
+- Pelegianos → Pelagianos
 - Pighiium → Pighium
 - Poiotiers → Poictiers
 - Principalament → Principalement
@@ -4069,6 +4097,7 @@
 - Spirits → Spirit
 - Spriitus → Spiritus
 - Summery → Summary
+- Testament → Testament;
 - Testaments → Testament,
 - Therefore → Therefore,
 - Thomas → Thomam
@@ -4233,6 +4262,7 @@
 - feeds → feeds”
 - fertilise → fertilize
 - fertilising → fertilizing
+- fickleness → fickleness,
 - filly → fully
 - fin → fin.
 - fins → sins
@@ -4241,6 +4271,7 @@
 - formula → formulæ
 - foul → soul
 - fradulently → fraudulently
+- frames → frames,
 - friend → friends
 - fulfill → fulfills
 - fulness → fatness
@@ -4258,6 +4289,7 @@
 - hands → hand
 - harmonise → harmonize
 - harmonises → harmonizes
+- harsh → harsh,
 - has → had
 - having → have
 - having → saving
@@ -4276,10 +4308,10 @@
 - his → this
 - holds → hold,
 - holiday → holyday
-- however → however,
 - humaiu → humain
 - humoured → humored
 - hæ → hæc
+- ibid → ibid.
 - idolatry → idolatry,
 - illusion → allusion
 - importers → imposters
@@ -4341,6 +4373,7 @@
 - may → mayst
 - mean → means
 - mechans → meschans
+- meditates → meditates,
 - men → man
 - men → me,
 - men → men.
@@ -4470,6 +4503,7 @@
 - seperance → esperance
 - sepingle → espingle
 - sepulchres → sepulchers
+- seq → seq.
 - seq → seqq
 - servants → servant
 - shorts → short,
@@ -4540,6 +4574,7 @@
 - universes → universe,
 - unjustly → justly
 - unnamed → inflamed
+- unseasonably → unseasonably.
 - use → us,
 - vain → twain
 - valour → valor
