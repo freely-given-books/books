@@ -24,6 +24,7 @@ foreword says why. The TEI header names Keach (`AUTHOR` in
 | `source/A47561.tcp.xml` | EEBO-TCP [A47561](https://github.com/textcreationpartnership/A47561), untouched: the provenance |
 | `source/the-gospel-ministers-maintenance-vindicated.tei.xml` | enriched TEI edition: the 1689 text plus every editorial decision inline |
 | `source/editorial.py` | the book's settings |
+| `source/A47561.supplied.xml` | words the TCP left out, read on the 1689 page images (Kraken + Tesseract collation, 2026-11-29) |
 | `source/gap_fixes.py` | the illegible print filled in, with the evidence for each |
 | `source/review-report.md` | the editor decisions |
 
