@@ -9,8 +9,8 @@
 // planting of them" (Part II). The ox of 1 Cor 9:9 was set aside by the editor: a verse
 // twisted today to defend simony. ChatGPT engraving (fgbooks-generated-art "Gospel
 // Minister (vineyard)"), coloured, then extended to the left for the wrap ("... (vineyard,
-// wrap)"); art/wrap.sh warms its paper to cream and settles its foot into an earth band,
-// where the seal sits (art/wrap.jpg). art/plate.jpg is the framed front-only version.
+// wrap)"); art/wrap.sh warms its paper to cream (art/wrap.jpg). art/plate.jpg is the
+// framed front-only version tried first.
 //
 // ./fgb build gives the cover its compiled interior's page count and trim,
 // and with --input front-only=true renders the front alone (the ebook cover);
@@ -23,10 +23,9 @@
 #let cover(edition: none) = plate-cover(
   edition: edition,
   wrap-plate: read("art/wrap.jpg", encoding: none),
-  // raised 0.3in so the earth band (and the seal in it) clears the hook and basket;
-  // the earth shows below it
+  // raised 0.3in so the seal clears the hook and basket; the cream shows below it
   wrap-dy: -0.3in,
-  ground: earth,
+  ground: cream,
   title-y: 0.7in,
   seal: press-seal,
   title: [The Gospel Minister’s],
