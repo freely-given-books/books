@@ -94,6 +94,7 @@ PAGEFIT = {
     (4, False): {"book-3-chapter-11.typ": "-0.01em", "book-3-chapter-20.typ": "-0.005em"},
     (5, False): {"book-4-chapter-12.typ": "-0.01em"},
     (6, False): {"book-4-chapter-20.typ": "-0.005em"},
+    (4, True): {"book-3-chapter-17.typ": "-0.005em", "book-3-chapter-21.typ": "-0.005em"},
 }
 
 MODERN_SHORT = {
@@ -105,6 +106,19 @@ MODERN_SHORT = {
     "vol-3/book-3-chapter-08.typ": "Chapter 8: Bearing the Cross",
     "vol-3/book-3-chapter-09.typ": "Chapter 9: Meditating on the Future Life",
     "vol-3/book-3-chapter-10.typ": "Chapter 10: How to Use This Life and Its Comforts",
+    "vol-4/book-3-chapter-11.typ": "Chapter 11: Justification by Faith",
+    "vol-4/book-3-chapter-12.typ": "Chapter 12: God’s Judgment Seat",
+    "vol-4/book-3-chapter-13.typ": "Chapter 13: Two Things to Keep in View in Free Justification",
+    "vol-4/book-3-chapter-14.typ": "Chapter 14: How Justification Begins and Progresses",
+    "vol-4/book-3-chapter-15.typ": "Chapter 15: Boasting of the Merit of Works",
+    "vol-4/book-3-chapter-16.typ": "Chapter 16: The Slanders Against This Doctrine Answered",
+    "vol-4/book-3-chapter-17.typ": "Chapter 17: How the Promises of the Law and the Gospel Agree",
+    "vol-4/book-3-chapter-18.typ": "Chapter 18: Rewards Do Not Prove Righteousness by Works",
+    "vol-4/book-3-chapter-19.typ": "Chapter 19: Christian Liberty",
+    "vol-4/book-3-chapter-20.typ": "Chapter 20: Prayer",
+    "vol-4/book-3-chapter-21.typ": "Chapter 21: Eternal Election",
+    "vol-4/book-3-chapter-23.typ": "Chapter 23: The Slanders Against Election Refuted",
+    "vol-4/book-3-chapter-25.typ": "Chapter 25: The Final Resurrection",
 }
 
 
