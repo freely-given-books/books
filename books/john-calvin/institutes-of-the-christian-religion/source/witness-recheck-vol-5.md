@@ -208,3 +208,7 @@ Sections lists agree (capitals apart, listed).
 ## Applied (2026-11-24)
 
 All 29 rows and the 3 hand edits, plus 4 slips found during the Latin compare and checked against the 1845 print: a stray apostrophe in "lord of all things" (III.276), the semicolon in "women; that" (III.294), and commas after "Gratian" and "Therefore" (III.87). The 5 misprint-1845 rows were left unchanged. The word-level diff was read, and every change is a listed row.
+
+## Later (2026-11-29)
+
+IV.8, the summary of §9: "apostolic men. nor the whole Church" had a full stop for the comma. The 1845 print (vol. 3, scan p-0162) has "apostolic men, nor the whole Church". Fixed.

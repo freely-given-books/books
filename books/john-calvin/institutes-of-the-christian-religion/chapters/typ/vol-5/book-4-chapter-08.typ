@@ -22,7 +22,7 @@
 
 #block(inset: (x: 1em))[8\. Nothing can be lawfully taught in the Church, that is not contained in the writings of the Prophets and Apostles, as dictated by the Spirit of Christ.]
 
-#block(inset: (x: 1em))[9\. Neither the Apostles, nor apostolic men. nor the whole Church, allowed to overstep these limits. This confirmed by passages of Peter and Paul. Argument #emph[a fortiori.]]
+#block(inset: (x: 1em))[9\. Neither the Apostles, nor apostolic men, nor the whole Church, allowed to overstep these limits. This confirmed by passages of Peter and Paul. Argument #emph[a fortiori.]]
 
 #block(inset: (x: 1em))[10\. The Roman tyrants have taught a different doctrine—viz. that Councils cannot err, and, therefore, may coin new dogmas.]
 
