@@ -26,7 +26,7 @@
 
 #block(inset: (x: 1em))[10\. Paul, in giving a representation of the Church, makes no mention of this ministerial head.]
 
-#block(inset: (x: 1em))[11\. Even though Peter were ministerial head, it does not follow that the Pope is so also. Argument founded on Paul’s having lived and died at Rome.]
+#block(inset: (x: 1em))[11\. Even though Peter were ministerial head, it does not follow that the Pope is so also. Argument founded on Peter’s having lived and died at Rome.]
 
 #block(inset: (x: 1em))[12\. On the hypothesis of the Papists, the primacy belongs to the Church of Antioch.]
 

@@ -2,7 +2,7 @@
 
 #align(center)[#smallcaps(all: true)[OF THE STATE OF THE PRIMITIVE CHURCH, AND THE MODE OF GOVERNMENT IN USE BEFORE THE PAPACY.]]
 
-#block(inset: (x: 1em))[The divisions of this chapter are,—I. The mode of government in the primitive Church, sec 1-10. II. The formal ordination of Bishops and Ministers in the primitive Church, sec. 10-15.]
+#block(inset: (x: 1em))[The divisions of this chapter are,—I. The mode of government in the primitive Church, sec. 1-10. II. The formal ordination of Bishops and Ministers in the primitive Church, sec. 10-15.]
 
 #block(inset: (x: 1em))[#emph[Sections].]
 
