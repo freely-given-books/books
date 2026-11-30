@@ -279,3 +279,7 @@ EXPAND_ETC = True
 # A sentence that opens after an italic quotation is capitalized
 # ("... elders in every church.] So the apostle").
 ITALIC_SENTENCE_QUIRK = False
+
+# "That ye might be pure" (Acts 20:26, Part IV): a misprint for "he", Paul's care (the editor,
+# 2026-11-30, card #177); an emendation, not "ye" modernized
+EMENDATION_PAIRS = {("ye", "he")}
