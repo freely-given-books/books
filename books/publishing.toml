@@ -24,40 +24,64 @@
 #   before its first release (the site owner, 2026-11-26).
 
 ["anonymous/the-anatomy-of-simon-magus"]
+year = 1700
+description = "A modernized edition of a 1700 Anglican treatise on simony, with a foreword by Conley Owens. The Anatomy of Simon Magus examines the buying and selling of ecclesiastical office and its consequences for the church."
 paperback = true
 ready = { date = "2026-11-01", commit = "0dd6a9c" }
 lulu = "https://www.lulu.com/shop/anonymous-and-conley-owens-and-courtney-hicks/the-anatomy-of-simon-magus/paperback/product-gjpymn4.html"
 
 ["charles-spurgeon/all-of-grace"]
+year = 1886
+description = "Reader, do you mean business in reading these pages? If so, we are agreed at the outset; but nothing short of your finding Christ and Heaven is the business aimed at here. Oh that we may seek this together! I do so by dedicating this little book with prayer. Will not you join me by looking up to God, and asking Him to bless you while you read? Providence has put these pages in your way, you have a little spare time in which to read them, and you feel willing to give your attention to them. These are good signs. Who knows but the set time of blessing is come for you? At any rate, \"The Holy Ghost saith, Today, if ye will hear his voice, harden not your hearts.\""
 ready = { date = "2026-11-18", commit = "494cf54" }
 lulu = "https://www.lulu.com/shop/charles-spurgeon/all-of-grace/paperback/product-q6dwn5w.html"
 
 ["john-bunyan/grace-abounding"]
+year = 1666
+description = "One of the most searching and honest spiritual autobiographies in the English language. John Bunyan recounts with piercing candor the story of his conversion — his years of wild youth, his years of agonizing doubt and temptation, and the slow, painful breaking of his soul by the grace of God. Written in Bedford jail, this book is not a polished memoir but a raw, numbered account of God's pursuit of a sinner. Bunyan's struggle with assurance, his terrors of conscience, his flashes of gospel comfort, and his final rest in Christ have brought strength to countless readers who have walked the same dark road.\n\nBunyan's enlarged text as CCEL gives it, with CCEL's slips and lost words corrected against the 1666 first edition and George Offor's 1855 edition."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 lulu = "https://www.lulu.com/shop/john-bunyan/grace-abounding-to-the-chief-of-sinners/paperback/product-p6mpygr.html"
 
 ["john-bunyan/the-pilgrims-progress"]
+year = 1678
+description = "From this world to that which is to come; delivered under the similitude of a dream."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 lulu = "https://www.lulu.com/shop/john-bunyan/the-pilgrims-progress/paperback/product-45y62qy.html"
 
 ["jonathan-edwards/sinners-in-the-hands-of-an-angry-god"]
+year = 1741
+description = "\"Their foot shall slide in due time.\" - Deuteronomy 32:35.\nThe sword of divine justice is every moment brandished over their heads, and it is nothing but the hand of arbitrary mercy, and God's mere will, that holds it back."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 lulu = "https://www.lulu.com/shop/jonathan-edwards-and-courtney-hicks/sinners-in-the-hands-of-an-angry-god/paperback/product-65w6dz7.html"
 
 ["richard-sibbes/the-glorious-feast-of-the-gospel"]
+year = 1650
+description = "Christ's gracious invitation and royal entertainment of believers. Wherein amongst other things these comfortable doctrines are handles:\n\n1. The marriage feast between Christ and the Church.\n2. The vaile of Ignorance and Unbelief removed.\n3. Christ's conquest over death.\n4. The wiping away of tears from the faces of God's people.\n5. The taking away of their reproaches.\n6. The precious promises of God, and their certain performance.\n7. The Divine Authority of the Holy Scriptures.\n8. The duty and comfort of waiting upon God."
 paperback = true
 ready = { date = "2026-11-17", commit = "7efbb30" }
 lulu = "https://www.lulu.com/shop/richard-sibbes/the-glorious-feast-of-the-gospel/paperback/product-w4ywv7q.html"
 
 ["thomas-brooks/precious-remedies-against-satans-devices"]
+year = 1652
+description = "\"Lest Satan should get an advantage of us: for we are not ignorant of his devices.\" Brooks takes Paul's words for his text and then does the work: he names the devices one by one and sets a remedy against each. Twelve devices to draw the soul into sin, eight to keep souls from holy duties, eight to keep souls doubting, five to destroy all ranks of men, and five more in the appendix to keep souls from Christ altogether — followed by ten helps against all of them together.\n\nIt is the most practical of the Puritan books on temptation, and the most quoted: \"Christ is the greatest good, the choicest good, the chiefest good, the most suitable good, the most necessary good; he is a pure good, a real good, a total good, an eternal good, and a soul-satisfying good.\"\n\nFrom the second edition of 1653, corrected and enlarged, lightly modernized. The Greek and Hebrew lost from the transcription have been restored from the 1652 and 1658 printings, and the text proofread twice against Grosart's edition of 1866."
 ready = { date = "2026-11-18", commit = "b949cdb" }
 lulu = "https://www.lulu.com/shop/thomas-brooks/precious-remedies-against-satans-devices/paperback/product-dy7vjp4.html"
 
 ["thomas-brooks/the-secret-key-of-heaven"]
+year = 1665
+description = "\"But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret; and thy Father which seeth in secret shall reward thee openly.\" — Matthew 6:6\n\nBrooks wrote this treatise because he could find no other. He asked old disciples whether they had ever heard one sermon on closet prayer among the thousands they had heard, or read any book on it, and they answered no. So he set himself to the neglected duty, and pressed it home with twenty arguments: that the most eminent saints have been most in secret prayer, that Christ Himself much exercised it, that it distinguishes the Christian from the hypocrite, that in secret we may freely unbosom our souls to God, that secret duties shall have open rewards, and that \"every man is that really which he is secretly. There are many that sweat upon the stage that are key-cold in their closets.\"\n\nThe second half is all application — searching words for those who neglect closet prayer, answers to the six objections men commonly raise against it (we have much business, we are servants with no time of our own, we lack the gifts others have, God already knows our wants, we have no convenient place, our weaknesses shut us up), and eleven particulars of counsel for praying well in secret.\n\nSet from Thomas Brooks's The Privy Key of Heaven (1665) and lightly modernized."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 lulu = "https://www.lulu.com/shop/thomas-brooks-and-courtney-hicks/the-secret-key-of-heaven/paperback/product-65dnrmr.html"
 
 ["william-gouge/domestical-duties"]
+year = 1622
+description = "William Gouge's Of Domestical Duties (1622) in four volumes, on Ephesians 5:21 to 6:9: the duties of husbands and wives, children and parents, servants and masters. The most used English book on family life for a century after it appeared."
+volume_descriptions = [
+  "The first of four volumes of Gouge's Of Domestical Duties (1622), the most used English book on family life for a century after it appeared.\n\nThis volume holds the Epistle Dedicatory and the first treatise: Gouge's exposition of Ephesians 5:21–6:4, the text the whole work is built on. He takes it clause by clause — mutual submission in the fear of God, the wife's place and the husband's, the headship of Christ over the church as the pattern for marriage, the love that purifies, the ancient law of one flesh, and then the duties children owe parents and parents owe children. The seven treatises that follow in Volumes II to IV are the application of this one.\n\nSet from the 1622 first edition in modern spelling, with Gouge's own wording kept.",
+  "The second of four volumes of Gouge's Of Domestical Duties (1622), on husbands and wives.\n\nGouge begins before the wedding — how to seek a marriage and how to enter one — then takes up what a husband and wife owe each other in common: unity and faithfulness, living together in love, caring for each other's souls, guarding each other's health, reputation and property, and serving together in the worship of the household.\n\nThe rest is divided. For the wife: respect for her husband, not crossing his will, active obedience, and the limit of it all in her submission to Christ first. For the husband: authority held with affection, gentleness in place of harshness, patience in correcting, kindness in his daily conduct, provision for her, and a love that is sincere and does not run dry. It is the longest of the four volumes and the one the book is best known for.\n\nSet from the 1622 first edition in modern spelling, with Gouge's own wording kept.",
+  "The third of four volumes of Gouge's Of Domestical Duties (1622), on children and parents.\n\nFirst the child's part: showing respect to father and mother, asking their leave, obeying their instruction and submitting to their correction, giving back to them when they are old and in need, and doing all of it in the Lord.\n\nThen the parent's: loving, praying for and providing for children; nurturing, teaching and training them; admonishing and correcting them; directing them into adulthood and a calling; and dealing faithfully with every child under their care, not only the ones easiest to love.\n\nSet from the 1622 first edition in modern spelling, with Gouge's own wording kept.",
+  "The last of four volumes of Gouge's Of Domestical Duties (1622), on servants and masters — the part of the household a modern reader meets least expectedly and may find speaks most directly to work.\n\nThe servant's duties: reverence for his master, obedience, faithful and willing service rather than eye-service, and the point past which no master may be obeyed, because both of them answer to God.\n\nThe master's: authority rightly maintained, correction and government of the household, care for his servants' souls as well as their bodies, employing and rewarding them justly, and the remembrance that he has a Master of his own in heaven.\n\nSet from the 1622 first edition in modern spelling, with Gouge's own wording kept.",
+]
 paperback = true
 ready = { date = "2026-11-18", commit = "c77860b" }
 lulu = [
@@ -68,30 +92,44 @@ lulu = [
 ]   # volumes 1-4
 
 ["1689-baptist-confession/1689-baptist-confession"]
+year = 1689
+description = "\"Our whole design is accomplished, if we may obtain that Justice, as to be measured in our principles, and practice, and the judgment of both by others, according to what we have now published.\"\n\nThe Particular Baptists of London had a problem: everyone knew what they were said to believe, and almost no one knew what they actually believed. So in 1677 they published a confession — anonymously, since Charles II's reign was no time to sign your name to a dissenting document — and in 1689, once the Act of Toleration made it safe, an assembly of more than a hundred congregations met in London and put their names to it. Those signatories close the confession here.\n\nIts thirty-two chapters deliberately follow the order and, for the most part, the very wording of the Westminster Confession and the Savoy Declaration. The preface explains why: the authors had \"no itch to clogge Religion with new words,\" and wanted to show at a glance how much they held in common with their paedobaptist brethren, so that the places where they did differ — the church, baptism, the Lord's Supper, the magistrate — could be read plainly rather than guessed at. Every article carries its Scripture proofs in the margin, with the request that readers follow \"that (never enough commended) example of the noble Bereans.\"\n\nTwo catechisms follow the confession. The Baptist Catechism, long associated with Benjamin Keach, is the question-and-answer companion to it. An Orthodox Catechism is Hercules Collins's 1680 Baptist recension of the Heidelberg Catechism, which asks its famous first question — what is your only comfort in life and in death? — and then unfolds the Apostles' Creed, the Ten Commandments and the Lord's Prayer under the three heads of misery, deliverance and thankfulness.\n\nThe preface's closing burden is not doctrine but the family: the writers name the neglect of household worship and catechizing as \"one spring and cause of the decay of Religion in our day.\" The catechisms bound in with the confession are their answer to it."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 slug = "the-1689-baptist-confession-of-faith"
 lulu = "https://www.lulu.com/shop/courtney-hicks/the-1689-baptist-confession-of-faith/paperback/product-e76dy2y.html"
 
 ["william-perkins/christian-economy"]
+year = 1609
+description = "Perkins's short survey of the right manner of ordering a family according to the Scriptures: the duties of husband and wife, parents and children, masters and servants."
 ready = { date = "2026-11-18", commit = "79ced9d" }
 
 ["thomas-boston/the-crook-in-the-lot"]
+year = 1737
+description = "Boston on Ecclesiastes 7:13, \"Consider the work of God: for who can make that straight, which he hath made crooked?\": the sovereignty and wisdom of God in the afflictions of men, and how to bear them."
 ready = { date = "2026-11-18", commit = "6647157" }
 
 ["john-owen/of-temptation"]
+year = 1658
+description = "Owen on Matthew 26:41, \"Watch and pray, that ye enter not into temptation\": the nature and power of temptation, the danger of entering into it, and the means of preventing that danger."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 # printed only with The Mortification of Sin, in Owen on Sin (books/john-owen/owen-on-sin; the editor, 2026-11-05)
 paperback = false
 
 ["john-owen/the-mortification-of-sin"]
+year = 1656
+description = "Owen on Romans 8:13, \"If ye through the Spirit do mortify the deeds of the body, ye shall live\": how a believer is to fight the sin that remains in him, and by whose power."
 ready = { date = "2026-11-18", commit = "ffa70e1" }
 # printed only with Of Temptation, in Owen on Sin (books/john-owen/owen-on-sin; the editor, 2026-11-05)
 paperback = false
 
 ["john-owen/the-death-of-death"]
+year = 1648
+description = "Owen's long argument that Christ's death did not merely make salvation possible but actually secured the redemption and reconciliation of those for whom he died."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 
 ["thomas-watson/a-divine-cordial"]
+year = 1663
+description = "Watson on Romans 8:28, \"All things work together for good to them that love God\": the comfort of that promise for believers under every kind of trouble."
 ready = { date = "2026-11-18", commit = "f12fff8" }
 
 # year (first published), description (a sentence or two for readers) and tags
@@ -130,9 +168,29 @@ ready = { date = "2026-11-18", commit = "c90fe50" }
 ["john-calvin/institutes-of-the-christian-religion"]
 # six volumes; digital only for now (the editor, 2026-11-24: website + ebooks first, Lulu later)
 # year: the edition translated, its Epistle to the Reader signed "Geneva, 1st August 1559"
+volume_descriptions = [
+  "Volume I of John Calvin's Institutes of the Christian Religion in Henry Beveridge's 1845 translation. Book First: Of the Knowledge of God the Creator.",
+  "Volume II of John Calvin's Institutes of the Christian Religion in Henry Beveridge's 1845 translation. Book Second: Of the Knowledge of God the Redeemer in Christ, as first manifested to the Fathers under the Law, and thereafter to us under the Gospel.",
+  "Volume III of John Calvin's Institutes of the Christian Religion in Henry Beveridge's 1845 translation. Book Third: The Mode of Obtaining the Grace of Christ, the benefits it confers, and the effects resulting from it.",
+  "Volume IV of John Calvin's Institutes of the Christian Religion in Henry Beveridge's 1845 translation. Book Third, continued: The Mode of Obtaining the Grace of Christ, the benefits it confers, and the effects resulting from it.",
+  "Volume V of John Calvin's Institutes of the Christian Religion in Henry Beveridge's 1845 translation. Book Fourth: Of the Holy Catholic Church.",
+  "Volume VI of John Calvin's Institutes of the Christian Religion in Henry Beveridge's 1845 translation. Book Fourth, continued: Of the Holy Catholic Church.",
+]
 year = 1559
 description = "John Calvin's summary of the Christian faith in the final form he gave it, in Henry Beveridge's 1845 translation, in six volumes: the knowledge of God the Creator; of God the Redeemer in Christ; how we receive the grace of Christ, with its benefits and effects; and the holy catholic church and the outward means by which God brings us into it and keeps us there."
 note = "Six volumes. Calvin's Latin (1559) and French (1560) come as parallel pages beside the English (Latin & French link)."
+
+["john-calvin/institutes-of-the-christian-religion/modern"]
+# the Modern English edition's own (the Classic's name Beveridge's 1845 translation as it stands)
+description = "John Calvin's Institutes of the Christian Religion in modern English: Henry Beveridge's translation brought into today's words and corrected against Calvin's 1559 Latin, in six volumes."
+volume_descriptions = [
+  "Volume I of John Calvin's Institutes of the Christian Religion in modern English, from Henry Beveridge's translation corrected against Calvin's 1559 Latin. Book First: Of the Knowledge of God the Creator.",
+  "Volume II of John Calvin's Institutes of the Christian Religion in modern English, from Henry Beveridge's translation corrected against Calvin's 1559 Latin. Book Second: Of the Knowledge of God the Redeemer in Christ, as first manifested to the Fathers under the Law, and thereafter to us under the Gospel.",
+  "Volume III of John Calvin's Institutes of the Christian Religion in modern English, from Henry Beveridge's translation corrected against Calvin's 1559 Latin. Book Third: The Mode of Obtaining the Grace of Christ, the benefits it confers, and the effects resulting from it.",
+  "Volume IV of John Calvin's Institutes of the Christian Religion in modern English, from Henry Beveridge's translation corrected against Calvin's 1559 Latin. Book Third, continued: The Mode of Obtaining the Grace of Christ, the benefits it confers, and the effects resulting from it.",
+  "Volume V of John Calvin's Institutes of the Christian Religion in modern English, from Henry Beveridge's translation corrected against Calvin's 1559 Latin. Book Fourth: Of the Holy Catholic Church.",
+  "Volume VI of John Calvin's Institutes of the Christian Religion in modern English, from Henry Beveridge's translation corrected against Calvin's 1559 Latin. Book Fourth, continued: Of the Holy Catholic Church.",
+]
 
 ["benjamin-keach/the-gospel-ministers-maintenance-vindicated"]
 # year: the date the recommendation is signed, "London, July, 30. 1681." (the editor,
@@ -140,3 +198,6 @@ note = "Six volumes. Calvin's Latin (1559) and French (1560) come as parallel pa
 year = 1681
 description = "Should churches support their ministers? Benjamin Keach answers from Scripture: Christ settled a regular, called ministry, and those who preach the gospel should live of the gospel. He answers every objection, and ends on the great and weighty work of a true gospel minister."
 note = "New author on the site: Benjamin Keach (1640-1704). A public-domain portrait is on the Common Weal Press site (public/authors/benjamin-keach.jpg, from Wikimedia Commons File:Benjamin_Keach.jpg). Wing and EEBO-TCP catalogue the book under Hanserd Knollys, who heads the eleven London elders signing its recommendation; the treatise is Keach's. The year is the date that recommendation is signed (1681); the book was printed in 1689."
+
+["john-owen/indwelling-sin/modern"]
+description = "Owen on Romans 7:21, “I find then a law, that, when I would do good, evil is present with me”: the power and deceit of the sin that remains in believers, and how it works against the law and grace of God in them."
