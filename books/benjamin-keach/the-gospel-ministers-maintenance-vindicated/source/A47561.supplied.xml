@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread or left out, corrected as the source is read
+  (colophon/sources.py); the TCP file itself is untouched. The 1689 printing the TCP was keyed
+  from was read with Kraken (CATMuS-Print) and Tesseract (archive.org jp2 scan,
+  work/gospel-ministers-maintenance/scan-1689) and collated with the TCP on 2026-11-29
+  (work/gospel-ministers-maintenance/tcp-collate); every place where both readings differ
+  from the TCP, and every word-level emendation and spelling fix in the review report, was
+  read on the page image (work/gospel-ministers-maintenance/slips). The other odd words
+  (mecked, eaterh, meeet, acccount, haſe, fellow, cut, Famly, "than they to give") are as
+  printed and stay in orig; italic he/be cannot be told apart in this face, so those stay
+  emendations. Places in the gutter or under a blot (p. 18 "of then", p. 21 "out", p. 33 "an",
+  the recommendation's "conclude in") are not readable on this film and are left as keyed.
+
+  fix/@pb: the printed page. before + tcp + after: the transcription's text there (in one text
+  node; any white space matches any white space), found exactly once on that page. print: what
+  is printed in place of tcp (empty tcp: words the transcription left out). evidence: kept in a
+  comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription left out, read on the page images of the 1689 printing
+    (Kraken and Tesseract readings collated with the TCP).</desc>
+    <fix pb="14" before="whether it be" tcp="" print=" a" after=" Duty"
+         evidence="collation 2026-11-29, scan 28: the print reads 'whether it be a Duty or not'"/>
+  </corrections>
+</supplement>

@@ -9,7 +9,7 @@
 | punctuation | 144 |
 | case | 105 |
 | spelling | 103 |
-| emendation | 87 |
+| emendation | 86 |
 | spacing | 68 |
 | italic | 41 |
 | gap | 7 |
@@ -54,7 +54,6 @@
 - [chapter-01.typ] a part → apart
 - [chapter-01.typ] it self → itself
 - [chapter-02.typ] be clouded → beclouded
-- [chapter-02.typ] be → be a
 - [chapter-02.typ] sooner → sooner it
 - [chapter-02.typ] v . → Verse
 - [chapter-02.typ] v . → Verse
