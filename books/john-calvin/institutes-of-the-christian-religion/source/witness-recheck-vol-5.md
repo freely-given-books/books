@@ -212,3 +212,31 @@ All 29 rows and the 3 hand edits, plus 4 slips found during the Latin compare an
 ## Later (2026-11-29)
 
 IV.8, the summary of §9: "apostolic men. nor the whole Church" had a full stop for the comma. The 1845 print (vol. 3, scan p-0162) has "apostolic men, nor the whole Church". Fixed.
+
+## Later (2026-11-30)
+
+These slips were found while making the Modern English. Each was read on the 1845 page images (vol. 3, scan = printed page + 4).
+
+Typing slips, where our text differed from 1845, now set as 1845 prints them:
+- IV.4 Argument: "sec 1-10." → "sec. 1-10."
+- IV.7 Argument: "Bernard. sec. 19-21." → "Bernard, sec. 19-21."
+- IV.8 §14: "address, them" → "address them".
+- IV.9 summary 8: "Ephesus, Subsequent" → "Ephesus. Subsequent".
+- IV.11 §1: "promise of’ God" → "promise of God".
+- IV.12 §2: "(Acts 20:20, 26, 27) Then" → "… 27). Then".
+- IV.12 §3: "thee” This" → "thee.” This".
+- IV.12 §5: "(1 Cor 5:6) And" → "(1 Cor 5:6). And".
+- IV.12 §18: "maybe no error" → "may be no error".
+- IV.13 §15: "Augustine though he testifies, that" → "Augustine, though he testifies that".
+
+Errors in the 1845 print itself, corrected:
+- IV.6 summary 11: "Paul’s having lived and died at Rome" → "Peter’s". Section 11 argues about Peter.
+- IV.9 §11: "Nanzianzen" → "Nazianzen". 1845 has the right spelling at III.282, and the Latin reads *Nazianzeni*.
+- IV.10 §1: "Luke 11:16" → "Luke 11:46", the verse about burdens.
+- IV.13 §3, note: "de Fugiend. Micit. sacris" → "Illicit."
+- The 1560 French quoted in Beveridge's notes. Beveridge's own translations follow the right words.
+  - IV.1 §12: "transferés" → "transferées"; "semplement" → "simplement".
+  - IV.1 §22: "qui si convertiroient" → "qui se".
+  - IV.1 §29: "difference autre les" → "entre".
+  - IV.2 §1: "sa vigeur" → "vigueur".
+  - IV.2 §3: "par la peuple" → "par le peuple".

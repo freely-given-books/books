@@ -2,14 +2,14 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 2829 |
-| punctuation | 2497 |
-| emendation | 1122 |
+| spelling | 2838 |
+| punctuation | 2503 |
+| emendation | 1127 |
 | case | 208 |
 | spacing | 143 |
 | note | 39 |
 | italic | 19 |
-| grammar | 10 |
+| grammar | 11 |
 | inset | 6 |
 | merge | 5 |
 | note moved | 3 |
@@ -927,6 +927,7 @@
 - [vol-5/book-4-chapter-01.typ note] l → 1
 - [vol-5/book-4-chapter-01.typ note] l → 1
 - [vol-5/book-4-chapter-01.typ note] l → 1
+- [vol-5/book-4-chapter-01.typ note] si → se
 - [vol-5/book-4-chapter-01.typ note] alla → a la
 - [vol-5/book-4-chapter-01.typ] Mt . → Matt
 - [vol-5/book-4-chapter-01.typ] 32 → 132
@@ -940,6 +941,7 @@
 - [vol-5/book-4-chapter-01.typ] Mt . → Matt
 - [vol-5/book-4-chapter-01.typ] Tit . → Titus
 - [vol-5/book-4-chapter-02.typ note] no → ne
+- [vol-5/book-4-chapter-02.typ note] la → le
 - [vol-5/book-4-chapter-02.typ] the → 
 - [vol-5/book-4-chapter-02.typ] . 24 → 29
 - [vol-5/book-4-chapter-02.typ] he → be
@@ -964,6 +966,7 @@
 - [vol-5/book-4-chapter-06.typ note] The French adds , “ Vision receue du Seigneur → Eph 1:22
 - [vol-5/book-4-chapter-06.typ note] Le Seigneur des armees l’a dit , ” — A vision received from the Lord → 4:15
 - [vol-5/book-4-chapter-06.typ note] The Lord of hosts hath spoken it → 5:23; Col 1:18; 2:10
+- [vol-5/book-4-chapter-06.typ] Paul’s → Peter’s
 - [vol-5/book-4-chapter-06.typ] Mt . → Matt
 - [vol-5/book-4-chapter-06.typ] Mt . → Matt
 - [vol-5/book-4-chapter-06.typ] Mt . → Matt
@@ -991,6 +994,7 @@
 - [vol-5/book-4-chapter-09.typ] Mt . → Matt
 - [vol-5/book-4-chapter-09.typ] Mt . → Matt
 - [vol-5/book-4-chapter-10.typ note] distincti → distinction which
+- [vol-5/book-4-chapter-10.typ] 16 → 46
 - [vol-5/book-4-chapter-10.typ] the , → that
 - [vol-5/book-4-chapter-10.typ] 6 → 5
 - [vol-5/book-4-chapter-10.typ] Mt . → Matt
@@ -1016,6 +1020,7 @@
 - [vol-5/book-4-chapter-12.typ] Mt . → Matt
 - [vol-5/book-4-chapter-12.typ] Mt . → Matt
 - [vol-5/book-4-chapter-12.typ] Mt . → Matt
+- [vol-5/book-4-chapter-12.typ] maybe → may be
 - [vol-5/book-4-chapter-13.typ] anyburdens → any burdens
 - [vol-5/book-4-chapter-13.typ] in → to
 - [vol-5/book-4-chapter-13.typ] it → it may
@@ -1149,6 +1154,7 @@
 - shalt → that
 - sheweth → showeth
 - suffiereth → suffereth
+- thee → thee.
 - thee → then
 - west → wast
 
@@ -3228,6 +3234,7 @@
 - [vol-5/book-4-chapter-06.typ] . → 
 - [vol-5/book-4-chapter-07.typ note] ; → ,
 - [vol-5/book-4-chapter-07.typ note] . → :
+- [vol-5/book-4-chapter-07.typ] . → ,
 - [vol-5/book-4-chapter-07.typ] . → 
 - [vol-5/book-4-chapter-07.typ] . → 
 - [vol-5/book-4-chapter-07.typ] . → 
@@ -3264,7 +3271,9 @@
 - [vol-5/book-4-chapter-08.typ] . → 
 - [vol-5/book-4-chapter-08.typ] . → 
 - [vol-5/book-4-chapter-08.typ] . → 
+- [vol-5/book-4-chapter-08.typ] , → 
 - [vol-5/book-4-chapter-08.typ] . → 
+- [vol-5/book-4-chapter-09.typ] , → .
 - [vol-5/book-4-chapter-09.typ] . → 
 - [vol-5/book-4-chapter-09.typ] . → 
 - [vol-5/book-4-chapter-09.typ] . → 
@@ -3323,10 +3332,12 @@
 - [vol-5/book-4-chapter-11.typ] . → 
 - [vol-5/book-4-chapter-11.typ] . → 
 - [vol-5/book-4-chapter-12.typ note] . → 
+- [vol-5/book-4-chapter-12.typ] ) → ).
 - [vol-5/book-4-chapter-12.typ] . → 
 - [vol-5/book-4-chapter-12.typ] . → 
 - [vol-5/book-4-chapter-12.typ] . → 
 - [vol-5/book-4-chapter-12.typ] . → 
+- [vol-5/book-4-chapter-12.typ] ) → ).
 - [vol-5/book-4-chapter-12.typ] . → 
 - [vol-5/book-4-chapter-12.typ] . → 
 - [vol-5/book-4-chapter-12.typ] . → 
@@ -3361,6 +3372,7 @@
 - [vol-5/book-4-chapter-13.typ] . → 
 - [vol-5/book-4-chapter-13.typ] . → 
 - [vol-5/book-4-chapter-13.typ] . → 
+- [vol-5/book-4-chapter-13.typ] , → 
 - [vol-5/book-4-chapter-13.typ] . → 
 - [vol-5/book-4-chapter-13.typ] . → 
 - [vol-5/book-4-chapter-13.typ] . → 
@@ -3904,6 +3916,7 @@
 - women → woman (×3)
 - 2 → 2. (×2)
 - 5 → 5. (×2)
+- Augustine → Augustine, (×2)
 - Baptise → Baptize (×2)
 - Bone → Bono (×2)
 - Counsellor → Counselor (×2)
@@ -3951,6 +3964,7 @@
 - minutes → minutest (×2)
 - mitres → miters (×2)
 - note → not, (×2)
+- of’ → of (×2)
 - ommited → omitted (×2)
 - ommitted → omitted (×2)
 - organised → organized (×2)
@@ -4006,7 +4020,6 @@
 - Asian → Asia,
 - Athanasuis → Athanasius
 - Augustine → Augustin
-- Augustine → Augustine,
 - BRIEFLY → CHIEFLY
 - Baptiser → Baptizer
 - Beats → Beata
@@ -4079,10 +4092,12 @@
 - Matthiue → Matthieu
 - Maximum → Maximus
 - Messiah → Messias
+- Micit → Illicit
 - Morever → Moreover
 - Mortals → Mortuis
 - NEIGHBOUR → NEIGHBOR
 - Nahum → Nah
+- Nanzianzen → Nazianzen
 - Nathan → Dathan
 - Nature → Natura
 - Nicidenitas → Nicodemitas
@@ -4154,6 +4169,7 @@
 - assigned → assigned,
 - aujord’hui → aujourd'hui
 - aujourduhui → aujourdhui
+- autre → entre
 - au’un → qu’un
 - avoos → avons
 - avous → avons
@@ -4423,7 +4439,6 @@
 - odours → odors
 - off → of
 - oft → off
-- of’ → of
 - omited → omitted
 - one → ones
 - ones → one,
@@ -4517,8 +4532,10 @@
 - savouring → savoring
 - say → says
 - scented → seemed
+- sec → sec.
 - selfexistence → self-existence
 - selfexistent → self-existent
+- semplement → simplement
 - separated → separate
 - seperance → esperance
 - sepingle → espingle
@@ -4577,6 +4594,7 @@
 - tou → tous
 - toutesfeis → toutesfois
 - towards → toward
+- transferés → transferées
 - treatises → treatise
 - trougle → trouble
 - truths → truth,
@@ -4603,6 +4621,7 @@
 - veuillins → veuillions
 - vices → vice,
 - viel → vieil
+- vigeur → vigueur
 - viloer → violer
 - vulgarised → vulgarized
 - was → wash
