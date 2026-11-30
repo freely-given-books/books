@@ -2,11 +2,11 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 2820 |
-| punctuation | 2486 |
-| emendation | 1120 |
+| spelling | 2829 |
+| punctuation | 2497 |
+| emendation | 1122 |
 | case | 208 |
-| spacing | 141 |
+| spacing | 143 |
 | note | 39 |
 | italic | 19 |
 | grammar | 10 |
@@ -739,6 +739,7 @@
 - [vol-4/book-3-chapter-18.typ] Mt . → Matt
 - [vol-4/book-3-chapter-19.typ note] 16 → 15
 - [vol-4/book-3-chapter-19.typ] rise → use
+- [vol-4/book-3-chapter-19.typ] 5 → 3
 - [vol-4/book-3-chapter-19.typ] has → hath
 - [vol-4/book-3-chapter-19.typ] sock → work
 - [vol-4/book-3-chapter-19.typ] Tit . → Titus
@@ -879,6 +880,7 @@
 - [vol-4/book-3-chapter-24.typ] has → hath
 - [vol-4/book-3-chapter-24.typ] has → hath
 - [vol-4/book-3-chapter-24.typ] has → hath
+- [vol-4/book-3-chapter-24.typ] per adventure → peradventure
 - [vol-4/book-3-chapter-24.typ] Mt . → Matt
 - [vol-4/book-3-chapter-24.typ] 1 → 2
 - [vol-4/book-3-chapter-24.typ] Mt . → Matt
@@ -2802,6 +2804,7 @@
 - [vol-4/book-3-chapter-20.typ] . → 
 - [vol-4/book-3-chapter-20.typ] . → 
 - [vol-4/book-3-chapter-20.typ] . → 
+- [vol-4/book-3-chapter-20.typ] , → .
 - [vol-4/book-3-chapter-20.typ] . → 
 - [vol-4/book-3-chapter-20.typ] . → 
 - [vol-4/book-3-chapter-20.typ] ( → 
@@ -2942,14 +2945,20 @@
 - [vol-4/book-3-chapter-22.typ] . → 
 - [vol-4/book-3-chapter-22.typ] . → 
 - [vol-4/book-3-chapter-22.typ] . → 
+- [vol-4/book-3-chapter-23.typ] , → 
 - [vol-4/book-3-chapter-23.typ] . → 
 - [vol-4/book-3-chapter-23.typ] . → 
 - [vol-4/book-3-chapter-23.typ] . → 
 - [vol-4/book-3-chapter-23.typ] . → 
 - [vol-4/book-3-chapter-23.typ] . → 
+- [vol-4/book-3-chapter-23.typ] ; → 
 - [vol-4/book-3-chapter-23.typ] . → 
+- [vol-4/book-3-chapter-23.typ] , → 
 - [vol-4/book-3-chapter-23.typ] . → 
+- [vol-4/book-3-chapter-23.typ] , → 
+- [vol-4/book-3-chapter-23.typ] , → 
 - [vol-4/book-3-chapter-23.typ] . → 
+- [vol-4/book-3-chapter-23.typ] , → ;
 - [vol-4/book-3-chapter-23.typ] . → 
 - [vol-4/book-3-chapter-23.typ] . → 
 - [vol-4/book-3-chapter-23.typ] . → 
@@ -2967,7 +2976,6 @@
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
-- [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] - → –
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
@@ -2998,11 +3006,15 @@
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
+- [vol-4/book-3-chapter-24.typ] ; → ,
+- [vol-4/book-3-chapter-24.typ] . → 
+- [vol-4/book-3-chapter-24.typ] , → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
-- [vol-4/book-3-chapter-24.typ] . → 
+- [vol-4/book-3-chapter-24.typ] , → , “
+- [vol-4/book-3-chapter-24.typ] “ → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
@@ -3222,6 +3234,7 @@
 - [vol-5/book-4-chapter-07.typ] . → 
 - [vol-5/book-4-chapter-07.typ] . → 
 - [vol-5/book-4-chapter-07.typ] . → 
+- [vol-5/book-4-chapter-08.typ] . → ,
 - [vol-5/book-4-chapter-08.typ] . → 
 - [vol-5/book-4-chapter-08.typ] . → 
 - [vol-5/book-4-chapter-08.typ] . → 
@@ -3886,6 +3899,7 @@
 - retaking → betaking (×3)
 - rumour → rumor (×3)
 - theme → them, (×3)
+- therefore → therefore, (×3)
 - wills → will, (×3)
 - women → woman (×3)
 - 2 → 2. (×2)
@@ -3960,7 +3974,6 @@
 - terms → term, (×2)
 - then → than (×2)
 - then → them (×2)
-- therefore → therefore, (×2)
 - times → time, (×2)
 - unbaptised → unbaptized (×2)
 - uses → use, (×2)
@@ -4128,6 +4141,7 @@
 - anathematise → anathematize
 - anathematises → anathematizes
 - anew → anew.
+- angels → angels,
 - apostles → apostle,
 - appending → appendix
 - apprehensions → apprehension
@@ -4137,6 +4151,7 @@
 - arrangements → arrangement,
 - artful → arts
 - ask → asked
+- assigned → assigned,
 - aujord’hui → aujourd'hui
 - aujourduhui → aujourdhui
 - au’un → qu’un
@@ -4211,6 +4226,7 @@
 - dishonourable → dishonorable
 - dishonouring → dishonoring
 - dismays → dismay,
+- dissatisfaction → dissatisfaction,
 - disscussion → discussion
 - distinction → discussion
 - distinctions → distinction,
@@ -4305,6 +4321,7 @@
 - helms → helm,
 - him → him,
 - himself → himself,
+- himself → himself.
 - his → this
 - holds → hold,
 - holiday → holyday
@@ -4414,6 +4431,7 @@
 - orders → order
 - orders → order,
 - others → other,
+- others → others’
 - ours → our
 - p → p.
 - parents → parent
@@ -4444,6 +4462,7 @@
 - pouroient → pourroient
 - powers → power,
 - powers → power—
+- preces → preces.
 - presumptions → presumption,
 - preten → pretend
 - pretences → pretenses
@@ -4474,6 +4493,7 @@
 - regarded → rewarded
 - relish → perish
 - rench → French
+- replies → repliest
 - require → required
 - restrict → astrict
 - restricted → astricted
@@ -4549,6 +4569,7 @@
 - theft → that
 - thefts → theft,
 - their → there
+- then → then,
 - this → his
 - thunderbolts → thunderbolt,
 - tombs → tomb,
