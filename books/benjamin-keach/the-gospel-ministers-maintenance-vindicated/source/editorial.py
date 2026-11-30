@@ -6,7 +6,8 @@ A47561.tcp.xml). Read by build_tei.py, tei_extract.py, tcp_structure.py and
 
 Catalogued (Wing, TCP) under Hanserd Knollys, whose name heads the eleven
 elders signing the recommendation; the treatise is Benjamin Keach's, and
-this edition gives it to him (the foreword says why). Page images: the
+this edition gives it to him (README.md says why; the foreword is held for a special
+edition, the editor 2026-11-29). Page images: the
 same microfilm on archive.org,
 bim_early-english-books-1641-1700_the-gospel-ministers-ma_knollys-hanserd_1689
 (scan index = printed page + 13).
@@ -77,14 +78,11 @@ REPORT_NOTES = [
 EPUB = {"title": "The Gospel Minister’s Maintenance Vindicated", "author": "Benjamin Keach",
         "file": "the-gospel-ministers-maintenance-vindicated.epub",
         "front": "ebook-front.html", "cover": "cover.typ",
-        "before": ["chapters/typ/foreword.typ"],
         "css": ["../../resources/css/ebook.css", "ebook-override.css"],
         "modern": {"chapters": "chapters/modern", "file": "the-gospel-ministers-maintenance-vindicated-modern.epub",
-                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html",
-                   "before": ["chapters/modern/foreword.typ"]}}
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
 PRINT = ["the-gospel-ministers-maintenance-vindicated.typ", "the-gospel-ministers-maintenance-vindicated-modern.typ"]
 COVERS = ["cover.typ", "cover-modern.typ"]
-SIDE_BY_SIDE = {"before": ["chapters/typ/foreword.typ"]}
 QUOTE_BLOCK = True
 
 
