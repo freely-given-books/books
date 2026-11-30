@@ -1,5 +1,6 @@
 """How art/wrap.jpg is made (the full-wrap cover, 2026-11-29). From ChatGPT's extension of the
-coloured vineyard ("Gospel Minister (vineyard, wrap)", 1448x1086):
+coloured vineyard with its join through the wall redrawn ("Gospel Minister (vineyard, wrap, wall
+joined)", 1448x1086):
   - the sky (paper above the hill line, found column by column) washed a pale blue, deeper
     toward the top, the lines kept (multiply);
   - the pale straw ground below it turned a soft grass green (hue moved, saturation lifted),
