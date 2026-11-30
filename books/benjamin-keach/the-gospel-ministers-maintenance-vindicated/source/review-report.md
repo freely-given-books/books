@@ -6,12 +6,12 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 144 |
+| punctuation | 145 |
 | case | 105 |
 | spelling | 104 |
-| emendation | 86 |
-| spacing | 68 |
-| italic | 41 |
+| emendation | 89 |
+| spacing | 70 |
+| italic | 43 |
 | gap | 7 |
 | grammar | 4 |
 | skipped | 1 |
@@ -72,6 +72,7 @@
 - [chapter-02.typ] . The → the
 - [chapter-02.typ] thy self → thyself
 - [chapter-02.typ] thy self → thyself
+- [chapter-02.typ] . Is → ), is
 - [chapter-02.typ] your selves → yourselves
 - [chapter-02.typ] are → do
 - [chapter-02.typ] ashare → a share
@@ -92,6 +93,7 @@
 - [chapter-02.typ] your selves → yourselves
 - [chapter-03.typ] Mat . → Matt
 - [chapter-03.typ] to → do
+- [chapter-03.typ] it → us
 - [chapter-03.typ] he → be
 - [chapter-03.typ] your selves → yourselves
 - [chapter-03.typ] has → base
@@ -111,6 +113,7 @@
 - [chapter-04.typ] . Unto → unto
 - [chapter-04.typ] , and → .
 - [chapter-04.typ] Hence → And hence
+- [chapter-04.typ] ye → he
 - [chapter-04.typ] . But → but
 - [chapter-04.typ] Exod → Exod 4:13
 - [chapter-04.typ] 4 . 13 , → 
@@ -200,6 +203,7 @@
 - [chapter-02.typ] . → :
 - [chapter-02.typ] . → ,
 - [chapter-02.typ] ▪ → ;
+- [chapter-02.typ] . → (
 - [chapter-02.typ] . → 
 - [chapter-02.typ] . → :
 - [chapter-02.typ] ▪ → ;
