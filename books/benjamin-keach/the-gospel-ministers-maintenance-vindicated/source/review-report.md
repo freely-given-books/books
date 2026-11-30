@@ -8,7 +8,7 @@
 | --- | --- |
 | punctuation | 144 |
 | case | 105 |
-| spelling | 103 |
+| spelling | 104 |
 | emendation | 86 |
 | spacing | 68 |
 | italic | 41 |
@@ -399,6 +399,7 @@
 - tradesman → tradesmen
 - turst → trust
 - ware → wear
+- were → where
 - wo → woe
 - worlds → world's
 - yea' → yea,

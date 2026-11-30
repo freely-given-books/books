@@ -6,15 +6,14 @@ Maintenance for Ministers, Answered* (London: John Harris, 1689; Wing K711A).
 
 Wing and EEBO-TCP catalogue the book under Hanserd Knollys, whose name heads
 the eleven London elders who signed its recommendation (Keach among them).
-The treatise is Benjamin Keach's, and this edition gives it to him; the
-foreword says why. The TEI header names Keach (`AUTHOR` in
+The treatise is Benjamin Keach's, and this edition gives it to him (the
+foreword that will say why is held for a special edition, below). The TEI header names Keach (`AUTHOR` in
 `source/editorial.py`) and keeps the catalogue attribution in `sourceDesc`.
 
 ## Layout
 
 | Path | What it is |
 | --- | --- |
-| `chapters/typ/foreword.typ` | this edition's foreword (not in the TEI) |
 | `chapters/typ/recommendation.typ` | the elders' recommendation "To the Congregations of Baptized Believers" |
 | `chapters/typ/chapter-01.typ` … `chapter-04.typ` | the four parts of the treatise |
 | `the-gospel-ministers-maintenance-vindicated.typ` | print edition (imports the `@local/fgbooks` template) |
@@ -51,3 +50,14 @@ $ ./fgb build gospel-minister     # print PDF, cover and checked EPUB into dist/
 
 The PDF and the EPUB are not kept in git: `./fgb build gospel-minister`
 makes them in `dist/benjamin-keach/the-gospel-ministers-maintenance-vindicated/`.
+
+## Held for a special edition
+
+The editor (2026-11-29): no foreword in this edition, Classic or Modern English; one will
+come with a special edition later. Notes for it:
+
+- Why the treatise is Keach's, though printed over the names of Hanserd Knollys and ten
+  other London elders (Wing and EEBO-TCP catalogue it under Knollys).
+- The recommendation "To the Congregations of Baptized Believers" is dated "July, 30.
+  1681." in the 1689 printing, eight years before the book; both editions keep the date
+  as printed.
