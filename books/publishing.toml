@@ -13,6 +13,15 @@
 #         says nothing of a paperback (the editor, 2026-11-18: a gentle launch
 #         with Simon Magus, Domestical Duties and Glorious Feast in print).
 #         false: no paperback of its own (printed in a volume)
+#   year  the year for the site's book page: the date signed in the book itself (a
+#         preface's or recommendation's date), else its first printing (the editor,
+#         2026-11-29). A Modern English edition takes its book's year, description
+#         and tags unless its own table gives them.
+#   description  a sentence or two for readers (not the edition summary)
+#   tags  the site's tags; unset = ["classic"]
+#   The site's sync uses year, description and tags only for a book new to the
+#   site (the owner's own values win after that), so a book should have them
+#   before its first release (the site owner, 2026-11-26).
 
 ["anonymous/the-anatomy-of-simon-magus"]
 paperback = true
@@ -120,4 +129,14 @@ ready = { date = "2026-11-18", commit = "c90fe50" }
 
 ["john-calvin/institutes-of-the-christian-religion"]
 # six volumes; digital only for now (the editor, 2026-11-24: website + ebooks first, Lulu later)
+# year: the edition translated, its Epistle to the Reader signed "Geneva, 1st August 1559"
+year = 1559
+description = "John Calvin's summary of the Christian faith in the final form he gave it, in Henry Beveridge's 1845 translation, in six volumes: the knowledge of God the Creator; of God the Redeemer in Christ; how we receive the grace of Christ, with its benefits and effects; and the holy catholic church and the outward means by which God brings us into it and keeps us there."
 note = "Six volumes. Calvin's Latin (1559) and French (1560) come as parallel pages beside the English (Latin & French link)."
+
+["benjamin-keach/the-gospel-ministers-maintenance-vindicated"]
+# year: the date the recommendation is signed, "London, July, 30. 1681." (the editor,
+# 2026-11-29); the book was printed in 1689
+year = 1681
+description = "Should churches support their ministers? Benjamin Keach answers from Scripture: Christ settled a regular, called ministry, and those who preach the gospel should live of the gospel. He answers every objection, and ends on the great and weighty work of a true gospel minister."
+note = "New author on the site: Benjamin Keach (1640-1704). A public-domain portrait is on the Common Weal Press site (public/authors/benjamin-keach.jpg, from Wikimedia Commons File:Benjamin_Keach.jpg). Wing and EEBO-TCP catalogue the book under Hanserd Knollys, who heads the eleven London elders signing its recommendation; the treatise is Keach's. The year is the date that recommendation is signed (1681); the book was printed in 1689."
