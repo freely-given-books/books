@@ -2,9 +2,9 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 2838 |
-| punctuation | 2503 |
-| emendation | 1127 |
+| spelling | 2851 |
+| punctuation | 2505 |
+| emendation | 1129 |
 | case | 208 |
 | spacing | 143 |
 | note | 39 |
@@ -1044,6 +1044,7 @@
 - [vol-6/book-4-chapter-15.typ] Mt . → Matt
 - [vol-6/book-4-chapter-15.typ] Mt . → Matt
 - [vol-6/book-4-chapter-15.typ] Mt . → Matt
+- [vol-6/book-4-chapter-16.typ note] le → la
 - [vol-6/book-4-chapter-16.typ] Mt . → Matt
 - [vol-6/book-4-chapter-16.typ] Mt . → Matt
 - [vol-6/book-4-chapter-16.typ] βπέφη → βρέφη
@@ -1061,6 +1062,7 @@
 - [vol-6/book-4-chapter-17.typ note] Psalm → Ps
 - [vol-6/book-4-chapter-17.typ note] Psal . → Ps
 - [vol-6/book-4-chapter-17.typ] of → 
+- [vol-6/book-4-chapter-17.typ] would → would not
 - [vol-6/book-4-chapter-17.typ] Mt . → Matt
 - [vol-6/book-4-chapter-17.typ] not → 
 - [vol-6/book-4-chapter-17.typ] Chap . → Chapter
@@ -3542,6 +3544,7 @@
 - [vol-6/book-4-chapter-18.typ note] . → 
 - [vol-6/book-4-chapter-18.typ note] . → 
 - [vol-6/book-4-chapter-18.typ note] . → 
+- [vol-6/book-4-chapter-18.typ note] , → ;
 - [vol-6/book-4-chapter-18.typ note] . → 
 - [vol-6/book-4-chapter-18.typ note] . → 
 - [vol-6/book-4-chapter-18.typ] . → ,
@@ -3573,6 +3576,7 @@
 - [vol-6/book-4-chapter-19.typ note] . → 
 - [vol-6/book-4-chapter-19.typ note] . → 
 - [vol-6/book-4-chapter-19.typ note] . → 
+- [vol-6/book-4-chapter-19.typ note] , → ;
 - [vol-6/book-4-chapter-19.typ note] , → .
 - [vol-6/book-4-chapter-19.typ] . → ,
 - [vol-6/book-4-chapter-19.typ] . → 
@@ -3904,6 +3908,7 @@
 - dishonoured → dishonored (×3)
 - goes → goeth (×3)
 - meagre → meager (×3)
+- of’ → of (×3)
 - passages → passage, (×3)
 - philosophise → philosophize (×3)
 - recognises → recognizes (×3)
@@ -3958,13 +3963,13 @@
 - judgments → judgment, (×2)
 - justifications → justification, (×2)
 - kingdoms → kingdom, (×2)
+- leur → leurs (×2)
 - lustre → luster (×2)
 - maintains → maintain, (×2)
 - merits → merit, (×2)
 - minutes → minutest (×2)
 - mitres → miters (×2)
 - note → not, (×2)
-- of’ → of (×2)
 - ommited → omitted (×2)
 - ommitted → omitted (×2)
 - organised → organized (×2)
@@ -4056,6 +4061,7 @@
 - Exodus → Exod
 - Farther → Father
 - Fathered → Father’s
+- Fermissime → Firmissime
 - Four → pour
 - Gad → God
 - Genesis → Gen
@@ -4103,6 +4109,7 @@
 - Nicidenitas → Nicodemitas
 - Not → No
 - Nothings → Nothing,
+- Ostier → Ostiar
 - Pelag → Pelag.
 - Pelegianos → Pelagianos
 - Pighiium → Pighium
@@ -4149,6 +4156,7 @@
 - afflicted → inflicted
 - aims → aim,
 - all → all.
+- allegatim → allegatur
 - allegorise → allegorize
 - alore → alors
 - ambitions → ambition,
@@ -4221,6 +4229,7 @@
 - corruptions → corruption,
 - coueurs → cœurs
 - counsellors → counselors
+- cœur → cœurs
 - dangers → danger,
 - deaths → death,
 - decivers → deceivers
@@ -4230,6 +4239,7 @@
 - deforming → deforcing
 - delaisse → delaissez
 - delusory → elusory
+- demeura → demeurer
 - dequel → duquel
 - desires → desire
 - despairs → despair,
@@ -4346,6 +4356,7 @@
 - hæ → hæc
 - ibid → ibid.
 - idolatry → idolatry,
+- il → ils
 - illusion → allusion
 - importers → imposters
 - improve → approve
@@ -4388,6 +4399,7 @@
 - laquelie → laquelle
 - lar → la
 - lasciviousness → lasciviousness,
+- latter → letter
 - leave → have
 - lib → lib.
 - light → right
@@ -4395,6 +4407,7 @@
 - literature → literaturæ
 - little → tittle
 - loafbread → loaf-bread
+- longeur → longueur
 - lurkingplaces → lurking-places
 - lust → lusts
 - l’eau → l'eau
@@ -4410,6 +4423,7 @@
 - men → man
 - men → me,
 - men → men.
+- mensonges → mensongeres
 - methods → method,
 - meutrissent → meurtrissent
 - midst → didst
@@ -4433,7 +4447,7 @@
 - noteable → notable
 - nuiet → nuict
 - n’all’ → n’allât
-- n’ancun → n’aucun
+- n’ancun → n’aucune
 - n’empeehe → n’empeche
 - obsesrvations → observations
 - odours → odors
@@ -4596,6 +4610,7 @@
 - towards → toward
 - transferés → transferées
 - treatises → treatise
+- trompé → trompés
 - trougle → trouble
 - truths → truth,
 - turns → turn,
