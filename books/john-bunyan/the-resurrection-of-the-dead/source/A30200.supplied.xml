@@ -59,5 +59,17 @@
          evidence="proofread 2026-12-01, scan 32: the print reads 'the difference of Glory that is between Heavenly Bodies'"/>
     <fix pb="59" before="shall" tcp="how" print="bow" after="to me, and every"
          evidence="proofread 2026-12-01, scan 63: the print reads 'every knee shall bow to me' (Rom 14:11)"/>
+    <fix pb="83" before="With righteousness shall" tcp="be" print="he" after="judge the"
+         evidence="proofread 2026-12-01, scan 87: the print reads 'With righteousness shall he judge the World' (Ps 98:9)"/>
+    <fix pb="93" before="and how shall" tcp="be he" print="he" after="be convinced of eternall"
+         evidence="proofread 2026-12-01, scan 97: the print reads 'and how shall he be convinced'; the TCP keyed a 'be' the page does not have"/>
+    <fix pb="103" before="man meerly as he is" tcp="" print=" a" after=" ra"
+         evidence="proofread 2026-12-01, scan 109: the print reads 'as he is a ra-tional Creature'; the TCP left out the 'a'"/>
+    <fix pb="109" before="their foolish" tcp="he arts" print="hearts" after="were darkened."
+         evidence="proofread 2026-12-01, scan 115: the print reads 'their foolish hearts were darkened' (Rom 1:21), one word"/>
+    <fix pb="151" before="which" tcp="wher" print="when" after="thou beholdest, thou wilt"
+         evidence="proofread 2026-12-01, scan 159: the print reads 'which when thou beholdest'"/>
+    <fix pb="78" before="her two Sons might" tcp="fit" print="sit" after="the one on his right hand"
+         evidence="proofread 2026-12-01, scan 82: the print reads 'might sit' with a long s (Matt 20:21), keyed as f"/>
   </corrections>
 </supplement>

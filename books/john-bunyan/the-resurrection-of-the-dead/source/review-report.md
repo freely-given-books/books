@@ -2,13 +2,13 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 944 |
+| punctuation | 945 |
 | spacing | 602 |
 | italic | 348 |
-| emendation | 240 |
+| emendation | 293 |
 | level | 169 |
-| spelling | 57 |
-| case | 32 |
+| spelling | 75 |
+| case | 33 |
 | gap | 1 |
 | skipped | 1 |
 
@@ -22,10 +22,13 @@
 
 ## emendation
 
+- [ch01-the-text-opened.typ] my self → myself
 - [ch01-the-text-opened.typ] Vers . → Verse
+- [ch01-the-text-opened.typ] my self → myself
 - [ch01-the-text-opened.typ] Ephes . → Eph
 - [ch01-the-text-opened.typ] Psal . → Ps
 - [ch01-the-text-opened.typ] 38 → 8
+- [ch01-the-text-opened.typ] it self → itself
 - [ch01-the-text-opened.typ] Colos . → Col
 - [ch01-the-text-opened.typ] 31 . → 3:1,
 - [ch01-the-text-opened.typ] Joh . → John
@@ -40,8 +43,12 @@
 - [ch02-the-truth-of-the-resurrection.typ] arise → arise not
 - [ch02-the-truth-of-the-resurrection.typ] Revel . → Rev
 - [ch02-the-truth-of-the-resurrection.typ] Psal . → Ps
+- [ch02-the-truth-of-the-resurrection.typ] our selves → ourselves
+- [ch02-the-truth-of-the-resurrection.typ] our selves → ourselves
+- [ch02-the-truth-of-the-resurrection.typ] my self → myself
 - [ch02-the-truth-of-the-resurrection.typ] Thes . → Thess
 - [ch02-the-truth-of-the-resurrection.typ] Jam . → Jas
+- [ch02-the-truth-of-the-resurrection.typ] it self → itself
 - [ch02-the-truth-of-the-resurrection.typ] . 18 . → 15:
 - [ch02-the-truth-of-the-resurrection.typ] 38 . → 3:8,
 - [ch02-the-truth-of-the-resurrection.typ] Ephes . → Eph
@@ -49,8 +56,11 @@
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Vers . → Verse
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Vers . → Verse
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Vers . → Verse
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] it self → itself
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Ephes . → Eph
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] our selves → ourselves
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Mat . → Matt
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] it self → itself
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Psal . → Ps
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Ephes . → Eph
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Luk . → Luke
@@ -88,12 +98,15 @@
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Joh . → John
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Psal . → Ps
 - [ch04-the-saints-account.typ] Psal . → Ps
+- [ch04-the-saints-account.typ] it self → itself
 - [ch04-the-saints-account.typ] Joh . → John
+- [ch04-the-saints-account.typ] our selves → ourselves
 - [ch04-the-saints-account.typ] Mat . → Matt
 - [ch04-the-saints-account.typ] Revel . → Rev
 - [ch04-the-saints-account.typ] Thes . → Thess
 - [ch04-the-saints-account.typ] Psa . → Ps
 - [ch04-the-saints-account.typ] Revel . → Rev
+- [ch04-the-saints-account.typ] what ever → whatever
 - [ch04-the-saints-account.typ] Thes . → Thess
 - [ch04-the-saints-account.typ] Jam . → Jas
 - [ch04-the-saints-account.typ] Ephes . → Eph
@@ -111,7 +124,9 @@
 - [ch05-the-saints-reward.typ] Mat . → Matt
 - [ch05-the-saints-reward.typ] Luk . → Luke
 - [ch05-the-saints-reward.typ] Psal . → Ps
+- [ch05-the-saints-reward.typ] your selves → yourselves
 - [ch05-the-saints-reward.typ] Mat . → Matt
+- [ch05-the-saints-reward.typ] your selves → yourselves
 - [ch05-the-saints-reward.typ] Joh . → John
 - [ch05-the-saints-reward.typ] Joh . → John
 - [ch05-the-saints-reward.typ] Mat . → Matt
@@ -147,14 +162,21 @@
 - [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] Joh . → John
 - [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] 8 → 9
 - [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] Psal . → Ps
+- [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] foras → for as
 - [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] Eccles . → Ezek
 - [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] Psal . → Ps
 - [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] Luk . → Luke
 - [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] Psal . → Ps
+- [ch08-the-book-of-the-creatures.typ note] it self → itself
+- [ch08-the-book-of-the-creatures.typ] your selves → yourselves
+- [ch08-the-book-of-the-creatures.typ] it self → itself
+- [ch08-the-book-of-the-creatures.typ] it self → itself
 - [ch08-the-book-of-the-creatures.typ] 33 → 32
+- [ch08-the-book-of-the-creatures.typ] it self → itself
 - [ch08-the-book-of-the-creatures.typ] 12 → 2
 - [ch08-the-book-of-the-creatures.typ] Eccles . → Eccl
 - [ch08-the-book-of-the-creatures.typ] Ephes . → Eph
+- [ch08-the-book-of-the-creatures.typ] thy self → thyself
 - [ch08-the-book-of-the-creatures.typ] Psal . → Ps
 - [ch08-the-book-of-the-creatures.typ] Psal . → Ps
 - [ch08-the-book-of-the-creatures.typ] Psal . → Ps
@@ -166,25 +188,36 @@
 - [ch08-the-book-of-the-creatures.typ] Eccles . → Eccl
 - [ch08-the-book-of-the-creatures.typ] Mat . → Matt
 - [ch08-the-book-of-the-creatures.typ] Psal . → Ps
+- [ch08-the-book-of-the-creatures.typ] it self → itself
 - [ch08-the-book-of-the-creatures.typ] Joh . → John
 - [ch08-the-book-of-the-creatures.typ] 33 → 32
+- [ch08-the-book-of-the-creatures.typ] thy self → thyself
 - [ch08-the-book-of-the-creatures.typ] Psal . → Ps
 - [ch08-the-book-of-the-creatures.typ] Luk . → Luke
 - [ch08-the-book-of-the-creatures.typ] Matth . → Matt
+- [ch08-the-book-of-the-creatures.typ] thy self → thyself
+- [ch08-the-book-of-the-creatures.typ] thy self → thyself
 - [ch08-the-book-of-the-creatures.typ] Mat . → Matt
 - [ch08-the-book-of-the-creatures.typ] Luk . → Luke
 - [ch09-the-book-of-gods-remembrance.typ] Eccles . → Eccl
 - [ch09-the-book-of-gods-remembrance.typ] Eccles . → Eccl
 - [ch09-the-book-of-gods-remembrance.typ] Psal . → Ps
+- [ch09-the-book-of-gods-remembrance.typ] it self → itself
 - [ch09-the-book-of-gods-remembrance.typ] Psal . → Ps
+- [ch09-the-book-of-gods-remembrance.typ] thy self → thyself
+- [ch09-the-book-of-gods-remembrance.typ] your selves → yourselves
 - [ch09-the-book-of-gods-remembrance.typ] Luk . → Luke
 - [ch09-the-book-of-gods-remembrance.typ] Psal . → Ps
+- [ch09-the-book-of-gods-remembrance.typ] your selves → yourselves
+- [ch09-the-book-of-gods-remembrance.typ] your selves → yourselves
 - [ch09-the-book-of-gods-remembrance.typ] Psal . → Ps
 - [ch09-the-book-of-gods-remembrance.typ] Eccles . → Eccl
+- [ch09-the-book-of-gods-remembrance.typ] what ever → whatever
 - [ch09-the-book-of-gods-remembrance.typ] Numb . → Num
 - [ch09-the-book-of-gods-remembrance.typ] Mar . → Mark
 - [ch09-the-book-of-gods-remembrance.typ] Psal . → Ps
 - [ch10-the-book-of-the-law.typ] Jam . → Jas
+- [ch10-the-book-of-the-law.typ] it self → itself
 - [ch10-the-book-of-the-law.typ] Psal . → Ps
 - [ch10-the-book-of-the-law.typ] Psal . → Ps
 - [ch10-the-book-of-the-law.typ] 73 → 33
@@ -198,9 +231,12 @@
 - [ch11-the-witnesses.typ] Joh . → John
 - [ch11-the-witnesses.typ] Mat . → Matt
 - [ch11-the-witnesses.typ] King . → Kgs
+- [ch11-the-witnesses.typ] it self → itself
 - [ch11-the-witnesses.typ] Psal . → Ps
+- [ch11-the-witnesses.typ] thy self → thyself
 - [ch11-the-witnesses.typ] Psal . → Ps
 - [ch11-the-witnesses.typ] Luk . → Luke
+- [ch11-the-witnesses.typ] our selves → ourselves
 - [ch11-the-witnesses.typ] Mat . → Matt
 - [ch11-the-witnesses.typ] Luk . → Luke
 - [ch11-the-witnesses.typ] Mat . → Matt
@@ -208,36 +244,49 @@
 - [ch12-the-book-of-life.typ] Luk . → Luke
 - [ch12-the-book-of-life.typ] Psal . → Ps
 - [ch12-the-book-of-life.typ] Joh . → John
+- [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] Psal . → Ps
 - [ch12-the-book-of-life.typ] Psal . → Ps
 - [ch12-the-book-of-life.typ] Gal → Gal 4:26
 - [ch12-the-book-of-life.typ] 4 ▪ 26 ▪ → 
 - [ch12-the-book-of-life.typ] Psal → Ps 144:15
 - [ch12-the-book-of-life.typ] 144 . 15 ▪ → 
+- [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] Joh . → John
 - [ch12-the-book-of-life.typ] Matth . → Matt
 - [ch12-the-book-of-life.typ] Psal . → Ps
+- [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] Joh . → John
+- [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] Mat . → Matt
 - [ch12-the-book-of-life.typ] Mat . → Matt
 - [ch12-the-book-of-life.typ] Numb . → Num
+- [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] 1 → 1:8
 - [ch12-the-book-of-life.typ] 8 ▪ → 
 - [ch12-the-book-of-life.typ] Matth . → Matt
 - [ch12-the-book-of-life.typ] Revel . → Rev
+- [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] Psal . → Ps
 - [ch12-the-book-of-life.typ] Psal . → Ps
 - [ch12-the-book-of-life.typ] Numb . → Num
 - [ch12-the-book-of-life.typ] Mat . → Matt
 - [ch12-the-book-of-life.typ] Matth . → Matt
+- [ch12-the-book-of-life.typ] your selves → yourselves
+- [ch12-the-book-of-life.typ] it self → itself
 - [ch12-the-book-of-life.typ] Matth . → Matt
 - [ch12-the-book-of-life.typ] Joh . → John
 - [ch12-the-book-of-life.typ] Psal . → Ps
 - [ch12-the-book-of-life.typ] Psal . → Ps
 - [ch12-the-book-of-life.typ] 3 → 
+- [ch12-the-book-of-life.typ] your selves → yourselves
 - [ch12-the-book-of-life.typ] Jos . → Josh
+- [ch12-the-book-of-life.typ] your selves → yourselves
 - [ch12-the-book-of-life.typ] Matth . → Matt
+- [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] Matth . → Matt
+- [ch12-the-book-of-life.typ] thy self → thyself
+- [ch12-the-book-of-life.typ] it self → itself
 - [ch12-the-book-of-life.typ] Luk . → Luke
 - [ch12-the-book-of-life.typ] Deut → Deut 17:6
 - [ch12-the-book-of-life.typ] 6 → 
@@ -251,17 +300,21 @@
 - [ch13-the-sentence.typ] Luk . → Luke
 - [ch13-the-sentence.typ] Luk . → Luke
 - [ch13-the-sentence.typ] Jud . → Judg
+- [ch13-the-sentence.typ] in deed → indeed
 - [ch13-the-sentence.typ] Joh . → John
 - [ch13-the-sentence.typ] rock → book
 - [ch13-the-sentence.typ] Revel . → Rev
 - [ch13-the-sentence.typ] Jud . → Judg
 - [ch13-the-sentence.typ] Joh . → John
 - [ch13-the-sentence.typ] Mat . → Matt
+- [ch13-the-sentence.typ] it self → itself
 - [ch13-the-sentence.typ] Mat . → Matt
 - [ch14-the-final-conclusion.typ] Mat . → Matt
+- [ch14-the-final-conclusion.typ] it self → itself
 - [ch14-the-final-conclusion.typ] Matth . → Matt
 - [ch14-the-final-conclusion.typ] Mar . → Mark
 - [ch14-the-final-conclusion.typ] Revel . → Rev
+- [ch14-the-final-conclusion.typ] her self → herself
 
 ## punctuation
 
@@ -1134,6 +1187,7 @@
 - [ch12-the-book-of-life.typ] . → :
 - [ch12-the-book-of-life.typ] . → :
 - [ch12-the-book-of-life.typ] ▪ → ,
+- [ch12-the-book-of-life.typ] ! → I
 - [ch12-the-book-of-life.typ] . → :
 - [ch12-the-book-of-life.typ] . → 
 - [ch12-the-book-of-life.typ] . → :
@@ -1227,21 +1281,27 @@
 - Prophets → prophets
 - Resurrection → resurrection
 - THE → The
+- Was → was
 - Workman → workman
 
 ## spelling
 
-- then → than (×26)
+- then → than (×27)
+- Judg → Judge (×4)
 - Luk → Luke (×3)
 - 40 → 40, (×2)
+- judg → judge (×2)
+- to → too (×2)
 - 17 → 17,
 - 39 → 39,
 - 4 → 4.
 - 4 → 4:
 - 5 → 5,
+- Christians → Christian’s
 - Evoch → Enoch
 - James → Jas
 - Joh → John
+- Judg → judge
 - Judges → Judg
 - Keser → Kaiser
 - Kings → Kgs
@@ -1249,15 +1309,22 @@
 - Kings → king’s
 - Lords → Lord’s
 - Micah → Mic
+- bare → bear
 - brun → bran
 - c → ch
+- disciples → disciple’s
+- fathers → Father’s
 - he → the
+- heavens → heaven’s
+- loose → lose
 - miled → smiled
 - nnt → not
 - no → not
 - nor → not
 - saints → saints’
 - slethy → sleighty
+- sons → sons’
 - the → they
 - thereef → thereof
+- though → thou
 
