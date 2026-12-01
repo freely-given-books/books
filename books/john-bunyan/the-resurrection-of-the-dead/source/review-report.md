@@ -3,11 +3,11 @@
 | kind | count |
 | --- | --- |
 | punctuation | 944 |
-| spacing | 600 |
+| spacing | 602 |
 | italic | 348 |
 | emendation | 239 |
 | level | 169 |
-| spelling | 48 |
+| spelling | 53 |
 | case | 32 |
 | gap | 1 |
 | skipped | 1 |
@@ -1232,8 +1232,12 @@
 
 - then → than (×25)
 - Luk → Luke (×3)
+- 40 → 40, (×2)
+- 17 → 17,
+- 39 → 39,
 - 4 → 4.
 - 4 → 4:
+- 5 → 5,
 - Evoch → Enoch
 - James → Jas
 - Joh → John

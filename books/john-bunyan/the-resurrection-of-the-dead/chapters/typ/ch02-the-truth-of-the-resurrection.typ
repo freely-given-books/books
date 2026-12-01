@@ -22,7 +22,7 @@ But sixthly, there must be a resurrection of the just, otherwise, there will be 
 
 A disappointment I say,
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[First, of the #emph[will] of God; #emph[for this is the will of the Father that sent me,]saith Christ, #emph[that of all that he hath given me, I should lose nothing,] (not a dust) #emph[but should raise it up again at the last day.] John 6:39.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[First, of the #emph[will] of God; #emph[for this is the will of the Father that sent me,] saith Christ, #emph[that of all that he hath given me, I should lose nothing,] (not a dust) #emph[but should raise it up again at the last day.] John 6:39.]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[Secondly, A disappointment of the #emph[power] of God; #emph[for he that hath raised up the Lord Jesus, doth also intend to raise us up by his power,] even our bodies, as #emph[Paul] saith, the body is not for fornication, but for the Lord, and the Lord for the body, and God hath both raised up the Lord, and will also raise us up by his power. 1 Cor 6:13, 14.]]
 
