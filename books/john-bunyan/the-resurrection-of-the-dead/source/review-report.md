@@ -6,8 +6,8 @@
 | spacing | 575 |
 | italic | 340 |
 | emendation | 211 |
-| spelling | 9 |
-| case | 2 |
+| spelling | 38 |
+| case | 23 |
 | skipped | 1 |
 
 ## skipped
@@ -1112,15 +1112,27 @@
 
 ## case
 
+- King → king (×8)
+- Father → father (×4)
+- Kings → kings (×3)
+- Prince → prince (×3)
 - holy → Holy (×2)
+- Chamber → chamber
+- Lord → lord
+- Majesty → majesty
 
 ## spelling
 
+- then → than (×25)
 - Luk → Luke (×3)
 - 4 → 4:
 - James → Jas
 - Joh → John
 - Judges → Judg
 - Kings → Kgs
+- Kings → kings’
+- Kings → king’s
+- Lords → Lord’s
 - Micah → Mic
+- saints → saints’
 

@@ -81,4 +81,5 @@ SPELLING = {
     "fouls": "fowls", "goal": "jail", "goal-delivery": "jail-delivery", "humane": "human",
     "lyeth": "lieth", "lyest": "liest", "denyeth": "denieth", "dyed": "died",
     "fastneth": "fasteneth", "quickneth": "quickeneth", "remembreth": "remembereth",
+    "voyce": "voice",
 }
