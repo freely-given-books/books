@@ -77,5 +77,29 @@
          evidence="proofread 2026-12-01, scan 115: the print reads 'convicted and cast' with a long s, keyed as f"/>
     <fix pb="116" before="28. 65, 66," tcp="6. 7." print="67." after=""
          evidence="proofread 2026-12-01, scan 122: the print reads 'Deut. 28. 65, 66, 67.'"/>
+    <fix pb="64" before="the Head of" tcp="the Christ" print="Christ" after="for our justification"
+         evidence="full read 2026-12-01, scan 68: the print reads 'upon the Head of Christ'; the TCP keyed a 'the' the page does not have"/>
+    <fix pb="55" before="travail, and" tcp="paints" print="pains" after="in it for ever."
+         evidence="full read 2026-12-01, scan 59: the print reads 'travail, and pains in it'"/>
+    <fix pb="71" before="laugh. Thou" tcp="tell est" print="tellest" after="my wonderings"
+         evidence="full read 2026-12-01, scan 75: the print reads 'Thou tellest' (Ps 56:8), one word"/>
+    <fix pb="100" before="where there shall" tcp="fit" print="sit" after="upon them"
+         evidence="full read 2026-12-01, scan 104: the print reads 'shall sit' with a long s, keyed as f"/>
+    <fix pb="100" before="left, shall" tcp="fit" print="sit" after="all the Princes"
+         evidence="full read 2026-12-01, scan 104: the print reads 'shall sit all the Princes', long s"/>
+    <fix pb="97" before="20. 11. And" tcp="a rise" print="arise" after="they"
+         evidence="full read 2026-12-01, scan 101: the print reads 'And arise they shall', one word"/>
+    <fix pb="111" before="remains untamed, and" tcp="untruly," print="unruly," after="and therefore"
+         evidence="full read 2026-12-01, scan 118 (p. 112; the text node runs on from p. 111 in the TCP): the print reads 'untamed, and unruly' (Jas 3:8)"/>
+    <fix pb="111" before="and he that is" tcp="wise." print="wise;" after=""
+         evidence="full read 2026-12-01, scan 117: the print reads 'he that is wise; and will understand' (Ps 107:43)"/>
+    <fix pb="111" before="found crossers, and" tcp="to thwarters" print="thwarters" after="of what God"
+         evidence="full read 2026-12-01, scan 117: the print reads 'crossers, and thwarters'; no 'to'"/>
+    <fix pb="185" before="Then cometh the end" tcp="faith" print="saith" after=""
+         evidence="full read 2026-12-01, scan 193: the print reads 'the end saith Paul', italic long s"/>
+    <fix pb="189" before="He that" tcp="know" print="knew" after="his Masters Will"
+         evidence="full read 2026-12-01, scan 197: the print reads 'He that knew his Masters Will' (Luke 12:47)"/>
+    <fix pb="16" before="Revel. 11." tcp="1. 8." print="18." after=""
+         evidence="full read 2026-12-01, scan 20: the print reads 'Revel. 11. 18.' (the 1 and 8 at a line's start, a raised dot between)"/>
   </corrections>
 </supplement>

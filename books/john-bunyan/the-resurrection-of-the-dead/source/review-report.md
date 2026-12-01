@@ -2,13 +2,14 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 950 |
-| spacing | 605 |
-| italic | 348 |
-| emendation | 301 |
+| punctuation | 972 |
+| spacing | 609 |
+| italic | 351 |
+| emendation | 337 |
 | level | 169 |
-| spelling | 109 |
-| case | 44 |
+| spelling | 149 |
+| case | 74 |
+| grammar | 3 |
 | gap | 1 |
 | skipped | 1 |
 
@@ -40,11 +41,15 @@
 - [ch02-the-truth-of-the-resurrection.typ] Mar . → Mark
 - [ch02-the-truth-of-the-resurrection.typ] Eb . → Heb
 - [ch02-the-truth-of-the-resurrection.typ] Luk . → Luke
+- [ch02-the-truth-of-the-resurrection.typ] 29 → 25
+- [ch02-the-truth-of-the-resurrection.typ] Joh . → John
 - [ch02-the-truth-of-the-resurrection.typ] Joh . → John
 - [ch02-the-truth-of-the-resurrection.typ] Joh . → John
 - [ch02-the-truth-of-the-resurrection.typ] arise → arise not
+- [ch02-the-truth-of-the-resurrection.typ] they → they (
 - [ch02-the-truth-of-the-resurrection.typ] Revel . → Rev
 - [ch02-the-truth-of-the-resurrection.typ] Psal . → Ps
+- [ch02-the-truth-of-the-resurrection.typ] 10 → 18
 - [ch02-the-truth-of-the-resurrection.typ] our selves → ourselves
 - [ch02-the-truth-of-the-resurrection.typ] our selves → ourselves
 - [ch02-the-truth-of-the-resurrection.typ] my self → myself
@@ -62,37 +67,41 @@
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Ephes . → Eph
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] our selves → ourselves
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Mat . → Matt
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] 16 → 17
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] non - sence → nonsense
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] it self → itself
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] in corruption → incorruption
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] in stead → instead
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Psal . → Ps
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Ephes . → Eph
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Luk . → Luke
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Psal . → Ps
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . 42 . → 52:
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Mat . → Matt
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Luk . → Luke
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] Mat . → Matthew
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] 26 → 36
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] hoggard → swineherd
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] 24 → 4
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Joh . → John
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Luk . → Luke
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Joh . → John
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Act . → Acts
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] Mat . → Matt
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] King . → Kgs
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] been → borne
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] Mat . → Mark
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] King . 17 . → Kgs 18:
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] King . → Kgs
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Matth . → Matt
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Act . → Acts
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] Luk . → Luke
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] Luk . 23 . → Luke 20:35,
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Joh . → John
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Joh . → John
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] King . → Kgs
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] King . → Kgs
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Kin . → Kgs
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] Jud . → Judg
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] Jud . → Jude
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Joh . → John
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Luk . → Luke
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] King . → Kgs
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] 1 King . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] King . → Kgs
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] King . → Kgs
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Joh . → John
@@ -100,9 +109,11 @@
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] arch - Angell → archangel
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Thess . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] 2 → 1
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] arch - Angel → archangel
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Joh . → John
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Psal . → Ps
 - [ch04-the-saints-account.typ] Psal . → Ps
+- [ch04-the-saints-account.typ] Vers → v
 - [ch04-the-saints-account.typ] it self → itself
 - [ch04-the-saints-account.typ] Joh . → John
 - [ch04-the-saints-account.typ] our selves → ourselves
@@ -122,6 +133,9 @@
 - [ch04-the-saints-account.typ] Matth . → Matt
 - [ch04-the-saints-account.typ] Luk . → Luke
 - [ch04-the-saints-account.typ] Mat . → Matt
+- [ch04-the-saints-account.typ] 16 → 10
+- [ch04-the-saints-account.typ] 17 → 11
+- [ch04-the-saints-account.typ] 18 → 12
 - [ch04-the-saints-account.typ] Matth . → Matt
 - [ch04-the-saints-account.typ] Matth . → Matt
 - [ch04-the-saints-account.typ] Psal . → Ps
@@ -129,6 +143,7 @@
 - [ch04-the-saints-account.typ] Luk . → Luke
 - [ch05-the-saints-reward.typ] Mat . → Matt
 - [ch05-the-saints-reward.typ] Luk . → Luke
+- [ch05-the-saints-reward.typ] 1 → 2
 - [ch05-the-saints-reward.typ] Psal . → Ps
 - [ch05-the-saints-reward.typ] your selves → yourselves
 - [ch05-the-saints-reward.typ] Mat . → Matt
@@ -142,12 +157,15 @@
 - [ch06-the-resurrection-of-the-wicked.typ] Mat . → Matt
 - [ch06-the-resurrection-of-the-wicked.typ] Luk . → Luke
 - [ch06-the-resurrection-of-the-wicked.typ] Mat . → Matt
-- [ch06-the-resurrection-of-the-wicked.typ] Jud . → Judg
+- [ch06-the-resurrection-of-the-wicked.typ] Jud . → Jude
 - [ch06-the-resurrection-of-the-wicked.typ] Mat . → Matt
 - [ch06-the-resurrection-of-the-wicked.typ] Revel . → Rev
 - [ch06-the-resurrection-of-the-wicked.typ] Eccles . → Eccl
+- [ch06-the-resurrection-of-the-wicked.typ] revel . → Rev
 - [ch06-the-resurrection-of-the-wicked.typ] Psal . → Ps
+- [ch06-the-resurrection-of-the-wicked.typ] . Vessels → vessels
 - [ch06-the-resurrection-of-the-wicked.typ] Jam . → Jas
+- [ch06-the-resurrection-of-the-wicked.typ] . 12 . → :1, 2,
 - [ch06-the-resurrection-of-the-wicked.typ] Psal . → Ps
 - [ch06-the-resurrection-of-the-wicked.typ] Psal . → Ps
 - [ch06-the-resurrection-of-the-wicked.typ] Mat . → Matt
@@ -203,6 +221,7 @@
 - [ch08-the-book-of-the-creatures.typ] Matth . → Matt
 - [ch08-the-book-of-the-creatures.typ] thy self → thyself
 - [ch08-the-book-of-the-creatures.typ] thy self → thyself
+- [ch08-the-book-of-the-creatures.typ] now a days → nowadays
 - [ch08-the-book-of-the-creatures.typ] Mat . → Matt
 - [ch08-the-book-of-the-creatures.typ] Luk . → Luke
 - [ch09-the-book-of-gods-remembrance.typ] Eccles . → Eccl
@@ -213,6 +232,8 @@
 - [ch09-the-book-of-gods-remembrance.typ] thy self → thyself
 - [ch09-the-book-of-gods-remembrance.typ] your selves → yourselves
 - [ch09-the-book-of-gods-remembrance.typ] Luk . → Luke
+- [ch09-the-book-of-gods-remembrance.typ] I → Ay
+- [ch09-the-book-of-gods-remembrance.typ] done → done no
 - [ch09-the-book-of-gods-remembrance.typ] Psal . → Ps
 - [ch09-the-book-of-gods-remembrance.typ] your selves → yourselves
 - [ch09-the-book-of-gods-remembrance.typ] your selves → yourselves
@@ -224,6 +245,10 @@
 - [ch09-the-book-of-gods-remembrance.typ] Psal . → Ps
 - [ch10-the-book-of-the-law.typ] Jam . → Jas
 - [ch10-the-book-of-the-law.typ] it self → itself
+- [ch10-the-book-of-the-law.typ] 11 → 1
+- [ch10-the-book-of-the-law.typ] Deut → Deut 33:2
+- [ch10-the-book-of-the-law.typ] 33 , 2 → Isa 30
+- [ch10-the-book-of-the-law.typ] Isa . 30 . → 
 - [ch10-the-book-of-the-law.typ] Psal . → Ps
 - [ch10-the-book-of-the-law.typ] Psal . → Ps
 - [ch10-the-book-of-the-law.typ] 73 → 33
@@ -237,12 +262,14 @@
 - [ch11-the-witnesses.typ] thouhast → thou hast
 - [ch11-the-witnesses.typ] Joh . → John
 - [ch11-the-witnesses.typ] Mat . → Matt
+- [ch11-the-witnesses.typ] 23 → 25
 - [ch11-the-witnesses.typ] King . → Kgs
 - [ch11-the-witnesses.typ] it self → itself
 - [ch11-the-witnesses.typ] Psal . → Ps
 - [ch11-the-witnesses.typ] thy self → thyself
 - [ch11-the-witnesses.typ] Psal . → Ps
 - [ch11-the-witnesses.typ] Luk . → Luke
+- [ch11-the-witnesses.typ] 12 → 19
 - [ch11-the-witnesses.typ] our selves → ourselves
 - [ch11-the-witnesses.typ] Mat . → Matt
 - [ch11-the-witnesses.typ] Luk . → Luke
@@ -250,6 +277,8 @@
 - [ch12-the-book-of-life.typ] and → 
 - [ch12-the-book-of-life.typ] Luk . → Luke
 - [ch12-the-book-of-life.typ] Psal . → Ps
+- [ch12-the-book-of-life.typ] with all → withal
+- [ch12-the-book-of-life.typ] who so → whoso
 - [ch12-the-book-of-life.typ] Joh . → John
 - [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] Psal . → Ps
@@ -260,13 +289,16 @@
 - [ch12-the-book-of-life.typ] 144 . 15 ▪ → 
 - [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] Joh . → John
+- [ch12-the-book-of-life.typ] 44 → 48
 - [ch12-the-book-of-life.typ] Matth . → Matt
 - [ch12-the-book-of-life.typ] Psal . → Ps
+- [ch12-the-book-of-life.typ] before hand → beforehand
 - [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] Joh . → John
 - [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] Mat . → Matt
-- [ch12-the-book-of-life.typ] Mat . → Matt
+- [ch12-the-book-of-life.typ] Mat . → Mal
+- [ch12-the-book-of-life.typ] word → wars
 - [ch12-the-book-of-life.typ] Numb . → Num
 - [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] 1 → 1:8
@@ -292,6 +324,7 @@
 - [ch12-the-book-of-life.typ] Matth . → Matt
 - [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] Matth . → Matt
+- [ch12-the-book-of-life.typ] a → O
 - [ch12-the-book-of-life.typ] thy self → thyself
 - [ch12-the-book-of-life.typ] it self → itself
 - [ch12-the-book-of-life.typ] Luk . → Luke
@@ -306,16 +339,20 @@
 - [ch13-the-sentence.typ] Mat . → Matt
 - [ch13-the-sentence.typ] Luk . → Luke
 - [ch13-the-sentence.typ] Luk . → Luke
-- [ch13-the-sentence.typ] Jud . → Judg
+- [ch13-the-sentence.typ] Jud . → Jude
 - [ch13-the-sentence.typ] in deed → indeed
 - [ch13-the-sentence.typ] Joh . → John
+- [ch13-the-sentence.typ] ly → lie
 - [ch13-the-sentence.typ] rock → book
 - [ch13-the-sentence.typ] Revel . → Rev
-- [ch13-the-sentence.typ] Jud . → Judg
-- [ch13-the-sentence.typ] Joh . → John
+- [ch13-the-sentence.typ] 49 → 48
+- [ch13-the-sentence.typ] Jud . → Jude
+- [ch13-the-sentence.typ] Joh . 6 . → John 16:
+- [ch13-the-sentence.typ] for as much → forasmuch
 - [ch13-the-sentence.typ] Mat . → Matt
 - [ch13-the-sentence.typ] it self → itself
 - [ch13-the-sentence.typ] Mat . → Matt
+- [ch13-the-sentence.typ] 40 → 46
 - [ch14-the-final-conclusion.typ] Mat . → Matt
 - [ch14-the-final-conclusion.typ] it self → itself
 - [ch14-the-final-conclusion.typ] Matth . → Matt
@@ -323,6 +360,12 @@
 - [ch14-the-final-conclusion.typ] 2 → 12
 - [ch14-the-final-conclusion.typ] Revel . → Rev
 - [ch14-the-final-conclusion.typ] her self → herself
+
+## grammar
+
+- Shiboleth → Shibboleth
+- Siboleth → Sibboleth
+- wrighteth → writeth
 
 ## punctuation
 
@@ -409,11 +452,14 @@
 - [ch02-the-truth-of-the-resurrection.typ] . → :
 - [ch02-the-truth-of-the-resurrection.typ] . → 
 - [ch02-the-truth-of-the-resurrection.typ] . → :
+- [ch02-the-truth-of-the-resurrection.typ] . → ,
+- [ch02-the-truth-of-the-resurrection.typ] . → :
 - [ch02-the-truth-of-the-resurrection.typ] . → :
 - [ch02-the-truth-of-the-resurrection.typ] . → :
 - [ch02-the-truth-of-the-resurrection.typ] . → :
 - [ch02-the-truth-of-the-resurrection.typ] . → 
 - [ch02-the-truth-of-the-resurrection.typ] . → :
+- [ch02-the-truth-of-the-resurrection.typ] . → )
 - [ch02-the-truth-of-the-resurrection.typ] . → 
 - [ch02-the-truth-of-the-resurrection.typ] . → :
 - [ch02-the-truth-of-the-resurrection.typ] . → :
@@ -442,6 +488,7 @@
 - [ch02-the-truth-of-the-resurrection.typ] . → :
 - [ch02-the-truth-of-the-resurrection.typ] . → 
 - [ch02-the-truth-of-the-resurrection.typ] . → :
+- [ch02-the-truth-of-the-resurrection.typ] , → 
 - [ch02-the-truth-of-the-resurrection.typ] . → 
 - [ch02-the-truth-of-the-resurrection.typ] . → :
 - [ch02-the-truth-of-the-resurrection.typ] ▪ → ;
@@ -477,6 +524,7 @@
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] & → and
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → ,
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 5:
@@ -494,6 +542,10 @@
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] , → , 1
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → ,
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
@@ -513,8 +565,6 @@
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
@@ -525,6 +575,8 @@
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → thew
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
@@ -552,13 +604,10 @@
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → ,
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
@@ -568,18 +617,21 @@
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] , → :
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
-- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 1:
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → ,
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → Kgs 2:
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → ,
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
@@ -632,6 +684,7 @@
 - [ch04-the-saints-account.typ] . → 
 - [ch04-the-saints-account.typ] . → :
 - [ch04-the-saints-account.typ] . → :
+- [ch04-the-saints-account.typ] ; → ,
 - [ch04-the-saints-account.typ] . → 
 - [ch04-the-saints-account.typ] . → :
 - [ch04-the-saints-account.typ] . → 
@@ -742,13 +795,14 @@
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
-- [ch06-the-resurrection-of-the-wicked.typ] . → :
+- [ch06-the-resurrection-of-the-wicked.typ] . → ,
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → 
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → 
 - [ch06-the-resurrection-of-the-wicked.typ] , → :
+- [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → 
@@ -764,7 +818,6 @@
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
-- [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → 
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
@@ -775,6 +828,9 @@
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → 
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
+- [ch06-the-resurrection-of-the-wicked.typ] . → ,
+- [ch06-the-resurrection-of-the-wicked.typ] . → :
+- [ch06-the-resurrection-of-the-wicked.typ] , → 
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
 - [ch06-the-resurrection-of-the-wicked.typ] . → 
 - [ch06-the-resurrection-of-the-wicked.typ] . → :
@@ -826,6 +882,7 @@
 - [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] . → :
 - [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] ▪ → ,
 - [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] . → :
+- [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] , → 
 - [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] . → 
 - [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] . → :
 - [ch07-the-manner-of-the-resurrection-of-the-wicked.typ] . → :
@@ -885,7 +942,9 @@
 - [ch08-the-book-of-the-creatures.typ] . → :
 - [ch08-the-book-of-the-creatures.typ] . → 
 - [ch08-the-book-of-the-creatures.typ] . → :
+- [ch08-the-book-of-the-creatures.typ] . → ,
 - [ch08-the-book-of-the-creatures.typ] . → :
+- [ch08-the-book-of-the-creatures.typ] ; → ,
 - [ch08-the-book-of-the-creatures.typ] . → :
 - [ch08-the-book-of-the-creatures.typ] . → :
 - [ch08-the-book-of-the-creatures.typ] . → :
@@ -908,6 +967,7 @@
 - [ch08-the-book-of-the-creatures.typ] . → :
 - [ch08-the-book-of-the-creatures.typ] . → 
 - [ch08-the-book-of-the-creatures.typ] . → :
+- [ch08-the-book-of-the-creatures.typ] . → ,
 - [ch08-the-book-of-the-creatures.typ] . → :
 - [ch08-the-book-of-the-creatures.typ] . → 
 - [ch08-the-book-of-the-creatures.typ] . → :
@@ -959,6 +1019,9 @@
 - [ch09-the-book-of-gods-remembrance.typ] . → 
 - [ch09-the-book-of-gods-remembrance.typ] . → :
 - [ch09-the-book-of-gods-remembrance.typ] . → 
+- [ch09-the-book-of-gods-remembrance.typ] & → and
+- [ch09-the-book-of-gods-remembrance.typ] . → :
+- [ch09-the-book-of-gods-remembrance.typ] . → 
 - [ch09-the-book-of-gods-remembrance.typ] . → :
 - [ch09-the-book-of-gods-remembrance.typ] . → :
 - [ch09-the-book-of-gods-remembrance.typ] . → 
@@ -997,19 +1060,16 @@
 - [ch10-the-book-of-the-law.typ] . → 
 - [ch10-the-book-of-the-law.typ] . → :
 - [ch10-the-book-of-the-law.typ] . → 
-- [ch10-the-book-of-the-law.typ] . → :
+- [ch10-the-book-of-the-law.typ] . → 2:
 - [ch10-the-book-of-the-law.typ] . → 
 - [ch10-the-book-of-the-law.typ] . → :
 - [ch10-the-book-of-the-law.typ] . → 
 - [ch10-the-book-of-the-law.typ] . → :
 - [ch10-the-book-of-the-law.typ] . → 
 - [ch10-the-book-of-the-law.typ] . → :
+- [ch10-the-book-of-the-law.typ] . → ,
 - [ch10-the-book-of-the-law.typ] . → 
 - [ch10-the-book-of-the-law.typ] . → :
-- [ch10-the-book-of-the-law.typ] . → 
-- [ch10-the-book-of-the-law.typ] . → :
-- [ch10-the-book-of-the-law.typ] . → 
-- [ch10-the-book-of-the-law.typ] , → :
 - [ch10-the-book-of-the-law.typ] . → 
 - [ch10-the-book-of-the-law.typ] . → :
 - [ch10-the-book-of-the-law.typ] . → 
@@ -1109,6 +1169,8 @@
 - [ch11-the-witnesses.typ] . → :
 - [ch11-the-witnesses.typ] . → 
 - [ch11-the-witnesses.typ] . → :
+- [ch11-the-witnesses.typ] . → ,
+- [ch11-the-witnesses.typ] . → ,
 - [ch11-the-witnesses.typ] . → :
 - [ch11-the-witnesses.typ] . → 
 - [ch11-the-witnesses.typ] . → :
@@ -1117,6 +1179,7 @@
 - [ch11-the-witnesses.typ] . → :
 - [ch11-the-witnesses.typ] . → :
 - [ch11-the-witnesses.typ] . → :
+- [ch11-the-witnesses.typ] . → ,
 - [ch12-the-book-of-life.typ] . → 
 - [ch12-the-book-of-life.typ] . → :
 - [ch12-the-book-of-life.typ] . → 
@@ -1139,6 +1202,7 @@
 - [ch12-the-book-of-life.typ] . → :
 - [ch12-the-book-of-life.typ] . → :
 - [ch12-the-book-of-life.typ] ▪ → ,
+- [ch12-the-book-of-life.typ] . → ,
 - [ch12-the-book-of-life.typ] . → :
 - [ch12-the-book-of-life.typ] . → 
 - [ch12-the-book-of-life.typ] . → :
@@ -1172,6 +1236,8 @@
 - [ch12-the-book-of-life.typ] . → :
 - [ch12-the-book-of-life.typ] . → 
 - [ch12-the-book-of-life.typ] . → :
+- [ch12-the-book-of-life.typ] . → ,
+- [ch12-the-book-of-life.typ] . → ,
 - [ch12-the-book-of-life.typ] ▪ → ,
 - [ch12-the-book-of-life.typ] . → 
 - [ch12-the-book-of-life.typ] . → :
@@ -1254,7 +1320,6 @@
 - [ch13-the-sentence.typ] . → 
 - [ch13-the-sentence.typ] . → :
 - [ch13-the-sentence.typ] . → :
-- [ch13-the-sentence.typ] . → :
 - [ch13-the-sentence.typ] . → 
 - [ch13-the-sentence.typ] . → :
 - [ch13-the-sentence.typ] . → 
@@ -1279,16 +1344,27 @@
 
 ## case
 
-- King → king (×8)
+- King → king (×9)
 - Father → father (×5)
+- new → New (×5)
 - Book → book (×4)
 - Kings → kings (×3)
 - Prince → prince (×3)
+- old → Old (×3)
+- Man's → man's (×2)
+- Spirit → spirit (×2)
 - holy → Holy (×2)
+- And → and
+- Body → body
 - Chamber → chamber
 - Dead → dead
+- Died → died
 - Evidence → evidence
+- Foundation → foundation
+- Hath → hath
 - Heresy → heresy
+- Is → is
+- Judge → judge
 - Judgment → judgment
 - Law → law
 - Life → life
@@ -1296,14 +1372,24 @@
 - MY → My
 - Majesty → majesty
 - Prophets → prophets
+- Recorded → recorded
 - Remembrance → remembrance
 - Resurrection → resurrection
 - Seat → seat
+- So → so
 - Son → son
 - THE → The
+- The → the
+- Up → up
 - Was → was
+- What → what
+- Will → will
+- With → with
 - Witnesses → witnesses
 - Workman → workman
+- pharisees → Pharisees
+- red → Red
+- sea → Sea
 
 ## spelling
 
@@ -1312,8 +1398,10 @@
 - Luk → Luke (×3)
 - worshipped → worshiped (×3)
 - 40 → 40, (×2)
+- 5 → 5, (×2)
 - ballance → balance (×2)
 - judg → judge (×2)
+- mist → missed (×2)
 - soars → sores (×2)
 - stedfast → steadfast (×2)
 - stript → stripped (×2)
@@ -1323,11 +1411,15 @@
 - 39 → 39,
 - 4 → 4.
 - 4 → 4:
-- 5 → 5,
 - Christians → Christian’s
 - Evoch → Enoch
+- First → First,
 - Floudgate → floodgate
+- Fullers → fullers’
+- God's → gods
 - Gods → God’s
+- Gospel → Gospel's
+- Jairus → Jairus’s
 - James → Jas
 - Joh → John
 - Judg → judge
@@ -1338,42 +1430,74 @@
 - Kings → Kgs
 - Kings → kings’
 - Kings → king’s
+- Lords → Lord's
 - Lords → Lord’s
 - Mans → Man’s
 - Micah → Mic
+- Tire → Tyre
 - accepted → excepted
+- again → again.
 - aking → aching
+- apostles → apostle's
+- banged → hanged
 - bare → bear
+- born → borne
 - brun → bran
 - c → ch
 - call → gall
+- case → case.
+- consuming → concerning
+- creatures → creature’s
+- currant → current
 - disciples → disciple’s
 - fathers → Father’s
 - favouredness → favoredness
+- fight → sight
 - fingers → fingers’
+- hairs → hair’s
 - he → the
 - heavens → heaven’s
+- hypocrites → hypocrite’s
 - indearing → endearing
 - judges → judges’
+- laws → lands
 - licenced → licensed
 - loose → lose
+- man → man,
+- masters → master
+- masters → master's
+- masters → master’s
 - miled → smiled
 - mortality → immortality
 - names → name’s
+- neighbors → neighbors’
+- nights → night’s
 - nnt → not
 - no → not
 - nor → not
 - outragious → outrageous
+- past → passed
+- plaid → played
+- potion → portion
 - prophecy → prophesy
+- refiners → refiner’s
 - righteousness → righteousness’
 - saints → saints’
 - seiz → seize
 - sinners → sinner’s
 - slethy → sleighty
 - sons → sons’
+- sound → swoon
 - spirits → Spirit’s
 - the → they
 - thereef → thereof
+- thorough → through
 - though → thou
+- titles → tittles
+- travel → travail
+- whether → whither
+- widows → widow’s
+- wonderings → wanderings
 - work → work’s
+- wrath' → wrath,
 
