@@ -71,5 +71,11 @@
          evidence="proofread 2026-12-01, scan 159: the print reads 'which when thou beholdest'"/>
     <fix pb="78" before="her two Sons might" tcp="fit" print="sit" after="the one on his right hand"
          evidence="proofread 2026-12-01, scan 82: the print reads 'might sit' with a long s (Matt 20:21), keyed as f"/>
+    <fix pb="139" before="also" tcp="beating" print="bearing" after="witness, saith"
+         evidence="proofread 2026-12-01, scan 145: the print reads 'their Consciences also bearing witness' (Rom 2:15)"/>
+    <fix pb="109" before="man convicted and" tcp="caft" print="cast" after=""
+         evidence="proofread 2026-12-01, scan 115: the print reads 'convicted and cast' with a long s, keyed as f"/>
+    <fix pb="116" before="28. 65, 66," tcp="6. 7." print="67." after=""
+         evidence="proofread 2026-12-01, scan 122: the print reads 'Deut. 28. 65, 66, 67.'"/>
   </corrections>
 </supplement>

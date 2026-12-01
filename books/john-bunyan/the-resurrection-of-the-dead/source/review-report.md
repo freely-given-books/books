@@ -2,13 +2,13 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 945 |
-| spacing | 602 |
+| punctuation | 950 |
+| spacing | 605 |
 | italic | 348 |
-| emendation | 293 |
+| emendation | 301 |
 | level | 169 |
-| spelling | 75 |
-| case | 33 |
+| spelling | 109 |
+| case | 44 |
 | gap | 1 |
 | skipped | 1 |
 
@@ -28,6 +28,7 @@
 - [ch01-the-text-opened.typ] Ephes . → Eph
 - [ch01-the-text-opened.typ] Psal . → Ps
 - [ch01-the-text-opened.typ] 38 → 8
+- [ch01-the-text-opened.typ] non - sence → nonsense
 - [ch01-the-text-opened.typ] it self → itself
 - [ch01-the-text-opened.typ] Colos . → Col
 - [ch01-the-text-opened.typ] 31 . → 3:1,
@@ -37,6 +38,7 @@
 - [ch02-the-truth-of-the-resurrection.typ] Job 18 . 13 , 14 . Revel . → Rev
 - [ch02-the-truth-of-the-resurrection.typ] Psal . → Ps
 - [ch02-the-truth-of-the-resurrection.typ] Mar . → Mark
+- [ch02-the-truth-of-the-resurrection.typ] Eb . → Heb
 - [ch02-the-truth-of-the-resurrection.typ] Luk . → Luke
 - [ch02-the-truth-of-the-resurrection.typ] Joh . → John
 - [ch02-the-truth-of-the-resurrection.typ] Joh . → John
@@ -60,7 +62,9 @@
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Ephes . → Eph
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] our selves → ourselves
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Mat . → Matt
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] non - sence → nonsense
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] it self → itself
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] in corruption → incorruption
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Psal . → Ps
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Ephes . → Eph
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Luk . → Luke
@@ -93,6 +97,7 @@
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] King . → Kgs
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Joh . → John
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Matth . → Matt
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] arch - Angell → archangel
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Thess . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] 2 → 1
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] Joh . → John
@@ -105,6 +110,7 @@
 - [ch04-the-saints-account.typ] Revel . → Rev
 - [ch04-the-saints-account.typ] Thes . → Thess
 - [ch04-the-saints-account.typ] Psa . → Ps
+- [ch04-the-saints-account.typ] damnus → damn us
 - [ch04-the-saints-account.typ] Revel . → Rev
 - [ch04-the-saints-account.typ] what ever → whatever
 - [ch04-the-saints-account.typ] Thes . → Thess
@@ -223,6 +229,7 @@
 - [ch10-the-book-of-the-law.typ] 73 → 33
 - [ch10-the-book-of-the-law.typ] Joh . → John
 - [ch10-the-book-of-the-law.typ] Cor . → Corinthians
+- [ch10-the-book-of-the-law.typ] Mala . → Mal
 - [ch10-the-book-of-the-law.typ] Mat . → Matt
 - [ch11-the-witnesses.typ] Heb → Heb 4:13
 - [ch11-the-witnesses.typ] 13 . Psal . 11 . 4 . Psal . → Ps
@@ -313,6 +320,7 @@
 - [ch14-the-final-conclusion.typ] it self → itself
 - [ch14-the-final-conclusion.typ] Matth . → Matt
 - [ch14-the-final-conclusion.typ] Mar . → Mark
+- [ch14-the-final-conclusion.typ] 2 → 12
 - [ch14-the-final-conclusion.typ] Revel . → Rev
 - [ch14-the-final-conclusion.typ] her self → herself
 
@@ -373,6 +381,7 @@
 - [ch02-the-truth-of-the-resurrection.typ] . → :
 - [ch02-the-truth-of-the-resurrection.typ] . → :
 - [ch02-the-truth-of-the-resurrection.typ] . → 
+- [ch02-the-truth-of-the-resurrection.typ] . → :
 - [ch02-the-truth-of-the-resurrection.typ] . → :
 - [ch02-the-truth-of-the-resurrection.typ] . → 
 - [ch02-the-truth-of-the-resurrection.typ] . → :
@@ -584,6 +593,7 @@
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
+- [ch03-the-manner-of-the-resurrection-of-the-just.typ] , → .
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → 
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] . → :
 - [ch03-the-manner-of-the-resurrection-of-the-just.typ] , → , 2 Thess
@@ -1046,6 +1056,7 @@
 - [ch10-the-book-of-the-law.typ] . → 
 - [ch10-the-book-of-the-law.typ] . → :
 - [ch10-the-book-of-the-law.typ] . → :
+- [ch10-the-book-of-the-law.typ] . → :
 - [ch10-the-book-of-the-law.typ] . → 
 - [ch10-the-book-of-the-law.typ] . → :
 - [ch10-the-book-of-the-law.typ] . → 
@@ -1112,6 +1123,8 @@
 - [ch12-the-book-of-life.typ] . → :
 - [ch12-the-book-of-life.typ] ▪ → ,
 - [ch12-the-book-of-life.typ] . → :
+- [ch12-the-book-of-life.typ] . → :
+- [ch12-the-book-of-life.typ] , → 
 - [ch12-the-book-of-life.typ] . → :
 - [ch12-the-book-of-life.typ] . → 
 - [ch12-the-book-of-life.typ] . → :
@@ -1268,20 +1281,28 @@
 
 - King → king (×8)
 - Father → father (×5)
+- Book → book (×4)
 - Kings → kings (×3)
 - Prince → prince (×3)
 - holy → Holy (×2)
 - Chamber → chamber
 - Dead → dead
+- Evidence → evidence
 - Heresy → heresy
+- Judgment → judgment
 - Law → law
+- Life → life
 - Lord → lord
 - MY → My
 - Majesty → majesty
 - Prophets → prophets
+- Remembrance → remembrance
 - Resurrection → resurrection
+- Seat → seat
+- Son → son
 - THE → The
 - Was → was
+- Witnesses → witnesses
 - Workman → workman
 
 ## spelling
@@ -1289,42 +1310,70 @@
 - then → than (×27)
 - Judg → Judge (×4)
 - Luk → Luke (×3)
+- worshipped → worshiped (×3)
 - 40 → 40, (×2)
+- ballance → balance (×2)
 - judg → judge (×2)
+- soars → sores (×2)
+- stedfast → steadfast (×2)
+- stript → stripped (×2)
 - to → too (×2)
 - 17 → 17,
+- 2 → 2,
 - 39 → 39,
 - 4 → 4.
 - 4 → 4:
 - 5 → 5,
 - Christians → Christian’s
 - Evoch → Enoch
+- Floudgate → floodgate
+- Gods → God’s
 - James → Jas
 - Joh → John
 - Judg → judge
+- Judgement → judgment
 - Judges → Judg
+- Judgmentday → judgment-day
 - Keser → Kaiser
 - Kings → Kgs
 - Kings → kings’
 - Kings → king’s
 - Lords → Lord’s
+- Mans → Man’s
 - Micah → Mic
+- accepted → excepted
+- aking → aching
 - bare → bear
 - brun → bran
 - c → ch
+- call → gall
 - disciples → disciple’s
 - fathers → Father’s
+- favouredness → favoredness
+- fingers → fingers’
 - he → the
 - heavens → heaven’s
+- indearing → endearing
+- judges → judges’
+- licenced → licensed
 - loose → lose
 - miled → smiled
+- mortality → immortality
+- names → name’s
 - nnt → not
 - no → not
 - nor → not
+- outragious → outrageous
+- prophecy → prophesy
+- righteousness → righteousness’
 - saints → saints’
+- seiz → seize
+- sinners → sinner’s
 - slethy → sleighty
 - sons → sons’
+- spirits → Spirit’s
 - the → they
 - thereef → thereof
 - though → thou
+- work → work’s
 
