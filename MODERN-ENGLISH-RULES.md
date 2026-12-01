@@ -114,7 +114,7 @@ same text anymore").
    | humors (bodily) | infection |
    | virtue (power) | power |
    | motions (of sin, of the Spirit) | stirrings, impulses, promptings |
-   | indifferent (things) | neither good nor bad, neither commanded nor forbidden |
+   | indifferent (things) | **kept**: "things indifferent" stays (the editor, 2026-11-30: readers today know what it means) |
    | peculiar (to) | special, distinctive, found only in |
    | still (always), presently, anon | always, at once, soon |
    | want (lack), wants (needs) | lack, need(s) |
