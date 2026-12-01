@@ -5,9 +5,9 @@
 | punctuation | 944 |
 | spacing | 602 |
 | italic | 348 |
-| emendation | 239 |
+| emendation | 240 |
 | level | 169 |
-| spelling | 53 |
+| spelling | 57 |
 | case | 32 |
 | gap | 1 |
 | skipped | 1 |
@@ -37,6 +37,7 @@
 - [ch02-the-truth-of-the-resurrection.typ] Luk . → Luke
 - [ch02-the-truth-of-the-resurrection.typ] Joh . → John
 - [ch02-the-truth-of-the-resurrection.typ] Joh . → John
+- [ch02-the-truth-of-the-resurrection.typ] arise → arise not
 - [ch02-the-truth-of-the-resurrection.typ] Revel . → Rev
 - [ch02-the-truth-of-the-resurrection.typ] Psal . → Ps
 - [ch02-the-truth-of-the-resurrection.typ] Thes . → Thess
@@ -1230,7 +1231,7 @@
 
 ## spelling
 
-- then → than (×25)
+- then → than (×26)
 - Luk → Luke (×3)
 - 40 → 40, (×2)
 - 17 → 17,
@@ -1250,10 +1251,13 @@
 - Micah → Mic
 - brun → bran
 - c → ch
+- he → the
 - miled → smiled
 - nnt → not
+- no → not
 - nor → not
 - saints → saints’
 - slethy → sleighty
+- the → they
 - thereef → thereof
 

@@ -51,5 +51,13 @@
          evidence="collation 2026-12-01, scan 123: the print reads 'to the end, it may by its flames, to purpose, kindle upon damned sinners'"/>
     <fix pb="179" before="yet this must the wicked do. Again," tcp="not" print="nor" after="onely"
          evidence="collation 2026-12-01, scan 187: the print reads 'Again, nor onely fire, but everlasting fire' (a misprint for 'not', set right in the reading text)"/>
+    <fix pb="tcp:102285:6" before="33. and" tcp="hat" print="hath" after="its accomplishment"
+         evidence="proofread 2026-12-01, scan 10 (p. 6, unnumbered): the print reads 'and hath' at the line's end, the second h against the frame"/>
+    <fix pb="7" before="God day and" tcp="might," print="night," after="hope to come,"
+         evidence="proofread 2026-12-01, scan 11: the print reads 'day and night' (Acts 26:7)"/>
+    <fix pb="28" before="Glory that" tcp="if" print="is" after="between Heavenly Bodies"
+         evidence="proofread 2026-12-01, scan 32: the print reads 'the difference of Glory that is between Heavenly Bodies'"/>
+    <fix pb="59" before="shall" tcp="how" print="bow" after="to me, and every"
+         evidence="proofread 2026-12-01, scan 63: the print reads 'every knee shall bow to me' (Rom 14:11)"/>
   </corrections>
 </supplement>

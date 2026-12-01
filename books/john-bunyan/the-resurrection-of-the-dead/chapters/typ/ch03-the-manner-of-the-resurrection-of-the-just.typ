@@ -30,7 +30,7 @@ The apostle having thus presented the manner of the #emph[resurrection of the sa
 
 The first is, to show us the variety and glory of flesh.
 
-The second is, to show us the difference of glory that if between heavenly bodies, and those that are earthy.
+The second is, to show us the difference of glory that is between heavenly bodies, and those that are earthy.
 
 The third is to show us the difference that is between the glory of the light of the sun, from that of the moon; and also how one star differeth from another in glory. And then concludeth, #emph[so is the resurrection of the dead.] 1 Cor 15:39, 40, 41, 42. As who should say, at the resurrection of the bodies, they will be abundantly more altered and changed, than if the flesh of beasts and fowls were made as noble as the flesh of men; or the bodies of earth, were made as excellent as the heavenly bodies; or as if the glory of the moon should be made as bright, and as clear as the glory of the sun; or as if the glory of the least star was as glorious, and as shining, as the biggest in the firmament of heaven.
 
