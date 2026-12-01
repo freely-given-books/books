@@ -1,4 +1,5 @@
 #import "@local/fgbooks:0.15.0": *
+#import "../../../scripts/outline_marks.typ": outline-marks
 
 #show: book.with(
   title: [The Resurrection of the Dead, and Eternal Judgment],
@@ -22,6 +23,9 @@
 
 // Footnotes (the print's few margin notes) kept whole on their page.
 #show footnote.entry: it => block(breakable: false, it)
+
+// the outline: every level full width, each numbered point marked by its level (EDITION-RULES 4)
+#show: outline-marks
 
 #include "chapters/typ/to-the-reader.typ"
 

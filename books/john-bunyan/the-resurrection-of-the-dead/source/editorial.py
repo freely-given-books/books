@@ -29,6 +29,7 @@ DROP_CAP_CASE = True      # "MY Discourse", "THE Apostle", "THough": the print's
 EXPAND_ETC = True         # "&c." -> "etc.", as on the rest of the shelf
 ITALIC_SENTENCE_QUIRK = False
 TYPST_ENUM = None
+OUTLINE_MARKS = True     # the outline marks layout (EDITION-RULES 4)
 
 # The title page is the print's, not the edition's (EDITION-RULES 6).
 SKIP_DIVISIONS = {"title_page"}

@@ -82,4 +82,7 @@ SPELLING = {
     "lyeth": "lieth", "lyest": "liest", "denyeth": "denieth", "dyed": "died",
     "fastneth": "fasteneth", "quickneth": "quickeneth", "remembreth": "remembereth",
     "voyce": "voice",
+    # read on the page 2026-12-01: the print's own forms of these words
+    "terrestial": "terrestrial", "esscape": "escape", "capatiated": "capacitated", "dy": "die",
+    "soop": "swoop",
 }
