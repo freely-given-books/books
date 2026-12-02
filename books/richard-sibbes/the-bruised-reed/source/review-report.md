@@ -2,13 +2,13 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 274 |
-| spacing | 220 |
-| emendation | 183 |
+| punctuation | 261 |
+| spacing | 211 |
+| emendation | 199 |
 | note | 134 |
 | spelling | 119 |
 | level | 56 |
-| italic | 9 |
+| italic | 10 |
 | case | 5 |
 | split | 1 |
 
@@ -18,12 +18,15 @@
 
 ## emendation
 
+- [to-the-reader.typ note] Heb → Heb 10:5
+- [to-the-reader.typ note] 10 . 7 . → 
 - [to-the-reader.typ note] Mat . → Matt
 - [to-the-reader.typ note] Esay → Isa
 - [to-the-reader.typ note] Ioh → John 3:23
 - [to-the-reader.typ note] 3 . 13 Ioh . → John
 - [to-the-reader.typ note] 2Cor → 2
 - [to-the-reader.typ note] Esay → Isa
+- [to-the-reader.typ note] 5 → 55
 - [to-the-reader.typ note] Psal . → Ps
 - [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] Joh . → John
 - [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] Mat . → Matt
@@ -42,7 +45,8 @@
 - [ch01-those-christ-hath-to-deal-withal-are-bruised.typ] Nay → 2. Nay
 - [ch02-christ-will-not-break-the-bruised-reed.typ note] Esay → Isa
 - [ch02-christ-will-not-break-the-bruised-reed.typ note] Mat . → Matt
-- [ch02-christ-will-not-break-the-bruised-reed.typ note] Mat . → Matt
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] Mat → Matt 11:28
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] 11 . 25 . → 
 - [ch02-christ-will-not-break-the-bruised-reed.typ note] Mat . → Matt
 - [ch02-christ-will-not-break-the-bruised-reed.typ note] Phil → Phil 4:4
 - [ch02-christ-will-not-break-the-bruised-reed.typ note] 14 . → 
@@ -74,7 +78,10 @@
 - [ch05-christ-will-not-quench-small-beginnings.typ note] Esay → Isa
 - [ch05-christ-will-not-quench-small-beginnings.typ note] Zac . → Zech
 - [ch05-christ-will-not-quench-small-beginnings.typ note] Thes . → Thess
-- [ch05-christ-will-not-quench-small-beginnings.typ note] Mat . → Matt
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Mat → Matt 11:12
+- [ch05-christ-will-not-quench-small-beginnings.typ note] 11 . 22 . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Cor → Cor 9:22
+- [ch05-christ-will-not-quench-small-beginnings.typ note] 9 . 2 . → 
 - [ch05-christ-will-not-quench-small-beginnings.typ note] 3 . → 
 - [ch05-christ-will-not-quench-small-beginnings.typ note] Ro . → Rom
 - [ch05-christ-will-not-quench-small-beginnings.typ note] 2 . → 
@@ -111,6 +118,8 @@
 - [ch07-some-scruples-of-heart-answered.typ note] Matth . → Matt
 - [ch07-some-scruples-of-heart-answered.typ] In → 2. In
 - [ch07-some-scruples-of-heart-answered.typ] Some → 4. Some
+- [ch08-encouraged-to-set-upon-duties.typ note] Rom → Rom 8:26
+- [ch08-encouraged-to-set-upon-duties.typ note] 8 . 6 . → 
 - [ch08-encouraged-to-set-upon-duties.typ note] Psal . → Ps
 - [ch08-encouraged-to-set-upon-duties.typ note] Mat . → Matt 7:
 - [ch08-encouraged-to-set-upon-duties.typ note] 7 . → 
@@ -136,7 +145,12 @@
 - [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Pro , → Prov
 - [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Esa . → Isa
 - [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Pro . → Prov
-- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . Chro . → Chr
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] 16 → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] ult → 58
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] 1 → 1 Thess 5:19–20
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Thess . 5 . 19 . 10 . → 
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] 1 → 1 Chr 22:16
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Chro . 22 , 17 . → 
 - [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Jud , → Jude
 - [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Esay → Isa
 - [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] 1Cor → 1
@@ -171,7 +185,8 @@
 - [ch15-christs-government-is-victorious.typ note] Pro . → Prov
 - [ch15-christs-government-is-victorious.typ note] Thes . → Thess
 - [ch15-christs-government-is-victorious.typ note] Act . → Acts
-- [ch15-christs-government-is-victorious.typ note] Chro . → Chr
+- [ch15-christs-government-is-victorious.typ note] Chro → Chr 29:18
+- [ch15-christs-government-is-victorious.typ note] 29 . 13 . → 
 - [ch15-christs-government-is-victorious.typ note] Psa . → Ps
 - [ch15-christs-government-is-victorious.typ note] 1 → 
 - [ch15-christs-government-is-victorious.typ note] 2 . → 
@@ -190,7 +205,8 @@
 - [ch17-set-up-by-christ-alone.typ note] Psa . → Ps
 - [ch17-set-up-by-christ-alone.typ note] Math . → Matt
 - [ch17-set-up-by-christ-alone.typ note] Joh . → John
-- [ch17-set-up-by-christ-alone.typ note] Chron . → Chr
+- [ch17-set-up-by-christ-alone.typ note] Chron → Chr 20:12
+- [ch17-set-up-by-christ-alone.typ note] 20 . 21 . → 
 - [ch17-set-up-by-christ-alone.typ note] Phi . → Phil
 - [ch17-set-up-by-christ-alone.typ note] Ephes . → Eph
 - [ch18-not-without-fighting.typ note] Esay → Isa
@@ -204,8 +220,6 @@
 
 ## punctuation
 
-- [to-the-reader.typ note] . → 
-- [to-the-reader.typ note] . → :
 - [to-the-reader.typ note] . → 
 - [to-the-reader.typ note] . → :
 - [to-the-reader.typ note] . → :
@@ -226,7 +240,6 @@
 - [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] . → :
 - [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] . → 
 - [ch01-those-christ-hath-to-deal-withal-are-bruised.typ] . → :
-- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
 - [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
 - [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
 - [ch02-christ-will-not-break-the-bruised-reed.typ note] . → 
@@ -279,9 +292,6 @@
 - [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
 - [ch05-christ-will-not-quench-small-beginnings.typ note] . → 
 - [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
-- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
-- [ch05-christ-will-not-quench-small-beginnings.typ note] . → 
-- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
 - [ch05-christ-will-not-quench-small-beginnings.typ note] , → :
 - [ch05-christ-will-not-quench-small-beginnings.typ note] . → 
 - [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
@@ -307,8 +317,6 @@
 - [ch07-some-scruples-of-heart-answered.typ note] . → 
 - [ch07-some-scruples-of-heart-answered.typ note] . → :
 - [ch07-some-scruples-of-heart-answered.typ note] . → 
-- [ch08-encouraged-to-set-upon-duties.typ note] . → 
-- [ch08-encouraged-to-set-upon-duties.typ note] . → :
 - [ch08-encouraged-to-set-upon-duties.typ note] . → 
 - [ch08-encouraged-to-set-upon-duties.typ note] . → :
 - [ch08-encouraged-to-set-upon-duties.typ note] . → :
@@ -344,10 +352,7 @@
 - [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
 - [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
 - [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
-- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
-- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
-- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
-- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] , → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] , → 15
 - [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
 - [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
 - [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
@@ -433,7 +438,6 @@
 - [ch15-christs-government-is-victorious.typ note] . → :
 - [ch15-christs-government-is-victorious.typ note] . → :
 - [ch15-christs-government-is-victorious.typ note] . → :
-- [ch15-christs-government-is-victorious.typ note] . → :
 - [ch15-christs-government-is-victorious.typ note] . → 
 - [ch15-christs-government-is-victorious.typ note] . → :
 - [ch15-christs-government-is-victorious.typ note] . → :
@@ -446,7 +450,6 @@
 - [ch17-set-up-by-christ-alone.typ note] . → :
 - [ch17-set-up-by-christ-alone.typ note] . → :
 - [ch17-set-up-by-christ-alone.typ note] . → 
-- [ch17-set-up-by-christ-alone.typ note] . → :
 - [ch17-set-up-by-christ-alone.typ note] . → :
 - [ch17-set-up-by-christ-alone.typ note] . → :
 - [ch17-set-up-by-christ-alone.typ note] . → 
@@ -499,7 +502,6 @@
 - wth → with (×3)
 - 15 → 15: (×2)
 - James → Jas (×2)
-- Joh → John (×2)
 - Kings → Kgs (×2)
 - 1 → 1.
 - 13 → 13:
@@ -508,6 +510,8 @@
 - 6 → 6.
 - Caution → Caution.
 - Isay → Isa
+- Joh → Job
+- Joh → John
 - Jonas → Jonah
 - Math → Matt
 - Psa → Ps
