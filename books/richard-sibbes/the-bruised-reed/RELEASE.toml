@@ -9,7 +9,7 @@ summary = "Sibbes's The Bruised Reed and Smoking Flax in the words and italics o
 file = "source/bruised-reed-1635.tcp.xml"
 description = "Our transcription of the 1635 printing (London: M.F. for R. Dawlman, 1635) (CC0): the 1630 TCP text corrected to the 1635 page word by word, with every passage, word and margin note 1635 adds read from the page images; where the 1635 film is unreadable, the 1630 reading is marked as supplied. Method and accuracy: source/transcription-report.md"
 url = "https://archive.org/details/bim_early-english-books-1475-1640_the-bruised-reed-and-smo_sibbes-richard_1635"
-sha256 = "601e11352694fc374e004b21ed45b3f80ed592e339cadb5f437c398d4ad54497"
+sha256 = "e0d5c25935df0beac97257dd79f0999853fa3f962487eb9f0b3bb57b10c5179a"
 
 [[source]]
 file = "source/A12171.witness.xml"
