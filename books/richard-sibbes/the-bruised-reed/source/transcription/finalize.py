@@ -57,6 +57,10 @@ import fullread_apply
 _log = []
 xml = fullread_apply.apply(xml, _log)
 (W / "t1635/fullread-log.txt").write_text("\n".join(_log) + "\n")
+# the full read's inserted hyphens and brackets: "through- dealing" -> "through-dealing",
+# "goeth( in" -> "goeth (in"
+xml = re.sub(r"(\w)- (\w)", r"\1-\2", xml)
+xml = re.sub(r"(\w)\( (\w)", r"\1 (\2", xml)
 x = xml
 # a line over a vowel as the TCP encodes it, so the machine pass expands it (MACRON_M: n or m)
 import unicodedata

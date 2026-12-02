@@ -4,9 +4,9 @@
 | --- | --- |
 | punctuation | 266 |
 | spacing | 219 |
-| emendation | 170 |
+| emendation | 173 |
 | note | 134 |
-| spelling | 89 |
+| spelling | 96 |
 | italic | 9 |
 | case | 4 |
 
@@ -75,9 +75,11 @@
 - [ch05-christ-will-not-quench-small-beginnings.typ note] Ier . → Jer
 - [ch05-christ-will-not-quench-small-beginnings.typ note] Pro . → Prov
 - [ch05-christ-will-not-quench-small-beginnings.typ] Now → 1. Now
+- [ch05-christ-will-not-quench-small-beginnings.typ] in → 
 - [ch05-christ-will-not-quench-small-beginnings.typ] Esay → Isa
 - [ch05-christ-will-not-quench-small-beginnings.typ] Divines → 1. Divines
 - [ch05-christ-will-not-quench-small-beginnings.typ] They → 2. They
+- [ch05-christ-will-not-quench-small-beginnings.typ] most → 
 - [ch05-christ-will-not-quench-small-beginnings.typ] And → 4. And
 - [ch06-examine-whether-we-be-such.typ note] Ro . → Rom
 - [ch06-examine-whether-we-be-such.typ] Psal . → Ps
@@ -86,6 +88,7 @@
 - [ch06-examine-whether-we-be-such.typ] Fire → 9. Fire
 - [ch06-examine-whether-we-be-such.typ] Sparks → 10. Sparks
 - [ch06-examine-whether-we-be-such.typ] Fire → 11. Fire
+- [ch06-examine-whether-we-be-such.typ] to → 
 - [ch07-some-scruples-of-heart-answered.typ note] Pro . → Prov
 - [ch07-some-scruples-of-heart-answered.typ note] Matth . → Matt
 - [ch07-some-scruples-of-heart-answered.typ] In → 2. In
@@ -460,10 +463,11 @@
 
 ## spelling
 
-- then → than (×51)
+- then → than (×52)
 - wch → which (×9)
 - 2 → 2: (×3)
 - Mat → Matt (×3)
+- than → then (×3)
 - wth → with (×3)
 - 15 → 15: (×2)
 - Iohn → John (×2)
@@ -477,8 +481,11 @@
 - Psal → Ps
 - braised → bruised
 - enccuragements → encouragements
+- heard → hard
 - humane → human
 - smoakine → smoking
 - speading → spreading
+- thorough → through
+- through → thorough
 - uot → not
 

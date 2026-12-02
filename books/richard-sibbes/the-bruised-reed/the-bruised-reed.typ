@@ -34,18 +34,42 @@
 #heading(level: 1)[Part I: Christ Will Not Break the Bruised Reed]
 
 #metadata[Those Christ Deals With Are Bruised] <short>
-#include "chapters/typ/ch01-those-christ-hath-to-deal-withal-are-bruised.typ"
-#include "chapters/typ/ch02-christ-will-not-break-the-bruised-reed.typ"
+// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: 0.01em)
+  #include "chapters/typ/ch01-those-christ-hath-to-deal-withal-are-bruised.typ"
+]
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: 0.01em)
+  #include "chapters/typ/ch02-christ-will-not-break-the-bruised-reed.typ"
+]
 
 #heading(level: 1)[Part II: Nor Quench the Smoking Flax]
 
 #include "chapters/typ/ch03-grace-is-little-at-the-first.typ"
-#include "chapters/typ/ch04-grace-is-mingled-with-corruption.typ"
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.015em)
+  #include "chapters/typ/ch04-grace-is-mingled-with-corruption.typ"
+]
 #metadata[Christ Will Not Quench Small Beginnings] <short>
-#include "chapters/typ/ch05-christ-will-not-quench-small-beginnings.typ"
+// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.005em)
+  #include "chapters/typ/ch05-christ-will-not-quench-small-beginnings.typ"
+]
 #metadata[Examine Whether We Be Such] <short>
-#include "chapters/typ/ch06-examine-whether-we-be-such.typ"
-#include "chapters/typ/ch07-some-scruples-of-heart-answered.typ"
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/typ/ch06-examine-whether-we-be-such.typ"
+]
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/typ/ch07-some-scruples-of-heart-answered.typ"
+]
 #metadata[Encouraged to Set upon Duties] <short>
 #include "chapters/typ/ch08-encouraged-to-set-upon-duties.typ"
 #metadata[A Case About Indisposition to Duty] <short>
@@ -61,8 +85,16 @@
 #metadata[Christ So Mild Yet He Will Rule] <short>
 #include "chapters/typ/ch13-christ-is-so-mild-that-yet-he-will-rule.typ"
 #metadata[Government Joined with Judgment and Wisdom] <short>
-#include "chapters/typ/ch14-government-joined-with-judgment-and-wisdom.typ"
-#include "chapters/typ/ch15-christs-government-is-victorious.typ"
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: 0.015em)
+  #include "chapters/typ/ch14-government-joined-with-judgment-and-wisdom.typ"
+]
+// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: 0.005em)
+  #include "chapters/typ/ch15-christs-government-is-victorious.typ"
+]
 #metadata[It Shall Openly Appear] <short>
 #include "chapters/typ/ch16-it-shall-openly-appear.typ"
 #metadata[Set Up by Christ Alone] <short>
