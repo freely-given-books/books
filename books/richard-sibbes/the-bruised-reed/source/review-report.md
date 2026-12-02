@@ -6,7 +6,7 @@
 | spacing | 219 |
 | emendation | 171 |
 | note | 134 |
-| spelling | 78 |
+| spelling | 90 |
 | italic | 9 |
 | case | 4 |
 | skipped | 1 |
@@ -467,8 +467,10 @@
 ## spelling
 
 - then → than (×53)
+- wch → which (×9)
 - 2 → 2: (×3)
 - Mat → Matt (×3)
+- wth → with (×3)
 - 15 → 15: (×2)
 - Iohn → John (×2)
 - James → Jas (×2)

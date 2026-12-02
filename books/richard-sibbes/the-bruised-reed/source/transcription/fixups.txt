@@ -48,7 +48,6 @@ coldly and so berly to ⇒ coldly and soberly to
 # Lines over vowels the OCRs missed (the page has upō), and an italic h read as b.
 taken upo him ⇒ taken upō him
 stamped upo things ⇒ stamped upō things
-tbe smoaking Flax ⇒ the smoaking Flax
 <hi>Ionas</hi>. cryes ⇒ <hi>Ionas</hi> cryes
 that is, with<hi rend="sup">th</hi> <pb ⇒ that is, w<hi rend="sup">th</hi> <pb
 takes away this objection,.</p> ⇒ takes away this objection.</p>
@@ -58,3 +57,16 @@ by the understanding. But; God hath ⇒ by the understanding. But God hath
 Hereupon Saint. <hi>Iames</hi> ⇒ Hereupon Saint <hi>Iames</hi>
 case of, sicknesse ⇒ case of sicknesse
 for them than he: A ⇒ for them than he; A
+# Long s keyed as f in the TCP, and the italic h the OCRs read as b, read on the 1635 page
+# (found by the Grosart comparison, work/the-bruised-reed/grosart).
+pierced with their finnes; ⇒ pierced with their sinnes;
+and the foule of their soules ⇒ and the soule of their soules
+by the immortall feed of the spirit, ⇒ by the immortall seed of the spirit,
+no longer safe, then wife to present ⇒ no longer safe, then wise to present
+17.</note> be prepares the heart</hi> ⇒ 17.</note> he prepares the heart</hi>
+upon the Crosse, bee was content ⇒ upon the Crosse, hee was content
+bee one as bee and the Father ⇒ bee one as hee and the Father
+The sharpest conflict we the soule ⇒ The sharpest conflict w<hi rend="sup">ch</hi> the soule
+yet it we strive, he will ⇒ yet if we strive, he will
+<hi>Christ will rule, til bee hath ⇒ <hi>Christ will rule, til hee hath
+dead stocke of <hi>lesse,</hi> ⇒ dead stocke of <hi>Iesse,</hi>

@@ -31,6 +31,21 @@ def read_kv(path):
     return out
 
 
+CONF = [("h", "b"), ("s", "f"), ("c", "e"), ("n", "u"), ("l", "i"), ("t", "r"), ("e", "o"),
+        ("a", "o"), ("m", "w"), ("v", "w"), ("i", "t"), ("h", "k"), ("s", "l")]
+
+
+def confusable(t, k):
+    """t and k the same length and differing only by letters the OCRs mistake for each other
+    (italic h/b, long s/f, c/e ...): then the OCRs' agreed form is more likely their error."""
+    if len(t) != len(k) or t == k:
+        return False
+    for a, b in zip(t, k):
+        if a != b and (a.lower(), b.lower()) not in CONF and (b.lower(), a.lower()) not in CONF:
+            return False
+    return True
+
+
 def frag(s):
     """Text of a reading or an addition as an XML fragment string: escapes bare & and <, keeps the
     markup the readers wrote (<hi>, <note>), ¶ -> paragraph break, ⟦fN⟧ -> page break."""
@@ -97,6 +112,9 @@ def main():
                 log.append(f"word {w['tok']} undecided ({w['tcp']}/{w['kraken']}/{w['tess']}): kept")
                 continue
             v = w["kraken"]
+            if confusable(w["tcp"], v):
+                log.append(f"word {w['tok']}: {w['tcp']} -> {v} only by letters the OCRs confuse, kept")
+                continue
         elif v == "K":
             v = w["kraken"]
         elif v == "S":
