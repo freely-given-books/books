@@ -1,11 +1,18 @@
 #import "../../../scripts/plate_cover.typ": *
 #import "@local/fgbooks:0.15.0": press-seal
 
-// PROVISIONAL cover (2026-12-01), so the book builds: the plate design with no picture, as
-// Mortification, set from the book's own words. Bunyan's four particulars of the rising of the
-// just (1 Cor 15:42-44, chapter 3), "raised" in gold. The proposed picture (Bunyan's corn of
-// wheat, sown dead and rising a full ear, chapter 3) waits for the editor's art; the ground's
-// colour (dark soil, wheat gold) is the editor's to choose. The back quotes the same chapter.
+// Full-wrap paperback cover in the Common Weal Press plate design (see scripts/plate_cover.typ).
+// The plate is the harvest at the end of the world, Matt 13:30, 40, which Bunyan quotes in
+// chapter 6: "As therefore the tares are gathered and burned in the fire, so shall it be in the
+// end of this world." It is an engraving made for this edition (ChatGPT, after the c.1570
+// Van Groeningen print of the parable; prompt in work/resurrection-of-the-dead/cover-prompt.md,
+// the tares bundle edited out of the foreground at the editor's word). The wheat is reaped, the
+// tares pulled and carried to the fire, the cart at the barn; no lord of the field, nothing in
+// the sky. Set as a framed picture, as God Glorified's and Surest Way's (the editor's choice
+// for this book, 2026-12-01), coloured by ChatGPT (fgbooks-generated-art
+// "Resurrection Harvest (coloured)") and that colour laid under the approved engraving's own
+// lines by art/transfer.py into art/plate.jpg (from the 2x line, work/resurrection-of-the-dead/art/plate-2x.png), on the dark soil ground.
+// The back quotes chapter 6 (the editor, 2026-12-01).
 //
 // ./fgb build gives the cover its compiled interior's page count and trim,
 // and with --input front-only=true renders the front alone (the ebook cover);
@@ -19,24 +26,12 @@
 #let cover(edition: none) = plate-cover(
   edition: edition,
   ground: ground,
-  art: box(width: 5.5in, height: 8.5in, {
-    let plain(body) = text(font: DISPLAY, size: 14pt, tracking: 0.1em,
-      fill: color.mix((ink, 65%), (ground, 35%)), body)
-    let gilt(body) = text(font: DISPLAY, weight: "bold", size: 16pt,
-      tracking: 0.12em, fill: gold, body)
-    place(dx: 0.5in, dy: 3.35in, box(width: 4.5in, {
-      set align(center)
-      set par(leading: 0.6em, spacing: 0pt)
-      for (sown, raised) in (("in corruption", "in incorruption"), ("in dishonor", "in glory"),
-                             ("in weakness", "in power"), ("a natural body", "a spiritual body")) {
-        plain[It is sown #sown;] + linebreak()
-        gilt[it is raised #raised.]
-        v(0.16in)
-      }
-      v(0.06in)
-      caps([1 Corinthians xv. 42–44], 9pt, color.mix((gold, 80%), (ground, 20%)), tracking: 0.25em)
-    }))
-  }),
+  // the picture in a frame of gold, cut from the top of the sky (the fire and its smoke kept)
+  // down to the stubble under the sheaf
+  art: box(width: 5.5in, height: 8.5in, place(dx: 1.0in, dy: if edition != none { 3.1in } else { 2.88in },
+    block(width: 3.5in, height: 3.86in, clip: true, stroke: 0.6pt + gold,
+      place(top + left, dy: -0.98in,
+        image("art/plate.jpg", width: 3.5in, height: 5.25in))))),
   title-y: 0.85in,
   seal: press-seal,
   title: [The Resurrection],
@@ -49,19 +44,19 @@
   author: [John Bunyan],
   spine-title: [The Resurrection of the Dead],
   spine-author: [Bunyan],
-  pages: 140,
+  pages: 130,
   ink: ink,
   accent: gold,
   label: gold,
   paper: rgb("#1F1B11"),
-  // chapter 3, quoted from chapters/typ
+  // chapter 6, quoted from chapters/typ (Bunyan quoting Matt 13:40-42)
   epigraph: [
-    First, it is sown a dead corn, it is raised a living one. Secondly, it is
-    sown dry, and without comeliness, it riseth green and beautiful. Thirdly,
-    it is sown a single corn, it riseth a full ear. Fourthly, it is sown in its
-    husk, but in its rising it leaveth that husk behind it.
+    As therefore the tares are gathered and burned in the fire, so shall it be
+    in the end of this world. The Son of man shall send forth his angels, and
+    they shall gather out of his kingdom all things that offend, and them that
+    do iniquity, and shall cast them into a furnace of fire.
   ],
-  epigraph-source: [From Chapter 3],
+  epigraph-source: [From Chapter 6, on Matthew 13:40–42],
 )
 
 #cover()
