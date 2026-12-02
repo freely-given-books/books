@@ -19,7 +19,7 @@ LEVELS = {
              3: ("2\\. Men must not be too",)},
     "ch06": {2: ("1\\. We must have two eyes", "2\\. We must not judge", "3\\. Take heed of false",
                  "4\\. Know (for a ground", "5\\. Grace sometimes", "First, if there be", "Secondly, the least",
-                 "Thirdly, where this", "Fourthly, where this", "Fifthly, so far", "7\\. Fire, where",
+                 "Thirdly, where this", "Fourthly, where this", "Fifthly, so far", "6\\. Where fire is", "7\\. Fire, where",
                  "8\\. Fire maketh", "9\\. Fire turneth", "10\\. Sparks", "11\\. Fire worketh")},
     "ch07": {2: ("Secondly, contraries", "Thirdly, the more grace")},
     "ch13": {2: ("2\\. In the course", "3\\. And when we feel", "4\\. Again, remember")},

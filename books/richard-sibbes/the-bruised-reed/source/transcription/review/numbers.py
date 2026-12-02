@@ -31,6 +31,9 @@ EDITS = [
     # ch06: the trial, 1 rules, 2 signs
     ("These things premised#footnote[2\\. Particular signs to know if we be smoking Flax.]",
      "2\\. These things premised#footnote[Particular signs to know if we be smoking Flax.]"),
+    # ch06: the sixth sign has no number or break on the page (frame 162, p. 110: "lets sin lye
+    # quiet. Where fire is in any degree"); the editor, 2026-12-01: add (6.) so the signs run 1-11
+    ("lets sin lye quiet. Where fire is in any degree,", "lets sin lye quiet.\n\n6\\. Where fire is in any degree,"),
     # ch11: the sixth and seventh offenders
     ("Again, considering this#footnote[6.]", "6\\. Again, considering this"),
     ("This mercy#footnote[Rom 12:1.] of Christ likewise should#footnote[7.]",

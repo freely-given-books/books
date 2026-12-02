@@ -4,12 +4,17 @@
 | --- | --- |
 | punctuation | 274 |
 | spacing | 220 |
-| emendation | 182 |
+| emendation | 183 |
 | note | 134 |
 | spelling | 119 |
-| level | 55 |
+| level | 56 |
 | italic | 9 |
 | case | 5 |
+| split | 1 |
+
+## split
+
+- [ch06-examine-whether-we-be-such.typ] paragraph → 1 split(s) at Where
 
 ## emendation
 
@@ -94,6 +99,7 @@
 - [ch06-examine-whether-we-be-such.typ note] Ro . → Rom
 - [ch06-examine-whether-we-be-such.typ] These → 2. These
 - [ch06-examine-whether-we-be-such.typ] Psal . → Ps
+- [ch06-examine-whether-we-be-such.typ] Where → 6. Where
 - [ch06-examine-whether-we-be-such.typ] Fire → 7. Fire
 - [ch06-examine-whether-we-be-such.typ] Fire → 8. Fire
 - [ch06-examine-whether-we-be-such.typ] Fire → 9. Fire
