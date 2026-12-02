@@ -79,24 +79,39 @@ printed page each, read from the full-size frames (`_jp2.zip`).
 
 `scripts/rebuild.sh` remakes the transcription from these files.
 
-## Measure
+## Measure and the full close read
 
 In all, 34,450 of the 1630 text's 37,148 words stand as 1635 prints them. 2,407 are 1635's
 spelling or another word, 291 of 1630's are gone, and 3,642 are 1635's own.
 
-Six random pages (frames 87, 162, 217, 246, 288, 299; about 650 words) were read whole against
-the page image after step 8 (`work/the-bruised-reed/measure/`). They held 6 slips: 1 in word
-division (*oft times* for *oft-times*) and 5 in punctuation, specks the OCRs took for stops. All
-six were corrected, and three had come from the passes in step 7. That is about 9 slips per
-1,000 words before the corrections, nearly all punctuation; the letters of the words were right
-throughout. The proofread of the reading text (Qwen, the gap marker and the reads) found more of
-the same kind; see `work/the-bruised-reed/REPORT.md`.
+**The sample.** Six random pages (frames 87, 162, 217, 246, 288, 299; about 650 words) were read
+whole against the page image after step 8 (`work/the-bruised-reed/measure/`). They still held 6
+slips, mostly punctuation.
+
+**The full close read.** Because the sample still found slips, the whole transcription was read
+page by page against the 1635 page images by two readers (frames 1-199 and 200-388; contents
+excepted). Their brief and findings are in `transcription/fullread/`.
+- **Clean pages.** 88 of 376.
+- **Findings: 554 differences**, applied by `transcription/fullread_apply.py`. Rejected or set by
+  hand are listed in `fullread/rejected.txt` and `fixups.txt`. One "correction" was checked and
+  rejected: the page has *braised*.
+  - 299 punctuation: chiefly a semicolon where we had a comma, and list numbers with their stops
+    (1. 2. 3.);
+  - 197 italic: whole Scripture phrases unmarked, or italics on the wrong words;
+  - 32 words;
+  - 15 word divisions;
+  - 10 margin notes;
+  - 1 capital.
+- **Word errors.** The words found wrong were few and of the expected kinds:
+  - letters the OCRs share (*locketh* for *looketh*, *Gop* for *GOD*, *meak* for *weak*);
+  - a line over a vowel lost or added (*whē*, *givē*, *commād*);
+  - "Those therefore [that are enemies of] knowledge", a line the passes dropped;
+  - and one margin note missing (p. 158, *A necessitatibus meis, libera me Domine*).
+
+Italics are now the 1635 page's throughout.
 
 ## As printed
 
 The orig layer is the 1635 page: its spelling, capitals, misprints (*uot* for *not*,
 *speading*, *enccuragements*, *braised*, *smoakine*) and its references as printed.
 
-Italics follow the 1630 transcription, except in the passages and notes read from the 1635 page,
-where they are 1635's. The two printings set the same italics nearly everywhere; the measured
-pages showed two small differences (*and* inside *flesh and spirit*; *our Head*).

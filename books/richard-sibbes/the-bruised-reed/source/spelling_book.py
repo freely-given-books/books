@@ -4,6 +4,8 @@
 # -eth, catched, the old participles), Latin, names, and the print's misprints (set right one by
 # one in the reading text, with evidence) are not here.
 SPELLING = {
+    # from the read of the gap marker's list (2026-12-01)
+    "carie": "carry", "cary": "carry", "caryeth": "carrieth", "boyleth": "boileth", "iesse": "Jesse",
     # letters, doubled and silent letters
     "aboundance": "abundance", "abigals": "Abigail's", "againe": "again", "akorne": "acorn",
     "alledging": "alleging", "allthough": "although", "angells": "angels", "anker": "anchor",

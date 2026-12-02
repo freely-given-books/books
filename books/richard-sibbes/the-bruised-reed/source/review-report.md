@@ -6,7 +6,7 @@
 | spacing | 219 |
 | emendation | 173 |
 | note | 134 |
-| spelling | 100 |
+| spelling | 103 |
 | italic | 9 |
 | case | 4 |
 
@@ -487,5 +487,8 @@
 - speading → spreading
 - thorough → through
 - through → thorough
+- too → to
+- undestand → understand
+- undiscern'd → undiscerned
 - uot → not
 

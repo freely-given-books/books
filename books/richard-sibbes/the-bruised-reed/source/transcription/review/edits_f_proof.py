@@ -7,7 +7,7 @@ EDITS = [
     ("by degrees to to be suitable", "by degrees to be suitable"),
     ("deal with heard-hearted", "deal with hard-hearted"),
     ("first to wound, than to heal", "first to wound, then to heal"),
-    ("than the flesh boyleth", "then the flesh boyleth"),
+    ("than the flesh boileth", "then the flesh boileth"),
     ("than know for our comfort", "then know for our comfort"),
     ("to look thorough all earthly", "to look through all earthly"),
     ("no danger in through-dealing", "no danger in thorough-dealing"),
