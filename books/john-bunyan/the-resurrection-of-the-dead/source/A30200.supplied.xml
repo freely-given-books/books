@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected as the source is read (colophon/sources.py);
+  the TCP file itself is untouched. The 1665 printing decides (the editor, 2026-12-01): the
+  printing the TCP was keyed from (archive.org jp2 scan, work/resurrection-of-the-dead/scan-1665)
+  was read with Kraken (CATMuS-Print fondue large) and Tesseract and collated with the TCP on
+  2026-12-01 (work/resurrection-of-the-dead/tcp-collate: 349 extra-word places, 142 near
+  misses, nearly all OCR noise); every place where both readings differ from the TCP by a real
+  word was read on the page image. Places at TCP gaps are filled in editorial.py (GAP_FIXES),
+  not here.
+
+  fix/@pb: the printed page. before + tcp + after: the transcription's text there (in one text
+  node; any white space matches any white space), found exactly once on that page. print: what
+  is printed in place of tcp. evidence: kept in a comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread, read on the page images of the 1665 printing
+    (Kraken and Tesseract readings collated with the TCP).</desc>
+    <fix pb="5" before="Thirdly, And" tcp="so" print="as" after="for those that are dead to"
+         evidence="collation 2026-12-01, scan 9: the print reads 'Thirdly, And as for those that are dead to sin'"/>
+    <fix pb="20" before="go present injoyments" tcp="of" print="for" after="those that will never"
+         evidence="collation 2026-12-01, scan 24: the print reads 'we let go present injoyments for those that will never come'"/>
+    <fix pb="28" before="" tcp="lantly" print="dantly" after=" more al"
+         evidence="gap reading 2026-12-01, scan 32: the print reads 'abundantly more altered'; the TCP keyed the d after its four-letter gap as l"/>
+    <fix pb="13" before="manifest in our mortall" tcp="slesh." print="flesh." after=""
+         evidence="page check 2026-12-01, scan 17: the print reads 'in our mortall flesh' (long s and f)"/>
+    <fix pb="58" before="every thing shall be" tcp="fet" print="set" after="in"
+         evidence="page check 2026-12-01, scan 62: the print reads 'shall be set in its proper place' (a long s)"/>
+    <fix pb="76" before="" tcp="Mordeeai" print="Mordecai" after=""
+         evidence="page check 2026-12-01, scan 80: the print reads 'Mordecai the Jew'"/>
+    <fix pb="77" before="" tcp="glotifie" print="glorifie" after="them in the day of his glorification."
+         evidence="page check 2026-12-01, scan 81: the print reads 'to honour and glorifie them'"/>
+    <fix pb="103" before="his Creation and" tcp="Worman" print="Workman" after=""
+         evidence="page check 2026-12-01, scan 109: the print reads 'Workman-ship'"/>
+    <fix pb="109" before="Rom. 1. 21." tcp="Ephef." print="Ephes." after=""
+         evidence="page check 2026-12-01, scan 115: the print reads 'Ephes. 4. 18.' (a long s)"/>
+    <fix pb="118" before="" tcp="bet" print="ber" after="the ground? so truly"
+         evidence="page check 2026-12-01, scan 124: the print reads 'why doth it cum-ber the ground?'"/>
+    <fix pb="156" before="" tcp="rance" print="brance" after=""
+         evidence="page check 2026-12-01, scan 164: the print reads 'a Book of Remem-brance'"/>
+    <fix pb="66" before="that Christ hath put into" tcp="this" print="his" after="Harvest, take"
+         evidence="collation 2026-12-01, scan 70: the print reads 'hath put into his Harvest, take comfort'"/>
+    <fix pb="95" before="like some evil Spirit" tcp="of" print="or" after="Ghost,"
+         evidence="collation 2026-12-01, scan 99: the print reads 'like some evil Spirit or Ghost'"/>
+    <fix pb="103" before="what the principles" tcp="if" print="of" after="nature"
+         evidence="collation 2026-12-01, scan 109: the print reads 'the principles of nature were, as they were Gods Creation'"/>
+    <fix pb="116" before="holds forth the fire" tcp="to" print="of" after="Hell unto thee."
+         evidence="collation 2026-12-01, scan 122: the print reads 'holds forth the fire of Hell unto thee'"/>
+    <fix pb="117" before="may" tcp="be" print="by" after="its flames, to purpose, kindle upon"
+         evidence="collation 2026-12-01, scan 123: the print reads 'to the end, it may by its flames, to purpose, kindle upon damned sinners'"/>
+    <fix pb="179" before="yet this must the wicked do. Again," tcp="not" print="nor" after="onely"
+         evidence="collation 2026-12-01, scan 187: the print reads 'Again, nor onely fire, but everlasting fire' (a misprint for 'not', set right in the reading text)"/>
+    <fix pb="tcp:102285:6" before="33. and" tcp="hat" print="hath" after="its accomplishment"
+         evidence="proofread 2026-12-01, scan 10 (p. 6, unnumbered): the print reads 'and hath' at the line's end, the second h against the frame"/>
+    <fix pb="7" before="God day and" tcp="might," print="night," after="hope to come,"
+         evidence="proofread 2026-12-01, scan 11: the print reads 'day and night' (Acts 26:7)"/>
+    <fix pb="28" before="Glory that" tcp="if" print="is" after="between Heavenly Bodies"
+         evidence="proofread 2026-12-01, scan 32: the print reads 'the difference of Glory that is between Heavenly Bodies'"/>
+    <fix pb="59" before="shall" tcp="how" print="bow" after="to me, and every"
+         evidence="proofread 2026-12-01, scan 63: the print reads 'every knee shall bow to me' (Rom 14:11)"/>
+    <fix pb="83" before="With righteousness shall" tcp="be" print="he" after="judge the"
+         evidence="proofread 2026-12-01, scan 87: the print reads 'With righteousness shall he judge the World' (Ps 98:9)"/>
+    <fix pb="93" before="and how shall" tcp="be he" print="he" after="be convinced of eternall"
+         evidence="proofread 2026-12-01, scan 97: the print reads 'and how shall he be convinced'; the TCP keyed a 'be' the page does not have"/>
+    <fix pb="103" before="man meerly as he is" tcp="" print=" a" after=" ra"
+         evidence="proofread 2026-12-01, scan 109: the print reads 'as he is a ra-tional Creature'; the TCP left out the 'a'"/>
+    <fix pb="109" before="their foolish" tcp="he arts" print="hearts" after="were darkened."
+         evidence="proofread 2026-12-01, scan 115: the print reads 'their foolish hearts were darkened' (Rom 1:21), one word"/>
+    <fix pb="151" before="which" tcp="wher" print="when" after="thou beholdest, thou wilt"
+         evidence="proofread 2026-12-01, scan 159: the print reads 'which when thou beholdest'"/>
+    <fix pb="78" before="her two Sons might" tcp="fit" print="sit" after="the one on his right hand"
+         evidence="proofread 2026-12-01, scan 82: the print reads 'might sit' with a long s (Matt 20:21), keyed as f"/>
+    <fix pb="139" before="also" tcp="beating" print="bearing" after="witness, saith"
+         evidence="proofread 2026-12-01, scan 145: the print reads 'their Consciences also bearing witness' (Rom 2:15)"/>
+    <fix pb="109" before="man convicted and" tcp="caft" print="cast" after=""
+         evidence="proofread 2026-12-01, scan 115: the print reads 'convicted and cast' with a long s, keyed as f"/>
+    <fix pb="116" before="28. 65, 66," tcp="6. 7." print="67." after=""
+         evidence="proofread 2026-12-01, scan 122: the print reads 'Deut. 28. 65, 66, 67.'"/>
+    <fix pb="64" before="the Head of" tcp="the Christ" print="Christ" after="for our justification"
+         evidence="full read 2026-12-01, scan 68: the print reads 'upon the Head of Christ'; the TCP keyed a 'the' the page does not have"/>
+    <fix pb="55" before="travail, and" tcp="paints" print="pains" after="in it for ever."
+         evidence="full read 2026-12-01, scan 59: the print reads 'travail, and pains in it'"/>
+    <fix pb="71" before="laugh. Thou" tcp="tell est" print="tellest" after="my wonderings"
+         evidence="full read 2026-12-01, scan 75: the print reads 'Thou tellest' (Ps 56:8), one word"/>
+    <fix pb="100" before="where there shall" tcp="fit" print="sit" after="upon them"
+         evidence="full read 2026-12-01, scan 104: the print reads 'shall sit' with a long s, keyed as f"/>
+    <fix pb="100" before="left, shall" tcp="fit" print="sit" after="all the Princes"
+         evidence="full read 2026-12-01, scan 104: the print reads 'shall sit all the Princes', long s"/>
+    <fix pb="97" before="20. 11. And" tcp="a rise" print="arise" after="they"
+         evidence="full read 2026-12-01, scan 101: the print reads 'And arise they shall', one word"/>
+    <fix pb="111" before="remains untamed, and" tcp="untruly," print="unruly," after="and therefore"
+         evidence="full read 2026-12-01, scan 118 (p. 112; the text node runs on from p. 111 in the TCP): the print reads 'untamed, and unruly' (Jas 3:8)"/>
+    <fix pb="111" before="and he that is" tcp="wise." print="wise;" after=""
+         evidence="full read 2026-12-01, scan 117: the print reads 'he that is wise; and will understand' (Ps 107:43)"/>
+    <fix pb="111" before="found crossers, and" tcp="to thwarters" print="thwarters" after="of what God"
+         evidence="full read 2026-12-01, scan 117: the print reads 'crossers, and thwarters'; no 'to'"/>
+    <fix pb="185" before="Then cometh the end" tcp="faith" print="saith" after=""
+         evidence="full read 2026-12-01, scan 193: the print reads 'the end saith Paul', italic long s"/>
+    <fix pb="189" before="He that" tcp="know" print="knew" after="his Masters Will"
+         evidence="full read 2026-12-01, scan 197: the print reads 'He that knew his Masters Will' (Luke 12:47)"/>
+    <fix pb="16" before="Revel. 11." tcp="1. 8." print="18." after=""
+         evidence="full read 2026-12-01, scan 20: the print reads 'Revel. 11. 18.' (the 1 and 8 at a line's start, a raised dot between)"/>
+  </corrections>
+</supplement>
