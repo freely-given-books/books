@@ -87,3 +87,5 @@ books/thomas-watson/a-divine-cordial/*.epub
 
 # a plate cover's ground pass (colophon fgb.cover_ground), rebuilt with every cover
 books/*/*/.cover*-ground.png
+books/richard-sibbes/the-bruised-reed/*.pdf
+books/richard-sibbes/the-bruised-reed/*.epub
