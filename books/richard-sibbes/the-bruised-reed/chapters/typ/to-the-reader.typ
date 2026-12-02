@@ -12,4 +12,4 @@ If I had gone about to affect writing in a high strain, I should have missed of 
 
 #v(1em)
 
-#align(right)[.]
+#align(right)[R. SIBBES.]

@@ -127,4 +127,5 @@ SPELLING = {
     'whe': 'when',
     'wherupon': 'whereupon',
     'whilest': 'whilst',
+    'sibbes': 'Sibbes',  # the author's name (the shared table respells it Sibs)
 }

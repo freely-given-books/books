@@ -4,20 +4,14 @@
 | --- | --- |
 | punctuation | 266 |
 | spacing | 219 |
-| emendation | 171 |
+| emendation | 170 |
 | note | 134 |
-| spelling | 90 |
+| spelling | 91 |
 | italic | 9 |
 | case | 4 |
-| skipped | 1 |
-
-## skipped
-
-- [epistle-dedicatory.typ] new ¶ before 'Right' → not a paragraph (e.g. a list heading); kept as is
 
 ## emendation
 
-- [epistle-dedicatory.typ] Richard Sibs . → 
 - [to-the-reader.typ note] Mat . → Matt
 - [to-the-reader.typ note] Esay → Isa
 - [to-the-reader.typ note] Ioh → John 3:23
@@ -182,12 +176,12 @@
 - [ch18-not-without-fighting.typ note] Esay → Isa
 - [ch18-not-without-fighting.typ note] Thes → Thess 2:10
 - [ch18-not-without-fighting.typ note] 2 . 20 . → 
+- [ch18-not-without-fighting.typ] would → would not
 - [ch19-conclusion-and-general-application.typ note] Ephes . → Eph
 - [ch19-conclusion-and-general-application.typ note] Iudg . → Judg
 - [ch19-conclusion-and-general-application.typ note] Psal . → Ps
 - [ch19-conclusion-and-general-application.typ note] Psal . → Ps
 - [ch19-conclusion-and-general-application.typ note] Ioh . → John
-- [ch19-conclusion-and-general-application.typ] Amen . → 
 
 ## punctuation
 
@@ -483,6 +477,7 @@
 - Psal → Ps
 - braised → bruised
 - enccuragements → encouragements
+- humane → human
 - smoakine → smoking
 - speading → spreading
 - uot → not

@@ -12,4 +12,4 @@ I do not so far over-value this poor work, as to think it worthy of your Honors,
 
 #v(1em)
 
-#align(right)[#emph[Yours Honors to command in the Lord,]]
+#align(right)[#emph[Yours Honors to command in the Lord,] Richard Sibbes.]
