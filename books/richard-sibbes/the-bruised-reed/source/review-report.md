@@ -1,0 +1,528 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| punctuation | 274 |
+| spacing | 220 |
+| emendation | 183 |
+| note | 134 |
+| spelling | 119 |
+| level | 56 |
+| italic | 9 |
+| case | 5 |
+| split | 1 |
+
+## split
+
+- [ch06-examine-whether-we-be-such.typ] paragraph → 1 split(s) at Where
+
+## emendation
+
+- [to-the-reader.typ note] Mat . → Matt
+- [to-the-reader.typ note] Esay → Isa
+- [to-the-reader.typ note] Ioh → John 3:23
+- [to-the-reader.typ note] 3 . 13 Ioh . → John
+- [to-the-reader.typ note] 2Cor → 2
+- [to-the-reader.typ note] Esay → Isa
+- [to-the-reader.typ note] Psal . → Ps
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] Joh . → John
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] Mat . → Matt
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] Isai . → Isa
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] Mat . → Matt
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] , 1 → .
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] Luk . → Luke
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] 2 → 
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] Mat . → Matt
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] Psal . → Ps
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] Psal . → Ps
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ] MAT . → Matt
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ] For → 1. For
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ] For → 2. For
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ] This → 1. This
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ] Nay → 2. Nay
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] Esay → Isa
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] Mat . → Matt
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] Mat . → Matt
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] Mat . → Matt
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] Phil → Phil 4:4
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] 14 . → 
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] Mat . → Matt
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] Esay → Isa
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] Iam . → Jas
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] Psal . → Ps
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . 24 . → 23:
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] 9 . → 
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] Ez . → Ezek
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] Es . → Isa
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] Mar . → Mark
+- [ch03-grace-is-little-at-the-first.typ note] Mat . → Matt
+- [ch03-grace-is-little-at-the-first.typ note] Epes . → Eph
+- [ch03-grace-is-little-at-the-first.typ note] Zach . → Zech
+- [ch04-grace-is-mingled-with-corruption.typ note] Psal . → Ps
+- [ch04-grace-is-mingled-with-corruption.typ note] Psal . → Ps
+- [ch04-grace-is-mingled-with-corruption.typ note] Mat . → Matt
+- [ch04-grace-is-mingled-with-corruption.typ note] Mar . → Mark
+- [ch04-grace-is-mingled-with-corruption.typ note] Cant . → Song
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Esay → Isa
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Joh . → John
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Mat . → Matt
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Mat . → Matt
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Mat . → Matt
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Psal . → Ps
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Esay → Isa
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Mat . → Matt
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Esay → Isa
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Zac . → Zech
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Thes . → Thess
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Mat . → Matt
+- [ch05-christ-will-not-quench-small-beginnings.typ note] 3 . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Ro . → Rom
+- [ch05-christ-will-not-quench-small-beginnings.typ note] 2 . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Pro . → Prov
+- [ch05-christ-will-not-quench-small-beginnings.typ note] 2 → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] 3 → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] 4 → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] 1 → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] 2 . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ] in → 
+- [ch05-christ-will-not-quench-small-beginnings.typ] Esay → Isa
+- [ch05-christ-will-not-quench-small-beginnings.typ] Divines → 1. Divines
+- [ch05-christ-will-not-quench-small-beginnings.typ] They → 2. They
+- [ch05-christ-will-not-quench-small-beginnings.typ] We → 3. We
+- [ch05-christ-will-not-quench-small-beginnings.typ] most → 
+- [ch05-christ-will-not-quench-small-beginnings.typ] And → 4. And
+- [ch05-christ-will-not-quench-small-beginnings.typ] So → 2. So
+- [ch05-christ-will-not-quench-small-beginnings.typ] As → 3. As
+- [ch05-christ-will-not-quench-small-beginnings.typ] In → 4. In
+- [ch05-christ-will-not-quench-small-beginnings.typ] Men → 2. Men
+- [ch06-examine-whether-we-be-such.typ note] 2 . → 
+- [ch06-examine-whether-we-be-such.typ note] Ro . → Rom
+- [ch06-examine-whether-we-be-such.typ] These → 2. These
+- [ch06-examine-whether-we-be-such.typ] Psal . → Ps
+- [ch06-examine-whether-we-be-such.typ] Where → 6. Where
+- [ch06-examine-whether-we-be-such.typ] Fire → 7. Fire
+- [ch06-examine-whether-we-be-such.typ] Fire → 8. Fire
+- [ch06-examine-whether-we-be-such.typ] Fire → 9. Fire
+- [ch06-examine-whether-we-be-such.typ] Sparks → 10. Sparks
+- [ch06-examine-whether-we-be-such.typ] Fire → 11. Fire
+- [ch06-examine-whether-we-be-such.typ] to → 
+- [ch07-some-scruples-of-heart-answered.typ note] E ill → Evil
+- [ch07-some-scruples-of-heart-answered.typ note] Pro . → Prov
+- [ch07-some-scruples-of-heart-answered.typ note] Matth . → Matt
+- [ch07-some-scruples-of-heart-answered.typ] In → 2. In
+- [ch07-some-scruples-of-heart-answered.typ] Some → 4. Some
+- [ch08-encouraged-to-set-upon-duties.typ note] Psal . → Ps
+- [ch08-encouraged-to-set-upon-duties.typ note] Mat . → Matt 7:
+- [ch08-encouraged-to-set-upon-duties.typ note] 7 . → 
+- [ch09-a-case-about-indisposition-to-duty.typ note] Zach . → Zech
+- [ch09-a-case-about-indisposition-to-duty.typ note] Chron → Chr 30
+- [ch09-a-case-about-indisposition-to-duty.typ note] 30 . → 
+- [ch09-a-case-about-indisposition-to-duty.typ note] Ro . → Rom
+- [ch09-a-case-about-indisposition-to-duty.typ note] Psal . → Ps
+- [ch09-a-case-about-indisposition-to-duty.typ note] Ro . → Rom
+- [ch09-a-case-about-indisposition-to-duty.typ note] Psal . → Ps
+- [ch09-a-case-about-indisposition-to-duty.typ note] Psal . → Ps
+- [ch09-a-case-about-indisposition-to-duty.typ note] Cant . → Song
+- [ch09-a-case-about-indisposition-to-duty.typ] In → 2. In
+- [ch09-a-case-about-indisposition-to-duty.typ] Obedience → 3. Obedience
+- [ch10-not-believe-satans-representations.typ note] Mat . → Matt
+- [ch10-not-believe-satans-representations.typ note] Psal . → Ps
+- [ch10-not-believe-satans-representations.typ note] Esa . → Isa
+- [ch10-not-believe-satans-representations.typ note] Esa . → Isa
+- [ch10-not-believe-satans-representations.typ note] Esay → Isa
+- [ch10-not-believe-satans-representations.typ note] Esay → Isa
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Mat . → Matt
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Psal . → Ps
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Pro , → Prov
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Esa . → Isa
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Pro . → Prov
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . Chro . → Chr
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Jud , → Jude
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Esay → Isa
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] 1Cor → 1
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] Jam . → Jas
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ] And → 3. And
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ] And → 5. And
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ] Again → 6. Again
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ] Christ → Christ. 7
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ] And → 8. And
+- [ch12-the-matter-drawn-out-into-six-conclusions.typ note] Psal . → Ps
+- [ch12-the-matter-drawn-out-into-six-conclusions.typ note] Esay → Isa 4:
+- [ch12-the-matter-drawn-out-into-six-conclusions.typ note] 4 . → 
+- [ch13-christ-is-so-mild-that-yet-he-will-rule.typ note] Luk . → Luke
+- [ch13-christ-is-so-mild-that-yet-he-will-rule.typ note] Psal . → Ps
+- [ch13-christ-is-so-mild-that-yet-he-will-rule.typ note] 1 → 
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] Jos . → Josh
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] Mat . → Matt
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] Luk . → Luke
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] Luk . → Luke
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] Esay → Isa
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] Pro . → Prov
+- [ch15-christs-government-is-victorious.typ note] Math . → Matt
+- [ch15-christs-government-is-victorious.typ note] Jos . → Josh
+- [ch15-christs-government-is-victorious.typ note] Luk . → Luke
+- [ch15-christs-government-is-victorious.typ note] Joh . → John
+- [ch15-christs-government-is-victorious.typ note] Psa . → Ps
+- [ch15-christs-government-is-victorious.typ note] Luk . → Luke
+- [ch15-christs-government-is-victorious.typ note] Joh . → John
+- [ch15-christs-government-is-victorious.typ note] Mar . → Mark
+- [ch15-christs-government-is-victorious.typ note] 1Ioh → 1
+- [ch15-christs-government-is-victorious.typ note] Pro . → Prov
+- [ch15-christs-government-is-victorious.typ note] Pro . → Prov
+- [ch15-christs-government-is-victorious.typ note] Thes . → Thess
+- [ch15-christs-government-is-victorious.typ note] Act . → Acts
+- [ch15-christs-government-is-victorious.typ note] Chro . → Chr
+- [ch15-christs-government-is-victorious.typ note] Psa . → Ps
+- [ch15-christs-government-is-victorious.typ note] 1 → 
+- [ch15-christs-government-is-victorious.typ note] 2 . → 
+- [ch15-christs-government-is-victorious.typ note] Psal . → Ps
+- [ch15-christs-government-is-victorious.typ note] Mat . → Matt
+- [ch15-christs-government-is-victorious.typ] Where → 1. Where
+- [ch15-christs-government-is-victorious.typ] Keep → 5. Keep
+- [ch15-christs-government-is-victorious.typ] Grace → 1. Grace
+- [ch15-christs-government-is-victorious.typ] Sometimes → 2. Sometimes
+- [ch16-it-shall-openly-appear.typ note] Math . → Matt
+- [ch16-it-shall-openly-appear.typ note] Psal . → Ps
+- [ch16-it-shall-openly-appear.typ note] Psa . → Ps
+- [ch16-it-shall-openly-appear.typ note] Esay → Isa
+- [ch16-it-shall-openly-appear.typ note] Gen → Gen 3:13
+- [ch16-it-shall-openly-appear.typ note] 3 . 43 . → 
+- [ch17-set-up-by-christ-alone.typ note] Psa . → Ps
+- [ch17-set-up-by-christ-alone.typ note] Math . → Matt
+- [ch17-set-up-by-christ-alone.typ note] Joh . → John
+- [ch17-set-up-by-christ-alone.typ note] Chron . → Chr
+- [ch17-set-up-by-christ-alone.typ note] Phi . → Phil
+- [ch17-set-up-by-christ-alone.typ note] Ephes . → Eph
+- [ch18-not-without-fighting.typ note] Esay → Isa
+- [ch18-not-without-fighting.typ note] Thes → Thess 2:10
+- [ch18-not-without-fighting.typ note] 2 . 20 . → 
+- [ch18-not-without-fighting.typ] would → would not
+- [ch19-conclusion-and-general-application.typ note] Ephes . → Eph
+- [ch19-conclusion-and-general-application.typ note] Psal . → Ps
+- [ch19-conclusion-and-general-application.typ note] Psal . → Ps
+- [ch19-conclusion-and-general-application.typ note] Joh . → John
+
+## punctuation
+
+- [to-the-reader.typ note] . → 
+- [to-the-reader.typ note] . → :
+- [to-the-reader.typ note] . → 
+- [to-the-reader.typ note] . → :
+- [to-the-reader.typ note] . → :
+- [to-the-reader.typ note] . → :
+- [to-the-reader.typ note] . → :
+- [to-the-reader.typ note] . → Cor
+- [to-the-reader.typ note] . → :
+- [to-the-reader.typ note] . → :
+- [to-the-reader.typ note] . → 
+- [to-the-reader.typ note] . → :
+- [to-the-reader.typ note] . → 
+- [to-the-reader.typ note] . → :
+- [to-the-reader.typ note] . → :
+- [to-the-reader.typ note] . → 
+- [to-the-reader.typ note] . → :
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] . → :
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] . → 
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] . → :
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ note] . → 
+- [ch01-those-christ-hath-to-deal-withal-are-bruised.typ] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → 
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → 
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → 
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → 
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → 
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → 
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → 
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → 9:
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → 
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → 
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch02-christ-will-not-break-the-bruised-reed.typ note] . → :
+- [ch03-grace-is-little-at-the-first.typ note] . → :
+- [ch03-grace-is-little-at-the-first.typ note] . → 
+- [ch03-grace-is-little-at-the-first.typ note] . → :
+- [ch03-grace-is-little-at-the-first.typ note] . → :
+- [ch04-grace-is-mingled-with-corruption.typ note] . → 
+- [ch04-grace-is-mingled-with-corruption.typ note] . → 
+- [ch04-grace-is-mingled-with-corruption.typ note] . → :
+- [ch04-grace-is-mingled-with-corruption.typ note] . → :
+- [ch04-grace-is-mingled-with-corruption.typ note] . → :
+- [ch04-grace-is-mingled-with-corruption.typ note] . → :
+- [ch04-grace-is-mingled-with-corruption.typ note] . → 
+- [ch04-grace-is-mingled-with-corruption.typ note] . → :
+- [ch04-grace-is-mingled-with-corruption.typ note] . → :
+- [ch04-grace-is-mingled-with-corruption.typ note] . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
+- [ch05-christ-will-not-quench-small-beginnings.typ note] , → :
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → 2:
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → 
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
+- [ch05-christ-will-not-quench-small-beginnings.typ note] . → :
+- [ch05-christ-will-not-quench-small-beginnings.typ] . → :
+- [ch05-christ-will-not-quench-small-beginnings.typ] . → . 1.
+- [ch06-examine-whether-we-be-such.typ note] . → 
+- [ch06-examine-whether-we-be-such.typ note] . → 
+- [ch06-examine-whether-we-be-such.typ note] . → :
+- [ch06-examine-whether-we-be-such.typ note] . → 
+- [ch06-examine-whether-we-be-such.typ note] . → :
+- [ch06-examine-whether-we-be-such.typ note] . → :
+- [ch06-examine-whether-we-be-such.typ] . → :
+- [ch06-examine-whether-we-be-such.typ] . → 
+- [ch06-examine-whether-we-be-such.typ] . → :
+- [ch07-some-scruples-of-heart-answered.typ note] . → :
+- [ch07-some-scruples-of-heart-answered.typ note] . → 
+- [ch07-some-scruples-of-heart-answered.typ note] . → :
+- [ch07-some-scruples-of-heart-answered.typ note] . → 
+- [ch07-some-scruples-of-heart-answered.typ note] . → :
+- [ch07-some-scruples-of-heart-answered.typ note] . → 
+- [ch08-encouraged-to-set-upon-duties.typ note] . → 
+- [ch08-encouraged-to-set-upon-duties.typ note] . → :
+- [ch08-encouraged-to-set-upon-duties.typ note] . → 
+- [ch08-encouraged-to-set-upon-duties.typ note] . → :
+- [ch08-encouraged-to-set-upon-duties.typ note] . → :
+- [ch08-encouraged-to-set-upon-duties.typ note] . → :
+- [ch08-encouraged-to-set-upon-duties.typ note] . → :
+- [ch08-encouraged-to-set-upon-duties.typ note] . → 
+- [ch08-encouraged-to-set-upon-duties.typ note] . → 
+- [ch08-encouraged-to-set-upon-duties.typ note] . → :
+- [ch08-encouraged-to-set-upon-duties.typ] . → :
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → :
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → :
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → 
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → :
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → :
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → 
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → :
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → 
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → :
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → :
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → :
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → 
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → :
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → 
+- [ch09-a-case-about-indisposition-to-duty.typ note] . → :
+- [ch10-not-believe-satans-representations.typ note] . → :
+- [ch10-not-believe-satans-representations.typ note] . → :
+- [ch10-not-believe-satans-representations.typ note] . → :
+- [ch10-not-believe-satans-representations.typ note] . → :
+- [ch10-not-believe-satans-representations.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] , → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] , → 
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] , → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → Cor
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → 
+- [ch11-reproof-of-such-as-sin-against-this-mercy.typ note] . → :
+- [ch12-the-matter-drawn-out-into-six-conclusions.typ note] . → :
+- [ch12-the-matter-drawn-out-into-six-conclusions.typ note] . → 
+- [ch12-the-matter-drawn-out-into-six-conclusions.typ note] . → :
+- [ch12-the-matter-drawn-out-into-six-conclusions.typ note] . → 
+- [ch12-the-matter-drawn-out-into-six-conclusions.typ note] . → :
+- [ch12-the-matter-drawn-out-into-six-conclusions.typ note] . → 
+- [ch12-the-matter-drawn-out-into-six-conclusions.typ note] . → :
+- [ch13-christ-is-so-mild-that-yet-he-will-rule.typ note] . → :
+- [ch13-christ-is-so-mild-that-yet-he-will-rule.typ] . → :
+- [ch13-christ-is-so-mild-that-yet-he-will-rule.typ] . → 
+- [ch13-christ-is-so-mild-that-yet-he-will-rule.typ] . → :
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → 
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → 
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] , → 
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → 
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → 
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → 
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → 
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → 
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → 
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → 
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → 
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → 
+- [ch15-christs-government-is-victorious.typ note] . → 
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → 
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → 
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → 
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → 
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → 
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → John
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → 
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → 
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch15-christs-government-is-victorious.typ note] . → :
+- [ch16-it-shall-openly-appear.typ note] . → 
+- [ch16-it-shall-openly-appear.typ note] . → :
+- [ch16-it-shall-openly-appear.typ note] . → 
+- [ch16-it-shall-openly-appear.typ note] . → :
+- [ch16-it-shall-openly-appear.typ note] . → :
+- [ch16-it-shall-openly-appear.typ note] . → :
+- [ch17-set-up-by-christ-alone.typ note] . → :
+- [ch17-set-up-by-christ-alone.typ note] . → :
+- [ch17-set-up-by-christ-alone.typ note] . → 
+- [ch17-set-up-by-christ-alone.typ note] . → :
+- [ch17-set-up-by-christ-alone.typ note] . → :
+- [ch17-set-up-by-christ-alone.typ note] . → :
+- [ch17-set-up-by-christ-alone.typ note] . → 
+- [ch17-set-up-by-christ-alone.typ note] . → :
+- [ch17-set-up-by-christ-alone.typ note] . → :
+- [ch17-set-up-by-christ-alone.typ note] . → :
+- [ch18-not-without-fighting.typ note] . → :
+- [ch18-not-without-fighting.typ note] . → 
+- [ch18-not-without-fighting.typ note] . → :
+- [ch18-not-without-fighting.typ note] . → 
+- [ch18-not-without-fighting.typ note] . → :
+- [ch18-not-without-fighting.typ note] . → 
+- [ch18-not-without-fighting.typ note] . → :
+- [ch18-not-without-fighting.typ note] . → 
+- [ch18-not-without-fighting.typ note] . → :
+- [ch19-conclusion-and-general-application.typ note] . → 
+- [ch19-conclusion-and-general-application.typ note] . → :
+- [ch19-conclusion-and-general-application.typ note] . → :
+- [ch19-conclusion-and-general-application.typ note] . → 
+- [ch19-conclusion-and-general-application.typ note] . → :
+- [ch19-conclusion-and-general-application.typ note] . → 
+- [ch19-conclusion-and-general-application.typ note] . → :
+- [ch19-conclusion-and-general-application.typ note] . → :
+- [ch19-conclusion-and-general-application.typ note] . → 
+- [ch19-conclusion-and-general-application.typ note] . → :
+- [ch19-conclusion-and-general-application.typ note] . → 
+- [ch19-conclusion-and-general-application.typ note] . → :
+- [ch19-conclusion-and-general-application.typ note] . → :
+- [ch19-conclusion-and-general-application.typ note] . → 
+- [ch19-conclusion-and-general-application.typ] . → 
+- [ch19-conclusion-and-general-application.typ] . → :
+
+## case
+
+- holy → Holy (×2)
+- THE → The
+- TO → To
+- christians → Christians
+
+## spelling
+
+- then → than (×55)
+- wch → which (×9)
+- 2 → 2. (×4)
+- than → then (×4)
+- 2 → 2: (×3)
+- 3 → 3. (×3)
+- 4 → 4. (×3)
+- Mat → Matt (×3)
+- wth → with (×3)
+- 15 → 15: (×2)
+- James → Jas (×2)
+- Joh → John (×2)
+- Kings → Kgs (×2)
+- 1 → 1.
+- 13 → 13:
+- 40 → 40:
+- 5 → 5.
+- 6 → 6.
+- Caution → Caution.
+- Isay → Isa
+- Jonas → Jonah
+- Math → Matt
+- Psa → Ps
+- Psal → Ps
+- braised → bruised
+- enccuragements → encouragements
+- heard → hard
+- humane → human
+- nov → non
+- smoakine → smoking
+- speading → spreading
+- thorough → through
+- through → thorough
+- too → to
+- undestand → understand
+- undiscern'd → undiscerned
+- uot → not
+

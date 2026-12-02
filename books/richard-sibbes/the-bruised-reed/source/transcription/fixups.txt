@@ -1,0 +1,82 @@
+# Places the automatic passes set wrong, read on the 1635 page; exact replacements in the
+# transcription's XML (old ⇒ new), applied last.
+3,<note place="margin">3</note> because it is ment,  &amp; men ⇒ 3. Again, this <hi>judgement</hi> is<note place="margin">3</note> opposed, because it is judgement, &amp; men
+tainted with sinne, of these we are weary ⇒ tainted with sinne, of these if the life of Christ be in us, we are weary
+two dangerous Rocks our natures ⇒ two dangerous Rocks which our natures
+GOD i● Christ ⇒ GOD in Christ
+<hi>Psalmi●ft</hi> ⇒ <hi>Psalmist</hi> oft
+counter pa●es each ⇒ counterpanes each
+# Letters the 1635 copy did not print or the film lost, in margin notes; supplied from the 1630
+# note at the same place (the same reference), recorded as supplied.
+P●a 122. 3 ⇒ P<supplied reason="illegible" resp="#e1630">s</supplied>a 122. 3
+Psa. 8●. 11. ⇒ Psa. 8<supplied reason="illegible" resp="#e1630">6</supplied>. 11.
+5 Conclu●ion. ⇒ 5 Conclu<supplied reason="illegible" resp="#e1630">s</supplied>ion.
+Psa. 14●. 1. ⇒ Psa. 14<supplied reason="illegible" resp="#e1630">4</supplied>. 1.
+1 Co●. 6. 2. ⇒ 1 Co<supplied reason="illegible" resp="#sense">r</supplied>. 6. 2.
+Sa●han foyled. ⇒ Sa<supplied reason="illegible" resp="#sense">t</supplied>han foyled.
+<hi>Without me<note place="margin">Ioh. 15.</note> you can doe nothing,</hi> hee doth not say, You ⇒ <hi>Without me you</hi><note place="margin">Ioh. 15.</note> Apostles that are in state of grace <hi>can doe nothing:</hi> hee doth not say, You
+asS S. <hi>Peter,</hi> ⇒ as S. <hi>Peter,</hi>
+# Readings the OCRs shared (Kraken's vv for w, b for h, f for long s), read on the page.
+<hi>dead with Cbrist,</hi> ⇒ <hi>dead with Christ,</hi>
+from Chriist. Since ⇒ from Christ. Since
+<hi>Quencb not the Spirit.</hi> ⇒ <hi>Quench not the Spirit.</hi>
+in heayenly things ⇒ in heavenly things
+be otbervise, but ⇒ be otherwise, but
+crosse their ovvn desires ⇒ crosse their own desires
+follow the vvars, are ⇒ follow the wars, are
+beare with the vveak.</hi> ⇒ beare with the weak.</hi>
+shall tumn to Christs ⇒ shall turn to Christs
+earthly bufinesse, ⇒ earthly businesse,
+and presumpruous walking ⇒ and presumptuous walking
+what they ares, ⇒ what they are;
+put up alt our suits ⇒ put up all our suits
+for someexcellency in ⇒ for some excellency in
+<hi>braZen Serpent, ⇒ <hi>brazen Serpent,
+a graine of Mustardseed. ⇒ a graine of Mustard seed.
+but Gracein exercise ⇒ but Grace in exercise
+made usto <pb ⇒ made us to <pb
+when men fhall thinke ⇒ when men shall thinke
+# Where an inserted word and the passage after it met at a paragraph's end.
+spring from them. The.</p> <p>first ⇒ spring from them.</p> <p>The first
+<head>The third part.</head> <p>.</p> ⇒ <head>The third part.</head>
+# Word division the TCP keyed wrong and 1635 prints whole (or apart), read on the page.
+not to he a rken unto ⇒ not to hearken unto
+any ofhis attributes ⇒ any of his attributes
+command respectin all ⇒ command respect in all
+coldly and so berly to ⇒ coldly and soberly to
+# Lines over vowels the OCRs missed (the page has upō), and an italic h read as b.
+taken upo him ⇒ taken upō him
+stamped upo things ⇒ stamped upō things
+<hi>Ionas</hi>. cryes ⇒ <hi>Ionas</hi> cryes
+that is, with<hi rend="sup">th</hi> <pb ⇒ that is, w<hi rend="sup">th</hi> <pb
+takes away this objection,.</p> ⇒ takes away this objection.</p>
+remember these 1. Rules 2. Signes..</p> ⇒ remember these 1. Rules. 2. Signes.</p>
+by the understanding. But; God hath ⇒ by the understanding. But God hath
+# Found by the measured sample (work/the-bruised-reed/measure): specks taken for stops.
+Hereupon Saint. <hi>Iames</hi> ⇒ Hereupon Saint <hi>Iames</hi>
+case of, sicknesse ⇒ case of sicknesse
+for them than he: A ⇒ for them than he; A
+# Long s keyed as f in the TCP, and the italic h the OCRs read as b, read on the 1635 page
+# (found by the Grosart comparison, work/the-bruised-reed/grosart).
+pierced with their finnes; ⇒ pierced with their sinnes;
+and the foule of their soules ⇒ and the soule of their soules
+by the immortall feed of the spirit, ⇒ by the immortall seed of the spirit,
+no longer safe, then wife to present ⇒ no longer safe, then wise to present
+17.</note> be prepares the heart</hi> ⇒ 17.</note> he prepares the heart</hi>
+upon the Crosse, bee was content ⇒ upon the Crosse, hee was content
+bee one as bee and the Father ⇒ bee one as hee and the Father
+The sharpest conflict we the soule ⇒ The sharpest conflict w<hi rend="sup">ch</hi> the soule
+yet it we strive, he will ⇒ yet if we strive, he will
+<hi>Christ will rule, til bee hath ⇒ <hi>Christ will rule, til hee hath
+dead stocke of <hi>lesse,</hi> ⇒ dead stocke of <hi>Iesse,</hi>
+<closer>Amen.</closer> ⇒ <closer><salute>Amen.</salute></closer>
+# From the full close read (fullread/*.jsonl), the findings by notes, set by hand.
+mouth of the Oxe:<note ⇒ mouth of the Oxe;<note
+<p>These things premised,<note ⇒ <p>These things premised<note
+our prayers though weake, 1,<note ⇒ our prayers though weake, 1.<note
+<p>This were good comfort,<note ⇒ <p>This were good comfort;<note
+<hi>They shall proceed<note ⇒ <hi>They shall proceede<note
+is death,</hi> he locketh<note ⇒ is death,</hi> he looketh<note
+(almost) invincible infirmities, as ⇒ (almost) invincible infirmities,<note place="margin"><hi>A necessitatibus meis, libera me Domine.</hi> Aug.</note> as
+no danger in through dealing. ⇒ no danger in through-dealing.
+spirit of Illumination, there goeth ⇒ spirit of Illumination, there goeth (
