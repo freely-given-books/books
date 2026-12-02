@@ -1,0 +1,27 @@
+# Release record of The Bruised Reed and Smoking Flax: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, richard-sibbes/the-bruised-reed/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Sibbes's The Bruised Reed and Smoking Flax in the words and italics of the 1635 printing, the last of his lifetime and the fullest text, with his enlargements of 1631-35: our own transcription from the page images, made from the EEBO-TCP text of the first edition (1630), in modern spelling."
+
+[[source]]
+file = "source/bruised-reed-1635.tcp.xml"
+description = "Our transcription of the 1635 printing (London: M.F. for R. Dawlman, 1635) (CC0): the 1630 TCP text corrected to the 1635 page word by word, with every passage, word and margin note 1635 adds read from the page images; where the 1635 film is unreadable, the 1630 reading is marked as supplied. Method and accuracy: source/transcription-report.md"
+url = "https://archive.org/details/bim_early-english-books-1475-1640_the-bruised-reed-and-smo_sibbes-richard_1635"
+sha256 = "601e11352694fc374e004b21ed45b3f80ed592e339cadb5f437c398d4ad54497"
+
+[[source]]
+file = "source/A12171.witness.xml"
+description = "EEBO-TCP A12171: The Bruised Reede, and Smoaking Flax (London, 1630; STC 22479), the first edition (CC0), keyed from EEBO image set 2554: the starting text of our transcription, kept untouched as a witness: source/SOURCES.md"
+url = "https://github.com/textcreationpartnership/A12171"
+sha256 = "89497fe6c95628ba4634234598ae16198da47a74b64c2d239ca1fdee50855406"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The 1630, 1631 (second, enlarged), 1631 (third) and 1632 (fourth) printings, EEBO microfilm on archive.org: where Sibbes's enlargements first appear, and the 1632 title page that stands for the one the 1635 film lacks: source/SOURCES.md"
+url = "https://archive.org/details/bim_early-english-books-1475-1640_the-bruised-reede-and-s_sibbes-richard_1632"
+
+[[witness]]
+description = "The Complete Works of Richard Sibbes, ed. A. B. Grosart, vol. 1 (Edinburgh: Nichol, 1862), archive.org OCR; prints the 1635 text with the earlier readings in notes; places to look only"
+url = "https://archive.org/details/completeworksofr01sibbuoft"
