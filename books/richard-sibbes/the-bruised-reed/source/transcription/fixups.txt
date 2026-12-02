@@ -30,7 +30,6 @@ earthly bufinesse, ⇒ earthly businesse,
 and presumpruous walking ⇒ and presumptuous walking
 what they ares, ⇒ what they are;
 put up alt our suits ⇒ put up all our suits
-<hi>marries ber in mercy.</hi> ⇒ <hi>marries her in mercy.</hi>
 for someexcellency in ⇒ for some excellency in
 <hi>braZen Serpent, ⇒ <hi>brazen Serpent,
 a graine of Mustardseed. ⇒ a graine of Mustard seed.
@@ -71,3 +70,11 @@ yet it we strive, he will ⇒ yet if we strive, he will
 <hi>Christ will rule, til bee hath ⇒ <hi>Christ will rule, til hee hath
 dead stocke of <hi>lesse,</hi> ⇒ dead stocke of <hi>Iesse,</hi>
 <closer>Amen.</closer> ⇒ <closer><salute>Amen.</salute></closer>
+# From the full close read (fullread/*.jsonl), the findings by notes, set by hand.
+mouth of the Oxe:<note ⇒ mouth of the Oxe;<note
+<p>These things premised,<note ⇒ <p>These things premised<note
+our prayers though weake, 1,<note ⇒ our prayers though weake, 1.<note
+<p>This were good comfort,<note ⇒ <p>This were good comfort;<note
+<hi>They shall proceed<note ⇒ <hi>They shall proceede<note
+is death,</hi> he locketh<note ⇒ is death,</hi> he looketh<note
+(almost) invincible infirmities, as ⇒ (almost) invincible infirmities,<note place="margin"><hi>A necessitatibus meis, libera me Domine.</hi> Aug.</note> as

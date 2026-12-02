@@ -198,6 +198,13 @@ def main():
             j = t["i"] + 1
             while j < len(toks) and toks[j]["kind"] == "p" and toks[j]["node"] is t["node"] and toks[j]["attr"] == t["attr"] and not toks[j]["sp"]:
                 t = toks[j]; j += 1
+            node = t["node"]
+            if t["attr"] == "text" and tcptok.local(node) == "hi" and len(node) == 0 and \
+                    not (node.text or "")[t["b"]:].strip():
+                # the anchor ends an italic run: the addition goes after it, not inside it
+                t = dict(t, attr="tail", a=0, b=0)
+                if node.tail is None:
+                    node.tail = ""
             add(t, t["b"], t["b"], " " + text, f"addition {s['id']} after {t['s']!r}", 3)
         s["region_ocr"] = r["ocr"]
     in_addition = {tuple(x) for s in specs for x in s.get("region_ocr", [])}

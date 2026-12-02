@@ -5,6 +5,7 @@ set -e
 W=/home/courtney/Projects/fgbooks/wt-bruised-reed
 B=$W/books/richard-sibbes/the-bruised-reed
 PY=$W/colophon/.venv/bin/python
+$PY /home/courtney/Projects/fgbooks/work/the-bruised-reed/scripts/macrons.py
 cd $B/source
 $PY $W/colophon/build_tei.py bruised-reed-1635.tcp.xml the-bruised-reed.tei.xml
 rm -f ../chapters/typ/*.typ

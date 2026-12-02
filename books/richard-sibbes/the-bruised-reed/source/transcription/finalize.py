@@ -49,6 +49,14 @@ def _stops(m):
     keep = "." if nxt and nxt.group(1).isupper() and "Wee must" not in xml[m.end():m.end() + 40] else ","
     return keep + m.group(1)
 xml = re.sub(r"(?<![&a-z]c)[,.]((?:\s*<(?!/?p\b)[^>]+>)*)\s*[.,](?=\s)", _stops, xml)
+xml = xml.replace("<hi/>", "")
+# the full close read's findings (fullread/*.jsonl), each read on the 1635 page
+import sys
+sys.path.insert(0, str(Path(__file__).parent))
+import fullread_apply
+_log = []
+xml = fullread_apply.apply(xml, _log)
+(W / "t1635/fullread-log.txt").write_text("\n".join(_log) + "\n")
 x = xml
 # a line over a vowel as the TCP encodes it, so the machine pass expands it (MACRON_M: n or m)
 import unicodedata

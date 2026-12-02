@@ -43,7 +43,7 @@ for _name, _file in (("LOWERCASE_COMMON_NOUNS", "nouns.py"), ("SPELLING", "spell
 
 # Lines over a vowel that stand for m (build_tei.py --list); every other one is n. Decided by
 # the word each makes (comfort, pompous, them), "thē" by its sentence (them / then).
-MACRON_M = {3, 9, 12, 16, 17, 24, 25, 26, 30, 31, 32, 33, 36, 38, 40, 44, 45, 49, 55, 58, 59, 60, 61, 63, 65, 69, 70, 73, 74, 85, 89, 95, 99, 100, 101, 109, 110, 111, 116, 117, 120, 121, 123, 128, 129, 132, 135, 140, 141, 142, 144, 146, 150, 153, 154}
+MACRON_M = {8, 11, 15, 16, 23, 24, 25, 29, 30, 31, 34, 36, 38, 42, 43, 47, 53, 56, 57, 58, 59, 61, 63, 67, 68, 71, 72, 83, 87, 93, 98, 99, 100, 108, 109, 110, 115, 117, 120, 121, 122, 124, 129, 130, 133, 136, 142, 143, 144, 146, 148, 149, 153, 156, 157}
 
 PART_1 = "Part I: Christ Will Not Break the Bruised Reed"
 PART_2 = "Part II: Nor Quench the Smoking Flax"

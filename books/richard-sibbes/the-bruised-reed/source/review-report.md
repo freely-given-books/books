@@ -6,7 +6,7 @@
 | spacing | 219 |
 | emendation | 170 |
 | note | 134 |
-| spelling | 91 |
+| spelling | 89 |
 | italic | 9 |
 | case | 4 |
 
@@ -460,7 +460,7 @@
 
 ## spelling
 
-- then → than (×53)
+- then → than (×51)
 - wch → which (×9)
 - 2 → 2: (×3)
 - Mat → Matt (×3)
