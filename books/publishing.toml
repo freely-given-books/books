@@ -55,6 +55,13 @@ year = 1665
 description = "Written in Bedford jail, Bunyan's treatise on Paul's hope, that there shall be a resurrection of the dead, both of the just and unjust. He proves the rising of the body from Scripture, shows how the saints will rise and give their account and the wicked come out of their graves, and then sets the great judgment before the reader: the books opened, the witnesses heard, the sentence passed, and the final end of all things."
 note = "New book by John Bunyan (already on the site). The text is the 1665 first edition (EEBO-TCP A30200), checked against the page images."
 
+["richard-sibbes/the-bruised-reed"]
+# year: first printed in 1630; this edition's text is the 1635 printing, Sibbes's last revision
+# (the enlarged text of 1631 with later touches); neither the epistle nor the preface is dated
+year = 1630
+description = "Sibbes's sermons on Matthew 12:20, \"A bruised reed shall he not break, and smoking flax shall he not quench,\" written for weaker Christians. He shows why Christ bruises before he heals, how tenderly he deals with the smallest spark of grace mingled with corruption, how weak believers may know and keep that spark, and why Christ's gentle rule in the heart is sure to prevail until he sends forth judgment unto victory."
+note = "New book by Richard Sibbes (already on the site). The text is the 1635 printing, Sibbes's last and fullest, transcribed from the page images (the EEBO-TCP 1630 text corrected to the 1635 page)."
+
 ["jonathan-edwards/sinners-in-the-hands-of-an-angry-god"]
 year = 1741
 description = "\"Their foot shall slide in due time.\" - Deuteronomy 32:35.\nThe sword of divine justice is every moment brandished over their heads, and it is nothing but the hand of arbitrary mercy, and God's mere will, that holds it back."

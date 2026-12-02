@@ -40,7 +40,7 @@
   // the book's text as it heads the edition (chapters/typ): set to the edition's wording
   epigraph: [
     A bruised reed shall he not break, and smoking flax shall he not quench,
-    till he send forth judgment unto victory.
+    till he send forth judgment into victory.
   ],
   epigraph-source: [Matthew 12:20],
 )

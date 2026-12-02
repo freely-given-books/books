@@ -1,0 +1,387 @@
+# Region readings on the 1635 page (regions.json key: the printed words for the TCP's span; "=" keeps
+# the TCP; "-" nothing: the TCP words are not printed in 1635, or the OCR's extra words are not text).
+a255: against
+t472: =
+t563: -
+t634: =
+t735: governmēt
+t850: the church
+t907: =
+t910: =
+t921: These
+t965: stād
+t1026: heads
+t1122: honouring
+t1147: =
+t1258: =
+t1261: =
+t1318: =
+t1324: =
+t1399: =
+t1540: =
+t1590: =
+t1778: were boūd hand
+t1805: =
+a2027: -
+t2097: which
+t2236: =
+t2437: broght
+t2544: =
+t2738: =
+t2743: Christians
+t2760: chāge
+t2808: with variety of
+t2819: =
+t2876: sentēce of
+t2896: otherwise they stād
+t2921: =
+t2944: =
+t3131: =
+t3200: duty. It
+t3273: =
+t3324: =
+t3446: =
+t3575: w<hi rend="sup">ch</hi> if it
+t3594: =
+t3655: -
+t3684: C
+t3697: C
+t3703: C
+t3714: C
+t4749: between
+t5117: cōfort
+t5232: =
+a5299: -
+t5344: -
+t5396: -
+t5451: smoking
+t5474: quēch
+t5635: cōpared
+t5644: 1.
+a5733: in
+a5806: is
+t5877: =
+a5947: as
+t5957: -m
+t6023: =
+t6350: =
+a6492: doe not
+t6496: -
+t6552: -m
+t6557: Hezekiah cōplaines
+t6864: Husbād
+t6927: =
+t6942: =
+t6975: which
+t6986: -m
+t7115: never turnd
+t7190: =
+a7310: hee dyed
+t7330: save us, w<hi rend="sup">ch</hi>
+t7409: cōpassion
+t7431: =
+t8155: with
+t8497: =
+t8567: cōvinceth
+a8656: 1
+t8816: God to
+t8919: =
+t9045: for sinne, then
+t9284: -m
+t9324: whēce
+t9403: =
+t9554: cōfort then
+t9631: =
+t9671: -m
+t9776: =
+a9957: -
+t9973: =
+t10063: We see
+t10285: enforce further
+t10378: -m
+t10752: uncomely maner
+t10778: -m
+t10791: -m
+t10811: -m
+t10921: -m
+t10944: =
+t11042: smoak with
+t11081: Rocks
+a11125: that is
+t11181: differēt
+t11184: thēselves
+a11341: in
+t11360: Whē
+t11406: =
+t11417: =
+t11496: quēched
+t11731: =
+t11841: to be
+t11845: -m
+t11933: =
+t12136: wāts
+t12260: -
+t12302: thēselves
+t12514: heard-hearted
+t12519: -
+t12746: violēt
+t12818: -m
+t12877: =
+t13168: to be
+t13241: =
+a13292: we
+t13294: -
+t13326: Ministers
+t13352: thēselves to
+a13354: -
+a13495: most
+t13541: withstāding
+t13672: do not
+t13775: =
+t13996: =
+t14277: =
+t14309: =
+t14488: tabernacle
+t14608: =
+t14644: =
+t14681: contēperation
+t14725: =
+t14748: trāple
+t14854: Oftentimes
+t14985: Loosenesse
+a15205: towards others
+t15299: indifferēt
+t15341: judgments of men
+t15496: to GOD
+a15748: -
+t16045: =
+a16170: 1.
+a16171: 2. Signes.
+t16201: =
+t16321: =
+t16507: Elemēt
+t16915: and others, when
+t17037: =
+a17239: -
+t17437: understāding
+t17552: -
+t17600: prevailig of
+t17620: =
+t18093: sever between
+a18100: that
+a18374: and
+t18618: between
+t18660: Elemēts
+t18724: a sleep
+t19022: =
+t19325: -m
+t19521: to sin
+t19533: punishmēt
+t19587: hād
+a19624: to
+t19636: judgment
+t19721: themselves
+t19776: wherein Garlike hath beene
+t19966: =
+t20455: evidēce
+t20468: cōbersome
+t20593: =
+t20712: O I
+t20752: -m
+t20796: from God
+t20879: =
+t20986: -m
+t21060: -m
+t21081: Aske
+t21097: =
+t21432: =
+a21436: -
+a21480: -
+t21485: =
+t21516: =
+t21519: yet endevour
+a21538: -
+t21541: =
+t21548: =
+t21557: which
+t21665: untowardnesse. Corruption
+a21804: that
+a21832: -
+t21849: which
+t21858: -m
+t22155: -m
+t22260: cōtagious
+t22518: =
+a22624: desired
+t22760: Neither doe discouragements come
+t22868: =
+t22873: =
+t23099: -m
+t23168: =
+t23316: judgment
+a23352: 4.
+t23434: sick man
+t23536: Notwithstāding
+t23666: sentēce
+t23858: -m
+a24034: -
+t24073: =
+t24127: of CHRIST
+t24260: so CHRIST finds
+t24410: dāned
+t24649: =
+t24732: strēgth
+a24841: -
+t24906: =
+t24935: towards other
+a25231: -
+t25287: If GOD
+t25336: =
+t25348: of GODS
+t25359: =
+t25368: =
+t25388: Mariners
+t25841: of CHRIST
+t25908: alluremēt
+t26157: =
+t26240: =
+t26552: -
+t26563: -
+t27025: =
+t27133: than GOD
+t27174: =
+t27559: =
+t28411: =
+a28536: -
+a28577: But
+t29071: tēporall
+t29359: =
+a29463: HEAD:The third part.
+t29542: governmēt
+t29590: =
+t29730: =
+t29747: =
+a29820: -
+t29834: Gods Spirit
+t29901: repentāce
+t29912: after-wisdome
+t29925: lāguages
+t29978: =
+t30165: consciēce
+a30243: -
+a30278: The
+t30349: =
+t30710: =
+t30863: =
+t30920: cōtrary
+t31019: knowledge
+t31035: =
+t31184: =
+t31477: =
+t31711: to encline
+t31727: shall clearely
+t31921: without
+t31982: hath set
+t32200: =
+a32373: But
+t32383: whensoever
+t32482: -
+t32896: =
+t33450: only
+t33693: =
+t33767: works of the
+t33843: Sun breakes
+t33905: =
+t34040: conform us
+t34072: which
+t34150: =
+t34433: =
+t34698: =
+t34900: perfection, being
+t35254: with
+a35312: -
+t35537: to be
+t35646: all Christs
+t35740: reasons fetcht frō
+t36086: cases which touch
+t36352: own Grace
+t36380: whē the Spirit
+t36417: =
+t36801: touch upō
+a37106: -
+t37322: overcōmeth
+t37379: which
+t37384: =
+t37408: cōception
+t37433: gracious temper in us
+t37651: unto us. 5
+t37736: oppositiō
+t38442: -
+a39005: our endeavour should be
+t39144: man, to
+t39548: cleare
+t39781: =
+a39810: -
+a39850: -
+t40040: wil suffer
+a40055: away
+t40064: Christ is
+t40071: =
+t40084: =
+a40294: -
+t40828: =
+t41146: Without
+a41298: this
+t41311: selfe-confidence
+t41423: to rely
+t41461: lesser
+t41574: worke out
+t41681: allurements
+t42132: corruption
+t42233: =
+t42538: worldly minded
+t42573: Truth it
+t42705: =
+a42711: -
+t42714: take upon thē
+t42796: =
+a42801: -
+a42806: -
+a42836: even
+a42852: -
+t42872: which
+t43014: cōmeth
+t43094: =
+a43337: -
+t43347: -
+t43479: strength to
+t43486: =
+a43516: -
+t43520: =
+t43570: Captaine, nor
+t43656: cōfortable
+t43699: -
+t43786: alwayes
+t43799: shal be
+t44077: hell; that
+t44100: betweene
+t44438: cōfort
+t44465: =
+t44476: to help
+a44537: alwayes
+t44672: cōspiracie
+a45005: -
+t45008: =
+t45034: =
+t45038: =
+a45042: -
+a45079: -
+t45083: =
+t45118: =
+t45244: Luther ingenuously cōfessed
+t45283: =
+a45288: -
+t45315: =
+a45319: -
+t45329: encouragement
+t45552: -
