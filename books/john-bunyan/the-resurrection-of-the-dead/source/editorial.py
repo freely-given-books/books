@@ -123,5 +123,7 @@ REPORT_NOTES = []
 EPUB = {"title": "The Resurrection of the Dead and Eternal Judgment", "author": "John Bunyan",
         "file": "the-resurrection-of-the-dead.epub", "front": "ebook-front.html",
         "cover": "cover.typ",
-        "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["the-resurrection-of-the-dead.typ"]
+        "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "the-resurrection-of-the-dead-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["the-resurrection-of-the-dead.typ", "the-resurrection-of-the-dead-modern.typ"]
