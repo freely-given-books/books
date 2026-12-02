@@ -31,6 +31,8 @@ ITALIC_SENTENCE_QUIRK = False
 TYPST_ENUM = None
 OUTLINE_MARKS = True      # the outline marks layout (EDITION-RULES 4)
 CLOSER_PLAIN = True       # the valediction and the name, "Yours Honors ... Richard Sibbes.", set right as one
+MODERNIZE_NOTES = True    # margin notes in the reading spelling, as the body (the editor, 2026-12-01)
+LATIN_RUNS = True         # Latin notes and runs left as printed
 
 # The title page (the 1632 one: the 1635 film lacks it) and the printed table of contents are
 # the print's, not the edition's (EDITION-RULES 6).

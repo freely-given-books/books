@@ -16,5 +16,8 @@ $PY colophon/refstyle.py books/richard-sibbes/the-bruised-reed --write --report 
 cd $B/chapters/typ
 sed -i -e 's/the holy Ghost/the Holy Ghost/g' -e 's/\bwch\b/which/g' -e 's/\bwth\b/with/g' *.typ
 python3 /home/courtney/Projects/fgbooks/work/the-bruised-reed/review/review_edits.py
+[ -n "$STOP_BEFORE_NUMBERS" ] && exit 0
+python3 /home/courtney/Projects/fgbooks/work/the-bruised-reed/review/numbers.py
 python3 /home/courtney/Projects/fgbooks/work/the-bruised-reed/review/gen_numerals.py
+cd $W && $PY /home/courtney/Projects/fgbooks/work/the-bruised-reed/review/levels.py
 cd $W && ./fgb sync the-bruised-reed > /home/courtney/Projects/fgbooks/work/the-bruised-reed/sync.log 2>&1 && ./fgb check the-bruised-reed 2>&1 | grep -E "^\[|OK|FAIL" || true

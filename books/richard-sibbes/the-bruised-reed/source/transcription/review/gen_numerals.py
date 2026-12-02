@@ -8,6 +8,9 @@ from pathlib import Path
 B = Path("/home/courtney/Projects/fgbooks/wt-bruised-reed/books/richard-sibbes/the-bruised-reed/chapters/typ")
 NOTE = re.compile(r"#footnote\[(\d+)[.,]?\]")
 ORD = re.compile(r"^(\(?\d+[.,)]?|first|secondly|thirdly|fourthly|fifthly|fiftly|sixthly|lastly|again|and (first|secondly|thirdly|fourthly)|\d)", re.I)
+# paragraphs whose first margin numeral counts a list inside the paragraph, not the paragraph
+# (read on the 1635 page): the numeral is dropped, not moved into the text
+DROP = ("This bruised reed is a", "Now for the second", "Two things trouble the peace")
 edits = []
 for f in sorted(B.glob("*.typ")):
     for para in f.read_text().split("\n\n"):
@@ -17,7 +20,12 @@ for f in sorted(B.glob("*.typ")):
         plain = re.sub(r"#footnote\[[^\]]*\]|#emph\[|\]", "", para)
         first = NOTE.search(para)
         lead = ORD.match(plain.strip())
-        if not lead and first.start() < 150:
+        # the number printed in the text just before the note as well ("so far as. 1 We may"):
+        # the note repeats it, and is dropped
+        before = re.sub(r"#footnote\[[^\]]*\]|#emph\[|\]", "", para[:first.start()])[-35:]
+        inline = re.search(r"(^|[\s,(])" + first.group(1) + r"[.,]?(\s|$)", before) \
+            and not re.match(r"And " + first.group(1) + r"\.", plain)    # "And 3. Those": the point's own
+        if not lead and first.start() < 150 and not inline and not plain.startswith(DROP):
             new = f"{first.group(1)}\\. " + para[:first.start()] + para[first.end():]
             new = NOTE.sub("", new)
         else:
