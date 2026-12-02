@@ -15,7 +15,7 @@
 1st. Personal#linebreak()
 2nd. Perpetual#linebreak()
 3rd. Perfect#linebreak()
-4th. from a perfect heart. It requires this under a terrible curse and gives no strength. It is a severe taskmaster like #emph[Pharaoh’s], requiring the whole tally but giving no straw. Christ comes with blessing after blessing even upon those whom #emph[Moses] had cursed, and with healing balm for the wounds #emph[Moses] had made.]]
+4th. from a perfect heart. It requires this under a most terrible curse and gives no strength. It is a severe taskmaster like #emph[Pharaoh’s], requiring the whole tally but giving no straw. Christ comes with blessing after blessing even upon those whom #emph[Moses] had cursed, and with healing balm for the wounds #emph[Moses] had made.]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[The same duties are required in both covenants, such as #emph[to love the Lord with all our hearts and with all our souls], and so on. In the covenant of works this must be taken in its strictest sense. But under the covenant of grace it is taken as a sincere endeavor in proportion to the grace received. So we must understand it of #emph[Josiah] and others when it is said that they #emph[loved God with all their hearts], and so on. It must have the gentler sense the gospel gives it.]]
 

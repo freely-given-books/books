@@ -86,7 +86,11 @@
   #set text(tracking: -0.01em)
   #include "chapters/modern/ch14-government-joined-with-judgment-and-wisdom.typ"
 ]
-#include "chapters/modern/ch15-christs-government-is-victorious.typ"
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.005em)
+  #include "chapters/modern/ch15-christs-government-is-victorious.typ"
+]
 #metadata[It Shall Openly Appear] <short>
 #include "chapters/modern/ch16-it-shall-openly-appear.typ"
 #metadata[Set Up by Christ Alone] <short>
