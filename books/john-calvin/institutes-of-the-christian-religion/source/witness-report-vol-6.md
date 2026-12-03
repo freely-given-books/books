@@ -382,3 +382,17 @@ Beveridge note has anything appended:
 {"file": "book-4-chapter-20.typ", "anchor": "§31 fraudulently", "ccel": "fradulently", "1845": "fraudulently", "proposed": "fraudulently", "page": 553, "kind": "d", "confidence": "high"}
 {"file": "book-4-chapter-17.typ", "anchor": "§20 will be to begin (digit 1 for l)", "ccel": "course wil1 be", "1845": "course will be", "proposed": "course will be", "page": 409, "kind": "d", "confidence": "high"}
 ```
+
+## Later (2026-11-30)
+
+Found while making the Modern English; each read on the 1845 page images (vol. 3, image = printed page + 4).
+
+Typing slips, now set as 1845 prints them:
+- IV.17 §26: "advent of’ the Spirit" → "advent of the Spirit" (III.420).
+- IV.18 §5 note: "Luke 10:22, Heb 1:1" → "Luke 10:22; Heb 1:1".
+- IV.19 note: "Rom 1:4, 8:15" → "Rom 1:4; 8:15".
+
+Errors in the 1845 print itself, corrected:
+- IV.14 §16: "follow the latter" → "follow the letter" (III.315; Latin *literam sequi*).
+- IV.17 summary 26: "declaration that he would always be in the world" → "would not always be" (III.388; §26 itself and Matt 26:11 have "not").
+- The 1560 French and the canon-law citations in Beveridge's notes: "demeura" → "demeurer"; "mensonges" → "mensongeres"; "le verité" → "la verité"; "aux cœur" → "aux cœurs"; "a leur cauteles" → "a leurs"; "que leur successeurs" → "leurs"; "n’aucun authorite … longeur" → "n’aucune … longueur"; "il ne sont" → "ils ne sont"; "ete trompé du" → "trompés"; "Fermissime" → "Firmissime"; "allegatim" → "allegatur"; "Ostier." → "Ostiar.".

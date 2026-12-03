@@ -86,9 +86,25 @@ PAGEFIT = {
                 "book-1-chapter-11.typ": "0.005em", "book-1-chapter-12.typ": "-0.005em"},
     (2, False): {"book-2-argument.typ": "-0.01em", "book-2-chapter-04.typ": "-0.01em", "book-2-chapter-05.typ": "-0.01em",
                  "book-2-chapter-06.typ": "-0.01em", "book-2-chapter-10.typ": "-0.01em", "book-2-chapter-16.typ": "0.005em"},
+    (2, True): {"book-2-chapter-03.typ": "-0.01em", "book-2-chapter-04.typ": "-0.01em",
+                "book-2-chapter-06.typ": "-0.01em", "book-2-chapter-16.typ": "-0.005em"},
+    (3, True): {"book-3-chapter-04.typ": "-0.005em", "book-3-chapter-05.typ": "-0.005em",
+                "book-3-chapter-07.typ": "-0.005em", "book-3-chapter-08.typ": "-0.005em",
+                "book-3-chapter-09.typ": "-0.01em"},
     (4, False): {"book-3-chapter-11.typ": "-0.01em", "book-3-chapter-20.typ": "-0.005em"},
     (5, False): {"book-4-chapter-12.typ": "-0.01em"},
     (6, False): {"book-4-chapter-20.typ": "-0.005em"},
+}
+
+MODERN_SHORT = {
+    "vol-2/book-2-chapter-03.typ": "Chapter 3: Everything from Man’s Corrupt Nature Is Damnable",
+    "vol-2/book-2-chapter-12.typ": "Chapter 12: Christ Had to Become Man",
+    "vol-3/book-3-chapter-02.typ": "Chapter 2: Faith",
+    "vol-3/book-3-chapter-04.typ": "Chapter 4: Penance as the Schoolmen Explain It",
+    "vol-3/book-3-chapter-05.typ": "Chapter 5: Indulgences and Purgatory",
+    "vol-3/book-3-chapter-08.typ": "Chapter 8: Bearing the Cross",
+    "vol-3/book-3-chapter-09.typ": "Chapter 9: Meditating on the Future Life",
+    "vol-3/book-3-chapter-10.typ": "Chapter 10: How to Use This Life and Its Comforts",
 }
 
 
@@ -136,7 +152,10 @@ def print_book(n, files, modern=False):
         if f["file"].split("/", 1)[1] in fit:
             inc = ("// page fit (print_check's page warning): letter spacing adjusted\n"
                    f"#[\n  #set text(tracking: {fit[f['file'].split('/', 1)[1]]})\n  {inc}\n]")
-        lines += [f"#metadata[{f.get('short') or f['title']}] <short>", inc, ""]
+        short = f.get("short") or f["title"]
+        if modern:
+            short = MODERN_SHORT.get(f["file"], short)
+        lines += [f"#metadata[{short}] <short>", inc, ""]
     (BOOK / f"institutes-vol-{n}{'-modern' if modern else ''}.typ").write_text("\n".join(lines))
 
 
