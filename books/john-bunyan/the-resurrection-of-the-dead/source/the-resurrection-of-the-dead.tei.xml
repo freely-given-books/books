@@ -93,7 +93,7 @@
          </textClass>
       </profileDesc>
       <revisionDesc>
-         <change xml:id="review" when="2026-12-01" who="#editor">Enriched edition built from the TCP file and the reviewed Typst chapters.</change>
+         <change xml:id="review" when="2026-12-02" who="#editor">Enriched edition built from the TCP file and the reviewed Typst chapters.</change>
          <change>
             <date>2005-02</date>
             <label>TCP</label>Assigned for keying and markup</change>
@@ -278,7 +278,7 @@ confusion, under all the storms and tempests
 I here go through. In a word, this is it that
 hath more awe upon my <choice><orig>Conscience</orig><reg resp="#auto" type="spelling">conscience</reg></choice>, <choice><orig>then</orig><reg resp="#editor" type="spelling">than</reg></choice> all
 the <choice><orig>Laws</orig><reg resp="#auto" type="spelling">laws</reg></choice> of men, with all the penalties they
-inflict. <choice><orig>Vers.</orig><reg resp="#editor" type="reference">Verse</reg></choice> 17. <hi>And herein do I exercise <choice><orig>my
+inflict. <choice><orig>Vers. 17</orig><reg resp="#editor" type="emendation">Verse 16</reg></choice>. <hi>And herein do I exercise <choice><orig>my
 self</orig><reg resp="#editor" type="emendation">myself</reg></choice> to have <choice><orig>alwayes</orig><reg resp="#auto" type="spelling">always</reg></choice> a <choice><orig>Conscience</orig><reg resp="#auto" type="spelling">conscience</reg></choice> void of <choice><orig>offence</orig><reg resp="#auto" type="spelling">offense</reg></choice>,
 both towards God and towards men.</hi>
             </p>
@@ -5832,7 +5832,7 @@ that layeth hold on these more noble <choice><orig>Crea<g ref="char:EOLhyphen"/>
 <pb n="181" facs="tcp:102285:95"/>
 must surely seize on you. The <choice><orig>World</orig><reg resp="#auto" type="spelling">world</reg></choice>
 should be convinced of <choice><orig>Judgment</orig><reg resp="#auto" type="spelling">judgment</reg></choice> then, <hi>because
-the <choice><orig>Prince</orig><reg resp="#editor" type="case">prince</reg></choice> of the <choice><orig>World</orig><reg resp="#auto" type="spelling">world</reg></choice> is judged.</hi> <choice><orig>Joh. 6.</orig><reg resp="#editor" type="emendation">John 16:</reg></choice><choice><orig> </orig><reg resp="#editor" type="spacing"/></choice>8, 9, 10.
+the <choice><orig>Prince</orig><reg resp="#editor" type="case">prince</reg></choice> of the <choice><orig>World</orig><reg resp="#auto" type="spelling">world</reg></choice> is judged.</hi> <choice><orig>Joh. 6.</orig><reg resp="#editor" type="emendation">John 16:</reg></choice><choice><orig> </orig><reg resp="#editor" type="spacing"/></choice>8, 9, <choice><orig>10</orig><reg resp="#editor" type="emendation">10, 11</reg></choice>.
 And that before they came to this condition of
 hearing the eternal sentence rattle in their
 ears; but seeing they did not regard it then,
