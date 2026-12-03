@@ -134,9 +134,15 @@ read cost ~470k Claude tokens. Budget about 100k Claude tokens for this stage.
    45k words). Settle only `"confidence": "high"` flags: on the Resurrection that kept both real faults
    and cut the settling to a quarter. Long-paragraph flags are often window artifacts; check them against
    the whole paragraph.
-4. **Plural marks:** `plurals.py BOOK_DIR` lists every unmarked you/your in a paragraph that carries a you⁺;
+4. **Split sentences (one opus agent, ~90k tokens with the Scripture rows):** if stage 5's split-point
+   verdicts are not complete (Codex left them half done on the Resurrection), give one reader the pairs where
+   the Modern has MORE sentences than the Classic and which are not in the sample, plus `audit-scripture.py`'s
+   rows. Joined sentences are low risk. On the Resurrection this found 4 real faults in 9,000 words (a
+   speaker change lost, "for" dropped twice, a broken-off clause), the best rate of any pass. Also look for
+   Scripture the Classic sets in italics that the Modern leaves unquoted.
+5. **Plural marks:** `plurals.py BOOK_DIR` lists every unmarked you/your in a paragraph that carries a you⁺;
    settle each against the Classic (ye / you to a group, or thou / a polite singular you).
-5. A full read (the old two-pass audit, `assign.py` + `coverage.py` + `references/reader-brief.md`) or the
+6. A full read (the old two-pass audit, `assign.py` + `coverage.py` + `references/reader-brief.md`) or the
    independent assessment (`references/assessment-prompt-example.md`) runs only when the editor says yes to
    a cost estimate.
 
