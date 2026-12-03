@@ -109,7 +109,7 @@ adds its own section below; it never forks the earlier ones). Choices marked
 | sensible (aware, felt) | aware, felt, perceptible |
 | discover (show) | reveal, show |
 | presently (at once) | at once |
-| indifferent (neither good nor bad) | neither good nor bad |
+| things indifferent (*res mediae*, ἀδιάφορα) | things indifferent, kept (the editor, 2026-11-30) |
 | temper (disposition) | disposition, temperament |
 | conversation (conduct) | conduct, way of life |
 | peculiar (one's own) | special, his own, distinctive |
