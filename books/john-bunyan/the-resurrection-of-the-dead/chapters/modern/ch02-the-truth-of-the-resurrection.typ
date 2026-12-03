@@ -34,7 +34,7 @@ A disappointment, I say, in the following ways.
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[Sixthly, if the just do not rise out of their graves, then every grace of God in our souls is defeated too. For though a spirit of devotion can put on a false show of holiness while denying the resurrection, every grace of God in the elect urges them to live as befits the Gospel by pointing to this day. Consider how each one does so.]]
 
-#pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[First, faith looks to this day, as it is written,] “I believed, therefore I have spoken,” and we “also believe and therefore speak, knowing that the One who raised the Lord Jesus will also raise us with Jesus and present us with you#super[+].” 2 Cor 4:13, 14.]]
+#pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[First, it is this that faith looks to, as it is written,] “I believed, therefore I have spoken,” and we “also believe and therefore speak, knowing that the One who raised the Lord Jesus will also raise us with Jesus and present us with you#super[+].” 2 Cor 4:13, 14.]]
 
 #pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Secondly, hope looks to this day.] “We ourselves,” says #emph[Paul,] “who have the firstfruits of the Spirit, groan inwardly as we wait eagerly for our adoption as sons, the redemption of our bodies.” #emph[That is, we expect this by hope.] “But hope that is seen is no hope at all.” Why does a man still hope for what he can already see or has in his possession? Rom 8:23, 24, 25.]]
 
