@@ -7,7 +7,7 @@ The chief purpose of all this is to draw us to welcome Christ’s mild, safe, wi
 Two things greatly trouble Christians’ peace:#linebreak()
 1\. The weaknesses that cling to them.#linebreak()
 2\. The fear of whether they will hold out in the future.#linebreak()
-This text contains a remedy for both. Christ is presented here as a mild Savior to weak men, and his powerful care and love for the future are never interrupted until he brings forth judgment to victory. This is why the means of salvation, the grace produced by those means, and glory, the perfection of grace, so often come under the one name of the kingdom of God. For those he brings to grace by means he will bring to glory by grace.
+This text contains a remedy for both. Christ is presented here as a mild Savior to weak men, and as for the future, his powerful care and love are never interrupted until he brings forth judgment to victory. This is why the means of salvation, the grace produced by those means, and glory, the perfection of grace, so often come under the one name of the kingdom of God. For those he brings to grace by means he will bring to glory by grace.
 
 This makes thoughts of the last judgment comforting to us. He who is then to be our Judge cannot but judge for those who have been ruled by him here, for those he guides by his counsel he brings to glory. If our faith were only as firm as our state in Christ is secure and glorious, what manner of men should we be?
 
