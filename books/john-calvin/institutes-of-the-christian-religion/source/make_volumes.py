@@ -96,6 +96,7 @@ PAGEFIT = {
     (6, False): {"book-4-chapter-20.typ": "-0.005em"},
     (4, True): {"book-3-chapter-17.typ": "-0.005em", "book-3-chapter-21.typ": "-0.005em"},
     (5, True): {"book-4-chapter-01.typ": "-0.01em", "book-4-chapter-02.typ": "-0.005em", "book-4-chapter-10.typ": "-0.01em"},
+    (6, True): {"book-4-chapter-19.typ": "0.005em", "book-4-chapter-20.typ": "-0.005em"},
 }
 
 MODERN_SHORT = {
@@ -130,6 +131,13 @@ MODERN_SHORT = {
     "vol-5/book-4-chapter-11.typ": "Chapter 11: The Jurisdiction of the Church",
     "vol-5/book-4-chapter-12.typ": "Chapter 12: The Discipline of the Church",
     "vol-5/book-4-chapter-13.typ": "Chapter 13: Vows",
+    "vol-6/book-4-chapter-14.typ": "Chapter 14: The Sacraments",
+    "vol-6/book-4-chapter-15.typ": "Chapter 15: Baptism",
+    "vol-6/book-4-chapter-16.typ": "Chapter 16: Paedobaptism",
+    "vol-6/book-4-chapter-17.typ": "Chapter 17: The Lord’s Supper, and the Benefits It Confers",
+    "vol-6/book-4-chapter-18.typ": "Chapter 18: The Popish Mass",
+    "vol-6/book-4-chapter-19.typ": "Chapter 19: The Five Sacraments, Falsely So Called",
+    "vol-6/book-4-chapter-20.typ": "Chapter 20: Civil Government",
 }
 
 
