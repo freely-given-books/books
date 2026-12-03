@@ -157,5 +157,7 @@ REPORT_NOTES = []
 EPUB = {"title": "The Bruised Reed and Smoking Flax", "author": "Richard Sibbes",
         "file": "the-bruised-reed.epub", "front": "ebook-front.html",
         "cover": "cover.typ",
-        "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["the-bruised-reed.typ"]
+        "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "the-bruised-reed-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["the-bruised-reed.typ", "the-bruised-reed-modern.typ"]
