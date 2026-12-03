@@ -33,3 +33,14 @@ url = "https://archive.org/details/worksofjohnbunya02buny"
 [[witness]]
 description = "Monergism's ebook of The Resurrection of the Dead (an Offor-type modernized text), read through the Wayback Machine, 2026-12-01; places to look only"
 url = "https://www.monergism.com/thethreshold/sdg/bunyan/"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (john-bunyan/the-resurrection-of-the-dead/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+# summary = ""
+# The Classic version whose text it follows.
+based_on = ""
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []
