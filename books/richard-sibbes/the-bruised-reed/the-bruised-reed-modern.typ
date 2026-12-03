@@ -35,6 +35,10 @@
 // the outline: every level full width, each numbered point marked by its level (EDITION-RULES 4)
 #show: outline-marks
 
+// A point the Modern sets on its own line inside a paragraph (after #linebreak(), so the
+// paragraph still pairs with the Classic's) is indented like a paragraph of its own.
+#show linebreak: it => it + h(12pt)
+
 #include "chapters/modern/epistle-dedicatory.typ"
 #include "chapters/modern/to-the-reader.typ"
 
