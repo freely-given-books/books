@@ -95,6 +95,7 @@ PAGEFIT = {
     (5, False): {"book-4-chapter-12.typ": "-0.01em"},
     (6, False): {"book-4-chapter-20.typ": "-0.005em"},
     (4, True): {"book-3-chapter-17.typ": "-0.005em", "book-3-chapter-21.typ": "-0.005em"},
+    (5, True): {"book-4-chapter-01.typ": "-0.01em", "book-4-chapter-02.typ": "-0.005em", "book-4-chapter-10.typ": "-0.01em"},
 }
 
 MODERN_SHORT = {
@@ -119,6 +120,16 @@ MODERN_SHORT = {
     "vol-4/book-3-chapter-21.typ": "Chapter 21: Eternal Election",
     "vol-4/book-3-chapter-23.typ": "Chapter 23: The Slanders Against Election Refuted",
     "vol-4/book-3-chapter-25.typ": "Chapter 25: The Final Resurrection",
+    "vol-5/book-4-chapter-01.typ": "Chapter 1: The True Church",
+    "vol-5/book-4-chapter-03.typ": "Chapter 3: The Teachers and Ministers of the Church",
+    "vol-5/book-4-chapter-04.typ": "Chapter 4: The State of the Early Church",
+    "vol-5/book-4-chapter-06.typ": "Chapter 6: The Primacy of the Romish See",
+    "vol-5/book-4-chapter-08.typ": "Chapter 8: The Power of the Church in Articles of Faith",
+    "vol-5/book-4-chapter-09.typ": "Chapter 9: Councils and Their Authority",
+    "vol-5/book-4-chapter-10.typ": "Chapter 10: The Power of Making Laws",
+    "vol-5/book-4-chapter-11.typ": "Chapter 11: The Jurisdiction of the Church",
+    "vol-5/book-4-chapter-12.typ": "Chapter 12: The Discipline of the Church",
+    "vol-5/book-4-chapter-13.typ": "Chapter 13: Vows",
 }
 
 
