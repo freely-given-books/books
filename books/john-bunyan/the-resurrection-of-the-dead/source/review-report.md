@@ -5,7 +5,7 @@
 | punctuation | 972 |
 | spacing | 609 |
 | italic | 351 |
-| emendation | 337 |
+| emendation | 338 |
 | level | 169 |
 | spelling | 149 |
 | case | 74 |
@@ -24,7 +24,7 @@
 ## emendation
 
 - [ch01-the-text-opened.typ] my self → myself
-- [ch01-the-text-opened.typ] Vers . → Verse
+- [ch01-the-text-opened.typ] Vers . 17 → Verse 16
 - [ch01-the-text-opened.typ] my self → myself
 - [ch01-the-text-opened.typ] Ephes . → Eph
 - [ch01-the-text-opened.typ] Psal . → Ps
@@ -348,6 +348,7 @@
 - [ch13-the-sentence.typ] 49 → 48
 - [ch13-the-sentence.typ] Jud . → Jude
 - [ch13-the-sentence.typ] Joh . 6 . → John 16:
+- [ch13-the-sentence.typ] 10 → 10, 11
 - [ch13-the-sentence.typ] for as much → forasmuch
 - [ch13-the-sentence.typ] Mat . → Matt
 - [ch13-the-sentence.typ] it self → itself
