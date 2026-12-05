@@ -9,7 +9,7 @@
   title: [A Surprising Work of God],
   subtitle: [Three Writings on the Revival in New England, 1737–1743],
   author: "Jonathan Edwards",
-  publishing-info: publisher-page(note: [Part 1 is the third edition of _A Faithful Narrative_ (Boston, 1738), with letters lost at the inner margin of the surviving scan and a few illegible places supplied from the London edition of 1737 and, in the Boston ministers’ preface, from an 1831 reprint. Part 2 is _The Distinguishing Marks_ (Boston, 1741). Part 3 first appeared in Thomas Prince’s _The Christian History_, Nos. 46–48, Boston, January 1744.]),
+  publishing-info: publisher-page(note: [Part 1 is the third edition of _A Faithful Narrative_ (Boston, 1738). Part 2 is _The Distinguishing Marks_ (Boston, 1741). Part 3 first appeared in Thomas Prince’s _The Christian History_ (Boston, 1744).]),
   page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1in),   // Lulu: 151-400 pages
 )
 
