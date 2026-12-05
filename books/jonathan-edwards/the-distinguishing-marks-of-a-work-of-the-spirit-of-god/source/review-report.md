@@ -6,7 +6,7 @@
 | spacing | 102 |
 | emendation | 63 |
 | italic | 51 |
-| spelling | 34 |
+| spelling | 33 |
 | case | 24 |
 | heading | 3 |
 
@@ -254,6 +254,5 @@
 - left → lift
 - lusts → lust
 - then → than
-- thought → though
 - wondring → wondering
 
