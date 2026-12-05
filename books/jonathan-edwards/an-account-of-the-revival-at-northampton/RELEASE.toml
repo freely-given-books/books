@@ -1,0 +1,11 @@
+# Release record of An Account of the Revival at Northampton, 1740-1742: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, jonathan-edwards/an-account-of-the-revival-at-northampton/vN (./fgb release sign).
+
+summary = "Edwards's letter to Thomas Prince of 12 December 1743 on the state of religion at Northampton, with the covenant his people took, in modern spelling from our own transcription of its first printing in The Christian History (Boston, 1744)."
+
+[[source]]
+file = "source/PL1744.tcp.xml"
+description = "Our transcription (CC0) of Edwards's letter as printed in Thomas Prince's The Christian History, Nos. 46-48 (Boston, 14, 21 and 28 January 1744): each page read from the archive.org scan against Kraken and Tesseract drafts: source/transcription/"
+url = "https://archive.org/details/sim_christian-history-containing-accounts_1744-01-14_46"
+sha256 = "SHA_PL"

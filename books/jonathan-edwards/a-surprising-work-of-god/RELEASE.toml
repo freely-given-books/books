@@ -1,0 +1,5 @@
+# Release record of A Surprising Work of God: a print volume made of the editions of
+# other books (volume.toml). ./fgb release checks it; the editor signs a
+# version off with a signed tag, jonathan-edwards/a-surprising-work-of-god/vN (./fgb release sign).
+
+summary = "Edwards's A Faithful Narrative (1738), The Distinguishing Marks (1741) and his 1743 letter to Prince on the revival at Northampton in one paperback, in the order he wrote them: each is the text of its own edition here, unchanged, with its own ebook and record of every change."

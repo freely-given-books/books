@@ -1,0 +1,5 @@
+# Readings the editor confirmed on the page images
+
+- 2026-12-04, Boston 1738 scan page 9, lines 33-34: "glorious Event. We must / [a]llow every Writer his own Way" is correct as read (the "a" filled from London 1737). The only doubt was the collation row where Kraken and Tesseract read "most low" (collate-b-1-97.tsv, row 24, now marked confirmed). Text unchanged.
+- 2026-12-04, Boston 1738 scan page 10 (end of the Watts and Guyse preface): the 1831-reprint fills "ver[y]" (line 13) and "Effe[ct]" (line 14) are accepted.
+- 2026-12-04, Boston 1738 scan page 11 (the Boston ministers' preface): the editor accepts all the 1831-reprint fills on the page. The two not visible on the scan, "[ple]asant Land" (line 32) and "[Oce]an" (line 33), were confirmed from two reprints: the 1831 Boston reprint (archive.org faithfulnarrativ00edwa, which says it is reprinted from the Boston edition of 1738) and the independent New York 1832 reprint (edwardsonrevival00edwa / 0000jona), both reading "to leave a pleasant land, and transport themselves over a vast ocean into this then howling wilderness"; the visible Boston letters "asant" and "an" fit.
