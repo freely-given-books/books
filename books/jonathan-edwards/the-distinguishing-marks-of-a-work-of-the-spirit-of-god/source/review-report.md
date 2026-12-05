@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 169 |
+| punctuation | 170 |
 | spacing | 111 |
 | emendation | 65 |
 | italic | 51 |
@@ -193,6 +193,7 @@
 - [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → :
+- [sermon.typ] . → ,
 - [sermon.typ] . → :
 - [sermon.typ] . → 
 - [sermon.typ] . → :
