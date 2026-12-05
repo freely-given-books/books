@@ -14,7 +14,7 @@ sha256 = "cf6198d409ca2c28528ac0a9af7db6df16cfada15482fa780c8af2f19850b637"
 file = "source/N03831.supplied.xml"
 description = "Corrections to the TCP transcription from the 1741 page images (the archive.org copy and the clearer Yale Beinecke copy): words it misread (\"Souls\", \"not\", \"sounded\", \"Hereby\", \"mutter\", \"Propitiation\" and others) and stops it dropped or changed, and the three errata places the TCP had already corrected restored to the print"
 url = "https://archive.org/details/bim_eighteenth-century_the-distinguishing-marks_edwards-jonathan_1741"
-sha256 = "cc3aa79e6e5c8331ef2bec9939998c5fcd6300f8be4b76a5e16c47fbc16c4799"
+sha256 = "cfb1edc2b1be55ddcd8bc94b21a0a9e2506dc76e055408a411959537537e4a10"
 
 [[witness]]
 description = "The 1741 Boston printing, page images: every gap read from it and the TCP collated against it"

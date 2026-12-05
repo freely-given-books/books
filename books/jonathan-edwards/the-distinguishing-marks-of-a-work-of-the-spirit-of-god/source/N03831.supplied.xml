@@ -22,6 +22,15 @@
 <supplement xmlns="http://www.tei-c.org/ns/1.0">
   <corrections xml:id="tcp-corrections">
     <desc>Words and stops the TCP transcription misread or left out, corrected to the print (scans bim_eighteenth-century_the-distinguishing-marks_edwards-jonathan_1741 and Yale Beinecke Mia6 Ed96 A13).</desc>
+    <fix pb="103" before="Wheat also" tcp="" print=":" after=" Let both" evidence="p. 103 (Yale img 123): italic 'Wheat also : Let both grow together' (colon dropped by the TCP)"/>
+    <fix pb="21" before="Paul" tcp="'" print="" evidence="p. 21: the print sets the apostrophe of Paul's in roman, outside the italic name (Yale image 41)"/>
+    <fix pb="21" before="" tcp="" print="'" after="s Rapture" evidence="p. 21: the print sets the apostrophe of Paul's in roman, outside the italic name (Yale image 41)"/>
+    <fix pb="26" before="Ruth" tcp="'" print="" evidence="p. 26: the print sets the apostrophe of Ruth's in roman, outside the italic name (Yale image 46)"/>
+    <fix pb="26" before="" tcp="" print="'" after="s following" evidence="p. 26: the print sets the apostrophe of Ruth's in roman, outside the italic name (Yale image 46)"/>
+    <fix pb="76" before="Solomon" tcp="'" print="" evidence="p. 76: the print sets the apostrophe of Solomon's in roman, outside the italic name (Yale image 96)"/>
+    <fix pb="76" before="" tcp="" print="'" after="s Ships" evidence="p. 76: the print sets the apostrophe of Solomon's in roman, outside the italic name (Yale image 96)"/>
+    <fix pb="83" before="Paul" tcp="'" print="" evidence="p. 83: the print sets the apostrophe of Paul's in roman, outside the italic name (Yale image 103)"/>
+    <fix pb="83" before="" tcp="" print="'" after="s Words" evidence="p. 83: the print sets the apostrophe of Paul's in roman, outside the italic name (Yale image 103)"/>
     <fix pb="26" before="the Lord " tcp="founded" print="sounded" after=" forth" evidence="p. 26 (scan 46): 'ſounded forth to other Towns in Macedonia' (long s; 1 Thess. 1:8)"/>
     <fix pb="31" tcp="Luke warmness" print="Lukewarmness" after=" in Religion" evidence="p. 31 (scan 51): 'Lukewarmneſs' one word at the paragraph start"/>
     <fix pb="32" before="eateth not, and " tcp="given" print="giveth" after=" God Thanks" evidence="p. 32 (scan 52): italic Rom. 14:6 'and giveth God Thanks'"/>
