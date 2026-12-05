@@ -8,4 +8,4 @@ summary = "Edwards's letter to Thomas Prince of 12 December 1743 on the state of
 file = "source/PL1744.tcp.xml"
 description = "Our transcription (CC0) of Edwards's letter as printed in Thomas Prince's The Christian History, Nos. 46-48 (Boston, 14, 21 and 28 January 1744): each page read from the archive.org scan against Kraken and Tesseract drafts: source/transcription/"
 url = "https://archive.org/details/sim_christian-history-containing-accounts_1744-01-14_46"
-sha256 = "e6ce7e26f93e99204fc965782fdcff2fdb5dce9546f2ed97a0863fb01c4d3a24"
+sha256 = "3056dc95f94fde05e73446d562c03fda3cfdd0e438a6366c419d99eb57e9b6cb"

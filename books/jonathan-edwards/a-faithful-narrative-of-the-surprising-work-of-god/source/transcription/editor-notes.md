@@ -33,3 +33,5 @@ Build faults (reading text):
 - "i e." (p. 75): reading text "i.e."
 
 Left as printed, for the editor: Phebe's "SUP WITH GOD" (p. 86) is a quotation of the print's capitals (Rev 3:20 "sup with him"), unchanged. No paragraph ending without its stop was found in the Narrative (the six dropped stops are already supplied); the two missing-period paragraphs the Modern drafting named were not located in the emit (a scan of every paragraph end found none).
+
+Doubled words from the last emit (fixed 2026-12-05): "The Revd. And worthy" came out "Andand", and "Peoples Lives" / "Peoples Minds" came out "Peoplespeople's". Cause: an editor choice around a bare word is wrapped again by the build's own spelling/capital choice. Now each choice spans the neighbouring word ("Revd. and worthy", "Peoples Lives", "Peoples Minds"). Check: work/surprising-work/scripts/doubled.py (copy in source/transcription/) over every Edwards book, typ and modern.
