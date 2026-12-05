@@ -115,3 +115,43 @@ Kept: "the general ransom", "Hebraisms", "velleity" (with \[a bare wish\] after 
 Scripture adjusted from the BSB where Owen leans on the word: Prov 16:4 "for Himself"; Heb 2:16 "the nature of angels He took on"; John 5:29 "resurrection of condemnation"; Rom 4:4 "grace … debt"; Eph 5:25 "His church"; Heb 2:15 "deliver"; Eph 2:15 "abolishing in His flesh the enmity"; Dan 9:24 "made reconciliation for"; Isa 53:11 "for He will bear"; Acts 1:25 "their rightful place"; Phil 1:29 "granted to us" (Owen's "us"); Matt 18:11 "The Son of Man came to save the lost." (BSB omits the verse).
 BSB kept where Owen does not lean on the word (editor 2026-12-04): Eph 1:9 "purposed in Christ" (Owen: "in himself").
 Book III BSB adjustments: Matt 26:28 "the blood of the new testament"; Jer 10:25 "do not know You"; 2 Thess 3:2 "not all men have faith"; Rom 9:11 "God's purpose of election"; Heb 9:13 "sanctify them for the purifying of the flesh"; Heb 9:14 "purge"; 2 Cor 1:20 "in Him are Yes and Amen"; Heb 9:16 "the death of the testator"; Col 1:14 "through His blood"; Col 1:21 "enemies"; Rom 5:10 "reconciled to God"; Isa 53:6 "made to meet on Him"; Isa 53:10 "it pleased the Lord to crush Him"; 2 Cor 5:21 "to be sin for us"; Heb 2:17 "to make reconciliation for"; Heb 9:12 "thus obtaining eternal redemption"; Rom 9:3 "for my brothers"; 2 Cor 5:20 "ambassadors in Christ's place"; 1 Cor 4:7 "who makes you different from another"; Isa 53:5 BSB "punishment" (ch. 7: "chastisement" where Owen argues from the word).
+
+## Book IV additions (ch. 1)
+| Owen | Modern English |
+|---|---|
+| economy (of the covenant); ingrafted; colour (noun); dismission; control (verb); egregious glosser | ordering; ingrained; show; release; dispute; outrageous interpreter |
+| Jewry; Salem | Jewry [Judea]; Salem [Jerusalem] |
+| proffer, tender; promulgation; closed with; wire-drawn; in fine | offer; proclamation; embraced; stretched; in short |
+| infidelity; notoriously; intimate (verb); latitude; rectitude; verity | unbelief; plainly; indicate; breadth; rightness; truth |
+| sundry, divers; stocks and stones; plenteous redemption; acclamations of grace | various; blocks of wood and stones; abundant redemption; shouts of "Grace!" |
+| Signally; Indifferently; synecdochially (footnote) | Specifically; Indefinitely; by synecdoche |
+
+Kept: "the accidents" (scholastic). BSB adjusted: Joel 2:28 "all flesh"; Rom 1:5 "among all nations"; Rev 5:9 "redeemed"; John 3:6 "That which is born of the Spirit is spirit"; Luke 2:1 "all the world"; John 12:32 "draw all to Myself"; 1 Tim 2:4 "wants all men to be saved"; Phil 1:7 "think this way"; 2 Chr 28:23 gods of Damascus "which had defeated him". Acts 13:28 in the Classic should be 13:39 (Modern corrected).
+
+## Book IV additions (ch. 2)
+| Owen | Modern English |
+|---|---|
+| medium (logic); first proposition; colour(s); eximiousness; bottomed | middle term; major premise; show, pretexts; eminence; grounded |
+| brutish affection; nescience; notion (aspect); materially / formality | unreasoning affection; ignorance; aspect; materially / formally |
+| exhibition (of Christ) in the flesh; inconvenience; cavils; terrene | appearing in the flesh; absurdity; quibbles; of the earth |
+| our divines; swelling words of vanity; recoverer | our theologians; lofty but empty words; restorer |
+| φιλανθρωπία (Titus 3:4) | φιλανθρωπία [love for mankind] |
+
+BSB adjusted (ch. 2): John 3:16 "His only begotten Son", "whoever" (Owen builds on both; Book II used "one and only"); John 3:17 "that the world might be saved through Him"; 2 Cor 5:19 "not imputing their trespasses to them"; 1 John 4:10 "propitiation". John 3:16 Classic quotes "sent" in two places where KJV/Owen's exposition has "gave": Modern uses "gave".
+
+## Book IV additions (ch. 3)
+| Owen | Modern English |
+|---|---|
+| Obj. / Ans.; opposition; seducers; seducements | Objection / Answer; contrast; deceivers; enticements |
+| advocation; aversation; the Latinists; conditionate; intendments | advocacy; aversion; the Latin translators; conditional; intentions |
+| by his disappointment; prevented (objections); exceeding false, most false | and so thwart him; anticipated; altogether false, utterly false |
+| conversed; publican; eminent inversion (ἀντανάκλασις) | lived; tax collector; remarkable inversion |
+
+Kept: "capporeth" (Hebrew transliteration), "pumice stone", "liveries". BSB adjusted (ch. 3): 1 John 2:2 "propitiation"; 2 Cor 5:14 "dead"; 2 Cor 5:21 "to be sin for them"; 2 Cor 2:17 "Many corrupt the word of God"; Ps 22:27 "ends of the world"; Joel 2:28, Acts 2:17, Luke 3:6 "all flesh"; Luke 2:1 "the whole world"; 1 John 5:19 "lies in evil"; Heb 8:12 "I will be propitious" and Luke 18:13 "Be merciful to me" from Owen's own Greek.
+
+## Book IV additions (ch. 4)
+| Owen | Modern English |
+|---|---|
+| at a dead lift; impostor; sober; contradictious; obtrude | when hard pressed; deceiver; clear-headed; self-contradictory; force on |
+| enallage of the number | enallage of number, singular for plural |
+Kept as printed: "Rem. Act. Synod." Citation fixes in the Modern (Classic untouched): Acts 13:28 -> 13:39 (ch. 1); Ps 115:3 -> 135:6 (ch. 4). BSB adjusted (ch. 4): Acts 17:30 "commands all men everywhere"; 2 Pet 3:9 "patient toward us, not wanting any to perish but all…"; Heb 2:9, Col 1:28, 1 Cor 12:7 "every man"; 2 Cor 5:14 "if One died for all, then all were dead"; Rom 3:22 "to all and on all who believe"; Rom 5:18 near KJV (free gift, justification of life).
