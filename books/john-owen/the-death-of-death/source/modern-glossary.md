@@ -97,8 +97,9 @@ Scripture adjusted from the BSB where Owen leans on the word: Gal 1:4 "world"; E
 | irreconciliation, prescience, destination | unreconciled state, foreknowledge, appointment |
 | shifts, abettors, economy (of love) | evasions, supporters, ordering |
 | supplieth the room of; in their room | stands in the place of; in their place |
-| a common person (Adam) | a representative person (Owen's "public person" kept) |
+| a common person, a public person (Adam, Christ) | a representative person, a representative (editor 2026-12-04: one term everywhere, Books II-IV; Owen's own gloss, Bk IV ch 4 "such a representative") |
 | legal cleansing | cleansing under the law |
 
 Kept: "the general ransom", "Hebraisms", "velleity" (with \[a bare wish\] after it once).
 Scripture adjusted from the BSB where Owen leans on the word: Prov 16:4 "for Himself"; Heb 2:16 "the nature of angels He took on"; John 5:29 "resurrection of condemnation"; Rom 4:4 "grace … debt"; Eph 5:25 "His church"; Heb 2:15 "deliver"; Eph 2:15 "abolishing in His flesh the enmity"; Dan 9:24 "made reconciliation for"; Isa 53:11 "for He will bear"; Acts 1:25 "their rightful place"; Phil 1:29 "granted to us" (Owen's "us"); Matt 18:11 "The Son of Man came to save the lost." (BSB omits the verse).
+BSB kept where Owen does not lean on the word (editor 2026-12-04): Eph 1:9 "purposed in Christ" (Owen: "in himself").
