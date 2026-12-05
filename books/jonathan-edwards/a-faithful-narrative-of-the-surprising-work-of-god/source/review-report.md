@@ -6,7 +6,7 @@
 | punctuation | 9 |
 | spacing | 7 |
 | emendation | 5 |
-| case | 3 |
+| case | 5 |
 | spelling | 1 |
 | skipped | 1 |
 | merge | 1 |
@@ -37,7 +37,8 @@
 
 ## case
 
-- holy → Holy (×3)
+- holy → Holy (×4)
+- ghost → Ghost
 
 ## spelling
 
