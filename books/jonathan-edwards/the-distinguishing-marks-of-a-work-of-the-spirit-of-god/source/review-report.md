@@ -7,7 +7,7 @@
 | emendation | 62 |
 | italic | 48 |
 | spelling | 34 |
-| case | 17 |
+| case | 22 |
 | heading | 3 |
 
 ## emendation
@@ -236,6 +236,9 @@
 ## case
 
 - holy → Holy (×16)
+- Diffidence → diffidence (×3)
+- Acts → acts
+- Angry → angry
 - JOHN → John
 
 ## spelling

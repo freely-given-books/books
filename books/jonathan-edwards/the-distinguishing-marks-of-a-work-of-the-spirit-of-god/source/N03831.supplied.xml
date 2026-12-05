@@ -15,6 +15,7 @@
 <supplement xmlns="http://www.tei-c.org/ns/1.0">
   <corrections xml:id="tcp-corrections">
     <desc>Words the TCP transcription misread, corrected to the print (scan bim_eighteenth-century_the-distinguishing-marks_edwards-jonathan_1741).</desc>
+    <fix pb="26" before="the Lord " tcp="founded" print="sounded" after=" forth" evidence="p. 26 (scan 46): 'ſounded forth to other Towns in Macedonia' (long s; 1 Thess. 1:8)"/>
     <fix pb="31" tcp="Luke warmness" print="Lukewarmness" after=" in Religion" evidence="p. 31 (scan 51): 'Lukewarmneſs' one word at the paragraph start"/>
     <fix pb="32" before="eateth not, and " tcp="given" print="giveth" after=" God Thanks" evidence="p. 32 (scan 52): italic Rom. 14:6 'and giveth God Thanks'"/>
     <fix pb="4" before="and " tcp="Servents" print="Servants" after=" of Heaven" evidence="p. 4 l. 1 (scan 24): 'and Servants of Heaven'"/>
