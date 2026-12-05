@@ -99,7 +99,19 @@ Scripture adjusted from the BSB where Owen leans on the word: Gal 1:4 "world"; E
 | supplieth the room of; in their room | stands in the place of; in their place |
 | a common person, a public person (Adam, Christ) | a representative person, a representative (editor 2026-12-04: one term everywhere, Books II-IV; Owen's own gloss, Bk IV ch 4 "such a representative") |
 | legal cleansing | cleansing under the law |
+| (Book III) assumption (logic); proposition (logic) | minor premise; major premise |
+| federates; caitiffs; illude; beseem | parties to the covenant; wretches; delude; befit |
+| answerable to; evince; unsavoury; sundry; resolve you; pester | consistent with; prove; unfitting; various; assure you; plague |
+| virtually or actually; inthralled, thraldom; dismission | by right or in fact; enslaved, slavery; release |
+| corporal; supereminent; casting voice; obnoxious to; affected copiousness | bodily; surpassing; casting vote; subject to; cared to be lengthy |
+| uncouth, insignificant; Sion; Austin | strange, meaningless; Zion; Augustine |
+| expetible; surcease; molestations; farthing; liberality; rector; enervate | desirable; stop; harassments; penny; generosity; ruler; weaken |
+| consequent of the proposition; excepted/exception; subrogation | the consequence stated in the major premise; objected/objection; substitution |
+| Rheimists; vulgar Latin; operose; close with; eximious; repine; gamester | the Rheims translators; the Vulgate; laborious; side with; eminent; complain; gambler |
+| disappointed (of the devil); look abroad; desert (noun); enlargements | thwarted; look around; what they deserve; additions |
+| "the person Christ sustained" | "the role Christ took on" |
 
 Kept: "the general ransom", "Hebraisms", "velleity" (with \[a bare wish\] after it once).
 Scripture adjusted from the BSB where Owen leans on the word: Prov 16:4 "for Himself"; Heb 2:16 "the nature of angels He took on"; John 5:29 "resurrection of condemnation"; Rom 4:4 "grace … debt"; Eph 5:25 "His church"; Heb 2:15 "deliver"; Eph 2:15 "abolishing in His flesh the enmity"; Dan 9:24 "made reconciliation for"; Isa 53:11 "for He will bear"; Acts 1:25 "their rightful place"; Phil 1:29 "granted to us" (Owen's "us"); Matt 18:11 "The Son of Man came to save the lost." (BSB omits the verse).
 BSB kept where Owen does not lean on the word (editor 2026-12-04): Eph 1:9 "purposed in Christ" (Owen: "in himself").
+Book III BSB adjustments: Matt 26:28 "the blood of the new testament"; Jer 10:25 "do not know You"; 2 Thess 3:2 "not all men have faith"; Rom 9:11 "God's purpose of election"; Heb 9:13 "sanctify them for the purifying of the flesh"; Heb 9:14 "purge"; 2 Cor 1:20 "in Him are Yes and Amen"; Heb 9:16 "the death of the testator"; Col 1:14 "through His blood"; Col 1:21 "enemies"; Rom 5:10 "reconciled to God"; Isa 53:6 "made to meet on Him"; Isa 53:10 "it pleased the Lord to crush Him"; 2 Cor 5:21 "to be sin for us"; Heb 2:17 "to make reconciliation for"; Heb 9:12 "thus obtaining eternal redemption"; Rom 9:3 "for my brothers"; 2 Cor 5:20 "ambassadors in Christ's place"; 1 Cor 4:7 "who makes you different from another"; Isa 53:5 BSB "punishment" (ch. 7: "chastisement" where Owen argues from the word).

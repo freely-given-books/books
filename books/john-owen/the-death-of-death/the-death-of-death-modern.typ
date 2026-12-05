@@ -1,11 +1,11 @@
-// The Modern English edition, Books I-II only (MODERN-ENGLISH-RULES.md): the same book as the-death-of-death.typ,
-// its text from chapters/modern, paragraph for paragraph with chapters/typ. Books III-IV to come.
+// The Modern English edition, Books I-III only (MODERN-ENGLISH-RULES.md): the same book as the-death-of-death.typ,
+// its text from chapters/modern, paragraph for paragraph with chapters/typ. Book IV to come.
 #import "@local/fgbooks:0.14.0": *
 
 #show: book.with(
   title: [The Death of Death in the Death of Christ],
   subtitle: [
-    Books I-II: The End of the Death of Christ and Its Proper Effect
+    Books I-III: The End of the Death of Christ, Its Proper Effect, and the Arguments Against Universal Redemption
 
     #text(size: 0.85em, tracking: 0.12em)[MODERN ENGLISH]
   ],
@@ -13,7 +13,7 @@
   preface: [
     #align(center + horizon)[
       #text(size: 12pt)[
-        _This is Books I and II only, the first parts of the Modern English edition; Books III and IV are to come._
+        _This is Books I to III only, the first parts of the Modern English edition; Book IV is to come._
       ]
       #v(2em)
       #text(size: 8pt)[Scripture is quoted from the Berean Standard Bible, kept closer to the author’s own Bible where his argument rests on its wording; capitals for God in quotations (He, His) follow the BSB. “You#super[+]” marks every plural “you” (the older “ye”); a plain “you” is singular or general.]
@@ -21,7 +21,7 @@
   ],
   // the Common Weal Press publisher's page, from the template
   publishing-info: publisher-page(),
-  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 0.625in),   // Lulu: 80 pages
+  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1in),   // Lulu: 151-400 pages
 )
 
 #set text(font: "Libertinus Serif", size: 10.5pt)
@@ -49,7 +49,11 @@
 ]
 
 #metadata[The Nature of an End] <short>
-#include "chapters/modern/book-1/chapter-02.typ"
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/modern/book-1/chapter-02.typ"
+]
 
 #metadata[The Work of the Father] <short>
 #include "chapters/modern/book-1/chapter-03.typ"
@@ -60,7 +64,7 @@
 #metadata[The Work of the Holy Spirit] <short>
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
 #[
-  #set text(tracking: 0.01em)
+  #set text(tracking: -0.01em)
   #include "chapters/modern/book-1/chapter-05.typ"
 ]
 
@@ -76,20 +80,76 @@
 = Book II
 
 #metadata[Previous Considerations] <short>
-#include "chapters/modern/book-2/chapter-01.typ"
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/modern/book-2/chapter-01.typ"
+]
 
 #metadata[False Ends Removed] <short>
 #include "chapters/modern/book-2/chapter-02.typ"
 
 #metadata[The Immediate End of Christ’s Death] <short>
-#include "chapters/modern/book-2/chapter-03.typ"
+// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.005em)
+  #include "chapters/modern/book-2/chapter-03.typ"
+]
 
 #metadata[Impetration and Application Distinguished] <short>
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
 #[
-  #set text(tracking: -0.01em)
+  #set text(tracking: 0.01em)
   #include "chapters/modern/book-2/chapter-04.typ"
 ]
 
 #metadata[Application and Impetration] <short>
-#include "chapters/modern/book-2/chapter-05.typ"
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: 0.01em)
+  #include "chapters/modern/book-2/chapter-05.typ"
+]
+
+
+= Book III
+
+#metadata[Arguments from the New Covenant] <short>
+#include "chapters/modern/book-3/chapter-01.typ"
+
+#metadata[Three Other Arguments] <short>
+#include "chapters/modern/book-3/chapter-02.typ"
+
+#metadata[From the Role Christ Took On] <short>
+#include "chapters/modern/book-3/chapter-03.typ"
+
+#metadata[Sanctification and Faith] <short>
+#include "chapters/modern/book-3/chapter-04.typ"
+
+#metadata[Redemption] <short>
+#include "chapters/modern/book-3/chapter-05.typ"
+
+#metadata[Reconciliation] <short>
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/modern/book-3/chapter-06.typ"
+]
+
+#metadata[The Satisfaction of Christ] <short>
+#include "chapters/modern/book-3/chapter-07.typ"
+
+#metadata[A Digression on Satisfaction] <short>
+#include "chapters/modern/book-3/chapter-08.typ"
+
+#metadata[Arguments for Christ’s Satisfaction] <short>
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/modern/book-3/chapter-09.typ"
+]
+
+#metadata[The Merit of Christ] <short>
+#include "chapters/modern/book-3/chapter-10.typ"
+
+#metadata[The Last General Argument] <short>
+#include "chapters/modern/book-3/chapter-11.typ"

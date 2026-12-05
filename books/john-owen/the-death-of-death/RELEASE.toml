@@ -35,9 +35,9 @@ url = "https://archive.org/details/worksofjohnowend0000owen"
 # The Modern English edition: a paperback and ebook of its own, signed off
 # on its own (john-owen/the-death-of-death/modern/vN: ./fgb release sign BOOK --modern), with
 # its own Lulu revisions. A change to this table holds back only it.
-# DRAFT: Books I-II only (2026-12-04); Books III-IV are to come, so it is not ready to sign.
+# DRAFT: Books I-III only (2026-12-04); Book IV is to come, so it is not ready to sign.
 [modern]
-summary = "Owen's Death of Death in Modern English, Books I-II only (the end of the death of Christ and what the Father, Son and Holy Spirit each did, the objections answered; then the proper end and effect of that death, impetration and application); Books III-IV are to come."
+summary = "Owen's Death of Death in Modern English, Books I-III only (the end of the death of Christ and what the Father, Son and Holy Spirit each did, the objections answered; the proper end and effect of that death, impetration and application; then the arguments against universal redemption, from the covenant, the role Christ took on, redemption, reconciliation, satisfaction and merit); Book IV is to come."
 # The Classic version whose text it follows.
 based_on = ""
 # Stray footnotes in its print PDF the editor accepts, each by its message:
