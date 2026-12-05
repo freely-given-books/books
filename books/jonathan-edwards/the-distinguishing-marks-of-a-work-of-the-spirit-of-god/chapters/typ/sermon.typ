@@ -119,9 +119,9 @@ And certainly such earnestness and affection in speaking is beautiful, as become
 
 Some talk of it as an unreasonable thing to think to fright persons to heaven; but I think it is a reasonable thing to endeavor to fright persons away from hell, that stand upon the brink of it, and are just ready to fall into it, and are senseless of their danger: 'tis a reasonable thing to fright a person out of an house on fire. The word #emph[Fright] is commonly used for sudden causeless fear, or groundless Surprize; but surely a just fear, that there is good reason for, though it be very great, is not to be spoken against under any such name.
 
-Having thus shown, in some instances, what are not evidences that a work that is wrought among a people, is not a work of the Spirit of God,
-
 === The Sure, Distinguishing Marks of a Work of the Spirit of God
+
+Having thus shown, in some instances, what are not evidences that a work that is wrought among a people, is not a work of the Spirit of God,
 
 I now proceed in the #emph[second place,] as was proposed, to show positively, what are the sure, distinguishing, Scripture evidences and marks of a work of the Spirit of God, by which we may proceed in judging of any operation we find in our selves, or see among a people, without danger of being misled.
 
