@@ -155,3 +155,20 @@ Kept: "capporeth" (Hebrew transliteration), "pumice stone", "liveries". BSB adju
 | at a dead lift; impostor; sober; contradictious; obtrude | when hard pressed; deceiver; clear-headed; self-contradictory; force on |
 | enallage of the number | enallage of number, singular for plural |
 Kept as printed: "Rem. Act. Synod." Citation fixes in the Modern (Classic untouched): Acts 13:28 -> 13:39 (ch. 1); Ps 115:3 -> 135:6 (ch. 4). BSB adjusted (ch. 4): Acts 17:30 "commands all men everywhere"; 2 Pet 3:9 "patient toward us, not wanting any to perish but all…"; Heb 2:9, Col 1:28, 1 Cor 12:7 "every man"; 2 Cor 5:14 "if One died for all, then all were dead"; Rom 3:22 "to all and on all who believe"; Rom 5:18 near KJV (free gift, justification of life).
+
+## Book IV additions (ch. 5-7)
+| Owen | Modern English |
+|---|---|
+| commination; figment; sophisms; fond; ingrafted | threat; invention; sophistries; silly; grafted |
+| futurition; translatitiously; aspersion (baptism); chemistry | future being; by transfer; sprinkling; alchemy |
+| proposition / second proposition (logic) | major premise / minor premise (an opponent's thesis stays "proposition") |
+| at a venture; impression; heterogeneous; promiscuous | at random; printing; foreign; indiscriminate |
+| ingenuous; conceit; assertors; join issue; collection; pretended | fair-minded; imagination; defenders; take up the question; inference; so-called |
+| vocation; supportment; privative; supposals; punctually; repining; traduced; effusion | calling; support; a privation; suppositions; precisely; complaining; slandered; outpouring |
+| pathetical; induration; mollified; infidels; annexed; peruse | moving; hardening; softened; unbelievers; attached; read carefully |
+| captious; encomium; operose; preposterous; recumbency; covenantee | quibbling; praise; laborious; back-to-front; resting; party to the covenant |
+| peculiar people; evangelical consolation; query; scruple (verb) | people of his own; gospel consolation; question; hesitate over |
+| appropriated / proper to the elect; temporary (believers) | belonging only to; temporary ones |
+| bottom; colour of reason; atheological; divulsions; everts | basis; show of reason; non-theological; wrenchings; overturns |
+Kept: expostulations, scruples (noun), tittle, painted cloth, "de facto". Latin tags in ch. 5-7 got [bracketed translations].
+Citation fixes in the Modern (Classic untouched): Ps 12:1 -> 12:6 (ch. 6 ¶16); John 1:19 -> 1:9 (ch. 6); Isa 50:11 -> 50:10 (ch. 7 ¶15). BSB adjusted (ch. 5-7): Rom 14:15 "grieved"; 1 Cor 8:11 "will perish"; 2 Pet 2:1 "the Lord who bought them"; Heb 10:29 "trampled underfoot"/"sanctified"; Heb 10:26 "if"; 1 John 2:19 "because"; John 1:7 "so that all men through him might believe"; Rom 9:33 "Everyone who believes on Him"; Acts 9:42 "believed on the Lord"; Rom 4:5 "justifies the ungodly"; Heb 7:25 "to the uttermost"; Isa 45:19 "Seek Me in vain"; Isa 49:6 "gather the preserved of Israel"; John 14:16 "another Comforter"; Jude 3 "common salvation"; Titus 1:4 "common faith"; Acts 17:30 "overlooked"; John 3:36 "the wrath of God remains"; Rom 8:30 "those He called, He also justified"; Ps 49:5 "The iniquity of my heels surrounds me".
