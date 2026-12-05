@@ -172,3 +172,27 @@ Kept as printed: "Rem. Act. Synod." Citation fixes in the Modern (Classic untouc
 | bottom; colour of reason; atheological; divulsions; everts | basis; show of reason; non-theological; wrenchings; overturns |
 Kept: expostulations, scruples (noun), tittle, painted cloth, "de facto". Latin tags in ch. 5-7 got [bracketed translations].
 Citation fixes in the Modern (Classic untouched): Ps 12:1 -> 12:6 (ch. 6 ¶16); John 1:19 -> 1:9 (ch. 6); Isa 50:11 -> 50:10 (ch. 7 ¶15). BSB adjusted (ch. 5-7): Rom 14:15 "grieved"; 1 Cor 8:11 "will perish"; 2 Pet 2:1 "the Lord who bought them"; Heb 10:29 "trampled underfoot"/"sanctified"; Heb 10:26 "if"; 1 John 2:19 "because"; John 1:7 "so that all men through him might believe"; Rom 9:33 "Everyone who believes on Him"; Acts 9:42 "believed on the Lord"; Rom 4:5 "justifies the ungodly"; Heb 7:25 "to the uttermost"; Isa 45:19 "Seek Me in vain"; Isa 49:6 "gather the preserved of Israel"; John 14:16 "another Comforter"; Jude 3 "common salvation"; Titus 1:4 "common faith"; Acts 17:30 "overlooked"; John 3:36 "the wrath of God remains"; Rom 8:30 "those He called, He also justified"; Ps 49:5 "The iniquity of my heels surrounds me".
+
+## Front matter and appendices (2026-12-05)
+| Owen's word | Modern rendering |
+|---|---|
+| antecedaneous | to come before (kept only inside his opponents' quoted words) |
+| familistical | Familist |
+| vizard | mask |
+| vellicate | pick at |
+| salamandrian complexion | salamander-like temperament |
+| resolved (= persuaded) | persuaded |
+| sounding of my bowels | yearning of my heart |
+| tympanous / drummy | swollen / drum-like |
+| lib. iii. (cross-reference) | book 3 |
+| the late Arminians | the recent Arminians |
+| prevaricators | perverters |
+| typical sacrifices | sacrifices that were types |
+| propriety (of redemption) | ownership |
+| ataxy | disorder |
+| candour | fairness |
+| severing grace | distinguishing grace |
+| decline / declension | refuse / refusal |
+| expostulations | protests |
+| spouse (the church) | bride |
+| misprision | kept (the Ed. footnote explains it) |

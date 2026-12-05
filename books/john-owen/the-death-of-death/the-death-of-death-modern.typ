@@ -1,11 +1,11 @@
-// The Modern English edition, Books I-IV (MODERN-ENGLISH-RULES.md): the same book as the-death-of-death.typ,
+// The Modern English edition, the whole book (MODERN-ENGLISH-RULES.md): the same book as the-death-of-death.typ,
 // its text from chapters/modern, paragraph for paragraph with chapters/typ.
 #import "@local/fgbooks:0.14.0": *
 
 #show: book.with(
   title: [The Death of Death in the Death of Christ],
   subtitle: [
-    Books I-IV: The End of the Death of Christ, Its Proper Effect, the Arguments Against Universal Redemption, and the Objections Answered
+    A Treatise of the Redemption and Reconciliation That Is in the Blood of Christ, with the Merit Thereof, and the Satisfaction Wrought Thereby
 
     #text(size: 0.85em, tracking: 0.12em)[MODERN ENGLISH]
   ],
@@ -13,7 +13,7 @@
   preface: [
     #align(center + horizon)[
       #text(size: 12pt)[
-        _This is Books I to IV of the Modern English edition; the front matter (dedication, To the Reader, attestations) and the appendices are to come._
+        _This is the Modern English edition of the whole book: the dedication, the attestations, To the Reader, Books I to IV and the two appendices._
       ]
       #v(2em)
       #text(size: 8pt)[Scripture is quoted from the Berean Standard Bible, kept closer to the author’s own Bible where his argument rests on its wording; capitals for God in quotations (He, His) follow the BSB. “You#super[+]” marks every plural “you” (the older “ye”); a plain “you” is singular or general.]
@@ -21,7 +21,7 @@
   ],
   // the Common Weal Press publisher's page, from the template
   publishing-info: publisher-page(),
-  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1in),   // Lulu: 151-400 pages
+  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1.125in),   // Lulu: 401-600 pages
 )
 
 #set text(font: "Libertinus Serif", size: 10.5pt)
@@ -39,21 +39,22 @@
 // Footnotes (the print's margin notes) kept whole on their page.
 #show footnote.entry: it => block(breakable: false, it)
 
+#metadata[The Dedicatory Letter] <short>
+#include "chapters/modern/epistle-dedicatory.typ"
+
+#metadata[Two Attestations] <short>
+#include "chapters/modern/attestations.typ"
+
+#metadata[To the Reader] <short>
+#include "chapters/modern/to-the-reader.typ"
+
 = Book I
 
 #metadata[The End of the Death of Christ] <short>
-// a short chapter ending pulled back (print_check's page warning): letter spacing a little tighter
-#[
-  #set text(tracking: -0.01em)
-  #include "chapters/modern/book-1/chapter-01.typ"
-]
+#include "chapters/modern/book-1/chapter-01.typ"
 
 #metadata[The Nature of an End] <short>
-// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
-#[
-  #set text(tracking: -0.01em)
-  #include "chapters/modern/book-1/chapter-02.typ"
-]
+#include "chapters/modern/book-1/chapter-02.typ"
 
 #metadata[The Work of the Father] <short>
 #include "chapters/modern/book-1/chapter-03.typ"
@@ -64,7 +65,7 @@
 #metadata[The Work of the Holy Spirit] <short>
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
 #[
-  #set text(tracking: -0.01em)
+  #set text(tracking: 0.01em)
   #include "chapters/modern/book-1/chapter-05.typ"
 ]
 
@@ -80,35 +81,23 @@
 = Book II
 
 #metadata[Previous Considerations] <short>
-// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
-#[
-  #set text(tracking: -0.01em)
-  #include "chapters/modern/book-2/chapter-01.typ"
-]
+#include "chapters/modern/book-2/chapter-01.typ"
 
 #metadata[False Ends Removed] <short>
 #include "chapters/modern/book-2/chapter-02.typ"
 
 #metadata[The Immediate End of Christ’s Death] <short>
-// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
-#[
-  #set text(tracking: -0.005em)
-  #include "chapters/modern/book-2/chapter-03.typ"
-]
+#include "chapters/modern/book-2/chapter-03.typ"
 
 #metadata[Impetration and Application Distinguished] <short>
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
 #[
-  #set text(tracking: 0.01em)
+  #set text(tracking: -0.01em)
   #include "chapters/modern/book-2/chapter-04.typ"
 ]
 
 #metadata[Application and Impetration] <short>
-// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
-#[
-  #set text(tracking: 0.01em)
-  #include "chapters/modern/book-2/chapter-05.typ"
-]
+#include "chapters/modern/book-2/chapter-05.typ"
 
 
 = Book III
@@ -129,20 +118,20 @@
 #include "chapters/modern/book-3/chapter-05.typ"
 
 #metadata[Reconciliation] <short>
+#include "chapters/modern/book-3/chapter-06.typ"
+
+#metadata[The Satisfaction of Christ] <short>
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
 #[
   #set text(tracking: -0.01em)
-  #include "chapters/modern/book-3/chapter-06.typ"
+  #include "chapters/modern/book-3/chapter-07.typ"
 ]
-
-#metadata[The Satisfaction of Christ] <short>
-#include "chapters/modern/book-3/chapter-07.typ"
 
 #metadata[A Digression on Satisfaction] <short>
 #include "chapters/modern/book-3/chapter-08.typ"
 
 #metadata[Arguments for Christ’s Satisfaction] <short>
-// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
 #[
   #set text(tracking: -0.01em)
   #include "chapters/modern/book-3/chapter-09.typ"
@@ -163,24 +152,32 @@
 #include "chapters/modern/book-4/chapter-02.typ"
 
 #metadata[The Remaining Texts Unfolded] <short>
-#include "chapters/modern/book-4/chapter-03.typ"
-
-#metadata[The Second General Argument Answered] <short>
-// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
-#[
-  #set text(tracking: -0.02em)
-  #include "chapters/modern/book-4/chapter-04.typ"
-]
-
-#metadata[The Last Argument from Scripture] <short>
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
 #[
   #set text(tracking: -0.01em)
-  #include "chapters/modern/book-4/chapter-05.typ"
+  #include "chapters/modern/book-4/chapter-03.typ"
 ]
+
+#metadata[The Second General Argument Answered] <short>
+#include "chapters/modern/book-4/chapter-04.typ"
+
+#metadata[The Last Argument from Scripture] <short>
+#include "chapters/modern/book-4/chapter-05.typ"
 
 #metadata[“The Universality of God’s Free Grace”] <short>
 #include "chapters/modern/book-4/chapter-06.typ"
 
 #metadata[Remaining Objections Removed] <short>
-#include "chapters/modern/book-4/chapter-07.typ"
+// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.015em)
+  #include "chapters/modern/book-4/chapter-07.typ"
+]
+
+= Appendices
+
+#metadata[Testimonies of the Ancients] <short>
+#include "chapters/modern/appendix-1-testimonies.typ"
+
+#metadata[Appendix on Mr Sprigge] <short>
+#include "chapters/modern/appendix-2-sprigge.typ"

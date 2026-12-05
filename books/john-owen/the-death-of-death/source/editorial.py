@@ -83,7 +83,7 @@ EPUB = {"title": "The Death of Death in the Death of Christ", "author": "John Ow
         "css": ["../../resources/css/ebook.css", "ebook-override.css"],
         "modern": {"chapters": "chapters/modern", "file": "the-death-of-death-modern.epub",
                    "cover": "cover-modern.typ", "front": "ebook-front-modern.html",
-                   "files": ["book-1/", "book-2/", "book-3/", "book-4/"]}}   # modern: Books I-IV (front matter and appendices to come)
+                   "files": ["epistle-dedicatory", "attestations", "to-the-reader", "book-1/", "book-2/", "book-3/", "book-4/", "appendix-"]}}   # modern: the whole book
 PRINT = ["the-death-of-death.typ", "the-death-of-death-modern.typ"]
 
 # Owen's antithesis at the end of Book IV (Goold p. 414: "Universalists" against
