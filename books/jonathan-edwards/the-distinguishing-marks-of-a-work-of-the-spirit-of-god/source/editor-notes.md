@@ -21,3 +21,8 @@ Kept as Edwards wrote them (not slips of the press):
 - Matt 12:30 quoted as "He that is not with us is against us" (Matthew has "me");
 - "pearls" for the ivory, apes and peacocks of 1 Kgs 10:22;
 - "from the 6th verse to the end" (the love passage begins at v. 7).
+
+## Editor decisions, 2026-12-05 (Vikunja #209, #210)
+- Errata: kept as done. "Mark of" → "Work of" (p. 3) and "Servants of" → "Favorites of" (p. 4) in the reading text; pp. 69, 91, 94 ("who on", "Lust", "lift"): as-printed layer restored to the print, reading text takes the errata.
+- Achitophel passage, "thought he relished": kept as printed.
+- References in running prose take a comma: "Luke 12, at the latter end" (print "Luke 12. at").
