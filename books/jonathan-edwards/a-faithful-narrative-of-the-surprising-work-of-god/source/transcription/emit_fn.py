@@ -56,16 +56,29 @@ for k, t in NOTES.items():
     nt = xml_inline(re.sub(r'^\*\s+', '', t), errors, 'note')
     nt = re.sub(r'^\*\s*', '', nt)
     xml = xml.replace(fnmark(k), f'<note n="*" place="bottom">{nt}</note>')
-# sentence capitals after a gutter-filled stop: the build's lowercasing does not see a stop inside <supplied>,
-# so these words get an explicit editor reg that keeps the capital (found 2026-12-05: "God. There were" etc.)
+# sentence capitals after a gutter-filled stop: the build's sentence-start test does not see a stop inside
+# <supplied> and lowercases the next word ("God. There were" -> "God. there were"; found 2026-12-05).
+# So the stop itself is written outside the <supplied> (the fill stays recorded in gutter-fills.tsv).
 import re as _re
-def _keepcap(m):
-    w = m.group(3)
-    return m.group(1) + '<choice><orig>' + w + '</orig><reg resp="#editor" type="sentence-capital">' + _re.sub(r'<[^>]*>', '', w) + '</reg></choice>'
-xml = _re.sub(r'(<supplied[^>]*>[^<]*[.!?]</supplied>)( <pb [^>]*/>| )([A-Z][a-z]+)(?=[ ,;:<])',
-              lambda m: m.group(1) + m.group(2) + '<choice><orig>' + _re.sub(r'<[^>]*>', '', m.group(3)) + '</orig><reg resp="#editor" type="sentence-capital">' + _re.sub(r'<[^>]*>', '', m.group(3)) + '</reg></choice>', xml)
+def _unwrap(m):
+    return ('<supplied' + m.group(1) + '>' + m.group(2) + '</supplied>' if m.group(2) else '') + m.group(3)
+xml = _re.sub(r'<supplied([^>]*)>([^<]*?)([.!?])</supplied>(?=(?: <pb [^>]*/>)? ?(?:<supplied[^>]*>)?[A-Z])', _unwrap, xml)
 # editor 2026-12-05: Boston printing error 'at at peace' (as printed kept, reading text one 'at'); 'Call to' confirmed by editor + three reprints
 xml = xml.replace('not at at peace', 'not <choice><orig>at at</orig><reg resp="#editor" type="printing-error">at</reg></choice> peace')
+# editor 2026-12-06: six places where the print drops its full stop (scan pp. 25, 29, 36, 52 x2, 64): the stop is supplied
+# in the reading text only (one orig/reg resp=editor spanning the word before the stop and the word after it, so the
+# build keeps the sentence capital; as-printed layer keeps the print). p. 52 second place: the print has a comma.
+def _fix(old, new, ctx=''):
+    global xml
+    assert xml.count(old + ctx) == 1, old
+    xml = xml.replace(old + ctx, f'<choice><orig>{old}</orig><reg resp="#editor" type="supplied-stop">{new}</reg></choice>' + ctx)
+_fix('their Husbands', 'their Husbands.', ' <hi>The goings of God')
+xml = xml.replace('<hi>The goings of God', '<hi><choice><orig>The goings</orig><reg resp="#editor" type="sentence-capital">The goings</reg></choice> of God', 1)   # italic run: the build never capitalizes it
+_fix('Souls there And', 'Souls there. And')
+_fix('Extravagancies When', 'Extravagancies. When')
+_fix('knew nothing It', 'knew nothing. It')
+_fix('Admiration, In', 'Admiration. In')
+_fix('altered in this respect', 'altered in this respect.', '</p>\n<p>There is a vast')
 xml = xml.replace('resp="#reprint1831" cert="low">to', 'resp="#reprint1831" cert="high">to')
 Path(sys.argv[1]).write_text(xml)
 print('written', len(xml), 'errors', errors[:10])

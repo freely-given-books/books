@@ -2,10 +2,10 @@
 
 | kind | count |
 | --- | --- |
+| emendation | 12 |
 | italic | 10 |
 | punctuation | 9 |
 | spacing | 7 |
-| emendation | 5 |
 | case | 5 |
 | spelling | 1 |
 | skipped | 1 |
@@ -19,8 +19,15 @@
 
 - [preface-boston-ministers.typ] Psalm → Ps
 - [preface-boston-ministers.typ] Luk . → Luke
+- [narrative.typ] their Husbandstheir Husbands. → their Husbands.
+- [narrative.typ] The goingsThe goings → The goings
+- [narrative.typ] Souls there AndSouls there. And → Souls there. And
+- [narrative.typ] Extravagancies WhenExtravagancies. When → Extravagancies. When
+- [narrative.typ] knew nothing Itknew nothing. It → knew nothing. It
+- [narrative.typ] Admiration, InAdmiration. In → Admiration. In
 - [narrative.typ] iv → 4
 - [narrative.typ] at atat → at
+- [narrative.typ] altered in this respectaltered in this respect. → altered in this respect.
 - [narrative.typ] Cxvi → 
 
 ## punctuation
