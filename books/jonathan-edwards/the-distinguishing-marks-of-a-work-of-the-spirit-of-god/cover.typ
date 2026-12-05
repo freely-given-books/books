@@ -1,0 +1,43 @@
+#import "../../../scripts/plate_cover.typ": *
+#import "@local/fgbooks:0.15.0": press-seal
+
+// PLACEHOLDER cover in the Common Weal Press plate design, in the Edwards palette (night blue
+// and gold, as Divine and Supernatural Light and God Glorified). The framed picture is an empty
+// panel until the editor picks the image from the book's own text; the colour is the editor's.
+// Opaque throughout (no alpha).
+#let ink = rgb("#EFE9DA")
+#let gold = rgb("#D9A84A")
+#let ground = rgb("#1D2333")
+#let panel = rgb("#141926")
+
+// edition: a Modern English edition's label, if one is ever made
+#let cover(edition: none) = plate-cover(
+  edition: edition,
+  ground: ground,
+  // the picture in a frame of gold, between the title block and the seal
+  art: box(width: 5.5in, height: 8.5in,
+    place(dx: 0.9in, dy: 2.9in, block(width: 3.7in, height: 3.2in, stroke: 0.6pt + gold, fill: panel))),
+  // the trim as the default too (./fgb build passes it for the print
+  // cover, but the ebook's front is rendered without it)
+  trim-width: 5.5in,
+  trim-height: 8.5in,
+  title-y: 0.8in,
+  seal: press-seal,
+  title: [The Distinguishing Marks],
+  tail: [of a Work of the Spirit of God],
+  subtitle: [A Discourse Delivered at New Haven, 1741],
+  author: [Jonathan Edwards],
+  spine-author: [Edwards],
+  title-size: 20pt,
+  pages: 40,
+  ink: ink,
+  accent: gold,
+  label: gold,
+  paper: rgb("#121722"),
+  epigraph: [
+    Beloved, believe not every spirit, but try the spirits whether they are of God.
+  ],
+  epigraph-source: [1 John 4:1],
+)
+
+#cover()

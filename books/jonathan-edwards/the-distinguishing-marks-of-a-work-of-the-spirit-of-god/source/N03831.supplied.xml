@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected to the print (colophon/sources.py); the TCP file
+  itself is untouched. The 1741 printing (archive.org scan, work/distinguishing-marks/scan-1741)
+  was read with Kraken (CATMuS-Print) and Tesseract and collated with the TCP on 2026-12-04
+  (work/distinguishing-marks/tcp-collate); the places where both readings differ from the TCP
+  and the five errata items were read on the page images (work/distinguishing-marks/read).
+  Three errata places (pp. 69, 91, 94) the TCP already has in their corrected form; the print
+  has the errors, restored here, and the reading text takes the errata's words.
+
+  fix/@pb: the printed page. before + tcp + after: the transcription's text there (in one text
+  node), found exactly once on that page. print: what is printed in place of tcp. evidence: kept
+  in a comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread, corrected to the print (scan bim_eighteenth-century_the-distinguishing-marks_edwards-jonathan_1741).</desc>
+    <fix pb="4" before="and " tcp="Servents" print="Servants" after=" of Heaven" evidence="p. 4 l. 1 (scan 24): 'and Servants of Heaven'"/>
+    <fix pb="69" before="some who " tcp="on" print="in" after=" first In" evidence="p. 69 l. 22 (scan 89): 'who in first In-'; the errata's 'who on' (the TCP already has it)"/>
+    <fix pb="86" before="uncommon " tcp="exten" print="exter" evidence="p. 86 (scan 106): 'external Appearances'"/>
+    <fix pb="88" before="prudent, as " tcp="now" print="not" after=" openly" evidence="p. 88 (scan 108): 'as not openly to oppose'"/>
+    <fix pb="91" before="any " tcp="Lust" print="Lusts" after=" whatsoever" evidence="p. 91 l. 14 (scan 111): 'Lusts whatsoever'; the errata's 'Lust' (the TCP already has it)"/>
+    <fix pb="94" before="Company " tcp="lift" print="left" after=" up her Voice" evidence="p. 94 l. 24 (scan 114): 'left up her Voice'; the errata's 'lift' (the TCP already has it)"/>
+    <fix pb="101" before="State of the " tcp="Soul" print="Souls" after=" of others" evidence="p. 101 (scan 121): 'the State of the Souls of others'"/>
+  </corrections>
+</supplement>

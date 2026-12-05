@@ -1,0 +1,246 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| punctuation | 155 |
+| spacing | 103 |
+| emendation | 60 |
+| italic | 48 |
+| case | 17 |
+| spelling | 5 |
+| heading | 3 |
+
+## emendation
+
+- [preface.typ note] Isai . → Isa
+- [preface.typ note] Math . → Matt
+- [preface.typ note] Isai . → Isa
+- [preface.typ note] Acts → Acts 17:18, 34, compared
+- [preface.typ note] 17 . 18 . 34 . compar'd . → 
+- [preface.typ note] Math . → Matt
+- [preface.typ] Psal . → Ps
+- [sermon.typ] iv → 4
+- [sermon.typ] Mark → Work
+- [sermon.typ] servants → favorites
+- [sermon.typ] Isai . → Isaiah
+- [sermon.typ] Act . → Acts
+- [sermon.typ] Psal . → Ps
+- [sermon.typ] Math . → Matt
+- [sermon.typ] Cant . → Song
+- [sermon.typ] Luk . → Luke
+- [sermon.typ] ver → v
+- [sermon.typ] Math . → Matt
+- [sermon.typ] Tit . → Titus
+- [sermon.typ] Thes . → Thess
+- [sermon.typ] Thes . → Thess
+- [sermon.typ] Thes . → Thess
+- [sermon.typ] Cant . → Song
+- [sermon.typ] And → ;
+- [sermon.typ] Math . → Matt
+- [sermon.typ] Math . → Matt
+- [sermon.typ] Eph . → Ephesians
+- [sermon.typ] Isai . → Isa
+- [sermon.typ] Luk . → Luke
+- [sermon.typ] ver → vv
+- [sermon.typ] ver → v
+- [sermon.typ] ver → v
+- [sermon.typ] ver → v
+- [sermon.typ] Tit . → Titus
+- [sermon.typ] Mat . → Matt
+- [sermon.typ] in → on
+- [sermon.typ] Mar . → Mark
+- [sermon.typ] Chron . → Chr
+- [sermon.typ] Psal . → Ps
+- [sermon.typ] Isai . → Isaiah
+- [sermon.typ] Luk . → Luke
+- [sermon.typ] Isai . → Isa
+- [sermon.typ] Tit . → Titus
+- [sermon.typ] Luk . → Luke
+- [sermon.typ] Math . → Matt
+- [sermon.typ] Isai . → Isa
+- [sermon.typ] Kin . → Kings
+- [sermon.typ] Chron . → Chr
+- [sermon.typ] Psal . → Ps
+- [sermon.typ] Psal . → Ps
+- [sermon.typ] 17 → 
+- [sermon.typ] 3 → 
+- [sermon.typ] 21 → 
+- [sermon.typ] Joh → 
+- [sermon.typ] 2 → 
+- [sermon.typ] Jam . → Jas
+- [sermon.typ] Cor . → Corinthians
+- [sermon.typ] Mat . → Matt
+- [sermon.typ] Psal . → Ps
+- [sermon.typ] Math . → Matt
+
+## punctuation
+
+- [preface.typ note] . → :
+- [preface.typ note] . → 
+- [preface.typ note] . → :
+- [preface.typ note] . → :
+- [preface.typ note] . → :
+- [preface.typ note] . → 
+- [preface.typ note] . → :
+- [preface.typ note] . → 
+- [preface.typ note] . → :
+- [preface.typ note] . → 
+- [preface.typ note] . → :
+- [preface.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] , → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] , → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :2; 17:3; 21:
+- [sermon.typ] & → 
+- [sermon.typ] . → 
+- [sermon.typ] . → 
+- [sermon.typ] & → 
+- [sermon.typ] . → John
+- [sermon.typ] . → 
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 2:
+- [sermon.typ] . → ,
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+
+## case
+
+- holy → Holy (×16)
+- JOHN → John
+
+## spelling
+
+- 12 → 12:
+- 61 → 61:
+- chap → ch
+- left → lift
+- lusts → lust
+
