@@ -75,8 +75,10 @@ OUTLINE_MARKS = True
 
 EPUB = {"title": "The Distinguishing Marks of a Work of the Spirit of God", "author": "Jonathan Edwards",
         "file": "the-distinguishing-marks-of-a-work-of-the-spirit-of-god.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["the-distinguishing-marks-of-a-work-of-the-spirit-of-god.typ"]
+        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "the-distinguishing-marks-of-a-work-of-the-spirit-of-god-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["the-distinguishing-marks-of-a-work-of-the-spirit-of-god.typ", "the-distinguishing-marks-of-a-work-of-the-spirit-of-god-modern.typ"]
 
 SPELLING = _runpy.run_path(str(Path(__file__).parent / "spelling_book.py"))["SPELLING"]
 

@@ -10,7 +10,7 @@
 #let ground = rgb("#1D2333")
 #let panel = rgb("#141926")
 
-// edition: a Modern English edition's label, if one is ever made
+// edition: the Modern English edition's label (cover-modern.typ); its back carries the Modern wording
 #let cover(edition: none) = plate-cover(
   edition: edition,
   ground: ground,
@@ -34,8 +34,10 @@
   accent: gold,
   label: gold,
   paper: rgb("#121722"),
-  epigraph: [
+  epigraph: if edition == none [
     Beloved, believe not every spirit, but try the spirits whether they are of God.
+  ] else [
+    Beloved, do not believe every Spirit, but test the spirits to see whether they are from God.
   ],
   epigraph-source: [1 John 4:1],
 )
