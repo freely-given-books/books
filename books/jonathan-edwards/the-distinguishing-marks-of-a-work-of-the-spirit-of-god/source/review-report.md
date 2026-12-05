@@ -2,12 +2,12 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 156 |
-| spacing | 102 |
-| emendation | 63 |
+| punctuation | 169 |
+| spacing | 111 |
+| emendation | 65 |
 | italic | 51 |
-| spelling | 33 |
-| case | 24 |
+| case | 37 |
+| spelling | 36 |
 | heading | 3 |
 
 ## emendation
@@ -30,6 +30,7 @@
 - [sermon.typ] Cant . → Song
 - [sermon.typ] Luk . → Luke
 - [sermon.typ] ver → v
+- [sermon.typ] act . → Acts
 - [sermon.typ] Math . → Matt
 - [sermon.typ] Tit . → Titus
 - [sermon.typ] Thes . → Thess
@@ -55,6 +56,7 @@
 - [sermon.typ] Isai . → Isaiah
 - [sermon.typ] Luke warmness → Lukewarmness
 - [sermon.typ] Luk . → Luke
+- [sermon.typ] act . → Acts
 - [sermon.typ] Isai . → Isa
 - [sermon.typ] Tit . → Titus
 - [sermon.typ] Luk . → Luke
@@ -95,28 +97,18 @@
 - [sermon.typ] . → 
 - [sermon.typ] . → :
 - [sermon.typ] . → :
+- [sermon.typ] ▪ → ;
 - [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → :
-- [sermon.typ] . → :
-- [sermon.typ] . → 
-- [sermon.typ] . → :
-- [sermon.typ] . → 
 - [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → 
 - [sermon.typ] . → :
 - [sermon.typ] . → 
-- [sermon.typ] . → :
-- [sermon.typ] . → 
-- [sermon.typ] . → :
-- [sermon.typ] . → 
-- [sermon.typ] . → :
-- [sermon.typ] . → :
-- [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → 
@@ -128,8 +120,22 @@
 - [sermon.typ] . → 
 - [sermon.typ] . → :
 - [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
 - [sermon.typ] . → 
 - [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] ▪ → ,
 - [sermon.typ] . → ,
 - [sermon.typ] . → :
 - [sermon.typ] . → 
@@ -156,13 +162,10 @@
 - [sermon.typ] . → :
 - [sermon.typ] . → 
 - [sermon.typ] . → :
-- [sermon.typ] . → 
-- [sermon.typ] . → :
-- [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → 
 - [sermon.typ] . → :
-- [sermon.typ] . → 
+- [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → 
 - [sermon.typ] . → :
@@ -174,7 +177,17 @@
 - [sermon.typ] . → :
 - [sermon.typ] . → 
 - [sermon.typ] . → :
+- [sermon.typ] . → ,
 - [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → ,
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] ▪ → ;
+- [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → :
@@ -192,6 +205,8 @@
 - [sermon.typ] . → :
 - [sermon.typ] . → 
 - [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → :
 - [sermon.typ] . → :
@@ -238,11 +253,19 @@
 ## case
 
 - holy → Holy (×16)
+- Of → of (×4)
 - Diffidence → diffidence (×3)
+- st → St (×3)
 - Acts → acts
+- And → and
 - Angry → angry
+- At → at
+- Concludes → concludes
 - His → his
+- I → i
+- Is → is
 - JOHN → John
+- Lord → lord
 - The → the
 
 ## spelling
@@ -250,9 +273,12 @@
 - it's → its (×20)
 - least → lest (×4)
 - won't → wont (×4)
+- Math → Matt
 - chap → ch
 - left → lift
 - lusts → lust
+- sitting → setting
 - then → than
+- whether → whither
 - wondring → wondering
 
