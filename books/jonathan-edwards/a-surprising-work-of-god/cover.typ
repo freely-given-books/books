@@ -1,10 +1,11 @@
 #import "../../../scripts/plate_cover.typ": *
 #import "@local/fgbooks:0.15.0": press-seal
 
-// Cover in the Common Weal Press plate design. Ground: warm stone, with the earlier Edwards
-// colours as type (night blue ink, gold rules) - the editor's choice of 12-05 (option B of three
-// light grounds; work/cover-shelf/). The framed picture is an empty panel until the editor picks
-// the image. Opaque throughout (no alpha).
+// Cover in the Common Weal Press plate design: warm stone ground, night blue type, gold rules
+// (editor 12-05). The framed picture is first light over Northampton and the Connecticut River
+// (Distinguishing Marks: "When day light first appears, after a night of darkness, we must expect
+// to have darkness mixed with light"), kept with the Marks in art/dawn-northampton.jpg and shared
+// by the volume and the other two books. Opaque throughout (no alpha).
 #let ink = rgb("#1D2333")
 #let gold = rgb("#A8742A")
 #let ground = rgb("#E9E0CC")
@@ -16,7 +17,8 @@
   ground: ground,
   // the picture in a frame of gold, between the title block and the seal
   art: box(width: 5.5in, height: 8.5in,
-    place(dx: 0.9in, dy: 2.9in, block(width: 3.7in, height: 3.2in, stroke: 0.6pt + gold, fill: panel))),
+    place(dx: 0.9in, dy: 2.9in, block(width: 3.7in, height: 3.2in, stroke: 0.6pt + gold, clip: true,
+      image("../the-distinguishing-marks-of-a-work-of-the-spirit-of-god/art/dawn-northampton.jpg", width: 100%, height: 100%, fit: "cover")))),
   // the trim as the default too (./fgb build passes it for the print
   // cover, but the ebook's front is rendered without it)
   trim-width: 5.5in,
