@@ -3,7 +3,7 @@
 #show: book.with(
   title: [An Account of the Revival at Northampton, 1740–1742],
   author: "Jonathan Edwards",
-  publishing-info: publisher-page(note: [This letter first appeared in Thomas Prince’s _The Christian History_, Nos. 46–48, Boston, January 1744.]),
+  publishing-info: publisher-page(note: [This letter first appeared in Thomas Prince’s _The Christian History_ (Boston, 1744).]),
   preface: [
     #align(center)[
       #text()[
