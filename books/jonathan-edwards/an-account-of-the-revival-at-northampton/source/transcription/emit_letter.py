@@ -34,5 +34,5 @@ xml = re.sub(r'(<[^>]*>)|([^<]+)', lambda m: m.group(1) or _fix(m.group(2)), xml
 for a, b in [('and<hi>Self', 'and <hi>Self'), ('and<hi>Perse', 'and <hi>Perse'), ("LORD's<hi>Supper", "LORD's <hi>Supper"), ('Af- fections', 'Af<g ref="char:EOLhyphen"/>fections'), ('’tll', '’till'), ('ceafe', 'cease'), ('Comparifon', 'Comparison'),
              ('Serioufnefs', 'Seriousness'), (' ef  their', ' of their'), ('Lord’ssupper', 'Lord’s Supper'), ('Lord'+"'"+'ssupper', 'Lord’s Supper')]:
     xml = xml.replace(a, b)
-Path(sys.argv[1]).write_text(xml)
+Path(sys.argv[1]).write_text(xml.replace('<hi>Party<g ref="char:EOLhyphen"/>Spirit</hi>','<hi>Party-Spirit</hi>'))
 print('written', len(xml), 'errors', errors[:8], 'notes', len(notes))
