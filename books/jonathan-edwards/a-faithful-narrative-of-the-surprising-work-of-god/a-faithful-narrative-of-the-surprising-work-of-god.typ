@@ -3,7 +3,7 @@
 #show: book.with(
   title: [A Faithful Narrative of the Surprising Work of God],
   author: "Jonathan Edwards",
-  publishing-info: publisher-page(note: [The text is the third edition (Boston: S. Kneeland and T. Green, 1738), with letters lost at the inner margin of the surviving scan and a few illegible places supplied from the London edition of 1737, and those in the Boston ministers’ preface from an 1831 reprint.]),
+  publishing-info: publisher-page(note: [The text is the third edition (Boston: S. Kneeland and T. Green, 1738).]),
   preface: [
     #align(center)[
       #text()[
