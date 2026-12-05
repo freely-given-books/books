@@ -1,0 +1,34 @@
+# Release record of The Gospel Minister’s Maintenance Vindicated: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, benjamin-keach/the-gospel-ministers-maintenance-vindicated/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Keach's The Gospel Minister's Maintenance Vindicated from the printing of 1689, EEBO-TCP A47561, the transcription's slips corrected from the page images."
+
+[[source]]
+file = "source/A47561.tcp.xml"
+description = "EEBO-TCP A47561"
+url = "https://github.com/textcreationpartnership/A47561"
+sha256 = "d32ccf28ea10724b93f5f8ecbf8227d33cad67edb45dffd10913e2a6b05e5ede"
+
+[[source]]
+file = "source/A47561.supplied.xml"
+description = "Our corrections to the TCP transcription (CC0), each read on the page images of the 1689 printing the TCP was keyed from; the TCP file itself is untouched"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_the-gospel-ministers-ma_knollys-hanserd_1689"
+sha256 = "e9ad9d8458ea41ca451d7b4377ae235aefbcd3159377f4c9afdd74b15f695dff"
+
+# Copies the edition was checked against, kept or not (one per witness):
+# [[witness]]
+# description = ""
+# url = ""
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (benjamin-keach/the-gospel-ministers-maintenance-vindicated/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+# summary = ""
+# The Classic version whose text it follows.
+based_on = ""
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []
