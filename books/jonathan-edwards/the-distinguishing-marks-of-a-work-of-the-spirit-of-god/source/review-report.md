@@ -4,7 +4,7 @@
 | --- | --- |
 | punctuation | 155 |
 | spacing | 103 |
-| emendation | 61 |
+| emendation | 62 |
 | italic | 48 |
 | spelling | 34 |
 | case | 17 |
@@ -52,6 +52,7 @@
 - [sermon.typ] Chron . → Chr
 - [sermon.typ] Psal . → Ps
 - [sermon.typ] Isai . → Isaiah
+- [sermon.typ] Luke warmness → Lukewarmness
 - [sermon.typ] Luk . → Luke
 - [sermon.typ] Isai . → Isa
 - [sermon.typ] Tit . → Titus

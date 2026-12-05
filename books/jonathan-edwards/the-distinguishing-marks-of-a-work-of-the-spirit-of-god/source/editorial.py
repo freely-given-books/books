@@ -20,6 +20,7 @@ OPENING_SMALLCAPS = "words"
 DROP_CAP_CASE = True
 # this discourse's own capitalized nouns, read 2026-12-04 (the nouns.py list is Edwards's others')
 LOWERCASE_COMMON_NOUNS = _runpy.run_path(str(Path(__file__).parent / "nouns.py"))["LOWERCASE_COMMON_NOUNS"] | {
+    'vent', 'stir', 'share', 'sure', 'gin', 'pole', 'wish', 'fast', 'close', 'resort', 'horse', 'horses', 'lanthorn',
     'administrations', 'ado', 'aims', 'airs', 'alien', 'allowance', 'allurement', 'amazement',
     'ambassadors', 'anointed', 'anti', 'antichristian', 'apostasy', 'application', 'approach', 'arch',
     'article', 'assiduity', 'astonishment', 'attendance', 'attestation', 'auditories', 'author', 'avenger',

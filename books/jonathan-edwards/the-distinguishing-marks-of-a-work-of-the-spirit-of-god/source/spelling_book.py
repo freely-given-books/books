@@ -4,6 +4,7 @@
 # -eth), the author's words (ensample, auditories, nextly, godward) and the print's misprints needing
 # the page (finites, upto, ventered, slightily, Loove) are not here.
 SPELLING = {
+    "loveth": "loveth",
     "bebelieve": "believe",
     "ventered": "ventured",
     "slightily": "slightly",

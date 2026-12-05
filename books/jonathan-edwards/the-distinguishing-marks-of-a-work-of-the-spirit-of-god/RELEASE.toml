@@ -14,7 +14,7 @@ sha256 = "cf6198d409ca2c28528ac0a9af7db6df16cfada15482fa780c8af2f19850b637"
 file = "source/N03831.supplied.xml"
 description = "Corrections to the TCP transcription from the 1741 page images: \"Souls\", \"not\", \"external\" and \"Servants\" where it misread them, and the three errata places the TCP had already corrected restored to the print"
 url = "https://archive.org/details/bim_eighteenth-century_the-distinguishing-marks_edwards-jonathan_1741"
-sha256 = "81f958e4c86a463934d30076c182d889273f40ceaa677834fb2cf378f07e298a"
+sha256 = "119da8f872cc2ecb94959b32da6575a7b2415e70553bce37a752a01e804c0f55"
 
 [[witness]]
 description = "The 1741 Boston printing, page images: every gap read from it and the TCP collated against it"
