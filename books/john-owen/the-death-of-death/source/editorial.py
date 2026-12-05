@@ -80,8 +80,11 @@ def SKIP_BLOCKS(root):
 EPUB = {"title": "The Death of Death in the Death of Christ", "author": "John Owen",
         "file": "the-death-of-death.epub", "front": "ebook-front.html",
         "cover": "cover.typ", "toc_depth": 3,
-        "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["the-death-of-death.typ"]
+        "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "the-death-of-death-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html",
+                   "files": ["book-1/"]}}   # modern: Book I only (Books II-IV to come)
+PRINT = ["the-death-of-death.typ", "the-death-of-death-modern.typ"]
 
 # Owen's antithesis at the end of Book IV (Goold p. 414: "Universalists" against
 # "Scriptural Redemption", eight points each), set as two columns, point

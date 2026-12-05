@@ -31,3 +31,14 @@ url = "https://archive.org/details/bim_early-english-books-1641-1700_salus-elect
 [[witness]]
 description = "The Works of John Owen, ed. William H. Goold, vol. 10 (1850), archive.org scan and local OCR, the printing CCEL was keyed from: source/collation/goold-ccel.jsonl"
 url = "https://archive.org/details/worksofjohnowend0000owen"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (john-owen/the-death-of-death/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+# DRAFT: Book I only (2026-12-04); Books II-IV are to come, so it is not ready to sign.
+[modern]
+summary = "Owen's Death of Death in Modern English, Book I only (the end of the death of Christ, what the Father, Son and Holy Spirit each did, the oblation and intercession as one work, the objections answered); Books II-IV are to come."
+# The Classic version whose text it follows.
+based_on = ""
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []

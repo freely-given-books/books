@@ -1,0 +1,75 @@
+// The Modern English edition, Book I only (MODERN-ENGLISH-RULES.md): the same book as the-death-of-death.typ,
+// its text from chapters/modern, paragraph for paragraph with chapters/typ. Books II-IV to come.
+#import "@local/fgbooks:0.14.0": *
+
+#show: book.with(
+  title: [The Death of Death in the Death of Christ],
+  subtitle: [
+    Book I: The End of the Death of Christ
+
+    #text(size: 0.85em, tracking: 0.12em)[MODERN ENGLISH]
+  ],
+  author: "John Owen",
+  preface: [
+    #align(center + horizon)[
+      #text(size: 12pt)[
+        _This is Book I only, a first part of the Modern English edition; Books II, III and IV are to come._
+      ]
+      #v(2em)
+      #text(size: 8pt)[Scripture is quoted from the Berean Standard Bible, kept closer to the author’s own Bible where his argument rests on its wording; capitals for God in quotations (He, His) follow the BSB. “You#super[+]” marks every plural “you” (the older “ye”); a plain “you” is singular or general.]
+    ]
+  ],
+  // the Common Weal Press publisher's page, from the template
+  publishing-info: publisher-page(),
+  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 0.625in),   // Lulu: 80 pages
+)
+
+#set text(font: "Libertinus Serif", size: 10.5pt)
+
+// Owen's title for each chapter, the line under "Chapter I" (the TEI's
+// <argument>, the book's only inset paragraph): set as the chapter's title,
+// centred and larger, not as a paragraph. The running head and the contents
+// take the short name in the <short> metadata before each chapter.
+#show block: it => if it.inset == (left: 1em, right: 1em) {
+  set par(justify: false, first-line-indent: 0pt)
+  align(center, block(width: 88%, above: 0pt, below: 2.2em,
+    text(13pt, style: "italic", hyphenate: false, it.body)))
+} else { it }
+
+// Footnotes (the print's margin notes) kept whole on their page.
+#show footnote.entry: it => block(breakable: false, it)
+
+= Book I
+
+#metadata[The End of the Death of Christ] <short>
+// a short chapter ending pulled back (print_check's page warning): letter spacing a little tighter
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/modern/book-1/chapter-01.typ"
+]
+
+#metadata[The Nature of an End] <short>
+#include "chapters/modern/book-1/chapter-02.typ"
+
+#metadata[The Work of the Father] <short>
+#include "chapters/modern/book-1/chapter-03.typ"
+
+#metadata[The Work of the Son] <short>
+#include "chapters/modern/book-1/chapter-04.typ"
+
+#metadata[The Work of the Holy Spirit] <short>
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: 0.01em)
+  #include "chapters/modern/book-1/chapter-05.typ"
+]
+
+#metadata[The Means of This Work] <short>
+#include "chapters/modern/book-1/chapter-06.typ"
+
+#metadata[Oblation and Intercession One] <short>
+#include "chapters/modern/book-1/chapter-07.typ"
+
+#metadata[Objections Answered] <short>
+#include "chapters/modern/book-1/chapter-08.typ"
+
