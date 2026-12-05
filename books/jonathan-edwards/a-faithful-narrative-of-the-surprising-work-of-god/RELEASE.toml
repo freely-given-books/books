@@ -8,7 +8,7 @@ summary = "Edwards's account of the 1734-1735 revival at Northampton, in a lette
 file = "source/FN1738.tcp.xml"
 description = "Our transcription (CC0) of A Faithful Narrative, the third edition (Boston: S. Kneeland and T. Green, 1738; Evans 4240): each page read from the archive.org scan against Kraken and Tesseract drafts, letters lost at the inner margin supplied from the London edition of 1737 and, in the Boston ministers' preface, from an 1831 reprint: source/transcription/"
 url = "https://archive.org/details/bim_eighteenth-century_a-faithful-narrative-of-_edwards-jonathan_1738"
-sha256 = "e73b7d94bec3223b15b804b6a7d4f2f9313e69cc6c2bd3b180db608e5e4b7d2f"
+sha256 = "16444a34ea1a2622cf472cccd4700ebd9942dd13da1d4fe8af7dc98233720998"
 
 [[witness]]
 description = "A Faithful Narrative, London: John Oswald, 1737, the first edition (archive.org scan): the witness for every letter the Boston copy lost in the gutter (gutter-fills.tsv)"

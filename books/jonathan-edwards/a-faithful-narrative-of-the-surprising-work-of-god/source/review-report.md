@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| emendation | 21 |
+| emendation | 24 |
 | spelling | 15 |
 | italic | 10 |
 | punctuation | 9 |
@@ -17,6 +17,8 @@
 
 ## emendation
 
+- [preface-watts-guyse.typ] Revd. and worthyRevd. and worthy → Revd. and worthy
+- [preface-watts-guyse.typ] Peoples LivesPeople's lives → People's lives
 - [preface-watts-guyse.typ] so everyso very → so very
 - [preface-boston-ministers.typ] Psalm → Ps
 - [preface-boston-ministers.typ] 78. 34.—36 When78:34–36 When → 78:34–36 When
@@ -38,6 +40,7 @@
 - [narrative.typ] BLESS- EDBLESSED → BLESSED
 - [narrative.typ] Rev. iii.20.Rev 3:20. → Rev 3:20.
 - [narrative.typ] Cxvi → 
+- [narrative.typ] Peoples MindsPeople's minds → People's minds
 
 ## punctuation
 

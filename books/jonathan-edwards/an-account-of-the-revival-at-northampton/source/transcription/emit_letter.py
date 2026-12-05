@@ -34,5 +34,22 @@ xml = re.sub(r'(<[^>]*>)|([^<]+)', lambda m: m.group(1) or _fix(m.group(2)), xml
 for a, b in [('and<hi>Self', 'and <hi>Self'), ('and<hi>Perse', 'and <hi>Perse'), ("LORD's<hi>Supper", "LORD's <hi>Supper"), ('Af- fections', 'Af<g ref="char:EOLhyphen"/>fections'), ('’tll', '’till'), ('ceafe', 'cease'), ('Comparifon', 'Comparison'),
              ('Serioufnefs', 'Seriousness'), (' ef  their', ' of their'), ('Lord’ssupper', 'Lord’s Supper'), ('Lord'+"'"+'ssupper', 'Lord’s Supper')]:
     xml = xml.replace(a, b)
+# the dateline the print breaks over two lines is joined in emitlib (one <dateline>); a comma set tight to an italic close
+xml = re.sub(r'(</hi>),([a-z])', r'\1, \2', xml)
+# ---- editor readings after the Modern drafting (2026-12-05), each checked on the Christian History page image; notes in
+# source/transcription/editor-notes.md. As-printed layer keeps the print, the reading text gets the correction.
+# Word before/after in one choice: a bare word inside a choice gets the build's own spelling choice wrapped around it ("Andand").
+def _ed(orig, reg, kind): return f'<choice><orig>{orig}</orig><reg resp="#editor" type="{kind}">{reg}</reg></choice>'
+def _sub(old, new):
+    global xml
+    assert xml.count(old) == 1, old
+    xml = xml.replace(old, new)
+_sub('Interposition in many In<g ref="char:EOLhyphen"/>stances soon become very', 'Interposition in many In<g ref="char:EOLhyphen"/>stances ' + _ed('soon become', 'soon became', 'grammar') + ' very')
+_sub('Possessions, Priviledges. Rights or Properties', 'Possessions, ' + _ed('Priviledges. Rights', 'privileges, rights', 'printing-error') + ' or Properties')
+_sub('abuse an Hope. or Opi<g', 'abuse an ' + _ed('Hope. or', 'hope, or', 'printing-error') + ' Opi<g')
+_sub('in the former Part of it. in the-Years 1740', 'in the former Part ' + _ed('of it. in the-Years', 'of it, in the years', 'printing-error') + ' 1740')
+_sub('afraid least there', 'afraid ' + _ed('least there', 'lest there', 'spelling'))
+_sub('and loose our Resolutions', 'and ' + _ed('loose our Resolutions', 'lose our resolutions', 'spelling'))
+_sub('motion then here,', 'motion ' + _ed('then here', 'than here', 'spelling') + ',')
 Path(sys.argv[1]).write_text(xml.replace('<hi>Party<g ref="char:EOLhyphen"/>Spirit</hi>','<hi>Party-Spirit</hi>'))
 print('written', len(xml), 'errors', errors[:8], 'notes', len(notes))

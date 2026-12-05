@@ -54,7 +54,7 @@ def xml_inline(s, errors, where=''):
     s = s.replace('* *', ' ')
     # the print's thin spaces before , ; : ! ? and inside quotation marks are typography, not text
     s = re.sub(r'(\*?) +([,;:!?])(?=[\s*\x01\x02\x03\]]|$)', r'\1\2', s)
-    s = re.sub(r'(^|\s|\*)" +(?=[A-Za-z*\[(])', r'\1"', s)
+    s = re.sub(r'(^|\s|\*|\x01)" +(?=[A-Za-z*\[(])', r'\1"', s)   # \x01: a quote that opens a page (after the page marker)
     s = re.sub(r'(?<=[a-zA-Z.,;:!?*)\]]) +"(?=\s|$|[,.;:!?)*])', '"', s)
     s = re.sub(r'-{4,}', '—', s)
     s = re.sub(r'(\[\[[sru]:[^\]]*\]\])\*(?=[A-Za-z])', r'*\1', s)
@@ -107,7 +107,7 @@ FN_MARK = '\x03FN{n}\x03'
 
 def sig_kind(text):
     t = re.sub(r'[*]', '', text)
-    if re.search(r'\d', t) or re.match(r'^(Northampton|Boston|London|Westfield|Hatfield)\b', t): return 'dateline'
+    if re.search(r'\d', t) or re.match(r'^(Northampton|Boston|London|Westfield|Hatfield)\b', t, re.I): return 'dateline'
     if re.match(r'^(Honoured Sir|With humble|Your (Obedient|humble)|SIR|Sir)', t): return 'salute'
     return 'signed'
 
@@ -143,6 +143,13 @@ def blocks(pages, hy, plain, errors, notes_out):
             if k == 'salute':      # the valediction is a paragraph: colophon's closers hold only the place, date and name
                 out.append('<p>' + xml_inline(pb_ + t, errors, 'closer') + '</p>'); continue
             els.append(f'<{k}>' + xml_inline(pb_ + t, errors, 'closer') + f'</{k}>')
+        # a dateline the print breaks over two lines ("NORTHAMPTON, Decemb." / "12. 1743.") is one closer line
+        mer = []
+        for e in els:
+            if mer and e.startswith('<dateline>') and mer[-1].startswith('<dateline>'):
+                mer[-1] = mer[-1][:-len('</dateline>')] + ' ' + e[len('<dateline>'):]
+            else: mer.append(e)
+        els = mer
         sg = [e for e in els if e.startswith('<signed>')]
         if len(sg) > 1:        # several signatories: one <signed> holding a list, as colophon sets them a line each
             first = els.index(sg[0])
