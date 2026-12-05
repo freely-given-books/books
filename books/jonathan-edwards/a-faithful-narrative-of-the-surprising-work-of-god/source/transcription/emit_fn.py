@@ -80,5 +80,44 @@ _fix('knew nothing It', 'knew nothing. It')
 _fix('Admiration, In', 'Admiration. In')
 _fix('altered in this respect', 'altered in this respect.', '</p>\n<p>There is a vast')
 xml = xml.replace('resp="#reprint1831" cert="low">to', 'resp="#reprint1831" cert="high">to')
+
+# ---- editor readings after the Modern drafting found faults in the Classic (2026-12-05; see source/transcription/editor-notes.md) ----
+# each check against the Boston 1738 page image. As-printed layer keeps the print; the reading text carries the editor's correction.
+def _sub(old, new):
+    global xml
+    assert xml.count(old) == 1, old
+    xml = xml.replace(old, new)
+def _ed(old, orig, reg, kind, resp='editor'):
+    return f'<choice><orig>{orig}</orig><reg resp="#{resp}" type="{kind}">{reg}</reg></choice>'
+# italic run closed too early at a line end inside one hyphenated word (the print has the whole word in italics)
+_sub('</hi> Cir<g ref="char:EOLhyphen"/><hi>cumstances', ' Cir<g ref="char:EOLhyphen"/>cumstances')
+_sub('</hi> Wednes<g ref="char:EOLhyphen"/><hi><supplied reason="gutter" resp="#london1737">d</supplied>ay', ' Wednes<g ref="char:EOLhyphen"/><supplied reason="gutter" resp="#london1737">d</supplied>ay')
+# printer's slips and 1738 forms: print kept, reading text corrected
+_sub('The Revd. and worthy', 'The Revd. ' + _ed('', 'and', 'and', 'sentence-capital') + ' worthy')
+_sub('on one so every young', 'on one ' + _ed('', 'so every', 'so very', 'printing-error') + ' young')
+_sub('through the Town. Take the <hi>Town</hi> is general', 'through the Town. Take the <hi>Town</hi> ' + _ed('', 'is', 'in', 'printing-error') + ' general')
+_sub('they begin as first to be', 'they begin ' + _ed('', 'as', 'at', 'printing-error') + ' first to be')
+_sub('<hi>Feb.</hi> 11: 1728 9. So', '<hi>Feb.</hi> ' + _ed('', '11: 1728 9', '11, 1728/9', 'date-style') + '. So')
+_sub('Rev. Messi <hi>Lord</hi> and <hi>Owen.</hi> who', 'Rev. ' + _ed('', 'Messi', 'Messrs.', 'abbreviation') + ' <hi>Lord</hi> and <hi>' + _ed('', 'Owen.', 'Owen,', 'printing-error') + '</hi> who')
+_sub('some relief their. As', 'some relief ' + _ed('', 'their', 'there', 'printing-error') + '. As')
+_sub('to consider with a miserable Condition', 'to consider ' + _ed('', 'with', 'what', 'printing-error') + ' a miserable Condition')
+_sub('tinctly here only', 'tinctly ' + _ed('', 'here', 'hear', 'spelling') + ' only')
+_sub('and wreathing her Body', 'and ' + _ed('', 'wreathing', 'writhing', 'spelling') + ' her Body')
+_sub('<hi>Rev.</hi> iii.20. <hi>Behold', _ed('', '<hi>Rev.</hi> iii.20.', 'Rev 3:20.', 'reference') + ' <hi>Behold')
+_sub('Children where in a Room', 'Children ' + _ed('', 'where', 'were', 'printing-error') + ' in a Room')
+_sub('more to others Affairs', 'more to ' + _ed('', 'others', "others'", 'apostrophe') + ' Affairs')
+_sub('is a. Conviction of the Justice', 'is ' + _ed('', 'a.', 'a', 'stray-stop') + ' Conviction of the Justice')
+_sub('Atonement for. the least Sin', 'Atonement ' + _ed('', 'for.', 'for', 'stray-stop') + ' the least Sin')
+_sub("Adam</hi>'s, Sin", "Adam</hi>'s" + _ed('', ',', '', 'stray-comma') + ' Sin')
+_sub('</hi> &amp;c. were Expressions', '</hi> ' + _ed('', '&amp;c. were', '&amp;c. were', 'sentence-capital') + ' Expressions')
+_sub('their Thoughts so such and such', 'their Thoughts ' + _ed('', 'so', 'to', 'printing-error') + ' such and such')
+_sub('to have stood self condemned', 'to have stood ' + _ed('', 'self condemned', 'self-condemned', 'hyphen'))
+_sub('Peoples Lives and Limbs', _ed('', 'Peoples', "People's", 'apostrophe') + ' Lives and Limbs')
+_sub('diverted Peoples Minds', 'diverted ' + _ed('', 'Peoples', "People's", 'apostrophe') + ' Minds')
+_sub('Words, Psalm</hi> <supplied reason="gutter" resp="#reprint1831">78.</supplied> 34.—36 When', 'Words, Psalm</hi> ' + _ed('', '<supplied reason="gutter" resp="#reprint1831">78.</supplied> 34.—36 When', '78:34–36 When', 'reference'))
+_sub("divine Grace, 'and the Love", 'divine Grace, ' + _ed('', "'", '', 'stray-mark') + 'and the Love')
+_sub('(<hi>i e.</hi> in realizing', '(<hi>' + _ed('', 'i e.', 'i.e.', 'abbreviation') + '</hi> in realizing')
+_sub('<hi>PRAY BLESS</hi>- <hi>ED LORD', '<hi>PRAY ' + _ed('', 'BLESS- ED', 'BLESSED', 'hyphen') + ' LORD')
+_sub('freely of her then of living Instances', 'freely of her ' + _ed('', 'then', 'than', 'spelling') + ' of living Instances')
 Path(sys.argv[1]).write_text(xml)
 print('written', len(xml), 'errors', errors[:10])
