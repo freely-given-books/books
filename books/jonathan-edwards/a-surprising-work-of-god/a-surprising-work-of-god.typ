@@ -18,7 +18,9 @@
 
 = A Faithful Narrative of the Surprising Work of God
 
-#include "../a-faithful-narrative-of-the-surprising-work-of-god/chapters/typ/preface-watts-guyse.typ"
+// the preface's centred one-line datelines get room above and below (layout only: the chapter file stays as the TEI gives it)
+#[#show align: it => if it.alignment == center { v(0.6em); it; v(0.6em) } else { it }
+#include "../a-faithful-narrative-of-the-surprising-work-of-god/chapters/typ/preface-watts-guyse.typ"]
 #include "../a-faithful-narrative-of-the-surprising-work-of-god/chapters/typ/preface-boston-ministers.typ"
 #include "../a-faithful-narrative-of-the-surprising-work-of-god/chapters/typ/attestation.typ"
 #include "../a-faithful-narrative-of-the-surprising-work-of-god/chapters/typ/narrative.typ"

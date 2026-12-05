@@ -27,7 +27,9 @@
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
 #[
   #set text(tracking: -0.01em)
-  #include "chapters/modern/preface-watts-guyse.typ"
+  // the preface's centred one-line datelines get room above and below (layout only: the chapter file stays as the TEI gives it)
+  #[#show align: it => if it.alignment == center { v(0.6em); it; v(0.6em) } else { it }
+  #include "chapters/modern/preface-watts-guyse.typ"]
 ]
 #include "chapters/modern/preface-boston-ministers.typ"
 #include "chapters/modern/attestation.typ"
