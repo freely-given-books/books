@@ -18,4 +18,6 @@
   show-outline: false
 )
 
-#include "chapters/modern/letter.typ"
+// the closing dateline gets room above it (layout only: the chapter file stays as the TEI gives it)
+#[#show "Northampton, December 12, 1743.": it => { v(0.6em); it }
+#include "chapters/modern/letter.typ"]

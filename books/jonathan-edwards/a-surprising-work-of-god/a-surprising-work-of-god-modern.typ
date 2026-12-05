@@ -33,4 +33,6 @@
 
 = An Account of the Revival at Northampton, 1740–1742
 
-#include "../an-account-of-the-revival-at-northampton/chapters/modern/letter.typ"
+// the closing dateline gets room above it (layout only: the chapter file stays as the TEI gives it)
+#[#show "Northampton, December 12, 1743.": it => { v(0.6em); it }
+#include "../an-account-of-the-revival-at-northampton/chapters/modern/letter.typ"]
