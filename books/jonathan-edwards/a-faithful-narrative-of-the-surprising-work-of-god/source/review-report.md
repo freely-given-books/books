@@ -5,7 +5,7 @@
 | italic | 10 |
 | punctuation | 9 |
 | spacing | 7 |
-| emendation | 4 |
+| emendation | 5 |
 | case | 3 |
 | spelling | 1 |
 | skipped | 1 |
@@ -20,6 +20,7 @@
 - [preface-boston-ministers.typ] Psalm → Ps
 - [preface-boston-ministers.typ] Luk . → Luke
 - [narrative.typ] iv → 4
+- [narrative.typ] at atat → at
 - [narrative.typ] Cxvi → 
 
 ## punctuation

@@ -56,5 +56,16 @@ for k, t in NOTES.items():
     nt = xml_inline(re.sub(r'^\*\s+', '', t), errors, 'note')
     nt = re.sub(r'^\*\s*', '', nt)
     xml = xml.replace(fnmark(k), f'<note n="*" place="bottom">{nt}</note>')
+# sentence capitals after a gutter-filled stop: the build's lowercasing does not see a stop inside <supplied>,
+# so these words get an explicit editor reg that keeps the capital (found 2026-12-05: "God. There were" etc.)
+import re as _re
+def _keepcap(m):
+    w = m.group(3)
+    return m.group(1) + '<choice><orig>' + w + '</orig><reg resp="#editor" type="sentence-capital">' + _re.sub(r'<[^>]*>', '', w) + '</reg></choice>'
+xml = _re.sub(r'(<supplied[^>]*>[^<]*[.!?]</supplied>)( <pb [^>]*/>| )([A-Z][a-z]+)(?=[ ,;:<])',
+              lambda m: m.group(1) + m.group(2) + '<choice><orig>' + _re.sub(r'<[^>]*>', '', m.group(3)) + '</orig><reg resp="#editor" type="sentence-capital">' + _re.sub(r'<[^>]*>', '', m.group(3)) + '</reg></choice>', xml)
+# editor 2026-12-05: Boston printing error 'at at peace' (as printed kept, reading text one 'at'); 'Call to' confirmed by editor + three reprints
+xml = xml.replace('not at at peace', 'not <choice><orig>at at</orig><reg resp="#editor" type="printing-error">at</reg></choice> peace')
+xml = xml.replace('resp="#reprint1831" cert="low">to', 'resp="#reprint1831" cert="high">to')
 Path(sys.argv[1]).write_text(xml)
 print('written', len(xml), 'errors', errors[:10])

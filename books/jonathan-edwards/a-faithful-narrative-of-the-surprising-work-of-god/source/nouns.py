@@ -2728,7 +2728,6 @@ LOWERCASE_COMMON_NOUNS = {
     'theatre',
     'their',
     'then',
-    'there',
     'these',
     'they',
     'thief',
