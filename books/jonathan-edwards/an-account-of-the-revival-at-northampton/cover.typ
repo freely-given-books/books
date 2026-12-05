@@ -10,7 +10,7 @@
 #let ground = rgb("#1D2333")
 #let panel = rgb("#141926")
 
-// edition: a Modern English edition's label, if one is ever made
+// edition: the Modern English edition's label (cover-modern.typ)
 #let cover(edition: none) = plate-cover(
   edition: edition,
   ground: ground,

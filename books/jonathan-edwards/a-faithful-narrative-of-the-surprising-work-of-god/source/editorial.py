@@ -47,7 +47,9 @@ EDITION_HEADINGS = True
 
 EPUB = {"title": "A Faithful Narrative of the Surprising Work of God", "author": "Jonathan Edwards",
         "file": "a-faithful-narrative-of-the-surprising-work-of-god.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["a-faithful-narrative-of-the-surprising-work-of-god.typ"]
+        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "a-faithful-narrative-of-the-surprising-work-of-god-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["a-faithful-narrative-of-the-surprising-work-of-god.typ", "a-faithful-narrative-of-the-surprising-work-of-god-modern.typ"]
 
 SPELLING = _runpy.run_path(str(Path(__file__).parent / "spelling_book.py"))["SPELLING"]

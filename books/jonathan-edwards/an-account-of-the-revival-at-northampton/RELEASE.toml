@@ -9,3 +9,15 @@ file = "source/PL1744.tcp.xml"
 description = "Our transcription (CC0) of Edwards's letter as printed in Thomas Prince's The Christian History, Nos. 46-48 (Boston, 14, 21 and 28 January 1744): each page read from the archive.org scan against Kraken and Tesseract drafts: source/transcription/"
 url = "https://archive.org/details/sim_christian-history-containing-accounts_1744-01-14_46"
 sha256 = "3056dc95f94fde05e73446d562c03fda3cfdd0e438a6366c419d99eb57e9b6cb"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (jonathan-edwards/an-account-of-the-revival-at-northampton/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+# summary = ""
+# The Classic version whose text it follows: set once that Classic is signed (its next
+# version), before the Modern is signed.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []
