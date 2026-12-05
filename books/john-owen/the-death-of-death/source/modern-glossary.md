@@ -67,3 +67,38 @@ reply.
 
 Kept: **passion** (of Christ; also the scholastic "action or passion"), **satisfaction**, **proper** (own, belonging to), **institutions** (ordinances).
 Scripture adjusted from the BSB where Owen leans on the word: Gal 1:4 "world"; Eph 1:14 "purchased possession"; Rom 3:25 and 1 John 2:2 "propitiation"; 1 Tim 4:10 "Savior of all men"; Dan 9:24 "the Most Holy"; John 3:34 "without measure"; Isa 53:10 "seed"; Dan 9:26 "but not for Himself"; Heb 7:22 "surety"; Ps 36:6 "save man and beast".
+
+## Added by the Book II drafters (2026-12-04)
+
+| Owen | Modern English |
+|---|---|
+| vindicative justice | vindicatory justice |
+| day's-man | arbiter |
+| collimed | aimed |
+| approximation / reduction | being brought near / bringing back |
+| habitude | relation |
+| evert | overturn |
+| fancy | notion |
+| betrusted | entrusted |
+| humiliation | humbling |
+| the quick and the dead | the living and the dead |
+| universal holiness | holiness in all things |
+| Rep. / Obs. | Reply. / Observation. |
+| indifferent | undetermined, or impartial (by sense) |
+| ministration, vocation, donation | ministry, calling, gift |
+| carnal ordinances, carnally | outward ordinances, outwardly |
+| admire, amuse, seduced | marvel at, bewilder, misled |
+| janglings, canting lines | wrangling, lines of cant |
+| quickened | made alive |
+| obelisk (mark of censure) | mark of censure |
+| intrenched | trespassed |
+| typify | prefigure |
+| impeach, traduction, divulsions, impedite | call in question, passage, wrenchings, hampering |
+| irreconciliation, prescience, destination | unreconciled state, foreknowledge, appointment |
+| shifts, abettors, economy (of love) | evasions, supporters, ordering |
+| supplieth the room of; in their room | stands in the place of; in their place |
+| a common person (Adam) | a representative person (Owen's "public person" kept) |
+| legal cleansing | cleansing under the law |
+
+Kept: "the general ransom", "Hebraisms", "velleity" (with \[a bare wish\] after it once).
+Scripture adjusted from the BSB where Owen leans on the word: Prov 16:4 "for Himself"; Heb 2:16 "the nature of angels He took on"; John 5:29 "resurrection of condemnation"; Rom 4:4 "grace … debt"; Eph 5:25 "His church"; Heb 2:15 "deliver"; Eph 2:15 "abolishing in His flesh the enmity"; Dan 9:24 "made reconciliation for"; Isa 53:11 "for He will bear"; Acts 1:25 "their rightful place"; Phil 1:29 "granted to us" (Owen's "us"); Matt 18:11 "The Son of Man came to save the lost." (BSB omits the verse).

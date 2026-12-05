@@ -1,11 +1,11 @@
-// The Modern English edition, Book I only (MODERN-ENGLISH-RULES.md): the same book as the-death-of-death.typ,
-// its text from chapters/modern, paragraph for paragraph with chapters/typ. Books II-IV to come.
+// The Modern English edition, Books I-II only (MODERN-ENGLISH-RULES.md): the same book as the-death-of-death.typ,
+// its text from chapters/modern, paragraph for paragraph with chapters/typ. Books III-IV to come.
 #import "@local/fgbooks:0.14.0": *
 
 #show: book.with(
   title: [The Death of Death in the Death of Christ],
   subtitle: [
-    Book I: The End of the Death of Christ
+    Books I-II: The End of the Death of Christ and Its Proper Effect
 
     #text(size: 0.85em, tracking: 0.12em)[MODERN ENGLISH]
   ],
@@ -13,7 +13,7 @@
   preface: [
     #align(center + horizon)[
       #text(size: 12pt)[
-        _This is Book I only, a first part of the Modern English edition; Books II, III and IV are to come._
+        _This is Books I and II only, the first parts of the Modern English edition; Books III and IV are to come._
       ]
       #v(2em)
       #text(size: 8pt)[Scripture is quoted from the Berean Standard Bible, kept closer to the author’s own Bible where his argument rests on its wording; capitals for God in quotations (He, His) follow the BSB. “You#super[+]” marks every plural “you” (the older “ye”); a plain “you” is singular or general.]
@@ -73,3 +73,23 @@
 #metadata[Objections Answered] <short>
 #include "chapters/modern/book-1/chapter-08.typ"
 
+= Book II
+
+#metadata[Previous Considerations] <short>
+#include "chapters/modern/book-2/chapter-01.typ"
+
+#metadata[False Ends Removed] <short>
+#include "chapters/modern/book-2/chapter-02.typ"
+
+#metadata[The Immediate End of Christ’s Death] <short>
+#include "chapters/modern/book-2/chapter-03.typ"
+
+#metadata[Impetration and Application Distinguished] <short>
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/modern/book-2/chapter-04.typ"
+]
+
+#metadata[Application and Impetration] <short>
+#include "chapters/modern/book-2/chapter-05.typ"
