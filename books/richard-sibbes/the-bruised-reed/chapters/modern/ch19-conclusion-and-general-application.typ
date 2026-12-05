@@ -21,7 +21,9 @@ If we look at the present state of Christ’s church, it is like #emph[Daniel] a
 
 The #emph[Jews] have not yet come under Christ’s banner, but the God who persuaded #emph[Japheth] to come into the tents of #emph[Shem] will persuade #emph[Shem] to come into the tents of #emph[Japheth.]#footnote[Gen 9:27] The fullness of the Gentiles has not yet come in,#footnote[Rom 11:25.] but Christ, who has been given the ends of the earth as his possession, will gather all the sheep his Father has given him into one fold,#footnote[Ps 2:8.] so that there may be one sheepfold and one shepherd.#footnote[John 10:16.]
 
-The faithful #emph[Jews] rejoiced to think of the calling of the Gentiles. Why should we not rejoice to think of the calling of the #emph[Jews?]
+// tracking -0.1pt pulls "the Jews?" up a line so the closing "Amen." ends page 156 with the prayer (no Amen alone on a last page)
+#[#set text(tracking: -0.1pt)
+The faithful #emph[Jews] rejoiced to think of the calling of the Gentiles. Why should we not rejoice to think of the calling of the #emph[Jews?]]
 
 The gospel’s course so far has been like the sun’s, from east to west, and in God’s time it may go farther west still. Nothing in creation can hinder the sun’s course, stop the influence of heaven, or keep the wind from blowing, much less hinder the prevailing power of divine truth until Christ has brought everything under one head. Then he will present them all to his Father. “These are the people you have given me. These are the people who have taken me as their Lord and King and suffered with me. I desire them to be where I am and to reign with me.” And then he will hand over the kingdom to his Father and put down all other rule and authority and power.#footnote[1 Cor 15:24.]
 
