@@ -2,11 +2,11 @@
 
 | kind | count |
 | --- | --- |
+| spacing | 27 |
 | emendation | 24 |
-| spelling | 15 |
+| spelling | 16 |
 | italic | 10 |
 | punctuation | 9 |
-| spacing | 6 |
 | case | 5 |
 | skipped | 1 |
 | merge | 1 |
@@ -63,6 +63,7 @@
 
 - 'and → and
 - 's, → 's
+- Christ → Christ.
 - MessiMessrs. → Messrs.
 - Owen.Owen, → Owen,
 - asat → at
