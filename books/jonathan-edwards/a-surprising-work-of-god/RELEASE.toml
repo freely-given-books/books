@@ -3,3 +3,11 @@
 # version off with a signed tag, jonathan-edwards/a-surprising-work-of-god/vN (./fgb release sign).
 
 summary = "Edwards's A Faithful Narrative (1738), The Distinguishing Marks (1741) and his 1743 letter to Prince on the revival at Northampton in one paperback, in the order he wrote them: each is the text of its own edition here, unchanged, with its own ebook and record of every change."
+
+[modern]
+summary = "Edwards's A Faithful Narrative, The Distinguishing Marks and his 1743 letter to Prince on the revival at Northampton in one paperback in Modern English, in the order he wrote them: each is the text of its own Modern English edition, unchanged."
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []
+
+# The signed Modern English versions of the books it is made from are written
+# by ./fgb release record at signing.

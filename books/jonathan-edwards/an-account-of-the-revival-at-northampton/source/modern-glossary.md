@@ -146,3 +146,8 @@ amain → rapidly; forwardness → eagerness; particular (account) → detailed;
 Place names: Long Meadow [Longmeadow]; W. Springfield [West Springfield]; Green River [Greenfield]; East Windsor [South Windsor];
 the Crank [Columbia]; Ripton [Shelton]; north parish in Preston [Griswold]; the Jerseys [New Jersey].
 Kept: Popish / Popery (the author's own words); Freelinghousa as printed; "a Spirit of charity" (giving to the poor).
+
+## Added for An Account of the Revival at Northampton (2026-12-06)
+lecture (weekday sermon) → weekday sermon; quickenings → enlivenings; tavern-haunting → tavern-going; frolicks → frolicking;
+"soon became very apparent" (Classic "soon become", fixed in 6a2b9c6f) → "soon became very apparent".
+Date line: "Northampton, December 12, 1743." one line (Classic joined it too).

@@ -6,4 +6,4 @@
 title = "A Surprising Work of God"
 author = "Jonathan Edwards"
 books = ["jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god", "jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god", "jonathan-edwards/an-account-of-the-revival-at-northampton"]
-print = ["a-surprising-work-of-god.typ"]
+print = ["a-surprising-work-of-god.typ", "a-surprising-work-of-god-modern.typ"]

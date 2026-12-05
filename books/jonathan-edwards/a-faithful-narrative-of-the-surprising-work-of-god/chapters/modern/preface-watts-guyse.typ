@@ -46,6 +46,4 @@ May the worthy writer of this letter, and all those his reverend brethren in the
 
 #align(right)[#emph[John Guyse.]]
 
-#emph[London, October]
-
-12\. 1737.
+#emph[London, October] 12, 1737.
