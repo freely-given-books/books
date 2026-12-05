@@ -1,0 +1,29 @@
+# Release record of The Distinguishing Marks of a Work of the Spirit of God: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god/vN (./fgb release sign).
+
+summary = "Edwards's discourse on 1 John 4:1, delivered at New Haven in 1741 and printed in Boston with William Cooper's preface, in modern spelling from the Evans-TCP transcription of its only printing in his lifetime."
+
+[[source]]
+file = "source/N03831.tcp.xml"
+description = "Evans-TCP N03831: The Distinguishing Marks of a Work of the Spirit of God (Boston, S. Kneeland and T. Green, 1741; Evans 4711)"
+url = "https://github.com/textcreationpartnership/N03831"
+sha256 = "cf6198d409ca2c28528ac0a9af7db6df16cfada15482fa780c8af2f19850b637"
+
+[[source]]
+file = "source/N03831.supplied.xml"
+description = "Corrections to the TCP transcription from the 1741 page images (the archive.org copy and the clearer Yale Beinecke copy): words it misread (\"Souls\", \"not\", \"sounded\", \"Hereby\", \"mutter\", \"Propitiation\" and others) and stops it dropped or changed, and the three errata places the TCP had already corrected restored to the print"
+url = "https://archive.org/details/bim_eighteenth-century_the-distinguishing-marks_edwards-jonathan_1741"
+sha256 = "cfb1edc2b1be55ddcd8bc94b21a0a9e2506dc76e055408a411959537537e4a10"
+
+[[witness]]
+description = "The 1741 Boston printing, page images: every gap read from it and the TCP collated against it"
+url = "https://archive.org/details/bim_eighteenth-century_the-distinguishing-marks_edwards-jonathan_1741"
+
+[[witness]]
+description = "The 1741 Boston printing, Yale Beinecke copy (Mia6 Ed96 A13), colour page images: the TCP collated against it word for word and stop for stop"
+url = "https://collections.library.yale.edu/catalog/32195453"
+
+[[witness]]
+description = "Monergism's modern text: wording compared"
+url = "https://monergism.com/thethreshold/sdg/edwards/edwards_distinguishingmarks.html"

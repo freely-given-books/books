@@ -1,0 +1,284 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| punctuation | 169 |
+| spacing | 111 |
+| emendation | 65 |
+| italic | 51 |
+| case | 37 |
+| spelling | 36 |
+| heading | 3 |
+
+## emendation
+
+- [preface.typ note] Isai → Isa 61:2
+- [preface.typ note] 61 . 2 , → 
+- [preface.typ note] Math . → Matt
+- [preface.typ note] Isai . → Isa
+- [preface.typ note] 17 → 17:18, 34, compared
+- [preface.typ note] 18 . 34 . compar'd . → 
+- [preface.typ note] Math . → Matt
+- [preface.typ] Psal . → Ps
+- [sermon.typ] iv → 4
+- [sermon.typ] mark → work
+- [sermon.typ] servants → favorites
+- [sermon.typ] Isai . → Isaiah
+- [sermon.typ] Act . → Acts
+- [sermon.typ] Psal . → Ps
+- [sermon.typ] Math . → Matt
+- [sermon.typ] Cant . → Song
+- [sermon.typ] Luk . → Luke
+- [sermon.typ] ver → v
+- [sermon.typ] act . → Acts
+- [sermon.typ] Math . → Matt
+- [sermon.typ] Tit . → Titus
+- [sermon.typ] Thes . → Thess
+- [sermon.typ] Thes . → Thess
+- [sermon.typ] Thes . → Thess
+- [sermon.typ] Cant . → Song
+- [sermon.typ] And → ;
+- [sermon.typ] Math . → Matt
+- [sermon.typ] Math . → Matt
+- [sermon.typ] Eph . → Ephesians
+- [sermon.typ] Isai . → Isa
+- [sermon.typ] Luk . → Luke
+- [sermon.typ] ver → vv
+- [sermon.typ] ver → v
+- [sermon.typ] ver → v
+- [sermon.typ] ver → v
+- [sermon.typ] Tit . → Titus
+- [sermon.typ] Mat . → Matt
+- [sermon.typ] in → on
+- [sermon.typ] Mar . → Mark
+- [sermon.typ] Chron . → Chr
+- [sermon.typ] Psal . → Ps
+- [sermon.typ] Isai . → Isaiah
+- [sermon.typ] Luke warmness → Lukewarmness
+- [sermon.typ] Luk . → Luke
+- [sermon.typ] act . → Acts
+- [sermon.typ] Isai . → Isa
+- [sermon.typ] Tit . → Titus
+- [sermon.typ] Luk . → Luke
+- [sermon.typ] Math . → Matt
+- [sermon.typ] Isai . → Isa
+- [sermon.typ] an → 
+- [sermon.typ] Kin . → Kings
+- [sermon.typ] Chron . → Chr
+- [sermon.typ] Psal . → Ps
+- [sermon.typ] Psal . → Ps
+- [sermon.typ] 17 → 
+- [sermon.typ] 3 → 
+- [sermon.typ] 21 → 
+- [sermon.typ] Joh → 
+- [sermon.typ] 2 → 
+- [sermon.typ] Jam . → Jas
+- [sermon.typ] Cor . → Corinthians
+- [sermon.typ] Mat . → Matt
+- [sermon.typ] Psal . → Ps
+- [sermon.typ] Math . → Matt
+
+## punctuation
+
+- [preface.typ note] . → :
+- [preface.typ note] . → 
+- [preface.typ note] . → :
+- [preface.typ note] . → :
+- [preface.typ note] . → :
+- [preface.typ note] . → :
+- [preface.typ note] . → 
+- [preface.typ note] . → :
+- [preface.typ note] . → 
+- [preface.typ note] . → :
+- [preface.typ note] . → :
+- [preface.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] ▪ → ;
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] ▪ → ,
+- [sermon.typ] . → ,
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] , → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → ,
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → ,
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] ▪ → ;
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] , → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :2; 17:3; 21:
+- [sermon.typ] & → 
+- [sermon.typ] . → 
+- [sermon.typ] . → 
+- [sermon.typ] & → 
+- [sermon.typ] . → John
+- [sermon.typ] . → 
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+- [sermon.typ] . → :
+- [sermon.typ] . → 2:
+- [sermon.typ] . → ,
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] . → :
+
+## case
+
+- holy → Holy (×16)
+- Of → of (×4)
+- Diffidence → diffidence (×3)
+- st → St (×3)
+- Acts → acts
+- And → and
+- Angry → angry
+- At → at
+- Concludes → concludes
+- His → his
+- I → i
+- Is → is
+- JOHN → John
+- Lord → lord
+- The → the
+
+## spelling
+
+- it's → its (×20)
+- least → lest (×4)
+- won't → wont (×4)
+- Math → Matt
+- chap → ch
+- left → lift
+- lusts → lust
+- sitting → setting
+- then → than
+- whether → whither
+- wondring → wondering
+
