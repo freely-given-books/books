@@ -1,14 +1,14 @@
 #import "../../../scripts/plate_cover.typ": *
 #import "@local/fgbooks:0.15.0": press-seal
 
-// PLACEHOLDER cover in the Common Weal Press plate design, in the Edwards palette (night blue
-// and gold, as Divine and Supernatural Light and God Glorified). The framed picture is an empty
-// panel until the editor picks the image from the book's own text; the colour is the editor's.
-// Opaque throughout (no alpha).
-#let ink = rgb("#EFE9DA")
-#let gold = rgb("#D9A84A")
-#let ground = rgb("#1D2333")
-#let panel = rgb("#141926")
+// Cover in the Common Weal Press plate design. Ground: warm stone, with the earlier Edwards
+// colours as type (night blue ink, gold rules) - the editor's choice of 12-05 (option B of three
+// light grounds; work/cover-shelf/). The framed picture is an empty panel until the editor picks
+// the image. Opaque throughout (no alpha).
+#let ink = rgb("#1D2333")
+#let gold = rgb("#A8742A")
+#let ground = rgb("#E9E0CC")
+#let panel = rgb("#D9CDB2")
 
 // edition: a Modern English edition's label, if one is ever made
 #let cover(edition: none) = plate-cover(
@@ -32,8 +32,8 @@
   pages: 40,
   ink: ink,
   accent: gold,
-  label: gold,
-  paper: rgb("#121722"),
+  label: ink,
+  paper: rgb("#F3EDE0"),
 )
 
 #cover()
