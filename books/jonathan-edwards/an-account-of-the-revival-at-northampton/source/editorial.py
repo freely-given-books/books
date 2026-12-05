@@ -34,7 +34,9 @@ EDITION_HEADINGS = True
 
 EPUB = {"title": "An Account of the Revival at Northampton, 1740–1742", "author": "Jonathan Edwards",
         "file": "an-account-of-the-revival-at-northampton.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["an-account-of-the-revival-at-northampton.typ"]
+        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "an-account-of-the-revival-at-northampton-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["an-account-of-the-revival-at-northampton.typ", "an-account-of-the-revival-at-northampton-modern.typ"]
 
 SPELLING = _runpy.run_path(str(Path(__file__).parent / "spelling_book.py"))["SPELLING"]
