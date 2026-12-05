@@ -2,21 +2,22 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 155 |
-| spacing | 103 |
-| emendation | 62 |
-| italic | 48 |
-| spelling | 34 |
-| case | 22 |
+| punctuation | 156 |
+| spacing | 102 |
+| emendation | 63 |
+| italic | 51 |
+| spelling | 33 |
+| case | 24 |
 | heading | 3 |
 
 ## emendation
 
-- [preface.typ note] Isai . → Isa
+- [preface.typ note] Isai → Isa 61:2
+- [preface.typ note] 61 . 2 , → 
 - [preface.typ note] Math . → Matt
 - [preface.typ note] Isai . → Isa
-- [preface.typ note] Acts → Acts 17:18, 34, compared
-- [preface.typ note] 17 . 18 . 34 . compar'd . → 
+- [preface.typ note] 17 → 17:18, 34, compared
+- [preface.typ note] 18 . 34 . compar'd . → 
 - [preface.typ note] Math . → Matt
 - [preface.typ] Psal . → Ps
 - [sermon.typ] iv → 4
@@ -82,11 +83,11 @@
 - [preface.typ note] . → :
 - [preface.typ note] . → :
 - [preface.typ note] . → :
-- [preface.typ note] . → 
 - [preface.typ note] . → :
 - [preface.typ note] . → 
 - [preface.typ note] . → :
 - [preface.typ note] . → 
+- [preface.typ note] . → :
 - [preface.typ note] . → :
 - [preface.typ] . → :
 - [sermon.typ] . → :
@@ -129,6 +130,7 @@
 - [sermon.typ] . → :
 - [sermon.typ] . → 
 - [sermon.typ] . → :
+- [sermon.typ] . → ,
 - [sermon.typ] . → :
 - [sermon.typ] . → 
 - [sermon.typ] . → :
@@ -239,17 +241,18 @@
 - Diffidence → diffidence (×3)
 - Acts → acts
 - Angry → angry
+- His → his
 - JOHN → John
+- The → the
 
 ## spelling
 
 - it's → its (×20)
 - least → lest (×4)
 - won't → wont (×4)
-- 12 → 12:
-- 61 → 61:
 - chap → ch
 - left → lift
 - lusts → lust
 - then → than
+- wondring → wondering
 
