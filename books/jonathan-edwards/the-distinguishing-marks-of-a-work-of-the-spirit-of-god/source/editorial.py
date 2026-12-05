@@ -18,7 +18,41 @@ QUOTE_BLOCK = True
 SMALLCAPS = "smallcaps"
 OPENING_SMALLCAPS = "words"
 DROP_CAP_CASE = True
-LOWERCASE_COMMON_NOUNS = _runpy.run_path(str(Path(__file__).parent / "nouns.py"))["LOWERCASE_COMMON_NOUNS"] | set()
+# this discourse's own capitalized nouns, read 2026-12-04 (the nouns.py list is Edwards's others')
+LOWERCASE_COMMON_NOUNS = _runpy.run_path(str(Path(__file__).parent / "nouns.py"))["LOWERCASE_COMMON_NOUNS"] | {
+    'administrations', 'ado', 'aims', 'airs', 'alien', 'allowance', 'allurement', 'amazement',
+    'ambassadors', 'anointed', 'anti', 'antichristian', 'apostasy', 'application', 'approach', 'arch',
+    'article', 'assiduity', 'astonishment', 'attendance', 'attestation', 'auditories', 'author', 'avenger',
+    'babbler', 'battles', 'behavior', 'boasts', 'boisterousness', 'bottles', 'buffetings', 'business',
+    'captive', 'carnality', 'censors', 'censures', 'century', 'cities', 'cloth', 'commencement',
+    'compellations', 'concerns', 'contentions', 'continent', 'conversations', 'convulsions', 'counselor', 'countries',
+    'credulousness', 'damned', 'dance', 'dancing', 'deacons', 'deadness', 'deep', 'defense',
+    'deism', 'dejection', 'delinquents', 'demoniacs', 'denominations', 'deserts', 'despisers', 'deviation',
+    'dew', 'disaffected', 'disbelievers', 'discipline', 'discredit', 'disposal', 'dissimulation', 'distraction',
+    'ecstasy', 'edification', 'effects', 'effusions', 'endeavor', 'ensamples', 'evidences', 'examined',
+    'extent', 'extravagancies', 'fasting', 'favor', 'favorites', 'favors', 'flagons', 'fool',
+    'formalists', 'foundations', 'fright', 'golden', 'gospel', 'groans', 'guidance', 'guide',
+    'gulf', 'harvest', 'haters', 'heathenism', 'heresies', 'heretics', 'honor', 'hundreds',
+    'impartiality', 'imprudence', 'imprudences', 'incitements', 'inconsistency', 'infancy', 'influence', 'innovation',
+    'inquiry', 'interrogated', 'interruption', 'introduction', 'irregularities', 'irregularity', 'jarring', 'judging',
+    'labors', 'labourers', 'languages', 'latitude', 'laughter', 'leaders', 'legal', 'lightness',
+    'line', 'loove', 'lot', 'madman', 'malignity', 'manhood', 'mark', 'marvel',
+    'master', 'measures', 'meetings', 'memory', 'mention', 'miles', 'minority', 'minute',
+    'misconduct', 'misrepresentations', 'mission', 'moisture', 'molestation', 'motive', 'motives', 'narration',
+    'obdurate', 'obstinate', 'oddities', 'offense', 'offenses', 'officers', 'omniscient', 'oppositions',
+    'outcries', 'owner', 'papers', 'papists', 'paps', 'paradox', 'particular', 'partition',
+    'pastor', 'peacocks', 'pearls', 'peculiarities', 'pen', 'penmen', 'people', 'peoples',
+    'period', 'perverseness', 'petition', 'pieces', 'pirates', 'politicians', 'popery', 'posture',
+    'preacher', 'preachers', 'preference', 'pretense', 'pretenses', 'proceeding', 'prohibition', 'provinces',
+    'prudence', 'publication', 'publications', 'quarter', 'rate', 'reader', 'refining', 'reflections',
+    'reformers', 'relator', 'remark', 'rent', 'reports', 'restitution', 'rests', 'retraction',
+    'ridicule', 'ripeness', 'ruins', 'rule', 'scandals', 'scepter', 'secure', 'seriousness',
+    'severity', 'sex', 'shafts', 'sheets', 'shepherd', 'ships', 'showers', 'signatures',
+    'sinner', 'smart', 'space', 'spirits', 'spite', 'stead', 'steadiness', 'storm',
+    'strange', 'streets', 'super', 'surprize', 'teacher', 'terrible', 'towns', 'unconverted',
+    'undertaking', 'unsuccessfulness', 'unusualness', 'usefulness', 'vanities', 'vineyard', 'viper', 'vowels',
+    'warning', 'weapon', 'wildness', 'willows', 'windows', 'withdraw', 'wizards', 'wonderfulness',
+    'work', 'worldlings', 'wretch', 'younger',}
 QUOTE_START_CASE = True
 ITALIC_SENTENCE_QUIRK = False
 # The title page is the print's (EDITION-RULES 6). The errata are the printer's corrections of

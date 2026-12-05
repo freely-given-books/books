@@ -4,10 +4,14 @@
 # -eth), the author's words (ensample, auditories, nextly, godward) and the print's misprints needing
 # the page (finites, upto, ventered, slightily, Loove) are not here.
 SPELLING = {
+    "bebelieve": "believe",
+    "ventered": "ventured",
+    "slightily": "slightly",
     "tho'": "though",
     "thro'": "through",
     "power'd": "powered",
     "reformatiom": "reformation",
+    "loove": "love",
     "acknowleg'd": 'acknowledged',
     'acknowlege': 'acknowledge',
     'acknowleging': 'acknowledging',

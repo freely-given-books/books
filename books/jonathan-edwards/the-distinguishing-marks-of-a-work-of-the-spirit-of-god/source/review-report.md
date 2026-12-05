@@ -4,10 +4,10 @@
 | --- | --- |
 | punctuation | 155 |
 | spacing | 103 |
-| emendation | 60 |
+| emendation | 61 |
 | italic | 48 |
+| spelling | 34 |
 | case | 17 |
-| spelling | 5 |
 | heading | 3 |
 
 ## emendation
@@ -20,7 +20,7 @@
 - [preface.typ note] Math . → Matt
 - [preface.typ] Psal . → Ps
 - [sermon.typ] iv → 4
-- [sermon.typ] Mark → Work
+- [sermon.typ] mark → work
 - [sermon.typ] servants → favorites
 - [sermon.typ] Isai . → Isaiah
 - [sermon.typ] Act . → Acts
@@ -58,6 +58,7 @@
 - [sermon.typ] Luk . → Luke
 - [sermon.typ] Math . → Matt
 - [sermon.typ] Isai . → Isa
+- [sermon.typ] an → 
 - [sermon.typ] Kin . → Kings
 - [sermon.typ] Chron . → Chr
 - [sermon.typ] Psal . → Ps
@@ -238,9 +239,13 @@
 
 ## spelling
 
+- it's → its (×20)
+- least → lest (×4)
+- won't → wont (×4)
 - 12 → 12:
 - 61 → 61:
 - chap → ch
 - left → lift
 - lusts → lust
+- then → than
 

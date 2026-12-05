@@ -5,7 +5,7 @@
   was read with Kraken (CATMuS-Print) and Tesseract and collated with the TCP on 2026-12-04
   (work/distinguishing-marks/tcp-collate); the places where both readings differ from the TCP
   and the five errata items were read on the page images (work/distinguishing-marks/read).
-  Three errata places (pp. 69, 91, 94) the TCP already has in their corrected form; the print
+  The page-image proofread (2026-12-04) added 'be like', 'smites', 'brings us to' and 'loved us'. Three errata places (pp. 69, 91, 94) the TCP already has in their corrected form; the print
   has the errors, restored here, and the reading text takes the errata's words.
 
   fix/@pb: the printed page. before + tcp + after: the transcription's text there (in one text
@@ -16,6 +16,10 @@
   <corrections xml:id="tcp-corrections">
     <desc>Words the TCP transcription misread, corrected to the print (scan bim_eighteenth-century_the-distinguishing-marks_edwards-jonathan_1741).</desc>
     <fix pb="4" before="and " tcp="Servents" print="Servants" after=" of Heaven" evidence="p. 4 l. 1 (scan 24): 'and Servants of Heaven'"/>
+    <fix pb="xii" before="it self " tcp="he" print="be" after=" like to spread" evidence="p. xii (scan 14): 'nor would the Work it self be like to spread so fast'"/>
+    <fix pb="51" before="he " tcp="finites" print="smites" after=" his Enemies" evidence="p. 51 (scan 71): 'with which he smites his Enemies' (long s and m read as f-i-n)"/>
+    <fix pb="52" before="and " tcp="bring upto" print="brings us to" after=" the Light" evidence="p. 52 (scan 72): 'and brings us to the Light; undeceives us'"/>
+    <fix pb="54" before="he loved " tcp="as" print="us" after=", and sent" evidence="p. 54 (scan 74): 'but that he loved us, and sent his Son'"/>
     <fix pb="69" before="some who " tcp="on" print="in" after=" first In" evidence="p. 69 l. 22 (scan 89): 'who in first In-'; the errata's 'who on' (the TCP already has it)"/>
     <fix pb="86" before="uncommon " tcp="exten" print="exter" evidence="p. 86 (scan 106): 'external Appearances'"/>
     <fix pb="88" before="prudent, as " tcp="now" print="not" after=" openly" evidence="p. 88 (scan 108): 'as not openly to oppose'"/>
