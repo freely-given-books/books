@@ -93,7 +93,7 @@
          </textClass>
       </profileDesc>
       <revisionDesc>
-         <change xml:id="review" when="2026-12-02" who="#editor">Enriched edition built from the TCP file and the reviewed Typst chapters.</change>
+         <change xml:id="review" when="2026-12-03" who="#editor">Enriched edition built from the TCP file and the reviewed Typst chapters.</change>
          <change>
             <date>2005-02</date>
             <label>TCP</label>Assigned for keying and markup</change>
@@ -3630,7 +3630,7 @@ Yea, the <choice><orig>Winds</orig><reg resp="#auto" type="spelling">winds</reg>
 I say, by their obedience to God, they teach
 the obedience, and by their obedience, shall
 thy disobedience be condemned, in the <choice><orig>Judge<g ref="char:EOLhyphen"/>ment</orig><reg resp="#auto" type="spelling">judgment</reg></choice>.</p>
-                  <p rend="level2" change="#review">2. Their obedience to thee also, teacheth
+                  <p rend="level3" change="#review">2. Their obedience to thee also, teacheth
 thee obedience to all <choice><orig>Superiours</orig><reg resp="#auto" type="spelling">superiors</reg></choice>; <hi><choice><orig>For</orig><reg resp="#auto" type="spelling">for</reg></choice> every kind
 of <choice><orig>Beasts</orig><reg resp="#auto" type="spelling">beasts</reg></choice>, and of <choice><orig>Birds</orig><reg resp="#auto" type="spelling">birds</reg></choice>, and <choice><orig>Serpents</orig><reg resp="#auto" type="spelling">serpents</reg></choice>, and things
 <pb n="112" facs="tcp:102285:60"/>

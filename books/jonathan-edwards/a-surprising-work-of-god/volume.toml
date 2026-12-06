@@ -1,0 +1,12 @@
+# A Surprising Work of God: one book made of three, Edwards's accounts of the revival in New England in
+# the order they were written: the Faithful Narrative (1736), the Distinguishing Marks (1741) and the
+# letter to Prince on the revival at Northampton (1743). It is released, listed and signed as ONE book
+# (one_book, the editor 2026-12-05): one paperback (a-surprising-work-of-god.typ, cover.typ), one ebook
+# per edition (ebook-front.html, ebook-front-modern.html), one site entry, one sign-off (RELEASE.toml).
+# The three folders stay its source units (their own TEI, chapters and record of every change) but are
+# never published or signed on their own.
+title = "A Surprising Work of God"
+author = "Jonathan Edwards"
+books = ["jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god", "jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god", "jonathan-edwards/an-account-of-the-revival-at-northampton"]
+print = ["a-surprising-work-of-god.typ", "a-surprising-work-of-god-modern.typ"]
+one_book = true
