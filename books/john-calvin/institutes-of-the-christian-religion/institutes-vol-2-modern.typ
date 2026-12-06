@@ -81,7 +81,11 @@
 #include "chapters/modern/vol-2/book-2-chapter-07.typ"
 
 #metadata[Chapter 8: Exposition of the Moral Law] <short>
-#include "chapters/modern/vol-2/book-2-chapter-08.typ"
+// page fit (print_check's page warning): letter spacing adjusted
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/modern/vol-2/book-2-chapter-08.typ"
+]
 
 #metadata[Chapter 9: Christ Known Under the Law, Manifested Under the Gospel] <short>
 #include "chapters/modern/vol-2/book-2-chapter-09.typ"
