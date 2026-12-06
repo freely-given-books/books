@@ -36,6 +36,13 @@
   accent: gold,
   label: ink,
   paper: rgb("#F3EDE0"),
+  // the back: Edwards's own figure behind the picture (Distinguishing Marks), in each edition's wording (editor 12-05)
+  epigraph: if edition == none [
+    When day light first appears, after a night of darkness, we must expect to have darkness mixed with light, for a while, and not to have perfect day, and the sun risen at once.
+  ] else [
+    When daylight first appears after a night of darkness, we must expect to have darkness mixed with light for a while, and not to have perfect day and the sun risen at once.
+  ],
+  epigraph-source: [Jonathan Edwards, #emph[The Distinguishing Marks]],
 )
 
 #cover()
