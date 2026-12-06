@@ -695,8 +695,8 @@ doc = "EDITION-RULES.md#5-proofread"
 check = ""
 back_apply = "none"
 pending = []
-supersedes = ["D-002 second random 5% (EDITION-RULES §5 before 12-06)"]
-note = "Refined 2026-12-04: Classic text recovery is outside the ceiling."
+supersedes = []
+note = "Refined 2026-12-04: the ceilings bind Modern work; Classic text recovery may spend. OPEN: whether a Classic proofread keeps the second random 5% of EDITION-RULES §5 (card filed 2026-12-06)."
 
 [[decision]]
 id = "D-048"

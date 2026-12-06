@@ -229,8 +229,14 @@ ceiling set by the editor 2026-12-01): on the GPU, Qwen (qwen3.8:27b, think on, 
 `--focus` prompt) flags small-word slips and the gap marker scores every word; Claude settles every
 flag against the base printing and its witnesses, then reads the top 15% of sentences by score and
 one random 5% of the rest. The paragraphs Qwen cannot answer (long ones) are read in full, and
-every reference's quotation is checked against its verse. That is the ceiling: no full read of
-the text or of the page images without the editor's yes to a cost estimate.
+every reference's quotation is checked against its verse. No full read of the text or of the page
+images without the editor's yes to a cost estimate (2026-12-01).
+
+**OPEN: awaiting the editor** (card filed 2026-12-06): this section used to add "a second random 5%
+as the confidence check before the editor's reading". The 2026-12-01 ceiling (top 15% + one 5%) is
+later, but the 2026-12-04 refinement puts the ceilings on Modern work and lets a Classic's text
+recovery spend what quality needs, so whether a Classic's proofread keeps the second 5% is the
+editor's to say. Until then, a Classic over about 15,000 words gets the second 5%; a Modern does not.
 
 **Pieces under about 15,000 words** (front matter, appendices, single sermons) get one Sonnet read
 instead of the GPU pass; the coordinator settles its flags (the editor, 2026-12-06).
@@ -273,7 +279,9 @@ Only these stop a book:
 1. The base, when rule 1 leaves a real choice.
 2. The batch of wording changes (rule 3).
 3. Grammar modernization, if a book seems to want it.
-4. The cover: the image (rule 6, one round of options) and its colour.
+4. The cover: the image (rule 6, one round of options) and its colour. (This stop used to name the
+   colour alone; the image proposal is the editor's rule of 2026-11-15 and "colour by ChatGPT" of
+   2026-12-01. **OPEN: awaiting the editor** on the exact shape of this stop: card filed 2026-12-06.)
 5. Sign-off.
 
 Everything else follows these rules. Latin readings are Claude's (rule 2), never the editor's. A
