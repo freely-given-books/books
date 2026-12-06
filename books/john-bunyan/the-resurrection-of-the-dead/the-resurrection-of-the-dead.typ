@@ -43,7 +43,6 @@
   #set text(tracking: 0.005em)
   #include "chapters/typ/ch06-the-resurrection-of-the-wicked.typ"
 ]
-#metadata[The Manner of the Rising of the Wicked] <short>
 #include "chapters/typ/ch07-the-manner-of-the-resurrection-of-the-wicked.typ"
 #include "chapters/typ/ch08-the-book-of-the-creatures.typ"
 #include "chapters/typ/ch09-the-book-of-gods-remembrance.typ"
