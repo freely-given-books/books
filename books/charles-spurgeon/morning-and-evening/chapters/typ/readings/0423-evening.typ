@@ -1,0 +1,18 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[April 23 ◆ Evening][April 23]
+
+#text-line[#emph[“Lo, in the midst of the throne... stood a Lamb as it had been slain.”]]
+
+#text-ref[Rev 5:6]
+
+#smallcaps[WHY] should our exalted Lord appear in His wounds in glory? The wounds of Jesus are His glories, His jewels, His sacred ornaments. To the eye of the believer, Jesus is passing fair because He is “white and ruddy:” white with innocence, and ruddy with His own blood. We see Him as the lily of matchless purity, and as the rose crimsoned with His own gore. Christ is lovely upon Olivet and Tabor, and by the sea, but oh! there never was such a matchless Christ as He that did hang upon the cross. There we behold all His beauties in perfection, all His attributes developed, all His love drawn out, all His character expressed. Beloved, the wounds of Jesus are far more fair in our eyes than all the splendor and pomp of kings. The thorny crown is more than an imperial diadem. It is true that He bears not now the scepter of reed, but there was a glory in it that never flashed from scepter of gold. Jesus wears the appearance of a slain lamb as His court dress in which He wooed our souls, and redeemed them by His complete atonement. Nor are these only the ornaments of Christ: they are the #emph[trophies] of His love and of His victory. He has divided the spoil with the strong. He has redeemed for Himself a great multitude whom no man can number, and these scars are the memorials of the fight. Ah! if #emph[Christ] thus loves to retain the thought of His sufferings for His people, #emph[how precious should His wounds be to us]!
+
+#quote[“Behold how every wound of His \
+A precious balm distils, \
+Which heals the scars that sin had made, \
+And cures all mortal ills. \
+Those wounds are mouths that preach His grace; \
+The ensigns of His love; \
+The seals of our expected bliss \
+In paradise above.”]
