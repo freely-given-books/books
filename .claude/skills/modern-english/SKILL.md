@@ -30,10 +30,17 @@ at the top, and one Vikunja task per question.
 
 ## How to run a book
 
-Run each book as **one background coordinator subagent** (general-purpose, opus). It spawns its own
-drafters and readers, and the main session stays small. Brief it with this skill, the paths, and anything
-the editor has said about this book. A book of 80,000 to 100,000 words takes about 2 to 3 hours of agents.
-Everything below is the coordinator's job, in order. Each stage has a **gate**: do not go on until it passes.
+Run each book as **one worker per stage** (the editor, 2026-12-05), not one long coordinator: about
+100–120 tool calls or 150k context per worker, briefed from `.claude/skills/BRIEF-TEMPLATE.md` with this
+skill, the paths, and anything the editor has said about this book. Each worker ends by refreshing
+`work/<book>-modern/STATE.md` and making a checkpoint commit; the main session then starts a fresh worker for
+the next stage, and runs one book at a time. Workers spawn their own drafters and readers (slices of about
+7–9k words). A book of 80,000 to 100,000 words takes about 2 to 3 hours of agents. The stages below are
+`PROCESS.md` stages 7 and 8, in order. Each stage has a **gate**: do not go on until it passes.
+
+First step of every stage: `git fetch` and bring the latest Classic branch in (rebase only while the branch
+is unpushed; after that `git merge origin/<classic-branch>`, never a force-push), then check that
+`git diff HEAD origin/<classic-branch> -- books/<author>/<book>/chapters/typ` is empty.
 
 Work files go in `~/Projects/fgbooks/work/<book>-modern/`, never in /tmp. Use a worktree from the newest
 branch that carries the latest rules (`git worktree add ../wt-<book>-modern -b <book>-modern origin/<base>`,
@@ -150,7 +157,7 @@ read cost ~470k Claude tokens. Budget about 100k Claude tokens for this stage.
 
 ### 7. Who drafts
 
-The editor picks per book: an opus coordinator as below, or **Codex** when Claude tokens are tight
+The editor picks per book: opus workers as below, or **Codex** when Claude tokens are tight
 (2026-12-02: The Bruised Reed and The Resurrection of the Dead). A Codex brief is in
 `~/Projects/fgbooks/work/resurrection-of-the-dead-modern/CODEX-BRIEF.md`: stages 1–5 and 8, the editor's
 standing decisions, and the cheap checks before its report. Claude then vets and applies Codex's proposed
@@ -166,11 +173,11 @@ corrections, and runs stage 6. Codex may not reach GitHub or Nextcloud: Claude c
    - page fit: no chapter ends on 1 to 4 lines, and no note is set off its page. `pagefit.py` tightens
      tracking on a chapter.
 3. Make the side-by-side page: `side_by_side.py BOOK_DIR TITLE OUT.html NOTES.html`. NOTES has the editor's
-   questions at the top, each with the passage. Copy it and the drafts to Nextcloud (see the
-   `review-locations` memory).
+   questions at the top, each with the passage (each also a Vikunja card, step 5). Copy it and the drafts
+   to Nextcloud `drafts/<book>/` (`PROCESS.md` stage 5).
 4. Commit with explicit paths. **Never `git add -A books` after a build**: it picks up regenerated
-   `.cover-ground.png` files. Push and open the PR, with a body like
-   `work/precious-remedies-modern/pr-body.md`.
+   `.cover-ground.png` files. Push and open the PR, its body from `.github/pull_request_template.md`
+   (questions as card links only).
 5. Vikunja: one stand-alone task per editor question, made with `card()`. It gives where, the texts, the
    question, numbered options, your recommendation and what happens next. Add a note on the book's queue
    task.
