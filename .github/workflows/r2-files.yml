@@ -1,5 +1,5 @@
-# A published books release's downloads (PDFs, EPUBs, print-ready zips) and covers
-# (front PNGs, the wrap's WebPs) into the
+# A published books release's downloads (PDFs, EPUBs, print-ready zips), covers
+# (front PNGs, the wrap's WebPs) and pages (HTML, under web/<sha256>/) into the
 # R2 bucket the files Worker serves (cloudflare/files/: upload.py, worker.js). Only
 # what is not there yet goes up. "Run workflow" sends a release again (empty: the
 # newest), and with prune deletes versions older than each edition's previous one.
@@ -46,7 +46,7 @@ jobs:
           tag="${{ github.event.release.tag_name || inputs.tag }}"
           tag=${tag:-$(gh release view -R "$GITHUB_REPOSITORY" --json tagName --jq .tagName)}
           echo "books release $tag"
-          gh release download "$tag" -R "$GITHUB_REPOSITORY" -D rel -p catalog.json -p '*.pdf' -p '*.epub' -p '*.png' -p '*.webp'
+          gh release download "$tag" -R "$GITHUB_REPOSITORY" -D rel -p catalog.json -p '*.pdf' -p '*.epub' -p '*.png' -p '*.webp' -p '*.html'
 
       - name: Up to R2
         run: python cloudflare/files/upload.py rel ${{ inputs.prune && '--prune' || '' }}
