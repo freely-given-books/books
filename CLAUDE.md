@@ -153,7 +153,9 @@ covers, EPUBs, front covers and print-ready ZIPs, with `site.json` and an
 
 Day to day, `./release [BOOK ...]` at the root does all of it: signs off
 each BOOK not yet signed off (and pushes its tag), runs `make`, and after a
-yes pushes `stable` and the signed release tag, makes the GitHub release and
+yes sends the files to R2 through the files Worker (below; needs `FGB_FILES_TOKEN`),
+pushes `stable` and the signed release tag, makes the GitHub release (only
+`catalog.json`, `CATALOG.md`, `site.json`, `SHA256SUMS` when the files went to R2) and
 commits `books/revisions.json` on `main`. A book's `RELEASE.toml` comes
 first (`./fgb release record BOOK`, filled in, merged), and its site data in
 `books/publishing.toml`: a `year` (the date signed in the book, else its first
@@ -178,16 +180,24 @@ back), `./fgb release` shows "ready to sign since …", or "changed since" if
 the book's folder has moved on, and the site's unsigned preview
 (`npm run build:unsigned`) marks the book "Ready to sign".
 
-**Downloads on R2** (the editor, 2026-11-23): publishing a release runs the `R2 files` workflow,
-which sends its PDFs, EPUBs and print-ready zips (made there) to the Cloudflare R2 bucket under
-their release names, and its reader, compare and parallel pages under `web/<sha256>/<name>.html`,
-only what is not there yet (`cloudflare/files/upload.py`). From the editor's machine the same goes
-up through the Worker, `upload.py RELEASE_DIR --via-worker $FILES_URL`: a create-only PUT behind
-the Worker secret `UPLOAD_TOKEN` (the same value in `FGB_FILES_TOKEN` there), never an overwrite
-or a delete; `upload.py RELEASE_DIR --check $FILES_URL` reads every file back and compares it with
-the catalog. The bucket keeps
-each edition's current version and the whole one before; older ones are listed, and deleted only
-when the workflow is run by hand with prune. The `commonweal-files` Worker on workers.dev
+**Downloads on R2** (the editor, 2026-11-23; through the Worker from 2026-12-06): the PDFs,
+EPUBs, covers and print-ready zips go to the Cloudflare R2 bucket under their release names, and
+the reader, compare and parallel pages under `web/<sha256>/<name>.html`, only what is not there
+yet (`cloudflare/files/upload.py`). `./release` sends them itself, after the yes and before
+anything is pushed: `upload.py RELEASE_DIR --via-worker $FILES_URL`, a create-only PUT behind the
+Worker secret `UPLOAD_TOKEN` (the same value in `FGB_FILES_TOKEN` on the editor's machine), never
+an overwrite or a delete; then `upload.py RELEASE_DIR --check $FILES_URL` reads every catalog file
+back and compares it. If either fails, nothing is pushed and `make`'s local changes are undone. The
+GitHub release then holds only the record: `catalog.json`, `CATALOG.md`, `site.json`,
+`SHA256SUMS`. `FILES_URL` defaults to https://commonweal-files.commonweal-cf.workers.dev. The
+first release this way: `./fgb release adopt $FILES_URL` once (R2's bytes are canonical), then
+`./release --accept-changed-bytes` once. Without `FGB_FILES_TOKEN` `./release` says so and puts
+every file on the GitHub release as before (a draft, filled 20 files at a time with retries
+against GitHub's 403 rate limit, then published), and publishing runs the `R2 files` workflow,
+which copies them to R2; for a release with only the record it does nothing and succeeds. The
+bucket keeps each edition's current version and the whole one before; older ones are listed, and
+deleted only when the workflow is run by hand with `prune` (send, then delete) or `prune-only`
+(delete, nothing sent). The `commonweal-files` Worker on workers.dev
 (`cloudflare/files/worker.js`, deployed by the `Files worker` workflow when it changes) serves
 them, cached for a year, and sends a site link `/files/<book>/<file>` on to the current version
 by the map the site publishes (`/files-map.json`); commonwealpress.org's httpd redirects its
@@ -198,7 +208,7 @@ by the map the site publishes (`/files-map.json`); commonwealpress.org's httpd r
 readers clone it (`git clone --recursive -b stable`). Signatures are checked
 against `allowed_signers` at the root. `make` pushes nothing: it prints the
 push, the release tag (`YYYY.MM.DD`, as in `revisions.json`) and the
-`gh release create` with the built files and `SHA256SUMS`.
+`gh release create` with the built files and `SHA256SUMS` (`./release` does it the R2 way above).
 
 ## Lessons from the books
 

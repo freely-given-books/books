@@ -2,7 +2,14 @@
 # (front PNGs, the wrap's WebPs) and pages (HTML, under web/<sha256>/) into the
 # R2 bucket the files Worker serves (cloudflare/files/: upload.py, worker.js). Only
 # what is not there yet goes up. "Run workflow" sends a release again (empty: the
-# newest), and with prune deletes versions older than each edition's previous one.
+# newest); "prune" also deletes versions older than each edition's previous one,
+# "prune-only" only does that (upload.py --prune-only: the catalog, nothing sent).
+#
+# ./release with FGB_FILES_TOKEN sends the files through the Worker itself and
+# puts only the record (catalog.json, CATALOG.md, site.json, SHA256SUMS) on the
+# GitHub release: then there is nothing here to send, and the run says so and
+# succeeds. Without the token ./release puts every file on the release, as
+# before, and this copies them.
 #
 # Secrets: R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY. Variables: R2_ACCOUNT_ID, R2_BUCKET.
 name: R2 files
@@ -15,10 +22,11 @@ on:
       tag:
         description: "Books release tag (empty: the newest)"
         required: false
-      prune:
-        description: "Delete versions older than each edition's previous one"
-        type: boolean
-        default: false
+      mode:
+        description: "send: the release's files; prune: send, then delete versions older than each edition's previous one; prune-only: only delete them"
+        type: choice
+        options: [send, prune, prune-only]
+        default: send
 
 permissions:
   contents: read
@@ -39,14 +47,38 @@ jobs:
         with:
           sparse-checkout: cloudflare/files
 
-      - run: pip install --quiet boto3==1.35.99
-
       - name: The release's downloads
+        id: rel
+        env:
+          TAG: ${{ github.event.release.tag_name || inputs.tag }}
+          MODE: ${{ inputs.mode || 'send' }}
         run: |
-          tag="${{ github.event.release.tag_name || inputs.tag }}"
-          tag=${tag:-$(gh release view -R "$GITHUB_REPOSITORY" --json tagName --jq .tagName)}
-          echo "books release $tag"
+          tag=${TAG:-$(gh release view -R "$GITHUB_REPOSITORY" --json tagName --jq .tagName)}
+          echo "books release $tag ($MODE)"
+          if [ "$MODE" = prune-only ]; then
+            gh release download "$tag" -R "$GITHUB_REPOSITORY" -D rel -p catalog.json
+            echo "send=prune-only" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # only the record on the release: ./release sent the files through the Worker
+          media=$(gh release view "$tag" -R "$GITHUB_REPOSITORY" --json assets --jq \
+            '[.assets[].name | select(test("\\.(pdf|epub|png|webp|html)$"))] | length')
+          if [ "$media" = 0 ]; then
+            echo "release $tag holds only its record: ./release sent its files through the Worker; nothing to do"
+            echo "send=none" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           gh release download "$tag" -R "$GITHUB_REPOSITORY" -D rel -p catalog.json -p '*.pdf' -p '*.epub' -p '*.png' -p '*.webp' -p '*.html'
+          echo "send=$MODE" >> "$GITHUB_OUTPUT"
 
       - name: Up to R2
-        run: python cloudflare/files/upload.py rel ${{ inputs.prune && '--prune' || '' }}
+        if: steps.rel.outputs.send != 'none'
+        env:
+          SEND: ${{ steps.rel.outputs.send }}
+        run: |
+          pip install --quiet boto3==1.35.99
+          case "$SEND" in
+            send) python cloudflare/files/upload.py rel ;;
+            prune) python cloudflare/files/upload.py rel --prune ;;
+            prune-only) python cloudflare/files/upload.py rel --prune-only ;;
+          esac

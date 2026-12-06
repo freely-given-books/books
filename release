@@ -15,9 +15,19 @@
 # 2. ./fgb release make builds every done book into dist/release/<name>/ and
 #    the stable branch (<name> is the date, YYYY.MM.DD, then .2, .3 for more
 #    releases that day).
-# 3. After you say yes: stable and your signed release tag are pushed, the
-#    GitHub release is made with the built files, and books/revisions.json is
-#    committed and pushed on main.
+# 3. After you say yes: the downloads, covers and pages go to R2 through the
+#    files Worker (cloudflare/files/upload.py --via-worker, then --check reads
+#    every file back), before anything is pushed; then stable and your signed
+#    release tag are pushed, the GitHub release is made with only the four
+#    record files (catalog.json, CATALOG.md, site.json, SHA256SUMS), and
+#    books/revisions.json is committed and pushed on main.
+#
+# The Worker upload needs FGB_FILES_TOKEN (the Worker's UPLOAD_TOKEN) in the
+# environment; FILES_URL overrides the Worker's address (default
+# https://commonweal-files.commonweal-cf.workers.dev). Without the token it
+# says so and does what it did before: every built file goes on the GitHub
+# release (a draft, filled in batches with retries, then published), and the
+# R2 files workflow copies them to R2.
 #
 # Run it on main with nothing uncommitted. With no BOOK it releases the books
 # already signed off.
@@ -25,6 +35,32 @@ set -euo pipefail
 cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")"
 
 die() { echo "release: $*" >&2; exit 1; }
+FILES_URL=${FILES_URL:-https://commonweal-files.commonweal-cf.workers.dev}
+# the release's record: all a GitHub release holds when the files go to R2 first
+RECORDS=(catalog.json CATALOG.md site.json SHA256SUMS)
+
+# undo make's local changes; the built files stay in $dir to look at
+undo() {
+    git checkout -q books/revisions.json
+    if git rev-parse -q --verify origin/stable >/dev/null; then
+        git branch -q -f stable origin/stable
+    else
+        git branch -q -D stable 2>/dev/null || true     # the first release: no stable yet
+    fi
+}
+
+# gh, tried again on a failure (GitHub's secondary rate limit answers 403 when
+# many files go up at once): waits 30, 60, 120, 240 s
+gh_retry() {
+    local n
+    for n in 1 2 3 4 5; do
+        gh "$@" && return 0
+        [ "$n" = 5 ] && break
+        echo "release: gh failed; trying again in $((15 << n)) s" >&2
+        sleep $((15 << n))
+    done
+    return 1
+}
 
 [ "$(git rev-parse --abbrev-ref HEAD)" = main ] || die "run it on main"
 git fetch -q origin
@@ -59,22 +95,61 @@ dir="dist/release/$name"
 echo
 read -r -p "Publish release $name (push stable, sign and push tag $name, GitHub release)? [y/N] " ok || ok=
 if [ "$ok" != y ] && [ "$ok" != Y ]; then
-    # undo make's local changes; the built files stay in $dir to look at
-    git checkout -q books/revisions.json
-    if git rev-parse -q --verify origin/stable >/dev/null; then
-        git branch -q -f stable origin/stable
-    else
-        git branch -q -D stable 2>/dev/null || true     # the first release: no stable yet
-    fi
+    undo
     echo "not published (the built files are in $dir)"
     exit 0
+fi
+
+records=()
+for f in "${RECORDS[@]}"; do
+    [ -f "$dir/$f" ] || { undo; die "$dir/$f is missing: not published"; }
+    records+=("$dir/$f")
+done
+
+if [ -n "${FGB_FILES_TOKEN:-}" ]; then
+    # to R2 first, through the Worker (create-only: a name already there with
+    # other bytes fails); nothing is pushed until every file reads back right
+    echo "sending the downloads, covers and pages to R2 through $FILES_URL"
+    python3 cloudflare/files/upload.py "$dir" --via-worker "$FILES_URL" \
+        || { undo; die "the upload to R2 failed (above): nothing pushed; run ./release again once it is fixed (files in R2 with other bytes: ./fgb release adopt $FILES_URL, then ./release --accept-changed-bytes)"; }
+    echo "reading every file back from $FILES_URL"
+    python3 cloudflare/files/upload.py "$dir" --check "$FILES_URL" \
+        || { undo; die "R2 does not serve what the catalog says (above): nothing pushed (other bytes: ./fgb release adopt $FILES_URL, then ./release --accept-changed-bytes)"; }
+    rest=()
+else
+    echo
+    echo "release: FGB_FILES_TOKEN is not set, so the files do not go to R2 from here:"
+    echo "  every built file goes on the GitHub release, and the R2 files workflow copies"
+    echo "  them to R2 (as before). Set FGB_FILES_TOKEN (the files Worker's UPLOAD_TOKEN)"
+    echo "  to send them through the Worker and keep only the record on GitHub."
+    echo
+    rest=()
+    for f in "$dir"/*; do
+        case " ${RECORDS[*]} " in *" $(basename "$f") "*) ;; *) rest+=("$f") ;; esac
+    done
 fi
 
 git push origin stable
 git tag -s "$name" stable -m "Release $name"
 git push origin "$name"
-gh release create "$name" --verify-tag --title "Release $name" \
-    --notes-file "$dir/CATALOG.md" "$dir"/*
+if [ ${#rest[@]} -eq 0 ]; then
+    gh_retry release create "$name" --verify-tag --title "Release $name" \
+        --notes-file "$dir/CATALOG.md" "${records[@]}"
+else
+    # a draft with the record, the rest in batches of 20 (each tried again with
+    # waits: GitHub's 403 rate limit), then published; publishing starts the R2
+    # files workflow. A batch tried again replaces what got up (--clobber).
+    gh_retry release create "$name" --verify-tag --draft --title "Release $name" \
+        --notes-file "$dir/CATALOG.md" "${records[@]}"
+    for ((i = 0; i < ${#rest[@]}; i += 20)); do
+        end=$((i + 20 < ${#rest[@]} ? i + 20 : ${#rest[@]}))
+        echo "release: uploading files $((i + 1))-$end of ${#rest[@]}"
+        gh_retry release upload "$name" --clobber "${rest[@]:i:20}" \
+            || die "the GitHub upload failed: stable and $name are pushed and the draft release is there; upload the rest with gh release upload $name --clobber $dir/..., then gh release edit $name --draft=false, then commit books/revisions.json on main"
+        sleep 2
+    done
+    gh_retry release edit "$name" --draft=false
+fi
 git commit -q -m "Release $name" books/revisions.json
 git push -q origin main
 echo "released $name: $(gh release view "$name" --json url --jq .url)"
