@@ -21,6 +21,12 @@ next stage starts**.
 - **Work files** go in `~/Projects/fgbooks/work/<book>/` (Modern: `work/<book>-modern/`), never
   `/tmp` or the scratchpad. Never delete scans, OCR or witnesses under `work/`.
 - **GPU jobs** (Kraken, Qwen, gap marker) run one at a time, queued behind whatever is running.
+  Ollama is not a service: start it for the job and stop it after. Long overnight runs (the
+  editor, 2026-11-23, set for the Institutes) start at 22:00, rest 20 minutes between batches, and
+  are done by 09:00. When resuming `local_proof.py`, pass the same `--chunk` size as the first run:
+  a resume with another size skips text (a third of the Narrative, 2026-12-06).
+- **Stacked PRs:** when the base PR changes, merge it into the stacked branch (never rebase or
+  force-push a branch the editor may have reviewed).
 - **Every PR** uses `.github/pull_request_template.md`: the stage's exit checklist ticked, "Re-sign
   needed" filled in, editor questions as Vikunja card links only.
 - **Commands** run from the books root. `$PY` is `colophon/.venv/bin/python` (made by any `./fgb`
@@ -271,6 +277,10 @@ site, clean, print and epub only.)
      `./fgb release make`, and after E's yes pushes `stable` and the signed release tag, makes the
      GitHub release, and commits `books/revisions.json` on `main`.
   2. Publishing the release runs the `R2 files` workflow (downloads to R2).
+  3. A checks the books.freely.giving owner's sync report after the release (it rejects books
+     missing a year, description or tags, and print volumes it cannot place; see
+     `scripts/sync-freely-given.js` in that repository). Each rejection is fixed in colophon or
+     `publishing.toml` before the next release.
 - **Site:** E runs `npm version minor && git push --follow-tags` in `commonwealpress/`. A checks the
   built site: each new book has a page, a cover and both editions.
 - **Lulu:** A adds a card per paperback on the Lulu board (project 15). When a card reaches "Has
