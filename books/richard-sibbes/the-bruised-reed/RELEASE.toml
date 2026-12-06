@@ -33,6 +33,6 @@ url = "https://archive.org/details/completeworksofr01sibbuoft"
 # The catalog uses the book's summary above; give the Modern its own only if needed:
 # summary = ""
 # The Classic version whose text it follows.
-based_on = "v1.1"
+based_on = "v2"
 # Stray footnotes in its print PDF the editor accepts, each by its message:
 # accepted_print = []
