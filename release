@@ -1,7 +1,10 @@
 #!/usr/bin/env bash
 # release: sign off books and publish a release, in one command.
 #
-#   ./release [--point] [BOOK ...]
+#   ./release [--point] [--accept-changed-bytes] [BOOK ...]
+#
+# --accept-changed-bytes is passed to make: a published file name may not
+# change its bytes (colophon 0.71.0), except once after `./fgb release adopt`.
 #
 # 1. Each BOOK (part of its folder name, as for ./fgb) is signed off if it is
 #    not already: ./fgb release sign runs every check, then cuts your signed
@@ -29,11 +32,15 @@ git fetch -q origin
 [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ] || die "main is not origin/main: git pull (or push) first"
 
 point=()
-if [ "${1:-}" = --point ]; then
-    point=(--point)
-    shift
-    [ $# -gt 0 ] || die "--point: name the book(s)"
-fi
+make_opts=()
+while [ $# -gt 0 ]; do
+    case "$1" in
+        --point) point=(--point); shift ;;
+        --accept-changed-bytes) make_opts+=(--accept-changed-bytes); shift ;;
+        *) break ;;
+    esac
+done
+[ ${#point[@]} -eq 0 ] || [ $# -gt 0 ] || die "--point: name the book(s)"
 
 for book in "$@"; do
     # sign resolves the name (and says so if it matches several books)
@@ -44,7 +51,7 @@ for book in "$@"; do
     git push origin "$tag"
 done
 
-out=$(./fgb release make | tee /dev/stderr)
+out=$(./fgb release make "${make_opts[@]}" | tee /dev/stderr)
 name=$(echo "$out" | sed -n 's/^release \([0-9.]*\): .*/\1/p')
 [ -n "$name" ] || die "no release was made"
 dir="dist/release/$name"
