@@ -61,7 +61,8 @@ plain Typst outside it; edit its `.typ` files directly.
 4. `./fgb check BOOK` must pass: `chapters/typ` has to be exactly what the
    TEI gives back, so the print book and the ebook cannot drift apart.
 5. Open a pull request saying what you changed and why (the page, the
-   witness you checked against).
+   witness you checked against); the pull request template gives the
+   headings. How a book moves from intake to release is in `PROCESS.md`.
 
 Keep the old words: *hath*, *-eth*, *'tis*, *shew* and the like are the
 author's, not mistakes. A book that has been signed off (see

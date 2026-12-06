@@ -80,8 +80,10 @@ Institutes), then regenerate and rebuild. For a quick loop there,
    footnote warnings, all EPUBs pass.
 2. Page counts move with page fit, so the covers must be rebuilt in the same build (the spine
    width comes from the page count) — never ship a cover from an earlier build.
-3. Copy to Nextcloud by deleting the draft folder and copying fresh: the Nextcloud web app keeps
-   showing old copies of overwritten PDFs.
+3. Copy to Nextcloud `drafts/<book>/` with `cp -f` and literal paths, never `rm` with shell
+   variables (it raises a permission prompt on the editor's screen; the editor, 2026-12-05). If the
+   editor reports a stale PDF there (the Nextcloud web app can keep showing an overwritten file),
+   delete that file by its literal absolute path and copy it fresh (`PROCESS.md` stage 5).
 4. Anything that adds space or text anywhere (a publisher's line, spacing under chapter titles)
    means running this again: on the Institutes a little space under the chapter titles made
    three new short endings in volume 1.

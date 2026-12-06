@@ -8,7 +8,21 @@ Read this before starting a new book from the same kind of source.
 
 **`EDITION-RULES.md` holds the press's standing decisions** (the base, the as-printed layer, the
 reading edition, typesetting, what still goes to the editor). Follow it without asking; a new
-question, once the editor answers it, becomes a rule there.
+question, once the editor answers it, becomes a rule there. The Modern English edition's rules are
+in `MODERN-ENGLISH-RULES.md`; decisions, and what each book still owes, in `decisions.toml`.
+
+**`PROCESS.md` is the book lifecycle**: stages 0-10 from intake to release, who decides at each,
+and the exit checklist that must pass before the next stage, plus the flows for editor questions,
+rule changes and colophon changes. Every worker brief follows `.claude/skills/BRIEF-TEMPLATE.md`;
+every PR body follows `.github/pull_request_template.md` (questions for the editor go on Vikunja
+cards, never only in a PR).
+
+**Who merges what:** Claude merges its own colophon PRs once checked, tags and publishes the
+colophon release, and merges the books "Pin colophon X.Y.Z" PR, without asking (the editor,
+2026-11-14 and 2026-11-18). Books PRs are the editor's to merge (2026-11-14), except the release
+speed-up PRs (colophon, books, commonwealpress), which Claude merges once verified (2026-12-06).
+Pushing to an open PR's branch never needs asking (2026-11-15). Sign-off tags are the editor's
+alone.
 
 The tools are **colophon**, the `colophon/` submodule
 (github.com/freely-given-books/colophon): its architecture, the TEI
