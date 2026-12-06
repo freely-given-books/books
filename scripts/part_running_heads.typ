@@ -5,10 +5,11 @@
 // a title too long for the line set smaller down to 70%, a rule under it), only the left text differs.
 //
 //   #import "../../../scripts/part_running_heads.typ": part-running-heads
-//   #show: part-running-heads.with(names: ("Full part heading": [Running head], ...))
+//   #show: part-running-heads.with(title: [Volume title], names: ("Full part heading": [Running head], ...))
 //
 // `names` maps a part heading's plain text to the name the head shows; a part not listed shows its
-// heading as it is.
+// heading as it is. Where the chapter's title is the part's own (the work's main text), the two heads
+// would read the same, so the left-hand page gives the volume's `title` instead (the editor, 2026-12-05).
 
 #let _plain(it) = {
   if type(it) == str { it }
@@ -19,7 +20,7 @@
   else { "" }
 }
 
-#let part-running-heads(names: (:), doc) = {
+#let part-running-heads(title: none, names: (:), doc) = {
   set page(header: context {
     let i = here().page()
     // a blank page kept for page parity (the template's <empty-page-start>/<empty-page-end> marks)
@@ -42,7 +43,7 @@
     let parts = query(selector(heading.where(level: 1)).before(here()))
     let part = if parts.len() > 0 {
       let p = parts.last().body
-      names.at(_plain(p), default: p)
+      if title != none and _plain(p) == _plain(short-title) { title } else { names.at(_plain(p), default: p) }
     }
     if part == none { return }
 
