@@ -53,3 +53,14 @@ url = "https://collections.library.yale.edu/catalog/32195453"
 [[witness]]
 description = "Monergism's modern text: wording compared"
 url = "https://monergism.com/thethreshold/sdg/edwards/edwards_distinguishingmarks.html"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (jonathan-edwards/a-surprising-work-of-god/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+summary = "Edwards's three writings on the revival in New England, 1737-1743, in one book in Modern English: A Faithful Narrative, from the third edition (Boston, 1738); The Distinguishing Marks (Boston, 1741); and his 1743 letter to Prince on the revival at Northampton, from its first printing in The Christian History (Boston, 1744)."
+# The Classic version whose text it follows.
+based_on = ""
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []
