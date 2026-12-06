@@ -2,10 +2,10 @@
 
 | kind | count |
 | --- | --- |
-| spacing | 2565 |
-| emendation | 2178 |
-| punctuation | 630 |
-| spelling | 289 |
+| spacing | 2564 |
+| emendation | 2180 |
+| punctuation | 631 |
+| spelling | 290 |
 | grammar | 45 |
 | list | 22 |
 | italic | 7 |
@@ -957,6 +957,7 @@
 - [book-3/chapter-07.typ] . iii . → 3:
 - [book-3/chapter-07.typ] . viii . → 8:
 - [book-3/chapter-07.typ] . viii . → 8:
+- [book-3/chapter-08.typ] g → q
 - [book-3/chapter-08.typ] but → and
 - [book-3/chapter-08.typ] . ix . → 9:
 - [book-3/chapter-08.typ] xiii → 13
@@ -1193,6 +1194,7 @@
 - [book-4/chapter-01.typ] . ix . → 9:
 - [book-4/chapter-01.typ] . i . → 1:
 - [book-4/chapter-01.typ] xiii → 13
+- [book-4/chapter-01.typ] 28 → 39
 - [book-4/chapter-01.typ] . xxviii . → 28:
 - [book-4/chapter-01.typ] xvi → 16
 - [book-4/chapter-01.typ] in → 
@@ -1530,7 +1532,7 @@
 - [book-4/chapter-04.typ] . ix . → 9:
 - [book-4/chapter-04.typ] hath done → doth
 - [book-4/chapter-04.typ] hath pleased → pleaseth in heaven and earth
-- [book-4/chapter-04.typ] . cxv . → 115:
+- [book-4/chapter-04.typ] . cxv . 3 → 135:6
 - [book-4/chapter-04.typ] army → host
 - [book-4/chapter-04.typ] . iv . → 4:
 - [book-4/chapter-04.typ] xi → 11
@@ -2066,7 +2068,7 @@
 - [book-4/chapter-07.typ] their → that
 - [book-4/chapter-07.typ] them → them by name
 - [book-4/chapter-07.typ] iii → 3
-- [book-4/chapter-07.typ] . l . → 50:
+- [book-4/chapter-07.typ] . l . 11 → 50:10
 - [book-4/chapter-07.typ] v → 5
 - [book-4/chapter-07.typ] too → too too
 - [book-4/chapter-07.typ] . viii . → 8:
@@ -2423,6 +2425,7 @@
 - [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → 
+- [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → :
@@ -2979,6 +2982,7 @@
 - sakes → sake
 - servant → servants
 - shoulder → shoulders
+- shred → sherd
 - sinners → sins
 - soles → sole
 - sometime → sometimes
