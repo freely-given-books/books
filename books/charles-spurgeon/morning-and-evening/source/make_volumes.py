@@ -14,8 +14,8 @@ BOOK = Path(__file__).resolve().parents[1]
 MONTHS = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
 
 VOLUMES = [
-    (1, "morning", "Morning by Morning", "Daily Readings for the Family or the Closet"),
-    (2, "evening", "Evening by Evening", "Readings at Eventide for the Family or the Closet"),
+    (1, "morning", "Morning by Morning", "Daily Readings for the Family or the Closet", "1866"),
+    (2, "evening", "Evening by Evening", "Readings at Eventide for the Family or the Closet", "1868"),
 ]
 
 HEAD = """#import "@local/fgbooks:0.15.0": *
@@ -32,7 +32,9 @@ HEAD = """#import "@local/fgbooks:0.15.0": *
   subtitle: [{subtitle}],
   author: "Charles Spurgeon",
   // the Common Weal Press publisher's page, from the template
-  publishing-info: publisher-page(),
+  publishing-info: publisher-page(note: [
+    Set from the first printings of _{title}_ (New York and London, {year}), newly transcribed from the page images, with the spelling modernized.
+  ]),
   show-outline: false,
 )
 #show: volume
@@ -42,8 +44,8 @@ HEAD = """#import "@local/fgbooks:0.15.0": *
 
 
 def main():
-    for n, half, title, subtitle in VOLUMES:
-        lines = [HEAD.format(title=title, subtitle=subtitle, half=half)]
+    for n, half, title, subtitle, year in VOLUMES:
+        lines = [HEAD.format(title=title, subtitle=subtitle, half=half, year=year)]
         label = half
         for m, days in enumerate(MONTHS, 1):
             for d in range(1, days + 1):

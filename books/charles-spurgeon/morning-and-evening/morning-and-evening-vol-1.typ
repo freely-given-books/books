@@ -12,7 +12,9 @@
   subtitle: [Daily Readings for the Family or the Closet],
   author: "Charles Spurgeon",
   // the Common Weal Press publisher's page, from the template
-  publishing-info: publisher-page(),
+  publishing-info: publisher-page(note: [
+    Set from the first printings of _Morning by Morning_ (New York and London, 1866), newly transcribed from the page images, with the spelling modernized.
+  ]),
   show-outline: false,
 )
 #show: volume

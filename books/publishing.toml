@@ -36,6 +36,17 @@ description = "Reader, do you mean business in reading these pages? If so, we ar
 ready = { date = "2026-11-18", commit = "494cf54" }
 lulu = "https://www.lulu.com/shop/charles-spurgeon/all-of-grace/paperback/product-q6dwn5w.html"
 
+["charles-spurgeon/morning-and-evening"]
+# two paperbacks (Morning by Morning, Evening by Evening), one ebook day by day
+# year: Morning by Morning's first printing (Evening by Evening followed in 1868)
+year = 1866
+description = "Charles Spurgeon's daily readings, a short meditation on a verse of Scripture for every morning and every evening of the year, in their first text of 1866 and 1868, newly transcribed from the first printings."
+volume_descriptions = [
+  "Morning by Morning (1866): Charles Spurgeon's readings for every morning of the year, a short meditation on a verse of Scripture for each day, in its first text.",
+  "Evening by Evening (1868): Charles Spurgeon's readings for every evening of the year, a short meditation on a verse of Scripture for each day, in its first text.",
+]
+lulu = ["", ""]
+
 ["john-bunyan/grace-abounding"]
 year = 1666
 description = "One of the most searching and honest spiritual autobiographies in the English language. John Bunyan recounts with piercing candor the story of his conversion — his years of wild youth, his years of agonizing doubt and temptation, and the slow, painful breaking of his soul by the grace of God. Written in Bedford jail, this book is not a polished memoir but a raw, numbered account of God's pursuit of a sinner. Bunyan's struggle with assurance, his terrors of conscience, his flashes of gospel comfort, and his final rest in Christ have brought strength to countless readers who have walked the same dark road.\n\nBunyan's enlarged text as CCEL gives it, with CCEL's slips and lost words corrected against the 1666 first edition and George Offor's 1855 edition."
