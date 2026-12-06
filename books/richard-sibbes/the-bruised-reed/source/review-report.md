@@ -2,9 +2,9 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 261 |
-| spacing | 211 |
-| emendation | 199 |
+| punctuation | 257 |
+| spacing | 210 |
+| emendation | 209 |
 | note | 134 |
 | spelling | 119 |
 | level | 56 |
@@ -64,12 +64,14 @@
 - [ch03-grace-is-little-at-the-first.typ note] Zach . → Zech
 - [ch04-grace-is-mingled-with-corruption.typ note] Psal . → Ps
 - [ch04-grace-is-mingled-with-corruption.typ note] Psal . → Ps
-- [ch04-grace-is-mingled-with-corruption.typ note] Mat . → Matt
+- [ch04-grace-is-mingled-with-corruption.typ note] Mat → Mark 4
+- [ch04-grace-is-mingled-with-corruption.typ note] 8 . → 
 - [ch04-grace-is-mingled-with-corruption.typ note] Mar . → Mark
 - [ch04-grace-is-mingled-with-corruption.typ note] Cant . → Song
 - [ch05-christ-will-not-quench-small-beginnings.typ note] Esay → Isa
 - [ch05-christ-will-not-quench-small-beginnings.typ note] Joh . → John
-- [ch05-christ-will-not-quench-small-beginnings.typ note] Mat . → Matt
+- [ch05-christ-will-not-quench-small-beginnings.typ note] Mat → Matt 26
+- [ch05-christ-will-not-quench-small-beginnings.typ note] 25 . → 
 - [ch05-christ-will-not-quench-small-beginnings.typ note] Mat . → Matt
 - [ch05-christ-will-not-quench-small-beginnings.typ note] Mat . → Matt
 - [ch05-christ-will-not-quench-small-beginnings.typ note] Psal . → Ps
@@ -170,12 +172,17 @@
 - [ch14-government-joined-with-judgment-and-wisdom.typ note] Mat . → Matt
 - [ch14-government-joined-with-judgment-and-wisdom.typ note] Luk . → Luke
 - [ch14-government-joined-with-judgment-and-wisdom.typ note] Luk . → Luke
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] Jer → Jer 31
+- [ch14-government-joined-with-judgment-and-wisdom.typ note] 32 . → 
 - [ch14-government-joined-with-judgment-and-wisdom.typ note] Esay → Isa
 - [ch14-government-joined-with-judgment-and-wisdom.typ note] Pro . → Prov
 - [ch15-christs-government-is-victorious.typ note] Math . → Matt
 - [ch15-christs-government-is-victorious.typ note] Jos . → Josh
 - [ch15-christs-government-is-victorious.typ note] Luk . → Luke
 - [ch15-christs-government-is-victorious.typ note] Joh . → John
+- [ch15-christs-government-is-victorious.typ note] 1 → 
+- [ch15-christs-government-is-victorious.typ note] Eph → Eph 2
+- [ch15-christs-government-is-victorious.typ note] 3 . → 
 - [ch15-christs-government-is-victorious.typ note] Psa . → Ps
 - [ch15-christs-government-is-victorious.typ note] Luk . → Luke
 - [ch15-christs-government-is-victorious.typ note] Joh . → John
@@ -207,6 +214,8 @@
 - [ch17-set-up-by-christ-alone.typ note] Joh . → John
 - [ch17-set-up-by-christ-alone.typ note] Chron → Chr 20:12
 - [ch17-set-up-by-christ-alone.typ note] 20 . 21 . → 
+- [ch17-set-up-by-christ-alone.typ note] Gen → Gen 22:14
+- [ch17-set-up-by-christ-alone.typ note] 22 . 13 . → 
 - [ch17-set-up-by-christ-alone.typ note] Phi . → Phil
 - [ch17-set-up-by-christ-alone.typ note] Ephes . → Eph
 - [ch18-not-without-fighting.typ note] Esay → Isa
@@ -217,6 +226,7 @@
 - [ch19-conclusion-and-general-application.typ note] Psal . → Ps
 - [ch19-conclusion-and-general-application.typ note] Psal . → Ps
 - [ch19-conclusion-and-general-application.typ note] Joh . → John
+- [ch19-conclusion-and-general-application.typ] w ^ ch → which
 
 ## punctuation
 
@@ -393,7 +403,6 @@
 - [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
 - [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
 - [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
-- [ch14-government-joined-with-judgment-and-wisdom.typ note] . → 
 - [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
 - [ch14-government-joined-with-judgment-and-wisdom.typ note] . → :
 - [ch14-government-joined-with-judgment-and-wisdom.typ note] . → 
@@ -412,7 +421,6 @@
 - [ch15-christs-government-is-victorious.typ note] . → :
 - [ch15-christs-government-is-victorious.typ note] . → :
 - [ch15-christs-government-is-victorious.typ note] . → :
-- [ch15-christs-government-is-victorious.typ note] . → 
 - [ch15-christs-government-is-victorious.typ note] . → 
 - [ch15-christs-government-is-victorious.typ note] . → :
 - [ch15-christs-government-is-victorious.typ note] . → 
@@ -451,8 +459,6 @@
 - [ch17-set-up-by-christ-alone.typ note] . → :
 - [ch17-set-up-by-christ-alone.typ note] . → 
 - [ch17-set-up-by-christ-alone.typ note] . → :
-- [ch17-set-up-by-christ-alone.typ note] . → :
-- [ch17-set-up-by-christ-alone.typ note] . → 
 - [ch17-set-up-by-christ-alone.typ note] . → :
 - [ch17-set-up-by-christ-alone.typ note] . → :
 - [ch17-set-up-by-christ-alone.typ note] . → :
