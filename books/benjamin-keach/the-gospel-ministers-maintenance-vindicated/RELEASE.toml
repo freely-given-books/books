@@ -29,6 +29,6 @@ sha256 = "e9ad9d8458ea41ca451d7b4377ae235aefbcd3159377f4c9afdd74b15f695dff"
 # The catalog uses the book's summary above; give the Modern its own only if needed:
 # summary = ""
 # The Classic version whose text it follows.
-based_on = ""
+based_on = "v1"
 # Stray footnotes in its print PDF the editor accepts, each by its message:
 # accepted_print = []
