@@ -1,26 +1,53 @@
 // The book downloads (PDFs, EPUBs, print-ready zips) and the covers (front PNGs, wrap
 // WebPs, linked by the site by their release names) from the R2 bucket, for
 // commonwealpress.org: its httpd redirects /files/<book>/<file>.pdf|.epub|.zip here.
+// Also the release's reader, compare and parallel pages (HTML), which the site's build
+// fetches by their sha256.
 //
-//   /files/<book>/<file>       the site's link (the-book.pdf, no version, the same from
+//   GET /files/<book>/<file>   the site's link (the-book.pdf, no version, the same from
 //                              one version to the next): the current version's file,
 //                              found by the map the site publishes (SITE_MAP,
 //                              /files-map.json: site path -> release name), served
 //                              under that name, cached for an hour
-//   /<release file>            a file by its release name (the-book-v3.pdf): cached for
+//   GET /<release file>        a file by its release name (the-book-v3.pdf): cached for
 //                              a year (a name never changes its bytes)
+//   GET /web/<sha256>/<name>.html
+//                              a release's HTML page by the sha256 of its bytes (a page
+//                              is rebuilt with the tools, so its name alone is not enough)
+//   PUT /<release file>, PUT /web/<sha256>/<name>.html
+//                              create-only upload (upload.py --via-worker, from the
+//                              editor's machine): needs "Authorization: Bearer
+//                              <UPLOAD_TOKEN>" (a Worker secret; with none set, every
+//                              PUT is refused) and "x-sha256: <hex>" of the body, which
+//                              R2 checks. A key that exists is never overwritten: 200
+//                              when its stored sha256 is the same, 409 when it is not.
+//                              There is no delete: pruning stays in CI (r2-files.yml).
 //
-// Deployed by .github/workflows/files-worker.yml; filled by r2-files.yml.
+// Any other key with a "/" in it is a 404 (the Worker's own _site/ copy among them).
+// Request bodies: Workers take up to 100 MB on the Free and Pro plans (200 MB Business);
+// the largest release file is about 11 MB (a compare page), a print-ready zip about 20 MB.
+//
+// Deployed by .github/workflows/files-worker.yml; filled by r2-files.yml (CI) and
+// upload.py --via-worker (the editor's machine).
 
 const YEAR = "public, max-age=31536000, immutable";
 const HOUR = "public, max-age=3600";
 
+// what may be PUT, and so what is served by name: a release name, or a page by its sha256
+const PLAIN = /^[a-z0-9][a-z0-9._-]*\.(pdf|epub|zip|png|webp)$/;
+const WEB = /^web\/([0-9a-f]{64})\/[a-z0-9][a-z0-9._-]*\.html$/;
+const TYPES = {
+  pdf: "application/pdf", epub: "application/epub+zip", zip: "application/zip",
+  png: "image/png", webp: "image/webp", html: "text/html; charset=utf-8",
+};
+
 export default {
   async fetch(request, env, ctx) {
-    if (request.method !== "GET" && request.method !== "HEAD") {
-      return new Response("Method not allowed", { status: 405, headers: { allow: "GET, HEAD" } });
-    }
     const path = decodeURIComponent(new URL(request.url).pathname);
+    if (request.method === "PUT") return put(request, env, path.slice(1));
+    if (request.method !== "GET" && request.method !== "HEAD") {
+      return new Response("Method not allowed", { status: 405, headers: { allow: "GET, HEAD, PUT" } });
+    }
 
     if (path.startsWith("/files/")) {
       const map = await siteMap(env, ctx);
@@ -31,10 +58,62 @@ export default {
     }
 
     const key = path.slice(1);
+    if (WEB.test(key)) return serve(request, env, key, YEAR, key.slice(key.lastIndexOf("/") + 1));
     if (!key || key.includes("/")) return notFound();
     return serve(request, env, key, YEAR, key);
   },
 };
+
+// A create-only upload: see the head of this file.
+async function put(request, env, key) {
+  if (!env.UPLOAD_TOKEN || !(await sameSecret(request.headers.get("authorization") || "",
+                                              `Bearer ${env.UPLOAD_TOKEN}`))) {
+    return text("Unauthorized", 401, { "www-authenticate": "Bearer" });
+  }
+  const web = WEB.exec(key);
+  if (!web && !PLAIN.test(key)) return text("Not a name that can be uploaded", 403);
+  const sha = (request.headers.get("x-sha256") || "").toLowerCase();
+  if (!/^[0-9a-f]{64}$/.test(sha)) return text("x-sha256 (hex) is required", 400);
+  if (web && web[1] !== sha) return text("x-sha256 is not the sha256 in the key", 400);
+  if (!request.headers.get("content-length")) return text("Content-Length is required", 411);
+
+  const have = await env.BOOKS.head(key);
+  if (have) return existing(have, sha);
+  const type = TYPES[key.slice(key.lastIndexOf(".") + 1)];
+  let obj;
+  try {
+    obj = await env.BOOKS.put(key, request.body, {
+      sha256: sha,                                          // R2 refuses other bytes
+      onlyIf: new Headers({ "if-none-match": "*" }),        // and never overwrites
+      httpMetadata: { contentType: type, cacheControl: YEAR },
+      customMetadata: { sha256: sha },
+    });
+  } catch (e) {
+    return text(`Not stored: ${e.message || e}`, 400);  // the bytes are not that sha256
+  }
+  if (!obj) {                                            // another PUT got there first
+    const now = await env.BOOKS.head(key);
+    return now ? existing(now, sha) : text("Not stored; try again", 503);
+  }
+  return text("Created", 201);
+}
+
+function existing(obj, sha) {
+  return obj.customMetadata?.sha256 === sha
+    ? text("Already there, the same bytes", 200)
+    : text("Already there with other bytes: not overwritten", 409);
+}
+
+// compares a's and b's SHA-256 digests in constant time (same length whatever is sent)
+async function sameSecret(a, b) {
+  const enc = new TextEncoder();
+  const [x, y] = await Promise.all([a, b].map((s) => crypto.subtle.digest("SHA-256", enc.encode(s))));
+  return crypto.subtle.timingSafeEqual(x, y);
+}
+
+function text(body, status, extra = {}) {
+  return new Response(body, { status, headers: { "cache-control": "no-store", ...extra } });
+}
 
 async function serve(request, env, key, cache, filename) {
   if (request.method === "HEAD") {
@@ -63,6 +142,7 @@ function headers(obj, cache, filename) {
   h.set("accept-ranges", "bytes");
   h.set("content-length", String(obj.size));
   h.set("access-control-allow-origin", "*");
+  if (obj.customMetadata?.sha256) h.set("x-sha256", obj.customMetadata.sha256);
   // saved under the name it was asked for; an ebook or a zip is saved, not opened (a
   // link's download attribute does not reach across sites), a PDF opens in the browser
   const how = /\.(epub|zip)$/.test(filename) ? "attachment" : "inline";

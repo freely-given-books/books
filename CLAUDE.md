@@ -164,7 +164,12 @@ the book's folder has moved on, and the site's unsigned preview
 
 **Downloads on R2** (the editor, 2026-11-23): publishing a release runs the `R2 files` workflow,
 which sends its PDFs, EPUBs and print-ready zips (made there) to the Cloudflare R2 bucket under
-their release names, only what is not there yet (`cloudflare/files/upload.py`). The bucket keeps
+their release names, and its reader, compare and parallel pages under `web/<sha256>/<name>.html`,
+only what is not there yet (`cloudflare/files/upload.py`). From the editor's machine the same goes
+up through the Worker, `upload.py RELEASE_DIR --via-worker $FILES_URL`: a create-only PUT behind
+the Worker secret `UPLOAD_TOKEN` (the same value in `FGB_FILES_TOKEN` there), never an overwrite
+or a delete; `upload.py RELEASE_DIR --check $FILES_URL` reads every file back and compares it with
+the catalog. The bucket keeps
 each edition's current version and the whole one before; older ones are listed, and deleted only
 when the workflow is run by hand with prune. The `commonweal-files` Worker on workers.dev
 (`cloudflare/files/worker.js`, deployed by the `Files worker` workflow when it changes) serves
