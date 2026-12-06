@@ -27,15 +27,15 @@ As for the first, Scripture speaks of the dead in five ways.
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. Those who die a natural death, as when a man is no longer in this world, like #emph[David.] #emph[Peter] tells us that David “died and was buried, and his tomb is with us to this day.” Acts 2:29.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. Some are reckoned dead in trespasses and sins. These are the ones who have never been brought from darkness to light and from the power of Satan to God. They are the ones, I say, who have never felt the power of the word and Spirit of God raise them from that state to walk with him in regeneration, drawing life from Christ and the benefits he gives now. #emph[Eph 2:1,] 2. John 5:25.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. Some are reckoned dead in trespasses and sins. These are the ones who have never been brought from darkness to light and from the power of Satan to God. They are the ones, I say, who have never felt the power of the word and Spirit of God raise them from that state to walk with him in regeneration, living their life apart from Christ and his present benefits. #emph[Eph 2:1,] 2. John 5:25.]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[3\. There is a death that often seizes men after they have received some measure of light from God and made some profession of faith in the Gospel of Christ. Because their damnation is certain, they are said to be dead, dead, “twice dead” and “uprooted.” #emph[Jude] 12.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[4\. Scripture mentions a death #emph[to sin] and to the lusts of the flesh. This death is the beginning of true life and happiness and a sure forerunner of a share in Christ with him in another world. #emph[Rom 6:6, 7, 8.] 2 Tim 2:11.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[4\. Scripture mentions a death #emph[to sin] and to the lusts of the flesh. This death is the beginning of true life and happiness and a sure forerunner of a share in Christ, and with him in another world. #emph[Rom 6:6, 7, 8.] 2 Tim 2:11.]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[5\. Lastly, the word also tells us of eternal death. This is the death that holds and swallows up those who go out of this world godless, Christless, and graceless. They die in sin and so under the curse of the dreadful God. Because they have missed the Lord Jesus Christ, the Savior in this day of grace, they have fallen, I say, into the gulf and jaws of eternal death and misery, into the fire that will never be put out. #emph[Mark 9:43, 44.] Luke 16:23, 24, 25, 26.]]
 
-#par(first-line-indent: (amount: 12pt, all: true))[Now then, since Scripture speaks of death, or being dead, in so many ways, it is plain that the text, in speaking of the dead in Christ, does not mean all of them. I must distinguish them, then, and ask which of these deaths the apostle was looking for a resurrection from.]
+#par(first-line-indent: (amount: 12pt, all: true))[Now then, since Scripture speaks of death, or being dead, in so many ways, it is plain that when the text speaks of the dead, it does not mean all of these kinds of death. I must distinguish them, then, and ask which of these deaths the apostle was looking for a resurrection from.]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[First then, it cannot mean a resurrection from eternal death, for from that there is #emph[no redemption.] Ps 49:8.]]
 

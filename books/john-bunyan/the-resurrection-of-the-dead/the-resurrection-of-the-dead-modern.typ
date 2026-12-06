@@ -43,12 +43,15 @@
 #include "chapters/modern/ch04-the-saints-account.typ"
 #include "chapters/modern/ch05-the-saints-reward.typ"
 #include "chapters/modern/ch06-the-resurrection-of-the-wicked.typ"
-#metadata[The Manner of the Rising of the Wicked] <short>
 #include "chapters/modern/ch07-the-manner-of-the-resurrection-of-the-wicked.typ"
 #include "chapters/modern/ch08-the-book-of-the-creatures.typ"
 #include "chapters/modern/ch09-the-book-of-gods-remembrance.typ"
 #include "chapters/modern/ch10-the-book-of-the-law.typ"
 #include "chapters/modern/ch11-the-witnesses.typ"
-#include "chapters/modern/ch12-the-book-of-life.typ"
+// page fit: chapter 12 ended on five lines alone (p. 118); its letter spacing set so it falls well
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/modern/ch12-the-book-of-life.typ"
+]
 #include "chapters/modern/ch13-the-sentence.typ"
 #include "chapters/modern/ch14-the-final-conclusion.typ"
