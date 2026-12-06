@@ -105,7 +105,11 @@
 #include "chapters/typ/book-3/chapter-06.typ"
 
 #metadata[The Satisfaction of Christ] <short>
-#include "chapters/typ/book-3/chapter-07.typ"
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/typ/book-3/chapter-07.typ"
+]
 
 #metadata[A Digression on Satisfaction] <short>
 #include "chapters/typ/book-3/chapter-08.typ"
@@ -150,7 +154,7 @@
 #metadata[Remaining Objections Removed] <short>
 // page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
 #[
-  #set text(tracking: 0.01em)
+  #set text(tracking: -0.01em)
   #include "chapters/typ/book-4/chapter-07.typ"
 ]
 
