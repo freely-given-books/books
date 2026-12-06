@@ -18,8 +18,8 @@
 // the outline of The Distinguishing Marks: every level full width, each numbered point marked by its level
 #show: outline-marks
 
-// the left-hand running head names the work the page is in (the editor, 2026-12-05), not the volume
-#show: part-running-heads
+// the left-hand running head names the work the page is in, the right-hand one its chapter; where those are the same (each work's main text) the left gives the volume's title (the editor, 2026-12-05)
+#show: part-running-heads.with(title: [A Surprising Work of God])
 
 = A Faithful Narrative of the Surprising Work of God
 
