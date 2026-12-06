@@ -17,8 +17,13 @@
 // the outline of The Distinguishing Marks: every level full width, each numbered point marked by its level
 #show: outline-marks
 
-// the left-hand running head names the work the page is in, the right-hand one its chapter; where those are the same (each work's main text) the left gives the volume's title (the editor, 2026-12-05)
-#show: part-running-heads.with(title: [A Surprising Work of God])
+// running heads (the editor, 2026-12-05): the left-hand page names the work it is in, the right-hand one
+// the chapter; in each work's main text, its section (the Marks) or what the work is
+#show: part-running-heads.with(main: (
+  "A Faithful Narrative of the Surprising Work of God": [A Letter to Dr. Benjamin Colman],
+  "The Distinguishing Marks of a Work of the Spirit of God": [A Sermon Preached at New Haven],
+  "An Account of the Revival at Northampton, 1740–1742": [A Letter to the Rev. Thomas Prince],
+))
 
 = A Faithful Narrative of the Surprising Work of God
 

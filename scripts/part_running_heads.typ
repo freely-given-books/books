@@ -5,11 +5,13 @@
 // a title too long for the line set smaller down to 70%, a rule under it), only the left text differs.
 //
 //   #import "../../../scripts/part_running_heads.typ": part-running-heads
-//   #show: part-running-heads.with(title: [Volume title], names: ("Full part heading": [Running head], ...))
+//   #show: part-running-heads.with(main: ("Full part heading": [A Letter to ...], ...))
 //
-// `names` maps a part heading's plain text to the name the head shows; a part not listed shows its
-// heading as it is. Where the chapter's title is the part's own (the work's main text), the two heads
-// would read the same, so the left-hand page gives the volume's `title` instead (the editor, 2026-12-05).
+// `names` maps a part heading's plain text to the name the left-hand head shows; a part not listed
+// shows its heading as it is. Where the chapter is the work itself (its title the part's own, so the two
+// heads would read the same: the editor, 2026-12-05), the right-hand head gives the chapter's current
+// section (a level-3 heading) if it has one, else `main[part]`, words saying what the work is ("A
+// Letter to Dr. Benjamin Colman").
 
 #let _plain(it) = {
   if type(it) == str { it }
@@ -20,7 +22,7 @@
   else { "" }
 }
 
-#let part-running-heads(title: none, names: (:), doc) = {
+#let part-running-heads(names: (:), main: (:), doc) = {
   set page(header: context {
     let i = here().page()
     // a blank page kept for page parity (the template's <empty-page-start>/<empty-page-end> marks)
@@ -41,11 +43,15 @@
     if short-title == none { return }
 
     let parts = query(selector(heading.where(level: 1)).before(here()))
-    let part = if parts.len() > 0 {
-      let p = parts.last().body
-      if title != none and _plain(p) == _plain(short-title) { title } else { names.at(_plain(p), default: p) }
+    if parts.len() == 0 { return }
+    let p = parts.last().body
+    let part = names.at(_plain(p), default: p)
+    if _plain(p) == _plain(short-title) {
+      // the work's main text: its current section, else what the work is
+      let ch = query(selector(heading.where(level: 2)).before(here())).last()
+      let secs = query(selector(heading.where(level: 3)).after(ch.location()).before(here()))
+      short-title = if secs.len() > 0 { secs.last().body } else { main.at(_plain(p), default: short-title) }
     }
-    if part == none { return }
 
     set text(0.9em)
     let fit(body, width) = {
