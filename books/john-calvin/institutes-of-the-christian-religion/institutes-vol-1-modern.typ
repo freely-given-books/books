@@ -43,7 +43,11 @@
 #set text(font: "Libertinus Serif", size: 10.5pt)
 
 #metadata[Prefatory Address to King Francis] <short>
-#include "chapters/modern/vol-1/01-prefatory-address.typ"
+// page fit (print_check's page warning): letter spacing adjusted
+#[
+  #set text(tracking: 0.005em)
+  #include "chapters/modern/vol-1/01-prefatory-address.typ"
+]
 
 #metadata[Epistle to the Reader (1539)] <short>
 #include "chapters/modern/vol-1/02-epistle-1539.typ"
