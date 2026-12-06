@@ -1,0 +1,19 @@
+# Release record of A Faithful Narrative of the Surprising Work of God: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god/vN (./fgb release sign).
+
+summary = "Edwards's account of the 1734-1735 revival at Northampton, in a letter to Dr. Colman, with the prefaces of Watts and Guyse and of the Boston ministers and the Hampshire ministers' attestation, in modern spelling from our own transcription of the third edition (Boston, 1738)."
+
+[[source]]
+file = "source/FN1738.tcp.xml"
+description = "Our transcription (CC0) of A Faithful Narrative, the third edition (Boston: S. Kneeland and T. Green, 1738; Evans 4240): each page read from the archive.org scan against Kraken and Tesseract drafts, letters lost at the inner margin supplied from the London edition of 1737 and, in the Boston ministers' preface, from an 1831 reprint: source/transcription/"
+url = "https://archive.org/details/bim_eighteenth-century_a-faithful-narrative-of-_edwards-jonathan_1738"
+sha256 = "16444a34ea1a2622cf472cccd4700ebd9942dd13da1d4fe8af7dc98233720998"
+
+[[witness]]
+description = "A Faithful Narrative, London: John Oswald, 1737, the first edition (archive.org scan): the witness for every letter the Boston copy lost in the gutter (gutter-fills.tsv)"
+url = "https://archive.org/details/bim_eighteenth-century_a-faithful-narrative-of-_edwards-jonathan_1737"
+
+[[witness]]
+description = "An 1831 reprint of the Boston ministers' preface (archive.org), the only witness for the letters lost there, which London does not print"
+url = "https://archive.org/details/edwardsonrevival00edwa"

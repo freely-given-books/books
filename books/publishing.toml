@@ -158,6 +158,27 @@ description = "Owen on Romans 7:21, “I find then a law, that, when I would do 
 ["jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god"]
 year = 1741
 description = "How to tell a true work of the Spirit of God from a false one, in the middle of the Great Awakening: nine things that prove nothing either way, five scriptural marks from 1 John 4 that do, and an application to friends and foes of the revival."
+# a source unit of A Surprising Work of God (one_book: never published on its own; the editor, 2026-12-05)
+
+["jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god"]
+# year: the letter's own date (6 November 1736); the first printing is London, 1737
+year = 1736
+description = "Edwards's account of the revival that came to Northampton, Massachusetts, in 1734 and 1735: how it began among the young people, how it spread through the Connecticut River towns, and what it looked like in the people it reached, told in a letter to Dr. Colman of Boston. With the prefaces of Isaac Watts and John Guyse of London and of four Boston ministers, and the attestation of the Hampshire ministers."
+note = "New book. No EEBO-TCP or Evans text exists, so the text is our own transcription of the 1738 Boston printing (third edition), letters lost at the inner margin of the scan supplied from the London edition of 1737. Printed only in A Surprising Work of God."
+# a source unit of A Surprising Work of God (one_book: never published on its own; the editor, 2026-12-05)
+
+["jonathan-edwards/an-account-of-the-revival-at-northampton"]
+year = 1743
+description = "Edwards's letter to Thomas Prince, written at Northampton on 12 December 1743: how the town had changed since the revival of 1734, how the work of 1740 to 1742 began and spread, what went wrong in it, and the covenant his people took. First printed in The Christian History in January 1744."
+note = "New book. No EEBO-TCP or Evans text exists, so the text is our own transcription of the 1744 printing in The Christian History, Nos. 46-48. Printed only in A Surprising Work of God."
+# a source unit of A Surprising Work of God (one_book: never published on its own; the editor, 2026-12-05)
+
+["jonathan-edwards/a-surprising-work-of-god"]
+# one book made of three (volume.toml one_book, the editor 2026-12-05): one paperback, one ebook per
+# edition, one site entry. year: the latest date signed in the book, the Account's dateline (12 December 1743)
+year = 1743
+description = "Three of Jonathan Edwards's writings on the revival in New England, in the order he wrote them: A Faithful Narrative of the Surprising Work of God in Northampton (1736), The Distinguishing Marks of a Work of the Spirit of God (1741), and his letter to Thomas Prince on the revival at Northampton from 1740 to 1742 (1743)."
+
 
 ["jonathan-edwards/god-glorified-in-mans-dependence"]
 year = 1731
