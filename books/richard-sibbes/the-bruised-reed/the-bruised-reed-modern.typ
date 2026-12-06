@@ -39,7 +39,9 @@
 // paragraph still pairs with the Classic's) is indented like a paragraph of its own.
 #show linebreak: it => it + h(12pt)
 
+#metadata[The Dedicatory Letter] <short>
 #include "chapters/modern/epistle-dedicatory.typ"
+#metadata[To the Christian Reader] <short>
 #include "chapters/modern/to-the-reader.typ"
 
 
@@ -47,14 +49,17 @@
 
 #metadata[Those Christ Deals With Are Bruised] <short>
 #include "chapters/modern/ch01-those-christ-hath-to-deal-withal-are-bruised.typ"
+#metadata[Christ Will Not Break the Bruised Reed] <short>
 #include "chapters/modern/ch02-christ-will-not-break-the-bruised-reed.typ"
 
 #heading(level: 1)[Part II: Nor Quench the Smoking Flax]
 
+#metadata[Grace Is Small at First] <short>
 #include "chapters/modern/ch03-grace-is-little-at-the-first.typ"
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
 #[
-  #set text(tracking: 0.015em)
+  #set text(tracking: -0.02em)
+  #metadata[Grace Is Mixed with Corruption] <short>
   #include "chapters/modern/ch04-grace-is-mingled-with-corruption.typ"
 ]
 #metadata[Christ Will Not Quench Small Beginnings] <short>
@@ -69,6 +74,7 @@
   #set text(tracking: -0.01em)
   #include "chapters/modern/ch06-examine-whether-we-be-such.typ"
 ]
+#metadata[Some Misgivings of the Heart Answered] <short>
 #include "chapters/modern/ch07-some-scruples-of-heart-answered.typ"
 #metadata[Encouragement to Do Our Duties] <short>
 #include "chapters/modern/ch08-encouraged-to-set-upon-duties.typ"
@@ -81,6 +87,7 @@
 
 #heading(level: 1)[Part III: Until He Brings Forth Judgment to Victory]
 
+#metadata[Six Conclusions Drawn from the Passage] <short>
 #include "chapters/modern/ch12-the-matter-drawn-out-into-six-conclusions.typ"
 #metadata[Christ So Mild Yet He Will Rule] <short>
 #include "chapters/modern/ch13-christ-is-so-mild-that-yet-he-will-rule.typ"
@@ -93,6 +100,7 @@
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
 #[
   #set text(tracking: -0.005em)
+  #metadata[Christ’s Government Is Victorious] <short>
   #include "chapters/modern/ch15-christs-government-is-victorious.typ"
 ]
 #metadata[It Shall Openly Appear] <short>
@@ -105,4 +113,5 @@
   #set text(tracking: -0.01em)
   #include "chapters/modern/ch18-not-without-fighting.typ"
 ]
+#metadata[Conclusion and General Application] <short>
 #include "chapters/modern/ch19-conclusion-and-general-application.typ"

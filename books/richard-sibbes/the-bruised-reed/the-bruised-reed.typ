@@ -27,7 +27,9 @@
 // the outline: every level full width, each numbered point marked by its level (EDITION-RULES 4)
 #show: outline-marks
 
+#metadata[The Epistle Dedicatory] <short>
 #include "chapters/typ/epistle-dedicatory.typ"
+#metadata[To the Christian Reader] <short>
 #include "chapters/typ/to-the-reader.typ"
 
 
@@ -42,15 +44,18 @@
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
 #[
   #set text(tracking: 0.01em)
+  #metadata[Christ Will Not Break the Bruised Reed] <short>
   #include "chapters/typ/ch02-christ-will-not-break-the-bruised-reed.typ"
 ]
 
 #heading(level: 1)[Part II: Nor Quench the Smoking Flax]
 
+#metadata[Grace Is Little at the First] <short>
 #include "chapters/typ/ch03-grace-is-little-at-the-first.typ"
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
 #[
   #set text(tracking: -0.015em)
+  #metadata[Grace Is Mingled with Corruption] <short>
   #include "chapters/typ/ch04-grace-is-mingled-with-corruption.typ"
 ]
 #metadata[Christ Will Not Quench Small Beginnings] <short>
@@ -68,6 +73,7 @@
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
 #[
   #set text(tracking: -0.01em)
+  #metadata[Some Scruples of Heart Answered] <short>
   #include "chapters/typ/ch07-some-scruples-of-heart-answered.typ"
 ]
 #metadata[Encouraged to Set upon Duties] <short>
@@ -81,6 +87,7 @@
 
 #heading(level: 1)[Part III: Until He Send Forth Judgment unto Victory]
 
+#metadata[The Matter Drawn Out into Six Conclusions] <short>
 #include "chapters/typ/ch12-the-matter-drawn-out-into-six-conclusions.typ"
 #metadata[Christ So Mild Yet He Will Rule] <short>
 #include "chapters/typ/ch13-christ-is-so-mild-that-yet-he-will-rule.typ"
@@ -93,6 +100,7 @@
 // page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
 #[
   #set text(tracking: 0.005em)
+  #metadata[Christ’s Government Is Victorious] <short>
   #include "chapters/typ/ch15-christs-government-is-victorious.typ"
 ]
 #metadata[It Shall Openly Appear] <short>
@@ -101,4 +109,5 @@
 #include "chapters/typ/ch17-set-up-by-christ-alone.typ"
 #metadata[Not Without Fighting] <short>
 #include "chapters/typ/ch18-not-without-fighting.typ"
+#metadata[Conclusion and General Application] <short>
 #include "chapters/typ/ch19-conclusion-and-general-application.typ"
