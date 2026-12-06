@@ -187,7 +187,9 @@ yet (`cloudflare/files/upload.py`). `./release` sends them itself, after the yes
 anything is pushed: `upload.py RELEASE_DIR --via-worker $FILES_URL`, a create-only PUT behind the
 Worker secret `UPLOAD_TOKEN` (the same value in `FGB_FILES_TOKEN` on the editor's machine), never
 an overwrite or a delete; then `upload.py RELEASE_DIR --check $FILES_URL` reads every catalog file
-back and compares it. If either fails, nothing is pushed and `make`'s local changes are undone. The
+back and compares it; then the release's list (`SHA256SUMS`) goes up to `releases/<tag>/SHA256SUMS`
+(`--list-only`, create-only) and `--check --r-only` reads every listed name back through
+`/r/<tag>/<name>`. If any step fails, nothing is pushed and `make`'s local changes are undone. The
 GitHub release then holds only the record: `catalog.json`, `CATALOG.md`, `site.json`,
 `SHA256SUMS`. `FILES_URL` defaults to https://commonweal-files.commonweal-cf.workers.dev. The
 first release this way: `./fgb release adopt $FILES_URL` once (R2's bytes are canonical), then
@@ -199,7 +201,10 @@ bucket keeps each edition's current version and the whole one before; older ones
 deleted only when the workflow is run by hand with `prune` (send, then delete) or `prune-only`
 (delete, nothing sent). The `commonweal-files` Worker on workers.dev
 (`cloudflare/files/worker.js`, deployed by the `Files worker` workflow when it changes) serves
-them, cached for a year, and sends a site link `/files/<book>/<file>` on to the current version
+them, cached for a year, and `/r/<tag>/<name>`, a release's file by its plain name (the name
+gives a sha256 from `releases/<tag>/SHA256SUMS`, else `archive/<tag>/SHA256SUMS`; the bytes come
+from `web/<sha256>/`, the flat name if its stored sha256 matches, else `archive/sha256/`), and
+sends a site link `/files/<book>/<file>` on to the current version
 by the map the site publishes (`/files-map.json`); commonwealpress.org's httpd redirects its
 `/files/` downloads there. Secrets `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`,
 `CLOUDFLARE_API_TOKEN`; variables `R2_ACCOUNT_ID`, `R2_BUCKET`.

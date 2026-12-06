@@ -5,9 +5,12 @@
     python upload.py RELEASE_DIR --prune-only [--dry-run]       # CI: prune, no uploads
     python upload.py RELEASE_DIR --check URL                    # anyone: read back, compare
 
-RELEASE_DIR holds the release's catalog.json and its .pdf, .epub, .png, .webp
-and .html files (dist/release/<tag>/, or gh release download TAG -p catalog.json
--p '*.pdf' -p '*.epub' -p '*.png' -p '*.webp' -p '*.html'; the covers are the
+RELEASE_DIR is named for the release's tag (dist/release/2026.12.05/).
+
+RELEASE_DIR holds the release's catalog.json, SHA256SUMS and its .pdf, .epub,
+.png, .webp and .html files (dist/release/<tag>/, or gh release download TAG -D
+TAG -p catalog.json -p SHA256SUMS -p '*.pdf' -p '*.epub' -p '*.png' -p '*.webp'
+-p '*.html'; the covers are the
 site's images, linked here by their names). Each download goes up under its
 release name (the-book-v3.pdf), once: a name never changes its bytes, so one
 already in the bucket is left alone. The reader, compare and parallel pages
@@ -17,6 +20,14 @@ them. Each print book also gets its print-ready zip (interior and cover, as a
 printer takes them: the-book-v3-print-ready.zip), made here, with fixed dates
 so the same files make the same zip. Every object carries its sha256 in its
 metadata (x-amz-meta-sha256; the Worker shows it as x-sha256).
+
+Last, once everything else went up, the release's list: its SHA256SUMS, as
+on the GitHub release, under releases/<tag>/SHA256SUMS (create-only, like the
+rest). The Worker serves /r/<tag>/<name> from it: a name, then its sha256, then
+the bytes (the outside sync takes site.json's download = <Worker>/r/<tag>/).
+--no-list leaves it out, --list-only sends only it (./release sends it after
+--check has read every file back). Without SHA256SUMS in RELEASE_DIR it is
+not sent, and the run says so.
 
 The bucket keeps each edition's current version and the one before it
 (the editor, 2026-11-23). --prune deletes older ones; without it they are
@@ -38,6 +49,9 @@ Two ways in:
 --check URL fetches every file the catalog lists (and the print-ready zips are
 not in it, so not those) through the Worker, hashes it, and lists each one
 missing or with other bytes than the catalog says; exit 1 if there are any.
+Then it fetches every name in SHA256SUMS the Worker serves by name (not the
+record files) through /r/<tag>/ and compares it the same way; if the list is
+not in R2 yet, it says so and skips that. --r-only does only the /r/ pass.
 Read-only, no token.
 
 The token, set up once by the owner: make a long random value (for example
@@ -49,6 +63,7 @@ every PUT (401).
 """
 
 import argparse
+import base64
 import hashlib
 import json
 import os
@@ -72,6 +87,10 @@ VERSION = r"v(\d+)(?:\.(\d+))?"
 THREADS = 8
 TRIES = 5
 AGENT = "fgb-upload/1"
+# the release's list, and the names /r/<tag>/ serves from it (worker.js's PLAIN and PAGE)
+SUMS = "SHA256SUMS"
+TAG = re.compile(r"^\d{4}\.\d{2}\.\d{2}(\.\d+)?$")
+SERVED = re.compile(r"^[a-z0-9][a-z0-9._-]*\.(pdf|epub|zip|png|webp|html)$")
 
 
 def downloads(cat):
@@ -97,6 +116,39 @@ def shas(cat):
 def key_of(name, sha):
     """The bucket key of a release file: its name, or a page's web/<sha256>/<name>."""
     return f"web/{sha}/{name}" if name.endswith(".html") else name
+
+
+def list_key(tag):
+    return f"releases/{tag}/{SUMS}"
+
+
+def tag_of(a, cat):
+    """The release's tag: RELEASE_DIR's name, which must be the catalog's release."""
+    tag = a.release.resolve().name
+    if not TAG.match(tag) or tag != cat["release"]:
+        sys.exit(f"{a.release}: the folder must be named for the release's tag "
+                 f"({cat['release']}), which names its list")
+    return tag
+
+
+def read_sums(path):
+    """{name: sha256} of a SHA256SUMS; a name there twice: the last line wins, as the
+    outside sync and the Worker read it."""
+    out = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^([0-9a-f]{64}) [ *](\S+)\s*$", line)
+        if m:
+            out[m.group(2)] = m.group(1)
+    return out
+
+
+def sums_path(a):
+    """RELEASE_DIR's SHA256SUMS, or None (said) when there is none."""
+    path = a.release / SUMS
+    if path.is_file():
+        return path
+    print(f"no {SUMS} in {a.release}: the list is not sent, so /r/ does not serve this release")
+    return None
 
 
 def sha256_file(path):
@@ -134,7 +186,8 @@ def version_of(name, folder, modern):
 def to_prune(keys, editions):
     """The bucket keys older than each edition's version before the current."""
     old = []
-    keys = {k for k in keys if not k.startswith("archive/")}  # archive.py's: never pruned
+    # archive.py's and the lists: never pruned
+    keys = {k for k in keys if not k.startswith(("archive/", "releases/"))}
     for (folder, modern), names in editions.items():
         current = {version_of(n, folder, modern) for n in names} - {None}
         mine = {k: version_of(k, folder, modern) for k in keys}
@@ -169,8 +222,11 @@ def bucket_keys(s3, bucket):
 
 def via_s3(a, cat, editions):
     s3, bucket = client(), os.environ["R2_BUCKET"]
+    tag = None if a.prune_only or a.no_list else tag_of(a, cat)
     have = bucket_keys(s3, bucket)
     sent = kept = 0
+    if a.list_only:
+        return s3_list(a, s3, bucket, have, tag)
     if not a.prune_only:
         sums = shas(cat)
         for name in sorted({n for names in editions.values() for n in names}):
@@ -195,6 +251,29 @@ def via_s3(a, cat, editions):
             s3.delete_object(Bucket=bucket, Key=k)
     print(f"release {cat['release']}: {sent} sent, {kept} already there, "
           f"{len(old)} older {'deleted' if prune and not a.dry_run else 'kept'}")
+    # last: the list (an upload that failed has raised before this)
+    return s3_list(a, s3, bucket, have, tag) if tag else 0
+
+
+def s3_list(a, s3, bucket, have, tag):
+    """The release's list up, create-only: one already there is checked, not replaced."""
+    path = sums_path(a)
+    if not path:
+        return 1 if a.list_only else 0
+    key, sha = list_key(tag), sha256_file(path)
+    if key in have:
+        theirs = s3.head_object(Bucket=bucket, Key=key).get("Metadata", {}).get("sha256")
+        if theirs != sha:
+            print(f"IN THE BUCKET WITH OTHER BYTES (left alone): {key}")
+            return 1
+        print(f"list already there: {key}")
+        return 0
+    print(f"{'would send' if a.dry_run else 'up'}: {key}")
+    if not a.dry_run:
+        s3.put_object(Bucket=bucket, Key=key, Body=path.read_bytes(),
+                      ContentType="text/plain; charset=utf-8", CacheControl=CACHE,
+                      ChecksumSHA256=base64.b64encode(bytes.fromhex(sha)).decode(),
+                      Metadata={"sha256": sha})
     return 0
 
 
@@ -232,6 +311,9 @@ def via_worker(a, cat, editions):
     token = os.environ.get("FGB_FILES_TOKEN", "")
     if not token and not a.dry_run:
         sys.exit("FGB_FILES_TOKEN is not set (the Worker's UPLOAD_TOKEN; see upload.py's help)")
+    tag = None if a.no_list else tag_of(a, cat)
+    if a.list_only:
+        return worker_list(a, url, token, tag)
     sums = shas(cat)
     names = sorted({n for names in editions.values() for n in names})
 
@@ -272,27 +354,60 @@ def via_worker(a, cat, editions):
     print(f"release {cat['release']}: {count['up']} {'to send' if a.dry_run else 'sent'}, "
           f"{count['kept']} already there, {count['differs']} there with other bytes, "
           f"{count['failed']} failed")
-    return 1 if count["differs"] or count["failed"] else 0
+    if count["differs"] or count["failed"]:
+        if tag:
+            print(f"the list ({list_key(tag)}) is not sent until every file is up")
+        return 1
+    # last, once everything else is up: the list
+    return worker_list(a, url, token, tag) if tag else 0
 
 
-def check(a, cat):
-    """Read every catalog file back through the Worker and compare its sha256."""
-    url = a.check.rstrip("/")
-    files = sorted({(f["name"], f["sha256"]) for e in cat["books"] for f in e["files"]
-                    if Path(f["name"]).suffix in FILES})
+def worker_list(a, url, token, tag):
+    """The release's list up through the Worker: create-only, so a run again with the
+    same bytes is a 200, with other bytes a 409."""
+    path = sums_path(a)
+    if not path:
+        return 1 if a.list_only else 0
+    key = list_key(tag)
+    if a.dry_run:
+        print(f"would send: {key}")
+        return 0
+    status, _, r = request(f"{url}/{key}", "PUT", data=lambda: open(path, "rb"), headers={
+        "authorization": f"Bearer {token}", "x-sha256": sha256_file(path),
+        "content-type": "text/plain; charset=utf-8", "content-length": str(path.stat().st_size)})
+    if status == 201:
+        print(f"up: {key}")
+        return 0
+    if status == 200:
+        print(f"list already there: {key}")
+        return 0
+    why = r.read().decode("utf-8", "replace")[:200] if r else ""
+    print(f"{'IN THE BUCKET WITH OTHER BYTES (left alone)' if status == 409 else 'FAILED'}: "
+          f"{key}: PUT {status} {why}".rstrip())
+    return 1
 
+
+def fetch_sha(url):
+    """(sha256 of what url serves, None, "") or (None, why not, the start of the answer)."""
+    status, _, r = request(url)
+    if status != 200:
+        body = r.read(100).decode("utf-8", "replace") if r else ""
+        return None, f"missing (HTTP {status})", body
+    h = hashlib.sha256()
+    with r:
+        for block in iter(lambda: r.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest(), None, ""
+
+
+def compare(files, url_of, what):
+    """Fetch each (name, sha256) and list those missing or with other bytes."""
     def one(item):
         name, sha = item
-        key = key_of(name, sha)
-        status, _, r = request(f"{url}/{key}")
-        if status != 200:
-            return name, f"missing (HTTP {status})"
-        h = hashlib.sha256()
-        with r:
-            for block in iter(lambda: r.read(1 << 20), b""):
-                h.update(block)
-        got = h.hexdigest()
-        return name, None if got == sha else f"other bytes (sha256 {got[:12]}…, catalog {sha[:12]}…)"
+        got, why, _ = fetch_sha(url_of(name, sha))
+        if why:
+            return name, why
+        return name, None if got == sha else f"other bytes (sha256 {got[:12]}…, {what} {sha[:12]}…)"
 
     bad = []
     with ThreadPoolExecutor(THREADS) as pool:
@@ -300,8 +415,43 @@ def check(a, cat):
             if why:
                 bad.append((name, why))
                 print(f"{name}: {why}")
-    print(f"release {cat['release']}: {len(files)} files checked, {len(bad)} missing or different")
-    return 1 if bad else 0
+    return bad
+
+
+def check(a, cat):
+    """Read every catalog file back through the Worker and compare its sha256; then
+    every listed name through /r/<tag>/."""
+    url = a.check.rstrip("/")
+    bad = 0
+    if not a.r_only:
+        files = sorted({(f["name"], f["sha256"]) for e in cat["books"] for f in e["files"]
+                        if Path(f["name"]).suffix in FILES})
+        found = compare(files, lambda name, sha: f"{url}/{key_of(name, sha)}", "catalog")
+        print(f"release {cat['release']}: {len(files)} files checked, {len(found)} missing or different")
+        bad += len(found)
+    return 1 if check_r(a, cat, url) or bad else 0
+
+
+def check_r(a, cat, url):
+    """Every name in SHA256SUMS that /r/ serves, fetched through /r/<tag>/: 1 if any is
+    missing or other bytes. Skipped, said, when the list is not in R2 yet."""
+    tag = cat["release"]  # only read here: the catalog's tag, whatever the folder's name
+    path = a.release / SUMS
+    if not path.is_file():
+        print(f"/r/{tag}/: no {SUMS} in {a.release}, not checked")
+        return 1 if a.r_only else 0
+    files = sorted((n, s) for n, s in read_sums(path).items() if SERVED.match(n))
+    if not files:
+        print(f"/r/{tag}/: nothing in {SUMS} is served by name")
+        return 0
+    # the Worker says when it has no list for the tag
+    _, why, body = fetch_sha(f"{url}/r/{tag}/{files[0][0]}")
+    if why and body.startswith("No such release"):
+        print(f"/r/{tag}/: the list is not in R2 yet ({list_key(tag)}), not checked")
+        return 1 if a.r_only else 0
+    found = compare(files, lambda name, sha: f"{url}/r/{tag}/{name}", SUMS)
+    print(f"/r/{tag}/: {len(files)} names checked, {len(found)} missing or different")
+    return 1 if found else 0
 
 
 def main(argv=None):
@@ -314,10 +464,24 @@ def main(argv=None):
                     help="send through the files Worker (token in FGB_FILES_TOKEN), not the S3 API")
     ap.add_argument("--check", metavar="URL",
                     help="read every catalog file back through the Worker and compare its sha256")
+    ap.add_argument("--no-list", action="store_true",
+                    help="send the files, not the release's list (SHA256SUMS)")
+    ap.add_argument("--list-only", action="store_true",
+                    help="send only the release's list (after --check has passed)")
+    ap.add_argument("--r-only", action="store_true",
+                    help="with --check: only the pass through /r/<tag>/")
     ap.add_argument("--dry-run", action="store_true", help="say what would change, change nothing")
     a = ap.parse_args(argv)
     if sum(map(bool, (a.via_worker, a.check, a.prune_only))) > 1:
         ap.error("--via-worker, --check and --prune-only go one at a time")
+    if a.no_list and a.list_only:
+        ap.error("--no-list and --list-only go one at a time")
+    if (a.no_list or a.list_only) and (a.check or a.prune_only):
+        ap.error("--no-list and --list-only go with sending (the S3 API or --via-worker)")
+    if a.list_only and a.prune:
+        ap.error("--list-only sends only the list: no --prune")
+    if a.r_only and not a.check:
+        ap.error("--r-only goes with --check")
     cat = json.loads((a.release / "catalog.json").read_text(encoding="utf-8"))
     if a.check:
         return check(a, cat)

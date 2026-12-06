@@ -17,7 +17,9 @@
 #    releases that day).
 # 3. After you say yes: the downloads, covers and pages go to R2 through the
 #    files Worker (cloudflare/files/upload.py --via-worker, then --check reads
-#    every file back), before anything is pushed; then stable and your signed
+#    every file back, then the release's list, SHA256SUMS, goes up and every
+#    name is read back through /r/<tag>/), before anything is pushed; then
+#    stable and your signed
 #    release tag are pushed, the GitHub release is made with only the four
 #    record files (catalog.json, CATALOG.md, site.json, SHA256SUMS), and
 #    books/revisions.json is committed and pushed on main.
@@ -110,11 +112,18 @@ if [ -n "${FGB_FILES_TOKEN:-}" ]; then
     # to R2 first, through the Worker (create-only: a name already there with
     # other bytes fails); nothing is pushed until every file reads back right
     echo "sending the downloads, covers and pages to R2 through $FILES_URL"
-    python3 cloudflare/files/upload.py "$dir" --via-worker "$FILES_URL" \
+    python3 cloudflare/files/upload.py "$dir" --via-worker "$FILES_URL" --no-list \
         || { undo; die "the upload to R2 failed (above): nothing pushed; run ./release again once it is fixed (files in R2 with other bytes: ./fgb release adopt $FILES_URL, then ./release --accept-changed-bytes)"; }
     echo "reading every file back from $FILES_URL"
     python3 cloudflare/files/upload.py "$dir" --check "$FILES_URL" \
         || { undo; die "R2 does not serve what the catalog says (above): nothing pushed (other bytes: ./fgb release adopt $FILES_URL, then ./release --accept-changed-bytes)"; }
+    # the list last, once every file reads back right: /r/$name/ serves from it
+    # (create-only: a run again with the same list is fine)
+    echo "sending the release's list (SHA256SUMS) and reading every name back through /r/$name/"
+    python3 cloudflare/files/upload.py "$dir" --via-worker "$FILES_URL" --list-only \
+        || { undo; die "the release's list did not go up (above): nothing pushed"; }
+    python3 cloudflare/files/upload.py "$dir" --check "$FILES_URL" --r-only \
+        || { undo; die "/r/$name/ does not serve what SHA256SUMS says (above): nothing pushed"; }
     rest=()
 else
     echo
