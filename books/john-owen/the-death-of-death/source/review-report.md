@@ -2,9 +2,9 @@
 
 | kind | count |
 | --- | --- |
-| spacing | 2563 |
-| emendation | 2179 |
-| punctuation | 630 |
+| spacing | 2564 |
+| emendation | 2180 |
+| punctuation | 631 |
 | spelling | 290 |
 | grammar | 45 |
 | list | 22 |
@@ -957,6 +957,7 @@
 - [book-3/chapter-07.typ] . iii . → 3:
 - [book-3/chapter-07.typ] . viii . → 8:
 - [book-3/chapter-07.typ] . viii . → 8:
+- [book-3/chapter-08.typ] g → q
 - [book-3/chapter-08.typ] but → and
 - [book-3/chapter-08.typ] . ix . → 9:
 - [book-3/chapter-08.typ] xiii → 13
@@ -2424,6 +2425,7 @@
 - [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → 
+- [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → :
