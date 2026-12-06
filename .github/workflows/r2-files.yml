@@ -1,7 +1,8 @@
 # A published books release's downloads (PDFs, EPUBs, print-ready zips), covers
 # (front PNGs, the wrap's WebPs) and pages (HTML, under web/<sha256>/) into the
 # R2 bucket the files Worker serves (cloudflare/files/: upload.py, worker.js). Only
-# what is not there yet goes up. "Run workflow" sends a release again (empty: the
+# what is not there yet goes up; last, the release's list (SHA256SUMS, under
+# releases/<tag>/), from which the Worker serves /r/<tag>/<name>. "Run workflow" sends a release again (empty: the
 # newest); "prune" also deletes versions older than each edition's previous one,
 # "prune-only" only does that (upload.py --prune-only: the catalog, nothing sent).
 #
@@ -56,7 +57,8 @@ jobs:
           tag=${TAG:-$(gh release view -R "$GITHUB_REPOSITORY" --json tagName --jq .tagName)}
           echo "books release $tag ($MODE)"
           if [ "$MODE" = prune-only ]; then
-            gh release download "$tag" -R "$GITHUB_REPOSITORY" -D rel -p catalog.json
+            gh release download "$tag" -R "$GITHUB_REPOSITORY" -D "rel/$tag" -p catalog.json
+            echo "dir=rel/$tag" >> "$GITHUB_OUTPUT"
             echo "send=prune-only" >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -68,17 +70,20 @@ jobs:
             echo "send=none" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          gh release download "$tag" -R "$GITHUB_REPOSITORY" -D rel -p catalog.json -p '*.pdf' -p '*.epub' -p '*.png' -p '*.webp' -p '*.html'
+          # the folder is named for the tag: upload.py names the list by it
+          gh release download "$tag" -R "$GITHUB_REPOSITORY" -D "rel/$tag" -p catalog.json -p SHA256SUMS -p '*.pdf' -p '*.epub' -p '*.png' -p '*.webp' -p '*.html'
+          echo "dir=rel/$tag" >> "$GITHUB_OUTPUT"
           echo "send=$MODE" >> "$GITHUB_OUTPUT"
 
       - name: Up to R2
         if: steps.rel.outputs.send != 'none'
         env:
           SEND: ${{ steps.rel.outputs.send }}
+          DIR: ${{ steps.rel.outputs.dir }}
         run: |
           pip install --quiet boto3==1.35.99
           case "$SEND" in
-            send) python cloudflare/files/upload.py rel ;;
-            prune) python cloudflare/files/upload.py rel --prune ;;
-            prune-only) python cloudflare/files/upload.py rel --prune-only ;;
+            send) python cloudflare/files/upload.py "$DIR" ;;
+            prune) python cloudflare/files/upload.py "$DIR" --prune ;;
+            prune-only) python cloudflare/files/upload.py "$DIR" --prune-only ;;
           esac
