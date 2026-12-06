@@ -75,8 +75,13 @@ texts do not have this.
 
 ### 2. Read the book (the part the tools cannot do)
 
-Read every file, start to finish, in passes of a few thousand words. Read
-for sense, as a careful reader would. For each sentence ask: does it say
+**How much is read** follows the proofread policy (`EDITION-RULES.md` §5,
+`PROCESS.md` stage 3): the GPU pass and gap marker, every flag settled, the
+top 15% and the random samples read; a piece under about 15k words gets one
+Sonnet read instead. A full read of the book, as below, or extra Opus
+readers, runs only when the editor says yes to a cost estimate (the editor,
+2026-12-01). What follows is how to read whatever is read: for sense, as a
+careful reader would, in passes of a few thousand words. For each sentence ask: does it say
 something? A sentence that does not parse usually hides a slip. Look for:
 
 - **Scanning and OCR slips**: real words in the wrong place (`he` for
@@ -99,9 +104,9 @@ something? A sentence that does not parse usually hides a slip. Look for:
 - **Names**: the book's own form, consistently (Zion or Sion, not both;
   KJV forms for biblical names unless the book chose otherwise).
 
-**A whole book (tens of thousands of words) is read by subagents**, the way
-Brooks's *Precious Remedies* was (2026-10). Token use matters to the user,
-so:
+**A whole book (tens of thousands of words), when the editor has said yes
+to a full read, is read by subagents**, the way Brooks's *Precious Remedies*
+was (2026-10). Token use matters to the user, so:
 
 - Split the book into parts of about 20,000–25,000 words. Give each reader
   the same written brief: what to fix, what to ask, what never to change,
@@ -125,9 +130,10 @@ so:
   machine got wrong) is a machine rule in colophon or `editorial.py`, not
   hundreds of hand edits. Tell later readers not to propose it.
 - Settle the `ask` items yourself at **high effort**, in one batch, and put
-  them to the user grouped with recommendations. Record them in
+  them to the editor grouped with recommendations, as Vikunja cards
+  (`PROCESS.md`, flow A; never only in a PR or report). Record them in
   `source/proofread-report.md` so they survive the session. Group by the
-  evidence, one AskUserQuestion question per group with the recommended
+  evidence, one card per group with numbered options and the recommended
   option first (Grace Abounding: CCEL against both witnesses / later
   witness only / missing references / small style points): four questions
   settled 66 items. Apply the answers with the same applier, taking the
@@ -259,7 +265,7 @@ reference that is plainly mistyped (`1 Kings 17:4, G` → `17:4, 6`).
 The reading edition's rules are in `EDITION-RULES.md` (section 3); what they settle,
 apply without asking.
 
-**Ask first**, with a recommendation, in one batch, for anything that changes the
+**Ask first** (a Vikunja card, `PROCESS.md` flow A), with a recommendation, in one batch, for anything that changes the
 wording on purpose: restoring text the copy lost or cut, undoing an older
 editor's change, a reading where the evidence is split, normalizing
 variant spellings across the book, rewording a sentence that reads as a

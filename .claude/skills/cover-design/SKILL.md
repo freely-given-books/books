@@ -223,7 +223,9 @@ Marks must be woodcut weight, black and white, no lettering in the image
 ## Previewing
 
 `dist/<author>/<book>/` after `./fgb build`. For the editor to inspect, build
-into Nextcloud: `./fgb build [BOOK] --out ~/Nextcloud/claude/fgbooks/build-<date>`.
+into Nextcloud: `./fgb build BOOK`, then copy its `dist/<author>/<book>/` files to
+`~/Nextcloud/claude/fgbooks/drafts/<book>/` (one folder per book, no dated copies; `PROCESS.md`
+stage 5).
 
 On the website, unsigned covers show only in the preview build: the site
 reads `books/dist/`, so first `./fgb build` the books on main (all of them,

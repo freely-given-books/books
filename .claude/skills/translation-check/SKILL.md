@@ -93,8 +93,9 @@ Work **one volume at a time**. For each volume:
    second copy of the `old`: widen its context), rebuild to 0 misses.
 8. **Read the word diff of corrected against the Classic** for anything leaked into the text
    (a finding's comment written as text happened once).
-9. Copy the review pages to Nextcloud `drafts/<book>-vol<N>/`, and make the editor a review card
-   with: where, counts (A/B/skipped), the notable A fixes, and any English question.
+9. Copy the review pages to Nextcloud `drafts/<book>-vol<N>/`. Record where, the counts
+   (A/B/skipped) and the notable A fixes in the PR. Only an English question goes to the editor, as a
+   Vikunja card with options and a recommendation; no review or FYI card (the editor, 2026-12-02).
 
 ## Traps met on the Institutes
 
