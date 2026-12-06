@@ -133,7 +133,7 @@ of truth / the Spirit of error.
 - Others: from the BSB (python3 bsb.py "Ref"), adjusted only where his next sentence leans on a word.
 
 ## Added for A Faithful Narrative (2026-12-06)
-distemper → disease; affrighted → frightened; dolorous → mournful; infidelity → unbelief; humour → temper; signal token → clear sign;
+distemper → disease; affrighted → frightened; dolorous → mournful; infidelity → unbelief; humour → disposition; signal token → clear sign;
 awful → dreadful / solemn; wonderful → marvelous / astonishing / wondrous (by context); company-keeping → socializing; presently → immediately;
 wont → used to; from abroad → from elsewhere; gone abroad → gone around; exercised (in mind) → troubled; noise (public talk) → stir;
 incomes (of the Spirit) → inflowings; flexibleness → teachableness; countenances → faces; likely and considerable → promising and prominent;
