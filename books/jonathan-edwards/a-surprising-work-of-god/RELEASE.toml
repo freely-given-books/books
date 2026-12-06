@@ -1,0 +1,66 @@
+# Release record of A Surprising Work of God: one book made of the editions of the books
+# in its volume.toml (one_book), released and signed off as one with
+# them: what it is made from. ./fgb release checks it; the editor signs a
+# version off with a signed tag, jonathan-edwards/a-surprising-work-of-god/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the book, its sources.
+summary = "Edwards's three writings on the revival in New England, 1737-1743, in one book and in modern spelling: A Faithful Narrative, from our own transcription of the third edition (Boston, 1738); The Distinguishing Marks, from the Evans-TCP transcription of its 1741 Boston printing; and his 1743 letter to Prince on the revival at Northampton, from our own transcription of its first printing in The Christian History (Boston, 1744)."
+
+# A Faithful Narrative of the Surprising Work of God (jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god)
+[[source]]
+file = "../a-faithful-narrative-of-the-surprising-work-of-god/source/FN1738.tcp.xml"
+description = "Our transcription (CC0) of A Faithful Narrative, the third edition (Boston: S. Kneeland and T. Green, 1738; Evans 4240): each page read from the archive.org scan against Kraken and Tesseract drafts, letters lost at the inner margin supplied from the London edition of 1737 and, in the Boston ministers' preface, from an 1831 reprint: source/transcription/"
+url = "https://archive.org/details/bim_eighteenth-century_a-faithful-narrative-of-_edwards-jonathan_1738"
+sha256 = "16444a34ea1a2622cf472cccd4700ebd9942dd13da1d4fe8af7dc98233720998"
+
+# The Distinguishing Marks of a Work of the Spirit of God (jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god)
+[[source]]
+file = "../the-distinguishing-marks-of-a-work-of-the-spirit-of-god/source/N03831.tcp.xml"
+description = "Evans-TCP N03831: The Distinguishing Marks of a Work of the Spirit of God (Boston, S. Kneeland and T. Green, 1741; Evans 4711)"
+url = "https://github.com/textcreationpartnership/N03831"
+sha256 = "cf6198d409ca2c28528ac0a9af7db6df16cfada15482fa780c8af2f19850b637"
+
+[[source]]
+file = "../the-distinguishing-marks-of-a-work-of-the-spirit-of-god/source/N03831.supplied.xml"
+description = "Corrections to the TCP transcription from the 1741 page images (the archive.org copy and the clearer Yale Beinecke copy): words it misread (\"Souls\", \"not\", \"sounded\", \"Hereby\", \"mutter\", \"Propitiation\" and others) and stops it dropped or changed, and the three errata places the TCP had already corrected restored to the print"
+url = "https://archive.org/details/bim_eighteenth-century_the-distinguishing-marks_edwards-jonathan_1741"
+sha256 = "cfb1edc2b1be55ddcd8bc94b21a0a9e2506dc76e055408a411959537537e4a10"
+
+# An Account of the Revival at Northampton, 1740–1742 (jonathan-edwards/an-account-of-the-revival-at-northampton)
+[[source]]
+file = "../an-account-of-the-revival-at-northampton/source/PL1744.tcp.xml"
+description = "Our transcription (CC0) of Edwards's letter as printed in Thomas Prince's The Christian History, Nos. 46-48 (Boston, 14, 21 and 28 January 1744): each page read from the archive.org scan against Kraken and Tesseract drafts: source/transcription/"
+url = "https://archive.org/details/sim_christian-history-containing-accounts_1744-01-14_46"
+sha256 = "3056dc95f94fde05e73446d562c03fda3cfdd0e438a6366c419d99eb57e9b6cb"
+
+# Copies its books were checked against:
+[[witness]]
+description = "A Faithful Narrative, London: John Oswald, 1737, the first edition (archive.org scan): the witness for every letter the Boston copy lost in the gutter (gutter-fills.tsv)"
+url = "https://archive.org/details/bim_eighteenth-century_a-faithful-narrative-of-_edwards-jonathan_1737"
+
+[[witness]]
+description = "An 1831 reprint of the Boston ministers' preface (archive.org), the only witness for the letters lost there, which London does not print"
+url = "https://archive.org/details/edwardsonrevival00edwa"
+
+[[witness]]
+description = "The 1741 Boston printing, page images: every gap read from it and the TCP collated against it"
+url = "https://archive.org/details/bim_eighteenth-century_the-distinguishing-marks_edwards-jonathan_1741"
+
+[[witness]]
+description = "The 1741 Boston printing, Yale Beinecke copy (Mia6 Ed96 A13), colour page images: the TCP collated against it word for word and stop for stop"
+url = "https://collections.library.yale.edu/catalog/32195453"
+
+[[witness]]
+description = "Monergism's modern text: wording compared"
+url = "https://monergism.com/thethreshold/sdg/edwards/edwards_distinguishingmarks.html"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (jonathan-edwards/a-surprising-work-of-god/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+summary = "Edwards's three writings on the revival in New England, 1737-1743, in one book in Modern English: A Faithful Narrative, from the third edition (Boston, 1738); The Distinguishing Marks (Boston, 1741); and his 1743 letter to Prince on the revival at Northampton, from its first printing in The Christian History (Boston, 1744)."
+# The Classic version whose text it follows.
+based_on = "v1.1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []

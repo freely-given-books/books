@@ -514,3 +514,15 @@ imprint. No CCEL line is absent from 1845 and no 1845 line from CCEL; the chapte
 ## Applied (2026-11-23)
 
 All 167 rows (159 one-word rows and 8 hand edits) were applied with `apply_recheck.py`; the 17 misprint-1845 rows were left unchanged. The CCEL additions (kind c) were deleted to follow the print, under the editor's rule. The word-level diff was read: every change is a listed row.
+
+## Later (2026-11-30): slips found while making the Modern English
+
+The Modern's coordinator read each one on the 1845 page image (vol. 2; crops in `work/institutes-modern/vol4/suspects/`).
+Fixed to the print:
+- III.20: "self-dissatisfaction, humility"; a note's "prosternere preces." (p. 471); "unbelief. But because" (477); "each others’ salvation" (479).
+- III.22: "head of angels, the only begotten" (543); "previously assigned, the Lord" (554).
+- III.23: "however clear, that can be proved" (561); "from regarding man" and "This, then, is" (567); "is dreadful;" (568); "from himself. Therefore" (570); "Among these are", "for rejecting one or" and "Rom 2:10; Gal 3:28" (571); "are we, therefore, to suppose" (575).
+- III.24: "testimony of John. 5." and "arguments are: 1." in the Sections (579); "inordinate power, to make" (600); "only renders those who hear it" (601); "peradventure" (603); "that repliest against God?" (605).
+Fixed where the 1845 print itself is wrong:
+- III.24 §16 (602): the opening quote mark is moved to "“I will be gracious" (Exod 33:19).
+- III.19 (431): 1 Thess 4:5 → 4:3, as Calvin's Latin cites it.

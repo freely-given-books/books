@@ -139,7 +139,12 @@ Day to day, `./release [BOOK ...]` at the root does all of it: signs off
 each BOOK not yet signed off (and pushes its tag), runs `make`, and after a
 yes pushes `stable` and the signed release tag, makes the GitHub release and
 commits `books/revisions.json` on `main`. A book's `RELEASE.toml` comes
-first (`./fgb release record BOOK`, filled in, merged). The steps by hand:
+first (`./fgb release record BOOK`, filled in, merged), and its site data in
+`books/publishing.toml`: a `year` (the date signed in the book, else its first
+printing) and a reader's `description`, per volume too for a book in volumes
+(`volume_descriptions`). The `site` gate refuses an edition without them
+(colophon 0.66.0), because books.freely.giving builds a new book's page from
+them. The steps by hand:
 
 ```sh
 ./fgb release                 # done / held back / not signed off, per book

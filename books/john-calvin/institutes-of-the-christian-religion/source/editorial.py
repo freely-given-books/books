@@ -193,7 +193,7 @@ def SKIP_BLOCKS(root):
 # paragraph with chapters/typ/vol-N; one volume at a time. make_volumes.py writes
 # each one's institutes-vol-N-modern.typ, cover-vol-N-modern.typ and
 # ebook-front-vol-N-modern.html.
-MODERN_VOLUMES = [1]
+MODERN_VOLUMES = [1, 2, 3, 4, 5, 6]
 EPUB = {"title": "Institutes of the Christian Religion", "author": "John Calvin",
         "file": "institutes.epub", "cover": "cover-vol-1.typ",
         "front": "ebook-front-vol-1.html",

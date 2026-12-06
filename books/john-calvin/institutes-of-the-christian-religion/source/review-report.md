@@ -2,14 +2,14 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 2803 |
-| punctuation | 2474 |
-| emendation | 1114 |
+| spelling | 2851 |
+| punctuation | 2505 |
+| emendation | 1129 |
 | case | 208 |
-| spacing | 138 |
+| spacing | 143 |
 | note | 39 |
 | italic | 19 |
-| grammar | 10 |
+| grammar | 11 |
 | inset | 6 |
 | merge | 5 |
 | note moved | 3 |
@@ -270,6 +270,8 @@
 - [vol-2/book-2-chapter-04.typ] Chap . → Chapter
 - [vol-2/book-2-chapter-04.typ] nn → 
 - [vol-2/book-2-chapter-05.typ note] ˆ → a
+- [vol-2/book-2-chapter-05.typ note] . chap → ch
+- [vol-2/book-2-chapter-05.typ] sal vation → salvation
 - [vol-2/book-2-chapter-05.typ] Psal . → Ps
 - [vol-2/book-2-chapter-05.typ] Psal . → Ps
 - [vol-2/book-2-chapter-05.typ] i5 → 15
@@ -315,13 +317,14 @@
 - [vol-2/book-2-chapter-08.typ note] Chap . → Chapter
 - [vol-2/book-2-chapter-08.typ note] Chap . → Chapter
 - [vol-2/book-2-chapter-08.typ note] Chap . → Chapter
-- [vol-2/book-2-chapter-08.typ note] Chap . 17 → Chapter 18
+- [vol-2/book-2-chapter-08.typ note] Chap . → Chapter
 - [vol-2/book-2-chapter-08.typ note] lˆ → la
 - [vol-2/book-2-chapter-08.typ note] ˆ → à
 - [vol-2/book-2-chapter-08.typ note] 88 → 83
 - [vol-2/book-2-chapter-08.typ note] . 142 → 143
 - [vol-2/book-2-chapter-08.typ note] Is . → Isa
 - [vol-2/book-2-chapter-08.typ note] 57 → 58
+- [vol-2/book-2-chapter-08.typ] 15 → 50
 - [vol-2/book-2-chapter-08.typ] Refutation drawn , 1 . From a consideration of the whole Decalogue . 2 . The testimony of an Apostle . 3 . The authority of Christ . 4 . The nature and majesty of God . 5 . The sentence pronounced against sin . Conclusion . → 
 - [vol-2/book-2-chapter-08.typ] 59 . → 
 - [vol-2/book-2-chapter-08.typ] has → hath
@@ -330,6 +333,7 @@
 - [vol-2/book-2-chapter-08.typ] Mt . → Matt
 - [vol-2/book-2-chapter-08.typ] Mt . → Matt
 - [vol-2/book-2-chapter-08.typ] Mt . → Matt
+- [vol-2/book-2-chapter-08.typ] OFANYTHING → OF ANYTHING
 - [vol-2/book-2-chapter-08.typ] has → hath
 - [vol-2/book-2-chapter-08.typ] Mt . → Matt
 - [vol-2/book-2-chapter-08.typ] does → doth
@@ -388,6 +392,7 @@
 - [vol-2/book-2-chapter-11.typ] Mt . → Matt
 - [vol-2/book-2-chapter-11.typ] Mt . → Matt
 - [vol-2/book-2-chapter-11.typ] has → hath
+- [vol-2/book-2-chapter-11.typ] husband man → husbandman
 - [vol-2/book-2-chapter-11.typ] clay → day
 - [vol-2/book-2-chapter-12.typ note] Mt . → 11:25; Matt
 - [vol-2/book-2-chapter-12.typ] the → i.e.
@@ -434,6 +439,7 @@
 - [vol-2/book-2-chapter-16.typ] id → is
 - [vol-2/book-2-chapter-16.typ] Mt . → Matt
 - [vol-2/book-2-chapter-16.typ] has → hath
+- [vol-2/book-2-chapter-16.typ] being → being “
 - [vol-2/book-2-chapter-16.typ] has → hath
 - [vol-2/book-2-chapter-16.typ] Is . → Isa
 - [vol-2/book-2-chapter-16.typ] Is . → Isa
@@ -733,6 +739,7 @@
 - [vol-4/book-3-chapter-18.typ] Mt . → Matt
 - [vol-4/book-3-chapter-19.typ note] 16 → 15
 - [vol-4/book-3-chapter-19.typ] rise → use
+- [vol-4/book-3-chapter-19.typ] 5 → 3
 - [vol-4/book-3-chapter-19.typ] has → hath
 - [vol-4/book-3-chapter-19.typ] sock → work
 - [vol-4/book-3-chapter-19.typ] Tit . → Titus
@@ -873,6 +880,7 @@
 - [vol-4/book-3-chapter-24.typ] has → hath
 - [vol-4/book-3-chapter-24.typ] has → hath
 - [vol-4/book-3-chapter-24.typ] has → hath
+- [vol-4/book-3-chapter-24.typ] per adventure → peradventure
 - [vol-4/book-3-chapter-24.typ] Mt . → Matt
 - [vol-4/book-3-chapter-24.typ] 1 → 2
 - [vol-4/book-3-chapter-24.typ] Mt . → Matt
@@ -919,6 +927,7 @@
 - [vol-5/book-4-chapter-01.typ note] l → 1
 - [vol-5/book-4-chapter-01.typ note] l → 1
 - [vol-5/book-4-chapter-01.typ note] l → 1
+- [vol-5/book-4-chapter-01.typ note] si → se
 - [vol-5/book-4-chapter-01.typ note] alla → a la
 - [vol-5/book-4-chapter-01.typ] Mt . → Matt
 - [vol-5/book-4-chapter-01.typ] 32 → 132
@@ -932,6 +941,7 @@
 - [vol-5/book-4-chapter-01.typ] Mt . → Matt
 - [vol-5/book-4-chapter-01.typ] Tit . → Titus
 - [vol-5/book-4-chapter-02.typ note] no → ne
+- [vol-5/book-4-chapter-02.typ note] la → le
 - [vol-5/book-4-chapter-02.typ] the → 
 - [vol-5/book-4-chapter-02.typ] . 24 → 29
 - [vol-5/book-4-chapter-02.typ] he → be
@@ -956,6 +966,7 @@
 - [vol-5/book-4-chapter-06.typ note] The French adds , “ Vision receue du Seigneur → Eph 1:22
 - [vol-5/book-4-chapter-06.typ note] Le Seigneur des armees l’a dit , ” — A vision received from the Lord → 4:15
 - [vol-5/book-4-chapter-06.typ note] The Lord of hosts hath spoken it → 5:23; Col 1:18; 2:10
+- [vol-5/book-4-chapter-06.typ] Paul’s → Peter’s
 - [vol-5/book-4-chapter-06.typ] Mt . → Matt
 - [vol-5/book-4-chapter-06.typ] Mt . → Matt
 - [vol-5/book-4-chapter-06.typ] Mt . → Matt
@@ -983,6 +994,7 @@
 - [vol-5/book-4-chapter-09.typ] Mt . → Matt
 - [vol-5/book-4-chapter-09.typ] Mt . → Matt
 - [vol-5/book-4-chapter-10.typ note] distincti → distinction which
+- [vol-5/book-4-chapter-10.typ] 16 → 46
 - [vol-5/book-4-chapter-10.typ] the , → that
 - [vol-5/book-4-chapter-10.typ] 6 → 5
 - [vol-5/book-4-chapter-10.typ] Mt . → Matt
@@ -1008,6 +1020,7 @@
 - [vol-5/book-4-chapter-12.typ] Mt . → Matt
 - [vol-5/book-4-chapter-12.typ] Mt . → Matt
 - [vol-5/book-4-chapter-12.typ] Mt . → Matt
+- [vol-5/book-4-chapter-12.typ] maybe → may be
 - [vol-5/book-4-chapter-13.typ] anyburdens → any burdens
 - [vol-5/book-4-chapter-13.typ] in → to
 - [vol-5/book-4-chapter-13.typ] it → it may
@@ -1031,6 +1044,7 @@
 - [vol-6/book-4-chapter-15.typ] Mt . → Matt
 - [vol-6/book-4-chapter-15.typ] Mt . → Matt
 - [vol-6/book-4-chapter-15.typ] Mt . → Matt
+- [vol-6/book-4-chapter-16.typ note] le → la
 - [vol-6/book-4-chapter-16.typ] Mt . → Matt
 - [vol-6/book-4-chapter-16.typ] Mt . → Matt
 - [vol-6/book-4-chapter-16.typ] βπέφη → βρέφη
@@ -1048,6 +1062,7 @@
 - [vol-6/book-4-chapter-17.typ note] Psalm → Ps
 - [vol-6/book-4-chapter-17.typ note] Psal . → Ps
 - [vol-6/book-4-chapter-17.typ] of → 
+- [vol-6/book-4-chapter-17.typ] would → would not
 - [vol-6/book-4-chapter-17.typ] Mt . → Matt
 - [vol-6/book-4-chapter-17.typ] not → 
 - [vol-6/book-4-chapter-17.typ] Chap . → Chapter
@@ -1141,6 +1156,7 @@
 - shalt → that
 - sheweth → showeth
 - suffiereth → suffereth
+- thee → thee.
 - thee → then
 - west → wast
 
@@ -1462,6 +1478,7 @@
 - [vol-2/book-2-chapter-01.typ] . → 
 - [vol-2/book-2-chapter-01.typ] – → -
 - [vol-2/book-2-chapter-01.typ] . → 
+- [vol-2/book-2-chapter-01.typ] ; → .
 - [vol-2/book-2-chapter-01.typ] . → 
 - [vol-2/book-2-chapter-01.typ] . → 
 - [vol-2/book-2-chapter-01.typ] . → 
@@ -1471,6 +1488,7 @@
 - [vol-2/book-2-chapter-02.typ note] . → 
 - [vol-2/book-2-chapter-02.typ] – → -
 - [vol-2/book-2-chapter-02.typ] – → -
+- [vol-2/book-2-chapter-02.typ] , → .
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
@@ -1481,6 +1499,8 @@
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
+- [vol-2/book-2-chapter-02.typ] . → 
+- [vol-2/book-2-chapter-02.typ] , → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
@@ -1491,6 +1511,7 @@
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] ) → ).
+- [vol-2/book-2-chapter-02.typ] , → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
 - [vol-2/book-2-chapter-02.typ] . → 
@@ -1665,6 +1686,7 @@
 - [vol-2/book-2-chapter-07.typ] . → 
 - [vol-2/book-2-chapter-07.typ] . → 
 - [vol-2/book-2-chapter-07.typ] . → 
+- [vol-2/book-2-chapter-08.typ note] . → 
 - [vol-2/book-2-chapter-08.typ note] — → –
 - [vol-2/book-2-chapter-08.typ note] . → 
 - [vol-2/book-2-chapter-08.typ note] . → 
@@ -1778,6 +1800,9 @@
 - [vol-2/book-2-chapter-09.typ] . → 
 - [vol-2/book-2-chapter-10.typ note] . → 
 - [vol-2/book-2-chapter-10.typ note] . → 
+- [vol-2/book-2-chapter-10.typ note] , → ;
+- [vol-2/book-2-chapter-10.typ note] , → :
+- [vol-2/book-2-chapter-10.typ note] ; → .
 - [vol-2/book-2-chapter-10.typ note] — → -
 - [vol-2/book-2-chapter-10.typ note] . → 
 - [vol-2/book-2-chapter-10.typ] – → -
@@ -1847,6 +1872,7 @@
 - [vol-2/book-2-chapter-11.typ] . → 
 - [vol-2/book-2-chapter-11.typ] . → 
 - [vol-2/book-2-chapter-11.typ] . → 
+- [vol-2/book-2-chapter-11.typ] , → 
 - [vol-2/book-2-chapter-11.typ] . → 
 - [vol-2/book-2-chapter-11.typ] . → 
 - [vol-2/book-2-chapter-11.typ] . → 
@@ -1932,6 +1958,7 @@
 - [vol-2/book-2-chapter-14.typ] . → 
 - [vol-2/book-2-chapter-14.typ] . → 
 - [vol-2/book-2-chapter-14.typ] . → 
+- [vol-2/book-2-chapter-14.typ] . → 
 - [vol-2/book-2-chapter-15.typ] – → -
 - [vol-2/book-2-chapter-15.typ] . → 
 - [vol-2/book-2-chapter-15.typ] . → 
@@ -1979,6 +2006,7 @@
 - [vol-2/book-2-chapter-16.typ] . → 
 - [vol-2/book-2-chapter-16.typ] . → 
 - [vol-2/book-2-chapter-16.typ] . → 
+- [vol-2/book-2-chapter-16.typ] “ → 
 - [vol-2/book-2-chapter-16.typ] . → 
 - [vol-2/book-2-chapter-16.typ] . → 
 - [vol-2/book-2-chapter-16.typ] . → 
@@ -2784,6 +2812,7 @@
 - [vol-4/book-3-chapter-20.typ] . → 
 - [vol-4/book-3-chapter-20.typ] . → 
 - [vol-4/book-3-chapter-20.typ] . → 
+- [vol-4/book-3-chapter-20.typ] , → .
 - [vol-4/book-3-chapter-20.typ] . → 
 - [vol-4/book-3-chapter-20.typ] . → 
 - [vol-4/book-3-chapter-20.typ] ( → 
@@ -2924,14 +2953,20 @@
 - [vol-4/book-3-chapter-22.typ] . → 
 - [vol-4/book-3-chapter-22.typ] . → 
 - [vol-4/book-3-chapter-22.typ] . → 
+- [vol-4/book-3-chapter-23.typ] , → 
 - [vol-4/book-3-chapter-23.typ] . → 
 - [vol-4/book-3-chapter-23.typ] . → 
 - [vol-4/book-3-chapter-23.typ] . → 
 - [vol-4/book-3-chapter-23.typ] . → 
 - [vol-4/book-3-chapter-23.typ] . → 
+- [vol-4/book-3-chapter-23.typ] ; → 
 - [vol-4/book-3-chapter-23.typ] . → 
+- [vol-4/book-3-chapter-23.typ] , → 
 - [vol-4/book-3-chapter-23.typ] . → 
+- [vol-4/book-3-chapter-23.typ] , → 
+- [vol-4/book-3-chapter-23.typ] , → 
 - [vol-4/book-3-chapter-23.typ] . → 
+- [vol-4/book-3-chapter-23.typ] , → ;
 - [vol-4/book-3-chapter-23.typ] . → 
 - [vol-4/book-3-chapter-23.typ] . → 
 - [vol-4/book-3-chapter-23.typ] . → 
@@ -2949,7 +2984,6 @@
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
-- [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] - → –
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
@@ -2980,11 +3014,15 @@
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
+- [vol-4/book-3-chapter-24.typ] ; → ,
+- [vol-4/book-3-chapter-24.typ] . → 
+- [vol-4/book-3-chapter-24.typ] , → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
-- [vol-4/book-3-chapter-24.typ] . → 
+- [vol-4/book-3-chapter-24.typ] , → , “
+- [vol-4/book-3-chapter-24.typ] “ → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
 - [vol-4/book-3-chapter-24.typ] . → 
@@ -3198,12 +3236,14 @@
 - [vol-5/book-4-chapter-06.typ] . → 
 - [vol-5/book-4-chapter-07.typ note] ; → ,
 - [vol-5/book-4-chapter-07.typ note] . → :
+- [vol-5/book-4-chapter-07.typ] . → ,
 - [vol-5/book-4-chapter-07.typ] . → 
 - [vol-5/book-4-chapter-07.typ] . → 
 - [vol-5/book-4-chapter-07.typ] . → 
 - [vol-5/book-4-chapter-07.typ] . → 
 - [vol-5/book-4-chapter-07.typ] . → 
 - [vol-5/book-4-chapter-07.typ] . → 
+- [vol-5/book-4-chapter-08.typ] . → ,
 - [vol-5/book-4-chapter-08.typ] . → 
 - [vol-5/book-4-chapter-08.typ] . → 
 - [vol-5/book-4-chapter-08.typ] . → 
@@ -3233,7 +3273,9 @@
 - [vol-5/book-4-chapter-08.typ] . → 
 - [vol-5/book-4-chapter-08.typ] . → 
 - [vol-5/book-4-chapter-08.typ] . → 
+- [vol-5/book-4-chapter-08.typ] , → 
 - [vol-5/book-4-chapter-08.typ] . → 
+- [vol-5/book-4-chapter-09.typ] , → .
 - [vol-5/book-4-chapter-09.typ] . → 
 - [vol-5/book-4-chapter-09.typ] . → 
 - [vol-5/book-4-chapter-09.typ] . → 
@@ -3292,10 +3334,12 @@
 - [vol-5/book-4-chapter-11.typ] . → 
 - [vol-5/book-4-chapter-11.typ] . → 
 - [vol-5/book-4-chapter-12.typ note] . → 
+- [vol-5/book-4-chapter-12.typ] ) → ).
 - [vol-5/book-4-chapter-12.typ] . → 
 - [vol-5/book-4-chapter-12.typ] . → 
 - [vol-5/book-4-chapter-12.typ] . → 
 - [vol-5/book-4-chapter-12.typ] . → 
+- [vol-5/book-4-chapter-12.typ] ) → ).
 - [vol-5/book-4-chapter-12.typ] . → 
 - [vol-5/book-4-chapter-12.typ] . → 
 - [vol-5/book-4-chapter-12.typ] . → 
@@ -3330,6 +3374,7 @@
 - [vol-5/book-4-chapter-13.typ] . → 
 - [vol-5/book-4-chapter-13.typ] . → 
 - [vol-5/book-4-chapter-13.typ] . → 
+- [vol-5/book-4-chapter-13.typ] , → 
 - [vol-5/book-4-chapter-13.typ] . → 
 - [vol-5/book-4-chapter-13.typ] . → 
 - [vol-5/book-4-chapter-13.typ] . → 
@@ -3499,6 +3544,7 @@
 - [vol-6/book-4-chapter-18.typ note] . → 
 - [vol-6/book-4-chapter-18.typ note] . → 
 - [vol-6/book-4-chapter-18.typ note] . → 
+- [vol-6/book-4-chapter-18.typ note] , → ;
 - [vol-6/book-4-chapter-18.typ note] . → 
 - [vol-6/book-4-chapter-18.typ note] . → 
 - [vol-6/book-4-chapter-18.typ] . → ,
@@ -3530,6 +3576,7 @@
 - [vol-6/book-4-chapter-19.typ note] . → 
 - [vol-6/book-4-chapter-19.typ note] . → 
 - [vol-6/book-4-chapter-19.typ note] . → 
+- [vol-6/book-4-chapter-19.typ note] , → ;
 - [vol-6/book-4-chapter-19.typ note] , → .
 - [vol-6/book-4-chapter-19.typ] . → ,
 - [vol-6/book-4-chapter-19.typ] . → 
@@ -3748,7 +3795,7 @@
 - honour → honor (×221)
 - favour → favor (×151)
 - Saviour → Savior (×104)
-- chap → ch (×101)
+- chap → ch (×100)
 - labour → labor (×91)
 - baptised → baptized (×78)
 - Isaiah → Isa (×65)
@@ -3861,6 +3908,7 @@
 - dishonoured → dishonored (×3)
 - goes → goeth (×3)
 - meagre → meager (×3)
+- of’ → of (×3)
 - passages → passage, (×3)
 - philosophise → philosophize (×3)
 - recognises → recognizes (×3)
@@ -3868,10 +3916,12 @@
 - retaking → betaking (×3)
 - rumour → rumor (×3)
 - theme → them, (×3)
+- therefore → therefore, (×3)
 - wills → will, (×3)
 - women → woman (×3)
 - 2 → 2. (×2)
 - 5 → 5. (×2)
+- Augustine → Augustine, (×2)
 - Baptise → Baptize (×2)
 - Bone → Bono (×2)
 - Counsellor → Counselor (×2)
@@ -3907,11 +3957,13 @@
 - gravity → pravity (×2)
 - harbour → harbor (×2)
 - hesitations → hesitation, (×2)
+- however → however, (×2)
 - humours → humors (×2)
 - indeed → indeed, (×2)
 - judgments → judgment, (×2)
 - justifications → justification, (×2)
 - kingdoms → kingdom, (×2)
+- leur → leurs (×2)
 - lustre → luster (×2)
 - maintains → maintain, (×2)
 - merits → merit, (×2)
@@ -3941,7 +3993,6 @@
 - terms → term, (×2)
 - then → than (×2)
 - then → them (×2)
-- therefore → therefore, (×2)
 - times → time, (×2)
 - unbaptised → unbaptized (×2)
 - uses → use, (×2)
@@ -3957,7 +4008,9 @@
 - 10 → 10.
 - 10 → 10:
 - 12 → 12.
+- 13 → 13.
 - 20 → 20)
+- 24 → 24.
 - 28 → 28.
 - 30 → 30.
 - 4 → 4.
@@ -3967,11 +4020,11 @@
 - Ambrose → Ambros
 - Andy → And,
 - Apostles → Apostle,
+- Arbit → Arbit.
 - Aristoeratie → Aristocratie,
 - Asian → Asia,
 - Athanasuis → Athanasius
 - Augustine → Augustin
-- Augustine → Augustine,
 - BRIEFLY → CHIEFLY
 - Baptiser → Baptizer
 - Beats → Beata
@@ -3984,11 +4037,14 @@
 - Certainly → Certain
 - Chalcedony → Chalcedon
 - Christi → Christo
+- Church → Church,
 - Cleres → Clercs
 - Come → Comme
 - Commandment → Commandment.
+- Conscio → Concio
 - Curios → Curius
 - Daniel → Dan
+- Dist → Dist.
 - Diu → Dieu
 - Divinté → Divinité
 - Doctrine → Doctrina
@@ -4005,6 +4061,7 @@
 - Exodus → Exod
 - Farther → Father
 - Fathered → Father’s
+- Fermissime → Firmissime
 - Four → pour
 - Gad → God
 - Genesis → Gen
@@ -4030,6 +4087,7 @@
 - Lateral → Lateran
 - Latin → Latin,
 - Lawgivers → Lawgiver,
+- Liber → Liber.
 - Libertine → Elibertine
 - Lig → Lib
 - Lords → Lord,
@@ -4040,15 +4098,20 @@
 - Matthiue → Matthieu
 - Maximum → Maximus
 - Messiah → Messias
+- Micit → Illicit
 - Morever → Moreover
 - Mortals → Mortuis
 - NEIGHBOUR → NEIGHBOR
 - Nahum → Nah
+- Nanzianzen → Nazianzen
 - Nathan → Dathan
 - Nature → Natura
 - Nicidenitas → Nicodemitas
 - Not → No
 - Nothings → Nothing,
+- Ostier → Ostiar
+- Pelag → Pelag.
+- Pelegianos → Pelagianos
 - Pighiium → Pighium
 - Poiotiers → Poictiers
 - Principalament → Principalement
@@ -4069,6 +4132,7 @@
 - Spirits → Spirit
 - Spriitus → Spiritus
 - Summery → Summary
+- Testament → Testament;
 - Testaments → Testament,
 - Therefore → Therefore,
 - Thomas → Thomam
@@ -4092,6 +4156,7 @@
 - afflicted → inflicted
 - aims → aim,
 - all → all.
+- allegatim → allegatur
 - allegorise → allegorize
 - alore → alors
 - ambitions → ambition,
@@ -4099,6 +4164,7 @@
 - anathematise → anathematize
 - anathematises → anathematizes
 - anew → anew.
+- angels → angels,
 - apostles → apostle,
 - appending → appendix
 - apprehensions → apprehension
@@ -4108,8 +4174,10 @@
 - arrangements → arrangement,
 - artful → arts
 - ask → asked
+- assigned → assigned,
 - aujord’hui → aujourd'hui
 - aujourduhui → aujourdhui
+- autre → entre
 - au’un → qu’un
 - avoos → avons
 - avous → avons
@@ -4161,6 +4229,7 @@
 - corruptions → corruption,
 - coueurs → cœurs
 - counsellors → counselors
+- cœur → cœurs
 - dangers → danger,
 - deaths → death,
 - decivers → deceivers
@@ -4170,6 +4239,7 @@
 - deforming → deforcing
 - delaisse → delaissez
 - delusory → elusory
+- demeura → demeurer
 - dequel → duquel
 - desires → desire
 - despairs → despair,
@@ -4182,6 +4252,7 @@
 - dishonourable → dishonorable
 - dishonouring → dishonoring
 - dismays → dismay,
+- dissatisfaction → dissatisfaction,
 - disscussion → discussion
 - distinction → discussion
 - distinctions → distinction,
@@ -4233,6 +4304,7 @@
 - feeds → feeds”
 - fertilise → fertilize
 - fertilising → fertilizing
+- fickleness → fickleness,
 - filly → fully
 - fin → fin.
 - fins → sins
@@ -4241,6 +4313,7 @@
 - formula → formulæ
 - foul → soul
 - fradulently → fraudulently
+- frames → frames,
 - friend → friends
 - fulfill → fulfills
 - fulness → fatness
@@ -4258,6 +4331,7 @@
 - hands → hand
 - harmonise → harmonize
 - harmonises → harmonizes
+- harsh → harsh,
 - has → had
 - having → have
 - having → saving
@@ -4273,14 +4347,16 @@
 - helms → helm,
 - him → him,
 - himself → himself,
+- himself → himself.
 - his → this
 - holds → hold,
 - holiday → holyday
-- however → however,
 - humaiu → humain
 - humoured → humored
 - hæ → hæc
+- ibid → ibid.
 - idolatry → idolatry,
+- il → ils
 - illusion → allusion
 - importers → imposters
 - improve → approve
@@ -4323,6 +4399,7 @@
 - laquelie → laquelle
 - lar → la
 - lasciviousness → lasciviousness,
+- latter → letter
 - leave → have
 - lib → lib.
 - light → right
@@ -4330,6 +4407,7 @@
 - literature → literaturæ
 - little → tittle
 - loafbread → loaf-bread
+- longeur → longueur
 - lurkingplaces → lurking-places
 - lust → lusts
 - l’eau → l'eau
@@ -4341,9 +4419,11 @@
 - may → mayst
 - mean → means
 - mechans → meschans
+- meditates → meditates,
 - men → man
 - men → me,
 - men → men.
+- mensonges → mensongeres
 - methods → method,
 - meutrissent → meurtrissent
 - midst → didst
@@ -4367,13 +4447,12 @@
 - noteable → notable
 - nuiet → nuict
 - n’all’ → n’allât
-- n’ancun → n’aucun
+- n’ancun → n’aucune
 - n’empeehe → n’empeche
 - obsesrvations → observations
 - odours → odors
 - off → of
 - oft → off
-- of’ → of
 - omited → omitted
 - one → ones
 - ones → one,
@@ -4381,6 +4460,7 @@
 - orders → order
 - orders → order,
 - others → other,
+- others → others’
 - ours → our
 - p → p.
 - parents → parent
@@ -4411,6 +4491,7 @@
 - pouroient → pourroient
 - powers → power,
 - powers → power—
+- preces → preces.
 - presumptions → presumption,
 - preten → pretend
 - pretences → pretenses
@@ -4441,6 +4522,7 @@
 - regarded → rewarded
 - relish → perish
 - rench → French
+- replies → repliest
 - require → required
 - restrict → astrict
 - restricted → astricted
@@ -4464,12 +4546,15 @@
 - savouring → savoring
 - say → says
 - scented → seemed
+- sec → sec.
 - selfexistence → self-existence
 - selfexistent → self-existent
+- semplement → simplement
 - separated → separate
 - seperance → esperance
 - sepingle → espingle
 - sepulchres → sepulchers
+- seq → seq.
 - seq → seqq
 - servants → servant
 - shorts → short,
@@ -4515,6 +4600,7 @@
 - theft → that
 - thefts → theft,
 - their → there
+- then → then,
 - this → his
 - thunderbolts → thunderbolt,
 - tombs → tomb,
@@ -4522,7 +4608,9 @@
 - tou → tous
 - toutesfeis → toutesfois
 - towards → toward
+- transferés → transferées
 - treatises → treatise
+- trompé → trompés
 - trougle → trouble
 - truths → truth,
 - turns → turn,
@@ -4540,6 +4628,7 @@
 - universes → universe,
 - unjustly → justly
 - unnamed → inflamed
+- unseasonably → unseasonably.
 - use → us,
 - vain → twain
 - valour → valor
@@ -4547,6 +4636,7 @@
 - veuillins → veuillions
 - vices → vice,
 - viel → vieil
+- vigeur → vigueur
 - viloer → violer
 - vulgarised → vulgarized
 - was → wash

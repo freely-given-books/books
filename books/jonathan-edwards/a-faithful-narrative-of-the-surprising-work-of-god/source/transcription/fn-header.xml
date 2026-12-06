@@ -1,0 +1,24 @@
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title>A faithful narrative of the surprising work of God in the conversion of many hundred souls in Northampton, and the neighbouring towns and villages of the county of Hampshire, in the province of the Massachusetts-Bay in New-England</title>
+<author>Edwards, Jonathan, 1703-1758.</author>
+</titleStmt>
+<editionStmt><edition>The third edition (Boston: S. Kneeland and T. Green, 1738), transcribed for Freely Given Books</edition></editionStmt>
+<publicationStmt>
+<publisher>Freely Given Books</publisher>
+<availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0: this transcription of a public-domain print is dedicated to the public domain.</licence></availability>
+</publicationStmt>
+<sourceDesc>
+<biblFull>
+<titleStmt><title>A faithful narrative of the surprising work of God</title><author>Edwards, Jonathan, 1703-1758.</author></titleStmt>
+<editionStmt><edition>The third edition.</edition></editionStmt>
+<publicationStmt><publisher>Printed and sold by S. Kneeland and T. Green, over against the prison in Queen-street</publisher><pubPlace>Boston</pubPlace><date>1738</date></publicationStmt>
+<notesStmt><note>Transcribed from the archive.org scan bim_eighteenth-century_a-faithful-narrative-of-_edwards-jonathan_1738 (Boston, 1738, "The third edition", Evans 4240). Letters the gutter of that copy hides are supplied from the London 1737 first edition (archive.org bim_eighteenth-century_a-faithful-narrative-of-_edwards-jonathan_1737) and marked supplied resp="#london1737"; for the Boston ministers' preface, which London does not print, from an 1831 reprint (resp="#reprint1831").</note></notesStmt>
+</biblFull>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<projectDesc><p>Each page was read from the scan by a reader correcting a Tesseract draft (italics from the slant of the type), then checked against Kraken (CATMuS-Print) and Tesseract. The long s is transcribed as s; line-end hyphens as &lt;g ref="char:EOLhyphen"/&gt;; page breaks carry the printed page numbers.</p></projectDesc>
+</encodingDesc>
+</teiHeader>

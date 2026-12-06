@@ -82,13 +82,62 @@ def volumes():
 PAGEFIT = {
     (1, False): {"01-prefatory-address.typ": "-0.01em", "book-1-chapter-02.typ": "-0.01em", "book-1-chapter-08.typ": "-0.01em",
                  "book-1-chapter-12.typ": "0.005em", "book-1-chapter-17.typ": "0.005em"},
-    (1, True): {"book-1-chapter-05.typ": "-0.005em", "book-1-chapter-08.typ": "-0.01em", "book-1-chapter-09.typ": "-0.01em",
+    (1, True): {"01-prefatory-address.typ": "0.005em", "book-1-chapter-05.typ": "-0.005em", "book-1-chapter-08.typ": "-0.01em", "book-1-chapter-09.typ": "-0.01em",
                 "book-1-chapter-11.typ": "0.005em", "book-1-chapter-12.typ": "-0.005em"},
     (2, False): {"book-2-argument.typ": "-0.01em", "book-2-chapter-04.typ": "-0.01em", "book-2-chapter-05.typ": "-0.01em",
                  "book-2-chapter-06.typ": "-0.01em", "book-2-chapter-10.typ": "-0.01em", "book-2-chapter-16.typ": "0.005em"},
+    (2, True): {"book-2-chapter-08.typ": "-0.01em", "book-2-chapter-03.typ": "-0.01em", "book-2-chapter-04.typ": "-0.01em",
+                "book-2-chapter-06.typ": "-0.01em", "book-2-chapter-16.typ": "-0.005em"},
+    (3, True): {"book-3-chapter-04.typ": "-0.005em", "book-3-chapter-05.typ": "-0.005em",
+                "book-3-chapter-07.typ": "-0.005em", "book-3-chapter-08.typ": "-0.005em",
+                "book-3-chapter-09.typ": "-0.01em"},
     (4, False): {"book-3-chapter-11.typ": "-0.01em", "book-3-chapter-20.typ": "-0.005em"},
     (5, False): {"book-4-chapter-12.typ": "-0.01em"},
     (6, False): {"book-4-chapter-20.typ": "-0.005em"},
+    (4, True): {"book-3-chapter-17.typ": "-0.005em", "book-3-chapter-21.typ": "-0.005em"},
+    (5, True): {"book-4-chapter-01.typ": "-0.01em", "book-4-chapter-02.typ": "-0.005em", "book-4-chapter-10.typ": "-0.01em"},
+    (6, True): {"book-4-chapter-19.typ": "0.005em", "book-4-chapter-20.typ": "-0.005em"},
+}
+
+MODERN_SHORT = {
+    "vol-2/book-2-chapter-03.typ": "Chapter 3: Everything from Man’s Corrupt Nature Is Damnable",
+    "vol-2/book-2-chapter-12.typ": "Chapter 12: Christ Had to Become Man",
+    "vol-3/book-3-chapter-02.typ": "Chapter 2: Faith",
+    "vol-3/book-3-chapter-04.typ": "Chapter 4: Penance as the Schoolmen Explain It",
+    "vol-3/book-3-chapter-05.typ": "Chapter 5: Indulgences and Purgatory",
+    "vol-3/book-3-chapter-08.typ": "Chapter 8: Bearing the Cross",
+    "vol-3/book-3-chapter-09.typ": "Chapter 9: Meditating on the Future Life",
+    "vol-3/book-3-chapter-10.typ": "Chapter 10: How to Use This Life and Its Comforts",
+    "vol-4/book-3-chapter-11.typ": "Chapter 11: Justification by Faith",
+    "vol-4/book-3-chapter-12.typ": "Chapter 12: God’s Judgment Seat",
+    "vol-4/book-3-chapter-13.typ": "Chapter 13: Two Things to Keep in View in Free Justification",
+    "vol-4/book-3-chapter-14.typ": "Chapter 14: How Justification Begins and Progresses",
+    "vol-4/book-3-chapter-15.typ": "Chapter 15: Boasting of the Merit of Works",
+    "vol-4/book-3-chapter-16.typ": "Chapter 16: The Slanders Against This Doctrine Answered",
+    "vol-4/book-3-chapter-17.typ": "Chapter 17: How the Promises of the Law and the Gospel Agree",
+    "vol-4/book-3-chapter-18.typ": "Chapter 18: Rewards Do Not Prove Righteousness by Works",
+    "vol-4/book-3-chapter-19.typ": "Chapter 19: Christian Liberty",
+    "vol-4/book-3-chapter-20.typ": "Chapter 20: Prayer",
+    "vol-4/book-3-chapter-21.typ": "Chapter 21: Eternal Election",
+    "vol-4/book-3-chapter-23.typ": "Chapter 23: The Slanders Against Election Refuted",
+    "vol-4/book-3-chapter-25.typ": "Chapter 25: The Final Resurrection",
+    "vol-5/book-4-chapter-01.typ": "Chapter 1: The True Church",
+    "vol-5/book-4-chapter-03.typ": "Chapter 3: The Teachers and Ministers of the Church",
+    "vol-5/book-4-chapter-04.typ": "Chapter 4: The State of the Early Church",
+    "vol-5/book-4-chapter-06.typ": "Chapter 6: The Primacy of the Romish See",
+    "vol-5/book-4-chapter-08.typ": "Chapter 8: The Power of the Church in Articles of Faith",
+    "vol-5/book-4-chapter-09.typ": "Chapter 9: Councils and Their Authority",
+    "vol-5/book-4-chapter-10.typ": "Chapter 10: The Power of Making Laws",
+    "vol-5/book-4-chapter-11.typ": "Chapter 11: The Jurisdiction of the Church",
+    "vol-5/book-4-chapter-12.typ": "Chapter 12: The Discipline of the Church",
+    "vol-5/book-4-chapter-13.typ": "Chapter 13: Vows",
+    "vol-6/book-4-chapter-14.typ": "Chapter 14: The Sacraments",
+    "vol-6/book-4-chapter-15.typ": "Chapter 15: Baptism",
+    "vol-6/book-4-chapter-16.typ": "Chapter 16: Paedobaptism",
+    "vol-6/book-4-chapter-17.typ": "Chapter 17: The Lord’s Supper, and the Benefits It Confers",
+    "vol-6/book-4-chapter-18.typ": "Chapter 18: The Popish Mass",
+    "vol-6/book-4-chapter-19.typ": "Chapter 19: The Five Sacraments, Falsely So Called",
+    "vol-6/book-4-chapter-20.typ": "Chapter 20: Civil Government",
 }
 
 
@@ -136,7 +185,10 @@ def print_book(n, files, modern=False):
         if f["file"].split("/", 1)[1] in fit:
             inc = ("// page fit (print_check's page warning): letter spacing adjusted\n"
                    f"#[\n  #set text(tracking: {fit[f['file'].split('/', 1)[1]]})\n  {inc}\n]")
-        lines += [f"#metadata[{f.get('short') or f['title']}] <short>", inc, ""]
+        short = f.get("short") or f["title"]
+        if modern:
+            short = MODERN_SHORT.get(f["file"], short)
+        lines += [f"#metadata[{short}] <short>", inc, ""]
     (BOOK / f"institutes-vol-{n}{'-modern' if modern else ''}.typ").write_text("\n".join(lines))
 
 

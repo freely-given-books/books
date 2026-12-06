@@ -1,4 +1,4 @@
-# Freely Given Books: release 2026.11.27
+# Freely Given Books: release 2026.12.05
 
 Get it: `git clone --recursive -b stable https://github.com/freely-given-books/books.git`, then `./fgb build`.
 
@@ -22,32 +22,42 @@ git diff --stat <author>/<book>/vN stable -- books/<author>/<book>   # that edit
 sha256sum -c SHA256SUMS                                         # the downloads
 ```
 
-Built with colophon 0.65.1.
+Built with colophon 0.69.0.
 
 | Book | Author | Edition | Version | Signed off |
 | --- | --- | --- | --- | --- |
 | [The 1689 Baptist Confession of Faith: With Catechisms](#the-1689-baptist-confession-of-faith-with-catechisms) | Particular Baptist Churches | Classic | v2 | 2026-11-18 |
 | [The Anatomy of Simon Magus](#the-anatomy-of-simon-magus) | Anonymous | Classic | v7 | 2026-11-03 |
+| [The Gospel Minister’s Maintenance Vindicated](#the-gospel-ministers-maintenance-vindicated) | Benjamin Keach | Classic | v1 | 2026-12-05 |
+| [The Gospel Minister’s Maintenance Vindicated (Modern English)](#the-gospel-ministers-maintenance-vindicated-modern-english) | Benjamin Keach | Modern English | v1 | 2026-12-05 |
 | [All of Grace](#all-of-grace) | Charles Spurgeon | Classic | v17 | 2026-11-18 |
 | [All of Grace (Modern English)](#all-of-grace-modern-english) | Charles Spurgeon | Modern English | v2 | 2026-11-22 |
 | [Grace Abounding to the Chief of Sinners](#grace-abounding-to-the-chief-of-sinners) | John Bunyan | Classic | v3 | 2026-11-18 |
 | [Grace Abounding to the Chief of Sinners (Modern English)](#grace-abounding-to-the-chief-of-sinners-modern-english) | John Bunyan | Modern English | v2 | 2026-11-22 |
 | [The Pilgrim's Progress](#the-pilgrims-progress) | John Bunyan | Classic | v17 | 2026-11-27 |
 | [The Pilgrim's Progress (Modern English)](#the-pilgrims-progress-modern-english) | John Bunyan | Modern English | v1 | 2026-11-22 |
-| [Institutes of the Christian Religion](#institutes-of-the-christian-religion) | John Calvin | Classic | v1.1 (between Lulu revisions) | 2026-11-24 |
+| [The Resurrection of the Dead and Eternal Judgment](#the-resurrection-of-the-dead-and-eternal-judgment) | John Bunyan | Classic | v1.1 (between Lulu revisions) | 2026-12-05 |
+| [The Resurrection of the Dead and Eternal Judgment (Modern English)](#the-resurrection-of-the-dead-and-eternal-judgment-modern-english) | John Bunyan | Modern English | v1 | 2026-12-05 |
+| [Institutes of the Christian Religion](#institutes-of-the-christian-religion) | John Calvin | Classic | v1.2 (between Lulu revisions) | 2026-12-05 |
+| [Institutes of the Christian Religion (Modern English)](#institutes-of-the-christian-religion-modern-english) | John Calvin | Modern English | v1 | 2026-12-05 |
 | [Indwelling Sin](#indwelling-sin) | John Owen | Classic | v3 | 2026-11-22 |
 | [Indwelling Sin (Modern English)](#indwelling-sin-modern-english) | John Owen | Modern English | v1 | 2026-11-22 |
 | [Of Temptation](#of-temptation) | John Owen | Classic | v3 | 2026-11-18 |
 | [Of Temptation (Modern English)](#of-temptation-modern-english) | John Owen | Modern English | v1 | 2026-11-22 |
 | [Owen on Sin](#owen-on-sin) | John Owen | Classic | v2 | 2026-11-22 |
 | [Owen on Sin (Modern English)](#owen-on-sin-modern-english) | John Owen | Modern English | v1 | 2026-11-22 |
-| [The Death of Death in the Death of Christ](#the-death-of-death-in-the-death-of-christ) | John Owen | Classic | v3 | 2026-11-27 |
+| [The Death of Death in the Death of Christ](#the-death-of-death-in-the-death-of-christ) | John Owen | Classic | v3.1 (between Lulu revisions) | 2026-12-05 |
+| [The Death of Death in the Death of Christ (Modern English)](#the-death-of-death-in-the-death-of-christ-modern-english) | John Owen | Modern English | v1 | 2026-12-05 |
 | [The Mortification of Sin](#the-mortification-of-sin) | John Owen | Classic | v4 | 2026-11-22 |
 | [The Mortification of Sin (Modern English)](#the-mortification-of-sin-modern-english) | John Owen | Modern English | v1 | 2026-11-22 |
+| [A Surprising Work of God](#a-surprising-work-of-god) | Jonathan Edwards | Classic | v1.1 (between Lulu revisions) | 2026-12-05 |
+| [A Surprising Work of God (Modern English)](#a-surprising-work-of-god-modern-english) | Jonathan Edwards | Modern English | v1 | 2026-12-05 |
 | [Religious Affections](#religious-affections) | Jonathan Edwards | Classic | v1 | 2026-11-22 |
 | [Religious Affections (Modern English)](#religious-affections-modern-english) | Jonathan Edwards | Modern English | v2 | 2026-11-27 |
 | [Sinners in the Hands of an Angry God](#sinners-in-the-hands-of-an-angry-god) | Jonathan Edwards | Classic | v10 | 2026-11-18 |
 | [Sinners in the Hands of an Angry God (Modern English)](#sinners-in-the-hands-of-an-angry-god-modern-english) | Jonathan Edwards | Modern English | v2 | 2026-11-22 |
+| [The Bruised Reed and Smoking Flax](#the-bruised-reed-and-smoking-flax) | Richard Sibbes | Classic | v2 | 2026-12-05 |
+| [The Bruised Reed and Smoking Flax (Modern English)](#the-bruised-reed-and-smoking-flax-modern-english) | Richard Sibbes | Modern English | v1 | 2026-12-05 |
 | [The Glorious Feast of the Gospel](#the-glorious-feast-of-the-gospel) | Richard Sibbes | Classic | v16 | 2026-11-22 |
 | [The Glorious Feast of the Gospel (Modern English)](#the-glorious-feast-of-the-gospel-modern-english) | Richard Sibbes | Modern English | v1 | 2026-11-22 |
 | [The Crook in the Lot](#the-crook-in-the-lot) | Thomas Boston | Classic | v3 | 2026-11-27 |
@@ -104,6 +114,38 @@ Fidelity to the source (counted from the TEI's record of every decision; ./fgb c
 - changed in wording (emendations): 383 words (1.3%); 43 words added, 89 removed
 - gaps in the transcription: 11, 11 restored, 0 left open
 - notes: 4 added by the editor, 1 printed notes left out
+
+## The Gospel Minister’s Maintenance Vindicated
+
+Keach's The Gospel Minister's Maintenance Vindicated from the printing of 1689, EEBO-TCP A47561, the transcription's slips corrected from the page images.
+
+- folder: `books/benjamin-keach/the-gospel-ministers-maintenance-vindicated`
+- version v1: tag `benjamin-keach/the-gospel-ministers-maintenance-vindicated/v1`, signed off 2026-12-05 by Courtney
+- template: fgbooks 0.14.0
+- print: Lulu revision 1 of this paperback
+- source: EEBO-TCP A47561 <https://github.com/textcreationpartnership/A47561>, `source/A47561.tcp.xml` (sha256 `d32ccf28ea10724b…`)
+- source: Our corrections to the TCP transcription (CC0), each read on the page images of the 1689 printing the TCP was keyed from; the TCP file itself is untouched <https://archive.org/details/bim_early-english-books-1641-1700_the-gospel-ministers-ma_knollys-hanserd_1689>, `source/A47561.supplied.xml` (sha256 `e9ad9d8458ea41ca…`)
+- files: `the-gospel-ministers-maintenance-vindicated-v1.pdf`, `the-gospel-ministers-maintenance-vindicated-v1-cover.pdf`, `the-gospel-ministers-maintenance-vindicated-v1-cover-front.png`, `the-gospel-ministers-maintenance-vindicated-v1-cover-front.png`, `the-gospel-ministers-maintenance-vindicated-v1.epub`, `the-gospel-ministers-maintenance-vindicated-v1-reader.html`, `the-gospel-ministers-maintenance-vindicated-v1-compare.html`, `the-gospel-ministers-maintenance-vindicated-v1-cover-back.webp`, `the-gospel-ministers-maintenance-vindicated-v1-cover-spine.webp`, `the-gospel-ministers-maintenance-vindicated-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 23,854 printed words; 70.4% as printed
+- changed in form only (spelling, case, punctuation): 6,920 words (29.0%)
+- grammar modernized (hath -> has, thou -> you): 4 words (0.0%)
+- changed in wording (emendations): 126 words (0.5%); 34 words added, 61 removed
+- gaps in the transcription: 392, 392 restored, 0 left open
+
+## The Gospel Minister’s Maintenance Vindicated (Modern English)
+
+Keach's The Gospel Minister's Maintenance Vindicated from the printing of 1689, EEBO-TCP A47561, the transcription's slips corrected from the page images.
+
+- folder: `books/benjamin-keach/the-gospel-ministers-maintenance-vindicated`
+- version v1: tag `benjamin-keach/the-gospel-ministers-maintenance-vindicated/modern/v1`, signed off 2026-12-05 by Courtney
+- template: fgbooks 0.14.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (benjamin-keach/the-gospel-ministers-maintenance-vindicated/v1).
+- files: `the-gospel-ministers-maintenance-vindicated-v1-modern.pdf`, `the-gospel-ministers-maintenance-vindicated-v1-cover-modern.pdf`, `the-gospel-ministers-maintenance-vindicated-v1-cover-modern-front.png`, `the-gospel-ministers-maintenance-vindicated-v1-modern.epub`, `the-gospel-ministers-maintenance-vindicated-v1-modern-reader.html`, `the-gospel-ministers-maintenance-vindicated-v1-cover-modern-back.webp`, `the-gospel-ministers-maintenance-vindicated-v1-cover-modern-spine.webp`, `the-gospel-ministers-maintenance-vindicated-v1-cover-modern-front.webp`
 
 ## All of Grace
 
@@ -210,30 +252,82 @@ Bunyan's Pilgrim's Progress, both parts, as CCEL gives it (Logos's text of the 1
 - sign-off note: Based on: the Classic v16 (john-bunyan/the-pilgrims-progress/v16).
 - files: `the-pilgrims-progress-v1-modern.pdf`, `the-pilgrims-progress-v1-cover-modern.pdf`, `the-pilgrims-progress-v1-cover-modern-front.png`, `the-pilgrims-progress-v1-modern.epub`, `the-pilgrims-progress-v1-modern-reader.html`, `the-pilgrims-progress-v1-cover-modern-back.webp`, `the-pilgrims-progress-v1-cover-modern-spine.webp`, `the-pilgrims-progress-v1-cover-modern-front.webp`
 
+## The Resurrection of the Dead and Eternal Judgment
+
+Bunyan's The Resurrection of the Dead, and Eternal Judgment in the words and italics of the first edition (1665), the only one printed in his lifetime: the EEBO-TCP transcription checked against the page images, its slips and gaps read from the page, in modern spelling.
+
+- folder: `books/john-bunyan/the-resurrection-of-the-dead`
+- version v1.1: tag `john-bunyan/the-resurrection-of-the-dead/v1.1`, signed off 2026-12-05 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- a point version: an improved ebook after Lulu revision 1; the print PDFs are that revision's (v1, built from its tag)
+- sign-off note: Print: changed since v1 (the-resurrection-of-the-dead.pdf: 24 page(s) differ: 5, 71, 73, 77, 79, 81, 83, 87, 89, 93, 95, 99 ...); not a Lulu revision.
+
+Chapter 7 short title dropped from contents and running heads
+- source: EEBO-TCP A30200: The Resurrection of the Dead, and Eternall Judgement (London: Francis Smith, [1665]; Wing B5581), the first edition, keyed from the British Library copy (EEBO image set 102285): source/SOURCES.md <https://github.com/textcreationpartnership/A30200>, `source/A30200.tcp.xml` (sha256 `d1ccc8339760d53e…`)
+- source: Our corrections to the transcription (CC0): 42 places where the TCP differs from the 1665 page, each read on the page image of the same British Library copy, with its evidence <https://archive.org/details/bim_early-english-books-1641-1700_the-resurrection-of-the-_bunyan-john_1665>, `source/A30200.supplied.xml` (sha256 `9693dfd1e869982b…`)
+- witness: The 1665 first edition, EEBO microfilm of the British Library copy (archive.org, 199 page images), read with Kraken and Tesseract for the light pass; every gap and unread mark filled from it: source/SOURCES.md <https://archive.org/details/bim_early-english-books-1641-1700_the-resurrection-of-the-_bunyan-john_1665>
+- witness: The Greatness of the Soul, Sighs from Hell, and The Resurrection of the Dead (Philadelphia: American Baptist Publication Society, [1850]), a modernized reprint, archive.org OCR; places to look only <https://archive.org/details/greatnessofsouls00buny>
+- witness: The Works of John Bunyan, ed. George Offor (Glasgow: Blackie, 1853-55), vol. 2, archive.org OCR; places to look only <https://archive.org/details/worksofjohnbunya02buny>
+- witness: Monergism's ebook of The Resurrection of the Dead (an Offor-type modernized text), read through the Wayback Machine, 2026-12-01; places to look only <https://www.monergism.com/thethreshold/sdg/bunyan/>
+- files: `the-resurrection-of-the-dead-v1-cover-front.png`, `the-resurrection-of-the-dead-v1-cover-front.png`, `the-resurrection-of-the-dead-v1.1.epub`, `the-resurrection-of-the-dead-v1.pdf`, `the-resurrection-of-the-dead-v1-cover.pdf`, `the-resurrection-of-the-dead-v1-cover-front.png`, `the-resurrection-of-the-dead-v1.1-reader.html`, `the-resurrection-of-the-dead-v1.1-compare.html`, `the-resurrection-of-the-dead-v1-cover-back.webp`, `the-resurrection-of-the-dead-v1-cover-spine.webp`, `the-resurrection-of-the-dead-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 46,025 printed words; 89.0% as printed
+- changed in form only (spelling, case, punctuation): 4,810 words (10.5%)
+- grammar modernized (hath -> has, thou -> you): 3 words (0.0%)
+- changed in wording (emendations): 267 words (0.6%); 50 words added, 121 removed
+- gaps in the transcription: 113, 113 restored, 0 left open
+
+## The Resurrection of the Dead and Eternal Judgment (Modern English)
+
+Bunyan's The Resurrection of the Dead, and Eternal Judgment in the words and italics of the first edition (1665), the only one printed in his lifetime: the EEBO-TCP transcription checked against the page images, its slips and gaps read from the page, in modern spelling.
+
+- folder: `books/john-bunyan/the-resurrection-of-the-dead`
+- version v1: tag `john-bunyan/the-resurrection-of-the-dead/modern/v1`, signed off 2026-12-05 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1.1
+- sign-off note: Based on: the Classic v1.1 (john-bunyan/the-resurrection-of-the-dead/v1.1).
+- files: `the-resurrection-of-the-dead-v1-modern.pdf`, `the-resurrection-of-the-dead-v1-cover-modern.pdf`, `the-resurrection-of-the-dead-v1-cover-modern-front.png`, `the-resurrection-of-the-dead-v1-modern.epub`, `the-resurrection-of-the-dead-v1-modern-reader.html`, `the-resurrection-of-the-dead-v1-cover-modern-back.webp`, `the-resurrection-of-the-dead-v1-cover-modern-spine.webp`, `the-resurrection-of-the-dead-v1-cover-modern-front.webp`
+
 ## Institutes of the Christian Religion
 
 Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (Calvin Translation Society, Edinburgh, 1845), in six volumes: the CCEL text checked word for word against the 1845 printing and restored to it where CCEL departs.
 
 - folder: `books/john-calvin/institutes-of-the-christian-religion`
-- version v1.1: tag `john-calvin/institutes-of-the-christian-religion/v1.1`, signed off 2026-11-24 by Courtney
+- version v1.2: tag `john-calvin/institutes-of-the-christian-religion/v1.2`, signed off 2026-12-05 by Courtney
 - template: fgbooks 0.14.0
 - print: Lulu revision 1 of this paperback
 - a point version: an improved ebook after Lulu revision 1; the print PDFs are that revision's (v1, built from its tag)
-- sign-off note: Print: changed since v1 (institutes-vol-5.pdf: 1 page(s) differ: 32); not a Lulu revision.
+- sign-off note: Print: changed since v1.1 (institutes-vol-2.pdf: 26 page(s) differ: 23, 24, 30, 32, 33, 34, 48, 53, 54, 89, 105, 108 ...; institutes-vol-4.pdf: 19 page(s) differ: 134, 172, 173, 178, 180, 237, 247, 253, 258, 260, 261, 262 ...; institutes-vol-5.pdf: 19 page(s) differ: 27, 36, 41, 44, 48, 73, 108, 123, 156, 169, 172, 180 ...; institutes-vol-6.pdf: 12 page(s) differ: 24, 51, 57, 91, 121, 157, 167, 173, 192, 197, 208, 223); not a Lulu revision.
 - source: CCEL ThML: John Calvin, Institutes of the Christian Religion, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845): the text <https://www.ccel.org/ccel/c/calvin/institutes.xml>, `source/institutes.thml.xml` (sha256 `d7995178c1fe1723…`)
 - witness: The 1845 printing, vol. 1 (archive.org scan, University of Toronto copy), read with Kraken and Tesseract and collated with the CCEL text: every difference checked on the page image <https://archive.org/details/instituteschrist01calvuoft>
 - witness: The 1845 printing, vol. 2 (archive.org scan, University of Toronto copy), collated as vol. 1 <https://archive.org/details/institutesofreli02calvuoft>
 - witness: The 1845 printing, vol. 3 (archive.org scan, University of Toronto copy), collated as vol. 1 <https://archive.org/details/institutesofthec03calvuoft>
-- files: `institutes-of-the-christian-religion-v1-cover-vol-1-front.png`, `institutes-of-the-christian-religion-v1.1-institutes-vol-1.epub`, `institutes-of-the-christian-religion-v1-cover-vol-2-front.png`, `institutes-of-the-christian-religion-v1.1-institutes-vol-2.epub`, `institutes-of-the-christian-religion-v1-cover-vol-3-front.png`, `institutes-of-the-christian-religion-v1.1-institutes-vol-3.epub`, `institutes-of-the-christian-religion-v1-cover-vol-4-front.png`, `institutes-of-the-christian-religion-v1.1-institutes-vol-4.epub`, `institutes-of-the-christian-religion-v1-cover-vol-5-front.png`, `institutes-of-the-christian-religion-v1.1-institutes-vol-5.epub`, `institutes-of-the-christian-religion-v1-cover-vol-6-front.png`, `institutes-of-the-christian-religion-v1.1-institutes-vol-6.epub`, `institutes-of-the-christian-religion-v1-institutes-vol-1.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-2.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-3.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-4.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-5.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-6.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-1.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-2.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-3.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-4.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-5.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-6.pdf`, `institutes-of-the-christian-religion-v1.1-institutes-vol-1-reader.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-1-compare.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-1-parallel.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-2-reader.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-2-compare.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-2-parallel.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-3-reader.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-3-compare.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-3-parallel.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-4-reader.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-4-compare.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-4-parallel.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-5-reader.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-5-compare.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-5-parallel.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-6-reader.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-6-compare.html`, `institutes-of-the-christian-religion-v1.1-institutes-vol-6-parallel.html`, `institutes-of-the-christian-religion-v1-cover-vol-1-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-front.webp`
+- files: `institutes-of-the-christian-religion-v1-cover-vol-1-front.png`, `institutes-of-the-christian-religion-v1.2-institutes-vol-1.epub`, `institutes-of-the-christian-religion-v1-cover-vol-2-front.png`, `institutes-of-the-christian-religion-v1.2-institutes-vol-2.epub`, `institutes-of-the-christian-religion-v1-cover-vol-3-front.png`, `institutes-of-the-christian-religion-v1.2-institutes-vol-3.epub`, `institutes-of-the-christian-religion-v1-cover-vol-4-front.png`, `institutes-of-the-christian-religion-v1.2-institutes-vol-4.epub`, `institutes-of-the-christian-religion-v1-cover-vol-5-front.png`, `institutes-of-the-christian-religion-v1.2-institutes-vol-5.epub`, `institutes-of-the-christian-religion-v1-cover-vol-6-front.png`, `institutes-of-the-christian-religion-v1.2-institutes-vol-6.epub`, `institutes-of-the-christian-religion-v1-institutes-vol-1.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-2.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-3.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-4.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-5.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-6.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-1.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-2.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-3.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-4.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-5.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-6.pdf`, `institutes-of-the-christian-religion-v1.2-institutes-vol-1-reader.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-1-compare.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-1-parallel.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-2-reader.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-2-compare.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-2-parallel.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-3-reader.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-3-compare.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-3-parallel.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-4-reader.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-4-compare.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-4-parallel.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-5-reader.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-5-compare.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-5-parallel.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-6-reader.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-6-compare.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-6-parallel.html`, `institutes-of-the-christian-religion-v1-cover-vol-1-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
 - 691,660 printed words; 99.4% as printed
-- changed in form only (spelling, case, punctuation): 3,499 words (0.5%)
-- grammar modernized (hath -> has, thou -> you): 10 words (0.0%)
-- changed in wording (emendations): 822 words (0.1%); 155 words added, 188 removed
+- changed in form only (spelling, case, punctuation): 3,548 words (0.5%)
+- grammar modernized (hath -> has, thou -> you): 11 words (0.0%)
+- changed in wording (emendations): 838 words (0.1%); 158 words added, 191 removed
 - gaps in the transcription: none
 - notes: 4 added by the editor, 35 printed notes left out
+
+## Institutes of the Christian Religion (Modern English)
+
+Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (Calvin Translation Society, Edinburgh, 1845), in six volumes: the CCEL text checked word for word against the 1845 printing and restored to it where CCEL departs.
+
+- folder: `books/john-calvin/institutes-of-the-christian-religion`
+- version v1: tag `john-calvin/institutes-of-the-christian-religion/modern/v1`, signed off 2026-12-05 by Courtney
+- template: fgbooks 0.14.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1.2
+- sign-off note: Based on: the Classic v1.2 (john-calvin/institutes-of-the-christian-religion/v1.2).
+- files: `institutes-of-the-christian-religion-v1-institutes-vol-1-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-2-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-3-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-4-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-5-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-6-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-1-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-2-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-3-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-4-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-5-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-6-modern.epub`, `institutes-of-the-christian-religion-v1-institutes-vol-1-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-2-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-3-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-4-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-5-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-6-modern-reader.html`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-front.webp`
 
 ## Indwelling Sin
 
@@ -334,13 +428,18 @@ Owen's Of Temptation (1658) and The Mortification of Sin (1656) in one paperback
 Owen's Death of Death in the Death of Christ in William Goold's text, as CCEL gives it, with CCEL's slips corrected against Goold's printing and Owen's own wording, chiefly his quotations of Scripture, restored from the 1648 first edition.
 
 - folder: `books/john-owen/the-death-of-death`
-- version v3: tag `john-owen/the-death-of-death/v3`, signed off 2026-11-27 by Courtney
+- version v3.1: tag `john-owen/the-death-of-death/v3.1`, signed off 2026-12-05 by Courtney
 - template: fgbooks 0.14.0
 - print: Lulu revision 3 of this paperback
+- changed since this sign-off and not signed off again: this release carries the signed version, built from its tag
+- a point version: an improved ebook after Lulu revision 3; the print PDFs are that revision's (v3, built from its tag)
+- sign-off note: Print: the same as v3, page for page (Lulu revision 3).
+
+Source refactor for the Modern edition; output identical to v3
 - source: CCEL ThML: John Owen, The Death of Death in the Death of Christ (Goold's text, The Works of John Owen, vol. 10, 1850-53) <https://www.ccel.org/ccel/o/owen/deathofdeath.xml>, `source/deathofdeath.thml.xml` (sha256 `c76ae424be0caab0…`)
 - witness: Salus Electorum, Sanguis Jesu: or, The Death of Death in the Death of Christ (London, 1648), the first edition, archive.org scan, read on the page images and by local OCR: source/collation/*.jsonl <https://archive.org/details/bim_early-english-books-1641-1700_salus-electorum-sanguis_owen-john_1648>
 - witness: The Works of John Owen, ed. William H. Goold, vol. 10 (1850), archive.org scan and local OCR, the printing CCEL was keyed from: source/collation/goold-ccel.jsonl <https://archive.org/details/worksofjohnowend0000owen>
-- files: `the-death-of-death-v3.pdf`, `the-death-of-death-v3-cover.pdf`, `the-death-of-death-v3-cover-front.png`, `the-death-of-death-v3-cover-front.png`, `the-death-of-death-v3.epub`, `the-death-of-death-v3-reader.html`, `the-death-of-death-v3-compare.html`, `the-death-of-death-v3-cover-back.webp`, `the-death-of-death-v3-cover-spine.webp`, `the-death-of-death-v3-cover-front.webp`
+- files: `the-death-of-death-v3-cover-front.png`, `the-death-of-death-v3-cover-front.png`, `the-death-of-death-v3.1.epub`, `the-death-of-death-v3.pdf`, `the-death-of-death-v3-cover.pdf`, `the-death-of-death-v3-cover-front.png`, `the-death-of-death-v3.1-reader.html`, `the-death-of-death-v3.1-compare.html`, `the-death-of-death-v3-cover-back.webp`, `the-death-of-death-v3-cover-spine.webp`, `the-death-of-death-v3-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
@@ -349,6 +448,18 @@ Fidelity to the source (counted from the TEI's record of every decision; ./fgb c
 - grammar modernized (hath -> has, thou -> you): 45 words (0.0%)
 - changed in wording (emendations): 853 words (0.4%); 165 words added, 375 removed
 - gaps in the transcription: none
+
+## The Death of Death in the Death of Christ (Modern English)
+
+Owen's Death of Death in Modern English, the whole book: the dedication, the attestations and To the Reader, Books I-IV (the end of the death of Christ and what the Father, Son and Holy Spirit each did, the objections answered; the proper end and effect of that death, impetration and application; then the arguments against universal redemption, from the covenant, the role Christ took on, redemption, reconciliation, satisfaction and merit; then Book IV, the objections answered from Scripture and from reason, the chief arguments for the general ransom taken up one by one), and the two appendices (the testimonies of the ancients and the answer on Mr Sprigge).
+
+- folder: `books/john-owen/the-death-of-death`
+- version v1: tag `john-owen/the-death-of-death/modern/v1`, signed off 2026-12-05 by Courtney
+- template: fgbooks 0.14.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v3
+- sign-off note: Based on: the Classic v3 (john-owen/the-death-of-death/v3).
+- files: `the-death-of-death-v1-modern.pdf`, `the-death-of-death-v1-cover-modern.pdf`, `the-death-of-death-v1-cover-modern-front.png`, `the-death-of-death-v1-modern.epub`, `the-death-of-death-v1-modern-reader.html`, `the-death-of-death-v1-cover-modern-back.webp`, `the-death-of-death-v1-cover-modern-spine.webp`, `the-death-of-death-v1-cover-modern-front.webp`
 
 ## The Mortification of Sin
 
@@ -384,6 +495,71 @@ Owen's Of the Mortification of Sin in Believers from the second edition (London,
 - its text follows the Classic v4
 - sign-off note: Based on: the Classic v4 (john-owen/the-mortification-of-sin/v4).
 - files: `the-mortification-of-sin-v1-modern.pdf`, `the-mortification-of-sin-v1-cover-modern.pdf`, `the-mortification-of-sin-v1-cover-modern-front.png`, `the-mortification-of-sin-v1-modern.epub`, `the-mortification-of-sin-v1-modern-reader.html`, `the-mortification-of-sin-v1-cover-modern-back.webp`, `the-mortification-of-sin-v1-cover-modern-spine.webp`, `the-mortification-of-sin-v1-cover-modern-front.webp`
+
+## A Surprising Work of God
+
+Edwards's three writings on the revival in New England, 1737-1743, in one book and in modern spelling: A Faithful Narrative, from our own transcription of the third edition (Boston, 1738); The Distinguishing Marks, from the Evans-TCP transcription of its 1741 Boston printing; and his 1743 letter to Prince on the revival at Northampton, from our own transcription of its first printing in The Christian History (Boston, 1744).
+
+- folder: `books/jonathan-edwards/a-surprising-work-of-god`
+- version v1.1: tag `jonathan-edwards/a-surprising-work-of-god/v1.1`, signed off 2026-12-05 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- a point version: an improved ebook after Lulu revision 1; the print PDFs are that revision's (v1, built from its tag)
+- one book made of: A Faithful Narrative of the Surprising Work of God (`books/jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god`), The Distinguishing Marks of a Work of the Spirit of God (`books/jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god`), An Account of the Revival at Northampton, 1740–1742 (`books/jonathan-edwards/an-account-of-the-revival-at-northampton`)
+- sign-off note: Made of: A Faithful Narrative of the Surprising Work of God; The Distinguishing Marks of a Work of the Spirit of God; An Account of the Revival at Northampton, 1740–1742.
+
+Print: changed since v1 (a-surprising-work-of-god.pdf: 3 page(s) differ: 5, 113, 213); not a Lulu revision.
+
+Part pages carry each work's descriptive line
+- source: Our transcription (CC0) of A Faithful Narrative, the third edition (Boston: S. Kneeland and T. Green, 1738; Evans 4240): each page read from the archive.org scan against Kraken and Tesseract drafts, letters lost at the inner margin supplied from the London edition of 1737 and, in the Boston ministers' preface, from an 1831 reprint: source/transcription/ <https://archive.org/details/bim_eighteenth-century_a-faithful-narrative-of-_edwards-jonathan_1738>, `../a-faithful-narrative-of-the-surprising-work-of-god/source/FN1738.tcp.xml` (sha256 `16444a34ea1a2622…`)
+- source: Evans-TCP N03831: The Distinguishing Marks of a Work of the Spirit of God (Boston, S. Kneeland and T. Green, 1741; Evans 4711) <https://github.com/textcreationpartnership/N03831>, `../the-distinguishing-marks-of-a-work-of-the-spirit-of-god/source/N03831.tcp.xml` (sha256 `cf6198d409ca2c28…`)
+- source: Corrections to the TCP transcription from the 1741 page images (the archive.org copy and the clearer Yale Beinecke copy): words it misread ("Souls", "not", "sounded", "Hereby", "mutter", "Propitiation" and others) and stops it dropped or changed, and the three errata places the TCP had already corrected restored to the print <https://archive.org/details/bim_eighteenth-century_the-distinguishing-marks_edwards-jonathan_1741>, `../the-distinguishing-marks-of-a-work-of-the-spirit-of-god/source/N03831.supplied.xml` (sha256 `cfb1edc2b1be55dd…`)
+- source: Our transcription (CC0) of Edwards's letter as printed in Thomas Prince's The Christian History, Nos. 46-48 (Boston, 14, 21 and 28 January 1744): each page read from the archive.org scan against Kraken and Tesseract drafts: source/transcription/ <https://archive.org/details/sim_christian-history-containing-accounts_1744-01-14_46>, `../an-account-of-the-revival-at-northampton/source/PL1744.tcp.xml` (sha256 `3056dc95f94fde05…`)
+- witness: A Faithful Narrative, London: John Oswald, 1737, the first edition (archive.org scan): the witness for every letter the Boston copy lost in the gutter (gutter-fills.tsv) <https://archive.org/details/bim_eighteenth-century_a-faithful-narrative-of-_edwards-jonathan_1737>
+- witness: An 1831 reprint of the Boston ministers' preface (archive.org), the only witness for the letters lost there, which London does not print <https://archive.org/details/edwardsonrevival00edwa>
+- witness: The 1741 Boston printing, page images: every gap read from it and the TCP collated against it <https://archive.org/details/bim_eighteenth-century_the-distinguishing-marks_edwards-jonathan_1741>
+- witness: The 1741 Boston printing, Yale Beinecke copy (Mia6 Ed96 A13), colour page images: the TCP collated against it word for word and stop for stop <https://collections.library.yale.edu/catalog/32195453>
+- witness: Monergism's modern text: wording compared <https://monergism.com/thethreshold/sdg/edwards/edwards_distinguishingmarks.html>
+- files: `a-surprising-work-of-god-v1-cover-front.png`, `a-surprising-work-of-god-v1-cover-front.png`, `a-surprising-work-of-god-v1.1.epub`, `a-surprising-work-of-god-v1.pdf`, `a-surprising-work-of-god-v1-cover.pdf`, `a-surprising-work-of-god-v1-cover-front.png`, `a-surprising-work-of-god-v1.1-reader.html`, `a-surprising-work-of-god-v1.1-compare.html`, `a-surprising-work-of-god-v1-cover-back.webp`, `a-surprising-work-of-god-v1-cover-spine.webp`, `a-surprising-work-of-god-v1-cover-front.webp`
+
+Fidelity to the source of A Faithful Narrative of the Surprising Work of God (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 34,846 printed words; 84.4% as printed
+- changed in form only (spelling, case, punctuation): 5,328 words (15.3%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 96 words (0.3%); 0 words added, 4 removed
+- gaps in the transcription: none
+
+Fidelity to the source of The Distinguishing Marks of a Work of the Spirit of God (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 34,170 printed words; 81.4% as printed
+- changed in form only (spelling, case, punctuation): 6,338 words (18.5%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 16 words (0.0%); 3 words added, 10 removed
+- gaps in the transcription: 25, 25 restored, 0 left open
+
+Fidelity to the source of An Account of the Revival at Northampton, 1740–1742 (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 5,570 printed words; 78.3% as printed
+- changed in form only (spelling, case, punctuation): 1,179 words (21.2%)
+- grammar modernized (hath -> has, thou -> you): 2 words (0.0%)
+- changed in wording (emendations): 27 words (0.5%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## A Surprising Work of God (Modern English)
+
+Edwards's three writings on the revival in New England, 1737-1743, in one book in Modern English: A Faithful Narrative, from the third edition (Boston, 1738); The Distinguishing Marks (Boston, 1741); and his 1743 letter to Prince on the revival at Northampton, from its first printing in The Christian History (Boston, 1744).
+
+- folder: `books/jonathan-edwards/a-surprising-work-of-god`
+- version v1: tag `jonathan-edwards/a-surprising-work-of-god/modern/v1`, signed off 2026-12-05 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1.1
+- one book made of: A Faithful Narrative of the Surprising Work of God (`books/jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god`), The Distinguishing Marks of a Work of the Spirit of God (`books/jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god`), An Account of the Revival at Northampton, 1740–1742 (`books/jonathan-edwards/an-account-of-the-revival-at-northampton`)
+- sign-off note: Made of: A Faithful Narrative of the Surprising Work of God; The Distinguishing Marks of a Work of the Spirit of God; An Account of the Revival at Northampton, 1740–1742.
+
+Based on: the Classic v1.1 (jonathan-edwards/a-surprising-work-of-god/v1.1).
+- files: `a-surprising-work-of-god-v1-modern.pdf`, `a-surprising-work-of-god-v1-cover-modern.pdf`, `a-surprising-work-of-god-v1-cover-modern-front.png`, `a-surprising-work-of-god-v1-modern.epub`, `a-surprising-work-of-god-v1-modern-reader.html`, `a-surprising-work-of-god-v1-cover-modern-back.webp`, `a-surprising-work-of-god-v1-cover-modern-spine.webp`, `a-surprising-work-of-god-v1-cover-modern-front.webp`
 
 ## Religious Affections
 
@@ -451,6 +627,41 @@ Edwards's Enfield sermon (1741) from its second edition, in modern spelling, a s
 - its text follows the Classic v10
 - sign-off note: Based on: the Classic v10 (jonathan-edwards/sinners-in-the-hands-of-an-angry-god/v10).
 - files: `sinners-in-the-hands-of-an-angry-god-v2-modern.pdf`, `sinners-in-the-hands-of-an-angry-god-v2-cover-modern.pdf`, `sinners-in-the-hands-of-an-angry-god-v2-cover-modern-front.png`, `sinners-in-the-hands-of-an-angry-god-v2-modern.epub`, `sinners-in-the-hands-of-an-angry-god-v2-modern-reader.html`, `sinners-in-the-hands-of-an-angry-god-v2-cover-modern-back.webp`, `sinners-in-the-hands-of-an-angry-god-v2-cover-modern-spine.webp`, `sinners-in-the-hands-of-an-angry-god-v2-cover-modern-front.webp`
+
+## The Bruised Reed and Smoking Flax
+
+Sibbes's The Bruised Reed and Smoking Flax in the words and italics of the 1635 printing, the last of his lifetime and the fullest text, with his enlargements of 1631-35: our own transcription from the page images, made from the EEBO-TCP text of the first edition (1630), in modern spelling.
+
+- folder: `books/richard-sibbes/the-bruised-reed`
+- version v2: tag `richard-sibbes/the-bruised-reed/v2`, signed off 2026-12-05 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 2 of this paperback
+- source: Our transcription of the 1635 printing (London: M.F. for R. Dawlman, 1635) (CC0): the 1630 TCP text corrected to the 1635 page word by word, with every passage, word and margin note 1635 adds read from the page images; where the 1635 film is unreadable, the 1630 reading is marked as supplied. Method and accuracy: source/transcription-report.md <https://archive.org/details/bim_early-english-books-1475-1640_the-bruised-reed-and-smo_sibbes-richard_1635>, `source/bruised-reed-1635.tcp.xml` (sha256 `e0d5c25935df0bea…`)
+- source: EEBO-TCP A12171: The Bruised Reede, and Smoaking Flax (London, 1630; STC 22479), the first edition (CC0), keyed from EEBO image set 2554: the starting text of our transcription, kept untouched as a witness: source/SOURCES.md <https://github.com/textcreationpartnership/A12171>, `source/A12171.witness.xml` (sha256 `89497fe6c95628ba…`)
+- witness: The 1630, 1631 (second, enlarged), 1631 (third) and 1632 (fourth) printings, EEBO microfilm on archive.org: where Sibbes's enlargements first appear, and the 1632 title page that stands for the one the 1635 film lacks: source/SOURCES.md <https://archive.org/details/bim_early-english-books-1475-1640_the-bruised-reede-and-s_sibbes-richard_1632>
+- witness: The Complete Works of Richard Sibbes, ed. A. B. Grosart, vol. 1 (Edinburgh: Nichol, 1862), archive.org OCR; prints the 1635 text with the earlier readings in notes; places to look only <https://archive.org/details/completeworksofr01sibbuoft>
+- files: `the-bruised-reed-v2.pdf`, `the-bruised-reed-v2-cover.pdf`, `the-bruised-reed-v2-cover-front.png`, `the-bruised-reed-v2-cover-front.png`, `the-bruised-reed-v2.epub`, `the-bruised-reed-v2-reader.html`, `the-bruised-reed-v2-compare.html`, `the-bruised-reed-v2-cover-back.webp`, `the-bruised-reed-v2-cover-spine.webp`, `the-bruised-reed-v2-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 41,748 printed words; 87.7% as printed
+- changed in form only (spelling, case, punctuation): 4,989 words (12.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 154 words (0.4%); 107 words added, 91 removed
+- gaps in the transcription: none
+- notes: 0 added by the editor, 134 printed notes left out
+
+## The Bruised Reed and Smoking Flax (Modern English)
+
+Sibbes's The Bruised Reed and Smoking Flax in the words and italics of the 1635 printing, the last of his lifetime and the fullest text, with his enlargements of 1631-35: our own transcription from the page images, made from the EEBO-TCP text of the first edition (1630), in modern spelling.
+
+- folder: `books/richard-sibbes/the-bruised-reed`
+- version v1: tag `richard-sibbes/the-bruised-reed/modern/v1`, signed off 2026-12-05 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v2
+- sign-off note: Based on: the Classic v2 (richard-sibbes/the-bruised-reed/v2).
+- files: `the-bruised-reed-v1-modern.pdf`, `the-bruised-reed-v1-cover-modern.pdf`, `the-bruised-reed-v1-cover-modern-front.png`, `the-bruised-reed-v1-cover-modern-front.png`, `the-bruised-reed-v1-modern.epub`, `the-bruised-reed-v1-modern-reader.html`, `the-bruised-reed-v1-cover-modern-back.webp`, `the-bruised-reed-v1-cover-modern-spine.webp`, `the-bruised-reed-v1-cover-modern-front.webp`
 
 ## The Glorious Feast of the Gospel
 

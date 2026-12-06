@@ -1,0 +1,31 @@
+# A Surprising Work of God: one book made of three, Edwards's accounts of the revival in New England in
+# the order they were written: the Faithful Narrative (1736), the Distinguishing Marks (1741) and the
+# letter to Prince on the revival at Northampton (1743). It is released, listed and signed as ONE book
+# (one_book, the editor 2026-12-05): one paperback (a-surprising-work-of-god.typ, cover.typ), one ebook
+# per edition (ebook-front.html, ebook-front-modern.html), one site entry, one sign-off (RELEASE.toml).
+# The three folders stay its source units (their own TEI, chapters and record of every change) but are
+# never published or signed on their own.
+title = "A Surprising Work of God"
+author = "Jonathan Edwards"
+books = ["jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god", "jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god", "jonathan-edwards/an-account-of-the-revival-at-northampton"]
+print = ["a-surprising-work-of-god.typ", "a-surprising-work-of-god-modern.typ"]
+one_book = true
+
+# Part pages in the ebook (the editor, 2026-12-05, card #410): under each work's title, the descriptive
+# lines of its own title page, as the three works carry them in their own books (their `preface:` blocks).
+# The paperback sets the same lines (scripts/part_page_notes.typ, a-surprising-work-of-god*.typ).
+[epub]
+part_notes = [
+  '<p>In the conversion of many hundred souls in Northampton, and the neighbouring towns and villages of the county of Hampshire, in the province of the Massachusetts-Bay in New England</p><p>In a letter to the Rev. Dr. Benjamin Colman of Boston, written by the Rev. Mr. Edwards, minister of Northampton, November 6, 1736</p><p>Published with a large preface by the Rev. Dr. Watts and Dr. Guyse of London, a shorter by some of the ministers of Boston, and an attestation from some of the ministers of Hampshire</p>',
+  '<p>Applied to that uncommon operation that has lately appeared on the minds of many of the people of this land, with a particular consideration of the extraordinary circumstances with which this work is attended</p><p>A discourse delivered at New Haven, September 10, 1741, the day after the commencement</p><p>With a preface by the Rev. Mr. Cooper of Boston</p><p class="epigraph"><em>Beloved, believe not every spirit, but try the spirits whether they are of God.</em><br/>— 1 John 4:1</p>',
+  '<p>Written at Northampton, December 12, 1743, to the Rev. Thomas Prince</p>',
+]
+
+# the Modern English edition: the same lines (they are the title pages', not modernized in the Modern
+# books either); only the epigraph is the Modern Distinguishing Marks' own wording of 1 John 4:1
+[epub.modern]
+part_notes = [
+  '<p>In the conversion of many hundred souls in Northampton, and the neighbouring towns and villages of the county of Hampshire, in the province of the Massachusetts-Bay in New England</p><p>In a letter to the Rev. Dr. Benjamin Colman of Boston, written by the Rev. Mr. Edwards, minister of Northampton, November 6, 1736</p><p>Published with a large preface by the Rev. Dr. Watts and Dr. Guyse of London, a shorter by some of the ministers of Boston, and an attestation from some of the ministers of Hampshire</p>',
+  '<p>Applied to that uncommon operation that has lately appeared on the minds of many of the people of this land, with a particular consideration of the extraordinary circumstances with which this work is attended</p><p>A discourse delivered at New Haven, September 10, 1741, the day after the commencement</p><p>With a preface by the Rev. Mr. Cooper of Boston</p><p class="epigraph"><em>Beloved, do not believe every Spirit, but test the spirits to see whether they are from God.</em><br/>— 1 John 4:1</p>',
+  '<p>Written at Northampton, December 12, 1743, to the Rev. Thomas Prince</p>',
+]

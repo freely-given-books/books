@@ -75,6 +75,12 @@
   title-align: center,
   title-width: none,
   plate-at: (dx: 0in, dy: 0in, width: 5.5in, height: 8.5in),
+  // or one picture across the whole wrap, back, spine and front (Keach's vineyard,
+  // 2026-11-29): bytes, laid to fill the sheet's height with its right edge at the
+  // bleed, so the front keeps the picture's right-hand part; replaces the grounds.
+  // wrap-dy raises it (negative) over `ground`, which shows below it
+  wrap-plate: none,
+  wrap-dy: 0in,
   // the ground of the spine and back: gradient stops from head to foot,
   // matched to the plate's colours down its edge
   ground: ((rgb("#C0D0CA"), 0%), (rgb("#F4E7C0"), 42%), (rgb("#E8E4BC"), 52%), (rgb("#BEC898"), 100%)),
@@ -144,6 +150,10 @@
     if background != none {
       // the grounds and plate, rendered whole (the ground pass): one opaque picture
       place(top + left, image(background, width: page-width, height: page-height))
+    } else if wrap-plate != none {
+      // one picture across the sheet, its height the sheet's, its right edge the front's bleed
+      place(top + left, rect(width: page-width, height: page-height, fill: ground))
+      place(top + right, dy: wrap-dy, image(wrap-plate, height: page-height))
     } else {
       // --- spine and back: the plate's ground --------------------------------
       // `ground` is gradient stops (head to foot) or any fill

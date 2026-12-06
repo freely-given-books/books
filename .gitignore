@@ -44,6 +44,8 @@ books/john-bunyan/grace-abounding/*.pdf
 books/john-bunyan/grace-abounding/*.epub
 books/benjamin-keach/the-gospel-ministers-maintenance-vindicated/*.pdf
 books/benjamin-keach/the-gospel-ministers-maintenance-vindicated/*.epub
+books/john-bunyan/the-resurrection-of-the-dead/*.pdf
+books/john-bunyan/the-resurrection-of-the-dead/*.epub
 books/thomas-brooks/precious-remedies-against-satans-devices/*.pdf
 books/thomas-brooks/precious-remedies-against-satans-devices/*.epub
 books/john-owen/the-mortification-of-sin/*.pdf
@@ -85,3 +87,13 @@ books/thomas-watson/a-divine-cordial/*.epub
 
 # a plate cover's ground pass (colophon fgb.cover_ground), rebuilt with every cover
 books/*/*/.cover*-ground.png
+books/richard-sibbes/the-bruised-reed/*.pdf
+books/richard-sibbes/the-bruised-reed/*.epub
+books/jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god/*.pdf
+books/jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god/*.epub
+books/jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god/*.pdf
+books/jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god/*.epub
+books/jonathan-edwards/an-account-of-the-revival-at-northampton/*.pdf
+books/jonathan-edwards/an-account-of-the-revival-at-northampton/*.epub
+books/jonathan-edwards/a-surprising-work-of-god/*.pdf
+books/jonathan-edwards/a-surprising-work-of-god/*.epub
