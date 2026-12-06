@@ -31,7 +31,7 @@ As for the first, Scripture speaks of the dead in five ways.
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[3\. There is a death that often seizes men after they have received some measure of light from God and made some profession of faith in the Gospel of Christ. Because their damnation is certain, they are said to be dead, dead, “twice dead” and “uprooted.” #emph[Jude] 12.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[4\. Scripture mentions a death #emph[to sin] and to the lusts of the flesh. This death is the beginning of true life and happiness and a sure forerunner of a share in Christ with him in another world. #emph[Rom 6:6, 7, 8.] 2 Tim 2:11.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[4\. Scripture mentions a death #emph[to sin] and to the lusts of the flesh. This death is the beginning of true life and happiness and a sure forerunner of a share in Christ, and with him in another world. #emph[Rom 6:6, 7, 8.] 2 Tim 2:11.]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[5\. Lastly, the word also tells us of eternal death. This is the death that holds and swallows up those who go out of this world godless, Christless, and graceless. They die in sin and so under the curse of the dreadful God. Because they have missed the Lord Jesus Christ, the Savior in this day of grace, they have fallen, I say, into the gulf and jaws of eternal death and misery, into the fire that will never be put out. #emph[Mark 9:43, 44.] Luke 16:23, 24, 25, 26.]]
 
