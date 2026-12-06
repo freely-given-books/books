@@ -18,7 +18,7 @@
 #show: outline-marks
 
 // running heads (the editor, 2026-12-05): the left-hand page names the work it is in, the right-hand one
-// the chapter; in each work's main text, its section (the Marks) or what the work is
+// the chapter; in each work's main text, what the work is (no section headings)
 #show: part-running-heads.with(main: (
   "A Faithful Narrative of the Surprising Work of God": [A Letter to Dr. Benjamin Colman],
   "The Distinguishing Marks of a Work of the Spirit of God": [A Sermon Preached at New Haven],

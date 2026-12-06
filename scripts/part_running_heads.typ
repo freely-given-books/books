@@ -9,9 +9,8 @@
 //
 // `names` maps a part heading's plain text to the name the left-hand head shows; a part not listed
 // shows its heading as it is. Where the chapter is the work itself (its title the part's own, so the two
-// heads would read the same: the editor, 2026-12-05), the right-hand head gives the chapter's current
-// section (a level-3 heading) if it has one, else `main[part]`, words saying what the work is ("A
-// Letter to Dr. Benjamin Colman").
+// heads would read the same: the editor, 2026-12-05), the right-hand head gives `main[part]`, words
+// saying what the work is ("A Letter to Dr. Benjamin Colman"); never a section's heading (the editor).
 
 #let _plain(it) = {
   if type(it) == str { it }
@@ -47,10 +46,8 @@
     let p = parts.last().body
     let part = names.at(_plain(p), default: p)
     if _plain(p) == _plain(short-title) {
-      // the work's main text: its current section, else what the work is
-      let ch = query(selector(heading.where(level: 2)).before(here())).last()
-      let secs = query(selector(heading.where(level: 3)).after(ch.location()).before(here()))
-      short-title = if secs.len() > 0 { secs.last().body } else { main.at(_plain(p), default: short-title) }
+      // the work's main text: what the work is
+      short-title = main.at(_plain(p), default: short-title)
     }
 
     set text(0.9em)
