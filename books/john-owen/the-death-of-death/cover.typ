@@ -17,7 +17,9 @@
 
 // opaque: the ink mixed with the ground it sits on, not transparent (Lulu flattens
 // transparency into image tiles: scripts/plate_cover.typ)
-#plate-cover(
+// edition: the Modern English edition's label (cover-modern.typ)
+#let cover(edition: none) = plate-cover(
+  edition: edition,
   ground: rgb("#1D2830"),
   art: box(width: 5.5in, height: 8.5in, {
     let plain(body) = text(font: DISPLAY, size: 13pt, tracking: 0.12em,
@@ -27,11 +29,14 @@
     place(dx: 0.5in, dy: 3.35in, box(width: 4.5in, {
       set align(center)
       set par(leading: 0.6em, spacing: 0pt)
-      [#plain[The Son of man came] \
+      if edition == none [#plain[The Son of man came] \
        #plain[not to be ministered unto,] \
        #plain[but to minister, and] \
        #gilt[to give his life] \
-       #gilt[a ransom for many.]]
+       #gilt[a ransom for many.]] else [#plain[The Son of Man did not come] \
+       #plain[to be served, but to serve, and] \
+       #gilt[to give His life] \
+       #gilt[as a ransom for many.]]
       v(0.2in)
       caps([Matthew xx. 28], 9pt, color.mix((gold, 80%), (rgb("#1D2830"), 20%)), tracking: 0.25em)
     }))
@@ -54,9 +59,11 @@
   label: gold,
   paper: rgb("#141C22"),
   epigraph: [
-    God imposed his wrath due unto, and Christ underwent the pains of hell
+    God imposed his wrath due #if edition == none [unto] else [to], and Christ underwent the pains of hell
     for, either all the sins of all men, or all the sins of some men, or some
     sins of all men.
   ],
   epigraph-source: [From Book I, Chapter III],
 )
+
+#cover()
