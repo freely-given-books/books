@@ -204,6 +204,18 @@ by the map the site publishes (`/files-map.json`); commonwealpress.org's httpd r
 `/files/` downloads there. Secrets `R2_ACCESS_KEY_ID`, `R2_SECRET_ACCESS_KEY`,
 `CLOUDFLARE_API_TOKEN`; variables `R2_ACCOUNT_ID`, `R2_BUCKET`.
 
+**The release archive** (2026-12-06, before GitHub's old release files are deleted): every
+release's assets, the record files included, are kept in the same bucket under `archive/`
+(`cloudflare/files/archive.py`, run by the `Archive releases` workflow, by hand only):
+`archive/sha256/<hash>` holds each file's bytes once, however many releases hold it, and
+`archive/<tag>/SHA256SUMS` and `archive/<tag>/manifest.json` (name → sha256, bytes) say what
+each release held. Each asset is checked against its release's `SHA256SUMS` before it goes up,
+and the run ends by listing the bucket and checking every hash of every manifest is there with
+its size (`verify_only` runs just that). The Worker serves nothing under `archive/`, and
+`upload.py` never prunes it. To get a release back: with the R2 keys in the environment,
+`python cloudflare/files/archive.py restore TAG DIR` downloads its files under their release
+names and checks each sha256; `gh release upload TAG DIR/* --clobber` puts them back on GitHub.
+
 `stable` is this repository with only the done books, plus `CATALOG.md`;
 readers clone it (`git clone --recursive -b stable`). Signatures are checked
 against `allowed_signers` at the root. `make` pushes nothing: it prints the

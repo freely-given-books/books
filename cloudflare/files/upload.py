@@ -134,6 +134,7 @@ def version_of(name, folder, modern):
 def to_prune(keys, editions):
     """The bucket keys older than each edition's version before the current."""
     old = []
+    keys = {k for k in keys if not k.startswith("archive/")}  # archive.py's: never pruned
     for (folder, modern), names in editions.items():
         current = {version_of(n, folder, modern) for n in names} - {None}
         mine = {k: version_of(k, folder, modern) for k in keys}
