@@ -1,0 +1,1069 @@
+# Decision register: every editor decision, one entry each.
+#
+# Why here: beside publishing.toml, outside the book folders, so editing it never holds a
+# signed book back. The rule files (EDITION-RULES.md, MODERN-ENGLISH-RULES.md) carry the full
+# rule with its example and reason; this file carries one line per decision and, above all,
+# which released books still owe it.
+#
+# Fields
+#   id          D-0nn global decisions (date order), D-1nn book decisions. Never reused.
+#   date        the day the editor decided (the later date when a decision was reinforced).
+#   by          "editor", or "claude" for calls the editor left to Claude (Latin readings).
+#   scope       "global", or "<author>/<book>" for a book decision.
+#   edition     classic | modern | both
+#   rule        the rule in one line (the same sentence as the rule file, shortened).
+#   source      where it was decided: Vikunja card, PR, the memory note that recorded it.
+#   doc         the rule's home (file#section); empty for a book decision kept only here.
+#   check       the code that enforces it (colophon rules.py etc.); "" when nothing does yet.
+#   back_apply  how it reaches books already released:
+#                 now             swept into every book at once (each re-signed);
+#                 next-revision   each book takes it the next time it is worked on / re-signed;
+#                 on-editor-word  listed only; nothing changes until the editor says so;
+#                 none            nothing released is affected (or it is a book decision).
+#   pending     released units that still owe it: "<author>/<book>" for a Classic,
+#               "<author>/<book>/modern" for its Modern English edition. Counts in `note`.
+#   applied     units that have taken it since the decision (optional; filled as they do).
+#   supersedes  ids this decision replaces (their sentence is deleted from the rule file).
+#   note        anything else, kept short.
+#
+# How a new global rule is back-applied (PROCESS.md, "A rule change"):
+#   1. Write the rule in its rule file and add an entry here, in the same PR.
+#   2. Ask the editor, on one Vikunja card, for back_apply: now / next-revision / on-editor-word.
+#   3. Run the rule's check, or a grep, over every released tag (`git grep PATTERN <tag> -- books/<b>`)
+#      and list the units that fail in `pending`, with counts in `note`.
+#   4. When a unit takes the rule, move it from `pending` to `applied` in that unit's PR.
+#   5. At a re-sign, the book's `next-revision` debts are applied or explicitly deferred.
+#      `on-editor-word` debts wait for the editor's card.
+# Pending lists below were measured on the signed tags on 2026-12-06 unless `note` says otherwise.
+
+# ---------------------------------------------------------------------------------------------
+# Global decisions
+# ---------------------------------------------------------------------------------------------
+
+[[decision]]
+id = "D-001"
+date = 2026-10-25
+by = "editor"
+scope = "global"
+edition = "classic"
+rule = "The as-printed (orig) layer is the printing letter for letter; models only flag, the page image decides."
+source = "memory orig-layer-is-library-baseline; EDITION-RULES §2"
+doc = "EDITION-RULES.md#2-the-as-printed-layer-verbatim"
+check = "verify.py (TEI round trip)"
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-002"
+date = 2026-10-25
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Proofread: Qwen small-word pass + gap marker on the GPU; Claude settles every flag, reads the top 15% by score and one random 5%."
+source = "memory proofread-policy (measured on Sinners)"
+doc = "EDITION-RULES.md#5-proofread"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-003"
+date = 2026-10-27
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Scripture references in modern SBL form (John 3:16, 1 Thess 2:5), spelled out where the sentence reads them; v., vv., ch."
+source = "memory scripture-reference-style; colophon refstyle.py (0.31.0)"
+doc = "EDITION-RULES.md#3-the-reading-edition"
+check = "refstyle.py (dry run; not a gate yet)"
+back_apply = "now"
+pending = []
+note = "Applied to every book, signed ones included (refstyle merged 2026-10-30)."
+
+[[decision]]
+id = "D-004"
+date = 2026-10-27
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Print, EPUB, reader and the site's Then & Now show every feature before a book goes to the editor; the EPUB is built with every PDF."
+source = "memory check-all-outputs-before-signoff (Christian Economy v3 tag deleted), build-epub-with-pdf (2026-10-28)"
+doc = "EDITION-RULES.md#4-typesetting"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-005"
+date = 2026-11-01
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "God is always capitalized when it means God; pronouns for God follow the book's print."
+source = "memory divine-capitals (All of Grace)"
+doc = "EDITION-RULES.md#3-the-reading-edition"
+check = "rules.god_capitalized"
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-006"
+date = 2026-11-01
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "The print's italics stay in the reading edition (and on the replacing word in the Modern)."
+source = "memory keep-print-italics (Grace Abounding 1688)"
+doc = "EDITION-RULES.md#3-the-reading-edition"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-007"
+date = 2026-12-05
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Publisher page and ebook front: edition (place, year), 'spelling modernized', transcription id; no method detail."
+source = "memory publisher-page-minimal (Gouge 2026-11-02; reinforced on Edwards #285/#286, 2026-12-05)"
+doc = "EDITION-RULES.md#6-front-and-back-matter"
+check = ""
+back_apply = "on-editor-word"
+pending = [
+  "john-calvin/institutes-of-the-christian-religion",
+  "william-gouge/domestical-duties",
+  "thomas-brooks/precious-remedies-against-satans-devices",
+  "thomas-brooks/the-secret-key-of-heaven",
+  "thomas-boston/the-crook-in-the-lot",
+  "william-perkins/christian-economy",
+  "john-bunyan/the-pilgrims-progress/modern",
+  "richard-sibbes/the-glorious-feast-of-the-gospel",
+  "jonathan-edwards/sinners-in-the-hands-of-an-angry-god",
+]
+note = "List from memory (12-05), not re-measured; 'Brooks' there may mean one or both. Sweeping needs re-signs: back-apply question to the editor (card)."
+
+[[decision]]
+id = "D-008"
+date = 2026-11-03
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Spine type, rules and seal sit 1/8in inside each fold; plates run to the fold (no fade)."
+source = "memory covers-spine-tolerance (books PR #155)"
+doc = "EDITION-RULES.md#6-front-and-back-matter"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-009"
+date = 2026-11-04
+by = "editor"
+scope = "global"
+edition = "classic"
+rule = "TCP is the default base; otherwise our own Kraken baseline with CCEL, Gutenberg and others as witnesses."
+source = "memory base-text-policy"
+doc = "EDITION-RULES.md#1-choosing-the-base"
+check = ""
+back_apply = "none"
+pending = []
+supersedes = []
+note = "Replaces the 2026-10-26 'CCEL as base is fine'."
+
+[[decision]]
+id = "D-010"
+date = 2026-11-05
+by = "editor"
+scope = "global"
+edition = "classic"
+rule = "Three layers never mixed (approueth → approveth → approves); spelling tables never jump to grammar."
+source = "memory three-text-layers (Christian Economy; colophon #60, books #164)"
+doc = "EDITION-RULES.md"
+check = "rules.spelling_archaisms"
+back_apply = "now"
+pending = []
+
+[[decision]]
+id = "D-011"
+date = 2026-11-08
+by = "editor"
+scope = "global"
+edition = "classic"
+rule = "The base case by case (TCP default, lifetime revision to the editor); one named printing, frozen, changed only with a reason."
+source = "memory base-text-policy (Indwelling Sin)"
+doc = "EDITION-RULES.md#1-choosing-the-base"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-012"
+date = 2026-11-08
+by = "editor"
+scope = "global"
+edition = "classic"
+rule = "Reading edition: updated spelling and punctuation always, wording only where really needed; Goold a frame, not binding."
+source = "memory wording-close-to-originals, base-text-policy"
+doc = "EDITION-RULES.md#3-the-reading-edition"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-013"
+date = 2026-11-08
+by = "editor"
+scope = "global"
+edition = "classic"
+rule = "Old spellings with a plain modern form are modernized by default, in American spelling."
+source = "memory spelling-default-modern (Indwelling Sin, All of Grace)"
+doc = "EDITION-RULES.md#3-the-reading-edition"
+check = ""
+back_apply = "next-revision"
+pending = [
+  "william-gouge/domestical-duties",
+  "john-owen/the-death-of-death",
+  "thomas-brooks/precious-remedies-against-satans-devices",
+  "richard-sibbes/the-glorious-feast-of-the-gospel",
+  "john-bunyan/grace-abounding",
+  "thomas-boston/the-crook-in-the-lot",
+  "john-owen/of-temptation",
+  "thomas-watson/a-divine-cordial",
+  "benjamin-keach/the-gospel-ministers-maintenance-vindicated",
+  "1689-baptist-confession/1689-baptist-confession",
+  "william-perkins/christian-economy",
+]
+note = "Grep of chapters/typ at the signed tags for honour|labour|favour|colour|behaviour|Saviour|neighbour|defence|centre: Domestical Duties 348, Death of Death 177, Precious Remedies 108, Glorious Feast 71, Grace Abounding 50, Crook 50, Of Temptation 48, Cordial 45, Keach 45, 1689 26, Economy 23 (upper bounds; some may be titles or quotations). Under 10: Secret Key 8, Institutes 5 (US spelling there by the editor's 11-23 word), RA 4, Sinners 4, Pilgrim's 2."
+
+[[decision]]
+id = "D-014"
+date = 2026-11-08
+by = "editor"
+scope = "global"
+edition = "classic"
+rule = "Elided past forms are spelled out in the reading layer (fill'd → filled, lay'n → lain); the as-printed layer keeps them."
+source = "memory elided-ed-spelled-out (A Divine Cordial)"
+doc = "EDITION-RULES.md#3-the-reading-edition"
+check = ""
+back_apply = "next-revision"
+pending = ["benjamin-keach/the-gospel-ministers-maintenance-vindicated", "william-gouge/domestical-duties"]
+note = "Grep [a-z]'d\\b at the signed tags: Keach v1 13 (call'd, unconcern'd, serv'd, forc'd...), Domestical Duties 2."
+
+[[decision]]
+id = "D-015"
+date = 2026-11-08
+by = "editor"
+scope = "global"
+edition = "classic"
+rule = "Printed margin labels (Doct., Answ., Use, Quest.) stay footnotes at their line, never run into the text."
+source = "memory margin-labels-as-footnotes (A Divine Cordial p. 10)"
+doc = "EDITION-RULES.md#3-the-reading-edition"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-016"
+date = 2026-11-08
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "No 'in non-Latin alphabet' placeholder in any output: read every one from the page images."
+source = "memory non-latin-placeholder-sweep (A Divine Cordial fn 157)"
+doc = "EDITION-RULES.md#2-the-as-printed-layer-verbatim"
+check = ""
+back_apply = "now"
+pending = []
+note = "Grep of chapters/, print and ebook-front files at every signed tag: none (12-06). TCP sources still hold them, as they should."
+
+[[decision]]
+id = "D-017"
+date = 2026-12-06
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Every scan, OCR, TCP clone and witness is cached under work/<book>/scan-*/ with a README and never deleted."
+source = "memory scans-cached-on-disk (2026-11-08), local-source-archive (2026-12-06)"
+doc = "EDITION-RULES.md#1-choosing-the-base"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-018"
+date = 2026-11-09
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Deep outlines use the outline-marks layout: full width, level marks 1. (1.) [1.], small-cap top ordinal, space before points."
+source = "memory outline-marks-layout (Indwelling Sin; books #177/#179, colophon 0.42.0)"
+doc = "EDITION-RULES.md#4-typesetting"
+check = ""
+back_apply = "next-revision"
+pending = []
+applied = ["john-owen/indwelling-sin", "john-owen/the-mortification-of-sin", "john-owen/of-temptation", "thomas-watson/a-divine-cordial"]
+
+[[decision]]
+id = "D-019"
+date = 2026-11-09
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Owen's chapter arguments inset, a size smaller, ragged right; printed chapter titles bold under 'Chapter N'."
+source = "EDITION-RULES §4"
+doc = "EDITION-RULES.md#4-typesetting"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-020"
+date = 2026-11-13
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "Each book may have a Modern English edition: modern sentences (level 3), nothing left out, paragraph for paragraph, the author's voice kept."
+source = "memory modern-english-edition (Sinners and Mortification pilots, approved 2026-11-14)"
+doc = "MODERN-ENGLISH-RULES.md"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-021"
+date = 2026-11-14
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "Scripture from the BSB, adjusted lightly only where the author's argument rests on the KJV wording."
+source = "memory modern-english-edition (Jas 4:5, old man)"
+doc = "MODERN-ENGLISH-RULES.md#5-scripture"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-022"
+date = 2026-11-14
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "Gendered language stays (man, men, he, brethren), even in a rebuilt sentence."
+source = "memory modern-english-edition"
+doc = "MODERN-ENGLISH-RULES.md#3-words"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-023"
+date = 2026-11-14
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "Effectual / effectually and the author's other technical terms (efficacy, principle, frame, habit) stay."
+source = "memory modern-english-edition"
+doc = "MODERN-ENGLISH-RULES.md#3-words"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-024"
+date = 2026-11-14
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Editions named Classic and Modern English; Modern a whole second edition; one site entry with a switch, default Classic."
+source = "MODERN-ENGLISH-RULES §8 (PR #185)"
+doc = "MODERN-ENGLISH-RULES.md#8-the-two-editions"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-025"
+date = 2026-11-14
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "Latin, Greek or Hebrew the author leaves untranslated is translated in square brackets after it."
+source = "MODERN-ENGLISH-RULES §8.6 (PR #185)"
+doc = "MODERN-ENGLISH-RULES.md#8-the-two-editions"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-026"
+date = 2026-11-14
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Genuine mistakes in a Classic are corrected (each reference checked against its verse); the author's own slips stay in both editions."
+source = "memory modern-english-edition (11-15 entry); MODERN-ENGLISH-RULES §7b"
+doc = "EDITION-RULES.md#3-the-reading-edition"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-027"
+date = 2026-11-14
+by = "editor"
+scope = "global"
+edition = "classic"
+rule = "Holy Ghost / Holy Spirit capitalized where the words name the Spirit; 'his holy Spirit', 'that holy Spirit of promise' follow the print."
+source = "books PR #184 (2026-11-14, eight books); memory divine-capitals (2026-11-13)"
+doc = "EDITION-RULES.md#3-the-reading-edition"
+check = "rules.holy_name_capitalized"
+back_apply = "now"
+pending = []
+applied = ["1689-baptist-confession/1689-baptist-confession", "benjamin-keach/the-gospel-ministers-maintenance-vindicated", "john-calvin/institutes-of-the-christian-religion", "john-owen/indwelling-sin", "william-gouge/domestical-duties"]
+note = "PROCESS-REVIEW §4.6 listed this as an open debt of 8 Classics: it is not. PR #184 applied it and every Classic signed since carries it; the only lowercase left at the tags is the adjectival KJV form the rule exempts. No card needed."
+
+[[decision]]
+id = "D-028"
+date = 2026-11-15
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "Hymns quoted from hymnals keep their printed wording; the author's own verse is modernized but stays verse."
+source = "MODERN-ENGLISH-RULES §1.5 (All of Grace 11-15; The Pilgrim's Progress 11-19)"
+doc = "MODERN-ENGLISH-RULES.md#1-nothing-is-left-out"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-029"
+date = 2026-11-15
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "Front note: BSB adjusted where the argument rests on the author's Bible; capitals for God follow the BSB; you⁺ explained."
+source = "MODERN-ENGLISH-RULES §7.8 (books PR #202; wording changed by D-034)"
+doc = "MODERN-ENGLISH-RULES.md#7-lessons-from-the-first-book-mortification-2026-11-14"
+check = ""
+back_apply = "now"
+pending = []
+
+[[decision]]
+id = "D-030"
+date = 2026-11-15
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Every new cover proposes one image from the author's own figures (2–3 options, one round); art clear of the spine fold."
+source = "memory covers-own-image; token-budget-rules (one round, colour by GPT, 2026-12-01)"
+doc = "EDITION-RULES.md#6-front-and-back-matter"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-031"
+date = 2026-11-15
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "An outside reviewer's point is applied in the wording closest to the author, never the reviewer's paraphrase."
+source = "memory modern-english-edition (The Surest Way GPT review)"
+doc = "MODERN-ENGLISH-RULES.md#6-making-it"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-032"
+date = 2026-11-16
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "False friends are replaced in the text, not glossed; a gloss only for a technical term no modern word carries. The Classic is the critical edition."
+source = "memory modern-english-edition (11-16); sweep work/false-friends-2026-11-16/"
+doc = "MODERN-ENGLISH-RULES.md#3-words"
+check = "skill ff-scan.py (not a gate)"
+back_apply = "now"
+pending = []
+note = "Cross-book sweep run 2026-11-16."
+
+[[decision]]
+id = "D-033"
+date = 2026-11-17
+by = "editor"
+scope = "global"
+edition = "classic"
+rule = "A suspected slip is checked against the early printing first, and the early print decides."
+source = "memory early-prints-decide (The Pilgrim's Progress)"
+doc = "EDITION-RULES.md#2-the-as-printed-layer-verbatim"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-034"
+date = 2026-11-19
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "Every plural you, your, yours, yourselves is marked you⁺; the singular is plain."
+source = "memory you-plus-every-plural; books PR #228; Vikunja #239"
+doc = "MODERN-ENGLISH-RULES.md#4-you-and-you"
+check = "skill plurals.py (not a gate)"
+back_apply = "next-revision"
+pending = []
+supersedes = ["first plural of each sentence (2026-11-15)"]
+note = "Every Modern signed by 12-06 carries the 'every plural' front note; the marks themselves were not re-counted here."
+
+[[decision]]
+id = "D-035"
+date = 2026-11-18
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "Every book is modernized to the same level, however plain the author."
+source = "memory modern-level-all-books (All of Grace redraft)"
+doc = "MODERN-ENGLISH-RULES.md"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-036"
+date = 2026-11-18
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Keep the author's word for a person; never substitute a description; apply only the exact wording of the chosen option."
+source = "memory dated-terms-for-people (All of Grace ch. 8)"
+doc = "MODERN-ENGLISH-RULES.md#3-words"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-037"
+date = 2026-11-21
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Modern: 'Catholic Church' capitalized only for Rome, the catholic/universal church lowercase. Classic: as printed."
+source = "Vikunja Editor decisions #43 (Domestical Duties); memory catholic-church-capitals"
+doc = "MODERN-ENGLISH-RULES.md#3-words"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-038"
+date = 2026-11-22
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "Old place names stay, with today's name in brackets after: Norliche [Northleach]."
+source = "Vikunja Editor decisions #62 (The Surest Way, PR #244); memory place-names-modern"
+doc = "MODERN-ENGLISH-RULES.md#8-the-two-editions"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-039"
+date = 2026-11-23
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Latin readings and Latin-based fixes are Claude's calls, recorded with reasons; never editor cards."
+source = "Vikunja #339 (Institutes); memory latin-decisions-mine"
+doc = "EDITION-RULES.md#2-the-as-printed-layer-verbatim"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-040"
+date = 2026-11-23
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Print body 10.5pt Libertinus Serif; trim 5.5x8.5, large sets of volumes 6x9."
+source = "EDITION-RULES §4; memory institutes-latin-correction"
+doc = "EDITION-RULES.md#4-typesetting"
+check = ""
+back_apply = "none"
+pending = []
+note = "Kept at 11pt by the same decision: Brooks's two, Christian Economy, the 1689 Confession; Domestical Duties stays 5.5x8.5."
+
+[[decision]]
+id = "D-041"
+date = 2026-11-24
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "The Modern prints Yahweh where the author writes Jehovah and in our glosses of the name; the Classic keeps Jehovah."
+source = "Vikunja Editor decisions #167 (Institutes Modern Q12); books PR #254; memory modern-yahweh"
+doc = "MODERN-ENGLISH-RULES.md#7b-wordings-the-editor-settled"
+check = ""
+back_apply = "on-editor-word"
+pending = [
+  "charles-spurgeon/all-of-grace/modern",
+  "william-perkins/christian-economy/modern",
+  "william-gouge/domestical-duties/modern",
+  "jonathan-edwards/religious-affections/modern",
+  "jonathan-edwards/sinners-in-the-hands-of-an-angry-god/modern",
+  "richard-sibbes/the-glorious-feast-of-the-gospel/modern",
+]
+note = "'Jehovah' in chapters/modern at the signed Modern tags: All of Grace 1, Christian Economy 1, Domestical Duties 2, Religious Affections 5, Sinners 2, Glorious Feast 4. The editor: 'I will go back and change those at a later date'."
+
+[[decision]]
+id = "D-042"
+date = 2026-11-29
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Every edition has a year (the date signed in the book) and a reader's description in publishing.toml before its first release."
+source = "memory site-year-description; colophon 0.66.0 site gate; books PR #265"
+doc = "EDITION-RULES.md#6-front-and-back-matter"
+check = "release.py gate_site"
+back_apply = "now"
+pending = []
+
+[[decision]]
+id = "D-043"
+date = 2026-11-29
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "A Modern cover's back quotes the Modern wording of the same passage."
+source = "memory keach-1689-witness (Keach); PR #246"
+doc = "MODERN-ENGLISH-RULES.md#8-the-two-editions"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-044"
+date = 2026-11-30
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "'Things indifferent' stays: readers today know what it means."
+source = "MODERN-ENGLISH-RULES §3.6 table"
+doc = "MODERN-ENGLISH-RULES.md#3-words"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-045"
+date = 2026-12-01
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Covers carry no transparency: plates through plate:, opaque art only, no alpha; check the PDF for /SMask, /ca < 1."
+source = "memory cover-no-transparency, cover-followups"
+doc = "EDITION-RULES.md#6-front-and-back-matter"
+check = ""
+back_apply = "next-revision"
+pending = []
+note = "Simon Magus's released cover left as it is (the editor, 2026-11-15). Every other book was re-signed after the 11-13 cover fix. Calvin's vignette alpha was a TODO for when its covers were made: not re-verified here."
+
+[[decision]]
+id = "D-046"
+date = 2026-12-01
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "A point the Classic carries only in a margin-note footnote comes into the Modern body."
+source = "memory modern-margin-points-in-body (The Bruised Reed)"
+doc = "MODERN-ENGLISH-RULES.md#9-footnotes-margin-points-and-lists"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-047"
+date = 2026-12-01
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Proofread ceiling: top 15% + one random 5%; no full reads of text or images without a yes to a cost estimate."
+source = "memory token-budget-rules"
+doc = "EDITION-RULES.md#5-proofread"
+check = ""
+back_apply = "none"
+pending = []
+supersedes = ["D-002 second random 5% (EDITION-RULES §5 before 12-06)"]
+note = "Refined 2026-12-04: Classic text recovery is outside the ceiling."
+
+[[decision]]
+id = "D-048"
+date = 2026-12-02
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "Modern review standard: drafter Opus or Codex (editor picks); one sample read top 15% + 5%; GPU proofread; meaning check high-only."
+source = "memory modern-review-standard; skill PR #277"
+doc = "MODERN-ENGLISH-RULES.md#6-making-it"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-049"
+date = 2026-12-03
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "Every footnote marker in the Modern goes at the end of the sentence or quotation it refers to."
+source = "memory modern-footnote-markers-end (The Bruised Reed Modern, PR #280; unreleased swept in #281, #282)"
+doc = "MODERN-ENGLISH-RULES.md#9-footnotes-margin-points-and-lists"
+check = "work/the-bruised-reed-modern/fnend.py (dry run; not in the repo)"
+back_apply = "next-revision"
+pending = [
+  "william-gouge/domestical-duties/modern",
+  "thomas-brooks/precious-remedies-against-satans-devices/modern",
+  "thomas-watson/a-divine-cordial/modern",
+  "jonathan-edwards/religious-affections/modern",
+  "william-perkins/christian-economy/modern",
+  "john-owen/the-mortification-of-sin/modern",
+  "john-bunyan/the-pilgrims-progress/modern",
+  "john-owen/of-temptation/modern",
+  "jonathan-edwards/sinners-in-the-hands-of-an-angry-god/modern",
+]
+applied = ["john-bunyan/the-resurrection-of-the-dead/modern", "john-calvin/institutes-of-the-christian-religion/modern", "benjamin-keach/the-gospel-ministers-maintenance-vindicated/modern", "richard-sibbes/the-bruised-reed/modern"]
+supersedes = ["label-note marker on the first word of its sentence (editor 2026-12-01, Bruised Reed / Resurrection brief)"]
+note = "fnend.py dry run 12-03 (upper bounds): Domestical Duties ~3,150, Precious Remedies 715, Cordial 133, RA 65, Economy 63, Mortification 15 (also owen-on-sin), Pilgrim's 5, Of Temptation 1, Sinners 1. The editor: unreleased now, released at their next revision."
+
+[[decision]]
+id = "D-050"
+date = 2026-12-04
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Lists right first time: '?' settled, sequences unbroken, Modern levels = Classic, #linebreak points indented, list pages rendered."
+source = "memory lists-right-first-time (The Bruised Reed, PRs #280/#281)"
+doc = "EDITION-RULES.md#4-typesetting"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-051"
+date = 2026-12-05
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Running heads: <short> labels for every chapter or none; in a volume of works, left = the work, right = chapter; no section heads, no same title on a spread."
+source = "memory volume-running-heads (A Surprising Work of God); PRs #292, #298; handoff-2026-12-06"
+doc = "EDITION-RULES.md#4-typesetting"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-052"
+date = 2026-12-05
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "No chapter ends on 1–4 lines alone on its last page."
+source = "PR #287 (The Bruised Reed, a page holding only 'Amen.'); page-fit skill; print_check.page_layout_faults"
+doc = "EDITION-RULES.md#4-typesetting"
+check = "print_check.page_layout_faults (warning only)"
+back_apply = "none"
+pending = []
+supersedes = ["EDITION-RULES §4 '2-4 lines' (wording slip)"]
+
+[[decision]]
+id = "D-053"
+date = 2026-12-06
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Pieces under about 15,000 words get one Sonnet proofread instead of the GPU pass."
+source = "memory short-texts-claude-proofread"
+doc = "EDITION-RULES.md#5-proofread"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-054"
+date = 2026-12-06
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "The Modern is drafted from the latest Classic: merge the Classic branch, diff of chapters/typ empty."
+source = "memory modern-review-standard (12-06 addition)"
+doc = "MODERN-ENGLISH-RULES.md#6-making-it"
+check = ""
+back_apply = "none"
+pending = []
+
+# ---------------------------------------------------------------------------------------------
+# Book decisions
+# ---------------------------------------------------------------------------------------------
+
+[[decision]]
+id = "D-101"
+date = 2026-11-01
+by = "editor"
+scope = "charles-spurgeon/all-of-grace"
+edition = "classic"
+rule = "Base: the 1886 printing (our Kraken reading); CCEL is a witness."
+source = "memory all-of-grace-rebase-1886 (PR #137)"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-102"
+date = 2026-11-01
+by = "editor"
+scope = "john-bunyan/grace-abounding"
+edition = "classic"
+rule = "Base: the 1688 edition, Bunyan's last revision; passages it cut are kept from the earlier edition; Scripture in his wording."
+source = "memory grace-abounding-kraken-1688, wording-close-to-originals (PR #150)"
+doc = "EDITION-RULES.md#3-the-reading-edition"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-103"
+date = 2026-11-05
+by = "editor"
+scope = "john-owen/of-temptation"
+edition = "classic"
+rule = "Base: 1658 TCP; each wording difference from Goold goes to whichever reads better in modern English; Owen's errata win."
+source = "memory of-temptation-1658-plan, of-temptation-wording-rule"
+doc = "EDITION-RULES.md#3-the-reading-edition"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-104"
+date = 2026-11-09
+by = "editor"
+scope = "john-owen/owen-on-sin"
+edition = "classic"
+rule = "Of Temptation and The Mortification of Sin print together as 'Owen on Sin' (Of Temptation first, cover in both colours); neither prints alone; Indwelling Sin prints alone."
+source = "memory owen-sin-trilogy (2026-11-05, 2026-11-09)"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-105"
+date = 2026-11-07
+by = "editor"
+scope = "william-gouge/domestical-duties"
+edition = "classic"
+rule = "The 1622 print's paragraph break before an italic doctrine after 'teacheth us, that' stays (about 71)."
+source = "memory gouge-doctrine-breaks"
+doc = "EDITION-RULES.md#4-typesetting"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-106"
+date = 2026-11-09
+by = "editor"
+scope = "john-owen/indwelling-sin"
+edition = "classic"
+rule = "Saviours or Believers → Deliverers (from the earlier edition); 'any thing', 'every one' kept as printed."
+source = "EDITION-RULES §3"
+doc = "EDITION-RULES.md#3-the-reading-edition"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-107"
+date = 2026-11-14
+by = "editor"
+scope = "john-owen/the-mortification-of-sin"
+edition = "both"
+rule = "Base: the 1668 TCP (A53715); Modern wordings settled: 'unsettles', 'takes blow after blow', 'effectual' (14:20), 'As a Means, by Removing the Contrary'."
+source = "memory modern-english-edition; MODERN-ENGLISH-RULES §7b"
+doc = "MODERN-ENGLISH-RULES.md#7b-wordings-the-editor-settled"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-108"
+date = 2026-11-15
+by = "editor"
+scope = "jonathan-edwards/sinners-in-the-hands-of-an-angry-god"
+edition = "modern"
+rule = "¶21 keeps Edwards's quoted 'laugh' and 'mock' (Prov 1:26), not the BSB's."
+source = "MODERN-ENGLISH-RULES §7b"
+doc = "MODERN-ENGLISH-RULES.md#7b-wordings-the-editor-settled"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-109"
+date = 2026-11-15
+by = "editor"
+scope = "thomas-gouge/the-surest-way-of-thriving"
+edition = "modern"
+rule = "'thy flesh' stays 'flesh' (ch. 11, 14); 'owned him' → 'was not ashamed of him' (2 Tim 1:16)."
+source = "MODERN-ENGLISH-RULES §7b; memory modern-english-edition"
+doc = "MODERN-ENGLISH-RULES.md#7b-wordings-the-editor-settled"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-110"
+date = 2026-11-15
+by = "editor"
+scope = "anonymous/the-anatomy-of-simon-magus"
+edition = "classic"
+rule = "Grammar modernization on (the one book with it); its released cover's transparency is left as it is."
+source = "EDITION-RULES §3; memory cover-followups"
+doc = "EDITION-RULES.md#3-the-reading-edition"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-111"
+date = 2026-11-18
+by = "editor"
+scope = "charles-spurgeon/all-of-grace"
+edition = "modern"
+rule = "'The negro said' stays (ch. 8); 'Hottentot' reworded as 'born and bred where the gospel was never heard'."
+source = "memory dated-terms-for-people"
+doc = "MODERN-ENGLISH-RULES.md#3-words"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-112"
+date = 2026-11-19
+by = "editor"
+scope = "john-bunyan/the-pilgrims-progress"
+edition = "modern"
+rule = "Bunyan's own verse modernized line for line, still rhyming; his songs and psalm verses stay as printed."
+source = "MODERN-ENGLISH-RULES §1.5"
+doc = "MODERN-ENGLISH-RULES.md#1-nothing-is-left-out"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-113"
+date = 2026-11-23
+by = "editor"
+scope = "john-calvin/institutes-of-the-christian-religion"
+edition = "both"
+rule = "Classic = Beveridge 1845 as printed (CCEL departures undone; US spelling kept); Modern on Beveridge corrected from the 1559 Latin; Latin and French published beside it, one volume at a time."
+source = "memory institutes-latin-correction (2026-11-22, 2026-11-23)"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-114"
+date = 2026-11-23
+by = "editor"
+scope = "john-calvin/institutes-of-the-christian-religion"
+edition = "both"
+rule = "Layout: no '(Beveridge's summary)' label; chapter titles in small capitals; space after each synopsis; Books III-IV French from the 1859 Meyrueis text, labelled."
+source = "memory institutes-latin-correction"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-115"
+date = 2026-11-24
+by = "editor"
+scope = "john-calvin/institutes-of-the-christian-religion"
+edition = "both"
+rule = "Beveridge's added references where Calvin only alludes stay; the corrected text gives Calvin's own 1559 references except slips proved by the quoted words."
+source = "Vikunja #340; memory institutes-latin-correction"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-116"
+date = 2026-11-24
+by = "editor"
+scope = "john-calvin/institutes-of-the-christian-religion"
+edition = "modern"
+rule = "'piety' everywhere; 'sense of Deity' kept; 'Virtues' kept; Yahweh; vol. 6 ends 'Praise to God' (the Classic 'END OF THE INSTITUTES.')."
+source = "Vikunja Editor decisions Q1, Q2, Q11, Q12 (#167), #175; memory institutes-latin-correction"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-117"
+date = 2026-11-29
+by = "editor"
+scope = "benjamin-keach/the-gospel-ministers-maintenance-vindicated"
+edition = "both"
+rule = "No foreword in either edition (a special edition later); site year 1681 from the recommendation; the ox cover rejected (vineyard, full wrap)."
+source = "memory keach-1689-witness"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-118"
+date = 2026-12-01
+by = "editor"
+scope = "richard-sibbes/the-bruised-reed"
+edition = "both"
+rule = "Base: the 1635 printing, Sibbes's last in his lifetime (1630 TCP the starting text); the 1658 chapter titles are not his. Modern back cover: adjusted modern Matt 12:20."
+source = "Vikunja #194, #199; memory sibbes-bruised-reed"
+doc = "EDITION-RULES.md#1-choosing-the-base"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-119"
+date = 2026-12-01
+by = "editor"
+scope = "john-bunyan/the-resurrection-of-the-dead"
+edition = "classic"
+rule = "The 1665 printing decides everything; TCP A30200 is only its transcription; the 1850 reprint and Offor are witnesses."
+source = "memory bunyan-resurrection"
+doc = "EDITION-RULES.md#2-the-as-printed-layer-verbatim"
+check = ""
+back_apply = "none"
+pending = []
+
+[[decision]]
+id = "D-120"
+date = 2026-12-05
+by = "editor"
+scope = "jonathan-edwards/a-surprising-work-of-god"
+edition = "both"
+rule = "One book everywhere (one paperback, one EPUB, one site entry, one signing); its three works stay separate source units never published alone. Cover: warm stone ground."
+source = "memory surprising-work-one-book, cover-color-apricot-reserved"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "Replaces the older order 'sign 3 books, release record, sign volume'. Apricot dawn is kept for a future book."
