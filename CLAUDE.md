@@ -20,7 +20,9 @@ cards, never only in a PR).
 **Who merges what:** Claude merges its own colophon PRs once checked, tags and publishes the
 colophon release, and merges the books "Pin colophon X.Y.Z" PR, without asking (the editor,
 2026-11-14 and 2026-11-18). Books PRs are the editor's to merge (2026-11-14), except the release
-speed-up PRs (colophon, books, commonwealpress), which Claude merges once verified (2026-12-06).
+speed-up PRs (colophon, books, commonwealpress) and the process-docs PRs (PROCESS.md, the
+templates, the rule files' wording, `decisions.toml`), which Claude merges once checked
+(2026-12-06); a new or changed editorial rule still goes to the editor as a card first.
 Pushing to an open PR's branch never needs asking (2026-11-15). Sign-off tags are the editor's
 alone.
 
