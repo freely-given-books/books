@@ -43,12 +43,25 @@
 #include "chapters/modern/ch04-the-saints-account.typ"
 #include "chapters/modern/ch05-the-saints-reward.typ"
 #include "chapters/modern/ch06-the-resurrection-of-the-wicked.typ"
+// running heads: chapter 7's title is too long for the head, so it has a short one; each later chapter
+// sets its own again, or it would carry chapter 7's
 #metadata[The Manner of the Rising of the Wicked] <short>
 #include "chapters/modern/ch07-the-manner-of-the-resurrection-of-the-wicked.typ"
+#metadata[The Book of Created Things] <short>
 #include "chapters/modern/ch08-the-book-of-the-creatures.typ"
+#metadata[The Book of God’s Remembrance] <short>
 #include "chapters/modern/ch09-the-book-of-gods-remembrance.typ"
+#metadata[The Book of the Law] <short>
 #include "chapters/modern/ch10-the-book-of-the-law.typ"
+#metadata[The Witnesses] <short>
 #include "chapters/modern/ch11-the-witnesses.typ"
-#include "chapters/modern/ch12-the-book-of-life.typ"
+// page fit: chapter 12 ended on five lines alone (p. 118); its letter spacing set so it falls well
+#[
+  #set text(tracking: -0.01em)
+  #metadata[The Book of Life] <short>
+  #include "chapters/modern/ch12-the-book-of-life.typ"
+]
+#metadata[The Sentence] <short>
 #include "chapters/modern/ch13-the-sentence.typ"
+#metadata[The Final Conclusion of the Whole World] <short>
 #include "chapters/modern/ch14-the-final-conclusion.typ"
