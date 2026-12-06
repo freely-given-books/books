@@ -1,5 +1,6 @@
 #import "@local/fgbooks:0.15.0": *
 #import "../../../scripts/outline_marks.typ": outline-marks
+#import "../../../scripts/part_running_heads.typ": part-running-heads
 
 // A Surprising Work of God in Modern English: the same print volume as a-surprising-work-of-god.typ (same order, same part pages), its text the three books' Modern English editions (chapters/modern), unchanged here (MODERN-ENGLISH-RULES.md).
 // A Surprising Work of God: a print volume of three of the books, in the order Edwards wrote them: A
@@ -16,6 +17,9 @@
 
 // the outline of The Distinguishing Marks: every level full width, each numbered point marked by its level
 #show: outline-marks
+
+// the left-hand running head names the work the page is in (the editor, 2026-12-05), not the volume
+#show: part-running-heads
 
 = A Faithful Narrative of the Surprising Work of God
 
