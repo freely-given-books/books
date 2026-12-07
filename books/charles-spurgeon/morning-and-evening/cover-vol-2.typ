@@ -6,9 +6,18 @@
 #let palette = (ground: rgb("#D9E9F3"), panel: rgb("#A6C9E0"), ink: rgb("#123049"),
   rule: rgb("#24557C"), subtitle: rgb("#2A2A2A"))
 
-#panel-cover(
-  title: [Evening by Evening],
+// cover(): the Classic's (below); cover-vol-2-modern.typ calls it with the Modern English
+// edition's label, subtitle and back
+#let cover(
+  edition: none,
   subtitle: [Readings at Eventide for the Family or the Closet],
+  epigraph: [When the noise and turmoil of the day are over, it is sweet to commune with God:
+    the cool and calm of eventide agree most delightfully with prayer and praise.],
+  epigraph-source: [From the Preface],
+) = panel-cover(
+  title: [Evening by Evening],
+  subtitle: subtitle,
+  edition: edition,
   author: [C. H. Spurgeon],
   spine-author: [Spurgeon],
   pages: 380,
@@ -16,7 +25,8 @@
   trim-height: 9in,
   palette: palette,
   base: "sky",
-  epigraph: [When the noise and turmoil of the day are over, it is sweet to commune with God:
-    the cool and calm of eventide agree most delightfully with prayer and praise.],
-  epigraph-source: [From the Preface],
+  epigraph: epigraph,
+  epigraph-source: epigraph-source,
 )
+
+#cover()

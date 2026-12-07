@@ -111,19 +111,14 @@ def LAYOUT(root):
 EPUB = {"title": "Morning and Evening", "author": "Charles Spurgeon",
         "file": "morning-and-evening.epub", "front": "ebook-front.html", "cover": "cover.typ",
         "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-# The Modern English edition is Morning by Morning only for now (the Evening's Modern comes
-# later): its EPUB takes only the Morning preface and the 366 mornings, by naming each layout
-# file ("files": path prefixes, so a whole name selects one file), its text from chapters/modern.
-# When the Evening's Modern is done, drop "files" (and set the title) for the combined book.
-MODERN_FILES = ["front/preface-morning"] + [
-    f"readings/{m:02d}{d:02d}-morning"
-    for m, days in enumerate([31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31], 1)
-    for d in range(1, days + 1)]
-EPUB["modern"] = {"chapters": "chapters/modern", "title": "Morning by Morning",
-                  "file": "morning-and-evening-vol-1-modern.epub", "files": MODERN_FILES,
-                  "cover": "cover-vol-1-modern.typ", "front": "ebook-front-modern.html"}
-# vol-1 Morning by Morning, vol-2 Evening by Evening (written by make_volumes.py); the Modern
-# English vol-1 (make_volumes.py too)
+# The Modern English edition: one combined ebook, Morning and Evening, as the Classic (print is two
+# volumes, ebook and web one book; the editor, 2026-12-06): both prefaces and the 732 readings day
+# by day, its text from chapters/modern.
+EPUB["modern"] = {"chapters": "chapters/modern", "title": "Morning and Evening",
+                  "file": "morning-and-evening-modern.epub",
+                  "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}
+# vol-1 Morning by Morning, vol-2 Evening by Evening (written by make_volumes.py), and the Modern
+# English vol-1 and vol-2 (make_volumes.py too)
 PRINT = ["morning-and-evening-vol-1.typ", "morning-and-evening-vol-2.typ",
-         "morning-and-evening-vol-1-modern.typ"]
-COVERS = ["cover-vol-1.typ", "cover-vol-2.typ", "cover-vol-1-modern.typ"]
+         "morning-and-evening-vol-1-modern.typ", "morning-and-evening-vol-2-modern.typ"]
+COVERS = ["cover-vol-1.typ", "cover-vol-2.typ", "cover-vol-1-modern.typ", "cover-vol-2-modern.typ"]

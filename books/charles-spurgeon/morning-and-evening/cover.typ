@@ -6,9 +6,15 @@
 #let palette = (ground: rgb("#D9E9F3"), panel: rgb("#A6C9E0"), ink: rgb("#123049"),
   rule: rgb("#24557C"), subtitle: rgb("#2A2A2A"))
 
-#panel-cover(
+// cover(): the Classic's (below); cover-modern.typ calls it with the Modern English label
+#let cover(
+  edition: none,
+  epigraph: [The morning is the gate of the day, and should be well guarded with prayer.],
+  epigraph-source: [From the Preface to Morning by Morning],
+) = panel-cover(
   title: [Morning and Evening],
   subtitle: [Daily Readings],
+  edition: edition,
   author: [C. H. Spurgeon],
   spine-author: [Spurgeon],
   pages: 380,
@@ -16,6 +22,8 @@
   trim-height: 9in,
   palette: palette,
   base: "sky",
-  epigraph: [The morning is the gate of the day, and should be well guarded with prayer.],
-  epigraph-source: [From the Preface to Morning by Morning],
+  epigraph: epigraph,
+  epigraph-source: epigraph-source,
 )
+
+#cover()
