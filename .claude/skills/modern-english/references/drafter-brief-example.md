@@ -135,6 +135,12 @@ head changed); no straight quotes: `grep -n "[\"']" chapters/modern/*.typ`; no a
 `grep -nwiE 'hath|doth|thou|thee|thy|ye|unto|betwixt|asunder|whilst|amongst|thereof|wherein|whereby|yea|nay|saith|[a-z]+eth' chapters/modern/*.typ`
 (each remaining hit justified: a Latin word, a name, "teeth").
 
+Before drafting each passage (rules 2.6, 3.10–3.12, 4.5, 5.6, 5.7; the editor, 2026-12-06, #234): list the
+words the prose quotes back from a Bible text, hymn or allusion and keep them the same in both (the refrain
+check); repeat a word the author repeats; leave current words alone (therefore/hence/then stay at his
+conclusions); archaic "even" → "in the same way" / "that is" / "just as"; want → need only where it means lack;
+mark you⁺ inside quotations too; no "…" inside a Scripture quotation.
+
 ## Reply
 
 Short (under 300 words): files written; the checker's final output; every Scripture place where you adjusted the
