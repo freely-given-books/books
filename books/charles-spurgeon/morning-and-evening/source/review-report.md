@@ -3,7 +3,7 @@
 | kind | count |
 | --- | --- |
 | spacing | 2002 |
-| emendation | 872 |
+| emendation | 873 |
 | spelling | 717 |
 | punctuation | 625 |
 | grammar | 7 |
@@ -789,6 +789,7 @@
 - [readings/1126-morning.typ] to - morrow → tomorrow
 - [readings/1126-morning.typ] to - day → today
 - [readings/1126-evening.typ] iv → 4
+- [readings/1126-evening.typ] Ziona → Zion
 - [readings/1127-morning.typ] iii → 3
 - [readings/1127-evening.typ] i → 1
 - [readings/1128-morning.typ] to - day → today

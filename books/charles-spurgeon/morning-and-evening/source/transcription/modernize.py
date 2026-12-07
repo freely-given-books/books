@@ -178,6 +178,10 @@ WORDING = [
     # (Classic suspects) Feb 16 am: the page's ellipsis of two spaced points, in the edition's
     # form
     ("readings/0216-morning.typ", "#emph[learned] . . to be content", "#emph[learned]... to be content"),
+    # (card #235, the editor 12-07, option 1) Nov 26 pm: "O Ziona" in both 1868 printings, London
+    # and New York; a printer's slip for Zion ("her desolations" follows; Spurgeon nowhere else
+    # writes "Ziona"). Orig keeps it as printed.
+    ("readings/1126-evening.typ", "O Ziona, the beautiful", "O Zion, the beautiful"),
 ]
 
 # the verse line's reference with the book's name in full (the editor, card 429 item 1,
