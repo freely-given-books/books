@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Michael and his angels fought against the dragon; and the dragon fought and his angels.”]]
 
-#text-ref[Rev 12:7]
+#text-ref[Revelation 12:7]
 
 War always will rage between the two great sovereignties until one or other be crushed. Peace between good and evil is an impossibility; the very pretense of it would, in fact, be the triumph of the powers of darkness. #emph[Michael will always fight]\; his holy soul is vexed with sin, and will not endure it. Jesus will always be the dragon’s foe, and that not in a quiet sense, but actively, vigorously, with full determination to exterminate evil. All His servants, whether angels in heaven or messengers on earth, will and must fight; they are born to be warriors — at the cross they enter into covenant never to make truce with evil; they are a warlike company, firm in defense and fierce in attack. The duty of every soldier in the army of the Lord is daily, with all his heart, and soul, and strength, to fight against the dragon.
 

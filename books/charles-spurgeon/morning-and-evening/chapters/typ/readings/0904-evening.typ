@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Just balances, just weights, a just ephah, and a just hin, shall ye have.”]]
 
-#text-ref[Lev 19:36]
+#text-ref[Leviticus 19:36]
 
 Weights, and scales, and measures, were to be all according to the standard of justice. Surely no Christian man will need to be reminded of this in his business, for if righteousness were banished from all the world beside, it should find a shelter in believing hearts. There are, however, other balances which weigh moral and spiritual things, and these often need examining. We will call in the officer tonight.
 

@@ -4,7 +4,7 @@
 
 #text-line[#emph[“The king’s garden”.]]
 
-#text-ref[Nehemiah ii i. 15]
+#text-ref[Nehemiah 3:15]
 
 Mention of the king’s garden by Nehemiah brings to mind the #emph[paradise] which the King of kings prepared for Adam. Sin has utterly ruined that fair abode of all delights, and driven forth the children of men to till the ground, which yields thorns and briers unto them. My soul, remember the fall, for it was #emph[thy] fall. Weep much, because the Lord of love was so shamefully ill-treated by the head of the human race, of which thou art a member, as undeserving as any. Behold how dragons and demons dwell on this fair earth, which once was a garden of delights.
 

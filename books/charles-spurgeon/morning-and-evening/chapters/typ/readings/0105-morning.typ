@@ -4,7 +4,7 @@
 
 #text-line[#emph[“And God saw the light, that it was good: and God divided the light from the darkness.”]]
 
-#text-ref[Gen 1:4]
+#text-ref[Genesis 1:4]
 
 Light might well be good, since it sprang from that fiat of goodness, “Let there be light.” We who enjoy it, should be more grateful for it than we are, and see more of God in it and by it. Light #emph[physical] is said by Solomon to be sweet, but #emph[gospel] light is infinitely more precious, for it reveals eternal things, and ministers to our immortal natures. When the Holy Spirit gives us #emph[spiritual] light, and opens our eyes to behold the glory of God in the face of Jesus Christ, we behold sin in its true colors, and ourselves in our real position; we see the Most Holy God as He reveals Himself, the plan of mercy as He propounds it, and the world to come as the Word describes it. Spiritual light has many beams and prismatic colors, but whether they be knowledge, joy, holiness, or life, all are divinely good. If the light received be thus good, what must the #emph[essential] light be, and how glorious must be the place where He reveals Himself! O Lord, since light is so good, give us more of it, and more of Thyself, the true light.
 

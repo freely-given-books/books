@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Trust in Him at all times.”]]
 
-#text-ref[Ps 62:8]
+#text-ref[Psalm 62:8]
 
 Faith is as much the rule of temporal as of spiritual life. We ought to have faith in God for our earthly affairs as well as for our heavenly business. It is only as we learn to trust in God for the supply of all our daily need that we shall live above the world. We are not to be idle; #emph[that] would show we did #emph[not] trust in God, who worketh hitherto, but in the devil, who is the father of idleness. We are not to be imprudent or rash; that were to trust chance, and not the living God, who is a God of economy and order. Acting in all prudence and uprightness, we are to rely simply and entirely upon the Lord at all times.
 

@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Girt about the paps with a golden girdle.”]]
 
-#text-ref[Rev 1:13]
+#text-ref[Revelation 1:13]
 
 “One like unto the Son of Man” appeared to John in Patmos, and the beloved disciple marked that he wore a girdle of gold. A #emph[girdle], for Jesus never was ungirt while upon earth; but stood always ready for service, and now before the eternal throne He stays not His holy ministry, but as a priest is girt about with “the curious girdle of the ephod.” Well is it for us that He has not ceased to fulfill His offices of love for us, since this is one of our choicest safeguards that He ever liveth to make intercession for us. Jesus is never an idler; His garments are never loose, as though His offices were ended; He diligently carries on the cause of His people. A #emph[golden girdle], to manifest the superiority of His service, the royalty of His person, the dignity of His state, the glory of His reward. No longer does He cry out of the dust, but He pleads with authority, a King as well as a Priest. Safe enough is our cause in the hands of our enthroned Melchisedek.
 

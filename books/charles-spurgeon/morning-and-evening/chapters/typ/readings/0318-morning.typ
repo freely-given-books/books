@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Ye are all the children of God by faith in Christ Jesus.”]]
 
-#text-ref[Gal 3:26]
+#text-ref[Galatians 3:26]
 
 The #emph[fatherhood of God is common to all His children]. Ah! Little-faith, you have often said, “O that I had the courage of Great-heart, that I could wield His sword and be as valiant as He! But, alas, I stumble at every straw, and a shadow makes me afraid.” List thee, Little-faith. Great-heart is God’s child, and you are God’s child too; and Great-heart is not one whit more God’s child than you are. Peter and Paul, the highly-favored apostles, were of the family of the Most High; and so are you also; the weak Christian is as much a child of God as the strong one.
 

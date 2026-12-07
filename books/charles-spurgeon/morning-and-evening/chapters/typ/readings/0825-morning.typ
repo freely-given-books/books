@@ -4,7 +4,7 @@
 
 #text-line[#emph[“His fruit was sweet to my taste.”]]
 
-#text-ref[Song 2:3]
+#text-ref[Song of Solomon 2:3]
 
 Faith, in the Scripture, is spoken of under the emblem of all the senses. It is #emph[sight]. “Look unto Me, and be ye saved.” It is #emph[hearing]. “Hear, and your soul shall live.” Faith is #emph[smelling]. “All thy garments smell of myrrh, and aloes, and cassia;” “Thy name is ointment poured forth.” Faith is spiritual #emph[touch]. By this faith the woman came behind and touched the hem of Christ’s garment, and by this we handle the things of the good word of life. Faith is equally the spirit’s #emph[taste]. “How sweet are Thy words to my taste! yea, sweeter than honey to my lips.” “Except a man eat my flesh,” saith Christ, “and drink my blood, there is no life in him.”
 

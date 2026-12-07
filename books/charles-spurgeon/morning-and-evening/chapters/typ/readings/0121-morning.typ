@@ -4,7 +4,7 @@
 
 #text-line[#emph[“And so all Israel shall be saved.”]]
 
-#text-ref[Rom 11:26]
+#text-ref[Romans 11:26]
 
 When Moses sang at the Red Sea, it was his joy to know that #emph[all] Israel were safe. Not a drop of spray fell from that solid wall until the last of God’s Israel had safely planted his foot on the other side the flood. That done, immediately the floods dissolved into their proper place again, but not till then. Part of that song was, “Thou in thy mercy hast led forth the people which thou hast redeemed.” In the last time, when the elect shall sing the song of Moses, the servant of God, and of the Lamb, it shall be the boast of Jesus, “Of all whom thou hast given me, I have lost none.” In heaven there shall not be a vacant throne.
 

@@ -4,7 +4,7 @@
 
 #text-line[#emph[“No weapon that is formed against thee shall prosper.”]]
 
-#text-ref[Isa 54:17]
+#text-ref[Isaiah 54:17]
 
 This day is notable in English history for two great deliverances wrought by God for us. On this day the plot of the Papists to destroy our Houses of Parliament was discovered, 1605.
 

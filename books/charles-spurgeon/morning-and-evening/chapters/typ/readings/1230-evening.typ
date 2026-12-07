@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Knowest thou not that it will be bitterness in the latter end?”]]
 
-#text-ref[2 Sam 2:26]
+#text-ref[2 Samuel 2:26]
 
 If, O my reader! thou art merely a professor, and not a possessor of the faith that is in Christ Jesus, the following lines are a true sketch of thine end.
 

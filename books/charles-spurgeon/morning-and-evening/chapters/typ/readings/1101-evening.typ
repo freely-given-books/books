@@ -4,7 +4,7 @@
 
 #text-line[#emph[“And knew not until the flood came, and took them all away; so shall also the coming of the Son of man be.”]]
 
-#text-ref[Matt 24:39]
+#text-ref[Matthew 24:39]
 
 Universal was the doom; neither rich nor poor escaped: the learned and the illiterate, the admired and the abhorred, the religious and the profane, the old and the young, all sank in one common ruin. Some had doubtless ridiculed the patriarch — where now their merry jests? Others had threatened him for his zeal, which they counted madness — where now their boastings and hard speeches? The critic who judged the old man’s work is drowned in the same sea which covers his sneering companions. Those who spoke patronizingly of the good man’s fidelity to his convictions, but shared not in them, have sunk to rise no more, and the workers who for pay helped to build the wondrous ark, are all lost also. The flood swept them #emph[all] away, and made no single exception. Even so, out of Christ, final destruction is sure to every man of woman born; no rank, possession, or character, shall suffice to save a single soul who has not believed in the Lord Jesus. My soul, behold this wide-spread judgment, and tremble at it.
 

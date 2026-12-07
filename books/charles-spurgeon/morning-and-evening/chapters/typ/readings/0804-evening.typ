@@ -4,7 +4,7 @@
 
 #text-line[#emph[“I smote you with blasting, and with mildew, and with hail, in all the labors of your hands.”]]
 
-#text-ref[Hag 2:17]
+#text-ref[Haggai 2:17]
 
 How destructive is the hail to the standing crops, beating out the precious grain upon the ground! How grateful ought we to be when the corn is spared so terrible a ruin! Let us offer unto the Lord thanksgiving. Even more to be dreaded are those mysterious destroyers, smut, bunt, rust, and mildew. These turn the ear into a mass of soot, or render it putrid, or dry up the grain, and all in a manner so beyond all human control, that the farmer is compelled to cry, “This is the finger of God.” Innumerable minute fungi cause the mischief, and were it not for the goodness of God, the rider on the black horse would soon scatter famine over the land. Infinite mercy spares the food of men, but in view of the active agents which are ready to destroy the harvest, right wisely are we taught to pray, “Give us this day our daily bread.” The curse is abroad; we have constant need of the blessing. When blight and mildew come, they are chastisements from heaven, and men must learn to bear the rod, and Him that hath appointed it.
 

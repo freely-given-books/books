@@ -4,7 +4,7 @@
 
 #text-line[#emph[“But all the Israelites went down to the Philistines, to sharpen every man his share, and his colter, and his ax, and his mattock.”]]
 
-#text-ref[1 Sam 13:20]
+#text-ref[1 Samuel 13:20]
 
 We are engaged in a great war with the Philistines of evil. #emph[Every weapon within our reach must be used]. Preaching, teaching, praying, giving, all must be brought into action, and talents which have been thought too mean for service must now be employed. Colter, and ax, and mattock, may all be useful in slaying Philistines: rough tools may deal hard blows, and killing need not be elegantly done, so long as it is done effectually. Each moment of time, in season or out of season; each fragment of ability, educated or untutored; each opportunity, favorable or unfavorable, must be used, for our foes are many and our force but slender.
 

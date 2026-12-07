@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Have mercy upon me, O God.”]]
 
-#text-ref[Ps 51:1]
+#text-ref[Psalm 51:1]
 
 When Dr. Carey was suffering from a dangerous illness, the inquiry was made, “If this sickness should prove fatal, what passage would you select as the text for your funeral sermon?” He replied, “O, I feel that such a poor sinful creature is unworthy to have anything said about him; but, if a funeral sermon must be preached, let it be from the words, ‘Have mercy upon me, O God, according to Thy loving-kindness; according unto the multitude of Thy tender mercies blot out my transgressions.’” In the same spirit of humility, he directed in his will that the following inscription, and nothing more, should be cut on his gravestone:—
 

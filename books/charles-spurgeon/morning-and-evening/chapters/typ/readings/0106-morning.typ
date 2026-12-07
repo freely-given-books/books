@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Casting all your care upon Him; for He careth for you.”]]
 
-#text-ref[1 Pet 5:7]
+#text-ref[1 Peter 5:7]
 
 It is a happy way of soothing sorrow when we can feel — “#smallcaps[HE] careth for #emph[me].” Christian! do not dishonor your religion by always wearing a brow of care; come, cast your burden upon your Lord. You are staggering beneath a weight which your Father would not feel. What seems to you a crushing burden, would be to Him but as the small dust of the balance. Nothing is so sweet as to
 

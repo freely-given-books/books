@@ -4,7 +4,7 @@
 
 #text-line[#emph[“His head is as the most fine gold, His locks are bushy, and black as a raven.”]]
 
-#text-ref[Solomon’s Song 5:11]
+#text-ref[Song of Solomon 5:11]
 
 Comparisons all fail to set forth the Lord Jesus, but the spouse uses the best within her reach. By #emph[the head] of Jesus we may understand His deity, “for the head of Christ is God;” and then the ingot of purest gold is the best conceivable metaphor, but all too poor to describe one so precious, so pure, so dear, so glorious. Jesus is not a grain of gold, but a vast globe of it, a priceless mass of treasure such as earth and heaven cannot excel. The creatures are mere iron and clay; they all shall perish like wood, hay, and stubble; but the ever-living Head of the creation of God shall shine on forever and ever. In Him is no mixture, nor smallest taint of alloy. He is forever infinitely holy and altogether divine. #emph[The bushy locks] depict His manly vigor. There is nothing effeminate in our Beloved. He is the manliest of men. Bold as a lion, laborious as an ox, swift as an eagle. Every conceivable and inconceivable beauty is to be found in Him, though once He was despised and rejected of men.
 

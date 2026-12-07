@@ -4,7 +4,7 @@
 
 #text-line[#emph[“I will sing of mercy and judgment.”]]
 
-#text-ref[Ps 101:1]
+#text-ref[Psalm 101:1]
 
 Faith triumphs in trial. When Reason is thrust into the inner prison, with her feet made fast in the stocks, Faith makes the dungeon walls ring with her merry notes as she cries, “I will sing of mercy and of judgment. Unto Thee, O Lord, will I sing.” Faith pulls the black mask from the face of trouble, and discovers the angel beneath. Faith looks up at the cloud, and sees that
 

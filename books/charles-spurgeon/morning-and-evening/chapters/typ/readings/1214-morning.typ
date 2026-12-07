@@ -4,7 +4,7 @@
 
 #text-line[#emph[“They go from strength to strength.”]]
 
-#text-ref[Ps 84:7]
+#text-ref[Psalm 84:7]
 
 They go #emph[from strength to strength]. There are various renderings of these words, but all of them contain the idea of progress.
 

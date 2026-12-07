@@ -4,7 +4,7 @@
 
 #text-line[#emph[“I know their sorrows.”]]
 
-#text-ref[Exod 3:7]
+#text-ref[Exodus 3:7]
 
 The child is cheered as he sings, “This my father knows;” and shall not we be comforted as we discern that our dear Friend and tender soul-husband knows all about us?
 

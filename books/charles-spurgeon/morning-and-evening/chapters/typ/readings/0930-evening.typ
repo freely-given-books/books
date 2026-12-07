@@ -4,7 +4,7 @@
 
 #text-line[#emph[“A living dog is better than a dead lion.”]]
 
-#text-ref[Eccl 9:4]
+#text-ref[Ecclesiastes 9:4]
 
 Life is a precious thing, and in its humblest form it is superior to death. This truth is eminently certain in spiritual things. It is better to be the least in the kingdom of heaven, than the greatest out of it. The lowest degree of grace is superior to the noblest development of unregenerate nature. Where the Holy Ghost implants divine life in the soul, there is a precious deposit which none of the refinements of education can equal. The thief on the cross excels Cæsar on his throne; Lazarus among the dogs is better than Cicero among the senators; and the most unlettered Christian is in the sight of God superior to Plato. Life is the badge of nobility in the realm of spiritual things, and men without it are only coarser or finer specimens of the same lifeless material, needing to be quickened, for they are dead in trespasses and sins.
 

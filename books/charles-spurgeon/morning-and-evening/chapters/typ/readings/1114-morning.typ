@@ -4,7 +4,7 @@
 
 #text-line[#emph[“I will cut off them that worship and that swear by the Lord, and that swear by Malcham.”]]
 
-#text-ref[Zeph 1:5]
+#text-ref[Zephaniah 1:5]
 
 Such persons thought themselves safe because they were with both parties: they went with the followers of Jehovah, and bowed at the same time to Malcham. But duplicity is abominable with God, and hypocrisy his soul hateth. The idolater who distinctly gives himself to his false god, has one sin less than he who brings his polluted and detestable sacrifice unto the temple of the Lord, while his heart is with the world and the sins thereof. To hold with the hare and run with the hounds, is a dastard’s policy. In the common matters of daily life, a double-minded man is despised, but in religion he is loathsome to the last degree. The penalty pronounced in the verse before us is terrible, but it is well deserved; for how should divine justice spare the sinner, who knows the right, approves it, and professes to follow it, and all the while loves the evil, and gives it dominion in his heart?
 

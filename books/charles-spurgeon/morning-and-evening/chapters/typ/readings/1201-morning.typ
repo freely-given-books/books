@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Thou hast made summer and winter.”]]
 
-#text-ref[Ps 74:17]
+#text-ref[Psalm 74:17]
 
 My soul, begin this wintry month with thy God. The cold snows and the piercing winds all remind thee that He keeps His covenant with day and night, and tend to assure thee that He will also keep that glorious covenant which He has made with thee in the person of Christ Jesus. He who is true to His Word in the revolutions of the seasons of this poor sin-polluted world, will not prove unfaithful in His dealings with His own well-beloved Son.
 

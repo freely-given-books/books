@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Come unto Me.”]]
 
-#text-ref[Matt 11:28]
+#text-ref[Matthew 11:28]
 
 The cry of the Christian religion is the gentle word, “Come.” The Jewish law harshly said, “Go, take heed unto thy steps as to the path in which thou shalt walk. Break the commandments, and thou shalt perish; keep them, and thou shalt live.” The law was a dispensation of terror, which drove men before it as with a scourge; the gospel draws with bands of love. Jesus is the good Shepherd going before His sheep, bidding them follow Him, and ever leading them onwards with the sweet word, “Come.” The law repels; the gospel attracts. The law shows the distance which there is between God and man; the gospel bridges that awful chasm, and brings the sinner across it.
 

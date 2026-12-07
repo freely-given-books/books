@@ -4,7 +4,7 @@
 
 #text-line[#emph[“The Lord reigneth, let the earth rejoice.”]]
 
-#text-ref[Ps 97:1]
+#text-ref[Psalm 97:1]
 
 Causes for disquietude there are none so long as this blessed sentence is true. #emph[On earth] the Lord’s power as readily controls the rage of the wicked as the rage of the sea; His love as easily refreshes the poor with mercy as the earth with showers. Majesty gleams in flashes of fire amid the tempest’s horrors, and the glory of the Lord is seen in its grandeur in the fall of empires, and the crash of thrones. In all our conflicts and tribulations, we may behold the hand of the divine King.
 

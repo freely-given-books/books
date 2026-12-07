@@ -4,7 +4,7 @@
 
 #text-line[#emph[“He shall gather the lambs with His arm, and carry them in His bosom.”]]
 
-#text-ref[Isa 40:11]
+#text-ref[Isaiah 40:11]
 
 Who is He of whom such gracious words are spoken? He is #smallcaps[THE GOOD SHEPHERD]. #emph[Why] doth He carry the lambs in His bosom? Because #emph[He hath a tender heart, and any weakness at once melts His heart]. The sighs, the ignorance, the feebleness of the little ones of His flock draw forth His compassion. #emph[It is His office], as a faithful High Priest, to consider the weak. Besides, #emph[He purchased them with blood, they are His property]: He must and will care for #emph[that] which cost Him so dear. Then He is #emph[responsible for each lamb], bound by covenant engagements not to lose one. Moreover, #emph[they are all a part of His glory and reward].
 

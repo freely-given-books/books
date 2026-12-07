@@ -4,7 +4,7 @@
 
 #text-line[#emph[“I am crucified with Christ.”]]
 
-#text-ref[Gal 2:20]
+#text-ref[Galatians 2:20]
 
 The Lord Jesus Christ acted in what He did as a great public representative person, and His dying upon the cross was the virtual dying of all His people. Then all His saints rendered unto justice what was due, and made an expiation to divine vengeance for all their sins. The apostle of the Gentiles delighted to think that as one of Christ’s chosen people, he died upon the cross in Christ. He did more than believe this doctrinally, he accepted it confidently, resting his hope upon it. He believed that by virtue of Christ’s death, he had satisfied divine justice, and found reconciliation with God. Beloved, what a blessed thing it is when the soul can, as it were, stretch itself upon the cross of Christ, and feel, “I am dead; the law has slain me, and I am therefore free from its power, because in my Surety I have borne the curse, and in the person of my Substitute the whole that the law could do, by way of condemnation, has been executed upon me, for I am crucified with Christ.”
 

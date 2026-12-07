@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Godly sorrow worketh repentance.”]]
 
-#text-ref[2 Cor 7:10]
+#text-ref[2 Corinthians 7:10]
 
 Genuine, spiritual mourning for sin is #emph[the work of the Spirit of God]. Repentance is too choice a flower to grow in nature’s garden. Pearls grow naturally in oysters, but penitence never shows itself in sinners except divine grace works it in them. If thou hast one particle of real hatred for sin, God must have given it thee, for human nature’s thorns never produced a single fig. “That which is born of the flesh is flesh.”
 

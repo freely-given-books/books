@@ -4,7 +4,7 @@
 
 #text-line[#emph[“The love of Christ, which passeth knowledge.”]]
 
-#text-ref[Eph 3:19]
+#text-ref[Ephesians 3:19]
 
 The love of Christ in its sweetness, its fullness, its greatness, its faithfulness, passeth all human comprehension. Where shall language be found which shall describe His matchless, His unparalleled love toward the children of men? It is so vast and boundless that, as the swallow but skimmeth the water, and diveth not into its depths, so all descriptive words but touch the surface, while depths immeasurable lie beneath. Well might the poet say,
 

@@ -4,7 +4,7 @@
 
 #text-line[#emph[“And they heard a great voice from heaven saying unto them, Come up hither.”]]
 
-#text-ref[Rev 11:12]
+#text-ref[Revelation 11:12]
 
 Without considering these words in their prophetical connection, let us regard them as the invitation of our great Forerunner to His sanctified people. In due time there shall be heard “a great voice from heaven” to every believer, saying “Come up hither.” This should be to the saints #emph[the subject of joyful anticipation]. Instead of dreading the time when we shall leave this world to go unto the Father, we should be panting for the hour of our emancipation. Our song should be—
 

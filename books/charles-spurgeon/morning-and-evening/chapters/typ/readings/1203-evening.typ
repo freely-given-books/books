@@ -4,7 +4,7 @@
 
 #text-line[#emph[“The Lord mighty in battle.”]]
 
-#text-ref[Ps 24:8]
+#text-ref[Psalm 24:8]
 
 Well may our God be glorious in the eyes of His people, seeing that He has wrought such wonders for them, in them, and by them. #emph[For them], the Lord Jesus upon Calvary routed every foe, breaking all the weapons of the enemy in pieces by His finished work of satisfactory obedience; by His triumphant resurrection and ascension He completely overturned the hopes of hell, leading captivity captive, making a show of our enemies openly, triumphing over them by His cross. Every arrow of guilt which Satan might have shot at us is broken, for who can lay anything to the charge of God’s elect? Vain are the sharp swords of infernal malice, and the perpetual battles of the serpent’s seed, for in the midst of the church the lame take the prey, and the feeblest warriors are crowned.
 

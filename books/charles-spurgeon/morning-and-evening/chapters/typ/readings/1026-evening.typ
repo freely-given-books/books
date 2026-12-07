@@ -4,7 +4,7 @@
 
 #text-line[#emph[“All the rivers run into the sea; yet the sea is not full; unto the place from whence the rivers come, thither they return again.”]]
 
-#text-ref[Eccl 1:7]
+#text-ref[Ecclesiastes 1:7]
 
 Everything sublunary is on the move; time knows nothing of rest. The solid earth is a rolling ball, and the great sun himself a star obediently fulfilling its course around some greater luminary. Tides move the sea, winds stir the airy ocean, friction wears the rock: change and death rule everywhere. The sea is not a miser’s storehouse for a wealth of waters, for as by one force the waters flow into it, by another they are lifted from it. Men are born but to die: everything is hurry, worry, and vexation of spirit. Friend of the unchanging Jesus, what a joy it is to reflect upon thy changeless heritage! thy sea of bliss which will be forever full, since God Himself shall pour eternal rivers of pleasure into it. We seek an abiding city beyond the skies, and we shall not be disappointed.
 

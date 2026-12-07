@@ -4,7 +4,7 @@
 
 #text-line[#emph[“To whom belongest thou?”]]
 
-#text-ref[1 Sam 30:13]
+#text-ref[1 Samuel 30:13]
 
 No neutralities can exist in religion. We are either ranked under the banner of Prince Immanuel, to serve and fight His battles, or we are vassals of the black prince, Satan. “To whom belongest thou?”
 

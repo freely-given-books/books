@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Howl, fir tree; for the cedar is fallen.”]]
 
-#text-ref[Zech 11:2]
+#text-ref[Zechariah 11:2]
 
 When in the forest there is heard the crash of a falling oak, it is a sign that the woodman is abroad, and every tree in the whole company may tremble lest tomorrow the sharp edge of the ax should find it out. We are all like trees marked for the ax, and the fall of one should remind us that for every one, whether great as the cedar or humble as the fir, the appointed hour is stealing on apace. I trust we do not, by often hearing of death, become callous to it. May we never be like the birds in the steeple, which build their nests when the bells are tolling, and sleep quietly when the solemn funeral peals are startling the air. May we regard death as the most weighty of all events, and be sobered by its approach. It ill behooves us to sport while our eternal destiny hangs on a thread. The sword is out of its scabbard — let us not trifle; it is furbished, and the edge is sharp — let us not play with it. He who does not prepare for death is more than an ordinary fool, he is a madman. When the voice of God is heard among the trees of the garden, let fig tree and sycamore, and elm and cedar, alike hear the sound thereof.
 

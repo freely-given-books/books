@@ -4,7 +4,7 @@
 
 #text-line[#emph[“They shall sing in the ways of the Lord.”]]
 
-#text-ref[Ps 138:5]
+#text-ref[Psalm 138:5]
 
 The time when Christians begin to sing in the ways of the Lord is when they first lose their burden at the foot of the Cross. Not even the songs of the angels seem so sweet as the first song of rapture which gushes from the inmost soul of the forgiven child of God. You know how John Bunyan describes it. He says, when poor Pilgrim lost his burden at the Cross, he gave three great leaps, and went on his way singing—
 

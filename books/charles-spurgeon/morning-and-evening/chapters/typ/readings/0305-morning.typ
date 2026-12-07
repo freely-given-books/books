@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Let us not sleep, as do others.”]]
 
-#text-ref[1 Thess 5:6]
+#text-ref[1 Thessalonians 5:6]
 
 There are many ways of promoting Christian wakefulness. Among the rest, let me strongly advise Christians to converse together concerning the ways of the Lord. Christian and Hopeful, as they journeyed toward the Celestial City, said to themselves, “To prevent drowsiness in this place, let us fall into good discourse.” Christian inquired, “Brother, where shall we begin?” And Hopeful answered, “Where God began with us.” Then Christian sang this song—
 

@@ -4,7 +4,7 @@
 
 #text-line[#emph[“With His stripes we are healed.”]]
 
-#text-ref[Isa 53:5]
+#text-ref[Isaiah 53:5]
 
 Pilate delivered our Lord to the lictors to be scourged. The Roman scourge was a most dreadful instrument of torture. It was made of the sinews of oxen, and sharp bones were intertwisted every here and there among the sinews; so that every time the lash came down these pieces of bone inflicted fearful laceration, and tore off the flesh from the bone. The Savior was, no doubt, bound to the column, and thus beaten. He had been beaten before; but this of the Roman lictors was probably the most severe of His flagellations. My soul, stand here and weep over his poor stricken body.
 

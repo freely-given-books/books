@@ -4,7 +4,7 @@
 
 #text-line[#emph[“He shall not be afraid of evil tidings.”]]
 
-#text-ref[Ps 112:7]
+#text-ref[Psalm 112:7]
 
 Christian, you ought not to dread the arrival of evil tidings; because if you are distressed by them, #emph[what do you more than other men]? Other men have not your God to fly to; they have never proved His faithfulness as you have done, and it is no wonder if they are bowed down with alarm and cowed with fear; but you profess to be of another spirit; you have been begotten again unto a lively hope, and your heart lives in heaven, and not on earthly things; now, if you are seen to be distracted as other men, what is the value of that grace which you profess to have received? Where is the dignity of that new nature which you claim to possess?
 

@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Thou hast a few names even in Sardis which have not defiled their garments; and they shall walk with Me in white, for they are worthy.”]]
 
-#text-ref[Rev 3:4]
+#text-ref[Revelation 3:4]
 
 We may understand this to refer to #emph[justification]. “They shall walk in white;” that is, they shall enjoy a constant sense of their own justification by faith; they shall understand that the righteousness of Christ is imputed to them; that they have all been washed and made whiter than the newly-fallen snow.
 

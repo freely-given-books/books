@@ -4,7 +4,7 @@
 
 #text-line[#emph[“And I will give you a heart of flesh.”]]
 
-#text-ref[Ezek 36:26]
+#text-ref[Ezekiel 36:26]
 
 Heart of flesh is known by its #emph[tenderness concerning sin]. To have indulged a foul imagination, or to have allowed a vile desire to tarry even for a moment, is quite enough to make a heart of flesh grieve before the Lord. The heart of stone calls a great iniquity nothing, but not so the heart of flesh.
 

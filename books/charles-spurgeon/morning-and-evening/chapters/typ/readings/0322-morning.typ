@@ -4,7 +4,7 @@
 
 #text-line[#emph[“And He went a little farther, and fell on His face, and prayed.”]]
 
-#text-ref[Matt 26:39]
+#text-ref[Matthew 26:39]
 
 There are several instructive features in our Savior’s prayer in His hour of trial. It was #emph[lonely prayer]. He withdrew even from His three favored disciples. Believer, be much in solitary prayer, especially in times of trial. Family prayer, social prayer, prayer in the Church, will not suffice; these are very precious, but the best beaten spice will smoke in your censer in your private devotions, where no ear hears but God’s.
 

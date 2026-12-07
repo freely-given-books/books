@@ -4,7 +4,7 @@
 
 #text-line[#emph[“The Lord’s portion is His people.”]]
 
-#text-ref[Deut 32:9]
+#text-ref[Deuteronomy 32:9]
 
 How #emph[are they His]? By His own sovereign #emph[choice]. He chose them, and set His love upon them. This He did altogether apart from any goodness in them at the time, or any goodness which He foresaw in them. He had mercy on whom He would have mercy, and ordained a chosen company unto eternal life; thus, therefore, are they His by His unconstrained election.
 
