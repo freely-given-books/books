@@ -10,7 +10,7 @@ That city of the great King is a place of #emph[active] service. Ransomed spirit
 
 #quote[“My soul has tasted of the grapes, \
 #h(1em)And now it longs to go \
-#h(1em)where my dear Lord His vineyard keeps, \
+#h(1em)Where my dear Lord His vineyard keeps, \
 #h(1em)And all the clusters grow. \
 “Upon the true and living vine \
 #h(1em)My famished soul would feast, \
