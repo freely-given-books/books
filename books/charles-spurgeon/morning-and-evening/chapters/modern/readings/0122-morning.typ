@@ -1,0 +1,9 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[January 22 ◆ Morning][January 22]
+
+#text-line[#emph[“Son of man, how does the wood of the vine surpass any other branch among the trees in the forest?”]]
+
+#text-ref[Ezek 15:2]
+
+These words are for the humbling of God’s people; they are called God’s vine, but what are they by nature more than others? By God’s goodness they have become fruitful, having been planted in good soil; the Lord has trained them on the walls of the sanctuary, and they bear fruit to His glory; but what are they without their God? What are they without the continual influence of the Spirit, producing fruitfulness in them? O believer, learn to reject pride, seeing that you have no ground for it. Whatever you are, you have nothing to make you proud. The more you have, the more you are in debt to God; and you should not be proud of what makes you a debtor. Consider your origin! look back at what you were. Consider what you would have been but for divine grace. Look at yourself as you are now. Does your conscience not reproach you? Do your thousand wanderings not stand before you, and tell you that you are unworthy to be called His son? And if He has made you anything, are you not taught by this that it is grace which has made you different? Great believer, you would have been a great sinner if God had not made you different. O you who are valiant for truth, you would have been as valiant for error if grace had not laid hold of you. So do not be proud, though you have a large estate — a wide domain of grace; once you did not have a single thing to call your own except your sin and misery. Oh! strange infatuation, that you, who have borrowed everything, should think of exalting yourself; a poor dependent living on the bounty of your Savior, one who has a life which dies without fresh streams of life from Jesus, and yet proud! Shame on you, O foolish heart!

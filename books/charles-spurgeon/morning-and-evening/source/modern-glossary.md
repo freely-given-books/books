@@ -113,6 +113,43 @@ Checked against the rules' table and `references/false-friends.tsv`. Counts are 
 | glass (mirror; hourglass) | mirror; hourglass, by sense | 5 / 0 |
 | enthusiasm | by sense (zeal, fanaticism) | 1 / 0 |
 | repine | complain, fret | 1 / 1 (in a hymn: kept) |
+| manners (conduct) | behavior (Jan 12) | |
+| largely (ask largely) | for much, abundantly (Jan 27) | |
+| vanity in a list of faults (emptiness) | emptiness (Jan 8) | |
+
+## Other renderings from the January sample (drafters' reports, settled)
+
+| Spurgeon | Modern English |
+|---|---|
+| corn (the old corn of the land) | grain |
+| entailed (inheritance) | a settled inheritance |
+| ravished (with His love) | enraptured |
+| germ (of life) | seed |
+| emulation | rivalry |
+| redolent of | fragrant with |
+| prevalence (Christ's in prayer) | prevailing power |
+| lively hope | living hope (1 Pet 1:3) |
+| pensioner (on God) | dependent |
+| unction | anointing |
+| countenance (face) | face; "countenance" = favor or bearing by sense |
+| silly heart | foolish heart (not "helpless": by sense) |
+| restraining prayer | holding back from prayer |
+| made thee to differ | made you different |
+| Elias | Elijah |
+| cruse, meal, barrel (1 Kgs 17) | jug, flour, jar (the BSB's words) |
+| bullock | ox |
+| Jehovah | Yahweh (rules §7b) |
+| Latin (multum in parvo) | kept, with \[much in little\] after it (rules §8.6) |
+| gale (prose) | breeze; a hymn's "gale" stays |
+| Godhead (Col 2:9) | Godhead, both places (Jan 3 leans on "God"); BSB "Deity" adjusted |
+
+Kept: many mansions, Jonah's gourd, roll (the believer's assurance, as in our Pilgrim's Progress Modern), evidence
+(of his interest in Christ), "accepted in the Beloved" (Eph 1:6, adjusted: his point is acceptance), "forever
+with the Lord" (a hymn's line, Montgomery), "Return, O backsliding children" (his own mix of Jer 3).
+
+**Other writers' prose he quotes** (Rutherford's letters, Payson, a dying man's saying) is modernized like his own
+prose, in quotation marks (only verse keeps its printed wording, rules §1.5).
+
 
 ## Hymns and verse
 
@@ -131,7 +168,7 @@ day's) reads the same way.
 | Jan 1 | Josh 5:12 | They did eat of the fruit of the land of Canaan that year. | They ate the fruit of the land of Canaan that year. | BSB "crops": he leans on "fruit" ("gather celestial fruits"; "eat of the fruit of the land of Canaan this year") |
 | Jan 2 | Col 4:2 | Continue in prayer. | Devote yourselves#super[+] to prayer. | BSB |
 | Jan 3 | Isa 49:8 | I will give thee for a covenant of the people. | I will give You to be a covenant for the people. | BSB "appoint": he leans on Christ as God's gift ("as one of its gifts He is the property of every believer") |
-| Jan 4 | 2 Pet 3:18 | Grow in grace, and in the knowledge of our Lord and Savior Jesus Christ. | Grow in the grace and knowledge of our Lord and Savior Jesus Christ. | BSB; "grow in grace" in his prose stays |
+| Jan 4 | 2 Pet 3:18 | Grow in grace, and in the knowledge of our Lord and Savior Jesus Christ. | Grow in grace and in the knowledge of our Lord and Savior Jesus Christ. | BSB "in the grace and knowledge" parted: he treats them as two ("Grow in grace—not in one grace only"; then "grow in the knowledge") |
 | Jan 5 | Gen 1:4 | And God saw the light, that it was good: and God divided the light from the darkness. | And God saw that the light was good, and He divided the light from the darkness. | BSB "separated": he repeats "divide" ("God has divided them"; "divide the light from the darkness") |
 | Jan 6 | 1 Pet 5:7 | Casting all your care upon Him; for He careth for you. | Cast all your#super[+] care on Him, because He cares for you#super[+]. | BSB "anxiety": his reading turns on care and cares ("If God cares for you, why need you care too?") |
 | Jan 7 | Phil 1:21 | For me to live is Christ. | For to me, to live is Christ. | BSB |
