@@ -15,4 +15,4 @@ Gloomy seasons of religious indifference and social sin are not exempted from th
 #quote[“Though enwrapped in gloomy night, \
 We perceive no ray of light; \
 Since the Lord Himself is here, \
-’ Tis not meet that we should fear.”]
+’Tis not meet that we should fear.”]

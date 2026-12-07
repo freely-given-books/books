@@ -10,7 +10,7 @@ Peace and rest belong not to the unregenerate; they are the peculiar possession 
 
 #quote[“I hear the words of love, I gaze upon the blood, \
 I see the mighty sacrifice, and I have peace with God. \
-’ Tis everlasting peace, sure as Jehovah’s name; \
-’ Tis stable as His steadfast throne, for evermore the same: \
+’Tis everlasting peace, sure as Jehovah’s name; \
+’Tis stable as His steadfast throne, for evermore the same: \
 The clouds may go and come, and storms may sweep my sky,— \
 This blood-sealed friendship changes not, the cross is ever nigh.”]
