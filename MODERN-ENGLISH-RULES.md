@@ -60,6 +60,11 @@ them too; for what the uneducated can understand is no less appealing to the edu
 5. **An early-modern "?" used as an exclamation becomes "!" or "."** ("What folly is it to trust
    in other saviors?" → "What folly it is to trust in other saviors!"), and tags like "and what
    not?" are rephrased ("and who knows what else."); real rhetorical questions stay questions.
+6. **His repeated words stay repeated.** Where the author makes a point by saying a word twice ("not
+   yet *attained*" … "they have *attained* the summit"), the Modern repeats it too; it is never
+   varied for elegance (Morning by Morning, Jan 18: "arrived … reached") (the editor, 2026-12-06,
+   #234, from the Morning by Morning January sample).
+
 
 ## 3. Words
 
@@ -159,6 +164,19 @@ them too; for what the uneducated can understand is no less appealing to the edu
    chose; if none fits, ask again. The Classic always keeps the author's word.
 9. **Money** in pounds, shillings and pence: "l." and "s." become "£" and "shillings" (outside
    review of The Surest Way, 2026-11-14).
+10. **Current words are left alone.** A word the author used that a reader today still knows in the
+    same sense is not replaced: scabbard, wields, hastens, whetted, joyous, dwell, abide, attained;
+    and **therefore, hence, then** stay at his conclusions (not "So"; 2.2 is for the joining words of
+    an old period). Replace only what is obsolete or misleading (3.2, 3.6). Morning by Morning,
+    January: eight conclusions had become "So", and scabbard → sheath, hastens → hurries (the editor,
+    2026-12-06, #234, from the Morning by Morning January sample).
+11. **Archaic "even".** "even so" (= in the same way) → "in the same way"; "even X" (= namely) →
+    "that is, X" or "X itself"; "even as" → "just as". Today "even so" reads as "nevertheless" (the
+    editor, 2026-12-06, #234, from the Morning by Morning January sample).
+12. **want → need only by sense.** "Want" becomes "need" only where it means lack; where it means
+    desire, or both, "want" stays ("Thou art all the heaven I want") (the editor, 2026-12-06, #234,
+    from the Morning by Morning January sample).
+
 
 ## 4. You and you⁺
 
@@ -178,6 +196,11 @@ them too; for what the uneducated can understand is no less appealing to the edu
 3. The singular, the author's "thou" to the single reader, is unmarked.
 4. Where the original already writes "you" for both (Edwards, 1741, preaching to a congregation),
    mark only the plurals that matter to the sense; a mark in every line helps no one.
+5. **you⁺ inside quotations.** A plural you inside a quotation addressed to a group is marked like
+   any other (Jer 3:22 in Morning by Morning, Jan 24: "Return, O backsliding children; I will have
+   mercy on you⁺"). The plural check covers quotations too (the editor, 2026-12-06, #234, from the
+   Morning by Morning January sample).
+
 
 ## 5. Scripture
 
@@ -195,6 +218,18 @@ them too; for what the uneducated can understand is no less appealing to the edu
 4. References as in the reading edition (John 3:16, 1 Thess 2:5).
 5. **One verse, one rendering**: a verse quoted more than once in a book reads the same way each
    time (outside review of The Surest Way, 2026-11-14).
+6. **The refrain check.** Before drafting a passage, list the words the prose quotes back from a
+   Bible text, a hymn, a proverb or a literary allusion, and keep each the same in both places, or
+   change it in both. Morning by Morning, Jan 15: the reading turns on "Do as Thou hast said", and
+   the BSB text line's "promised" broke the refrain ("Do as You have *said*"). Likewise "bestir"
+   (Jan 30), "continue in prayer" (Jan 2), "a crown" (Jan 10), the hymn's "gale" (Jan 30), Hamlet's
+   "by opposing end them" (Jan 6). Extends 5.2 and 7.9 from Scripture to hymns and allusions (the
+   editor, 2026-12-06, #234, from the Morning by Morning January sample).
+7. **No ellipsis inside a Scripture quotation.** Where only part of a verse is wanted, splice with
+   indirect speech instead: Christ has become for us "our righteousness", not “has become for us …
+   our righteousness” (Morning by Morning, Jan 31). Extends 7.7 (the editor, 2026-12-06, #234, from
+   the Morning by Morning January sample).
+
 
 ## 6. Making it
 
@@ -246,9 +281,9 @@ what a draft must be checked for before it goes to the editor:
    "although he adds drunkenness to thirst", Deut 29:19). For each quotation ask: does the
    next sentence lean on a word of it? If so, that word stays (rules §5).
 10. **An ambiguous sentence in the Classic is settled from the author’s own printing**, not from a
-   reviewer's reading of the later editor's punctuation (6:7: Goold's commas make "not … always
-   stirring up" possible; the 1668 edition's parentheses, "(though not under that formal
-   Consideration,) alwayes stirring up", settle it).
+    reviewer's reading of the later editor's punctuation (6:7: Goold's commas make "not … always
+    stirring up" possible; the 1668 edition's parentheses, "(though not under that formal
+    Consideration,) alwayes stirring up", settle it).
 
 ## 7b. Wordings the editor settled
 
