@@ -4,7 +4,7 @@
 
 #text-line[#emph[“These all died in faith.”]]
 
-#text-ref[Heb 11:13]
+#text-ref[Hebrews 11:13]
 
 Behold the epitaph of all those blessed saints who fell asleep before the coming of our Lord! It matters nothing how else they died, whether of old age, or by violent means; this one point, in which they all agree, is the most worthy of record, “they all died in faith.” In faith they lived — it was their comfort, their guide, their motive, and their support; and in the same spiritual grace they died, ending their life-song in the sweet strain in which they had so long continued. They did not die resting in the flesh or upon their own attainments; they made no advance from their first way of acceptance with God, but held to the way of faith to the end. Faith is as precious to die by as to live by.
 

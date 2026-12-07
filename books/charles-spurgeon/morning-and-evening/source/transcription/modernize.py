@@ -2,6 +2,7 @@
 # extracted from the TEI (then ./fgb sync records each as a reg decision; the orig layer keeps the
 # New York printings as printed). The pattern is All of Grace's source/transcription/modernize.py.
 #   modernize.py BOOK_DIR [--log FILE]
+#   modernize.py BOOK_DIR --verse-refs [--log FILE]   (after refstyle.py: verse lines in full)
 # 1. American spelling (EDITION-RULES 3; the editor, 2026-11-08): the New York printings already
 #    spell honor, labor, favor; what is left is Saviour, centre, defence, fulness, travelled,
 #    plough, to-day ... and the old forms ingulfed, insnare, intrenched, hinderance, clew;
@@ -27,6 +28,9 @@
 # 8. (stage 4) dashes spaced, All of Grace's style (word — word), where the print closes them up.
 # 9. (stage 4) a full stop where the print's last line ends without one (read on the page images:
 #    the stop is not there; Oct 27 am, Jan 3, Apr 28, Sep 14, Sep 16, Nov 14, Dec 28 pm).
+# 10. (card 429, the editor 12-06) WORDING: or ere -> before (Evening Nov 24), "Ay," -> "Yes,"
+#    (Evening Oct 5), for aye -> forever (Morning Dec 10), betwixt -> between (Morning Mar 19).
+# 11. (card 429) --verse-refs: the verse line's book named in full (FULL_NAMES).
 # Divine pronouns stay as printed. Scripture references are restyled after this by colophon's
 # refstyle.py; capital runs are small capitals from smallcaps.json (editorial.py).
 import re
@@ -128,7 +132,82 @@ REFERENCES = [
     # "Gal. v. i": the verse in a lower-case roman numeral, 1 (London "1"), which refstyle
     # does not read as a verse number
     ("readings/0919-morning.typ", "[Gal. v. i]", "[Gal. v. 1]"),
+    # (card 429, 12-06) "The iron did swim" is 2 Kings 6:6 (KJV; CCEL 6:6); both printings 9
+    ("readings/0113-evening.typ", "[2 Kings vi 9]", "[2 Kings vi. 6]"),
+    # (card 429) verse lines refstyle could not read: the transcription's "ii i." for iii.
+    # (London iii.; KJV Neh 3:15 "the king's garden", Rev 3:19 "be zealous"), a lost stop
+    # after the chapter, a doubled verse, a stray comma
+    ("readings/0412-evening.typ", "[Nehemiah ii i. 15]", "[Nehemiah iii. 15]"),
+    ("readings/0607-evening.typ", "[Revelation ii i. 19]", "[Revelation iii. 19]"),
+    ("readings/0625-evening.typ", "[Gen. viii 9]", "[Gen. viii. 9]"),
+    ("readings/0710-evening.typ", "[Genesis i 5]", "[Genesis i. 5]"),
+    ("readings/1216-evening.typ", "[Isaiah xlviii 8]", "[Isaiah xlviii. 8]"),
+    ("readings/0717-evening.typ", "[1 Kings xviii. 40 40]", "[1 Kings xviii. 40]"),
+    ("readings/0521-evening.typ", "[Genesis xlii. 2,]", "[Genesis xlii. 2]"),
+    ("readings/1204-evening.typ", "[Romans viii. 23,]", "[Romans viii. 23]"),
 ]
+
+# the editor's wording decisions (Vikunja card 429, 2026-12-06; source/wording-candidates.md
+# items 2-5): (file, as printed, the reading text), each found exactly once
+WORDING = [
+    ("readings/1124-evening.typ", "or ere the solemn day shall dawn",
+     "before the solemn day shall dawn"),
+    ("readings/1005-evening.typ", "“Ay,” rejoined a third", "“Yes,” rejoined a third"),
+    ("readings/1210-morning.typ", "that blessed face for aye", "that blessed face forever"),
+    ("readings/0319-morning.typ", "no road betwixt my soul and heaven",
+     "no road between my soul and heaven"),
+]
+
+# the verse line's reference with the book's name in full (the editor, card 429 item 1,
+# 2026-12-06: "— Joshua 5:12", "— 1 Chronicles 5:22", as on the approved pages); references in
+# the running text keep the SBL short names. Run after refstyle.py (--verse-refs), which gives
+# the short names; the printed "Canticles", "Solomon's Song" and "Sol. Song" are all "Song of
+# Solomon", a single psalm "Psalm".
+FULL_NAMES = {
+    "Gen": "Genesis", "Exod": "Exodus", "Lev": "Leviticus", "Num": "Numbers",
+    "Deut": "Deuteronomy", "Josh": "Joshua", "Judg": "Judges", "Ruth": "Ruth",
+    "1 Sam": "1 Samuel", "2 Sam": "2 Samuel", "1 Kgs": "1 Kings", "2 Kgs": "2 Kings",
+    "1 Chr": "1 Chronicles", "2 Chr": "2 Chronicles", "Ezra": "Ezra", "Neh": "Nehemiah",
+    "Esth": "Esther", "Job": "Job", "Ps": "Psalm", "Prov": "Proverbs", "Eccl": "Ecclesiastes",
+    "Song": "Song of Solomon", "Solomon’s Song": "Song of Solomon",
+    "Sol. Song": "Song of Solomon", "Isa": "Isaiah", "Jer": "Jeremiah", "Lam": "Lamentations",
+    "Ezek": "Ezekiel", "Dan": "Daniel", "Hos": "Hosea", "Joel": "Joel", "Amos": "Amos",
+    "Obad": "Obadiah", "Jonah": "Jonah", "Mic": "Micah", "Nah": "Nahum", "Hab": "Habakkuk",
+    "Zeph": "Zephaniah", "Hag": "Haggai", "Zech": "Zechariah", "Mal": "Malachi",
+    "Matt": "Matthew", "Mark": "Mark", "Luke": "Luke", "John": "John", "Acts": "Acts",
+    "Rom": "Romans", "1 Cor": "1 Corinthians", "2 Cor": "2 Corinthians", "Gal": "Galatians",
+    "Eph": "Ephesians", "Phil": "Philippians", "Col": "Colossians",
+    "1 Thess": "1 Thessalonians", "2 Thess": "2 Thessalonians", "1 Tim": "1 Timothy",
+    "2 Tim": "2 Timothy", "Titus": "Titus", "Phlm": "Philemon", "Heb": "Hebrews",
+    "Jas": "James", "1 Pet": "1 Peter", "2 Pet": "2 Peter", "1 John": "1 John",
+    "2 John": "2 John", "3 John": "3 John", "Jude": "Jude", "Rev": "Revelation",
+}
+FULL_NAMES.update({v: v for v in list(FULL_NAMES.values())})
+VERSE_REF = re.compile(r"#text-ref\[(" + "|".join(re.escape(k) for k in sorted(
+    FULL_NAMES, key=len, reverse=True)) + r") (\d+(?::\d+(?:–\d+)?(?:, \d+)*)?)\]")
+
+
+def verse_refs(book, log=None):
+    """--verse-refs: every verse line's book in full; a reference not in the house form stops"""
+    root = Path(book) / "chapters/typ"
+    n = changed = 0
+    for f in sorted((root / "readings").glob("*.typ")):
+        lines = f.read_text(encoding="utf-8").split("\n")
+        out = []
+        for ln in lines:
+            if ln.startswith("#text-ref["):
+                m = VERSE_REF.fullmatch(ln)
+                if not m:
+                    sys.exit(f"{f.name}: verse line reference not in the house form: {ln}")
+                ln = f"#text-ref[{FULL_NAMES[m.group(1)]} {m.group(2)}]"
+                n += 1
+            out.append(ln)
+        if out != lines:
+            f.write_text("\n".join(out), encoding="utf-8")
+            changed += 1
+    print(f"{n} verse lines, {changed} files changed")
+    if log:
+        Path(log).write_text(f"{n} verse lines, {changed} files changed\n", encoding="utf-8")
 
 LOG = Counter()
 
@@ -246,6 +325,12 @@ def main(book, log=None):
                     sys.exit(f"{rel}: {a!r} found {new.count(a)} times")
                 new = new.replace(a, b)
                 LOG[(f"{rel}: {a}", b)] += 1
+        for name, a, b in WORDING:
+            if name == rel:
+                if new.count(a) != 1:
+                    sys.exit(f"{rel}: {a!r} found {new.count(a)} times")
+                new = new.replace(a, b)
+                LOG[(f"{rel}: {a}", b)] += 1
         if new != text:
             f.write_text(new, encoding="utf-8")
             n += 1
@@ -263,4 +348,8 @@ if __name__ == "__main__":
         k = args.index("--log")
         log = args[k + 1]
         del args[k:k + 2]
-    main(args[0], log)
+    if "--verse-refs" in args:
+        args.remove("--verse-refs")
+        verse_refs(args[0], log)
+    else:
+        main(args[0], log)

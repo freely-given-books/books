@@ -4,7 +4,7 @@
 
 #text-line[#emph[“He that cleaveth wood shall be endangered thereby.”]]
 
-#text-ref[Eccl 10:9]
+#text-ref[Ecclesiastes 10:9]
 
 Oppressors may get their will of poor and needy men as easily as they can split logs of wood, but they had better mind, for it is a dangerous business, and a splinter from a tree has often killed the woodman. Jesus is persecuted in every injured saint, and He is mighty to avenge His beloved ones. Success in treading down the poor and needy is a thing to be trembled at; if there be no danger to persecutors here, there will be great danger hereafter.
 

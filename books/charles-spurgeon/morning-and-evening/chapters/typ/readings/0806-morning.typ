@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Watchman, what of the night?”]]
 
-#text-ref[Isa 21:11]
+#text-ref[Isaiah 21:11]
 
 What #emph[enemies are abroad]? Errors are a numerous horde, and new ones appear every hour: against what heresy am I to be on my guard? Sins creep from their lurking-places when the darkness reigns: I must myself mount the watch-tower, and watch unto prayer. Our heavenly Protector foresees all the attacks which are about to be made upon us, and, when as yet the evil designed us is but in the desire of Satan, He prays for us that our faith fail not when we are sifted as wheat. Continue, O gracious Watchman, to forewarn us of our foes, and for Zion’s sake hold not Thy peace.
 

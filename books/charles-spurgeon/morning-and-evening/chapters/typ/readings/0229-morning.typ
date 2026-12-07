@@ -4,7 +4,7 @@
 
 #text-line[#emph[“With loving kindness have I drawn thee.”]]
 
-#text-ref[Jer 31:3]
+#text-ref[Jeremiah 31:3]
 
 The thunders of the law and the terrors of judgment are all used to bring us to Christ; but the final victory is effected by loving kindness. The prodigal set out to his father’s house from a sense of need; but his father saw him a great way off, and ran to meet him; so that the last steps he took toward his father’s house were with the kiss still warm upon his cheek, and the welcome still musical in his ears.
 

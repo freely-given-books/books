@@ -4,7 +4,7 @@
 
 #text-line[#emph[“She bound the scarlet line in the window.”]]
 
-#text-ref[Josh 2:21]
+#text-ref[Joshua 2:21]
 
 Rahab depended for her preservation upon the promise of the spies, whom she looked upon as the representatives of the God of Israel. Her faith was simple and firm, but it was very obedient. To tie the scarlet line in the window was a very trivial act in itself, but she dared not run the risk of omitting it. Come, my soul, is there not here a lesson for thee? Hast thou been attentive to all thy Lord’s will, even though some of His commands should seem nonessential? Hast thou observed in His own way the two ordinances of believers’ baptism and the Lord’s Supper? These neglected, argue much unloving disobedience in thy heart. Be henceforth in all things blameless, even to the tying of a thread, if that be matter of command.
 

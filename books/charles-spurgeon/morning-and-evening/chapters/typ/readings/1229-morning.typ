@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Hitherto hath the Lord helped us.”]]
 
-#text-ref[1 Sam 7:12]
+#text-ref[1 Samuel 7:12]
 
 The word “hitherto” seems like a hand pointing in the direction of the #emph[past]. Twenty years or seventy, and yet “hitherto the Lord hath helped”! Through poverty, through wealth, through sickness, through health, at home, abroad, on the land, on the sea, in honor, in dishonor, in perplexity, in joy, in trial, in triumph, in prayer, in temptation, “hitherto the Lord hath helped us”!
 

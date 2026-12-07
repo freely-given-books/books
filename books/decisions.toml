@@ -1067,3 +1067,17 @@ check = ""
 back_apply = "none"
 pending = []
 note = "Replaces the older order 'sign 3 books, release record, sign volume'. Apricot dawn is kept for a future book."
+
+[[decision]]
+id = "D-121"
+date = 2026-12-06
+by = "editor"
+scope = "charles-spurgeon/morning-and-evening"
+edition = "classic"
+rule = "The verse line under each day's heading gives the book's name in full ('— Joshua 5:12', '— 1 Chronicles 5:22', 'Song of Solomon', a single psalm 'Psalm'); references in the running text keep the SBL short names. A long reference wraps whole onto the next line, never split."
+source = "Vikunja card #229 (id 429) item 1; source/wording-candidates.md"
+doc = ""
+check = "source/transcription/modernize.py --verse-refs (stops on a verse line not in the house form)"
+back_apply = "none"
+pending = []
+note = "Items 2-5 of the same card (or ere, Ay, for aye, betwixt: one place each) are WORDING in modernize.py; items 6-16 kept."

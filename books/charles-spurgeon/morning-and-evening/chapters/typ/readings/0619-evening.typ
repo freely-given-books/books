@@ -4,7 +4,7 @@
 
 #text-line[#emph[“My Beloved is mine, and I am His: He feedeth among the lilies. Until the day break, and the shadows flee away, turn, my Beloved, and be Thou like a roe or a young hart upon the mountains of Bether.”]]
 
-#text-ref[Solomon’s Song 2:16, 17]
+#text-ref[Song of Solomon 2:16, 17]
 
 Surely if there be a happy verse in the Bible, it is this — “My Beloved is mine, and I am His.” So peaceful, so full of assurance, so overrunning with happiness and contentment is it, that it might well have been written by the same hand which penned the twenty-third Psalm. The verse savors of Him who, an hour before He went to Gethsemane, said, “Peace I leave with you, My peace I give unto you: not as the world giveth, give I unto you.” “In the world ye shall have tribulation: but be of good cheer; I have overcome the world.” Let us ring the silver bell again, for its notes are exquisitely sweet: “My Beloved is mine, and I am His: He feedeth among the lilies.” And yet there is a shadow. Though the prospect is exceeding fair and lovely,—earth cannot show its superior,—it is not entirely a sunlit landscape. There is a cloud in the sky which casts a shadow over the scene; though it does not dim it, for everything is clear, and stands out sharply and brightly — “My Beloved #emph[is] mine, and I #emph[am] His.” That is clear enough, yet it is not altogether sunlight. Listen: “Until the day break, and the shadows flee away.”
 

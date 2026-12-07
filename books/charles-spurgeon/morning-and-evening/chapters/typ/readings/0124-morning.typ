@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Surely he shall deliver thee from the snare of the fowler.”]]
 
-#text-ref[Ps 91:3]
+#text-ref[Psalm 91:3]
 
 God delivers His people from the snare of the fowler in two senses. #emph[From, and out of]. First, He delivers them #emph[from] the snare — does not let them enter it; and secondly, if they should be caught therein, He delivers them #emph[out of] it. The first promise is the most precious to some; the second is the best to others.
 

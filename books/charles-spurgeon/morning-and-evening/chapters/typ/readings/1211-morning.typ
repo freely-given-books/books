@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Faithful is He that calleth you, who also will do it.”]]
 
-#text-ref[1 Thess 5:24]
+#text-ref[1 Thessalonians 5:24]
 
 Heaven is a place where we shall never sin; where we shall cease our constant watch against an indefatigable enemy, because there will be no tempter to ensnare our feet. There the wicked cease from troubling, and the weary are at rest. Heaven is the “undefiled inheritance;” it is the land of perfect holiness, and therefore of complete security. But do not the saints even on earth sometimes taste the joys of blissful security? The doctrine of God’s word is, that all who are in union with the Lamb are safe; that all the righteous shall hold on their way; that those who have committed their souls to the keeping of Christ shall find Him a faithful and immutable preserver. Sustained by such a doctrine, we can enjoy security even on earth; not that high and glorious security which renders us free from every slip, but that holy security which arises from the sure promise of Jesus that none who believe in Him shall ever perish, but shall be with Him where He is. Believer, let us often reflect with joy on the doctrine of the perseverance of the saints, and honor the faithfulness of our God by a holy confidence in Him.
 

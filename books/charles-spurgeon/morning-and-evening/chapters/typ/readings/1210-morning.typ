@@ -4,7 +4,7 @@
 
 #text-line[#emph[“So shall we ever be with the Lord.”]]
 
-#text-ref[1 Thess 4:17]
+#text-ref[1 Thessalonians 4:17]
 
 Even the sweetest visits from Christ, how short they are — and how transitory! One moment our eyes see Him, and we rejoice with joy unspeakable and full of glory, but again a little time and we do not see Him, for our Beloved withdraws Himself from us; like a roe or a young hart he leaps over the mountains of division; He is gone to the land of spices, and feeds no more among the lilies.
 
@@ -20,4 +20,4 @@ Oh, how sweet the prospect of the time when we shall not behold Him at a distanc
 And myriad ages we’ll adore \
 #h(1em)The wonders of His love.”]
 
-In heaven there shall be no interruptions from care or sin; no weeping shall dim our eyes; no earthly business shall distract our happy thoughts; we shall have nothing to hinder us from gazing forever on the Sun of Righteousness with unwearied eyes. Oh, if it be so sweet to see Him now and then, how sweet to gaze on that blessed face for aye, and never have a cloud rolling between, and never have to turn one’s eyes away to look on a world of weariness and woe! Blessed day, when wilt thou dawn? Rise, O unsetting sun! The joys of sense may leave us as soon as they will, for this shall make glorious amends. If to die is but to enter into uninterrupted communion with Jesus, then death is indeed gain, and the black drop is swallowed up in a sea of victory.
+In heaven there shall be no interruptions from care or sin; no weeping shall dim our eyes; no earthly business shall distract our happy thoughts; we shall have nothing to hinder us from gazing forever on the Sun of Righteousness with unwearied eyes. Oh, if it be so sweet to see Him now and then, how sweet to gaze on that blessed face forever, and never have a cloud rolling between, and never have to turn one’s eyes away to look on a world of weariness and woe! Blessed day, when wilt thou dawn? Rise, O unsetting sun! The joys of sense may leave us as soon as they will, for this shall make glorious amends. If to die is but to enter into uninterrupted communion with Jesus, then death is indeed gain, and the black drop is swallowed up in a sea of victory.

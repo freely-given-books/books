@@ -4,7 +4,7 @@
 
 #text-line[#emph[“My God, my God, why hast Thou forsaken me?”]]
 
-#text-ref[Ps 22:1]
+#text-ref[Psalm 22:1]
 
 We here behold the Savior in the depth of His #smallcaps[SORROWS]. No other place so well shows the griefs of Christ as Calvary, and no other moment at Calvary is so full of agony as that in which His cry rends the air — “My God, my God, why hast Thou forsaken me?” At this moment physical weakness was united with acute mental torture from the shame and ignominy through which He had to pass; and to make His grief culminate with emphasis, He suffered spiritual agony surpassing all expression, resulting from the departure of His Father’s presence. This was the black midnight of His horror; then it was that He descended the abyss of suffering. No man can enter into the full meaning of these words. Some of us think at times that #emph[we] could cry, “My God, my God, why hast thou forsaken me?” There are seasons when the brightness of our Father’s smile is eclipsed by clouds and darkness; but let us remember that God never does really forsake us. It is only a seeming forsaking with us, but in Christ’s case it was a #emph[real] forsaking. We grieve at a little withdrawal of our Father’s love; but the real turning away of God’s face from His Son, who shall calculate how deep the agony which it caused Him?
 

@@ -4,7 +4,7 @@
 
 #text-line[#emph[“The Messiah shall be cut off, but not for Himself.”]]
 
-#text-ref[Dan 9:26]
+#text-ref[Daniel 9:26]
 
 Blessed be His name, there was no cause of death in Him. Neither original nor actual sin had defiled Him, and therefore death had no claim upon Him. No man could have taken His life from Him justly, for He had done no man wrong, and no man could even have slain Him by force unless He had been pleased to yield Himself to die. But lo! one sins and another suffers. Justice was offended by us, but found its satisfaction in Him. Rivers of tears, mountains of offerings, seas of the blood of bullocks, and hills of frankincense, could not have availed for the removal of sin; but Jesus was cut off for us, and the cause of wrath was cut off at once, for sin was put away forever. Herein is wisdom, whereby substitution, the sure and speedy way of atonement, was devised! Herein is condescension, which brought Messiah, the Prince, to wear a crown of thorns, and die upon the cross! Herein is love, which led the Redeemer to lay down His life for His enemies!
 

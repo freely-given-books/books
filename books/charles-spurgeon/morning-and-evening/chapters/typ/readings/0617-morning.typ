@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Help, Lord.”]]
 
-#text-ref[Ps 12:1]
+#text-ref[Psalm 12:1]
 
 The #emph[prayer itself is remarkable], for it is #emph[short], but seasonable, #emph[sententious, and suggestive]. David mourned the fewness of faithful men, and therefore lifted up his heart in supplication; when the creature failed, he flew to the Creator. He evidently felt his own weakness, or he would not have cried for help; but at the same time he intended honestly to exert himself for the cause of truth, for the word “help” is inapplicable where we ourselves do nothing. There is much of #emph[directness, clearness of perception, and distinctness of utterance] in this petition of two words; much more, indeed, than in the long rambling outpourings of certain professors. The Psalmist runs straightforward to his God, with a well-considered prayer; he knows what he is seeking, and where to seek it. Lord, teach us to pray in the same blessed manner.
 

@@ -4,7 +4,7 @@
 
 #text-line[#emph[“The king also himself passed over the brook Kidron.”]]
 
-#text-ref[2 Sam 15:23]
+#text-ref[2 Samuel 15:23]
 
 David passed that gloomy brook when flying with his mourning company from his traitor son. The man after God’s own heart was not exempt from trouble, nay, his life was full of it. He was both the Lord’s Anointed, and the Lord’s Afflicted. Why then should we expect to escape? At sorrow’s gates the noblest of our race have waited with ashes on their heads; wherefore then should we complain as though some strange thing had happened unto us.
 

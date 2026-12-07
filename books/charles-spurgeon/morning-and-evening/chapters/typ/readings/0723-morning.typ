@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Even thou wast as one of them.”]]
 
-#text-ref[Obad 11]
+#text-ref[Obadiah 11]
 
 Brotherly kindness was due from Edom to Israel in the time of need, but instead thereof, the men of Esau made common cause with Israel’s foes. Special stress in the sentence before us is laid upon the word #emph[thou]\; as when Cæsar cried to Brutus, “And #emph[thou], Brutus;” a bad action may be all the worse because of the person who has committed it. When #emph[we] sin, who are the chosen favorites of Heaven, we sin with an emphasis; ours is a crying offense, because we are so peculiarly indulged. If an angel should lay his hand upon us when we are doing evil, he need not use any other rebuke than the question, “What, #emph[thou]? What dost #emph[thou] here?” Much forgiven, much delivered, much instructed, much enriched, much blessed, shall we dare to put forth our hand unto evil? God forbid!
 

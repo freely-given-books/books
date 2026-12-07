@@ -4,7 +4,7 @@
 
 #text-line[#emph[“And his hands were steady until the going down of the sun.”]]
 
-#text-ref[Exod 17:12]
+#text-ref[Exodus 17:12]
 
 So mighty was the prayer of Moses, that all depended upon it. The petitions of Moses discomfited the enemy more than the fighting of Joshua. Yet, both were needed. So, in the soul’s conflict, force and fervor, decision and devotion, valor and vehemence, must join their forces, and all will be well. You must wrestle with your sin, but the major part of the wrestling must be done alone in private with God. Prayer, like Moses, holds up the token of the covenant before the Lord. The rod was the emblem of God’s working with Moses, the symbol of God’s government in Israel. Learn, O pleading saint, to hold up the promise and the oath of God before Him. The Lord cannot deny His own declarations. Hold up the rod of promise, and have what you will.
 

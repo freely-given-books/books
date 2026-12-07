@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Thy Redeemer.”]]
 
-#text-ref[Isa 54:5]
+#text-ref[Isaiah 54:5]
 
 Jesus, the Redeemer, is altogether ours, and ours forever. All the #emph[offices] of Christ are held on our behalf. He is king for us, priest for us, and prophet for us. Whenever we read a new title of the Redeemer, let us appropriate Him as ours under that name as much as under any other. The shepherd’s staff, the father’s rod, the captain’s sword, the priest’s miter, the prince’s scepter, the prophet’s mantle, all are ours. Jesus hath no dignity which he will not employ for our exaltation, and no prerogative which he will not exercise for our defense. His fullness of #emph[Godhead] is our unfailing, inexhaustible treasure-house.
 

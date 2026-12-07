@@ -7,6 +7,7 @@
 3. tei_extract.py: chapters/typ from it (reg layer)
 4. modernize.py: American spelling, misprints, joined compounds, wrong verse numbers
 5. colophon refstyle.py --write: references in the edition's style
+5b. modernize.py --verse-refs: the verse line's book named in full (card 429, 2026-12-06)
 6. make_volumes.py: the two print files
 7. ./fgb sync: the TEI with every change recorded as a reg decision
 Anything a reviewer changes in chapters/typ after this is lost by a rerun: run it only before
@@ -40,5 +41,7 @@ run(PY, "-I", HERE / "modernize.py", BOOK,
     *(["--log", log_dir / "modernize-log.txt"] if log_dir else []))
 run(PY, REPO / "colophon/refstyle.py", BOOK.relative_to(REPO), "--write",
     *(["--report", log_dir / "refstyle-report.md"] if log_dir else []), cwd=REPO)
+run(PY, "-I", HERE / "modernize.py", BOOK, "--verse-refs",
+    *(["--log", log_dir / "verse-refs-log.txt"] if log_dir else []))
 run(PY, "-I", BOOK / "source/make_volumes.py")
 run(REPO / "fgb", "sync", BOOK.name, cwd=REPO)

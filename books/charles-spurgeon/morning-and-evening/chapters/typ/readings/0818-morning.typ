@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Strangers are come into the sanctuaries of the Lord’s house.”]]
 
-#text-ref[Jer 51:51]
+#text-ref[Jeremiah 51:51]
 
 In this account the faces of the Lord’s people were covered with shame, for it was a terrible thing that men should intrude into the Holy Place reserved for the priests alone. Everywhere about us we see like cause for sorrow. How many ungodly men are now educating with the view of entering into the ministry! What a crying sin is that solemn lie by which our whole population is nominally comprehended in a National Church! How fearful it is that ordinances should be pressed upon the unconverted, and that among the more enlightened churches of our land there should be such laxity of discipline. If the thousands who will read this portion shall all take this matter before the Lord Jesus this day, He will interfere and avert the evil which else will come upon His Church. To adulterate the Church is to pollute a well, to pour water upon fire, to sow a fertile field with stones. May we all have grace to maintain in our own proper way the purity of the Church, as being an assembly of believers, and not a nation, an unsaved community of unconverted men.
 

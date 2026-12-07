@@ -4,7 +4,7 @@
 
 #text-line[#emph[“And Amaziah said to the man of God, But what shall we do for the hundred talents which I have given to the army of Israel? And the man of God answered, The Lord is able to give thee much more than this.”]]
 
-#text-ref[2 Chr 25:9]
+#text-ref[2 Chronicles 25:9]
 
 Very important question this seemed to be to the king of Judah, and possibly it is of even more weight with the tried and tempted Christian. To lose money is at no times pleasant, and when principle involves it, the flesh is not always ready to make the sacrifice. “Why lose that which may be so usefully employed? May not truth itself be bought too dear? What shall we do without it? Remember the children, and our small income.” All these things, and a thousand more, would tempt the Christian to put forth his hand to unrighteous gain, or stay himself from carrying out his conscientious convictions, when they involve serious loss. All men cannot view these matters in the light of faith; and even with the followers of Jesus, the doctrine of “we must live” has quite sufficient weight.
 

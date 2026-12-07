@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Be thankful unto Him, and bless His name.”]]
 
-#text-ref[Ps 100:4]
+#text-ref[Psalm 100:4]
 
 Our Lord would have all His people rich in high and happy thoughts concerning His blessed person. Jesus is not content that His brethren should think meanly of Him; it is His pleasure that His espoused ones should be delighted with His beauty. We are not to regard Him as a bare necessary, like to bread and water, but as a luxurious delicacy, as a rare and ravishing delight. To this end He has revealed Himself as the “pearl of great price” in its peerless beauty, as the “bundle of myrrh” in its refreshing fragrance, as the “rose of Sharon” in its lasting perfume, as the “lily” in its spotless purity.
 

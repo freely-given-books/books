@@ -4,7 +4,7 @@
 
 #text-line[#emph[“That Christ may dwell in your hearts by faith.”]]
 
-#text-ref[Eph 3:17]
+#text-ref[Ephesians 3:17]
 
 Beyond measure it is desirable that we, as believers, should have the person of Jesus constantly before us, to inflame our love toward Him, and to increase our knowledge of Him. I would to God that my readers were all entered as diligent scholars in Jesus’ college, students #emph[of] Corpus Christi, or the body of Christ, resolved to attain unto a good degree in the learning of the cross. But to have Jesus ever near, the heart must be full of Him, welling up with His love, even to overrunning; hence the apostle prays “that Christ may #emph[dwell in your hearts].” See how near he would have Jesus to be! You cannot get a subject closer to you than to have it in the heart itself. “#emph[That He may dwell]:” not that He may call upon you sometimes, as a casual visitor enters into a house and tarries for a night, but that He may #emph[dwell]\; that Jesus may become the Lord and Tenant of your inmost being, never more to go out.
 

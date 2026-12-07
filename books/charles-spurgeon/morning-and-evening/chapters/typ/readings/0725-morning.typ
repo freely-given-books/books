@@ -4,7 +4,7 @@
 
 #text-line[#emph[“He left his garment in her hand, and fled, and got him out.”]]
 
-#text-ref[Gen 39:12]
+#text-ref[Genesis 39:12]
 
 In contending with certain sins, there remains no mode of victory but by flight. The ancient naturalists wrote much of basilisks, whose eyes fascinated their victims, and rendered them easy victims; so the mere gaze of wickedness puts us in solemn danger. He who would be safe from acts of evil must haste away from occasions of it. A covenant must be made with our eyes not even to look upon the cause of temptation, for such sins only need a spark to begin with, and a blaze follows in an instant. Who would wantonly enter the leper’s prison and sleep amid its horrible corruption? He only who desires to be leprous himself would thus court contagion. If the mariner knew how to avoid a storm, he would do anything rather than run the risk of weathering it? Cautious pilots have no desire to try how near the quicksand they can sail, or how often they may touch a rock without springing a leak; their aim is to keep as nearly as possible in the midst of a safe channel.
 

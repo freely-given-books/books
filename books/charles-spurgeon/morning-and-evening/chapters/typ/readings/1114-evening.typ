@@ -4,7 +4,7 @@
 
 #text-line[#emph[“And Laban said, It must not be so done in our country, to give the younger before the first-born.”]]
 
-#text-ref[Gen 29:26]
+#text-ref[Genesis 29:26]
 
 We do not excuse Laban for his dishonesty, but we scruple not to learn from the custom which he quoted as his excuse. There are some things which must be taken in order, and if we would win the second we must secure the first. The second may be the more lovely in our eyes, but the rule of the heavenly country must stand, and the elder must be married first. For instance, many men desire the beautiful and well-favored Rachel of joy and peace in believing, but they must first be wedded to the tender-eyed Leah of repentance. Every one falls in love with happiness, and many would cheerfully serve twice seven years to enjoy it, but according to the rule of the Lord’s kingdom, the Leah of real holiness must be beloved of our soul before the Rachel of true happiness can be attained. Heaven stands not first, but second, and only by persevering to the end can we win a portion in it. The cross must be carried before the crown can be worn. We must follow our Lord in His humiliation, or we shall never rest with Him in glory.
 

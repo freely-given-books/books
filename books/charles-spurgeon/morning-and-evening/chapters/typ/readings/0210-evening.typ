@@ -4,7 +4,7 @@
 
 #text-line[#emph[“I have blotted out, as a thick cloud, thy transgressions, and, as a cloud, thy sins: return unto Me; for I have redeemed thee.”]]
 
-#text-ref[Isa 44:22]
+#text-ref[Isaiah 44:22]
 
 Attentively observe #smallcaps[THE INSTRUCTIVE SIMILITUDE]: our sins are like a #emph[cloud]. As clouds are of many shapes and shades, so are our transgressions. As clouds obscure the light of the sun, and darken the landscape beneath, so do our sins hide from us the light of Jehovah’s face, and cause us to sit in the shadow of death. They are earth-born things, and rise from the miry places of our nature; and when so collected that their measure is full, they threaten us with storm and tempest. Alas! that, unlike clouds, our sins yield us no genial showers, but rather threaten to deluge us with a fiery flood of destruction. O ye black clouds of sin, how can it be fair weather with our souls while ye remain?
 

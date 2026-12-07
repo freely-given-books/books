@@ -4,7 +4,7 @@
 
 #text-line[#emph[“The glory of the Lord shall be revealed, and all flesh shall see it together.”]]
 
-#text-ref[Isa 40:5]
+#text-ref[Isaiah 40:5]
 
 We anticipate the happy day when the whole world shall be converted to Christ; when the gods of the heathen shall be cast to the moles and the bats; when Romanism shall be exploded, and the crescent of Mohammed shall wane, never again to cast its baleful rays upon the nations; when kings shall bow down before the Prince of Peace, and all nations shall call their Redeemer blessed. Some despair of this. They look upon the world as a vessel breaking up and going to pieces, never to float again. We know that the world, and all that is therein, is one day to be burned up, and afterward we look for new heavens and for a new earth; but we cannot read our Bibles without the conviction that—
 

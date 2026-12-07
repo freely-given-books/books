@@ -4,7 +4,7 @@
 
 #text-line[#emph[“I am poured out like water, and all my bones are out of joint.”]]
 
-#text-ref[Ps 22:14]
+#text-ref[Psalm 22:14]
 
 Did earth or heaven ever behold a sadder spectacle of woe? In soul and body, our Lord felt Himself to be weak as water poured upon the ground. The placing of the cross in its socket had shaken Him with great violence, had strained all the ligaments, pained every nerve, and more or less dislocated all His bones. Burdened with His own weight, the august Sufferer felt the strain increasing every moment of those six long hours. His sense of faintness and general weakness were overpowering; while to His own consciousness He became nothing but a mass of misery and swooning sickness. When Daniel saw the great vision, he thus describes his sensations: “There remained no strength in me, for my vigor was turned into corruption, and I retained no strength:” how much more faint must have been our greater Prophet when He saw the dread vision of the wrath of God, and felt it in His own soul! To us, sensations such as our Lord endured would have been insupportable, and kind unconsciousness would have come to our rescue; but in His case, He was wounded, and #emph[felt] the sword; He drained the cup and #emph[tasted] every drop.
 

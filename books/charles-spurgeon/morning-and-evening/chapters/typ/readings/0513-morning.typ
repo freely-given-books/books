@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Weeping may endure for a night, but joy cometh in the morning.”]]
 
-#text-ref[Ps 30:5]
+#text-ref[Psalm 30:5]
 
 Christian! if thou art in a night of trial, think of the morrow; cheer up thy heart with the thought of the coming of thy Lord. Be patient, for
 

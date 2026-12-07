@@ -4,7 +4,7 @@
 
 #text-line[#emph[“The night also is Thine.”]]
 
-#text-ref[Ps 74:16]
+#text-ref[Psalm 74:16]
 
 Yes, Lord, Thou dost not abdicate Thy throne when the sun goeth down, nor dost Thou leave the world all through these long wintry nights to be the prey of evil; Thine eyes watch us as the stars, and Thine arms surround us as the zodiac belts the sky. The dews of kindly sleep and all the influences of the moon are in Thy hand; and the alarms and solemnities of night are equally with Thee. This is very sweet to me when watching through the midnight hours, or tossing to and fro in anguish. There are precious fruits put forth by the moon as well as by the sun: may my Lord make me to be a favored partaker in them.
 

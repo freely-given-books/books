@@ -4,7 +4,7 @@
 
 #text-line[#emph[“And it came to pass in an evening-tide that David arose from off his bed, and walked upon the roof of the king’s house.”]]
 
-#text-ref[2 Sam 11:2]
+#text-ref[2 Samuel 11:2]
 
 At that hour David saw Bathsheba. We are never out of the reach of temptation. Both at home and abroad, we are liable to meet with allurements to evil; the morning opens with peril, and the shades of evening find us still in jeopardy. They are well kept whom God keeps, but woe unto those who go forth into the world, or even dare to walk their own house unarmed. Those who think themselves secure, are more exposed to danger than any others. The armor-bearer of Sin is Self-confidence. David should have been engaged in fighting the Lord’s battles; instead of which he tarried at Jerusalem, and gave himself up to luxurious repose, for he arose from his bed at even-tide. Idleness and luxury are the devil’s jackals, and find him abundant prey. In stagnant waters noxious creatures swarm, and neglected soil soon yields a dense tangle of weeds and briers. Oh, for the constraining love of Jesus to keep us active and useful! When I see the King of Israel sluggishly leaving his couch at the close of the day, and falling at once into temptation, let me take warning, and set holy watchfulness to guard the door.
 

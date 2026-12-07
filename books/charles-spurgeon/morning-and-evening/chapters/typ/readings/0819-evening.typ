@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Pull me out of the net that they have laid privily for me: for Thou art my strength.”]]
 
-#text-ref[Ps 31:4]
+#text-ref[Psalm 31:4]
 
 Our spiritual foes are of the serpent’s brood, and seek to ensnare us by subtlety. The prayer before us supposes the possibility of the believer being caught like a bird. So deftly does the fowler do his work, that simple ones are soon surrounded by the net. The text asks that even out of Satan’s meshes the captive one may be delivered; this is a proper petition, and one which can be granted: from between the jaws of the lion, and out of the belly of hell, can eternal love rescue the saint. It may need a sharp #emph[pull] to save a soul from the net of temptation, and a mighty pull to extricate a man from the snares of malicious cunning, but the Lord is equal to every emergency, and the most skillfully placed nets of the hunter shall never be able to hold His chosen ones. Woe unto those who are so clever at net-laying; they who tempt others shall be destroyed themselves.
 

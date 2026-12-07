@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Who passing through the valley of Baca make it a well, the rain also filleth the pools.”]]
 
-#text-ref[Ps 84:6]
+#text-ref[Psalm 84:6]
 
 This teaches us that the #emph[comfort] obtained by one may often prove serviceable to another; just as wells would be used by the company who came after. We read some book full of consolation, which is like Jonathan’s rod, dropping with honey. Ah! we think our brother has been here before us, and digged this well for us as well as for himself. Many a “Night of Weeping,” “Midnight Harmonies,” an “Eternal Day,” “#emph[A] Crook in the Lot,” a “Comfort for Mourners,” has been a well digged by a pilgrim for himself, but has proved quite as useful to others. Specially, we notice this in the Psalms, such as that beginning, “Why art thou cast down, O my soul?” Travelers have been delighted to see the footprint of man on a barren shore, and we love to see the waymarks of pilgrims while passing through the vale of tears.
 

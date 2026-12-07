@@ -4,7 +4,7 @@
 
 #text-line[#emph[“And Joseph knew his brethren, but they knew not him.”]]
 
-#text-ref[Gen 42:8]
+#text-ref[Genesis 42:8]
 
 This morning our desires went forth for growth in our acquaintance with the Lord Jesus; it may be well to night to consider a kindred topic, namely, #emph[our heavenly Joseph’s knowledge of us]. This was most blessedly perfect long before we had the slightest knowledge of Him. “His eyes beheld our substance, yet being imperfect, and in His book all our members were written, when as yet there was none of them.” Before we had a being in the world we had a being in His heart. When we were enemies to Him, He knew us, our misery, our madness, and our wickedness. When we wept bitterly in despairing repentance, and viewed him only as a judge and a ruler, He viewed us as His brethren well beloved, and His bowels yearned toward us. He never mistook His chosen, but always beheld them as objects of His infinite affection. “The Lord knoweth them that are His,” is as true of the prodigals who are feeding swine as of the children who sit at the table.
 

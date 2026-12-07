@@ -4,7 +4,7 @@
 
 #text-line[#emph[“And lay thy foundations with sapphires.”]]
 
-#text-ref[Isa 54:11]
+#text-ref[Isaiah 54:11]
 
 Not only that which is seen of the church of God, but #emph[that] which is unseen, is fair and precious. Foundations are out of sight, and so long as they are firm it is not expected that they should be valuable; but in Jehovah’s work everything is of a piece, nothing slurred, nothing mean. The deep foundations of the work of grace are as sapphires for preciousness; no human mind is able to measure their glory. We build upon #emph[the covenant of grace], which is firmer than adamant, and as enduring as jewels upon which age spends itself in vain. Sapphire foundations are eternal, and the covenant abides throughout the lifetime of the Almighty. Another foundation is #emph[the person of the Lord Jesus], which is clear and spotless, everlasting and beautiful as the sapphire; blending in one the deep blue of earth’s ever-rolling ocean and the azure of its all-embracing sky. Once might our Lord have been likened to the ruby as He stood covered with His own blood, but now we see Him radiant with the soft blue of love, love abounding, deep, eternal. Our eternal hopes are built upon #emph[the justice and the faithfulness of God], which are clear and cloudless as the sapphire. We are not saved by a compromise, by mercy defeating justice, or law suspending its operations; no, we defy the eagle’s eye to detect a flaw in the groundwork of our confidence — our foundation is of sapphire, and will endure the fire.
 

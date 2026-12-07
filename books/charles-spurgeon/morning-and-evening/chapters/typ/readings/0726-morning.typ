@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Giving all diligence, add to your faith virtue, and to virtue knowledge,” &c.]]
 
-#text-ref[2 Pet 1:5, 6]
+#text-ref[2 Peter 1:5, 6]
 
 If thou wouldst enjoy the eminent grace of the full assurance of faith, under the blessed Spirit’s influence and assistance, do what the Scripture tells thee — “#emph[Give diligence].” Take care that thy #emph[faith] is of the right kind — that it is not a mere belief of doctrine, but a simple faith, depending on Christ, and on Christ alone. Give diligent heed to thy #emph[courage]. Plead with God that He would give thee the face of a lion, that thou mayst, with a consciousness of right, go on boldly. Study well the Scriptures, and get #emph[knowledge]\; for a knowledge of doctrine will tend very much to confirm faith. Try to understand God’s Word; let it dwell in thy heart richly.
 

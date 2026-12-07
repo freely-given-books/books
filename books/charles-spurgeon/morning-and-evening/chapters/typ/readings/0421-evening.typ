@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Who is even at the right hand of God.”]]
 
-#text-ref[Rom 8:34]
+#text-ref[Romans 8:34]
 
 He who was once despised and rejected of men, now occupies the honorable position of a beloved and honored Son. The right hand of God is the #emph[place of majesty and favor]. Our Lord Jesus is His people’s representative. When He died for them, they had rest; when He rose again for them, they had liberty; when He sat down at His Father’s right hand, they had favor, and honor, and dignity. The raising and elevation of Christ is the elevation, the acceptance, the enshrinement, the glorifying of all His people, for He is their Head and Representative. This sitting at the right hand of God, then, is to be viewed as the acceptance of the person of the Surety, the reception of the Representative, and therefore, the acceptance of #emph[our] souls. O saint, see in this thy sure freedom from condemnation. “Who is he that condemneth?” Who shall condemn the men who are in Jesus at the right hand of God?
 

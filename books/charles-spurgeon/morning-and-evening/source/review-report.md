@@ -2,77 +2,66 @@
 
 | kind | count |
 | --- | --- |
-| spacing | 2062 |
-| emendation | 1077 |
-| spelling | 958 |
-| punctuation | 657 |
+| spacing | 2002 |
+| emendation | 870 |
+| spelling | 708 |
+| punctuation | 628 |
 | grammar | 7 |
 
 ## emendation
 
 - [readings/0101-morning.typ] v → 5
 - [readings/0101-morning.typ] 11 → 12
-- [readings/0101-evening.typ] Canticles → Song
-- [readings/0101-evening.typ] i → 1
+- [readings/0101-evening.typ] Canticles i . → Song of Solomon 1:
 - [readings/0101-evening.typ] ay → yes
-- [readings/0102-morning.typ] Colossians → Col
 - [readings/0102-morning.typ] iv → 4
 - [readings/0102-evening.typ] xli → 41
 - [readings/0102-evening.typ] mayhap → perhaps
 - [readings/0103-morning.typ] xlix → 49
 - [readings/0103-evening.typ] iii → 3
 - [readings/0104-morning.typ] iii → 3
-- [readings/0104-evening.typ] . xlii . → 42:
+- [readings/0104-evening.typ] Gen . xlii . → Genesis 42:
 - [readings/0105-morning.typ] i → 1
 - [readings/0105-evening.typ] i → 1
 - [readings/0106-morning.typ] v → 5
-- [readings/0106-evening.typ] . xxxiii . → 33:
-- [readings/0107-morning.typ] Philippians → Phil
+- [readings/0106-evening.typ] Ezek . xxxiii . → Ezekiel 33:
 - [readings/0107-morning.typ] i → 1
-- [readings/0107-evening.typ] Canticles → Song
-- [readings/0107-evening.typ] iv → 4
+- [readings/0107-evening.typ] Canticles iv . → Song of Solomon 4:
 - [readings/0108-morning.typ] xxviii → 28
-- [readings/0108-evening.typ] Canticles → Song
-- [readings/0108-evening.typ] i → 1
-- [readings/0109-morning.typ] Jeremiah → Jer
+- [readings/0108-evening.typ] Canticles i . → Song of Solomon 1:
 - [readings/0109-morning.typ] xxxi → 31
-- [readings/0109-evening.typ] Psalm → Ps
 - [readings/0109-evening.typ] c → 100
 - [readings/0110-morning.typ] iv → 4
 - [readings/0110-evening.typ] xix → 19
 - [readings/0111-morning.typ] viii → 8
 - [readings/0111-evening.typ] xxii → 22
-- [readings/0112-morning.typ] Corinthians → Cor
 - [readings/0112-morning.typ] iii → 3
 - [readings/0112-evening.typ] xxxvi → 36
 - [readings/0113-morning.typ] xxii → 22
 - [readings/0113-morning.typ] to - day → today
 - [readings/0113-morning.typ] Chron . xx . → Chronicles 20:
+- [readings/0113-evening.typ] vi 9 → 6:6
 - [readings/0114-morning.typ] lxiii → 63
-- [readings/0114-evening.typ] . xiv . → 14:
+- [readings/0114-evening.typ] Matt . xiv . → Matthew 14:
 - [readings/0115-morning.typ] vii → 7
-- [readings/0115-evening.typ] Psalm → Ps
 - [readings/0115-evening.typ] cix → 109
 - [readings/0116-morning.typ] xli → 41
 - [readings/0116-evening.typ] ix → 9
-- [readings/0117-morning.typ] Revelation → Rev
 - [readings/0117-morning.typ] xiv → 14
 - [readings/0117-evening.typ] xi → 11
 - [readings/0118-morning.typ] iv → 4
 - [readings/0118-evening.typ] xxiv → 24
-- [readings/0119-morning.typ] Canticles → Song
-- [readings/0119-morning.typ] iii → 3
+- [readings/0119-morning.typ] Canticles iii . → Song of Solomon 3:
 - [readings/0119-evening.typ] xxiv → 24
 - [readings/0120-morning.typ] iv → 4
-- [readings/0120-evening.typ] Psalm → Ps
 - [readings/0120-evening.typ] cxix → 119
 - [readings/0121-morning.typ] xi → 11
 - [readings/0121-evening.typ] xv → 15
-- [readings/0122-morning.typ] . xv . → 15:
+- [readings/0122-morning.typ] Ezek . xv . → Ezekiel 15:
 - [readings/0122-evening.typ] i → 1
-- [readings/0123-morning.typ] . lxxxix . → 89:
-- [readings/0123-evening.typ] i → 1
-- [readings/0124-morning.typ] Psalm → Ps
+- [readings/0123-morning.typ] Ps . lxxxix . → Psalm 89:
+- [readings/0123-evening.typ] Sol . → 
+- [readings/0123-evening.typ] i . → of Solomon 1:
 - [readings/0124-morning.typ] xci → 91
 - [readings/0124-evening.typ] x → 10
 - [readings/0125-morning.typ] lxiii → 63
@@ -81,52 +70,41 @@
 - [readings/0126-evening.typ] ii → 2
 - [readings/0127-morning.typ] i → 1
 - [readings/0127-evening.typ] ii → 2
-- [readings/0128-morning.typ] Colossians → Col
 - [readings/0128-morning.typ] i → 1
 - [readings/0128-evening.typ] ii → 2
-- [readings/0129-morning.typ] Corinthians → Cor
 - [readings/0129-morning.typ] iv → 4
 - [readings/0129-evening.typ] viii → 8
-- [readings/0130-morning.typ] . v . → 5:
-- [readings/0130-evening.typ] . i . → 1:
+- [readings/0130-morning.typ] Sam . v . → Samuel 5:
+- [readings/0130-evening.typ] Eph . i . → Ephesians 1:
 - [readings/0130-evening.typ] . vi . → 6:
 - [readings/0130-evening.typ] . ix . → 9:
-- [readings/0131-morning.typ] Jeremiah → Jer
 - [readings/0131-morning.typ] xxiii → 23
 - [readings/0131-evening.typ] xviii → 18
-- [readings/0201-morning.typ] . cxxxviii . → 138:
+- [readings/0201-morning.typ] Ps . cxxxviii . → Psalm 138:
 - [readings/0201-evening.typ] i → 1
-- [readings/0202-morning.typ] . ix . → 9:
-- [readings/0202-evening.typ] Chronicles → Chr
+- [readings/0202-morning.typ] Heb . ix . → Hebrews 9:
 - [readings/0202-evening.typ] iv → 4
 - [readings/0202-evening.typ] to - night → tonight
 - [readings/0203-morning.typ] viii → 8
-- [readings/0203-evening.typ] Canticles → Song
-- [readings/0203-evening.typ] i → 1
+- [readings/0203-evening.typ] Canticles i . → Song of Solomon 1:
 - [readings/0204-morning.typ] iii → 3
 - [readings/0204-evening.typ] xx → 20
 - [readings/0205-morning.typ] iv → 4
 - [readings/0205-evening.typ] xi → 11
-- [readings/0206-morning.typ] Ephesians → Eph
 - [readings/0206-morning.typ] vi → 6
 - [readings/0206-evening.typ] v → 5
 - [readings/0207-morning.typ] ii → 2
-- [readings/0207-evening.typ] Revelation → Rev
 - [readings/0207-evening.typ] xi → 11
 - [readings/0208-morning.typ] i → 1
 - [readings/0208-evening.typ] i → 1
 - [readings/0209-morning.typ] v → 5
 - [readings/0209-evening.typ] xi → 11
-- [readings/0210-morning.typ] Philippians → Phil
 - [readings/0210-morning.typ] iv → 4
 - [readings/0210-evening.typ] xliv → 44
 - [readings/0211-morning.typ] iv → 4
-- [readings/0211-evening.typ] Revelation → Rev
 - [readings/0211-evening.typ] ii → 2
 - [readings/0211-evening.typ] pounds → dollars
-- [readings/0212-morning.typ] Corinthians → Cor
 - [readings/0212-morning.typ] i → 1
-- [readings/0212-evening.typ] Psalm → Ps
 - [readings/0212-evening.typ] lxi → 61
 - [readings/0213-morning.typ] iii → 3
 - [readings/0213-evening.typ] viii → 8
@@ -135,23 +113,20 @@
 - [readings/0214-evening.typ] viii → 8
 - [readings/0214-evening.typ] to - night → tonight
 - [readings/0215-morning.typ] iii → 3
-- [readings/0215-evening.typ] Psalm → Ps
 - [readings/0215-evening.typ] xlv → 45
-- [readings/0216-morning.typ] Philippians → Phil
 - [readings/0216-morning.typ] iv → 4
-- [readings/0216-evening.typ] Nehemiah → Neh
 - [readings/0216-evening.typ] ix → 9
 - [readings/0217-morning.typ] xxv → 25
 - [readings/0217-evening.typ] xxxv → 35
 - [readings/0218-morning.typ] x → 10
 - [readings/0218-evening.typ] xv → 15
-- [readings/0219-morning.typ] . xxxvi . → 36:
+- [readings/0219-morning.typ] Ezek . xxxvi . → Ezekiel 36:
 - [readings/0219-evening.typ] i → 1
-- [readings/0220-morning.typ] . vii . → 7:
+- [readings/0220-morning.typ] Cor . vii . → Corinthians 7:
 - [readings/0220-evening.typ] iv → 4
 - [readings/0221-morning.typ] xiii → 13
 - [readings/0221-evening.typ] viii → 8
-- [readings/0222-morning.typ] . xlix . → 49:
+- [readings/0222-morning.typ] Gen . xlix . → Genesis 49:
 - [readings/0222-evening.typ] i → 1
 - [readings/0223-morning.typ] xiii → 13
 - [readings/0223-evening.typ] x → 10
@@ -162,8 +137,7 @@
 - [readings/0225-morning.typ] iii → 3
 - [readings/0225-evening.typ] i → 1
 - [readings/0226-morning.typ] ii → 2
-- [readings/0226-evening.typ] . xiii . → 13:
-- [readings/0227-morning.typ] Psalm → Ps
+- [readings/0226-evening.typ] Lev . xiii . → Leviticus 13:
 - [readings/0227-morning.typ] xci → 91
 - [readings/0227-morning.typ] to - morrow → tomorrow
 - [readings/0227-morning.typ] to - day → today
@@ -174,40 +148,31 @@
 - [readings/0227-morning.typ] to - morrow → tomorrow
 - [readings/0227-morning.typ] to - day → today
 - [readings/0227-evening.typ] v → 5
-- [readings/0228-morning.typ] Psalm → Ps
 - [readings/0228-morning.typ] lxii → 62
 - [readings/0228-evening.typ] xvii → 17
-- [readings/0229-morning.typ] . xxxi . → 31:
-- [readings/0229-evening.typ] Corinthians → Cor
+- [readings/0229-morning.typ] Jer . xxxi . → Jeremiah 31:
 - [readings/0229-evening.typ] ii → 2
-- [readings/0301-morning.typ] Canticles → Song
-- [readings/0301-morning.typ] iv → 4
+- [readings/0301-morning.typ] Canticles iv . → Song of Solomon 4:
 - [readings/0301-evening.typ] ii → 2
 - [readings/0302-morning.typ] xiii → 13
-- [readings/0302-evening.typ] Ephesians → Eph
 - [readings/0302-evening.typ] iii → 3
-- [readings/0303-morning.typ] Is . xlviii . → Isa 48:
+- [readings/0303-morning.typ] Is . xlviii . → Isaiah 48:
 - [readings/0303-evening.typ] iii → 3
-- [readings/0304-morning.typ] Corinthians → Cor
 - [readings/0304-morning.typ] xii → 12
-- [readings/0304-evening.typ] Psalm → Ps
 - [readings/0304-evening.typ] xxxvi → 36
-- [readings/0305-morning.typ] Thessalonians → Thess
 - [readings/0305-morning.typ] v → 5
-- [readings/0305-evening.typ] Psalm → Ps
 - [readings/0305-evening.typ] xxxv → 35
 - [readings/0306-morning.typ] iii → 3
 - [readings/0306-evening.typ] xviii → 18
 - [readings/0306-evening.typ] . xxiv . → 24:
 - [readings/0306-evening.typ] . iv . → 4:
 - [readings/0307-morning.typ] xi → 11
-- [readings/0307-evening.typ] Psalm → Ps
 - [readings/0307-evening.typ] cxviii → 118
 - [readings/0308-morning.typ] xiv → 14
 - [readings/0308-evening.typ] xxxv → 35
-- [readings/0309-morning.typ] v → 5
+- [readings/0309-morning.typ] Solomon’s → 
+- [readings/0309-morning.typ] v . → of Solomon 5:
 - [readings/0309-evening.typ] xv → 15
-- [readings/0310-morning.typ] Psalm → Ps
 - [readings/0310-morning.typ] xxx → 30
 - [readings/0310-evening.typ] xiv → 14
 - [readings/0311-morning.typ] vii → 7
@@ -219,30 +184,24 @@
 - [readings/0312-evening.typ] xxx → 30
 - [readings/0313-morning.typ] vii → 7
 - [readings/0313-evening.typ] viii → 8
-- [readings/0314-morning.typ] Corinthians → Cor
 - [readings/0314-morning.typ] x → 10
 - [readings/0314-morning.typ] to - day → today
 - [readings/0314-morning.typ] to - morrow → tomorrow
-- [readings/0314-evening.typ] Psalm → Ps
 - [readings/0314-evening.typ] xxxix → 39
-- [readings/0315-morning.typ] . ii . → 2:
-- [readings/0315-evening.typ] Chron . xxxi . → Chr 31:
-- [readings/0316-morning.typ] Psalm → Ps
+- [readings/0315-morning.typ] Tim . ii . → Timothy 2:
+- [readings/0315-evening.typ] Chron . xxxi . → Chronicles 31:
 - [readings/0316-morning.typ] xxxix → 39
-- [readings/0316-evening.typ] Psalm → Ps
 - [readings/0316-evening.typ] xix → 19
-- [readings/0317-morning.typ] Galatians → Gal
 - [readings/0317-morning.typ] ii → 2
 - [readings/0317-evening.typ] v → 5
-- [readings/0318-morning.typ] . iii . → 3:
+- [readings/0318-morning.typ] Gal . iii . → Galatians 3:
 - [readings/0318-evening.typ] xv → 15
 - [readings/0318-evening.typ] to - day → today
 - [readings/0319-morning.typ] iv → 4
+- [readings/0319-morning.typ] betwixt → between
 - [readings/0319-morning.typ] ay → yes
 - [readings/0319-evening.typ] ii → 2
-- [readings/0320-morning.typ] Canticles → Song
-- [readings/0320-morning.typ] ii → 2
-- [readings/0320-evening.typ] Ephesians → Eph
+- [readings/0320-morning.typ] Canticles ii . → Song of Solomon 2:
 - [readings/0320-evening.typ] v → 5
 - [readings/0321-morning.typ] xvi → 16
 - [readings/0321-evening.typ] xxxviii → 38
@@ -258,139 +217,107 @@
 - [readings/0326-morning.typ] xviii → 18
 - [readings/0326-evening.typ] viii → 8
 - [readings/0326-evening.typ] to - day → today
-- [readings/0327-morning.typ] . xxvi . → 26:
+- [readings/0327-morning.typ] Matt . xxvi . → Matthew 26:
 - [readings/0327-evening.typ] xv → 15
-- [readings/0328-morning.typ] . iii . → 3:
+- [readings/0328-morning.typ] Eph . iii . → Ephesians 3:
 - [readings/0328-evening.typ] xx → 20
 - [readings/0329-morning.typ] v → 5
-- [readings/0329-evening.typ] Canticles → Song
-- [readings/0329-evening.typ] v → 5
+- [readings/0329-evening.typ] Canticles v . → Song of Solomon 5:
 - [readings/0330-morning.typ] liii → 53
-- [readings/0330-evening.typ] Lamentations → Lam
 - [readings/0330-evening.typ] iii → 3
 - [readings/0331-morning.typ] liii → 53
 - [readings/0331-evening.typ] xxi → 21
-- [readings/0401-morning.typ] Cant . i . → Song 1:
+- [readings/0401-morning.typ] Cant . i . → Song of Solomon 1:
 - [readings/0401-evening.typ] x → 10
 - [readings/0402-morning.typ] xxvii → 27
 - [readings/0402-evening.typ] liii → 53
 - [readings/0403-morning.typ] xix → 19
 - [readings/0403-evening.typ] liii → 53
-- [readings/0404-morning.typ] Corinthians → Cor
 - [readings/0404-morning.typ] v → 5
 - [readings/0404-morning.typ] to - day → today
 - [readings/0404-evening.typ] ii → 2
 - [readings/0405-morning.typ] xxiii → 23
 - [readings/0405-evening.typ] xv → 15
 - [readings/0406-morning.typ] xiii → 13
-- [readings/0406-evening.typ] Psalm → Ps
 - [readings/0406-evening.typ] cxviii → 118
-- [readings/0407-morning.typ] Psalm → Ps
 - [readings/0407-morning.typ] iv → 4
-- [readings/0407-evening.typ] Psalm → Ps
 - [readings/0407-evening.typ] li → 51
 - [readings/0408-morning.typ] xxiii → 23
-- [readings/0408-evening.typ] Psalm → Ps
 - [readings/0408-evening.typ] xxiii → 23
 - [readings/0409-morning.typ] xxiii → 23
-- [readings/0409-evening.typ] Psalm → Ps
 - [readings/0409-evening.typ] xviii → 18
 - [readings/0409-evening.typ] to - night → tonight
 - [readings/0410-morning.typ] xxiii → 23
 - [readings/0410-evening.typ] xxvii → 27
-- [readings/0411-morning.typ] Psalm → Ps
 - [readings/0411-morning.typ] xxii → 22
-- [readings/0411-evening.typ] Psalm → Ps
 - [readings/0411-evening.typ] xxv → 25
-- [readings/0412-morning.typ] Psalm → Ps
 - [readings/0412-morning.typ] xxii → 22
-- [readings/0413-morning.typ] Cant . i . → Song 1:
-- [readings/0413-evening.typ] Leviticus → Lev
+- [readings/0412-evening.typ] ii i . → 3:
+- [readings/0413-morning.typ] Cant . i . → Song of Solomon 1:
 - [readings/0413-evening.typ] i → 1
-- [readings/0414-morning.typ] Psalm → Ps
 - [readings/0414-morning.typ] xxii → 22
 - [readings/0414-evening.typ] iii → 3
-- [readings/0415-morning.typ] Psalm → Ps
 - [readings/0415-morning.typ] xxii → 22
-- [readings/0415-evening.typ] Psalm → Ps
 - [readings/0415-evening.typ] xxviii → 28
 - [readings/0416-morning.typ] i → 1
 - [readings/0416-evening.typ] xvii → 17
 - [readings/0417-morning.typ] xii → 12
 - [readings/0417-evening.typ] xii → 12
 - [readings/0418-morning.typ] ii → 2
-- [readings/0418-evening.typ] . xxxii . → 32:
+- [readings/0418-evening.typ] Gen . xxxii . → Genesis 32:
 - [readings/0419-morning.typ] xxvii → 27
-- [readings/0419-evening.typ] Revelation → Rev
 - [readings/0419-evening.typ] iii → 3
 - [readings/0420-morning.typ] ii → 2
 - [readings/0420-evening.typ] xviii → 18
 - [readings/0421-morning.typ] xix → 19
 - [readings/0421-evening.typ] viii → 8
 - [readings/0422-morning.typ] v → 5
-- [readings/0422-evening.typ] Psalm → Ps
 - [readings/0422-evening.typ] xci → 91
 - [readings/0423-morning.typ] viii → 8
-- [readings/0423-evening.typ] Revelation → Rev
 - [readings/0423-evening.typ] v → 5
-- [readings/0424-morning.typ] Nehemiah → Neh
 - [readings/0424-morning.typ] ix → 9
-- [readings/0424-evening.typ] Canticles → Song
-- [readings/0424-evening.typ] ii → 2
-- [readings/0425-morning.typ] Canticles → Song
-- [readings/0425-morning.typ] ii → 2
-- [readings/0425-evening.typ] Revelation → Rev
+- [readings/0424-evening.typ] Canticles ii . → Song of Solomon 2:
+- [readings/0425-morning.typ] Canticles ii . → Song of Solomon 2:
 - [readings/0425-evening.typ] iii → 3
-- [readings/0426-morning.typ] Corinthians → Cor
 - [readings/0426-morning.typ] xi → 11
-- [readings/0426-evening.typ] Revelation → Rev
 - [readings/0426-evening.typ] xvi → 16
-- [readings/0427-morning.typ] Psalm → Ps
 - [readings/0427-morning.typ] lxvii → 67
-- [readings/0427-evening.typ] Psalm → Ps
 - [readings/0427-evening.typ] x → 10
-- [readings/0428-morning.typ] Psalm → Ps
 - [readings/0428-morning.typ] cxix → 119
 - [readings/0428-evening.typ] iii → 3
-- [readings/0429-morning.typ] Jeremiah → Jer
 - [readings/0429-morning.typ] xvii → 17
-- [readings/0429-evening.typ] Psalm → Ps
 - [readings/0429-evening.typ] cxlix → 149
-- [readings/0430-morning.typ] . xiv . → 14:
-- [readings/0430-evening.typ] Psalm → Ps
+- [readings/0430-morning.typ] Num . xiv . → Numbers 14:
 - [readings/0430-evening.typ] cxxxix → 139
-- [readings/0501-morning.typ] Cant . v . → Song 5:
-- [readings/0501-evening.typ] ii → 2
+- [readings/0501-morning.typ] Cant . v . → Song of Solomon 5:
+- [readings/0501-evening.typ] Solomon’s → 
+- [readings/0501-evening.typ] ii . → of Solomon 2:
 - [readings/0502-morning.typ] xvii → 17
 - [readings/0502-evening.typ] xi → 11
 - [readings/0502-evening.typ] to - night → tonight
 - [readings/0503-morning.typ] xvi → 16
-- [readings/0503-evening.typ] Psalm → Ps
 - [readings/0503-evening.typ] xlvi → 46
-- [readings/0504-morning.typ] . xvi . → 16:
+- [readings/0504-morning.typ] Jer . xvi . → Jeremiah 16:
 - [readings/0504-evening.typ] i → 1
-- [readings/0505-morning.typ] . vi . → 6:
+- [readings/0505-morning.typ] Cor . vi . → Corinthians 6:
 - [readings/0505-evening.typ] xvi → 16
 - [readings/0506-morning.typ] iv → 4
 - [readings/0506-evening.typ] xiv → 14
-- [readings/0507-morning.typ] . xii . → 12:
+- [readings/0507-morning.typ] Matt . xii . → Matthew 12:
 - [readings/0507-evening.typ] v → 5
 - [readings/0507-evening.typ] to - night → tonight
 - [readings/0508-morning.typ] v → 5
 - [readings/0508-evening.typ] xxii → 22
-- [readings/0509-morning.typ] . i . → 1:
-- [readings/0509-evening.typ] Canticles → Song
-- [readings/0509-evening.typ] vii → 7
-- [readings/0510-morning.typ] . xv . → 15:
+- [readings/0509-morning.typ] Eph . i . → Ephesians 1:
+- [readings/0509-evening.typ] Canticles vii . → Song of Solomon 7:
+- [readings/0510-morning.typ] Cor . xv . → Corinthians 15:
 - [readings/0510-evening.typ] i → 1
 - [readings/0511-morning.typ] xxviii → 28
 - [readings/0511-morning.typ] to - day → today
 - [readings/0511-evening.typ] i → 1
 - [readings/0512-morning.typ] xiv → 14
 - [readings/0512-evening.typ] xlvi → 46
-- [readings/0513-morning.typ] Psalm → Ps
 - [readings/0513-morning.typ] xxx → 30
-- [readings/0513-evening.typ] Psalm → Ps
 - [readings/0513-evening.typ] cxix → 119
 - [readings/0514-morning.typ] viii → 8
 - [readings/0514-evening.typ] xl → 40
@@ -403,61 +330,47 @@
 - [readings/0516-evening.typ] iii → 3
 - [readings/0517-morning.typ] ii → 2
 - [readings/0517-evening.typ] xli → 41
-- [readings/0518-morning.typ] Colossians → Col
 - [readings/0518-morning.typ] ii → 2
 - [readings/0518-evening.typ] xii → 12
 - [readings/0518-evening.typ] to - day → today
-- [readings/0519-morning.typ] Ecclesiastes → Eccl
 - [readings/0519-morning.typ] x → 10
 - [readings/0519-evening.typ] xix → 19
-- [readings/0520-morning.typ] Psalm → Ps
 - [readings/0520-morning.typ] xvii → 17
 - [readings/0520-morning.typ] farthings → pennies
 - [readings/0520-evening.typ] xi → 11
 - [readings/0521-morning.typ] ii → 2
 - [readings/0521-evening.typ] xlii → 42
-- [readings/0522-morning.typ] Psalm → Ps
 - [readings/0522-morning.typ] cvii → 107
 - [readings/0522-morning.typ] to - day → today
 - [readings/0522-morning.typ] to - day → today
-- [readings/0522-evening.typ] Canticles → Song
-- [readings/0522-evening.typ] i → 1
-- [readings/0523-morning.typ] Psalm → Ps
+- [readings/0522-evening.typ] Canticles i . → Song of Solomon 1:
 - [readings/0523-morning.typ] cxxxviii → 138
 - [readings/0523-evening.typ] xliii → 43
-- [readings/0524-morning.typ] Psalm → Ps
 - [readings/0524-morning.typ] lxvi → 66
-- [readings/0524-evening.typ] Philippians → Phil
 - [readings/0524-evening.typ] i → 1
-- [readings/0525-morning.typ] Psalm → Ps
 - [readings/0525-morning.typ] xxxviii → 38
 - [readings/0525-morning.typ] to - day → today
 - [readings/0525-evening.typ] xxiv → 24
-- [readings/0526-morning.typ] Psalm → Ps
 - [readings/0526-morning.typ] lv → 55
 - [readings/0526-evening.typ] xiv → 14
 - [readings/0527-morning.typ] ix → 9
-- [readings/0527-evening.typ] Samuel . ix . → Sam 9:
-- [readings/0528-morning.typ] . viii . → 8:
+- [readings/0527-evening.typ] . ix . → 9:
+- [readings/0528-morning.typ] Rom . viii . → Romans 8:
 - [readings/0528-morning.typ] to - day → today
-- [readings/0528-evening.typ] . iii . → 3:
-- [readings/0529-morning.typ] Psalm → Ps
+- [readings/0528-evening.typ] Lam . iii . → Lamentations 3:
 - [readings/0529-morning.typ] xlv → 45
 - [readings/0529-evening.typ] vi → 6
-- [readings/0530-morning.typ] Canticles → Song
-- [readings/0530-morning.typ] ii → 2
+- [readings/0530-morning.typ] Canticles ii . → Song of Solomon 2:
 - [readings/0530-evening.typ] vi → 6
 - [readings/0531-morning.typ] xv → 15
-- [readings/0531-evening.typ] Psalm → Ps
 - [readings/0531-evening.typ] ciii → 103
 - [readings/0531-evening.typ] to - night → tonight
 - [readings/0601-morning.typ] i → 1
 - [readings/0601-evening.typ] li → 51
-- [readings/0602-morning.typ] . v . → 5:
+- [readings/0602-morning.typ] Gal . v . → Galatians 5:
 - [readings/0602-morning.typ] to - day → today
 - [readings/0602-evening.typ] xix → 19
-- [readings/0603-morning.typ] Chron . iv . → Chr 4:
-- [readings/0603-evening.typ] Philippians → Phil
+- [readings/0603-morning.typ] Chron . iv . → Chronicles 4:
 - [readings/0603-evening.typ] ii → 2
 - [readings/0604-morning.typ] iii → 3
 - [readings/0604-evening.typ] iii → 3
@@ -465,49 +378,41 @@
 - [readings/0605-evening.typ] iv → 4
 - [readings/0606-morning.typ] xl → 40
 - [readings/0606-morning.typ] to - night → tonight
-- [readings/0606-evening.typ] Corinthians → Cor
 - [readings/0606-evening.typ] xi → 11
-- [readings/0607-morning.typ] Psalm → Ps
 - [readings/0607-morning.typ] xcvii → 97
-- [readings/0608-morning.typ] Chron . v . → Chr 5:
+- [readings/0607-evening.typ] ii i . → 3:
+- [readings/0608-morning.typ] Chron . v . → Chronicles 5:
 - [readings/0608-evening.typ] xi → 11
-- [readings/0609-morning.typ] Psalm → Ps
 - [readings/0609-morning.typ] cxxvi → 126
 - [readings/0609-evening.typ] v → 5
 - [readings/0610-morning.typ] xiv → 14
 - [readings/0610-evening.typ] v → 5
 - [readings/0611-morning.typ] iv → 4
-- [readings/0611-evening.typ] Psalm → Ps
 - [readings/0611-evening.typ] lxxvi → 76
 - [readings/0612-morning.typ] v → 5
 - [readings/0612-evening.typ] i → 1
-- [readings/0613-morning.typ] . xxii . → 22:
+- [readings/0613-morning.typ] Rev . xxii . → Revelation 22:
 - [readings/0613-morning.typ] pounds → dollars
 - [readings/0613-evening.typ] xxx → 30
-- [readings/0613-evening.typ] Psalm → Ps
 - [readings/0613-evening.typ] xxxviii → 38
-- [readings/0614-morning.typ] Psalm → Ps
 - [readings/0614-morning.typ] xxxvii → 37
 - [readings/0614-evening.typ] ix → 9
 - [readings/0615-morning.typ] xxi → 21
-- [readings/0615-evening.typ] Revelation → Rev
 - [readings/0615-evening.typ] iii → 3
 - [readings/0616-morning.typ] x → 10
-- [readings/0616-evening.typ] Psalm → Ps
 - [readings/0616-evening.typ] xxvii → 27
-- [readings/0617-morning.typ] Psalm → Ps
 - [readings/0617-morning.typ] xii → 12
 - [readings/0617-evening.typ] xxi → 21
 - [readings/0618-morning.typ] liv → 54
-- [readings/0618-evening.typ] Cant . v . → Song 5:
+- [readings/0618-evening.typ] Cant . v . → Song of Solomon 5:
 - [readings/0619-morning.typ] ii → 2
-- [readings/0619-evening.typ] ii → 2
+- [readings/0619-evening.typ] Solomon’s → 
+- [readings/0619-evening.typ] ii . → of Solomon 2:
 - [readings/0619-evening.typ] mayhap → perhaps
 - [readings/0619-evening.typ] to - night → tonight
 - [readings/0620-morning.typ] ix → 9
 - [readings/0620-evening.typ] i → 1
 - [readings/0620-evening.typ] to - morrow → tomorrow
-- [readings/0621-morning.typ] Psalm → Ps
 - [readings/0621-morning.typ] xlv → 45
 - [readings/0621-evening.typ] ii → 2
 - [readings/0622-morning.typ] vi → 6
@@ -518,83 +423,67 @@
 - [readings/0624-morning.typ] xi → 11
 - [readings/0624-evening.typ] iii → 3
 - [readings/0625-morning.typ] xl → 40
-- [readings/0625-evening.typ] . viii → 8
+- [readings/0625-evening.typ] viii → :
 - [readings/0626-morning.typ] xiv → 14
 - [readings/0626-evening.typ] i → 1
-- [readings/0627-morning.typ] Ex . viii . → Exod 8:
-- [readings/0627-evening.typ] Corinthians → Cor
+- [readings/0627-morning.typ] Ex . viii . → Exodus 8:
 - [readings/0627-evening.typ] vii → 7
 - [readings/0627-evening.typ] ay → yes
-- [readings/0628-morning.typ] . xii . → 12:
+- [readings/0628-morning.typ] Heb . xii . → Hebrews 12:
 - [readings/0628-evening.typ] vii → 7
-- [readings/0629-morning.typ] . iv . → 4:
+- [readings/0629-morning.typ] Thess . iv . → Thessalonians 4:
 - [readings/0629-morning.typ] To - day → Today
-- [readings/0629-evening.typ] Chronicles → Chr
 - [readings/0629-evening.typ] xxxii → 32
 - [readings/0630-morning.typ] xvii → 17
-- [readings/0630-evening.typ] Jeremiah → Jer
 - [readings/0630-evening.typ] xxxii → 32
-- [readings/0701-morning.typ] . xiv . → 14:
+- [readings/0701-morning.typ] Zech . xiv . → Zechariah 14:
 - [readings/0701-evening.typ] iii → 3
-- [readings/0702-morning.typ] Psalm → Ps
 - [readings/0702-morning.typ] xxxiii → 33
-- [readings/0702-evening.typ] Psalm → Ps
 - [readings/0702-evening.typ] xxviii → 28
 - [readings/0703-morning.typ] xli → 41
 - [readings/0703-evening.typ] ii → 2
 - [readings/0704-morning.typ] xvii → 17
-- [readings/0704-evening.typ] Psalm → Ps
 - [readings/0704-evening.typ] xxiv → 24
 - [readings/0705-morning.typ] i → 1
 - [readings/0705-evening.typ] xxvi → 26
 - [readings/0706-morning.typ] i → 1
 - [readings/0706-evening.typ] xiii → 13
-- [readings/0707-morning.typ] Thessalonians → Thess
 - [readings/0707-morning.typ] v → 5
-- [readings/0707-evening.typ] . xvi . → 16:
+- [readings/0707-evening.typ] Ezek . xvi . → Ezekiel 16:
 - [readings/0708-morning.typ] xvi → 16
-- [readings/0708-evening.typ] . xxv . → 25:
-- [readings/0709-morning.typ] Psalm → Ps
+- [readings/0708-evening.typ] Ps . xxv . → Psalm 25:
 - [readings/0709-morning.typ] ciii → 103
-- [readings/0709-evening.typ] . i . → 1:
-- [readings/0710-morning.typ] Ephesians → Eph
+- [readings/0709-evening.typ] Gen . i . → Genesis 1:
 - [readings/0710-morning.typ] ii → 2
+- [readings/0710-evening.typ] i → 1:
 - [readings/0711-morning.typ] v → 5
 - [readings/0711-evening.typ] i → 1
-- [readings/0712-morning.typ] Corinthians → Cor
 - [readings/0712-morning.typ] i → 1
 - [readings/0712-morning.typ] i → 1
 - [readings/0712-evening.typ] iv → 4
 - [readings/0713-morning.typ] Jon . iv . → Jonah 4:
-- [readings/0713-evening.typ] Psalm → Ps
 - [readings/0713-evening.typ] lvi → 56
-- [readings/0714-morning.typ] Ex . xx . → Exod 20:
+- [readings/0714-morning.typ] Ex . xx . → Exodus 20:
 - [readings/0714-evening.typ] xxviii → 28
-- [readings/0715-morning.typ] Leviticus → Lev
 - [readings/0715-morning.typ] vi → 6
 - [readings/0715-evening.typ] xvi → 16
 - [readings/0716-morning.typ] xvi → 16
 - [readings/0716-morning.typ] To - day → Today
-- [readings/0716-evening.typ] Psalm → Ps
 - [readings/0716-evening.typ] cii → 102
-- [readings/0717-morning.typ] . i . → 1:
-- [readings/0717-evening.typ] xviii → 18
-- [readings/0718-morning.typ] . ii . → 2:
+- [readings/0717-morning.typ] Thess . i . → Thessalonians 1:
+- [readings/0717-evening.typ] xviii . 40 → 18:
+- [readings/0718-morning.typ] Num . ii . → Numbers 2:
 - [readings/0718-evening.typ] ii → 2
 - [readings/0718-evening.typ] To - night → Tonight
-- [readings/0719-morning.typ] . v . → 5:
+- [readings/0719-morning.typ] Deut . v . → Deuteronomy 5:
 - [readings/0719-evening.typ] xii → 12
-- [readings/0720-morning.typ] Ephesians → Eph
 - [readings/0720-morning.typ] i → 1
-- [readings/0720-evening.typ] Jeremiah → Jer
 - [readings/0720-evening.typ] ii → 2
 - [readings/0721-morning.typ] xxxvii → 37
-- [readings/0721-evening.typ] Psalm → Ps
 - [readings/0721-evening.typ] xlii → 42
-- [readings/0722-morning.typ] Jeremiah → Jer
 - [readings/0722-morning.typ] iii → 3
 - [readings/0722-evening.typ] xix → 19
-- [readings/0723-morning.typ] Obadiah i . → Obad
+- [readings/0723-morning.typ] i . → 
 - [readings/0723-evening.typ] i → 1
 - [readings/0723-evening.typ] to - day → today
 - [readings/0723-evening.typ] to - morrow → tomorrow
@@ -604,255 +493,196 @@
 - [readings/0725-morning.typ] to - day → today
 - [readings/0725-evening.typ] v → 5
 - [readings/0726-morning.typ] i → 1
-- [readings/0726-evening.typ] Psalm → Ps
 - [readings/0726-evening.typ] cxiii → 113
 - [readings/0727-morning.typ] i → 1
 - [readings/0727-evening.typ] viii → 8
-- [readings/0728-morning.typ] Psalm → Ps
 - [readings/0728-morning.typ] lxxiii → 73
 - [readings/0728-evening.typ] x → 10
-- [readings/0729-morning.typ] . lxxiii . → 73:
+- [readings/0729-morning.typ] Ps . lxxiii . → Psalm 73:
 - [readings/0729-evening.typ] vi → 6
 - [readings/0730-morning.typ] xiv → 14
 - [readings/0730-evening.typ] vi → 6
 - [readings/0731-morning.typ] xvii → 17
-- [readings/0731-evening.typ] Chronicles → Chr
 - [readings/0731-evening.typ] ix → 9
 - [readings/0801-morning.typ] ii → 2
 - [readings/0801-morning.typ] to - day → today
-- [readings/0801-evening.typ] Psalm → Ps
 - [readings/0801-evening.typ] lxv → 65
-- [readings/0802-morning.typ] Ephesians → Eph
 - [readings/0802-morning.typ] i → 1
 - [readings/0802-morning.typ] 12 → 11
 - [readings/0802-evening.typ] ii → 2
-- [readings/0803-morning.typ] Revelation → Rev
 - [readings/0803-morning.typ] xxi → 21
 - [readings/0803-evening.typ] viii → 8
-- [readings/0804-morning.typ] . xi . → 11:
+- [readings/0804-morning.typ] Dan . xi . → Daniel 11:
 - [readings/0804-evening.typ] ii → 2
 - [readings/0805-morning.typ] viii → 8
 - [readings/0805-evening.typ] xxxii → 32
 - [readings/0806-morning.typ] xxi → 21
-- [readings/0806-evening.typ] Psalm → Ps
 - [readings/0806-evening.typ] lxxii → 72
-- [readings/0807-morning.typ] Canticles → Song
-- [readings/0807-morning.typ] i → 1
-- [readings/0807-evening.typ] Thessalonians → Thess
+- [readings/0807-morning.typ] Canticles i . → Song of Solomon 1:
 - [readings/0807-evening.typ] ii → 2
 - [readings/0808-morning.typ] lix → 59
 - [readings/0808-evening.typ] ix → 9
-- [readings/0809-morning.typ] Revelation → Rev
 - [readings/0809-morning.typ] xxi → 21
 - [readings/0809-evening.typ] xvi → 16
-- [readings/0810-morning.typ] Colossians → Col
 - [readings/0810-morning.typ] iii → 3
 - [readings/0810-evening.typ] ix → 9
 - [readings/0810-evening.typ] to - day → today
 - [readings/0811-morning.typ] xxix → 29
-- [readings/0811-evening.typ] Thessalonians → Thess
 - [readings/0811-evening.typ] ii → 2
-- [readings/0812-morning.typ] Psalm → Ps
 - [readings/0812-morning.typ] xcvii → 97
 - [readings/0812-evening.typ] ix → 9
-- [readings/0813-morning.typ] Psalm → Ps
 - [readings/0813-morning.typ] civ → 104
 - [readings/0813-evening.typ] ix → 9
-- [readings/0814-morning.typ] . xcii . → 92:
+- [readings/0814-morning.typ] Ps . xcii . → Psalm 92:
 - [readings/0814-evening.typ] iii → 3
 - [readings/0815-morning.typ] xxiv → 24
 - [readings/0815-evening.typ] xxxvi → 36
-- [readings/0816-morning.typ] . xxix . → 29:
+- [readings/0816-morning.typ] Ps . xxix . → Psalm 29:
 - [readings/0816-evening.typ] viii → 8
-- [readings/0817-morning.typ] Psalm → Ps
 - [readings/0817-morning.typ] lii → 52
 - [readings/0817-evening.typ] xi → 11
-- [readings/0818-morning.typ] Jeremiah → Jer
 - [readings/0818-morning.typ] li → 51
 - [readings/0818-evening.typ] xv → 15
 - [readings/0819-morning.typ] v → 5
 - [readings/0819-morning.typ] to - day → today
-- [readings/0819-evening.typ] Psalm → Ps
 - [readings/0819-evening.typ] xxxi → 31
 - [readings/0820-morning.typ] xxiii → 23
-- [readings/0820-evening.typ] Nehemiah → Neh
 - [readings/0820-evening.typ] iii → 3
-- [readings/0821-morning.typ] . xi . → 11:
+- [readings/0821-morning.typ] Prov . xi . → Proverbs 11:
 - [readings/0821-evening.typ] xlv → 45
-- [readings/0822-morning.typ] v → 5
-- [readings/0822-evening.typ] Ephesians → Eph
+- [readings/0822-morning.typ] Solomon’s → 
+- [readings/0822-morning.typ] v . → of Solomon 5:
 - [readings/0822-evening.typ] iii → 3
 - [readings/0823-morning.typ] lxv → 65
-- [readings/0823-evening.typ] Ephesians → Eph
 - [readings/0823-evening.typ] iii → 3
 - [readings/0824-morning.typ] ii → 2
 - [readings/0824-evening.typ] xxii → 22
-- [readings/0825-morning.typ] Canticles → Song
-- [readings/0825-morning.typ] ii → 2
+- [readings/0825-morning.typ] Canticles ii . → Song of Solomon 2:
 - [readings/0825-evening.typ] viii → 8
-- [readings/0826-morning.typ] Psalm → Ps
 - [readings/0826-morning.typ] cxi → 111
 - [readings/0826-evening.typ] ix → 9
 - [readings/0827-morning.typ] xiv → 14
-- [readings/0827-evening.typ] Psalm → Ps
 - [readings/0827-evening.typ] xxxi → 31
 - [readings/0828-morning.typ] xxv → 25
 - [readings/0828-evening.typ] liv → 54
-- [readings/0829-morning.typ] Psalm → Ps
 - [readings/0829-morning.typ] li → 51
-- [readings/0829-evening.typ] Numb . vi . → Num 6:
-- [readings/0830-morning.typ] Psalm → Ps
+- [readings/0829-evening.typ] Numb . vi . → Numbers 6:
 - [readings/0830-morning.typ] xxvii → 27
-- [readings/0830-evening.typ] . xvii . → 17:
-- [readings/0830-evening.typ] . lvii . → 57:
+- [readings/0830-evening.typ] Jer . xvii . → Jeremiah 17:
+- [readings/0830-evening.typ] Isa . lvii . → Isaiah 57:
 - [readings/0831-morning.typ] li → 51
 - [readings/0831-evening.typ] i → 1
-- [readings/0901-morning.typ] Psalm → Ps
 - [readings/0901-morning.typ] lxxiii → 73
-- [readings/0901-evening.typ] Psalm → Ps
 - [readings/0901-evening.typ] lxii → 62
 - [readings/0901-evening.typ] to - day → today
 - [readings/0902-morning.typ] i → 1
 - [readings/0902-evening.typ] iv → 4
-- [readings/0903-morning.typ] Canticles → Song
-- [readings/0903-morning.typ] i → 1
-- [readings/0903-evening.typ] Psalm → Ps
+- [readings/0903-morning.typ] Canticles i . → Song of Solomon 1:
 - [readings/0903-evening.typ] xi → 11
 - [readings/0904-morning.typ] i → 1
-- [readings/0904-evening.typ] Leviticus → Lev
 - [readings/0904-evening.typ] xix → 19
 - [readings/0904-evening.typ] to - night → tonight
-- [readings/0905-morning.typ] Psalm → Ps
 - [readings/0905-morning.typ] cxx → 120
 - [readings/0905-evening.typ] xxxviii → 38
-- [readings/0906-morning.typ] Philippians → Phil
 - [readings/0906-morning.typ] ii → 2
-- [readings/0906-evening.typ] Galatians → Gal
 - [readings/0906-evening.typ] v → 5
 - [readings/0907-morning.typ] ii → 2
 - [readings/0907-morning.typ] v → 5
 - [readings/0907-morning.typ] to - day → today
+- [readings/0907-evening.typ] Jer → Jeremiah
 - [readings/0907-evening.typ] xlix → 49
 - [readings/0908-morning.typ] xiv → 14
-- [readings/0908-evening.typ] . i . → 1:
-- [readings/0909-morning.typ] Jeremiah → Jer
+- [readings/0908-evening.typ] Eph . i . → Ephesians 1:
 - [readings/0909-morning.typ] xxxiii → 33
-- [readings/0909-evening.typ] Revelation → Rev
 - [readings/0909-evening.typ] iv → 4
 - [readings/0910-morning.typ] iii → 3
 - [readings/0910-morning.typ] to - day → today
-- [readings/0910-evening.typ] Habakkuk → Hab
 - [readings/0910-evening.typ] i → 1
 - [readings/0910-evening.typ] to - night → tonight
-- [readings/0911-morning.typ] Corinthians → Cor
 - [readings/0911-morning.typ] vi → 6
-- [readings/0911-evening.typ] Psalm → Ps
 - [readings/0911-evening.typ] v → 5
 - [readings/0912-morning.typ] i → 1
-- [readings/0912-evening.typ] Psalm → Ps
 - [readings/0912-evening.typ] ci → 101
-- [readings/0913-morning.typ] Psalm → Ps
 - [readings/0913-morning.typ] lxxxiv → 84
 - [readings/0913-evening.typ] xv → 15
 - [readings/0914-morning.typ] iv → 4
-- [readings/0914-evening.typ] Psalm → Ps
 - [readings/0914-evening.typ] xxxii → 32
-- [readings/0915-morning.typ] Psalm → Ps
 - [readings/0915-morning.typ] cxii → 112
-- [readings/0915-evening.typ] Psalm → Ps
 - [readings/0915-evening.typ] cxlviii → 148
 - [readings/0916-morning.typ] i → 1
 - [readings/0916-evening.typ] vii → 7
 - [readings/0917-morning.typ] ix → 9
-- [readings/0917-evening.typ] Deuteronomy → Deut
 - [readings/0917-evening.typ] i → 1
-- [readings/0918-morning.typ] Galatians → Gal
 - [readings/0918-morning.typ] v → 5
 - [readings/0918-evening.typ] x → 10
-- [readings/0919-morning.typ] . v . i → 5:1
+- [readings/0919-morning.typ] Gal . v . i → Galatians 5:1
 - [readings/0919-evening.typ] i → 1
 - [readings/0920-morning.typ] vii → 7
-- [readings/0920-evening.typ] Ecclesiastes → Eccl
 - [readings/0920-evening.typ] xi → 11
-- [readings/0921-morning.typ] . xxxii . → 32:
-- [readings/0921-evening.typ] Psalm → Ps
+- [readings/0921-morning.typ] Jer . xxxii . → Jeremiah 32:
 - [readings/0921-evening.typ] xxvi → 26
-- [readings/0922-morning.typ] Psalm → Ps
 - [readings/0922-morning.typ] cxlix → 149
-- [readings/0922-evening.typ] Psalm → Ps
 - [readings/0922-evening.typ] lxi → 61
-- [readings/0923-morning.typ] Ephesians → Eph
 - [readings/0923-morning.typ] i → 1
 - [readings/0923-evening.typ] ix → 9
 - [readings/0923-evening.typ] to - night → tonight
 - [readings/0924-morning.typ] viii → 8
-- [readings/0924-evening.typ] v → 5
+- [readings/0924-evening.typ] Solomon’s → 
+- [readings/0924-evening.typ] v . → of Solomon 5:
 - [readings/0925-morning.typ] iii → 3
-- [readings/0925-evening.typ] . i . → 1:
+- [readings/0925-evening.typ] Cor . i . → Corinthians 1:
 - [readings/0926-morning.typ] i → 1
-- [readings/0926-evening.typ] . xi . → 11:
+- [readings/0926-evening.typ] Zech . xi . → Zechariah 11:
 - [readings/0926-evening.typ] to - morrow → tomorrow
-- [readings/0927-morning.typ] Deuteronomy → Deut
 - [readings/0927-morning.typ] xxxiii → 33
-- [readings/0927-evening.typ] v → 5
-- [readings/0928-morning.typ] Psalm → Ps
+- [readings/0927-evening.typ] Solomon’s → 
+- [readings/0927-evening.typ] v . → of Solomon 5:
 - [readings/0928-morning.typ] xxxiii → 33
 - [readings/0928-evening.typ] xviii → 18
-- [readings/0929-morning.typ] Leviticus → Lev
 - [readings/0929-morning.typ] xiii → 13
-- [readings/0929-evening.typ] Canticles → Song
-- [readings/0929-evening.typ] iii → 3
-- [readings/0930-morning.typ] Psalm → Ps
+- [readings/0929-evening.typ] Canticles iii . → Song of Solomon 3:
 - [readings/0930-morning.typ] lxvi → 66
-- [readings/0930-evening.typ] . ix . → 9:
-- [readings/1001-morning.typ] Canticles → Song
-- [readings/1001-morning.typ] vii → 7
-- [readings/1001-evening.typ] Psalm → Ps
+- [readings/0930-evening.typ] Eccl . ix . → Ecclesiastes 9:
+- [readings/1001-morning.typ] Canticles vii . → Song of Solomon 7:
 - [readings/1001-evening.typ] lxxxiv → 84
-- [readings/1002-morning.typ] . i . → 1:
+- [readings/1002-morning.typ] Col . i . → Colossians 1:
 - [readings/1002-evening.typ] x → 10
-- [readings/1003-morning.typ] . i . → 1:
+- [readings/1003-morning.typ] Heb . i . → Hebrews 1:
 - [readings/1003-evening.typ] ii → 2
 - [readings/1004-morning.typ] xiv → 14
 - [readings/1004-evening.typ] ii → 2
 - [readings/1005-morning.typ] xix → 19
 - [readings/1005-evening.typ] xvi → 16
+- [readings/1005-evening.typ] Ay → Yes
 - [readings/1006-morning.typ] iv → 4
 - [readings/1006-evening.typ] xii → 12
 - [readings/1007-morning.typ] xi → 11
 - [readings/1007-evening.typ] xxxvi → 36
 - [readings/1008-morning.typ] v → 5
 - [readings/1009-evening.typ] xv → 15
-- [readings/1010-evening.typ] . xv . → 15:
-- [readings/1011-morning.typ] Lamentations → Lam
+- [readings/1010-evening.typ] Jer . xv . → Jeremiah 15:
 - [readings/1011-morning.typ] iii → 3
 - [readings/1011-evening.typ] viii → 8
 - [readings/1011-evening.typ] iii → 3
 - [readings/1011-evening.typ] iii → 3
-- [readings/1012-morning.typ] Psalm → Ps
 - [readings/1012-morning.typ] cxix → 119
 - [readings/1012-evening.typ] xiv → 14
-- [readings/1013-morning.typ] Corinthians → Cor
 - [readings/1013-morning.typ] vii → 7
-- [readings/1013-evening.typ] viii → 8
-- [readings/1014-morning.typ] Philippians → Phil
+- [readings/1013-evening.typ] Solomon’s → 
+- [readings/1013-evening.typ] viii . → of Solomon 8:
 - [readings/1014-morning.typ] iii → 3
 - [readings/1014-evening.typ] xii → 12
 - [readings/1015-morning.typ] iii → 3
 - [readings/1015-evening.typ] xxxiv → 34
 - [readings/1016-morning.typ] xxi → 21
 - [readings/1016-morning.typ] ay → yes
-- [readings/1016-evening.typ] Psalm → Ps
 - [readings/1016-evening.typ] xxxvi → 36
 - [readings/1017-morning.typ] xxvii → 27
 - [readings/1017-evening.typ] xl → 40
-- [readings/1018-morning.typ] Psalm → Ps
 - [readings/1018-morning.typ] lxv → 65
 - [readings/1018-evening.typ] xv → 15
-- [readings/1019-morning.typ] Corinthians → Cor
 - [readings/1019-morning.typ] iii → 3
 - [readings/1019-evening.typ] xxxv → 35
-- [readings/1020-morning.typ] Ephesians → Eph
 - [readings/1020-morning.typ] iv → 4
 - [readings/1020-evening.typ] xliii → 43
 - [readings/1021-morning.typ] v → 5
@@ -863,7 +693,6 @@
 - [readings/1023-morning.typ] vi → 6
 - [readings/1023-morning.typ] to - day → today
 - [readings/1023-evening.typ] xxii → 22
-- [readings/1024-morning.typ] Psalm → Ps
 - [readings/1024-morning.typ] civ → 104
 - [readings/1024-evening.typ] xiii → 13
 - [readings/1024-evening.typ] to - night → tonight
@@ -873,7 +702,6 @@
 - [readings/1025-evening.typ] to - morrow → tomorrow
 - [readings/1025-evening.typ] to - night → tonight
 - [readings/1026-morning.typ] i → 1
-- [readings/1026-evening.typ] Ecclesiastes → Eccl
 - [readings/1026-evening.typ] i → 1
 - [readings/1027-morning.typ] ii → 2
 - [readings/1027-morning.typ] i → 1
@@ -883,46 +711,40 @@
 - [readings/1027-morning.typ] iii → 3
 - [readings/1027-evening.typ] lxiv → 64
 - [readings/1028-morning.typ] xv → 15
-- [readings/1028-evening.typ] v → 5
+- [readings/1028-evening.typ] Solomon’s → 
+- [readings/1028-evening.typ] v . → of Solomon 5:
 - [readings/1028-evening.typ] to - night → tonight
 - [readings/1029-morning.typ] vi → 6
 - [readings/1029-evening.typ] xxiv → 24
-- [readings/1030-morning.typ] Psalm → Ps
 - [readings/1030-morning.typ] ix → 9
-- [readings/1030-evening.typ] viii → 8
+- [readings/1030-evening.typ] Solomon’s → 
+- [readings/1030-evening.typ] viii . → of Solomon 8:
 - [readings/1030-evening.typ] To - night → Tonight
-- [readings/1031-morning.typ] Psalm → Ps
 - [readings/1031-morning.typ] li → 51
 - [readings/1031-evening.typ] xiii → 13
-- [readings/1101-evening.typ] . xxiv . → 24:
+- [readings/1101-evening.typ] Matt . xxiv . → Matthew 24:
 - [readings/1102-morning.typ] iii → 3
-- [readings/1102-evening.typ] Psalm → Ps
 - [readings/1102-evening.typ] cxix → 119
 - [readings/1102-evening.typ] to - day → today
 - [readings/1102-evening.typ] to - morrow → tomorrow
 - [readings/1103-morning.typ] ix → 9
-- [readings/1103-evening.typ] Chronicles → Chr
 - [readings/1103-evening.typ] xxx → 30
-- [readings/1104-morning.typ] . xii . → 12:
-- [readings/1104-evening.typ] Psalm → Ps
+- [readings/1104-morning.typ] Cor . xii . → Corinthians 12:
 - [readings/1104-evening.typ] xxxvi → 36
 - [readings/1105-morning.typ] liv → 54
 - [readings/1105-morning.typ] to - day → today
-- [readings/1105-evening.typ] Psalm → Ps
 - [readings/1105-evening.typ] c → 100
 - [readings/1106-morning.typ] xliv → 44
 - [readings/1106-evening.typ] ix → 9
 - [readings/1107-morning.typ] xlix → 49
 - [readings/1107-evening.typ] i → 1
-- [readings/1108-morning.typ] . ii . → 2:
+- [readings/1108-morning.typ] Col . ii . → Colossians 2:
 - [readings/1108-evening.typ] xiv → 14
-- [readings/1109-morning.typ] Colossians → Col
 - [readings/1109-morning.typ] ii → 2
 - [readings/1109-evening.typ] xxxiii → 33
-- [readings/1110-morning.typ] . xxxiii . → 33:
+- [readings/1110-morning.typ] Deut . xxxiii . → Deuteronomy 33:
 - [readings/1110-evening.typ] x → 10
-- [readings/1111-morning.typ] . xxxiii . → 33:
-- [readings/1111-evening.typ] Psalm → Ps
+- [readings/1111-morning.typ] Deut . xxxiii . → Deuteronomy 33:
 - [readings/1111-evening.typ] xlvii → 47
 - [readings/1112-morning.typ] i → 1
 - [readings/1112-evening.typ] vi → 6
@@ -930,41 +752,34 @@
 - [readings/1113-evening.typ] xviii → 18
 - [readings/1114-morning.typ] i → 1
 - [readings/1114-evening.typ] xxix → 29
-- [readings/1115-morning.typ] Deuteronomy → Deut
 - [readings/1115-morning.typ] xxxii → 32
-- [readings/1115-evening.typ] Psalm → Ps
 - [readings/1115-evening.typ] lxviii → 68
-- [readings/1116-morning.typ] . iii . → 3:
-- [readings/1116-evening.typ] Is . xxxiii . → Isa 33:
+- [readings/1116-morning.typ] Lam . iii . → Lamentations 3:
+- [readings/1116-evening.typ] Is . xxxiii . → Isaiah 33:
 - [readings/1117-morning.typ] xi → 11
-- [readings/1117-evening.typ] Ecclesiastes → Eccl
 - [readings/1117-evening.typ] x → 10
-- [readings/1118-morning.typ] Canticles → Song
-- [readings/1118-morning.typ] iv → 4
-- [readings/1118-evening.typ] Psalm → Ps
+- [readings/1118-morning.typ] Canticles iv . → Song of Solomon 4:
 - [readings/1118-evening.typ] xciii → 93
 - [readings/1118-evening.typ] to - day → today
 - [readings/1119-morning.typ] iii → 3
 - [readings/1119-morning.typ] iii → 3
 - [readings/1119-evening.typ] xxiii → 23
-- [readings/1120-morning.typ] . iii . → 3:
+- [readings/1120-morning.typ] Lam . iii . → Lamentations 3:
 - [readings/1120-evening.typ] xxx → 30
 - [readings/1120-evening.typ] to - night → tonight
 - [readings/1120-evening.typ] to - night → tonight
-- [readings/1121-morning.typ] Ephesians → Eph
 - [readings/1121-morning.typ] iv → 4
 - [readings/1121-evening.typ] xii → 12
 - [readings/1122-morning.typ] xii → 12
-- [readings/1122-evening.typ] Philippians → Phil
 - [readings/1122-evening.typ] iii → 3
 - [readings/1123-morning.typ] i → 1
 - [readings/1123-evening.typ] xl → 40
 - [readings/1124-morning.typ] xxxiii → 33
 - [readings/1124-evening.typ] xxiv → 24
 - [readings/1124-evening.typ] to - morrow → tomorrow
+- [readings/1124-evening.typ] or ere → before
 - [readings/1125-morning.typ] iv → 4
 - [readings/1125-evening.typ] ix → 9
-- [readings/1126-morning.typ] Ecclesiastes → Eccl
 - [readings/1126-morning.typ] ix → 9
 - [readings/1126-morning.typ] to - morrow → tomorrow
 - [readings/1126-morning.typ] to - day → today
@@ -972,71 +787,57 @@
 - [readings/1126-morning.typ] to - day → today
 - [readings/1126-evening.typ] iv → 4
 - [readings/1127-morning.typ] iii → 3
-- [readings/1127-evening.typ] Ephesians → Eph
 - [readings/1127-evening.typ] i → 1
 - [readings/1128-morning.typ] to - day → today
 - [readings/1128-evening.typ] x → 10
-- [readings/1129-morning.typ] Leviticus → Lev
 - [readings/1129-morning.typ] xix → 19
 - [readings/1129-evening.typ] xxxv → 35
-- [readings/1130-morning.typ] Chronicles → Chr
 - [readings/1130-morning.typ] xxv → 25
-- [readings/1130-evening.typ] Revelation → Rev
 - [readings/1130-evening.typ] xii → 12
 - [readings/1130-evening.typ] to - night → tonight
-- [readings/1201-morning.typ] Psalm → Ps
 - [readings/1201-morning.typ] lxxiv → 74
-- [readings/1201-evening.typ] Psalm → Ps
 - [readings/1201-evening.typ] cvii → 107
-- [readings/1202-morning.typ] iv → 4
+- [readings/1202-morning.typ] Solomon’s → 
+- [readings/1202-morning.typ] iv . → of Solomon 4:
 - [readings/1202-morning.typ] . i . → 1:
 - [readings/1202-morning.typ] iv → 4
 - [readings/1202-morning.typ] . XXV . → 25:
-- [readings/1202-evening.typ] Ecclesiastes → Eccl
 - [readings/1202-evening.typ] i → 1
-- [readings/1203-morning.typ] iv → 4
-- [readings/1203-evening.typ] Psalm → Ps
+- [readings/1203-morning.typ] Solomon’s → 
+- [readings/1203-morning.typ] iv . → of Solomon 4:
 - [readings/1203-evening.typ] xxiv → 24
 - [readings/1204-morning.typ] xviii → 18
 - [readings/1204-evening.typ] viii → 8
 - [readings/1205-morning.typ] vii → 7
 - [readings/1205-evening.typ] i → 1
-- [readings/1206-morning.typ] Corinthians → Cor
 - [readings/1206-morning.typ] xv → 15
-- [readings/1206-evening.typ] . i . → 1:
-- [readings/1207-morning.typ] . i . → 1:
-- [readings/1207-evening.typ] Corinthians → Cor
+- [readings/1206-evening.typ] Rev . i . → Revelation 1:
+- [readings/1207-morning.typ] Cor . i . → Corinthians 1:
 - [readings/1207-evening.typ] ix → 9
-- [readings/1208-morning.typ] Revelation → Rev
 - [readings/1208-morning.typ] iii → 3
-- [readings/1208-evening.typ] Psalm → Ps
 - [readings/1208-evening.typ] lxviii → 68
 - [readings/1209-morning.typ] xxx → 30
 - [readings/1209-evening.typ] xxxii → 32
-- [readings/1210-morning.typ] . iv . → 4:
+- [readings/1210-morning.typ] Thess . iv . → Thessalonians 4:
 - [readings/1210-morning.typ] to - day → today
 - [readings/1210-morning.typ] to - morrow → tomorrow
+- [readings/1210-morning.typ] for aye → forever
 - [readings/1210-evening.typ] xvi → 16
-- [readings/1211-morning.typ] Thessalonians → Thess
 - [readings/1211-morning.typ] v → 5
-- [readings/1211-evening.typ] Colossians → Col
 - [readings/1211-evening.typ] iii → 3
 - [readings/1211-evening.typ] ay → yes
-- [readings/1212-morning.typ] Habakkuk → Hab
 - [readings/1212-morning.typ] iii → 3
 - [readings/1212-morning.typ] 5 → 6
 - [readings/1212-morning.typ] to - day → today
 - [readings/1212-evening.typ] v → 5
 - [readings/1213-morning.typ] vii → 7
 - [readings/1213-evening.typ] liv → 54
-- [readings/1214-morning.typ] Psalm → Ps
 - [readings/1214-morning.typ] lxxxiv → 84
-- [readings/1214-evening.typ] Galatians → Gal
 - [readings/1214-evening.typ] ii → 2
 - [readings/1215-morning.typ] i → 1
 - [readings/1215-evening.typ] liv → 54
 - [readings/1216-morning.typ] xi → 11
-- [readings/1217-morning.typ] Jeremiah → Jer
+- [readings/1216-evening.typ] xlviii → 48:
 - [readings/1217-morning.typ] ii → 2
 - [readings/1217-morning.typ] . cxxxix . → 139:
 - [readings/1217-morning.typ] . xviii . → 18
@@ -1047,20 +848,16 @@
 - [readings/1218-morning.typ] ii → 2
 - [readings/1218-evening.typ] xxvii → 27
 - [readings/1219-morning.typ] xvi → 16
-- [readings/1219-evening.typ] Revelation → Rev
 - [readings/1219-evening.typ] xxi → 21
 - [readings/1219-evening.typ] to - night → tonight
-- [readings/1220-morning.typ] . xxxi . → 31:
-- [readings/1220-evening.typ] . xx . → 20:
+- [readings/1220-morning.typ] Jer . xxxi . → Jeremiah 31:
+- [readings/1220-evening.typ] Matt . xx . → Matthew 20:
 - [readings/1221-morning.typ] xxiii → 23
 - [readings/1221-evening.typ] xvi → 16
 - [readings/1222-morning.typ] xli → 41
-- [readings/1222-evening.typ] Deuteronomy → Deut
 - [readings/1222-evening.typ] xxxii → 32
 - [readings/1223-morning.typ] xiv → 14
-- [readings/1223-evening.typ] Psalm → Ps
 - [readings/1223-evening.typ] lxxiv → 74
-- [readings/1224-morning.typ] Corinthians → Cor
 - [readings/1224-morning.typ] viii → 8
 - [readings/1224-evening.typ] xl → 40
 - [readings/1225-morning.typ] vii → 7
@@ -1069,23 +866,19 @@
 - [readings/1225-evening.typ] to - night → tonight
 - [readings/1225-evening.typ] to - day → today
 - [readings/1225-evening.typ] to - night → tonight
-- [readings/1226-morning.typ] Corinthians → Cor
 - [readings/1226-morning.typ] xv → 15
 - [readings/1226-morning.typ] . ii . → 2:
 - [readings/1226-morning.typ] . ii . → 2:
 - [readings/1226-evening.typ] xxviii → 28
 - [readings/1227-morning.typ] viii → 8
 - [readings/1227-evening.typ] lviii → 58
-- [readings/1228-morning.typ] Galatians → Gal
 - [readings/1228-morning.typ] ii → 2
-- [readings/1228-evening.typ] . x . → 10:
+- [readings/1228-evening.typ] Matt . x . → Matthew 10:
 - [readings/1229-morning.typ] vii → 7
 - [readings/1229-evening.typ] xxii → 22
-- [readings/1230-morning.typ] Ecclesiastes → Eccl
 - [readings/1230-morning.typ] vii → 7
 - [readings/1230-evening.typ] ii → 2
 - [readings/1231-morning.typ] vii → 7
-- [readings/1231-evening.typ] Jeremiah → Jer
 - [readings/1231-evening.typ] viii → 8
 
 ## grammar
@@ -1097,7 +890,6 @@
 ## punctuation
 
 - [readings/0101-morning.typ] . → :
-- [readings/0101-evening.typ] . → :
 - [readings/0102-morning.typ] . → :
 - [readings/0102-evening.typ] . → :
 - [readings/0103-morning.typ] . → :
@@ -1107,9 +899,7 @@
 - [readings/0105-evening.typ] . → :
 - [readings/0106-morning.typ] . → :
 - [readings/0107-morning.typ] . → :
-- [readings/0107-evening.typ] . → :
 - [readings/0108-morning.typ] . → :
-- [readings/0108-evening.typ] . → :
 - [readings/0109-morning.typ] . → :
 - [readings/0109-evening.typ] . → :
 - [readings/0110-morning.typ] . → :
@@ -1128,14 +918,12 @@
 - [readings/0117-evening.typ] . → :
 - [readings/0118-morning.typ] . → :
 - [readings/0118-evening.typ] . → :
-- [readings/0119-morning.typ] . → :
 - [readings/0119-evening.typ] . → :
 - [readings/0120-morning.typ] . → :
 - [readings/0120-evening.typ] . → :
 - [readings/0121-morning.typ] . → :
 - [readings/0121-evening.typ] . → :
 - [readings/0122-evening.typ] . → :
-- [readings/0123-evening.typ] . → :
 - [readings/0124-morning.typ] . → :
 - [readings/0124-evening.typ] . → :
 - [readings/0125-morning.typ] . → :
@@ -1153,7 +941,6 @@
 - [readings/0201-evening.typ] . → :
 - [readings/0202-evening.typ] . → :
 - [readings/0203-morning.typ] . → :
-- [readings/0203-evening.typ] . → :
 - [readings/0204-morning.typ] . → :
 - [readings/0204-evening.typ] . → :
 - [readings/0205-morning.typ] . → :
@@ -1201,7 +988,6 @@
 - [readings/0228-morning.typ] . → :
 - [readings/0228-evening.typ] . → :
 - [readings/0229-evening.typ] . → :
-- [readings/0301-morning.typ] . → :
 - [readings/0301-evening.typ] . → :
 - [readings/0302-morning.typ] . → :
 - [readings/0302-evening.typ] . → :
@@ -1216,7 +1002,6 @@
 - [readings/0307-evening.typ] . → :
 - [readings/0308-morning.typ] . → :
 - [readings/0308-evening.typ] . → :
-- [readings/0309-morning.typ] . → :
 - [readings/0309-evening.typ] . → :
 - [readings/0310-morning.typ] . → :
 - [readings/0310-evening.typ] . → :
@@ -1235,7 +1020,6 @@
 - [readings/0318-evening.typ] . → :
 - [readings/0319-morning.typ] . → :
 - [readings/0319-evening.typ] . → :
-- [readings/0320-morning.typ] . → :
 - [readings/0320-evening.typ] . → :
 - [readings/0321-morning.typ] . → :
 - [readings/0321-evening.typ] . → :
@@ -1252,7 +1036,6 @@
 - [readings/0327-evening.typ] . → :
 - [readings/0328-evening.typ] . → :
 - [readings/0329-morning.typ] . → :
-- [readings/0329-evening.typ] . → :
 - [readings/0330-morning.typ] . → :
 - [readings/0330-evening.typ] . → :
 - [readings/0331-morning.typ] . → :
@@ -1300,8 +1083,6 @@
 - [readings/0423-morning.typ] . → :
 - [readings/0423-evening.typ] . → :
 - [readings/0424-morning.typ] . → :
-- [readings/0424-evening.typ] . → :
-- [readings/0425-morning.typ] . → :
 - [readings/0425-evening.typ] . → :
 - [readings/0426-morning.typ] . → :
 - [readings/0426-evening.typ] . → :
@@ -1312,7 +1093,6 @@
 - [readings/0429-morning.typ] . → :
 - [readings/0429-evening.typ] . → :
 - [readings/0430-evening.typ] . → :
-- [readings/0501-evening.typ] . → :
 - [readings/0502-morning.typ] . → :
 - [readings/0502-evening.typ] . → :
 - [readings/0503-morning.typ] . → :
@@ -1324,7 +1104,6 @@
 - [readings/0507-evening.typ] . → :
 - [readings/0508-morning.typ] . → :
 - [readings/0508-evening.typ] . → :
-- [readings/0509-evening.typ] . → :
 - [readings/0510-evening.typ] . → :
 - [readings/0511-morning.typ] . → :
 - [readings/0511-evening.typ] . → :
@@ -1348,8 +1127,8 @@
 - [readings/0520-evening.typ] . → :
 - [readings/0521-morning.typ] . → :
 - [readings/0521-evening.typ] . → :
+- [readings/0521-evening.typ] , → 
 - [readings/0522-morning.typ] . → :
-- [readings/0522-evening.typ] . → :
 - [readings/0523-morning.typ] . → :
 - [readings/0523-evening.typ] . → :
 - [readings/0524-morning.typ] . → :
@@ -1361,7 +1140,6 @@
 - [readings/0527-morning.typ] . → :
 - [readings/0529-morning.typ] . → :
 - [readings/0529-evening.typ] . → :
-- [readings/0530-morning.typ] . → :
 - [readings/0530-evening.typ] . → :
 - [readings/0531-morning.typ] . → :
 - [readings/0531-evening.typ] . → :
@@ -1397,7 +1175,6 @@
 - [readings/0617-evening.typ] . → :
 - [readings/0618-morning.typ] . → :
 - [readings/0619-morning.typ] . → :
-- [readings/0619-evening.typ] . → :
 - [readings/0620-morning.typ] . → :
 - [readings/0620-evening.typ] . → :
 - [readings/0621-morning.typ] . → :
@@ -1409,6 +1186,7 @@
 - [readings/0624-morning.typ] . → :
 - [readings/0624-evening.typ] . → :
 - [readings/0625-morning.typ] . → :
+- [readings/0625-evening.typ] . → 8
 - [readings/0626-morning.typ] . → :
 - [readings/0626-evening.typ] . → :
 - [readings/0627-evening.typ] . → :
@@ -1442,7 +1220,6 @@
 - [readings/0715-evening.typ] . → :
 - [readings/0716-morning.typ] . → :
 - [readings/0716-evening.typ] . → :
-- [readings/0717-evening.typ] . → :
 - [readings/0718-evening.typ] . → :
 - [readings/0719-evening.typ] . → :
 - [readings/0720-morning.typ] . → :
@@ -1478,7 +1255,6 @@
 - [readings/0805-evening.typ] . → :
 - [readings/0806-morning.typ] . → :
 - [readings/0806-evening.typ] . → :
-- [readings/0807-morning.typ] . → :
 - [readings/0807-evening.typ] . → :
 - [readings/0808-morning.typ] . → :
 - [readings/0808-evening.typ] . → :
@@ -1505,13 +1281,11 @@
 - [readings/0820-morning.typ] . → :
 - [readings/0820-evening.typ] . → :
 - [readings/0821-evening.typ] . → :
-- [readings/0822-morning.typ] . → :
 - [readings/0822-evening.typ] . → :
 - [readings/0823-morning.typ] . → :
 - [readings/0823-evening.typ] . → :
 - [readings/0824-morning.typ] . → :
 - [readings/0824-evening.typ] . → :
-- [readings/0825-morning.typ] . → :
 - [readings/0825-evening.typ] . → :
 - [readings/0826-morning.typ] . → :
 - [readings/0826-evening.typ] . → :
@@ -1527,7 +1301,6 @@
 - [readings/0901-evening.typ] . → :
 - [readings/0902-morning.typ] . → :
 - [readings/0902-evening.typ] . → :
-- [readings/0903-morning.typ] . → :
 - [readings/0903-evening.typ] . → :
 - [readings/0904-morning.typ] . → :
 - [readings/0904-evening.typ] . → :
@@ -1568,17 +1341,13 @@
 - [readings/0923-morning.typ] . → :
 - [readings/0923-evening.typ] . → :
 - [readings/0924-morning.typ] . → :
-- [readings/0924-evening.typ] . → :
 - [readings/0925-morning.typ] . → :
 - [readings/0926-morning.typ] . → :
 - [readings/0927-morning.typ] . → :
-- [readings/0927-evening.typ] . → :
 - [readings/0928-morning.typ] . → :
 - [readings/0928-evening.typ] . → :
 - [readings/0929-morning.typ] . → :
-- [readings/0929-evening.typ] . → :
 - [readings/0930-morning.typ] . → :
-- [readings/1001-morning.typ] . → :
 - [readings/1001-evening.typ] . → :
 - [readings/1002-evening.typ] . → :
 - [readings/1003-evening.typ] . → :
@@ -1599,7 +1368,6 @@
 - [readings/1012-morning.typ] . → :
 - [readings/1012-evening.typ] . → :
 - [readings/1013-morning.typ] . → :
-- [readings/1013-evening.typ] . → :
 - [readings/1014-morning.typ] . → :
 - [readings/1014-evening.typ] . → :
 - [readings/1015-morning.typ] . → :
@@ -1632,11 +1400,9 @@
 - [readings/1027-morning.typ] . → :
 - [readings/1027-evening.typ] . → :
 - [readings/1028-morning.typ] . → :
-- [readings/1028-evening.typ] . → :
 - [readings/1029-morning.typ] . → :
 - [readings/1029-evening.typ] . → :
 - [readings/1030-morning.typ] . → :
-- [readings/1030-evening.typ] . → :
 - [readings/1031-morning.typ] . → :
 - [readings/1031-evening.typ] . → :
 - [readings/1102-morning.typ] . → :
@@ -1665,7 +1431,6 @@
 - [readings/1115-evening.typ] . → :
 - [readings/1117-morning.typ] . → :
 - [readings/1117-evening.typ] . → :
-- [readings/1118-morning.typ] . → :
 - [readings/1118-evening.typ] . → :
 - [readings/1119-morning.typ] . → :
 - [readings/1119-morning.typ] . → :
@@ -1692,15 +1457,14 @@
 - [readings/1130-evening.typ] . → :
 - [readings/1201-morning.typ] . → :
 - [readings/1201-evening.typ] . → :
-- [readings/1202-morning.typ] . → :
 - [readings/1202-morning.typ] . → 
 - [readings/1202-morning.typ] . → :
 - [readings/1202-morning.typ] . → 
 - [readings/1202-evening.typ] . → :
-- [readings/1203-morning.typ] . → :
 - [readings/1203-evening.typ] . → :
 - [readings/1204-morning.typ] . → :
 - [readings/1204-evening.typ] . → :
+- [readings/1204-evening.typ] , → 
 - [readings/1205-morning.typ] . → :
 - [readings/1205-evening.typ] . → :
 - [readings/1206-morning.typ] . → :
@@ -1759,49 +1523,30 @@
 - Saviour → Savior (×140)
 - towards → toward (×71)
 - fulness → fullness (×68)
-- Isaiah → Isa (×46)
 - Saviour’s → Savior’s (×45)
 - ere → before (×35)
 - marvellous → marvelous (×35)
-- Matthew → Matt (×26)
-- Romans → Rom (×22)
-- Genesis → Gen (×19)
 - defence → defense (×19)
-- Samuel → Sam (×18)
 - afterwards → afterward (×17)
 - fulfil → fulfill (×15)
-- Hebrews → Heb (×14)
-- Peter → Pet (×14)
 - centre → center (×12)
 - offence → offense (×12)
 - sceptre → scepter (×11)
-- Exodus → Exod (×10)
-- Hosea → Hos (×10)
 - axe → ax (×10)
 - traveller → traveler (×10)
-- Kings → Kgs (×9)
-- Proverbs → Prov (×9)
 - fulfilment → fulfillment (×9)
-- Timothy → Tim (×8)
 - sepulchre → sepulcher (×8)
-- Zechariah → Zech (×7)
 - lustre → luster (×7)
 - offences → offenses (×7)
-- Ezekiel → Ezek (×6)
-- Numbers → Num (×6)
 - amongst → among (×6)
 - draughts → drafts (×6)
 - plough → plow (×6)
 - whilst → while (×6)
-- Daniel → Dan (×5)
-- Joshua → Josh (×5)
 - distil → distill (×5)
-- Micah → Mic (×4)
 - insnare → ensnare (×4)
 - pretence → pretense (×4)
 - upwards → upward (×4)
 - Ere → Before (×3)
-- Judges → Judg (×3)
 - Marvellous → Marvelous (×3)
 - cavilling → caviling (×3)
 - draught → draft (×3)
@@ -1813,9 +1558,6 @@
 - unrivalled → unrivaled (×3)
 - Amongst → Among (×2)
 - Fulness → Fullness (×2)
-- Haggai → Hag (×2)
-- Malachi → Mal (×2)
-- Nahum → Nah (×2)
 - bejewelled → bejeweled (×2)
 - deathshade → death-shade (×2)
 - defencelessness → defenselessness (×2)
@@ -1832,14 +1574,11 @@
 - wilful → willful (×2)
 - wilfulness → willfulness (×2)
 - Amen → Amen.
-- Esther → Esth
-- James → Jas
+- Gen → Genesis
 - Jesns → Jesus
-- Philemon → Phlm
 - Sepulchre → Sepulcher
 - Travellers → Travelers
 - Whilst → While
-- Zephaniah → Zeph
 - agains → against
 - allenduring → all-enduring
 - atack → attack

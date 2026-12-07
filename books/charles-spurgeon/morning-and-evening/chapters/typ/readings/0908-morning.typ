@@ -4,7 +4,7 @@
 
 #text-line[#emph[“From Me is thy fruit found.”]]
 
-#text-ref[Hos 14:8]
+#text-ref[Hosea 14:8]
 
 Our fruit is found from our God as to #emph[union]. The fruit of the branch is directly traceable to the root. Sever the connection, the branch dies, and no fruit is produced. By virtue of our union with Christ we bring forth fruit. Every bunch of grapes has been first in the root; it has passed through the stem, and flowed through the sap vessels, and fashioned itself externally into fruit; but it was first in the stem: so also every good work was first in Christ, and then is brought forth in us. O Christian, prize this precious union to Christ; for it must be the source of all the fruitfulness which thou canst hope to know. If thou wert not joined to Jesus Christ, thou wouldst be a barren bough indeed.
 

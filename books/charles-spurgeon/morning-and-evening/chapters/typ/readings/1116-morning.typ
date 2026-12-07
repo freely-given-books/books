@@ -4,7 +4,7 @@
 
 #text-line[#emph[“The Lord is my portion, saith my soul.”]]
 
-#text-ref[Lam 3:24]
+#text-ref[Lamentations 3:24]
 
 It is not “The Lord is #emph[partly] my portion,” nor “The Lord is #emph[in] my portion;” but He Himself makes up the sum total of my soul’s inheritance. Within the circumference of that circle lies all that we possess or desire. The #emph[Lord] is my portion. Not His grace merely, nor His love, nor His covenant, but Jehovah Himself. He has chosen us for His portion, and we have chosen Him for ours. It is true that the Lord must first choose our inheritance for us, or else we shall never choose it for ourselves; but if we are really called according to the purpose of electing love, we can sing—
 

@@ -4,7 +4,7 @@
 
 #text-line[#emph[“He will give grace and glory.”]]
 
-#text-ref[Ps 84:11]
+#text-ref[Psalm 84:11]
 
 Bounteous is Jehovah in His nature; to give is His delight. His gifts are beyond measure precious, and are as freely given as the light of the sun. He gives grace to His elect because He wills it, to His redeemed because of His covenant, to the called because of His promise, to believers because they seek it, to sinners because they need it. He gives grace abundantly, seasonably, constantly, readily, sovereignly; doubly enhancing the value of the boon by the manner of its bestowal. Grace in all its forms He freely renders to His people: comforting, preserving, sanctifying, directing, instructing, assisting grace He generously pours into their souls without ceasing, and He always will do so, whatever may occur. Sickness may befall, but the Lord will give grace; poverty may happen to us, but grace will surely be afforded; death must come, but grace will light a candle at the darkest hour. Reader, how blessed it is, as years roll round, and the leaves begin again to fall, to enjoy such an unfading promise as this: “The Lord will give grace.”
 

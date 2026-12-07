@@ -4,7 +4,7 @@
 
 #text-line[#emph[“And these are the singers... they were employed in that work day and night.”]]
 
-#text-ref[1 Chr 9:33]
+#text-ref[1 Chronicles 9:33]
 
 Well was it so ordered in the temple that the sacred chant never ceased: forevermore did the singers praise the Lord, whose mercy endureth forever. As mercy did not cease to rule either by day or by night, so neither did music hush its holy ministry. My heart, there is a lesson sweetly taught to thee in the ceaseless song of Zion’s temple; thou too art a constant debtor, and see thou to it that thy gratitude, like charity, never faileth. God’s praise is constant in heaven, which is to be thy final dwelling-place; learn thou to practice the eternal hallelujah. Around the earth as the sun scatters his light, his beams awaken grateful believers to tune their morning hymn, so that by the priesthood of the saints perpetual praise is kept up at all hours; they swathe our globe in a mantle of thanksgiving, and girdle it with a golden belt of song.
 

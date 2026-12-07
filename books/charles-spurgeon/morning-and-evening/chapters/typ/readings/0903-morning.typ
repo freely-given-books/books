@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Thou whom my soul loveth.”]]
 
-#text-ref[Song 1:7]
+#text-ref[Song of Solomon 1:7]
 
 It is well to be able, without any “if” or “but,” to say of the Lord Jesus — “#emph[Thou whom my soul loveth].” Many can only say of Jesus that they #emph[hope] they love Him; they #emph[trust] they love Him; but only a poor and shallow experience will be content #emph[to] stay here. No one ought to give any rest to his spirit till he feels quite sure about a matter of such vital importance. We ought not to be satisfied with a superficial #emph[hope] that Jesus loves us, and with a bare trust that we love Him. The old saints did not generally speak with “buts,” and “ifs,” and “hopes,” and “trusts,” but they spoke positively and plainly. “I know whom I have believed,” saith Paul. “I know that my Redeemer liveth,” saith Job. Get positive knowledge of your love of Jesus, and be not satisfied till you can speak of your interest in Him as a reality, which you have made sure by having received the witness of the Holy Spirit, and His seal upon your soul by faith.
 

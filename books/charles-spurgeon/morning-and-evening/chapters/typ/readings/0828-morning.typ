@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Oil for the light.”]]
 
-#text-ref[Exod 25:6]
+#text-ref[Exodus 25:6]
 
 My soul, how much thou needest this! for thy lamp will not long continue to burn without it. Thy snuff will smoke and become an offense if light be gone, and gone it will be if oil be absent. Thou hast no oil well springing up in thy human nature, and therefore thou must go to them that sell, and buy for thyself, or, like the foolish virgins, thou wilt have to cry, “My lamp is gone out.” Even the consecrated lamps could not give light without oil; though they shone in the tabernacle they needed to be fed, though no rough winds blew upon them they required to be trimmed, and thy need is equally as great. Under the most happy circumstances thou canst not give light for another hour unless fresh oil of grace be given thee.
 

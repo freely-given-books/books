@@ -4,7 +4,7 @@
 
 #text-line[#emph[“The Church in thy house.”]]
 
-#text-ref[Phlm 2]
+#text-ref[Philemon 2]
 
 Is there a Church in this house? Are parents, children, friends, servants, all members of it? or are some still unconverted? Let us pause here, and let the question go round — Am I a #emph[member of the Church in this house]? How would father’s heart leap for joy, and mother’s eyes fill with holy tears, if from the eldest to the youngest all were saved! Let us pray for this great mercy until the Lord shall grant it to us. Probably it had been the dearest object of Philemon’s desires to have all his household saved; but it was not at first granted him in its fullness. He had a wicked servant, Onesimus, who, having wronged him, ran away from his service. His master’s prayers followed him, and at last, as God would have it, Onesimus was led to hear Paul preach; his heart was touched, and he returned to Philemon, not only to be a faithful servant, but a brother beloved, adding another member to the Church in Philemon’s house. Is there an unconverted servant or child absent this morning? Make special supplication that such may, on their return to their home, gladden all hearts with good news of what grace has done! Is there one present? Let him partake in the same earnest entreaty.
 

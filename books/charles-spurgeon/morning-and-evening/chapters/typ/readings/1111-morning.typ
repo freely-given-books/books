@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Underneath are the everlasting arms.”]]
 
-#text-ref[Deut 33:27]
+#text-ref[Deuteronomy 33:27]
 
 God — the eternal God — is Himself #emph[our support] at all times, and especially when we are sinking in deep trouble. There are seasons when the Christian #emph[sinks very low in humiliation]. Under a deep sense of his great sinfulness, he is humbled before God till he scarcely knows how to pray, because he appears, in his own sight, so worthless. Well, child of God, remember that when thou art at thy worst and lowest, yet “underneath” thee “are the everlasting arms.” Sin may drag thee ever so low, but Christ’s great atonement is still under all. You may have descended into the deeps, but you cannot have fallen so low as “the uttermost;” and to the uttermost He saves. Again, the Christian sometimes sinks very deeply in #emph[sore trial from without]. Every earthly prop is cut away. What then? Still underneath him are “the everlasting arms.” He cannot fall so deep in distress and affliction but what the covenant grace of an ever-faithful God will still encircle him. The Christian may be sinking under #emph[trouble from within] through fierce conflict, but even then he cannot be brought so low as to be beyond the reach of the “everlasting arms” — they are underneath him; and, while thus sustained, all Satan’s efforts to harm him avail nothing.
 

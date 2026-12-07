@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Keep not back.”]]
 
-#text-ref[Isa 43:6]
+#text-ref[Isaiah 43:6]
 
 Although this message was sent to the south, and referred to the seed of Israel, it may profitably be a summons to ourselves. Backward we are naturally to all good things, and it is a lesson of grace to learn to go forward in the ways of God. Reader, are you unconverted, but do you desire to trust in the Lord Jesus? Then #emph[keep not back]. Love invites you, the promises secure you success, the precious blood prepares the way. Let not sins or fears hinder you, but come to Jesus just as you are. Do you long to pray? Would you pour out your heart before the Lord? Keep #emph[not back]. The mercy-seat is prepared for such as need mercy; a sinner’s cries will prevail with God. You are invited, nay, you are commanded to pray; come therefore with boldness to the throne of grace.
 

@@ -4,7 +4,7 @@
 
 #text-line[#emph[“Are they not all ministering spirits, sent forth to minister for them who shall be heirs of salvation?”]]
 
-#text-ref[Heb 1:14]
+#text-ref[Hebrews 1:14]
 
 Angels are the unseen attendants of the saints of God; they bear us up in their hands, lest we dash our foot against a stone. Loyalty to their Lord leads them to take a deep interest in the children of His love; they rejoice over the return of the prodigal to his father’s house below, and they welcome the advent of the believer to the King’s palace above. In olden times the sons of God were favored with their visible appearance, and at this day, although unseen by us, heaven is still opened, and the angels of God ascend and descend upon the Son of man, that they may visit the heirs of salvation. Seraphim still fly with live coals from off the altar to touch the lips of men greatly beloved. If our eyes could be opened, we should see horses of fire and chariots of fire about the servants of the Lord; for we have come to an innumerable company of angels, who are all watchers and protectors of the seed-royal. Spenser’s line is no poetic fiction, where he sings,—
 
