@@ -28,8 +28,9 @@ about as long as the Classic's (within roughly 5%); no padding, nothing dropped.
 - His **we / us / our** (preacher and readers together) stay.
 - Thou/Thy to God in his own prose and prayers ("Lord, do as Thou hast said") → You/Your, capitalized as the
   Classic capitalizes it.
-- **Divine pronouns in his prose follow the Classic** (He/His where printed, lowercase where printed; memory
-  rule "pronouns follow print"); in BSB quotations they follow the BSB.
+- **Divine pronouns** for God or Christ are capitalized throughout the Modern, his prose and the writers he
+  quotes included (card #233, 2026-12-06; check 10 below); the Classic keeps the print's case. In BSB quotations
+  they follow the BSB.
 
 ## Kept words (his register; a Reformed reader knows them)
 

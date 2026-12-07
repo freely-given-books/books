@@ -1,0 +1,9 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[May 20 ◆ Morning][May 20]
+
+#text-line[#emph[“The wonders of Your loving devotion.”]]
+
+#text-ref[Psalm 17:7]
+
+When we give our hearts with our gifts to the poor, we give well, but we must often plead guilty to failing in this. Not so our Master and our Lord. His favors are always done with the love of His heart. He does not send us the cold meat and the broken pieces from His luxurious table, but He dips our morsel in His own dish, and seasons our provisions with the spices of His fragrant affections. When He puts the golden tokens of His grace into our palms, He accompanies the gift with such a warm pressure of our hand that the manner of His giving is as precious as the gift itself. He will come into our houses on His errands of kindness, and He will not act as some stern visitors do in the poor man’s cottage, but He sits by our side, not despising our poverty, nor blaming our weakness. Beloved, with what smiles He speaks! What golden sentences drop from His gracious lips! What embraces of affection He gives us! If He had given us only pennies, the way of His giving would have gilded them; but as it is, the costly gifts are set in a golden basket by His gracious bearing. It is impossible to doubt the sincerity of His charity, for there is a bleeding heart stamped on the face of all His kindnesses. He gives generously, without finding fault. Not one hint that we are a burden to Him; not one cold look for His poor dependents; but He rejoices in His mercy, and presses us to His breast while He is pouring out His life for us. There is a fragrance in His nard that nothing but His heart could produce; there is a sweetness in His honeycomb that could not be in it unless the very essence of His soul’s affection had been mingled with it. Oh! the rare communion that such singular warmth of heart brings about! May we continually taste and know the blessedness of it!

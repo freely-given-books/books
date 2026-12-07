@@ -1,0 +1,9 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[May 11 ◆ Morning][May 11]
+
+#text-line[#emph[“I am with you#super[+] always.”]]
+
+#text-ref[Matthew 28:20]
+
+It is good that there is One who is ever the same, and who is ever with us. It is good that there is one stable rock amid the billows of the sea of life. O my soul, do not set your affections on rusting, moth-eaten, decaying treasures, but set your heart on Him who abides forever faithful to you. Do not build your house on the shifting quicksands of a deceitful world, but found your hopes on this Rock, which, amid descending rain and roaring floods, will stand immovably secure. My soul, I charge you, lay up your treasure in the only secure cabinet; store your jewels where you can never lose them. Put your all in Christ: set all your affections on His person, all your hope in His merit, all your trust in His efficacious blood, all your joy in His presence, and so you may laugh at loss and defy destruction. Remember that all the flowers in the world’s garden fade in turn, and the day is coming when nothing will be left but the black, cold earth. Death’s black snuffer must soon put out your candle. Oh! how sweet to have sunlight when the candle is gone! The dark flood must soon roll between you and all you have; then wed your heart to Him who will never leave you; trust yourself to Him who will go with you through the black and surging current of death’s stream, and who will land you safely on the heavenly shore, and make you sit with Him in heavenly places forever. Go, sorrowing son of affliction, tell your secrets to the Friend who sticks closer than a brother. Trust all your concerns to Him who can never be taken from you, who will never leave you, and who will never let you leave Him, that is, Jesus Christ, who is “the same yesterday and today and forever.” “Surely I am with you#super[+] always” is enough for my soul to live on, whoever may forsake me.
