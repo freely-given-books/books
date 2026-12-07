@@ -10,5 +10,5 @@ Strange enough this regulation appears, yet there was wisdom in it, for the thro
 
 #quote[“For let our debts be what they may, however great or small, \
 As soon as we have nought to pay, our Lord forgives us all. \
-’ Tis perfect poverty alone that sets the soul at large: \
+’Tis perfect poverty alone that sets the soul at large: \
 While we can call one mite our own, we have no full discharge.”]

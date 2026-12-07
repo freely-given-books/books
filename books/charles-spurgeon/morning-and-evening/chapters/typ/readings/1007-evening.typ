@@ -2,7 +2,7 @@
 
 #chapter[October 7 ◆ Evening][October 7]
 
-#text-line[#emph[“Now on whom dost thou trust.”]]
+#text-line[#emph[“Now on whom dost thou trust?”]]
 
 #text-ref[Isaiah 36:5]
 
