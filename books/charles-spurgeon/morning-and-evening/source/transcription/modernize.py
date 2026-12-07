@@ -31,6 +31,9 @@
 # 10. (card 429, the editor 12-06) WORDING: or ere -> before (Evening Nov 24), "Ay," -> "Yes,"
 #    (Evening Oct 5), for aye -> forever (Morning Dec 10), betwixt -> between (Morning Mar 19).
 # 11. (card 429) --verse-refs: the verse line's book named in full (FULL_NAMES).
+# 12. (Classic suspects, 12-07; work/morning-and-evening/proof/suspects-edits.py has the orig
+#    fixes) Counsellor, Oct 27's three references, Dec 2's Sol. Song, Nov 29/Dec 18's drop-cap
+#    words, Feb 16's ellipsis.
 # Divine pronouns stay as printed. Scripture references are restyled after this by colophon's
 # refstyle.py; capital runs are small capitals from smallcaps.json (editorial.py).
 import re
@@ -71,6 +74,8 @@ SPELLING = {
     "whilst": "while", "amongst": "among",
     # stage 5 sweep: British forms the table lacked
     "pretence": "pretense", "pretences": "pretenses", "distil": "distill", "distils": "distills",
+    # Classic suspects (12-07): Feb 8 "the Mighty Counsellor" (All of Grace's table has it)
+    "counsellor": "counselor", "counsellors": "counselors",
 }
 # hyphenated old forms (whole, any case)
 HYPHENED = {"to-day": "today", "to-morrow": "tomorrow", "to-night": "tonight",
@@ -145,6 +150,16 @@ REFERENCES = [
     ("readings/0717-evening.typ", "[1 Kings xviii. 40 40]", "[1 Kings xviii. 40]"),
     ("readings/0521-evening.typ", "[Genesis xlii. 2,]", "[Genesis xlii. 2]"),
     ("readings/1204-evening.typ", "[Romans viii. 23,]", "[Romans viii. 23]"),
+    # (Classic suspects, 12-07) Oct 27's other faithful sayings, the same numbers in both
+    # printings: "Godliness is profitable ... This is a faithful saying" is 1 Tim 4:8-9 (printed
+    # iv. 6); "This is a faithful saying, that they which have believed in God might be careful
+    # to maintain good works" is Titus 3:8 (printed iii. 3); "It is a faithful saying, If we
+    # suffer ..." is 2 Tim 2:11-12 (printed ii. 12)
+    ("readings/1027-morning.typ", "1 Timothy iv. 6", "1 Timothy iv. 8, 9"),
+    ("readings/1027-morning.typ", "Titus iii. 3", "Titus iii. 8"),
+    ("readings/1027-morning.typ", "2 Timothy ii. 12", "2 Timothy ii. 11, 12"),
+    # (Classic suspects) a running-text "Sol. Song" refstyle does not read (Dec 2 am)
+    ("readings/1202-morning.typ", "(Sol. Song iv. 1.)", "(Song of Solomon iv. 1.)"),
 ]
 
 # the editor's wording decisions (Vikunja card 429, 2026-12-06; source/wording-candidates.md
@@ -156,6 +171,13 @@ WORDING = [
     ("readings/1210-morning.typ", "that blessed face for aye", "that blessed face forever"),
     ("readings/0319-morning.typ", "no road betwixt my soul and heaven",
      "no road between my soul and heaven"),
+    # (Classic suspects, 12-07) the drop-cap word's second half, after the hyphen, left in
+    # capitals by DROP_CAP_CASE (colophon's opening_case stops at the hyphen)
+    ("readings/1129-morning.typ", "Tale-BEARING emits", "Tale-bearing emits"),
+    ("readings/1218-morning.typ", "Garment-RENDING, and other", "Garment-rending, and other"),
+    # (Classic suspects) Feb 16 am: the page's ellipsis of two spaced points, in the edition's
+    # form
+    ("readings/0216-morning.typ", "#emph[learned] . . to be content", "#emph[learned]... to be content"),
 ]
 
 # the verse line's reference with the book's name in full (the editor, card 429 item 1,

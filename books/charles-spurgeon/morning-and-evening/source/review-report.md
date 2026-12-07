@@ -2,11 +2,13 @@
 
 | kind | count |
 | --- | --- |
-| spacing | 2000 |
-| emendation | 870 |
-| spelling | 708 |
-| punctuation | 628 |
+| spacing | 2002 |
+| emendation | 872 |
+| spelling | 717 |
+| punctuation | 625 |
 | grammar | 7 |
+| case | 2 |
+| italic | 1 |
 
 ## emendation
 
@@ -706,9 +708,10 @@
 - [readings/1027-morning.typ] ii → 2
 - [readings/1027-morning.typ] i → 1
 - [readings/1027-morning.typ] 8 → 15
-- [readings/1027-morning.typ] iv → 4
-- [readings/1027-morning.typ] ii → 2
-- [readings/1027-morning.typ] iii → 3
+- [readings/1027-morning.typ] iv . 6 → 4:8, 9
+- [readings/1027-morning.typ] ii . → 2:11,
+- [readings/1027-morning.typ] iii . → 
+- [readings/1027-morning.typ] 3 → 3:8
 - [readings/1027-evening.typ] lxiv → 64
 - [readings/1028-morning.typ] xv → 15
 - [readings/1028-evening.typ] Solomon’s → 
@@ -800,6 +803,7 @@
 - [readings/1202-morning.typ] Solomon’s → 
 - [readings/1202-morning.typ] iv . → of Solomon 4:
 - [readings/1202-morning.typ] . i . → 1:
+- [readings/1202-morning.typ] Sol . → 
 - [readings/1202-morning.typ] iv → 4
 - [readings/1202-morning.typ] . XXV . → 25:
 - [readings/1202-evening.typ] i → 1
@@ -1395,9 +1399,6 @@
 - [readings/1026-evening.typ] . → :
 - [readings/1027-morning.typ] . → :
 - [readings/1027-morning.typ] . → :
-- [readings/1027-morning.typ] . → :
-- [readings/1027-morning.typ] . → :
-- [readings/1027-morning.typ] . → :
 - [readings/1027-evening.typ] . → :
 - [readings/1028-morning.typ] . → :
 - [readings/1029-morning.typ] . → :
@@ -1518,6 +1519,11 @@
 - [readings/1231-morning.typ] . → :
 - [readings/1231-evening.typ] . → :
 
+## case
+
+- BEARING → bearing
+- RENDING → rending
+
 ## spelling
 
 - Saviour → Savior (×140)
@@ -1542,10 +1548,12 @@
 - draughts → drafts (×6)
 - plough → plow (×6)
 - whilst → while (×6)
+- counsellor → counselor (×5)
 - distil → distill (×5)
 - insnare → ensnare (×4)
 - pretence → pretense (×4)
 - upwards → upward (×4)
+- Counsellor → Counselor (×3)
 - Ere → Before (×3)
 - Marvellous → Marvelous (×3)
 - cavilling → caviling (×3)
@@ -1611,6 +1619,7 @@
 - iniquities → iniquities.
 - it → it.
 - jeweller → jeweler
+- learned → learned.
 - levelled → leveled
 - lodginghouses → lodging-houses
 - lustreless → lusterless
