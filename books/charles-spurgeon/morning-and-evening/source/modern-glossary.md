@@ -1621,3 +1621,14 @@ Classic quotes it (no added speaker tag).
 
 Plural marks (you⁺) added by the stage 5 check, each against the Classic: Jan 28 ¶5, Feb 20 ¶5, Mar 14 ¶5, Mar 30
 ¶5, Apr 2 ¶5, Jun 27 ¶5, Dec 28 ¶5 (38 forms); the judgment calls are listed in the work folder's STATE.md.
+
+### Stage 7 (sweeps, 2026-12-07)
+
+The Morning's Stage 7 section binds the evenings, with the editor's trim of 12-07 from the start (everyday current;
+thus only at his conclusions; no smitten or bosom, a quotation of another author aside: May 28 Coleridge's "the
+bosom-spring of joy"; covet kept). Added by the evenings' sweep: **frequently** kept where he has it (everyday
+current; 11 places had "often"); proceed, cease, abide (= remain) restored where dropped (Jul 9, Nov 28, Dec 28);
+spouse as the row above (May 10 "never spouse such a husband" kept in his run). His repeat "reckon upon … reckon
+upon" (Mar 10) is "counts on … count on". "Shall …?" (indignant) and "Would you …?" (desire) are his throughout,
+Aug 27 "and shall eternal redemption not console us …?" made one with them. Edits: `work/evening-by-evening-modern/
+scripts/stage7-edits.py`; list: `CHANGES-stage7.md` there.
