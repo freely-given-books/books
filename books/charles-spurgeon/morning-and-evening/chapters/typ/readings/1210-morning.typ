@@ -16,7 +16,7 @@ He tomorrow may distress us, \
 Oh, how sweet the prospect of the time when we shall not behold Him at a distance, but see Him face to face! when He shall not be as a wayfaring man tarrying but for a night, but shall eternally enfold us in the bosom of His glory! We shall not see Him for a little season, but
 
 #quote[“Millions of years our wondering eyes \
-#h(1em)Shall o’er our Saviour’s beauties rove, \
+#h(1em)Shall o’er our Savior’s beauties rove, \
 And myriad ages we’ll adore \
 #h(1em)The wonders of His love.”]
 

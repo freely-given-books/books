@@ -34,7 +34,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-# British or old -> American, whole words, any case (Saviour's follows)
+# British or old -> American, whole words, any case (a possessive ’s or ’ is kept: Saviour’s ->
+# Savior’s)
 SPELLING = {
     "saviour": "savior", "saviours": "saviors",
     "centre": "center", "centres": "centers", "centred": "centered",
@@ -64,6 +65,8 @@ SPELLING = {
     "enwrapt": "enwrapped",
     "towards": "toward", "afterwards": "afterward", "upwards": "upward", "downwards": "downward",
     "whilst": "while", "amongst": "among",
+    # stage 5 sweep: British forms the table lacked
+    "pretence": "pretense", "pretences": "pretenses", "distil": "distill", "distils": "distills",
 }
 # hyphenated old forms (whole, any case)
 HYPHENED = {"to-day": "today", "to-morrow": "tomorrow", "to-night": "tonight",
@@ -156,11 +159,16 @@ def respell(text, verse):
         if w in MISPRINTS:
             new = MISPRINTS[w]
         else:
-            low = w.lower()
+            # the word pattern takes a possessive ’s or ’ with the word (Saviour’s): look the
+            # word up without it and put it back (stage 5 fix: 45 Saviour’s, 1 traveller’s)
+            base, poss = re.fullmatch(r"(.*?)((?:’s|’)?)", w).groups()
+            if w.lower() in SPELLING:
+                base, poss = w, ""
+            low = base.lower()
             new = SPELLING.get(low) or COMPOUNDS.get(low) or (None if verse else ELIDED.get(low))
             if new is None:
                 return w
-            new = case_like(w, new)
+            new = case_like(base, new) + poss
         LOG[(w, new)] += 1
         return new
     return re.sub(r"(?<![\w#’-])[A-Za-z][A-Za-z’]*(?![\w(\[-])", one, text)

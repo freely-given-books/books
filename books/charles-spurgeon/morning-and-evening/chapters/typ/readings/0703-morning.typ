@@ -2,7 +2,7 @@
 
 #chapter[July 3 ◆ Morning][July 3]
 
-#text-line[#emph[“The ill-favored and lean-fleshed kine did eat up the seven well­favored and fat kine.”]]
+#text-line[#emph[“The ill-favored and lean-fleshed kine did eat up the seven well-favored and fat kine.”]]
 
 #text-ref[Gen 41:4]
 

@@ -2,9 +2,9 @@
 
 | kind | count |
 | --- | --- |
-| spacing | 2059 |
-| emendation | 1076 |
-| spelling | 900 |
+| spacing | 2062 |
+| emendation | 1077 |
+| spelling | 958 |
 | punctuation | 657 |
 | grammar | 7 |
 
@@ -47,6 +47,7 @@
 - [readings/0112-evening.typ] xxxvi → 36
 - [readings/0113-morning.typ] xxii → 22
 - [readings/0113-morning.typ] to - day → today
+- [readings/0113-morning.typ] Chron . xx . → Chronicles 20:
 - [readings/0114-morning.typ] lxiii → 63
 - [readings/0114-evening.typ] . xiv . → 14:
 - [readings/0115-morning.typ] vii → 7
@@ -1759,6 +1760,7 @@
 - towards → toward (×71)
 - fulness → fullness (×68)
 - Isaiah → Isa (×46)
+- Saviour’s → Savior’s (×45)
 - ere → before (×35)
 - marvellous → marvelous (×35)
 - Matthew → Matt (×26)
@@ -1793,8 +1795,10 @@
 - whilst → while (×6)
 - Daniel → Dan (×5)
 - Joshua → Josh (×5)
+- distil → distill (×5)
 - Micah → Mic (×4)
 - insnare → ensnare (×4)
+- pretence → pretense (×4)
 - upwards → upward (×4)
 - Ere → Before (×3)
 - Judges → Judg (×3)
@@ -1815,6 +1819,7 @@
 - bejewelled → bejeweled (×2)
 - deathshade → death-shade (×2)
 - defencelessness → defenselessness (×2)
+- distils → distills (×2)
 - downwards → downward (×2)
 - hinderance → hindrance (×2)
 - insnaring → ensnaring (×2)
@@ -1880,6 +1885,7 @@
 - ploughings → plowings
 - ploughmen → plowmen
 - ploughshare → plowshare
+- pretences → pretenses
 - righteousnesss → righteousness
 - rivalled → rivaled
 - selfconceit → self-conceit
@@ -1893,6 +1899,7 @@
 - torment → torment.
 - touch → touching
 - travellers → travelers
+- traveller’s → traveler’s
 - tthe → the
 - unskilfully → unskillfully
 - whiterobed → white-robed

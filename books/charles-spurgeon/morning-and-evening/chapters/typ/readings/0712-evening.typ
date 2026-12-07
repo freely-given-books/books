@@ -15,4 +15,4 @@ Yonder city of the great King is a place of #emph[active] service. Ransomed spir
 “Upon the true and living vine \
 #h(1em)My famished soul would feast, \
 #h(1em)And banquet on the fruit divine, \
-#h(1em)An everlasting guest.]
+#h(1em)An everlasting guest.”]

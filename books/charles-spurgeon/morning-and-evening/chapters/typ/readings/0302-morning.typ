@@ -2,7 +2,7 @@
 
 #chapter[March 2 ◆ Morning][March 2]
 
-#text-line[#emph[“But all the Israelites went down to the Philistines, to sharpen every man his share, and his colter, and his ax, and his mat­tock.”]]
+#text-line[#emph[“But all the Israelites went down to the Philistines, to sharpen every man his share, and his colter, and his ax, and his mattock.”]]
 
 #text-ref[1 Sam 13:20]
 

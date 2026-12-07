@@ -20,4 +20,4 @@ There is a subject for song even in the judgments of God toward us. For, first, 
 “Blest there with a weight of glory, \
 #h(1em)Still the path I’ll ne’er forget, \
 #h(1em)But, exulting, cry, it led me \
-#h(1em)To my blessed Saviour’s seat.”]
+#h(1em)To my blessed Savior’s seat.”]

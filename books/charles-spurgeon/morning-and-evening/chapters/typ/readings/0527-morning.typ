@@ -2,7 +2,7 @@
 
 #chapter[May 27 ◆ Morning][May 27]
 
-#text-line[#emph[“So Mephibosheth dwelt in Jerusalem; for he did eat continu­ally at the king’s table; and was lame on both his feet.]]
+#text-line[#emph[“So Mephibosheth dwelt in Jerusalem; for he did eat continually at the king’s table; and was lame on both his feet.”]]
 
 #text-ref[2 Sam 9:13]
 
