@@ -192,6 +192,8 @@ be white one day"; both stay as the sample has them until answered.
    `work/morning-and-evening-modern/scripts/copy-verse.py` (it copies each `#quote` block and the `#text-ref` line,
    and drops a hymn line left outside its `#quote` by an old Classic slip), then check that no hymn line sits
    outside its `#quote`. The reference line names the book in full ("Joshua 5:12", card #229).
+10. **Pronouns for God or Christ.** Pronouns for God or Christ are capitalized throughout the Modern, quoted writers included; the Classic keeps the print's case (editor, card #233).
+11. **Black/white sin imagery.** A black/white image spoken to the reader (sin imagery) is made plain as in Jan 28, 'Black with sin as you are' (editor, card #232). List each case for the editor.
 
 ## Hymns and verse
 
