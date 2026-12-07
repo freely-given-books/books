@@ -6,7 +6,7 @@
 
 #text-ref[John 10:9]
 
-#smallcaps[JESUS], the great #smallcaps[I AM], is the entrance into the true church, and the way of access to God Himself. He gives to the man who comes to God by Him four choice privileges.
+Jesus, the great #smallcaps[I AM], is the entrance into the true church, and the way of access to God Himself. He gives to the man who comes to God by Him four choice privileges.
 
 1\. #emph[He shall] be saved. The fugitive manslayer passed the gate of the city of refuge, and was safe. Noah entered the door of the ark, and was secure. None can be lost who take Jesus as the door of faith to their souls. Entrance through Jesus into peace is the guarantee of entrance by the same door into heaven. Jesus is the only door, an open door, a wide door, a safe door; and blessed is he who rests all his hope of admission to glory upon the crucified Redeemer.
 

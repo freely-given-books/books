@@ -6,7 +6,7 @@
 
 #text-ref[Amos 9:9]
 
-#smallcaps[EVERY] sifting comes by #emph[divine command and permission]. Satan must ask leave before he can lay a finger upon Job. Nay, more, in some sense our siftings are #emph[directly the work of Heaven], for the text says, “I will sift the house of Israel.” Satan, like a drudge, may hold the sieve, hoping to destroy the corn; but the overruling hand of the Master is accomplishing the purity of the grain by the very process which the enemy intended to be destructive. Precious, but much sifted corn of the Lord’s floor, be comforted by the blessed fact that the Lord directeth both flail and sieve to His own glory, and to thine eternal profit.
+Every sifting comes by #emph[divine command and permission]. Satan must ask leave before he can lay a finger upon Job. Nay, more, in some sense our siftings are #emph[directly the work of Heaven], for the text says, “I will sift the house of Israel.” Satan, like a drudge, may hold the sieve, hoping to destroy the corn; but the overruling hand of the Master is accomplishing the purity of the grain by the very process which the enemy intended to be destructive. Precious, but much sifted corn of the Lord’s floor, be comforted by the blessed fact that the Lord directeth both flail and sieve to His own glory, and to thine eternal profit.
 
 The Lord Jesus will surely use the fan which is in His hand, and will #emph[divide the precious from the vile]. All are not Israel that are of Israel; the heap on the barn floor is not clean provender, and hence the winnowing process must be performed. In the sieve true weight alone has power. Husks and chaff, being devoid of substance, must fly before the wind, and only solid corn will remain.
 

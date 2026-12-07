@@ -6,12 +6,12 @@
 
 #text-ref[Gal 2:20]
 
-#smallcaps[WHEN] the Lord in mercy passed by and saw us in our blood, He first of all said, “Live;” and this He did #emph[first], because life is one of the absolutely essential things in spiritual matters, and until it be bestowed we are incapable of partaking in the things of the kingdom. Now the life which grace confers upon the saints at the moment of their quickening is none other than the life of Christ, which, like the sap from the stem, runs into us, the branches, and establishes a living connection between our souls and Jesus. Faith is the grace which perceives this union, having proceeded from it as its first-fruit. It is the neck which joins the body of the Church to its all-glorious Head.
+When the Lord in mercy passed by and saw us in our blood, He first of all said, “Live;” and this He did #emph[first], because life is one of the absolutely essential things in spiritual matters, and until it be bestowed we are incapable of partaking in the things of the kingdom. Now the life which grace confers upon the saints at the moment of their quickening is none other than the life of Christ, which, like the sap from the stem, runs into us, the branches, and establishes a living connection between our souls and Jesus. Faith is the grace which perceives this union, having proceeded from it as its first-fruit. It is the neck which joins the body of the Church to its all-glorious Head.
 
 #quote[“#emph[O Faith]! thou bond of union with the Lord, \
 Is not this office thine? and thy fit name, \
 In the economy of gospel types, \
-And symbols apposite—the Church’s #emph[neck]\; \
+And symbols apposite — the Church’s #emph[neck]\; \
 Identifying her in will and work \
 With Him ascended?”]
 

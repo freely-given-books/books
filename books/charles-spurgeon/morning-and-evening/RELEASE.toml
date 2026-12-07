@@ -9,19 +9,19 @@ summary = "Spurgeon's Morning by Morning (1866) and Evening by Evening (1868) in
 file = "source/morning-and-evening.thml.xml"
 description = "The two transcriptions below in one ThML book, day by day (source/transcription/combine.py): the file the pipeline reads"
 url = ""
-sha256 = "f483dbd80be9c4c3b118b7c19aef5b854869b2b25125660c7298e06ad963bbbe"
+sha256 = "3370433e81ed89e113086efb0337cf837364e7f42fe7b98faea4ac647528e604"
 
 [[source]]
 file = "source/transcription/morning-1866.thml.xml"
 description = "Our transcription (CC0) of Morning by Morning (New York: Sheldon and Company, 1866): Kraken OCR of the archive.org scan voted on with Tesseract, other copies' OCR, London 1866 and CCEL, doubts read on the page images; London's wording where it differs: work/morning-and-evening/transcription/REPORT.md"
 url = "https://archive.org/details/morningbymorning01spur"
-sha256 = "894ac710d7986d0cd99b2f7fa097d24fb194dd9a692ec2dc97452e48e86d519b"
+sha256 = "ed8303bcd546a4ac564d2a3974babd3fbc8086039bd697d81a98d816521404cf"
 
 [[source]]
 file = "source/transcription/evening-1868.thml.xml"
 description = "Our transcription (CC0) of Evening by Evening (New York: Robert Carter and Brothers, 1868), made the same way with London 1868 (\"Fifteenth Thousand\"): work/morning-and-evening/transcription-evening/REPORT.md"
 url = "https://archive.org/details/eveningbyevenin00spur"
-sha256 = "7a14b17cd9eba7f4ea60bfd4d025db92215c0ad7d6c80d4c6264aadb9fb7b74e"
+sha256 = "6bb2cbb0d3fc1fe1327af4cfd268cad6f2a3466f5a11e46b9e72afce51fb61d6"
 
 [[source]]
 file = "source/morneve.ccel.witness.xml"

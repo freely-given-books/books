@@ -19,7 +19,11 @@
 )
 #show: volume
 
-#include "chapters/typ/front/preface-morning.typ"
+// page fit: the file would end on a few lines alone; its letter spacing set so it falls well
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/typ/front/preface-morning.typ"
+]
 #include "chapters/typ/readings/0101-morning.typ"
 #include "chapters/typ/readings/0102-morning.typ"
 #include "chapters/typ/readings/0103-morning.typ"

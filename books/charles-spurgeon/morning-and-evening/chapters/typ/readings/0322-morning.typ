@@ -6,7 +6,7 @@
 
 #text-ref[Matt 26:39]
 
-#smallcaps[THERE] are several instructive features in our Saviour’s prayer in His hour of trial. It was #emph[lonely prayer]. He withdrew even from His three favored disciples. Believer, be much in solitary prayer, especially in times of trial. Family prayer, social prayer, prayer in the Church, will not suffice; these are very precious, but the best beaten spice will smoke in your censer in your private devotions, where no ear hears but God’s.
+There are several instructive features in our Saviour’s prayer in His hour of trial. It was #emph[lonely prayer]. He withdrew even from His three favored disciples. Believer, be much in solitary prayer, especially in times of trial. Family prayer, social prayer, prayer in the Church, will not suffice; these are very precious, but the best beaten spice will smoke in your censer in your private devotions, where no ear hears but God’s.
 
 It was #emph[humble prayer]. Luke says He knelt; but another evangelist says He “fell on His face.” Where, then, must be #smallcaps[THY] place, thou humble servant of the great Master? What dust and ashes should cover #emph[thy] head! Humility gives us good foot-hold in prayer. There is no hope of prevalence with God unless we abase ourselves that He may exalt us in due time.
 

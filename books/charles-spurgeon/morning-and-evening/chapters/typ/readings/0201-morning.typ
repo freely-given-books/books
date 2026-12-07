@@ -6,7 +6,7 @@
 
 #text-ref[Ps 138:5]
 
-#smallcaps[THE] time when Christians begin to sing in the ways of the Lord is when they first lose their burden at the foot of the Cross. Not even the songs of the angels seem so sweet as the first song of rapture which gushes from the inmost soul of the forgiven child of God. You know how John Bunyan describes it. He says, when poor Pilgrim lost his burden at the Cross, he gave three great leaps, and went on his way singing—
+The time when Christians begin to sing in the ways of the Lord is when they first lose their burden at the foot of the Cross. Not even the songs of the angels seem so sweet as the first song of rapture which gushes from the inmost soul of the forgiven child of God. You know how John Bunyan describes it. He says, when poor Pilgrim lost his burden at the Cross, he gave three great leaps, and went on his way singing—
 
 #quote[“Blest Cross! blest Sepulcher! blest rather be \
 The Man that there was put to shame for me!”]

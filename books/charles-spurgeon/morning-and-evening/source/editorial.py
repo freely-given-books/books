@@ -23,10 +23,15 @@ TYPOGRAPHY = True
 QUOTE_BLOCK = True          # hymn verses are #quote blocks, set by reading.typ
 VERSE_LINEBREAKS = True     # verse line by line, as printed
 
-# Spurgeon's capital runs ("IF ANY MAN THIRST", "the great I AM", every reading's opening
-# words) in small capitals, the edition's (the editor, 2026-12-06): a run of capital words with
-# 2+ letters in all, not a lone I or A, not a roman numeral. smallcaps.json is written by
+# Spurgeon's capital runs ("IF ANY MAN THIRST", "the great I AM", "—HE careth") in small
+# capitals, the edition's (the editor, 2026-12-06): a run of capital words with 2+ letters in
+# all, not a lone I or A, not a roman numeral. smallcaps.json is written by
 # source/transcription/capruns.py from the source; reading.typ sets them all-small-caps.
+# The capitals that open each reading (and each preface) after the drop cap ("GROW in grace",
+# "ISRAEL’S weary", "JESUS CHRIST is") are the printer's convention, not Spurgeon's emphasis:
+# ordinary case in the reading text (EDITION-RULES 3, drop-cap words), the orig layer as printed.
+DROP_CAP_CASE = "opening"
+DROP_CAP_NAMES = ("Christ",)
 SMALLCAPS = "smallcaps"
 SMALLCAPS_PHRASES = [tuple(e) if isinstance(e, list) else e
                      for e in json.loads((HERE / "smallcaps.json").read_text(encoding="utf-8"))]

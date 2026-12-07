@@ -6,12 +6,12 @@
 
 #text-ref[Luke 23:33]
 
-#smallcaps[THE] hill of comfort is the hill of Calvary; the house of consolation is built with the wood of the cross; the temple of heavenly blessing is founded upon the riven rock—riven by the spear which pierced His side. No scene in sacred history ever gladdens the soul like Calvary’s tragedy.
+The hill of comfort is the hill of Calvary; the house of consolation is built with the wood of the cross; the temple of heavenly blessing is founded upon the riven rock — riven by the spear which pierced His side. No scene in sacred history ever gladdens the soul like Calvary’s tragedy.
 
-#quote[“Is it not strange, the darkest hour \
-That ever dawned on sinful earth \
-Should touch the heart with softer power, \
-For comfort, than an angel’s mirth? \
+#quote[#h(1em)“Is it not strange, the darkest hour \
+#h(2em)That ever dawned on sinful earth \
+#h(1em)Should touch the heart with softer power, \
+#h(2em)For comfort, than an angel’s mirth? \
 That to the Cross the mourner’s eye should turn, \
 Sooner than where the stars of Bethlehem burn?”]
 

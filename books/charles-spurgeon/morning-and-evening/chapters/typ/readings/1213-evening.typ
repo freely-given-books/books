@@ -6,7 +6,7 @@
 
 #text-ref[Isa 54:12]
 
-#smallcaps[THE] church is most instructively symbolized by a building erected by heavenly power, and designed by divine skill. Such a spiritual house must not be dark, for the Israelites had light in their dwellings; there must therefore be windows to let the light in and to allow the inhabitants to gaze abroad. These windows are #emph[precious] as agates: the ways in which the church beholds her Lord and heaven, and spiritual truth in general, are to be had in the highest esteem. Agates are #emph[not the most transparent] of gems; they are but semi-pellucid at the best.
+The church is most instructively symbolized by a building erected by heavenly power, and designed by divine skill. Such a spiritual house must not be dark, for the Israelites had light in their dwellings; there must therefore be windows to let the light in and to allow the inhabitants to gaze abroad. These windows are #emph[precious] as agates: the ways in which the church beholds her Lord and heaven, and spiritual truth in general, are to be had in the highest esteem. Agates are #emph[not the most transparent] of gems; they are but semi-pellucid at the best.
 
 #quote[“Our knowledge of that life is small, \
 Our eye of faith is dim.”]

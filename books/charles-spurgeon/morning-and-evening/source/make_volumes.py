@@ -11,6 +11,13 @@ its own half. The page design is reading.typ.
 from pathlib import Path
 
 BOOK = Path(__file__).resolve().parents[1]
+# page fit (the page-fit skill): a chapter file's letter spacing, so it falls well on its pages,
+# by volume; the editor's limit is +-0.015em
+PAGEFIT = {
+    # the Morning preface ended with its dateline alone on its last page (stage 3, p. 6)
+    1: {"chapters/typ/front/preface-morning.typ": "-0.01em"},
+    2: {},
+}
 MONTHS = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
 
 VOLUMES = [
@@ -39,20 +46,30 @@ HEAD = """#import "@local/fgbooks:0.15.0": *
 )
 #show: volume
 
-#include "chapters/typ/front/preface-{half}.typ"
 """
+
+
+def include(n, f):
+    """an #include line, in its page-fit wrapper if PAGEFIT gives the file a spacing"""
+    t = PAGEFIT.get(n, {}).get(f)
+    if not t:
+        return f'#include "{f}"\n'
+    return ("// page fit: the file would end on a few lines alone; its letter spacing set so it "
+            "falls well\n"
+            f'#[\n  #set text(tracking: {t})\n  #include "{f}"\n]\n')
 
 
 def main():
     for n, half, title, subtitle, year in VOLUMES:
-        lines = [HEAD.format(title=title, subtitle=subtitle, half=half, year=year)]
+        lines = [HEAD.format(title=title, subtitle=subtitle, half=half, year=year),
+                 include(n, f"chapters/typ/front/preface-{half}.typ")]
         label = half
         for m, days in enumerate(MONTHS, 1):
             for d in range(1, days + 1):
                 f = f"chapters/typ/readings/{m:02d}{d:02d}-{label}.typ"
                 if not (BOOK / f).exists():
                     raise SystemExit(f"missing {f}")
-                lines.append(f'#include "{f}"\n')
+                lines.append(include(n, f))
         out = BOOK / f"morning-and-evening-vol-{n}.typ"
         out.write_text("".join(lines), encoding="utf-8")
         print(f"wrote {out.name}: {title}, 366 readings")

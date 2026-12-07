@@ -2,14 +2,15 @@
 
     colophon/.venv/bin/python -I capruns.py      # from anywhere; reads ../morning-and-evening.thml.xml
 
-A capital run is a run of capital words ("IF ANY MAN THIRST", "the great I AM", the opening words
-every reading prints after its drop cap, "ISRAEL’S") with 2+ letters in all: not a lone I or A,
+A capital run is a run of capital words ("IF ANY MAN THIRST", "the great I AM") with 2+ letters in all: not a lone I or A,
 not a roman numeral (the rule of layout-test/day.typ's caps(), approved 2026-12-06). Each becomes
 an entry (division xml:id, "context [RUN] context"), the context grown word by word until the
 phrase is found once in its division, in the innermost block that holds the run (its paragraph,
 verse line, or italic run), so colophon's smallcaps_phrases (teibuild/marking.py) wraps exactly
 that run in seg[@rend="smallcaps"][@ana="#edition-only"]. A run that is part italic is listed
-and left out. The orig layer keeps the capitals as printed; only the reading edition sets them
+and left out. The capitals that open each reading after its drop cap ("ISRAEL’S weary") are a
+printer's convention, not Spurgeon's emphasis: they are no entry (editorial.py DROP_CAP_CASE
+sets them in ordinary case, EDITION-RULES "drop-cap words"). The orig layer keeps the capitals as printed; only the reading edition sets them
 in small capitals.
 """
 import json
@@ -87,14 +88,27 @@ def count(texts, pat):
     return n
 
 
+def opening_p(div):
+    """The reading's first paragraph after its scripture texts (a preface's first paragraph),
+    whose opening capitals are the drop cap's: editorial.py's DROP_CAP_CASE = "opening" sets
+    them in ordinary case, so they are no small capitals."""
+    kids = [c for c in div if isinstance(c.tag, str) and local(c) not in ("head", "pb")]
+    k = 0
+    while k + 1 < len(kids) and local(kids[k]) == "p" and kids[k].get("rend") is None \
+            and local(kids[k + 1]) == "p" and kids[k + 1].get("rend") == "center":
+        k += 2
+    return kids[k] if k < len(kids) and local(kids[k]) == "p" else None
+
+
 def main():
     tree = thml_to_tei.convert(BOOK_SRC / "morning-and-evening.thml.xml")
     body = tree.getroot().find(f".//{T}body")
-    entries, skipped, seen = [], [], 0
+    entries, skipped, seen, openings, fallback = [], [], 0, 0, []
     for div in body.findall(f"{T}div"):
         ident = div.get(XML_ID)
         containers = [el for el in div.iter(*[T + n for n in SC_CONTAINERS])]
         texts = ["\x02" + norm(printed(el)) + "\x03" for el in containers]
+        opening = opening_p(div)
         for block in div:
             if local(block) not in ("p", "quote") or block.get("rend") == "center":
                 continue
@@ -108,6 +122,9 @@ def main():
                     if len(letters) < 2 or ROMAN.match(w.replace(" ", "")):
                         continue
                     seen += 1
+                    if block is opening and not re.sub(r"[\s“‘\"'(]", "", raw[:m.start()]):
+                        openings += 1
+                        continue
                     owners = {o for _, o in cs[m.start():m.end()]}
                     if len(owners) != 1:
                         skipped.append((ident, w, "part italic"))
@@ -145,12 +162,19 @@ def main():
                         else:
                             break
                     if found is None:
-                        skipped.append((ident, w, "no unique context"))
-                        continue
+                        # printed alike elsewhere but for case, or the same words in a block
+                        # and an italic run inside it: the whole block, which colophon's
+                        # smallcaps_phrases settles (the innermost; the one in this case)
+                        found = entry_text(left, w, right, True, True)
+                        fallback.append((ident, w))
                     entries.append([ident, found])
     (BOOK_SRC / "smallcaps.json").write_text(
         json.dumps(entries, ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
-    print(f"{seen} capital runs: {len(entries)} entries, {len(skipped)} left out")
+    print(f"{seen} capital runs: {openings} drop-cap openings (ordinary case, not small "
+          f"capitals), {len(entries)} entries ({len(fallback)} by their whole block), "
+          f"{len(skipped)} left out")
+    for f in fallback:
+        print("  whole block:", *f)
     for s in skipped:
         print("  left out:", *s)
 
