@@ -4,7 +4,7 @@
 
 #text-line[#emph[“I have exalted one chosen from the people.”]]
 
-#text-ref[Ps 89:19]
+#text-ref[Psalm 89:19]
 
 Why was Christ chosen from the people? Speak, my heart, for heart-thoughts are best. Was it not so that He might be #emph[our brother] in the blessed tie of kindred blood? Oh, what a relationship there is between Christ and the believer! The believer can say, “I have a Brother in heaven; I may be poor, but I have a Brother who is rich, and is a King, and will He let me go in need while He is on His throne? Oh, no! He loves me; He is my brother.” Believer, wear this blessed thought, like a necklace of diamonds, around the neck of your memory; put it, as a golden ring, on the finger of recollection, and use it as the King’s own seal, stamping the petitions of your faith with confidence of success. He is a brother, born for adversity; treat him as such.
 
