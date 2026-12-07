@@ -6,7 +6,7 @@
 
 #text-ref[Luke 3:4]
 
-The voice crying in the wilderness demanded a #emph[way for the Lord, a way prepared, and a way prepared in the wilderness]. I would be attentive to the Master’s proclamation, and give Him a road into my heart, raised up by the workings of grace, through the desert of my nature. The four directions in the text must have my serious attention.
+The voice calling in the wilderness demanded a #emph[way for the Lord, a way prepared, and a way prepared in the wilderness]. I would be attentive to the Master’s proclamation, and give Him a road into my heart, raised up by the workings of grace, through the desert of my nature. The four directions in the text must have my serious attention.
 
 #emph[Every valley must be lifted up]. Low and groveling thoughts of God must be given up; doubting and despairing must be removed; and self-seeking and carnal delights must be forsaken. Across these deep valleys a glorious causeway of grace must be raised.
 

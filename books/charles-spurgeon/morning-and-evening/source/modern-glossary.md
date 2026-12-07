@@ -1593,3 +1593,31 @@ Verses that are text lines on two evenings, one rendering: Song 1:4 (Jan 1, Jan 
 John 5:39 (Jun 9, Jun 10), Rom 8:23 (Jun 23, Aug 16, Dec 4: "waiting for our adoption"), Mark 16:9 (Jul 15,
 Aug 9), 1 John 1:7 (Jul 23, Aug 31), John 6:37 (Jul 29, Jul 30), Mark 9:23 (Aug 8, Sep 23: the KJV reading he
 expounds), Ps 36:9 (Oct 16, Nov 4).
+
+### Stage 5 (targeted checks, 2026-12-07)
+
+False friends settled in the evenings (the rendering in context, never a gloss; `work/evening-by-evening-modern/
+scripts/stage5-edits.py`):
+
+| Old word (sense) | Rendering | Where |
+|---|---|---|
+| pretend (lay claim, profess) | presume (to share her love); profess (to love your Prince) | Jan 7, Aug 6 |
+| want (need) | need ("Do you need another eye") | Mar 7 |
+| mischief (harm, evil) | harm; wrongdoing (his paraphrase of Jer 2:18) | Mar 16, Jul 20 |
+| substance (wealth) | means (as Jul 15 "She spent her means") | Oct 26 |
+| things indifferent (neither commanded nor forbidden) | nonessential things | Dec 7 |
+| conceit (fancy, invention) | invention ("laid … by our own invention") | Dec 15 |
+
+Kept after the check: Mr. Carnal Security (Jul 25, Bunyan's name), "want" in the Nov 24 text line and its prose
+(Prov 24:34, stage 1), "conviction" (Dec 20, his register), "arguments" (Mar 27: she argued), "liberal" (May 26,
+the tempters' word in its theological sense), "fond of" (Oct 18), "visitation" (Jan 6, beside "judgment" and "the
+rod"), "admire her faith" (Feb 14), "secure" / "security" = safe, safety throughout, "prevent" = stop (Jan 17,
+Mar 10, May 26, Sep 27, Dec 7), "prove" in hymn verse (Sep 9), "Bore my ear afresh" (Oct 30, Ex 21:6).
+
+Scripture and refrains: Isa 40:3 "The voice calling in the wilderness" in Jan 3's prose, as the text line. Aug 21
+"Seek Me in vain" said to "the descendants of Israel" in his prose against the text line's "Jacob" (Isa 45:19): his
+own slip, kept in both editions (§7b, as Jan 2 "the face of the year"). Luke 16:24 quoted whole in Dec 30, as the
+Classic quotes it (no added speaker tag).
+
+Plural marks (you⁺) added by the stage 5 check, each against the Classic: Jan 28 ¶5, Feb 20 ¶5, Mar 14 ¶5, Mar 30
+¶5, Apr 2 ¶5, Jun 27 ¶5, Dec 28 ¶5 (38 forms); the judgment calls are listed in the work folder's STATE.md.
