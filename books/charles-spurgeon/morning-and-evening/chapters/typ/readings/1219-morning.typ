@@ -11,4 +11,4 @@ If the disposal of the lot is the Lord’s, whose is the arrangement of our whol
 #quote[“My soul, rest happy in thy low estate, \
 Nor hope nor wish to be esteemed or great; \
 To take the impress of the Will Divine, \
-Be that thy glory, and those riches thine.]
+Be that thy glory, and those riches thine.”]

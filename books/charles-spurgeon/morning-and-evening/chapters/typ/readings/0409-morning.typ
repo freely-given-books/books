@@ -2,7 +2,7 @@
 
 #chapter[April 9 ◆ Morning][April 9]
 
-#text-line[#emph[“And there followed Him a great company of people, and of wo­men, which also bewailed and lamented him.”]]
+#text-line[#emph[“And there followed Him a great company of people, and of women, which also bewailed and lamented him.”]]
 
 #text-ref[Luke 23:27]
 

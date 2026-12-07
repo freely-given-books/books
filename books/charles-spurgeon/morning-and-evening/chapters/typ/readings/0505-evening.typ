@@ -2,7 +2,7 @@
 
 #chapter[May 5 ◆ Evening][May 5]
 
-#text-line[#emph[He that handleth a matter wisely shall find good: and whoso trusteth in the Lord, happy is he.”]]
+#text-line[#emph[“He that handleth a matter wisely shall find good: and whoso trusteth in the Lord, happy is he.”]]
 
 #text-ref[Prov 16:20]
 

@@ -10,6 +10,5 @@ Jesus Christ is Himself the sum and substance of the covenant, and as one of its
 
 #quote[“My God, I am thine — what a comfort divine! \
 What a blessing to know that the Savior is mine! \
-In the heavenly Lamb thrice happy I am,]
-
-And my heart it doth dance at the sound of his name.”
+In the heavenly Lamb thrice happy I am, \
+And my heart it doth dance at the sound of his name.”]

@@ -2,7 +2,7 @@
 
 #chapter[March 1 ◆ Morning][March 1]
 
-#text-line[#emph[“Awake, O north wind; and come, thou south; blow upon my gar­den, that the spices thereof may flow out.”]]
+#text-line[#emph[“Awake, O north wind; and come, thou south; blow upon my garden, that the spices thereof may flow out.”]]
 
 #text-ref[Song 4:16]
 

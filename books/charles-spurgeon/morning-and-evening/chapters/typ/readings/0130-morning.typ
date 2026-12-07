@@ -2,7 +2,7 @@
 
 #chapter[January 30 ◆ Morning][January 30]
 
-#text-line[#emph[“When thou hearest the sound of a going in the tops of the mul­berry trees, then thou shalt bestir thyself.”]]
+#text-line[#emph[“When thou hearest the sound of a going in the tops of the mulberry trees, then thou shalt bestir thyself.”]]
 
 #text-ref[2 Sam 5:24]
 

@@ -10,5 +10,5 @@ The whole system of Christianity rests upon the fact that “Christ is risen fro
 
 #quote[“The promise is fulfilled, \
 #h(1em)Redemption’s work is done, \
-Justice with mercy’ s reconciled, \
+Justice with mercy’s reconciled, \
 #h(1em)For God has raised His Son.”]

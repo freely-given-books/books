@@ -10,7 +10,7 @@ Causes for disquietude there are none so long as this blessed sentence is true. 
 
 #quote[“God is God: He sees and hears \
 All our troubles, all our tears. \
-Soul, forget not, ‘mid thy pains, \
+Soul, forget not, ’mid thy pains, \
 God o’er all forever reigns.”]
 
 #emph[In hell], evil spirits own, with misery, His undoubted supremacy. When permitted to roam abroad, it is with a chain at their heel; the bit is in the mouth of behemoth, and the hook in the jaws of leviathan. Death’s darts are under the Lord’s lock, and the grave’s prisons have divine power as their warder. The terrible vengeance of the Judge of all the earth makes fiends cower down and tremble, even as dogs in the kennel fear the hunter’s whip.
@@ -25,4 +25,4 @@ God o’er all forever reigns.”]
 #quote[“For this life’s long night of sadness \
 He will give us peace and gladness. \
 Soul, remember, in thy pains, \
-God o’er all forever reigns.]
+God o’er all forever reigns.”]

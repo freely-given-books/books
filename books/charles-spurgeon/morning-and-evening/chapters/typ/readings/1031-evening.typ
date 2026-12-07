@@ -2,7 +2,7 @@
 
 #chapter[October 31 ◆ Evening][October 31]
 
-#text-line[#emph[“I did know thee in the wilderness, in the land of great drought.’]]
+#text-line[#emph[“I did know thee in the wilderness, in the land of great drought.”]]
 
 #text-ref[Hos 13:5]
 
