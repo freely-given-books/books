@@ -2,7 +2,7 @@
 
 #chapter[May 16 ◆ Evening][May 16]
 
-#text-line[#emph[“And he said, Thus saith the Lord. Make this valley full of ditches. For thus saith the Lord, Ye shall not see wind, neither shall ye see rain; yet that valley shall be filled with water, that ye may drink, both ye, and your cattle, and your beasts.”]]
+#text-line[#emph[“And he said, Thus saith the Lord, Make this valley full of ditches. For thus saith the Lord, Ye shall not see wind, neither shall ye see rain; yet that valley shall be filled with water, that ye may drink, both ye, and your cattle, and your beasts.”]]
 
 #text-ref[2 Kings 3:16, 17]
 

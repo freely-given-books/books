@@ -3,11 +3,11 @@
 | kind | count |
 | --- | --- |
 | spacing | 2002 |
-| emendation | 873 |
-| spelling | 717 |
-| punctuation | 625 |
+| emendation | 879 |
+| spelling | 718 |
+| punctuation | 628 |
 | grammar | 7 |
-| case | 2 |
+| case | 3 |
 | italic | 1 |
 
 ## emendation
@@ -107,7 +107,9 @@
 - [readings/0211-evening.typ] ii → 2
 - [readings/0211-evening.typ] pounds → dollars
 - [readings/0212-morning.typ] i → 1
-- [readings/0212-evening.typ] lxi → 61
+- [readings/0212-evening.typ] Psalm → John
+- [readings/0212-evening.typ] lxi → 14
+- [readings/0212-evening.typ] 7 → 16
 - [readings/0213-morning.typ] iii → 3
 - [readings/0213-evening.typ] viii → 8
 - [readings/0214-morning.typ] xxv → 25
@@ -257,6 +259,8 @@
 - [readings/0412-evening.typ] ii i . → 3:
 - [readings/0413-morning.typ] Cant . i . → Song of Solomon 1:
 - [readings/0413-evening.typ] i → 1
+- [readings/0413-evening.typ] Psalm → Ps
+- [readings/0413-evening.typ] lxxxviii → 88
 - [readings/0414-morning.typ] xxii → 22
 - [readings/0414-evening.typ] iii → 3
 - [readings/0415-morning.typ] xxii → 22
@@ -552,6 +556,7 @@
 - [readings/0820-evening.typ] iii → 3
 - [readings/0821-morning.typ] Prov . xi . → Proverbs 11:
 - [readings/0821-evening.typ] xlv → 45
+- [readings/0821-evening.typ] xiv → 14
 - [readings/0822-morning.typ] Solomon’s → 
 - [readings/0822-morning.typ] v . → of Solomon 5:
 - [readings/0822-evening.typ] iii → 3
@@ -811,6 +816,7 @@
 - [readings/1203-morning.typ] Solomon’s → 
 - [readings/1203-morning.typ] iv . → of Solomon 4:
 - [readings/1203-evening.typ] xxiv → 24
+- [readings/1203-evening.typ] to - morrow’s → tomorrow’s
 - [readings/1204-morning.typ] xviii → 18
 - [readings/1204-evening.typ] viii → 8
 - [readings/1205-morning.typ] vii → 7
@@ -1068,6 +1074,8 @@
 - [readings/0411-evening.typ] . → :
 - [readings/0412-morning.typ] . → :
 - [readings/0413-evening.typ] . → :
+- [readings/0413-evening.typ] . → :
+- [readings/0413-evening.typ] . → 
 - [readings/0414-morning.typ] . → :
 - [readings/0414-evening.typ] . → :
 - [readings/0415-morning.typ] . → :
@@ -1285,6 +1293,7 @@
 - [readings/0819-evening.typ] . → :
 - [readings/0820-morning.typ] . → :
 - [readings/0820-evening.typ] . → :
+- [readings/0821-evening.typ] . → :
 - [readings/0821-evening.typ] . → :
 - [readings/0822-evening.typ] . → :
 - [readings/0823-morning.typ] . → :
@@ -1523,6 +1532,7 @@
 ## case
 
 - BEARING → bearing
+- PILGRIM → pilgrim
 - RENDING → rending
 
 ## spelling
@@ -1585,6 +1595,7 @@
 - Amen → Amen.
 - Gen → Genesis
 - Jesns → Jesus
+- Kings → Kgs
 - Sepulchre → Sepulcher
 - Travellers → Travelers
 - Whilst → While
