@@ -2,7 +2,7 @@
 
 #chapter[October 1 ◆ Morning][October 1]
 
-#text-line[#emph[“Pleasant fruits, new and old, that I have laid up for you, my beloved.”]]
+#text-line[#emph[“Pleasant fruits, new and old, that I have laid up for You, my beloved.”]]
 
 #text-ref[Song of Solomon 7:13]
 

@@ -2,7 +2,7 @@
 
 #chapter[January 19 ◆ Morning][January 19]
 
-#text-line[#emph[“I sought him, but did not find him.”]]
+#text-line[#emph[“I sought Him, but did not find Him.”]]
 
 #text-ref[Song of Solomon 3:1]
 

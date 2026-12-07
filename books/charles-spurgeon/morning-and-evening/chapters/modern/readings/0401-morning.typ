@@ -2,7 +2,7 @@
 
 #chapter[April 1 ◆ Morning][April 1]
 
-#text-line[#emph[“Let him kiss me with the kisses of his mouth!”]]
+#text-line[#emph[“Let Him kiss me with the kisses of His mouth!”]]
 
 #text-ref[Song of Solomon 1:2]
 
