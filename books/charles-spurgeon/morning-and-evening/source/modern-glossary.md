@@ -44,7 +44,7 @@ redeemed, the blood, the cross, atonement, justification, sanctification, grace,
 of Providence"), the flesh, corruption(s), carnal, unbelief, backsliding, the means of grace, ordinances,
 **mortify** (rules §3.3), effectual (rules §3.3), **portion** ("God is my portion", "thy portion is secure": the
 believer's share and inheritance), heaven / Heaven as printed, Eshcol's clusters, Nebo, Canaan, Jordan (his
-biblical images), "glory begun below" (a hymn's words, in quotation marks).
+biblical images), "glory begun below" (a hymn's words, in quotation marks); **covet** (a biblical word; the editor, 2026-12-07: "covet to be enriched", Oct 20).
 
 Vocative **"O"** stays ("O Christian", "O child of suffering", "O my soul"), as the BSB keeps it ("O LORD");
 "O for …", "O that …" become "Oh, for …", "Oh, that …"; "Oh!" and "Ah!" stay.
@@ -573,7 +573,7 @@ text line as it now stands in the book (`scripts/texts-table.py`).
 | May 27 | 2 Sam 9:13 | #emph[“So Mephibosheth dwelt in Jerusalem; for he did eat continually at the king’s table; and was lame on both his feet.”] | So Mephibosheth lived in Jerusalem, because he always ate at the king’s table, and he was lame in both feet. | BSB |
 | May 28 | Rom 8:30 | #emph[“Whom He justified, them He also glorified.”] | Those He justified, He also glorified. | BSB |
 | May 29 | Ps 45:7 | #emph[“Thou hatest wickedness.”] | You hate wickedness. | BSB “You have loved righteousness and hated wickedness”, cut to his three words in his present tense |
-| May 30 | Song 2:15 | #emph[“Take us the foxes, the little foxes that spoil the vines.”] | Catch for us the foxes, the little foxes that ruin the vineyards. | BSB, cut where he stops; his prose follows it (“ruin the vineyards”; “catch them”, as Samson “caught” the foxes, Judg 15:4) |
+| May 30 | Song 2:15 | #emph[“Take us the foxes, the little foxes that spoil the vines.”] | Catch for us the foxes, the little foxes that ruin the vineyards. | BSB, cut where he stops; his prose follows it (“ruin the vineyards”; “catch them”, as Samson “caught” the foxes, Judg 15:4) Stage 7 (the editor, 2026-12-07, rule 5.2): the prose quotation of the whole verse keeps the KJV "for our vineyards have tender grapes" (BSB "are in bloom"): the reading is built on "tender". |
 | May 31 | 2 Sam 15:23 | #emph[“The king also himself passed over the brook Kidron.”] | The king himself crossed the brook Kidron. | BSB “as the king crossed the Kidron Valley” → “The king himself crossed the brook Kidron”: he leans on “himself” (“The King of kings Himself”, “the King Himself triumphed”) and on the brook (“that gloomy brook”) |
 | Jun 1 | Gen 1:5 | #emph[“The evening and the morning were the first day.”] | And there was evening, and there was morning — the first day. | BSB |
 | Jun 2 | Gal 5:17 | #emph[“For the flesh lusteth against the Spirit, and the Spirit against the flesh.”] | For the flesh craves what is contrary to the Spirit, and the Spirit what is contrary to the flesh. | BSB |
@@ -627,7 +627,7 @@ text line as it now stands in the book (`scripts/texts-table.py`).
 | Jul 18 | Num 2:31 | They shall go hindmost with their standards. | They shall set out last, under their standards. | BSB; his “hindmost” refrain follows it: “the last place”, “set out last, under my standard”, “last in faith”, “those at the rear” |
 | Jul 19 | Deut 5:24 | The Lord our God hath showed us His glory. | The #smallcaps[Lord] our God has shown us His glory. | BSB, cut where he stops |
 | Jul 20 | Eph 1:14 | The earnest of our inheritance. | The pledge of our inheritance. | BSB (as Jan 1’s “pledge of our inheritance”) |
-| Jul 21 | Isa 37:22 | The daughter of Jerusalem hath shaken her head at thee. | The Daughter of Jerusalem shakes her head behind you. | BSB |
+| Jul 21 | Isa 37:22 | The daughter of Jerusalem hath shaken her head at thee. | The Daughter of Jerusalem shakes her head at you. | BSB "behind you" → "at you" (stage 7): the prose takes the gesture as defiance ("shook their heads at Sennacherib’s boastful threats") |
 | Jul 22 | Jer 3:14 | I am married unto you. | I am married to you#super[+]. | BSB “I am your master”: the reading is on Christ’s marriage to His Church (“marriage-union”, “this immortal marriage”); KJV “married” kept |
 | Jul 23 | Obad 11 | Even thou wast as one of them. | Even you were like one of them. | BSB “you were just like one of them”: he lays “special stress” on “thou” and repeats “even thou wast as one of them” four times; KJV “Even” kept, “just” dropped |
 | Jul 24 | Exod 14:13 | Stand still, and see the salvation of the Lord. | Stand still, and see the salvation of the #smallcaps[Lord]. | BSB “Stand firm and you will see”: the reading turns on “Stand still” (eight times, “to stand still and wait is sheer idleness”) |
@@ -828,3 +828,30 @@ Isa 62:4 quoted whole with its "for" (Sep 21); 1 Pet 1:3 "God has given us new b
 Song 4:1 "Behold, you are fair, my love" (Dec 2) kept: he leans on "behold" and "fair". Nov 30 text line "What should
 I do" (BSB) kept: the prose does not lean on the KJV "we".
 
+## Stage 7 (Fable's voice read and the book-wide sweeps, 2026-12-07)
+
+**Kept words (rule 3.10), restored wherever the Modern had replaced them in his own prose** (Scripture quoted from
+the BSB and hymn verse aside): abide, beset, celestial, cease, consolation, covet (the editor: a biblical word),
+enmity, immutable / immutability, infernal, insinuate, mariner, omnipotent, parsimony, potsherd, proceed, solace,
+stint (the verb; "no stint" as a noun stays plain), thus (at his conclusions and for "in this way", where it reads
+naturally; not in "Even thus", rule 3.11), trod / tread, covenanted; and from the sweep: aloft, bestow, bosom,
+chasten, discern, eminent / eminently, esteem, infirmities, lamentation, marvel, mingle, perceive, perpetual,
+repose, scourge, slumber, smitten, solitary (not "solitary aim": sole), supplication, uttermost.
+
+**Settled renderings (one way):**
+
+| Spurgeon | Modern English |
+|---|---|
+| fiat | decree ("the Almighty decree, 'Light be,'" Sep 4, his two-word fiat in his own sentence, the editor 2026-12-07) |
+| dainty (choice, excellent) | choice |
+| variableness (his prose) | changeableness; Jas 1:17 quoted stays BSB ("no change or shifting shadow") |
+| unspeakable (joy, love) | inexpressible, indescribable (today "unspeakable" means unspeakably bad) |
+| sustain (an office) | hold |
+| murmur | grumble, but a pair stays one word: "grumbling … hush that grumbling" (Feb 16); Apr 30 keeps murmur |
+| "Shall …?" (indignant impossibility) | kept: "Shall the potsherd exalt itself …?" (Mar 29, Aug 2, Aug 16, Sep 27, Dec 22) |
+| "Would you …?" (desire) | kept: "Would you see the end?" (Mar 7, May 17, Nov 21, Dec 30) |
+
+Scripture: Song 2:15 quoted whole in the May 30 prose keeps the KJV "for our vineyards have tender grapes" (rule 5.2;
+the editor, 2026-12-07); Isa 37:22 text line "shakes her head at you" (Jul 21). Hymn and allusion words kept: "love
+beyond degree" (Apr 14), "Here is love" (Mar 26, as Apr 14). God's pronouns capitalized in quotations (Apr 8, Prov
+1:25 "My counsel … My correction", card #233).

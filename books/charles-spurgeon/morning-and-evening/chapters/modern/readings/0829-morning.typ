@@ -6,7 +6,7 @@
 
 #text-ref[Psalm 51:1]
 
-When Dr. Carey was suffering from a dangerous illness, he was asked, “If this sickness should prove fatal, what passage would you choose as the text for your funeral sermon?” He replied, “Oh, I feel that such a poor sinful creature is unworthy to have anything said about him; but if a funeral sermon must be preached, let it be from the words, ‘Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions.’” In the same spirit of humility, he directed in his will that the following inscription, and nothing more, should be cut on his gravestone: — 
+When Dr. Carey was suffering from a dangerous illness, he was asked, “If this sickness should prove fatal, what passage would you choose as the text for your funeral sermon?” He replied, “Oh, I feel that such a poor sinful creature is unworthy to have anything said about him; but if a funeral sermon must be preached, let it be from the words, ‘Have mercy on me, O God, according to Your loving devotion; according to Your great compassion, blot out my transgressions.’” In the same spirit of humility, he directed in his will that the following inscription, and nothing more, should be cut on his gravestone:
 
 #quote[#smallcaps[WILLIAM CAREY], #smallcaps[BORN AUGUST] 17th, 1761; \
 #h(1em)#smallcaps[DIED]—. \

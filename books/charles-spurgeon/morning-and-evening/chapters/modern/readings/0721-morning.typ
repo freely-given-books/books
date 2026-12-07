@@ -2,7 +2,7 @@
 
 #chapter[July 21 ◆ Morning][July 21]
 
-#text-line[#emph[“The Daughter of Jerusalem shakes her head behind you.”]]
+#text-line[#emph[“The Daughter of Jerusalem shakes her head at you.”]]
 
 #text-ref[Isaiah 37:22]
 

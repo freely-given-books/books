@@ -12,6 +12,6 @@ It was #emph[humble prayer]. Luke says He knelt; but another evangelist says He 
 
 It was #emph[filial prayer]. “Abba, Father.” You will find it a stronghold in the day of trial to plead your adoption. You have no rights as a subject; you have forfeited them by your treason; but nothing can forfeit a child’s right to a father’s protection. Do not be afraid to say, “My Father, hear my cry.”
 
-Notice that it was #emph[persevering prayer]. He prayed three times. Do not stop until you prevail. Be like the persistent widow, whose continual coming won what her first plea could not. Continue in prayer, and be watchful in it with thanksgiving.
+Notice that it was #emph[persevering prayer]. He prayed three times. Do not cease until you prevail. Be like the persistent widow, whose continual coming won what her first supplication could not. Continue in prayer, and be watchful in it with thanksgiving.
 
 Lastly, #emph[it was the prayer of resignation]. “Yet not as I will, but as You will.” Yield, and God yields. Let it be as God wills, and God will decide for the best. Be content to leave your prayer in His hands, who knows when to give, and how to give, and what to give, and what to withhold. Pleading in this way, earnestly, persistently, yet with humility and resignation, you will surely prevail.
