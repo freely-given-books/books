@@ -13,6 +13,6 @@ We delight to look down a long avenue of trees. It is delightful to gaze from en
 But the word also points #emph[forward]. For when a man reaches a certain mark and writes “hitherto,” he is not yet at the end; there is still a distance to be traveled. More trials, more joys; more temptations, more triumphs; more prayers, more answers; more toils, more strength; more fights, more victories; and then come sickness, old age, disease, death. Is it over now? No! there is more yet — awakening in Jesus’ likeness, thrones, harps, songs, psalms, white robes, the face of Jesus, the company of saints, the glory of God, the fullness of eternity, the infinity of bliss. Oh, take courage, believer, and with grateful confidence raise your “Ebenezer,” for — 
 
 #quote[He who hath helped thee hitherto \
-will help thee all thy journey through.]
+Will help thee all thy journey through.]
 
 When read in heaven’s light, how glorious and marvelous a prospect your “hitherto” will unfold to your grateful eye!

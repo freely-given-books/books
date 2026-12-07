@@ -6,7 +6,7 @@
 
 #text-ref[Psalm 112:7]
 
-Christian, you ought not to dread the arrival of bad news; because if you are distressed by it, #emph[what are you doing more than other men]? Other men do not have your God to flee to; they have never tested His faithfulness as you have, and it is no wonder if they are bowed down with alarm and cowed with fear; but you profess to be of another spirit; you have been born again to a living hope, and your heart lives in heaven, not on earthly things. Now, if you are seen to be as distracted as other men, what is the value of the grace you profess to have received? Where is the dignity of the new nature you claim to possess?
+Christian, you ought not to dread the arrival of bad news; because if you are distressed by it, #emph[what are you doing more than other men]? Other men do not have your God to flee to; they have never tested His faithfulness as you have, and it is no wonder if they are bowed down with alarm and cowed with fear; but you profess to be of another spirit; you have been born again to a living hope, and your heart lives in heaven, not on earthly things. Now, if you are seen to be as troubled as other men, what is the value of the grace you profess to have received? Where is the dignity of the new nature you claim to possess?
 
 Again, if you should be filled with alarm, as others are, #emph[you would no doubt be led into the sins so common to others in trying circumstances]. The ungodly, when they are overtaken by bad news, rebel against God; they grumble, and think that God deals harshly with them. Will you fall into that same sin? Will you provoke the Lord as they do?
 

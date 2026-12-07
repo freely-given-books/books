@@ -2,7 +2,7 @@
 
 #chapter[April 14 ◆ Morning][April 14]
 
-#text-line[#emph[“All who see me mock me; they sneer and shake their heads.”]]
+#text-line[#emph[“All who see me mock me; they thrust out the lip and shake their heads.”]]
 
 #text-ref[Psalm 22:7]
 

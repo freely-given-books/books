@@ -6,7 +6,7 @@
 
 #text-ref[2 Corinthians 7:10]
 
-Genuine, spiritual mourning for sin is #emph[the work of the Spirit of God]. Repentance is too choice a flower to grow in nature’s garden. Pearls grow naturally in oysters, but penitence never shows itself in sinners unless divine grace works it in them. If you have one particle of real hatred for sin, God must have given it to you, for human nature’s thorns never produced a single fig. “Flesh is born of flesh.”
+Genuine, spiritual mourning for sin is #emph[the work of the Spirit of God]. Repentance is too choice a flower to grow in nature’s garden. Pearls grow naturally in oysters, but penitence never shows itself in sinners unless divine grace works it in them. If you have one particle of real hatred for sin, God must have given it to you, for human nature’s thorns never produced a single fig. “Flesh gives birth to flesh.”
 
 True repentance #emph[has a distinct reference to the Savior]. When we repent of sin, we must have one eye on sin and the other on the cross; or it will be better still if we fix both our eyes on Christ, and see our transgressions only in the light of His love.
 

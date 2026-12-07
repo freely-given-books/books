@@ -527,7 +527,7 @@ text line as it now stands in the book (`scripts/texts-table.py`).
 | Apr 11 | Ps 22:14 | I am poured out like water, and all my bones are out of joint. | I am poured out like water, and all my bones are disjointed. | BSB |
 | Apr 12 | Ps 22:14 | My heart is like wax; it is melted in the midst of my bowels. | My heart is like wax; it melts away within me. | BSB |
 | Apr 13 | Song 1:13 | A bundle of myrrh is my well-beloved unto me. | My beloved is to me a bundle of myrrh. | BSB “sachet” → “bundle”, cut where he stops: the reading turns on “bundle” (“why is He compared to ‘a bundle of myrrh’?”, five times) |
-| Apr 14 | Ps 22:7 | All they that see me laugh me to scorn: they shoot out the lip, they shake the head. | All who see me mock me; they sneer and shake their heads. | BSB; “mock” is his own word (“Mockery”, “Judas mocked Him”) |
+| Apr 14 | Ps 22:7 | All they that see me laugh me to scorn: they shoot out the lip, they shake the head. | All who see me mock me; they thrust out the lip and shake their heads. | BSB; “mock” is his own word (“Mockery”, “Judas mocked Him”); “thrust out the lip” kept for the BSB's “sneer”, as the prose repeats it (stage 5, rule 5.6) |
 | Apr 15 | Ps 22:1 | My God, my God, why hast Thou forsaken me? | My God, my God, why have You forsaken me? | BSB; his three repetitions read the same |
 | Apr 16 | 1 Pet 1:19 | The precious blood of Christ. | The precious blood of Christ. | BSB |
 | Apr 17 | Heb 12:24 | We are come to the blood of sprinkling, that speaketh better things than that of Abel. | We have come to the sprinkled blood that speaks a better word than the blood of Abel. | BSB, with his “We have come” (v. 22, his “we”); “come” is his refrain, and “the blood of sprinkling” in his prose → “the sprinkled blood” to match |
@@ -791,3 +791,40 @@ text line as it now stands in the book (`scripts/texts-table.py`).
 | Dec 29 | 1 Sam 7:12 | Hitherto hath the Lord helped us. | Hitherto the #smallcaps[Lord] has helped us. | BSB "Thus far": the reading is about the word itself ("The word 'hitherto' seems like a hand pointing"; "writes 'hitherto'"; "your 'hitherto'"), and the closing hymn (kept as printed) has "hitherto" |
 | Dec 30 | Eccl 7:8 | Better is the end of a thing than the beginning thereof. | The end of a thing is better than the beginning. | BSB "matter": he applies it to a worm and a diamond ("It is the beginning of a thing"), quoting the line three times |
 | Dec 31 | John 7:37 | In the last day, that great day of the feast, Jesus stood and cried, saying, If any man thirst, let him come unto Me and drink. | On the last and greatest day of the feast, Jesus stood up and cried out, ‘If anyone is thirsty, let him come to Me and drink.’ | BSB "called out in a loud voice": he leans on "cried" ("Jesus cried, which implies not only the loudness of His voice, but the tenderness of His tones"; "as He cries to each of us") |
+
+## Stage 5 (targeted checks, 2026-12-07)
+
+False friends settled by the stage 5 scan (sonnet deciding; the rendering in context, never a gloss):
+
+| Old word (sense) | Rendering | Where |
+|---|---|---|
+| argument (ground, plea) | reason | Apr 25, Oct 31 |
+| estate (condition) | condition; "low estate" kept (BSB Ps 136:23) | Mar 30; Jun 15 kept |
+| proper (own, particular) | dropped ("their own legs") or particular | preface, Aug 18 |
+| communications (manifestations of Christ) | experiences | May 12 |
+| institutions (established provisions) | provisions | Jun 13 |
+| impression (of a seal) | imprint | Jun 21 |
+| terrible (awe-inspiring) | fearful | Jun 20 |
+| distracted (harassed, agitated) | troubled | Sep 15 |
+| creature (a created being, the Creator unnamed) | created being; kept where God or the Creator stands beside it ("the creature where he should be", Oct 11; "a new creature") | Sep 16 |
+| legal (of the law: "legal bondage") | bondage to the law | Nov 6 |
+| profitable (useful) | useful | Nov 19 |
+| abroad (widely, openly) | openly (not the Feb–Dec table's "on the move") | Dec 2 |
+| want (lack) | need ("Never be in need"); want = desire kept | Apr 27 |
+| meat (food) | food | May 20 |
+| cordial | restorative (now applied, Aug 17) | Aug 17 |
+| profession | profession of faith (now applied, Jul 13) | Jul 13 |
+| virtue (power) | power (now applied, Sep 8) | Sep 8 |
+| confusion (shame) | shame (now applied, Oct 26) | Oct 26 |
+
+Kept after the check: entertain ("we do not entertain it as a guest", Oct 25), offices (Christ's), jealous (of God,
+Scripture's word), security / secure (safety), gay (in a hymn), "found wanting".
+
+Scripture, one rendering (rule 5.5) and refrains (5.6) settled in stage 5: John 4:14 "a well of water springing up to
+eternal life" (Feb 21 as Feb 17); Deut 33:25 "your/our strength will match your/our days" (Jul 16 as Feb 24, Mar 7);
+1 Pet 2:4 "Coming to Him" (Apr 17, the participle he leans on); 1 Chr 5:20 quoted whole (Jun 8); John 3:6 "Flesh gives
+birth to flesh" (Oct 13); Isa 49:14 "and my God has forgotten me" (Nov 7, his quotation, answered in his close);
+Isa 62:4 quoted whole with its "for" (Sep 21); 1 Pet 1:3 "God has given us new birth" (Jan 27, as May 10).
+Song 4:1 "Behold, you are fair, my love" (Dec 2) kept: he leans on "behold" and "fair". Nov 30 text line "What should
+I do" (BSB) kept: the prose does not lean on the KJV "we".
+
