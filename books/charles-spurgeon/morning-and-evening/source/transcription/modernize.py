@@ -160,6 +160,11 @@ REFERENCES = [
     ("readings/1027-morning.typ", "2 Timothy ii. 12", "2 Timothy ii. 11, 12"),
     # (Classic suspects) a running-text "Sol. Song" refstyle does not read (Dec 2 am)
     ("readings/1202-morning.typ", "(Sol. Song iv. 1.)", "(Song of Solomon iv. 1.)"),
+    # (Evening Classic suspects, 12-07) Feb 12 pm: "He shall abide with you for ever" is John
+    # 14:16 (the reading is on the Holy Spirit); both 1868 printings, London and New York, print
+    # Psalm lxi. 7 (KJV "He shall abide before God for ever"); London 1870 and CCEL John xiv. 16.
+    # The 1868 verse line is kept; orig keeps the printed reference.
+    ("readings/0212-evening.typ", "[Psalm lxi. 7]", "[John xiv. 16]"),
 ]
 
 # the editor's wording decisions (Vikunja card 429, 2026-12-06; source/wording-candidates.md
@@ -175,6 +180,7 @@ WORDING = [
     # capitals by DROP_CAP_CASE (colophon's opening_case stops at the hyphen)
     ("readings/1129-morning.typ", "Tale-BEARING emits", "Tale-bearing emits"),
     ("readings/1218-morning.typ", "Garment-RENDING, and other", "Garment-rending, and other"),
+    ("readings/0314-evening.typ", "Fellow-PILGRIM, say not", "Fellow-pilgrim, say not"),
     # (Classic suspects) Feb 16 am: the page's ellipsis of two spaced points, in the edition's
     # form
     ("readings/0216-morning.typ", "#emph[learned] . . to be content", "#emph[learned]... to be content"),
