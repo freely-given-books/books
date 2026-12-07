@@ -324,6 +324,8 @@ still bind (experimental, intercourse, condescension and the others below agree 
 | extinguisher | snuffer |
 | "eye is not single" | not fixed on one thing |
 | fan (winnowing) | winnowing fork |
+| smitten (struck) | struck; "His smitten side" (May 16) → "His wounded side" (false friend: today "infatuated") |
+| bosom | breast (leaning on Jesus' breast, John 13:23), embrace, arms, heart; "the bosom of the deep" → "the face of the deep" |
 | fiat | decree |
 | fining-pot | refining pot |
 | fleshpots of Egypt | pots of meat in Egypt (BSB) |
@@ -833,10 +835,16 @@ I do" (BSB) kept: the prose does not lean on the KJV "we".
 **Kept words (rule 3.10), restored wherever the Modern had replaced them in his own prose** (Scripture quoted from
 the BSB and hymn verse aside): abide, beset, celestial, cease, consolation, covet (the editor: a biblical word),
 enmity, immutable / immutability, infernal, insinuate, mariner, omnipotent, parsimony, potsherd, proceed, solace,
-stint (the verb; "no stint" as a noun stays plain), thus (at his conclusions and for "in this way", where it reads
-naturally; not in "Even thus", rule 3.11), trod / tread, covenanted; and from the sweep: aloft, bestow, bosom,
-chasten, discern, eminent / eminently, esteem, infirmities, lamentation, marvel, mingle, perceive, perpetual,
-repose, scourge, slumber, smitten, solitary (not "solitary aim": sole), supplication, uttermost.
+stint (the verb; "no stint" as a noun stays plain), thus (only where it opens or carries his conclusion, =
+therefore / so; "in this way / like this" stays plain: Apr 30 "Why am I afflicted like this?"; not in "Even thus",
+rule 3.11), trod / tread, covenanted; and from the sweep: aloft (only "held aloft", Oct 17), bestow, chasten,
+discern, eminent / eminently, esteem, infirmities, lamentation, marvel, mingle, perceive, perpetual, scourge,
+solitary (not "solitary aim" or "His solitary arm": sole, alone), supplication, uttermost.
+
+**"Current" means everyday current** (the editor, 2026-12-07): a reader today, an ESL reader included, reads the word
+in his sense without stopping; still being in the dictionary is not enough. So **smitten** (today mostly
+"infatuated", a false friend) and **bosom** go everywhere, and aloft, repose and slumber stay plain. The word sweep's
+restores were trimmed by this test (54 taken back: `scripts/stage7-edits.py` TRIMMED; `CHANGES-stage7.md`).
 
 **Settled renderings (one way):**
 

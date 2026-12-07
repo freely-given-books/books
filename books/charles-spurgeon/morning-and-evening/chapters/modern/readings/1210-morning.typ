@@ -13,7 +13,7 @@ Even the sweetest visits from Christ, how short they are — and how fleeting! O
 He tomorrow may distress us, \
 #h(1em)Make us feel the plague within.”]
 
-Oh, how sweet is the prospect of the time when we will not look at Him from a distance, but see Him face to face! when He will not be like a traveler who stays but a night, but will eternally enfold us in the bosom of His glory! We will not see Him for a little while only, but
+Oh, how sweet is the prospect of the time when we will not look at Him from a distance, but see Him face to face! when He will not be like a traveler who stays but a night, but will eternally enfold us in the embrace of His glory! We will not see Him for a little while only, but
 
 #quote[“Millions of years our wondering eyes \
 #h(1em)Shall o’er our Savior’s beauties rove, \
