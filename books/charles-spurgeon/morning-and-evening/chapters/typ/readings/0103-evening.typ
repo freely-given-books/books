@@ -6,7 +6,7 @@
 
 #text-ref[Luke 3:4]
 
-#smallcaps[THE] voice crying in the wilderness demanded a #emph[way for the Lord, a way prepared, and a way prepared in the wilderness]. I would be attentive to the Master’s proclamation, and give Him a road into my heart, cast up by gracious operations, through the desert of my nature. The four directions in the text must have my serious attention.
+The voice crying in the wilderness demanded a #emph[way for the Lord, a way prepared, and a way prepared in the wilderness]. I would be attentive to the Master’s proclamation, and give Him a road into my heart, cast up by gracious operations, through the desert of my nature. The four directions in the text must have my serious attention.
 
 #emph[Every valley must be exalted]. Low and groveling thoughts of God must be given up; doubting and despairing must be removed; and self-seeking and carnal delights must be forsaken. Across these deep valleys a glorious causeway of grace must be raised.
 
@@ -14,4 +14,4 @@
 
 #emph[The crooked shall be made straight]. The wavering heart must have a straight path of decision for God and holiness marked out for it. Double-minded men are strangers to the God of truth. My soul, take heed that thou be in all things honest and true, as in the sight of the heart-searching God.
 
-#emph[The rough places shall be made smooth]. Stumbling-blocks of sin must be removed, and thorns and briers of rebellion must be uprooted. So great a visitor must not find miry ways and stony places when He comes to honor His favored ones with His company. Oh that this evening the Lord may find in my heart a highway made ready by His grace, that He may make a triumphal progress through the utmost bounds of my soul, from the beginning of this year even to the end of it
+#emph[The rough places shall be made smooth]. Stumbling-blocks of sin must be removed, and thorns and briers of rebellion must be uprooted. So great a visitor must not find miry ways and stony places when He comes to honor His favored ones with His company. Oh that this evening the Lord may find in my heart a highway made ready by His grace, that He may make a triumphal progress through the utmost bounds of my soul, from the beginning of this year even to the end of it.

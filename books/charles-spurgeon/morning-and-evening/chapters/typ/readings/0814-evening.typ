@@ -6,7 +6,7 @@
 
 #text-ref[Exod 3:7]
 
-#smallcaps[THE] child is cheered as he sings, “This my father knows;” and shall not we be comforted as we discern that our dear Friend and tender soul-husband knows all about us?
+The child is cheered as he sings, “This my father knows;” and shall not we be comforted as we discern that our dear Friend and tender soul-husband knows all about us?
 
 1\. #emph[He is the Physician], and if He knows all, there is no need that the patient should know. Hush, thou silly, fluttering heart, prying, peeping, and suspecting! What thou knowest not now thou shalt know hereafter; and meanwhile, Jesus, the beloved Physician, knows thy soul in adversities. Why need the patient analyze all the medicine, or estimate all the symptoms? This is the physician’s work, not mine; it is my business to trust, and his to prescribe. If he shall write his prescription in uncouth characters which I cannot read, I will not be uneasy on that account, but rely upon his unfailing skill to make all plain in the result, however mysterious in the working.
 

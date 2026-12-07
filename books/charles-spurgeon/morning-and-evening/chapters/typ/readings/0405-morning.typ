@@ -6,7 +6,7 @@
 
 #text-ref[Luke 23:26]
 
-#smallcaps[WE] see in Simon’s carrying the cross a picture of the work of the Church throughout all generations; she is the cross-bearer after Jesus. Mark then, Christian, Jesus does not suffer so as to exclude your suffering. He bears a cross, not that you may escape it, but that you may endure it. Christ exempts you from sin, but not from sorrow. Remember that, and expect to suffer.
+We see in Simon’s carrying the cross a picture of the work of the Church throughout all generations; she is the cross-bearer after Jesus. Mark then, Christian, Jesus does not suffer so as to exclude your suffering. He bears a cross, not that you may escape it, but that you may endure it. Christ exempts you from sin, but not from sorrow. Remember that, and expect to suffer.
 
 But let us comfort ourselves with this thought, that in our case, as in Simon’s, #emph[it is not our] cross, #emph[but Christ’s cross which we carry]. When you are molested for your piety, when your religion brings the trial of cruel mockings upon you, then remember it is not #emph[your] cross, it is #emph[Christ’s] cross; and how delightful is it to carry the cross of our Lord Jesus!
 

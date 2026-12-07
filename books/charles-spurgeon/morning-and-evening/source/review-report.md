@@ -2,9 +2,9 @@
 
 | kind | count |
 | --- | --- |
-| emendation | 1065 |
-| spelling | 837 |
-| spacing | 823 |
+| spacing | 2059 |
+| emendation | 1076 |
+| spelling | 900 |
 | punctuation | 657 |
 | grammar | 7 |
 
@@ -14,9 +14,11 @@
 - [readings/0101-morning.typ] 11 → 12
 - [readings/0101-evening.typ] Canticles → Song
 - [readings/0101-evening.typ] i → 1
+- [readings/0101-evening.typ] ay → yes
 - [readings/0102-morning.typ] Colossians → Col
 - [readings/0102-morning.typ] iv → 4
 - [readings/0102-evening.typ] xli → 41
+- [readings/0102-evening.typ] mayhap → perhaps
 - [readings/0103-morning.typ] xlix → 49
 - [readings/0103-evening.typ] iii → 3
 - [readings/0104-morning.typ] iii → 3
@@ -120,6 +122,7 @@
 - [readings/0211-morning.typ] iv → 4
 - [readings/0211-evening.typ] Revelation → Rev
 - [readings/0211-evening.typ] ii → 2
+- [readings/0211-evening.typ] pounds → dollars
 - [readings/0212-morning.typ] Corinthians → Cor
 - [readings/0212-morning.typ] i → 1
 - [readings/0212-evening.typ] Psalm → Ps
@@ -211,6 +214,7 @@
 - [readings/0311-evening.typ] to - day → today
 - [readings/0311-evening.typ] to - morrow → tomorrow
 - [readings/0312-morning.typ] v → 5
+- [readings/0312-morning.typ] Mayhap → Perhaps
 - [readings/0312-evening.typ] xxx → 30
 - [readings/0313-morning.typ] vii → 7
 - [readings/0313-evening.typ] viii → 8
@@ -233,6 +237,7 @@
 - [readings/0318-evening.typ] xv → 15
 - [readings/0318-evening.typ] to - day → today
 - [readings/0319-morning.typ] iv → 4
+- [readings/0319-morning.typ] ay → yes
 - [readings/0319-evening.typ] ii → 2
 - [readings/0320-morning.typ] Canticles → Song
 - [readings/0320-morning.typ] ii → 2
@@ -406,6 +411,7 @@
 - [readings/0519-evening.typ] xix → 19
 - [readings/0520-morning.typ] Psalm → Ps
 - [readings/0520-morning.typ] xvii → 17
+- [readings/0520-morning.typ] farthings → pennies
 - [readings/0520-evening.typ] xi → 11
 - [readings/0521-morning.typ] ii → 2
 - [readings/0521-evening.typ] xlii → 42
@@ -427,7 +433,7 @@
 - [readings/0525-morning.typ] to - day → today
 - [readings/0525-evening.typ] xxiv → 24
 - [readings/0526-morning.typ] Psalm → Ps
-- [readings/0526-morning.typ] iv → 55
+- [readings/0526-morning.typ] lv → 55
 - [readings/0526-evening.typ] xiv → 14
 - [readings/0527-morning.typ] ix → 9
 - [readings/0527-evening.typ] Samuel . ix . → Sam 9:
@@ -475,6 +481,7 @@
 - [readings/0612-morning.typ] v → 5
 - [readings/0612-evening.typ] i → 1
 - [readings/0613-morning.typ] . xxii . → 22:
+- [readings/0613-morning.typ] pounds → dollars
 - [readings/0613-evening.typ] xxx → 30
 - [readings/0613-evening.typ] Psalm → Ps
 - [readings/0613-evening.typ] xxxviii → 38
@@ -494,6 +501,7 @@
 - [readings/0618-evening.typ] Cant . v . → Song 5:
 - [readings/0619-morning.typ] ii → 2
 - [readings/0619-evening.typ] ii → 2
+- [readings/0619-evening.typ] mayhap → perhaps
 - [readings/0619-evening.typ] to - night → tonight
 - [readings/0620-morning.typ] ix → 9
 - [readings/0620-evening.typ] i → 1
@@ -515,6 +523,7 @@
 - [readings/0627-morning.typ] Ex . viii . → Exod 8:
 - [readings/0627-evening.typ] Corinthians → Cor
 - [readings/0627-evening.typ] vii → 7
+- [readings/0627-evening.typ] ay → yes
 - [readings/0628-morning.typ] . xii . → 12:
 - [readings/0628-evening.typ] vii → 7
 - [readings/0629-morning.typ] . iv . → 4:
@@ -831,6 +840,7 @@
 - [readings/1015-morning.typ] iii → 3
 - [readings/1015-evening.typ] xxxiv → 34
 - [readings/1016-morning.typ] xxi → 21
+- [readings/1016-morning.typ] ay → yes
 - [readings/1016-evening.typ] Psalm → Ps
 - [readings/1016-evening.typ] xxxvi → 36
 - [readings/1017-morning.typ] xxvii → 27
@@ -1010,6 +1020,7 @@
 - [readings/1211-morning.typ] v → 5
 - [readings/1211-evening.typ] Colossians → Col
 - [readings/1211-evening.typ] iii → 3
+- [readings/1211-evening.typ] ay → yes
 - [readings/1212-morning.typ] Habakkuk → Hab
 - [readings/1212-morning.typ] iii → 3
 - [readings/1212-morning.typ] 5 → 6
@@ -1748,6 +1759,7 @@
 - towards → toward (×71)
 - fulness → fullness (×68)
 - Isaiah → Isa (×46)
+- ere → before (×35)
 - marvellous → marvelous (×35)
 - Matthew → Matt (×26)
 - Romans → Rom (×22)
@@ -1775,13 +1787,16 @@
 - offences → offenses (×7)
 - Ezekiel → Ezek (×6)
 - Numbers → Num (×6)
+- amongst → among (×6)
 - draughts → drafts (×6)
 - plough → plow (×6)
+- whilst → while (×6)
 - Daniel → Dan (×5)
 - Joshua → Josh (×5)
 - Micah → Mic (×4)
 - insnare → ensnare (×4)
 - upwards → upward (×4)
+- Ere → Before (×3)
 - Judges → Judg (×3)
 - Marvellous → Marvelous (×3)
 - cavilling → caviling (×3)
@@ -1792,6 +1807,7 @@
 - intrenched → entrenched (×3)
 - practise → practice (×3)
 - unrivalled → unrivaled (×3)
+- Amongst → Among (×2)
 - Fulness → Fullness (×2)
 - Haggai → Hag (×2)
 - Malachi → Mal (×2)
@@ -1810,18 +1826,21 @@
 - travelled → traveled (×2)
 - wilful → willful (×2)
 - wilfulness → willfulness (×2)
+- Amen → Amen.
 - Esther → Esth
 - James → Jas
 - Jesns → Jesus
 - Philemon → Phlm
 - Sepulchre → Sepulcher
 - Travellers → Travelers
+- Whilst → While
 - Zephaniah → Zeph
 - agains → against
 - allenduring → all-enduring
 - atack → attack
 - betterinstructed → better-instructed
 - bloodwashed → blood-washed
+- burnt → burned
 - centres → centers
 - chimneysweep → chimney-sweep
 - clew → clue
@@ -1835,13 +1854,18 @@
 - everincreasing → ever-increasing
 - excells → excels
 - fellowpilgrim → fellow-pilgrim
+- fire → fire.
+- gain → gain.
 - goldbeater → gold-beater
 - graceprovidence → grace-providence
 - groundrent → ground-rent
 - harpstrings → harp-strings
+- house → house.
 - imperilled → imperiled
 - ingthe → the
 - ingulfed → engulfed
+- iniquities → iniquities.
+- it → it.
 - jeweller → jeweler
 - levelled → leveled
 - lodginghouses → lodging-houses
@@ -1850,6 +1874,7 @@
 - marvelling → marveling
 - meagre → meager
 - nnto → unto
+- pence → pennies
 - ploughboy’s → plowboy’s
 - ploughed → plowed
 - ploughings → plowings
@@ -1862,8 +1887,10 @@
 - sepulchres → sepulchers
 - skilful → skillful
 - skilfully → skillfully
+- smelt → smelled
 - soulenriching → soul-enriching
 - tendereyed → tender-eyed
+- torment → torment.
 - touch → touching
 - travellers → travelers
 - tthe → the

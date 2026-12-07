@@ -6,7 +6,7 @@
 
 #text-ref[Job 40:4]
 
-#smallcaps[ONE] cheering word, poor lost sinner, for thee! You think you must not come to God because you are vile. Now, there is not a saint living on earth but has been made to feel that he is vile. If Job, and Isaiah, and Paul were all obliged to say, I am vile, oh, poor sinner, wilt thou be ashamed to join in the same confession. If divine grace does not eradicate all sin from the believer, how dost thou hope to do it thyself? and if God loves His people while they are yet vile, dost thou think thy vileness will prevent His loving thee? Believe on Jesus, thou outcast of the world’s society! Jesus calls #emph[thee], and such as thou art.
+One cheering word, poor lost sinner, for thee! You think you must not come to God because you are vile. Now, there is not a saint living on earth but has been made to feel that he is vile. If Job, and Isaiah, and Paul were all obliged to say, I am vile, oh, poor sinner, wilt thou be ashamed to join in the same confession. If divine grace does not eradicate all sin from the believer, how dost thou hope to do it thyself? and if God loves His people while they are yet vile, dost thou think thy vileness will prevent His loving thee? Believe on Jesus, thou outcast of the world’s society! Jesus calls #emph[thee], and such as thou art.
 
 #quote[“Not the righteous, not the righteous; \
 Sinners, Jesus came to call.”]

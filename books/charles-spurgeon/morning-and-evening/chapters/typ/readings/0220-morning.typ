@@ -6,7 +6,7 @@
 
 #text-ref[2 Cor 7:6]
 
-#smallcaps[AND] who comforteth like Him? Go to some poor, melancholy, distressed child of God: tell him sweet promises, and whisper in his ear choice words of comfort: he is like the deaf adder; he listens not to the voice of the charmer, charm he never so wisely. He is drinking gall and wormwood, and comfort him as you may, it will be only a note or two of mournful resignation that you will get from him; you will bring forth no psalms of praise, no hallelujahs, no joyful sonnets. But let #emph[God] come to His child, let Him lift up his countenance, and the mourner’s eyes glisten with hope. Do you not hear him sing—“’
+And who comforteth like Him? Go to some poor, melancholy, distressed child of God: tell him sweet promises, and whisper in his ear choice words of comfort: he is like the deaf adder; he listens not to the voice of the charmer, charm he never so wisely. He is drinking gall and wormwood, and comfort him as you may, it will be only a note or two of mournful resignation that you will get from him; you will bring forth no psalms of praise, no hallelujahs, no joyful sonnets. But let #emph[God] come to His child, let Him lift up his countenance, and the mourner’s eyes glisten with hope. Do you not hear him sing — “’
 
 #quote[Tis paradise, if Thou art here; \
 If Thou depart,’tis hell”?]

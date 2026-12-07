@@ -16,6 +16,17 @@
 # 5. the scripture references whose verse number is not the verse quoted (checked against the
 #    KJV verse; London's number agrees with the correction in each): Morning Jan 1, Aug 2,
 #    Oct 27, Dec 12, May 26; and Sep 19's "v. i" read as v. 1.
+# 6. (stage 4) whilst -> while, amongst -> among (modern American, EDITION-RULES 3 "any old
+#    spelling with a plain modern form"; the editor may override on the spelling page); the -t
+#    verbs smelt -> smelled, burnt up -> burned up (burnt offering, a burnt child kept).
+# 7. (stage 4) All of Grace's old words and English money (its AMERICAN table, the editor,
+#    2026-11-01), in Spurgeon's own prose only (not hymns, verse lines or words in quotation
+#    marks): ere -> before ("or ere" listed, not changed), mayhap -> perhaps, ay -> yes; pence,
+#    pounds and farthings as money -> pennies, dollars, pennies ("the utmost farthing", Matt 5:26,
+#    and pounds of weight kept).
+# 8. (stage 4) dashes spaced, All of Grace's style (word — word), where the print closes them up.
+# 9. (stage 4) a full stop where the print's last line ends without one (read on the page images:
+#    the stop is not there; Oct 27 am, Jan 3, Apr 28, Sep 14, Sep 16, Nov 14, Dec 28 pm).
 # Divine pronouns stay as printed. Scripture references are restyled after this by colophon's
 # refstyle.py; capital runs are small capitals from smallcaps.json (editorial.py).
 import re
@@ -52,6 +63,7 @@ SPELLING = {
     "intrenched": "entrenched", "hinderance": "hindrance", "clew": "clue", "wooes": "woos",
     "enwrapt": "enwrapped",
     "towards": "toward", "afterwards": "afterward", "upwards": "upward", "downwards": "downward",
+    "whilst": "while", "amongst": "among",
 }
 # hyphenated old forms (whole, any case)
 HYPHENED = {"to-day": "today", "to-morrow": "tomorrow", "to-night": "tonight",
@@ -64,7 +76,26 @@ ELIDED = {"blest": "blessed", "unblest": "unblessed"}
 MISPRINTS = {"confort": "comfort", "dauyhters": "daughters", "nnto": "unto", "atack": "attack",
              "righteousnesss": "righteousness", "Jesns": "Jesus"}
 # misprints that split or join words, in their context
-PHRASES = {"agains tthe Spirit": "against the Spirit", "touch ingthe ark": "touching the ark"}
+PHRASES = {"agains tthe Spirit": "against the Spirit", "touch ingthe ark": "touching the ark",
+           # -t verbs (EDITION-RULES 3, elided forms; All of Grace spilt -> spilled)
+           "so often smelt the": "so often smelled the", "to be burnt up": "to be burned up"}
+
+# All of Grace's AMERICAN rules (old words, English money), in Spurgeon's prose only
+OLD_WORDS = {"ere": "before", "mayhap": "perhaps", "ay": "yes"}
+MONEY = {"We give to God pence when He deserveth pounds": "We give to God pennies when He deserveth dollars",
+         "I have not five pounds in my pocket": "I have not five dollars in my pocket",
+         "If He had but given us farthings": "If He had but given us pennies"}
+
+# the last line printed without its full stop: (file, the reading's last words)
+END_STOPS = [
+    ("readings/1027-morning.typ", "written on the four corners of my house"),
+    ("readings/0103-evening.typ", "from the beginning of this year even to the end of it"),
+    ("readings/0428-evening.typ", "till my heart melts as wax before the fire"),
+    ("readings/0914-evening.typ", "Therefore will we acknowledge our iniquities"),
+    ("readings/0916-evening.typ", "Lord, rule us for thine own glory. Amen"),
+    ("readings/1114-evening.typ", "The first I’ll wed the next to gain"),
+    ("readings/1228-evening.typ", "than false peace and everlasting torment"),
+]
 
 # compounds joined at a line-end hyphen in the transcription
 COMPOUNDS = {
@@ -89,9 +120,8 @@ REFERENCES = [
     ("readings/1027-morning.typ", "1 Timothy i. 8", "1 Timothy i. 15"),
     # "His ways are everlasting" is Habakkuk 3:6
     ("readings/1212-morning.typ", "[Habakkuk iii. 5]", "[Habakkuk iii. 6]"),
-    # "Cast thy burden upon the Lord" is Psalm 55:22 (lv.; London prints "lv. 22"); "iv. 22"
-    # does not exist (Psalm 4 has 8 verses): an l read or printed as i
-    ("readings/0526-morning.typ", "[Psalm iv. 22]", "[Psalm lv. 22]"),
+    # (May 26 "Psalm iv. 22": the page prints "lv. 22", a transcription slip, fixed in orig at
+    # stage 4)
     # "Gal. v. i": the verse in a lower-case roman numeral, 1 (London "1"), which refstyle
     # does not read as a verse number
     ("readings/0919-morning.typ", "[Gal. v. i]", "[Gal. v. 1]"),
@@ -136,6 +166,47 @@ def respell(text, verse):
     return re.sub(r"(?<![\w#’-])[A-Za-z][A-Za-z’]*(?![\w(\[-])", one, text)
 
 
+def quoted(block):
+    """per character: inside “ ” (curly double quotes)"""
+    depth, out = 0, []
+    for ch in block:
+        if ch == "“":
+            depth += 1
+        out.append(depth > 0)
+        if ch == "”" and depth:
+            depth -= 1
+    return out
+
+
+def old_words(text):
+    """OLD_WORDS and MONEY in prose outside quotation marks; "or ere" left (listed)"""
+    for a, b in MONEY.items():
+        if a in text:
+            LOG[(a, b)] += 1
+            text = text.replace(a, b)
+    q = quoted(text)
+
+    def one(m):
+        if q[m.start()]:
+            return m.group(0)
+        w = m.group(0)
+        if w.lower() == "ere" and re.search(r"\bor\s+$", text[max(0, m.start() - 4):m.start()]):
+            return w
+        new = case_like(w, OLD_WORDS[w.lower()])
+        LOG[(w, new)] += 1
+        return new
+    return re.sub(r"(?<![\w#’'-])(" + "|".join(OLD_WORDS) + r")(?![\w’'-])", one, text, flags=re.I)
+
+
+def space_dashes(text):
+    """word—word -> word — word (All of Grace's space_dashes): not at a line's start or end, nor
+    after punctuation (thus:—), nor before closing punctuation"""
+    new = re.sub(r"(?<=[^\s\n—:;,.!?])—(?=[^\s\n—.,;:!?”’)\]])", " — ", text)
+    if new != text:
+        LOG[("word—word", "word — word")] += new.count(" — ") - text.count(" — ")
+    return new
+
+
 def main(book, log=None):
     root = Path(book) / "chapters/typ"
     n = 0
@@ -147,9 +218,20 @@ def main(book, log=None):
             if b.startswith(("#import", "#chapter[")):
                 out.append(b)
             else:
-                out.append(respell(b, verse=b.startswith("#quote[")))
+                b = respell(b, verse=b.startswith("#quote["))
+                if not b.startswith(("#quote[", "#text-line[", "#text-ref[")):
+                    b = old_words(b)
+                out.append(space_dashes(b))
         new = "\n\n".join(out)
         rel = f.relative_to(root).as_posix()
+        for name, words in END_STOPS:
+            if name == rel:
+                end = words + ("]" if new.rstrip().endswith(words + "]") else "")
+                if not new.rstrip().endswith(end):
+                    sys.exit(f"{rel}: does not end with {words!r}")
+                k = new.rstrip().rfind(words) + len(words)
+                new = new[:k] + "." + new[k:]
+                LOG[(f"{rel}: {words}", words + ".")] += 1
         for name, a, b in REFERENCES:
             if name == rel:
                 if new.count(a) != 1:
