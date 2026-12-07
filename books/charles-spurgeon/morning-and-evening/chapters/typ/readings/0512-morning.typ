@@ -2,7 +2,7 @@
 
 #chapter[May 12 ◆ Morning][May 12]
 
-#text-line[#emph[“And will manifest myself to Him.”]]
+#text-line[#emph[“And will manifest myself to him.”]]
 
 #text-ref[John 14:21]
 
