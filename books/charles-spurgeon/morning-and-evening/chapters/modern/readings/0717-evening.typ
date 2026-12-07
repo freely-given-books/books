@@ -1,0 +1,9 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[July 17 ◆ Evening][July 17]
+
+#text-line[#emph[“Do not let one of them escape.”]]
+
+#text-ref[1 Kings 18:40]
+
+When the prophet Elijah had received the answer to his prayer, and the fire from heaven had consumed the sacrifice in the presence of all the people, he called on the assembled Israelites to take the priests of Baal, and sternly cried, “Do not let one of them escape.” He took them all down to the brook Kishon, and slew them there. So must it be with our sins — they are all doomed; not one must be preserved. Our darling sin must die. Do not spare it for all its crying. Strike, though it is as dear as an Isaac. Strike, for God struck at sin when it was laid on His own Son. With stern, unflinching purpose you must condemn to death that sin which was once the idol of your heart. Do you ask how you are to accomplish this? Jesus will be your power. You have grace to overcome sin given you in the covenant of grace; you have strength to win the victory in the crusade against inward lusts, because Christ Jesus has promised to be with you to the very end. If you want to triumph over darkness, set yourself in the presence of the Sun of Righteousness. There is no place so well suited for the discovery of sin, and recovery from its power and guilt, as the immediate presence of God. Job never knew how to get rid of sin half so well as he did when his eye of faith rested on God; and then he abhorred himself, and repented in dust and ashes. The fine gold of the Christian is often growing dim. We need the sacred fire to consume the dross. Let us flee to our God. He is a consuming fire; He will not consume our spirit, but our sins. Let the goodness of God stir us to a sacred zeal and to a holy revenge against those iniquities that are hateful in His sight. Go out to battle with Amalek in His strength, and utterly destroy the accursed crew: do not let one of them escape.

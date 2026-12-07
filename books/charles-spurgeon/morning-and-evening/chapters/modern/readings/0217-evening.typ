@@ -1,0 +1,11 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[February 17 ◆ Evening][February 17]
+
+#text-line[#emph[“Even though the #smallcaps[Lord] was there.”]]
+
+#text-ref[Ezekiel 35:10]
+
+Edom’s princes saw the whole country left desolate, and counted on its easy conquest; but there was one great difficulty in their way — quite unknown to them — “#emph[The #smallcaps[Lord] was there]”; and in His presence lay the special security of the chosen land. Whatever the schemes and devices of the enemies of God’s people may be, there is still the same effectual barrier to thwart their design. #emph[The saints] are God’s heritage, and He is in the midst of them, and will protect His own. What comfort this assurance gives us in our troubles and spiritual conflicts! We are constantly opposed, and yet perpetually preserved! How often Satan shoots his arrows against our #emph[faith], but our faith defies the power of hell’s fiery darts; they are not only turned aside, but they are quenched on its shield, for “the #smallcaps[Lord] is there.” #emph[Our good works] are the objects of Satan’s attacks. A saint never yet had a virtue or a grace that was not the target for hellish bullets: whether it was hope bright and sparkling, or love warm and fervent, or patience all-enduring, or zeal flaming like coals of fire, the old enemy of everything that is good has tried to destroy it. The only reason why anything virtuous or lovely survives in us is this: “the #smallcaps[Lord] is there.”
+
+If the Lord is with us through life, we need not fear for our dying confidence; for #emph[when we come to die], we will find that “the #smallcaps[Lord] is #emph[there]”; where the billows are most stormy, and the water is coldest, we will feel the bottom, and know that it is good: our feet will stand on the Rock of Ages when time is passing away. Beloved, from the first of a Christian’s life to the last, the only reason why he does not perish is that “#emph[the #smallcaps[Lord] is there].” When the God of everlasting love changes and leaves His elect to perish, then the Church of God may be destroyed; but not until then, because it is written, #smallcaps[YAHWEH SHAMMAH], “#emph[the #smallcaps[Lord]] is there.”

@@ -880,9 +880,9 @@ recommendations (all "keep as drafted"). Subtitle: card #238 (recommended "Eveni
 for Private Prayer").
 
 **Evening days that depend on card #237:** Q4 (a word he expounds kept: "hitherto"): Sep 16 "it hears the divine
-*hitherto*" and Aug 17 "Hitherto shall ye go, but no farther" (Job 38:11, BSB "You may come this far, but no
-farther"): recommended the BSB in the quotation and "the divine *this far*" on Sep 16, as the BSB carries his
-point; Aug 7 "who works hitherto" (John 5:17 BSB "is working until now"); Sep 1 "hitherto" = so far, plain. Q8
+*hitherto*" (kept, stage 3: he makes the word itself the subject, as Dec 29 morning) and Aug 17 "Hitherto shall
+ye go, but no farther" (Job 38:11, the BSB "You may come this far, but no farther" in the quotation); Sep 1 "who
+worketh hitherto" (John 5:17 BSB "has been working until now"); Aug 7 "hitherto" = so far, plain. Q8
 ("personality"): Mar 5 "the glorious personality of the promise — I will, I will" and Oct 10 "a vivid
 personality" mean *personal*: "the glorious personal note of the promise", "a vivid personal touch", by sense.
 Q10 (God's countenance → face): Jan 9, Mar 21, Mar 24, Apr 10, May 6, May 11, Aug 26, Dec 20 (by sense: God's face
@@ -971,6 +971,232 @@ coordinator; render by sense, the same way each time:
 Kept: Paraclete (Oct 12, explained in his own words), Septuagint, Boanerges, Rabboni, Nehushtan, Jesu (in hymn
 verse), "Valley of Humiliation" (Bunyan).
 
+### One rendering across the evenings (stage 3, 2026-12-07)
+
+The words the drafters rendered two ways, settled once (`work/evening-by-evening-modern/scripts/stage3-edits.py`,
+each edit with its reason); the Morning's rendering where it has one:
+
+| Spurgeon | Modern English, everywhere | Days changed |
+|---|---|---|
+| adamant | diamond (Apr 28 "like a diamond", Ezek 3:9 BSB; "firmer than diamond", "diamond-hard"); May 10 "a heart of flint" kept: Zech 7:12's BSB for his "heart of adamant" | Apr 28 |
+| quassia (cups) | bitterwood | May 6 |
+| importunity | persistence (Luke 11:8 BSB); the Morning's one "spasms of urgent pleading" stays | Sep 10 |
+| mite | small coin; "the widow's mite" (May 23) and hymn verse kept | Oct 5 |
+| deign | stoop (the Morning's) | Mar 21, Jun 16, Jun 19 |
+| succor, succors | help | Nov 3 |
+| unutterable | kept (the Morning's) | Nov 8 |
+| carnal security | complacency (the glossary's row); Dec 18 keeps "not a sense of safety, but a carnal sense of safety", where he sets it against security itself; Jul 25 "Mr. Carnal Security" (Bunyan's name) kept | Jun 26, Jun 29 |
+| play the man | act like men; "act like a man" where one person is addressed (Dec 28) | — |
+| spouse | by sense, as the Morning: kept in his prose ("His spouse", "the spouse"); bride where the BSB's Song verse is quoted (Jun 18, Feb 15) or in a pair with it; Bridegroom for Christ (May 22, Jun 23); wife for Moses's (Oct 6); Jan 7's text line keeps "my spouse" | — |
+| livery | uniform | — |
+| constrain, constraining | compel, compelling (2 Cor 5:14 BSB); Luke 24:29 "constrained Him" → "urged Him" (BSB; May 25, Jan 27) | Jan 17, Jan 27 |
+| suppliant | petitioner | Jan 14, Aug 3 |
+| retirement | seclusion | Jan 17 |
+| would to God | "Oh, that …" or "God grant that … may …", by the sentence | Aug 23, Sep 13 |
+| quicken (Ps 119:37 echo) | "give me life in Your way" (Jan 20's text line); a motive that quickens → "stir … to life" (Jan 20) | Jan 20, Jun 13 |
+
+**Settled from the drafters' notes:** Apr 14 and Dec 27 keep "shall" in the text line and in his quotations of it,
+where he expounds the word (rule 5.2: "God's 'shalls'", "Notice the word shall"); Apr 26 his own "We die daily"
+(he applies 1 Cor 15:31 to "we"); Sep 16 "the divine *hitherto*" (#237 Q4); Jun 2 "Good Master" (rule 5.2: the
+reading is on "Master" in both senses); Jul 20 "Noph [Memphis] and Tahpanhes" (the bracket only for today's name;
+the BSB's spelling); Jul 29 "Jehovah Jesus" → **"Jesus, who is Yahweh,"** (keeps his claim that Jesus is Jehovah; "Yahweh
+Jesus" reads as a double name, and no Morning precedent); Jan 2 "You renew the face of the earth" (Ps 104:30
+quoted as the BSB; his "face of the year" is a Classic suspect for stage 4).
+
+### Terms the drafters met (stage 2, settled at stage 3)
+
+One row each, the settled rendering (render the same way in any later work on the book):
+
+| Spurgeon | Modern English |
+|---|---|
+| addict ourselves | devote ourselves |
+| aggravation (of sin) | aggravating circumstance |
+| ague | chills |
+| amateur (a lover of) | connoisseur |
+| amiable | lovely |
+| assuaged | quenched |
+| attendant (at worship) | attender |
+| baleful | evil |
+| bear the palm | win the victory |
+| beau ideal | ideal |
+| Benjamin's mess | Benjamin's portion |
+| blandishments | flatteries |
+| boon | blessing |
+| brands from the burning | burning sticks from the fire |
+| broken meat | broken scraps |
+| burden (of a prayer) | main theme |
+| burgh | city |
+| Captain of the Lord's host | Commander of the Lord's army (BSB) |
+| carbuncle | sparkling jewels (BSB Isa 54:12) |
+| career | course |
+| carter | wagon driver |
+| casual ward | night shelter |
+| catholicon | cure-all |
+| censure | find fault |
+| Chaldee paraphrase | Aramaic paraphrase |
+| chambers of imagery | chambers of idols |
+| character ("in that character") | capacity |
+| chords (of a harp) | strings |
+| class-book | textbook |
+| climes | regions |
+| clue | thread |
+| compendium (of His biography) | summary (of His life story) |
+| complacence | pleasure |
+| comprehend (embrace) | embrace |
+| condescension, condescending | gracious stooping, stooping (the Morning's) |
+| cordage | rigging |
+| corn | grain |
+| cower down | crouch down |
+| deprecate / supplicate | pray against / pray for |
+| devious (path) | winding |
+| dilate upon | dwell on |
+| disabilities | incapacities |
+| discomfited | routed |
+| divinity (study) | theology |
+| dumb | mute ("a mute spirit") |
+| dunghill | dung heap |
+| earnest (pledge) | foretaste |
+| economy (method) | method |
+| embarrassments | troubles |
+| engine (of prayer) | instrument; engines (of war) → siege engines |
+| escalade | scaling ladder |
+| espousal(s), espoused | bridal love, your love as a bride (Jer 2:2 BSB); betrothed; a cause espoused → taken up |
+| Ethiops | Ethiopians |
+| exchange, the | the marketplace |
+| exchequer | treasury |
+| execrate | detest |
+| Exemplar | Pattern |
+| expostulate | plead |
+| exploded (a theory) | discredited |
+| fat of kidneys of wheat | choicest grains of wheat (BSB Deut 32:14) |
+| fee simple | hold it outright |
+| fillet | band |
+| find (the house) | provide |
+| fleshy heart | heart of flesh (BSB Ezek 36:26) |
+| furbishing | polishing |
+| grace for grace | grace upon grace (BSB John 1:16) |
+| hand-posts | signposts |
+| heart's-ease | peace of mind |
+| hectic flush | feverish flush |
+| heritors | heirs |
+| high spirits (pride) | proud spirits |
+| hoary | gray-haired |
+| hospice | refuge |
+| host (sacramental) | sworn army |
+| housekeeper (for Christ) | host |
+| ill desert | what we deserve |
+| impotent man | disabled man |
+| impress (move) | move |
+| imprimatur | seal of approval |
+| in excessive favor | overflowing |
+| indolence | idleness |
+| inflammable | flammable |
+| inmates | occupants |
+| insure (protect) | protect |
+| interview | meeting |
+| jaded | worn out |
+| Jehovah-Rophi | Yahweh-Rophi |
+| Jesu (prose) | Jesus (hymn verse keeps Jesu) |
+| joint heir | co-heir (BSB Rom 8:17) |
+| journeymen | hired tradesmen |
+| laborious | hardworking |
+| latchet | shoe strap |
+| leaguered (bands) | allied |
+| livery | uniform |
+| lumpy (dull) | inert |
+| machinations | schemes |
+| magazines (of arms) | arsenals |
+| Mammonites | servants of Mammon |
+| mechanic | craftsman |
+| Melancthon | Melanchthon |
+| Melchisedek | Melchizedek (BSB) |
+| mere (a lake) | pond |
+| miasma | foul vapors |
+| miry | muddy |
+| mischief | harm |
+| monitor | counselor |
+| naughty (figs) | worthless |
+| nether millstone | lower millstone |
+| niggardly | stingy |
+| officer (inspector) | inspector |
+| onus | responsibility |
+| ophthalmia | eye disease |
+| oratory | place of prayer |
+| Out on you | Shame on you |
+| parley | stop to talk |
+| passing sweet | surpassingly sweet |
+| philanthropy (Christian) | Christian love for others |
+| picklock | lock pick |
+| pitiful (God) | compassionate |
+| plummet; headstone | plumb line; capstone (BSB) |
+| pole-star | North Star |
+| policy (expediency) | expediency |
+| Porter (Christ at heaven's gate) | Gatekeeper; His own porter (at a door) → doorkeeper |
+| prebendal stall | cathedral stall |
+| prevalent (prayer) | prevailing |
+| prise | pry bar |
+| private Christians | ordinary Christians |
+| prodigy | marvel |
+| professor / possessor | those who profess / possess |
+| quicksilver | mercury |
+| quietus | relief |
+| raiment | clothes |
+| realization | fulfillment |
+| realize (sell) | turn into money |
+| retirement | seclusion |
+| riven side | pierced side |
+| roadsteads | harbors |
+| sable | dark |
+| satisfactory obedience | obedience that made full satisfaction |
+| scullery | back kitchen |
+| sea-bank | sea wall |
+| settles (benches) | seats |
+| Shenir | Senir (BSB) |
+| similitude | comparison |
+| skin-bottles | water skins |
+| slough | bog |
+| slurred (a duty) | rushed, skimped |
+| smithy | forge |
+| sojourning | living as a foreigner |
+| solitary word | lone word |
+| sonnets | songs |
+| sorry friends | miserable friends |
+| specious | plausible |
+| spikenard | pure nard (BSB) |
+| stay (support) | mainstay |
+| struck hands | shook hands on a sacred pledge |
+| substance (wealth) | means |
+| sufferance | forbearance |
+| supine | sluggish |
+| suppliant | petitioner |
+| swine-troughs | pig troughs |
+| tares | weeds (BSB) |
+| tarn | mountain pool |
+| tenement | dwelling |
+| Three-One Jehovah | Three-in-One Yahweh |
+| threescore furlongs | seven miles |
+| tittle | stroke of every letter |
+| travail | labor |
+| tribune | platform |
+| uncouth | strange |
+| vexatious | fretful |
+| Via Crucis | Via Crucis \[the way of the cross\] |
+| virtual (dying) | in effect (the dying) |
+| virtue (Luke 8:46) | power (BSB) |
+| votive | vowed |
+| vouchsafed | granted |
+| waft | carry |
+| weather-glass | barometer |
+| will-worship | self-made worship (BSB Col 2:23) |
+| wine on the lees | aged wine |
+| wont to | makes a habit of |
+| Yea and Amen | Yes and Amen |
+| yonder | that |
+
+Kept: culprit, unutterable, myrrhed, Ragged Schools, Mammon, Jewess, Ahasuerus, Oriental,
+Romanism, Mohammed, "only begotten", "Bible women", "charnel house", "in the room, place, and stead of", the soul as
+"her", Comforter (Mar 21, in his prose).
+
 ### Verses shared with the Morning
 
 Twenty evening text lines share a verse with a Morning text line (`scripts/texts-extract.py`). Each was checked:
@@ -995,7 +1221,7 @@ is refreshed from the book once drafted (`scripts/texts-table.py`).
 |---|---|---|---|---|
 | Jan 1 | Song 1:4 | We will be glad and rejoice in thee. | We will be glad and rejoice in You. | BSB 'rejoice and delight in you': KJV 'glad and rejoice' kept; reading: 'We will be glad and rejoice: two words with one sense', 'in Thee ... the soul of the text'. Morning Aug 7 covers another part of the verse (no shared words). |
 | Jan 2 | Isa 41:1 | Let the people renew their strength. | Let the peoples renew their strength. | BSB trimmed (BSB 'peoples', Hebrew plural; reading leans on 'renew their strength' only). |
-| Jan 3 | Luke 3:4 | The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight. | A voice of one calling in the wilderness: ‘Prepare the way for the Lord, make straight paths for Him.’ | BSB (comma kept as the Classic; inner quote in single curly quotes). Reading 'The voice crying ... demanded a way' leans on 'a way for the Lord', which BSB has. |
+| Jan 3 | Luke 3:4 | The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight. | A voice of one calling in the wilderness, ‘Prepare the way for the Lord, make straight paths for Him.’ | BSB (comma kept as the Classic; inner quote in single curly quotes). Reading 'The voice crying ... demanded a way' leans on 'a way for the Lord', which BSB has. |
 | Jan 4 | Gen 42:8 | And Joseph knew his brethren, but they knew not him. | And Joseph knew his brothers, but they did not know him. | BSB 'recognized'; KJV 'knew' kept in modern grammar: reading is about knowing ('our heavenly Joseph's knowledge of us', 'knew us', 'we knew not our royal Brother'). 'but' kept for BSB 'Although'. |
 | Jan 5 | Gen 1:4 | And God saw the light. | And God saw the light. | BSB 'saw that the light was good'; trimmed to the Classic's words 'saw the light': reading turns on 'God saw the light', 'God always sees the light', 'the special eye which the Lord had for the light'. DIFFERS FROM MORNING (Jan 5 morning: 'saw that the light was good, and He divided...'): this line stops at 'saw the light', which the Morning's words contain but do not isolate.. Note: Close: alternative is 'And God saw that the light was good' (Morning's words); the prose quotes 'was good' separately and leans on 'saw the light'. |
 | Jan 6 | Ezek 33:22 | Now the hand of the Lord was upon me in the evening. | Now the hand of the #smallcaps[Lord] was upon me in the evening. | BSB 'the evening before the fugitive arrived'; KJV 'in the evening' kept: the whole reading is the evening hand ('this evening', 'strengthening the soul'). The rest of the verse is left out, as in the Classic.. Note: Close: line takes 'in the evening' out of the BSB's 'the evening before the fugitive arrived'; mild shift of sense, kept for his use. |
@@ -1057,7 +1283,7 @@ is refreshed from the book once drafted (`scripts/texts-table.py`).
 | Mar 2 | Eph 3:8 | Unto me, who am less than the least of all saints, is this grace given, that I should preach among the Gentiles the unsearchable riches of Christ. | Though I am less than the least of all the saints, this grace was given me: to preach to the Gentiles the unsearchable riches of Christ. | BSB. |
 | Mar 3 | Matt 3:16 | He saw the Spirit of God descending like a dove. | He saw the Spirit of God descending like a dove. | BSB |
 | Mar 4 | Ps 36:8 | They shall be abundantly satisfied with the fatness of Thy house. | They will be abundantly satisfied with the fatness of Your house. | BSB "feast on the abundance" lacks his words: KJV kept, "abundantly satisfied" ("satisfied, nay, more 'abundantly satisfied'") and "fatness" ("with fatness, the peculiar fatness of God's own house"); shall > will. Note: "fatness" currency doubtful (still understood of rich food); he repeats it twice |
-| Mar 5 | Ps 35:3 | Say unto my soul, I am thy salvation. | Say to my soul, ‘I am Your salvation.’ | BSB (inner quote in single curly marks; Your capitalized) |
+| Mar 5 | Ps 35:3 | Say unto my soul, I am thy salvation. | Say to my soul, ‘I am your salvation.’ | BSB (inner quote in single curly marks); “your” lowercase: God's word to David (“I am your salvation”), his prose leans on it (stage 3: glossary fixed, the drafter's reading) |
 | Mar 6 | Prov 18:12 | Before destruction the heart of man is haughty. | Before destruction a man’s heart is haughty. | BSB "downfall" and "proud": KJV "destruction" and "haughty" kept; prose leans on "destruction" ("a destruction will come to thee") and "a haughty heart" / "is thine heart haughty"; word order as BSB |
 | Mar 7 | Ps 118:8 | It is better to trust in the Lord, than to put confidence in man. | It is better to trust in the #smallcaps[Lord] than to put confidence in man. | BSB "take refuge" lacks his word: KJV kept, he leans on "trust" ("trust God for temporals") and "confidence" ("another confidence", "human confidence") |
 | Mar 8 | Gen 35:18 | She called his name Ben-oni (son of sorrow), but his father called him Benjamin (son of my right hand). | She named him Ben-oni (son of sorrow), but his father called him Benjamin (son of my right hand). | BSB "named him Ben-oni ... called him Benjamin" plus the Classic's two glosses kept: the whole reading turns on the meanings ("our dying Ben-oni to be our living Benjamin"), and the BSB gives none. Note: glosses are Spurgeon's (KJV margin), not in the BSB; kept because the prose depends on them |
@@ -1097,7 +1323,7 @@ is refreshed from the book once drafted (`scripts/texts-table.py`).
 | Apr 11 | Ps 25:18 | Look upon mine affliction and my pain; and forgive all my sins. | Look upon my affliction and my pain, and forgive all my sins. | BSB "Consider ... trouble ... take away": KJV kept, he leans on "Look upon", "pain" and "Forgive all my sins" (against "remove my affliction") |
 | Apr 12 | Neh 3:15 | The king’s garden”. | The king’s garden. | BSB trimmed (the king's garden). Note: Classic prints the period outside the closing quote; prose capitalizes "King's garden" for God |
 | Apr 13 | Lev 1:4 | And he shall put his hand upon the head of the burnt-offering and it shall be accepted for him to make atonement for him. | He is to lay his hand on the head of the burnt offering, so it can be accepted on his behalf to make atonement for him. | BSB ("lay" matches his "laying of the hand", "laid my hand"; "is to" keeps the command). Note: BSB "so it can be accepted" (purpose) vs Classic "and it shall be accepted"; prose does not lean |
-| Apr 14 | Isa 3:10 | Say ye to the righteous, that it shall be well with him. | Say to the righteous that it will be well with them. | BSB "Tell" and "will be well with them": "Say" and "that" from KJV (he plays on "Say ye to the righteous, that"); "well" kept (BSB too). Note: prose uses "him" and "God's shalls"; follow "will"/"them" |
+| Apr 14 | Isa 3:10 | Say ye to the righteous, that it shall be well with him. | Say to the righteous that it shall be well with them. | Stage 3: "shall" kept (rule 5.2), as he expounds God's "shalls". BSB "Tell" and "will be well with them": "Say" and "that" from KJV (he plays on "Say ye to the righteous, that"); "well" kept (BSB too). Note: prose uses "him" and "God's shalls"; follow "will"/"them" |
 | Apr 15 | Ps 28:9 | Lift them up forever. | Lift them up forever. | BSB "carry them": KJV "Lift them up" kept (the whole reading: "lift them up", "lifted up", "lifting up") |
 | Apr 16 | Exod 17:12 | And his hands were steady until the going down of the sun. | And his hands were steady until the going down of the sun. | BSB "until the sun went down": KJV "going down of the sun" kept, he quotes it twice as a refrain; "steady" same. Note: "going down of the sun" still a familiar phrase; refrain 2x |
 | Apr 17 | John 12:21 | We would see Jesus. | We want to see Jesus. | BSB trimmed ("Sir," cut); his own prose says "I want to find Him", "I want Christ". Note: prose ends "I would see Jesus!" and must follow "I want to see Jesus" |
@@ -1146,7 +1372,7 @@ is refreshed from the book once drafted (`scripts/texts-table.py`).
 | May 30 | Rom 6:6 | That henceforth we should not serve sin. | That we should no longer serve sin. | BSB 'slaves to sin': kept KJV 'serve' ('each time you serve sin'); 'henceforth' to BSB 'no longer'. 'serf and bondman', 'bondage' fit either.. Note: BSB slaves vs his quoted 'serve sin'. |
 | May 31 | Ps 103:3 | Who healeth all thy diseases. | Who heals all your diseases. | BSB (trimmed). Singular. |
 | Jun 1 | Isa 51:3 | He will make her wilderness like Eden. | He will make her wilderness like Eden. | BSB (trimmed). |
-| Jun 2 | Matt 19:16 | Good Master. | Good Teacher. | BSB Matt 19:16 has 'Teacher' without 'good' (critical text). Line taken from BSB Mark 10:17 / Luke 18:18 'Good Teacher', since he builds on 'good' ('why call me good', 'good Master' x4). Prose must follow Teacher.. Note: His 'Master in both senses, ruling and teaching' needs rework; Matthew BSB lacks 'good'. Editor call. |
+| Jun 2 | Matt 19:16 | Good Master. | Good Master. | Stage 3: KJV "Good Master" kept (rule 5.2): the reading is on the title "Master" in both senses, ruling and teaching, and "good Master" four times; the prose keeps his "my Master in both senses". Stage 1: BSB Matt 19:16 has 'Teacher' without 'good' (critical text). Line taken from BSB Mark 10:17 / Luke 18:18 'Good Teacher', since he builds on 'good' ('why call me good', 'good Master' x4). Prose must follow Teacher.. Note: His 'Master in both senses, ruling and teaching' needs rework; Matthew BSB lacks 'good'. Editor call. |
 | Jun 3 | Phil 2:8 | He humbled Himself. | He humbled Himself. | BSB (trimmed). |
 | Jun 4 | 1 Tim 3:16 | Received up into glory. | Taken up in glory. | BSB (trimmed); KJV 'received up into glory' dated. 'taken up' fits 'ascended up'. |
 | Jun 5 | 1 John 4:8 | He that loveth not, knoweth not God. | Whoever does not love does not know God. | BSB (trimmed). |
@@ -1158,7 +1384,7 @@ is refreshed from the book once drafted (`scripts/texts-table.py`).
 | Jun 11 | Ps 76:3 | There brake He the arrows of the bow, the shield, and the sword, and the battle. | There He broke the arrows of the bow, the shield and the sword, and the weapons of war. | BSB 'shattered the flaming arrows': kept 'broke' ('breaking', 'Breaker', 'broken') and 'arrows of the bow' (quoted three times); BSB 'weapons of war' for 'the battle'. 'Selah' dropped.. Note: 'flaming' dropped; 'the battle' vs 'weapons of war'. |
 | Jun 12 | 2 Tim 1:9 | Who hath saved us, and called us with an holy calling. | Who has saved us and called us to a holy calling. | BSB (trimmed): 'has saved' keeps his perfect-tense point ('hath saved'). |
 | Jun 13 | Prov 30:8 | Remove far from me vanity and lies. | Keep emptiness and lies far from me. | BSB "falsehood and deceitful words": he leans on "vanity" (four times) in its sense of emptiness (the glossary's vanity → emptiness); "lies" kept short as his line (coordinator, stage 1) |
-| Jun 13 | Ps 38:21 | O my God, be not far from me. | Keep emptiness and lies far from me. | BSB "falsehood and deceitful words": he leans on "vanity" (four times) in its sense of emptiness (the glossary's vanity → emptiness); "lies" kept short as his line (coordinator, stage 1) |
+| Jun 13 | Ps 38:21 | O my God, be not far from me. | O my God, be not far from me. | BSB "be not far from me, O my God" in his order (vocative first); his prose leans on "far" ("his God is far from him") (stage 3: the row had copied the Prov 30:8 line) |
 | Jun 14 | Dan 9:8 | O Lord, to us belongeth confusion of face... because we have sinned against Thee. | O #smallcaps[Lord], we are covered with shame, because we have sinned against You. | BSB; 'our kings, our leaders, and our fathers' dropped, no ellipsis; he does not lean on 'confusion of face'. |
 | Jun 15 | Rev 3:7 | He openeth, and no man shutteth. | What He opens no one can shut. | BSB (trimmed) for 'He openeth, and no man shutteth'.. Note: Mild: loses 'He openeth' as the subject he repeats ('the Porter openeth'). |
 | Jun 16 | Ps 27:1 | The Lord is my light and my salvation; whom shall I fear? the Lord is the strength of my life; of whom shall I be afraid? | The #smallcaps[Lord] is my light and my salvation; whom shall I fear? The #smallcaps[Lord] is the strength of my life; of whom shall I be afraid? | BSB 'stronghold ... dread': kept strength ('strength of my life', 'derives all its strength') and afraid (he italicizes 'afraid'). 'Of David' dropped.. Note: 'strength' vs BSB 'stronghold'. |
@@ -1195,7 +1421,7 @@ is refreshed from the book once drafted (`scripts/texts-table.py`).
 | Jul 17 | 1 Kgs 18:40 | Let not one of them escape. | Do not let one of them escape. | BSB "a single one" -> "one": his refrain is "Let not one of them escape" (twice) and "not one must be preserved"; trimmed to the Classic's span. |
 | Jul 18 | Joel 2:8 | Neither shall one thrust another; they shall walk every one in his path. | They do not jostle one another; each proceeds in his path. | BSB trimmed (drops "burst through the defenses..."); BSB "jostle" is his own word ("modesty must not jostle energy"). |
 | Jul 19 | Matt 12:20 | A bruised reed shall He not break, and smoking flax shall he not quench. | A bruised reed He will not break, and a smoldering wick He will not quench. | BSB "extinguish" -> "quench" (kept: he quotes "quench"; "No damping frowns"). BSB "wick" kept for "flax" (modern reader); his prose says "smoking flax" ×4 and must follow: smoldering wick.. Note: flax vs wick: he leans on "flax" |
-| Jul 20 | Jer 2:18 | And now what hast thou to do in the way of Egypt, to drink the waters of Sihor? | And now what do you have to do on the way to Egypt, to drink the waters of Sihor [the Nile]? | BSB "what will you gain" loses his question: prose "What hast thou to do in the way of Egypt", "What hast thou to do with them?", "waters of Sihor" ×2. Place name kept with today's in brackets (rule). Trimmed to the Classic's span.. Note: "Sihor [the Nile]" bracket in a text line; "have to do" is the lean |
+| Jul 20 | Jer 2:18 | And now what hast thou to do in the way of Egypt, to drink the waters of Sihor? | And now what do you have to do on the way to Egypt, to drink the waters of Sihor \[the Nile\]? | BSB "what will you gain" loses his question: prose "What hast thou to do in the way of Egypt", "What hast thou to do with them?", "waters of Sihor" ×2. Place name kept with today's in brackets (rule). Trimmed to the Classic's span.. Note: "Sihor [the Nile]" bracket in a text line; "have to do" is the lean |
 | Jul 21 | Ps 42:9 | Why go I mourning? | Why do I go about mourning? | BSB "Why must I walk in sorrow" loses "mourning": prose "so often mourning instead of rejoicing". Trimmed to the Classic's span. |
 | Jul 22 | John 19:5 | Behold the Man! | Behold the Man! | BSB "Here is the man!" loses the refrain "Behold the Man" ×5 and "Behold and see"; KJV "Behold" kept, Man capitalized as in the Classic.. Note: behold currency; Man capitalized |
 | Jul 23 | 1 John 1:7 | The blood of Jesus Christ His Son cleanseth us from all sin. | The blood of Jesus Christ His Son cleanses us from all sin. | BSB lacks "Christ" (textual): kept, since he quotes it twice ("The blood of Jesus Christ His Son cleanseth us"; "The blood of Jesus Christ is as blessed..."). "cleanses" present tense is his whole point.. Note: "Christ" kept against BSB |
@@ -1356,7 +1582,7 @@ is refreshed from the book once drafted (`scripts/texts-table.py`).
 | Dec 24 | Isa 40:5 | The glory of the Lord shall be revealed, and all flesh shall see it together. | The glory of the #smallcaps[Lord] will be revealed, and all humanity together will see it. | BSB trimmed ("And" and last sentence dropped). |
 | Dec 25 | Job 1:5 | And it was so, when the days of their feasting were gone about, that Job sent and sanctified them, and rose up early in the morning, and offered burnt offerings according to the number of them all: for Job said, It may be that my sons have sinned, and cursed God in their hearts. Thus did Job continually. | And when the days of feasting were over, Job would send for his children to purify them, rising early in the morning to offer burnt offerings for all of them. For Job thought, ‘Perhaps my children have sinned and cursed God in their hearts.’ This was Job’s regular practice. | BSB (whole verse). Note: mild: prose "The sacrifice sanctifies" (BSB purify) and "Believer, come to this sacrifice continually" (BSB regular practice) |
 | Dec 26 | Matt 28:20 | Lo, I am with you alway. | I am with you#super[+] always. | MORNING (May 11), binding; "Lo" dropped as there. |
-| Dec 27 | Isa 58:11 | And the #smallcaps[LORD] shall guide thee continually. | And the #smallcaps[Lord] will guide you continually. | BSB "always" -> KJV "continually": prose "Then observe the adverb continually... continually hear the guiding voice". "shall" -> will.. Note: prose "Notice the word shall... His precious shalls and wills" leans on shall; coordinator judge shall vs will |
+| Dec 27 | Isa 58:11 | And the #smallcaps[LORD] shall guide thee continually. | And the #smallcaps[Lord] shall guide you continually. | Stage 3: "shall" kept (rule 5.2: "Notice the word shall"). BSB "always" -> KJV "continually": prose "Then observe the adverb continually... continually hear the guiding voice". "shall" -> will.. Note: prose "Notice the word shall... His precious shalls and wills" leans on shall; coordinator judge shall vs will |
 | Dec 28 | Matt 10:34 | I came not to send peace on earth, but a sword. | I have not come to bring peace, but a sword. | BSB second clause (first clause "Do not assume" not quoted). |
 | Dec 29 | Matt 22:42 | What think ye of Christ? | What do you#super[+] think of the Christ? | BSB "about" -> "of": prose "What think you of Christ?", "what thinkest thou of His wounds" refrain; plural you (Jesus to the Pharisees).. Note: plural you: Scripture's addressee is a group, but the reading addresses one reader; "the Christ" vs prose "Christ" |
 | Dec 30 | 2 Sam 2:26 | Knowest thou not that it will be bitterness in the latter end? | Do you not realize that this will only end in bitterness? | BSB (trimmed; Abner to Joab, singular you) |
