@@ -3,7 +3,7 @@
 | kind | count |
 | --- | --- |
 | spacing | 2002 |
-| emendation | 879 |
+| emendation | 880 |
 | spelling | 718 |
 | punctuation | 628 |
 | grammar | 7 |
@@ -140,6 +140,7 @@
 - [readings/0224-evening.typ] i → 1
 - [readings/0225-morning.typ] iii → 3
 - [readings/0225-evening.typ] i → 1
+- [readings/0225-evening.typ] Tarshish → Nineveh
 - [readings/0226-morning.typ] ii → 2
 - [readings/0226-evening.typ] Lev . xiii . → Leviticus 13:
 - [readings/0227-morning.typ] xci → 91

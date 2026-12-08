@@ -188,6 +188,10 @@ WORDING = [
     # and New York; a printer's slip for Zion ("her desolations" follows; Spurgeon nowhere else
     # writes "Ziona"). Orig keeps it as printed.
     ("readings/1126-evening.typ", "O Ziona, the beautiful", "O Zion, the beautiful"),
+    # (card #241, the editor 12-07, option 1) Feb 25 pm: "he had to go to Tarshish after all" in
+    # both 1868 printings and London 1870; Jonah fled to Tarshish and had to go to Nineveh (Jonah
+    # 3:3). The later revised text (CCEL) reads "Nineveh". Orig keeps it as printed.
+    ("readings/0225-evening.typ", "he had to go to Tarshish after all", "he had to go to Nineveh after all"),
 ]
 
 # the verse line's reference with the book's name in full (the editor, card 429 item 1,
