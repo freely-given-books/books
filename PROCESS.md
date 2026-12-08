@@ -263,7 +263,11 @@ site, clean, print and epub only.)
 - **Steps:**
   1. A runs `./fgb release --check` (every gate, without signing) and posts on the Signing card:
      the units to sign, whole or point version and why, and the exact commands in order (books
-     before the volumes made from them).
+     before the volumes made from them). It also asks, per unit, whether the wording is final
+     enough to record: books.freely.giving makes an audiobook only of an edition sent with
+     `"audioReady": true`, and every later text change means re-recording (card #236). On E's yes,
+     A sets `audio_ready = true` for that unit in `books/publishing.toml` (outside the book
+     folders, so no re-sign); otherwise it stays false.
   2. E runs `./fgb release sign BOOK [--modern] [--point]` (or `./release`).
 - **Decides:** E signs; C gates. A never cuts sign-off tags.
 - **Exit gate:** [auto] `run_gates` passes: record, site, clean, report, verify, print (Lulu
