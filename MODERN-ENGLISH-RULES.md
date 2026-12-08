@@ -1,5 +1,9 @@
 # Modern English edition: rules
 
+> **Every rule here has an entry in [`books/decisions.toml`](books/decisions.toml)** (its id, date,
+> source, and which released Modern editions still owe it). A new editor decision goes into this
+> file and the register in the same PR; the register says how it reaches the editions already out.
+
 The press's standing decisions for the Modern English edition, a second edition beside a book's
 reading edition (`EDITION-RULES.md`), for readers who find 17th- and 18th-century English hard
 going, those reading English as a second language included. Settled with the editor on two pilots,
@@ -9,7 +13,16 @@ editor once, then add the answer.
 
 The aim, in the editor's words: modernize **without losing the author's voice**, easy to read and
 still recognizable. It is not an abridgment and not a retelling (as Updated Works is: "not even the
-same text anymore").
+same text anymore"). The Classic is the critical edition; the test for the Modern is that a reader
+thinks "ahh, this is John Owen", never "this is a total rewording of Owen" (the editor, 2026-11-16).
+
+**Every book is modernized to the same level**, however plain its author (the editor, 2026-11-18,
+All of Grace, whose first draft changed only 4.2% of words): today's words and phrasing, the
+author's sentences, images and order kept. A 19th-century phrase that jars a modern reader is
+changed as a 17th-century one would be. No drafter is told to leave old-fashioned but understood
+wording alone; "would it be misread?" (§3.6) is the floor, not the bar. Approved sample (All of
+Grace ¶1): "…if the wealthy and well-placed should glance at this book, the Holy Spirit can reach
+them too; for what the uneducated can understand is no less appealing to the educated."
 
 ## 1. Nothing is left out
 
@@ -47,6 +60,11 @@ same text anymore").
 5. **An early-modern "?" used as an exclamation becomes "!" or "."** ("What folly is it to trust
    in other saviors?" → "What folly it is to trust in other saviors!"), and tags like "and what
    not?" are rephrased ("and who knows what else."); real rhetorical questions stay questions.
+6. **His repeated words stay repeated.** Where the author makes a point by saying a word twice ("not
+   yet *attained*" … "they have *attained* the summit"), the Modern repeats it too; it is never
+   varied for elegance (Morning by Morning, Jan 18: "arrived … reached") (the editor, 2026-12-06,
+   #234, from the Morning by Morning January sample).
+
 
 ## 3. Words
 
@@ -69,14 +87,14 @@ same text anymore").
    efficiency"), never trade it for a vaguer word. (Since 2026-11-16 an explanation is only for such
    a technical term that no modern word can carry; any other word whose sense has shifted is
    replaced, §3.6.)
-5. **Old words read in their old sense**: countenance (favor, not excuse), virtually (in virtue
-   and power, not "in principle" or "almost"), admire (wonder at), studying (scheming),
-   comfortable (strengthening), to the purpose (effectually), sometimes (at times, not "for a
-   time").
 4. **Gendered language stays** (the editor, 2026-11-14): the author's man, men, he, brethren are
    kept, even in a rebuilt sentence. "The man who stands still and takes blow after blow without
    resisting will be conquered in the end", not "Whoever stands still". "No man who truly sets
    himself", not "No one".
+5. **Old words read in their old sense**: countenance (favor, not excuse), virtually (in virtue
+   and power, not "in principle" or "almost"), admire (wonder at), studying (scheming),
+   comfortable (strengthening), to the purpose (effectually), sometimes (at times, not "for a
+   time").
 
 6. **False friends are replaced, not glossed** (the editor, 2026-11-16). A word that still exists but meant
    something else to the author ("enthusiasts", "professors", "doubted" for feared, "convinced" of sin, "prevent"
@@ -132,6 +150,34 @@ same text anymore").
    | doubted (feared), surprised (overtaken) | feared, overtaken |
    | starve (die of cold), closet (private room), conversation (conduct), prevent (go before), let (hinder), meat (food) | as §3.2 |
 
+7. **catholic / Catholic Church by sense** (the editor, 2026-11-21, Domestical Duties card #43).
+   "Catholic Church" takes capitals only where it means the Roman Catholic Church; the catholic
+   church of the Creed (the church universal, God's elect) is lowercase, and "universal church" is
+   never capitalized ("the true, invisible universal church"). The Classic keeps the author's
+   capitals as printed.
+8. **Words for people** (the editor, 2026-11-18, All of Grace ch. 8). Never put a description the
+   text does not give in place of the author's word for a person: "An unlearned preacher once
+   said" for Spurgeon's "The negro said" was "soft bigotry", inventing that the man was unlearned
+   and a preacher, and was taken back. A dated word still understood today stays; a word that has
+   lost its meaning and reads only as a slur may be reworded in the Modern ("Hottentot" → "born and
+   bred where the gospel was never heard"). Apply only the exact wording of the option the editor
+   chose; if none fits, ask again. The Classic always keeps the author's word.
+9. **Money** in pounds, shillings and pence: "l." and "s." become "£" and "shillings" (outside
+   review of The Surest Way, 2026-11-14).
+10. **Current words are left alone.** A word the author used that a reader today still knows in the
+    same sense is not replaced: scabbard, wields, hastens, whetted, joyous, dwell, abide, attained;
+    and **therefore, hence, then** stay at his conclusions (not "So"; 2.2 is for the joining words of
+    an old period). Replace only what is obsolete or misleading (3.2, 3.6). Morning by Morning,
+    January: eight conclusions had become "So", and scabbard → sheath, hastens → hurries (the editor,
+    2026-12-06, #234, from the Morning by Morning January sample).
+11. **Archaic "even".** "even so" (= in the same way) → "in the same way"; "even X" (= namely) →
+    "that is, X" or "X itself"; "even as" → "just as". Today "even so" reads as "nevertheless" (the
+    editor, 2026-12-06, #234, from the Morning by Morning January sample).
+12. **want → need only by sense.** "Want" becomes "need" only where it means lack; where it means
+    desire, or both, "want" stays ("Thou art all the heaven I want") (the editor, 2026-12-06, #234,
+    from the Morning by Morning January sample).
+
+
 ## 4. You and you⁺
 
 1. thou, thee, thy, ye, you all become **you / your**.
@@ -139,14 +185,22 @@ same text anymore").
    distinction of the original is not lost: Scripture's "ye" (Rom 8:13, Gal 5:17, Isa 7:9) and the
    author turning to all his readers (Owen: "You⁺ know the example of David").
    **Every plural you, your, yours and yourselves is marked**, not only the first of its sentence (the
-   editor, 2026-11-19; until then one mark a sentence). Applied first to The Pilgrim's Progress; the other
-   books move to it one at a time, each with its front note.
+   editor, 2026-11-19; until then one mark a sentence). Applied first to The Pilgrim's Progress (Vikunja
+   #239 moved the rest one at a time); every Modern edition signed by 2026-12-06 carries the "every
+   plural" front note. Judge each you against the Classic (ye, or you to a group, against thou or a polite
+   singular you); dialogue needs hand judgment (`plurals.py --show`, not `--write`). An imperative that
+   loses its "ye" ("Say ye" → "Say") takes no mark unless the plural matters ("You⁺ be watchful").
    Why: it keeps the old English distinction without much noise (a plain you is singular or general,
    so the singular needs no mark), and a translator into a language that tells singular from plural
    "you" can render each one rightly.
 3. The singular, the author's "thou" to the single reader, is unmarked.
 4. Where the original already writes "you" for both (Edwards, 1741, preaching to a congregation),
    mark only the plurals that matter to the sense; a mark in every line helps no one.
+5. **you⁺ inside quotations.** A plural you inside a quotation addressed to a group is marked like
+   any other (Jer 3:22 in Morning by Morning, Jan 24: "Return, O backsliding children; I will have
+   mercy on you⁺"). The plural check covers quotations too (the editor, 2026-12-06, #234, from the
+   Morning by Morning January sample).
+
 
 ## 5. Scripture
 
@@ -162,13 +216,39 @@ same text anymore").
    the whole verse (Owen's "the LORD will have mercy, and our God will abundantly pardon",
    Isa 55:7, without the verse's condition), and a paraphrase is not turned into a quotation.
 4. References as in the reading edition (John 3:16, 1 Thess 2:5).
+5. **One verse, one rendering**: a verse quoted more than once in a book reads the same way each
+   time (outside review of The Surest Way, 2026-11-14).
+6. **The refrain check.** Before drafting a passage, list the words the prose quotes back from a
+   Bible text, a hymn, a proverb or a literary allusion, and keep each the same in both places, or
+   change it in both. Morning by Morning, Jan 15: the reading turns on "Do as Thou hast said", and
+   the BSB text line's "promised" broke the refrain ("Do as You have *said*"). Likewise "bestir"
+   (Jan 30), "continue in prayer" (Jan 2), "a crown" (Jan 10), the hymn's "gale" (Jan 30), Hamlet's
+   "by opposing end them" (Jan 6). Extends 5.2 and 7.9 from Scripture to hymns and allusions (the
+   editor, 2026-12-06, #234, from the Morning by Morning January sample).
+7. **No ellipsis inside a Scripture quotation.** Where only part of a verse is wanted, splice with
+   indirect speech instead: Christ has become for us "our righteousness", not “has become for us …
+   our righteousness” (Morning by Morning, Jan 31). Extends 7.7 (the editor, 2026-12-06, #234, from
+   the Morning by Morning January sample).
+
 
 ## 6. Making it
 
-1. Drafted from the reading edition's `chapters/typ`, paragraph by paragraph.
+1. Drafted from the reading edition's `chapters/typ`, paragraph by paragraph, and always from the
+   **latest** Classic (the editor, 2026-12-06): before any stage drafts or pairs, fetch and merge the
+   newest Classic branch (never a force-push of a pushed branch) and check that
+   `git diff HEAD origin/<classic-branch> -- books/*/*/chapters/typ` is empty.
 2. Read side by side with the reading edition; a check that no sentence's matter is missing or
    added (each paragraph's points counted on both sides).
-3. The editor reviews before it is built.
+3. The review before the editor's read is the lean standard (the editor, 2026-12-02; the
+   `modern-english` skill, stages 6–7): the editor picks the drafter (Opus or Codex); one Claude
+   sample read of the top 15% of words by risk plus a random 5%; the GPU proofread (a Sonnet read for
+   pieces under about 15,000 words, 2026-12-06); the GPU meaning check, high-confidence flags only. A
+   full read only on the editor's yes to a cost estimate.
+4. **An outside reviewer's point** (GPT, an assessment) is applied in the wording closest to the
+   author, often his own word from the same sentence or the verse he expounds, never the reviewer's
+   paraphrase; show the editor the before and after (the editor, 2026-11-15, The Surest Way: "your
+   meat" and "openly stood by" overruled).
+5. The editor reviews before it is built.
 
 ## 7. Lessons from the first book (Mortification, 2026-11-14)
 
@@ -190,11 +270,10 @@ what a draft must be checked for before it goes to the editor:
 7. **A quotation spliced into narration** keeps its grammar (not "David's work when 'in my heart I
    mused'"); use indirect speech.
 8. **The front note** (print epigraph page and ebook front) says how Scripture and you⁺ are handled (the editor,
-   2026-11-15): “Scripture is quoted from the Berean Standard Bible, kept closer to the author’s own Bible where his
-   argument rests on its wording; capitals for God in quotations (He, His) follow the BSB. “You⁺” marks a plural “you”
-   (the older “ye”), once in a sentence; a plain “you” is singular or general.” Under the 2026-11-19 rule (§4.2):
-   ““You⁺” marks every plural “you” (the older “ye”); a plain “you” is singular or general.” (scaffold.py writes it;
-   front-note.py changed the books of 2026-11-14/15.)
+   2026-11-15; its you⁺ sentence replaced under the 2026-11-19 rule, §4.2): “Scripture is quoted from the Berean
+   Standard Bible, kept closer to the author’s own Bible where his argument rests on its wording; capitals for God in
+   quotations (He, His) follow the BSB. “You⁺” marks every plural “you” (the older “ye”); a plain “you” is singular or
+   general.” (scaffold.py writes it.)
 9. **The BSB loses the author's word more often than anything else.** The meaning audit found
    some twenty places where the argument rests on one word of the verse and the BSB lacks it
    ("all our works in us", Isa 26:12; "cannot do", Gal 5:17; "slightly", Jer 6:14; "perfect",
@@ -202,9 +281,9 @@ what a draft must be checked for before it goes to the editor:
    "although he adds drunkenness to thirst", Deut 29:19). For each quotation ask: does the
    next sentence lean on a word of it? If so, that word stays (rules §5).
 10. **An ambiguous sentence in the Classic is settled from the author’s own printing**, not from a
-   reviewer's reading of the later editor's punctuation (6:7: Goold's commas make "not … always
-   stirring up" possible; the 1668 edition's parentheses, "(though not under that formal
-   Consideration,) alwayes stirring up", settle it).
+    reviewer's reading of the later editor's punctuation (6:7: Goold's commas make "not … always
+    stirring up" possible; the 1668 edition's parentheses, "(though not under that formal
+    Consideration,) alwayes stirring up", settle it).
 
 ## 7b. Wordings the editor settled
 
@@ -273,9 +352,40 @@ Agreed with the editor, 2026-11-14:
    (`?ed=modern`), so a shared link opens the edition it was shared in, whatever the reader's own
    setting.
 5. **The cover** is the Classic cover (same art and colours) with a small "MODERN ENGLISH" label in
-   the house type and a mark on the spine, so the two are told apart on a shelf.
+   the house type and a mark on the spine, so the two are told apart on a shelf. Its back quotes the
+   Modern wording of the same passage, never the Classic's (the editor, 2026-11-29, Keach; PR #246
+   had shipped Classic wording on a Modern back).
 6. **Latin, Greek or Hebrew the author leaves untranslated** is translated in **square brackets**
    straight after it, so our words are never taken for the author's own parentheses:
    "Non habuit guttam, quia non dedit micam [He had not a drop, because he gave not a crumb]".
    Where the author translates it himself, nothing is added. The Classic text is left as the
    author wrote it.
+7. **Old place names stay, with today's name in brackets** (the editor, 2026-11-22, The Surest Way
+   card #62): "Norliche \[Northleach\]", in the same `\[…\]` style as rule 6. The name is never
+   replaced; a name already spelled the modern way (Whitechapel) needs no bracket; the Classic is
+   untouched.
+
+## 9. Footnotes, margin points and lists
+
+1. **Every footnote marker goes at the end of the sentence or quotation it refers to** (the editor,
+   2026-12-03, The Bruised Reed Modern, PR #280), not where the Classic's margin note fell, often
+   mid-phrase ("bind up the¹ brokenhearted"). Scripture references, Latin sayings and margin labels
+   alike. With two Scripture notes in one sentence, each goes at the end of its own clause. The
+   marker moves to the next . ? ! ; or line break, past closing quotation marks and emphasis, and
+   stops at the last comma before another Scripture note (`fnend.py` logic; sentences with several
+   notes are checked by hand). A note on the author's wording itself (a Latin, French or Greek
+   reading, an edition variant: the Institutes) stays on the word it glosses (`fnend.py --keep`).
+   This **supersedes** the 2026-12-01 instruction to move a label note's marker to the first word of
+   its sentence. The Classic keeps the print's positions. Released Moderns take it at their next
+   revision (2026-12-03).
+2. **A point the Classic carries only in a margin note comes into the Modern body** (the editor,
+   2026-12-01, The Bruised Reed, whose 1635 print set "3." inside a margin note, so the Classic ran
+   1, 2, 4): scan the footnotes for numbers or heads that belong to the argument's outline ("3.
+   Doubtful disputes.") and set them in the text, so the reader sees the whole sequence. The Classic
+   keeps them as margin-note footnotes (`EDITION-RULES.md` §3).
+3. **Lists right the first time** (the editor, 2026-12-04; `EDITION-RULES.md` §4): the Modern's
+   outline levels and point counts equal the Classic's (compared by script, counting the points
+   brought in by rule 2); each sequence unbroken; points after a `#linebreak` indented; list pages
+   rendered and looked at in print and EPUB.
+4. **Check the footnote count** of every Modern EPUB and reader against `chapters/modern` (2026-11-14:
+   Typst's HTML export once dropped notes inside `#pad`/`#align`, colophon 0.51.0).

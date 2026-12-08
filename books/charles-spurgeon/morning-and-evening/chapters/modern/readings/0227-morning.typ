@@ -1,0 +1,9 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[February 27 ◆ Morning][February 27]
+
+#text-line[#emph[“You have made the #smallcaps[Lord] your dwelling — my refuge, the Most High.”]]
+
+#text-ref[Psalm 91:9]
+
+The Israelites in the wilderness #emph[were continually] exposed #emph[to change]. Whenever the pillar stopped moving, the tents were pitched; but the next day, before the morning sun had risen, the trumpet sounded, the ark was on the move, and the fiery, cloudy pillar was leading the way through the narrow passes of the mountain, up the hillside, or along the dry waste of the wilderness. They had hardly had time to rest a little before they heard the sound of “Away! This is not your#super[+] rest; you#super[+] must keep journeying on toward Canaan!” They were never long in one place. Even wells and palm trees could not hold them. Yet they had an abiding home in their God; His cloudy pillar was the roof over their heads, and its flame by night their household fire. They had to go on from place to place, continually changing, never having time to settle, and to say, “Now we are secure; in this place we will dwell.” “Yet,” says Moses, “though we are always changing, Lord, You have been our dwelling place through all generations.” The Christian knows no change with regard to God. He may be rich today and poor tomorrow; he may be sickly today and well tomorrow; he may be in happiness today, tomorrow he may be distressed — but there is no change in his relationship to God. If He loved me yesterday, He loves me today. My unmoving mansion of rest is my blessed Lord. Let prospects be blighted; let hopes be blasted; let joy be withered; let mildews destroy everything; I have lost nothing of what I have in God. He is “my strong dwelling place, where I can always go.” I am a pilgrim in the world, but at home in my God. On the earth I wander, but in God I dwell, in a quiet dwelling place.

@@ -150,6 +150,18 @@ sup {{ color:var(--mark); }} .fn {{ font-size:0.82em; color:var(--muted); }} .fn
 .notes {{ font-size:15px; max-width:60em; }}
 .omark {{ color:var(--muted); }} .lv {{ border-left:2px solid var(--rule); padding-left:.5em; }}
 @media (max-width: 800px) {{ .row {{ grid-template-columns:1fr; gap:6px; }} .n {{ display:none; }} }}
+/* which side is which: label every paragraph, tint the Modern (the editor reads it on a phone, 2026-12-06:
+   "This worked well for phone") */
+.row:not(.head) > div:nth-child(2) {{ border-left:3px solid #c9b37e; padding-left:10px; }}
+.row:not(.head) > div:nth-child(3) {{ border-left:3px solid #3f7fc4; padding-left:10px; background:rgba(63,127,196,.08); border-radius:0 4px 4px 0; }}
+.row.head > div:nth-child(2) {{ color:#9a7f3c; }} .row.head > div:nth-child(3) {{ color:#3f7fc4; }}
+.row.head {{ position:sticky; top:30px; background:var(--bg); z-index:1; }}
+.row:not(.head) > div:nth-child(2)::before, .row:not(.head) > div:nth-child(3)::before {{
+  display:block; font:700 10.5px system-ui, sans-serif; letter-spacing:.08em; text-transform:uppercase; margin-bottom:2px; }}
+.row:not(.head) > div:nth-child(2)::before {{ content:"Classic"; color:#9a7f3c; }}
+.row:not(.head) > div:nth-child(3)::before {{ content:"Modern English"; color:#3f7fc4; }}
+@media (min-width: 801px) {{ .row:not(.head) > div:nth-child(2)::before, .row:not(.head) > div:nth-child(3)::before {{ display:none; }} }}
+@media (max-width: 800px) {{ .row.head {{ display:none; }} .row {{ padding:14px 0; }} .row:not(.head) > div:nth-child(3) {{ margin-top:4px; }} }}
 </style></head><body>
 <h1>{TITLE}: Classic and Modern English</h1>
 <div class="notes">{ABOUT}{NOTES}</div>

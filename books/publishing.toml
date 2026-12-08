@@ -18,6 +18,10 @@
 #         2026-11-29). A Modern English edition takes its book's year, description
 #         and tags unless its own table gives them.
 #   description  a sentence or two for readers (not the edition summary)
+#   audio_ready  true: the editor calls this edition's wording final, ready for
+#         books.freely.giving to record as an audiobook (site.json "audioReady"; any
+#         later text change means re-recording). Unset: false, as every book is now
+#         (card #236, 2026-12-07). A Modern English edition has its own, never its book's.
 #   tags  the site's tags; unset = ["classic"]
 #   The site's sync uses year, description and tags only for a book new to the
 #   site (the owner's own values win after that), so a book should have them
@@ -35,6 +39,26 @@ year = 1886
 description = "Reader, do you mean business in reading these pages? If so, we are agreed at the outset; but nothing short of your finding Christ and Heaven is the business aimed at here. Oh that we may seek this together! I do so by dedicating this little book with prayer. Will not you join me by looking up to God, and asking Him to bless you while you read? Providence has put these pages in your way, you have a little spare time in which to read them, and you feel willing to give your attention to them. These are good signs. Who knows but the set time of blessing is come for you? At any rate, \"The Holy Ghost saith, Today, if ye will hear his voice, harden not your hearts.\""
 ready = { date = "2026-11-18", commit = "494cf54" }
 lulu = "https://www.lulu.com/shop/charles-spurgeon/all-of-grace/paperback/product-q6dwn5w.html"
+
+["charles-spurgeon/morning-and-evening"]
+# two paperbacks (Morning by Morning, Evening by Evening), one ebook day by day
+# year: Morning by Morning's first printing (Evening by Evening followed in 1868)
+year = 1866
+description = "Charles Spurgeon's daily readings, a short meditation on a verse of Scripture for every morning and every evening of the year, in their first text of 1866 and 1868, newly transcribed from the first printings."
+volume_descriptions = [
+  "Morning by Morning (1866): Charles Spurgeon's readings for every morning of the year, a short meditation on a verse of Scripture for each day, in its first text.",
+  "Evening by Evening (1868): Charles Spurgeon's readings for every evening of the year, a short meditation on a verse of Scripture for each day, in its first text.",
+]
+lulu = ["", ""]
+
+["charles-spurgeon/morning-and-evening/modern"]
+# the Modern English edition's own (the Classic's speak of the first text as transcribed); year as the book's
+description = "Charles Spurgeon's daily readings in modern English, a short meditation on a verse of Scripture for every morning and every evening of the year, from their first text of 1866 and 1868, every reading whole and in his own voice."
+volume_descriptions = [
+  "Morning by Morning in modern English: Charles Spurgeon's readings for every morning of the year, a short meditation on a verse of Scripture for each day.",
+  "Evening by Evening in modern English: Charles Spurgeon's readings for every evening of the year, a short meditation on a verse of Scripture for each day.",
+]
+lulu = ["", ""]
 
 ["john-bunyan/grace-abounding"]
 year = 1666

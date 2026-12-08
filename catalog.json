@@ -1,6 +1,6 @@
 {
-  "release": "2026.12.05",
-  "colophon": "0.69.0",
+  "release": "2026.12.07",
+  "colophon": "0.74.1",
   "books": [
     {
       "book": "1689-baptist-confession/1689-baptist-confession",
@@ -50,11 +50,12 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.1
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "1689-baptist-confession-v2.pdf",
           "bytes": 1323417,
-          "sha256": "8d984506a9ddb04655ee7519e1cbe4f0d8cda34a3af317582da22d9c98540c97",
+          "sha256": "dfb42d37a71544f84b84ce2a3cf3d8223b6e087a67f2e57a017ede91cb4f1204",
           "print": {
             "pages": 179,
             "width": 5.5,
@@ -64,7 +65,7 @@
         {
           "name": "1689-baptist-confession-v2-cover.pdf",
           "bytes": 110625,
-          "sha256": "9142444e8ab9a3e36f49880518de0e4dbae7a36aa0b4c9fe602b3c59aa4262c6",
+          "sha256": "04718ba700c7d4981c85c39b818e6b41f1a8859cc0231f608240c722349d1453",
           "wrap": {
             "spine": 0.463,
             "color": "#1f2c47",
@@ -79,19 +80,14 @@
           "sha256": "9459aa48eb79d5eeab2ba7066bbd10bf05ccf4420b4196d3ca1098c4f346ca5e"
         },
         {
-          "name": "1689-baptist-confession-v2-cover-front.png",
-          "bytes": 78568,
-          "sha256": "9459aa48eb79d5eeab2ba7066bbd10bf05ccf4420b4196d3ca1098c4f346ca5e"
-        },
-        {
           "name": "1689-baptist-confession-v2.epub",
-          "bytes": 424940,
-          "sha256": "8ea7c205c0fefa5c6e830fa42ecbfb09d57ba3cdf9d1fd6cab975f6657a3bee0"
+          "bytes": 424855,
+          "sha256": "a458bdb40d030adbb6d70010128191eb8aa56f1df5d69cce97ad457f6ad77386"
         },
         {
           "name": "1689-baptist-confession-v2-reader.html",
-          "bytes": 878066,
-          "sha256": "f6e48819d07ada3efa0938839fb276d918359df3e195eee03a246338023364f1"
+          "bytes": 877817,
+          "sha256": "b8dae07d957ecf9476c965d46751322d1df43ad315c9ce9efce180111a1491b3"
         },
         {
           "name": "1689-baptist-confession-v2-compare.html",
@@ -163,11 +159,12 @@
         "grammar_pct": 1.3,
         "wording_pct": 1.3
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-anatomy-of-simon-magus-v7.pdf",
           "bytes": 1065677,
-          "sha256": "5abfb7e1d649b00b4421c241335231bf21871a2a49a486638ab929149b7992fb",
+          "sha256": "7cfc2a1ab5c058df3648ae0c60857c37db93953193ec6d6022f472823e48ff2b",
           "print": {
             "pages": 124,
             "width": 5.5,
@@ -177,7 +174,7 @@
         {
           "name": "the-anatomy-of-simon-magus-v7-cover.pdf",
           "bytes": 5753650,
-          "sha256": "086c61f67cf891a355bbc195d7699e54553a3d2bcda291571ae2e80f0c12973c",
+          "sha256": "1afc00a72dd6696e7df2915dd02ff7ca897228e94ed6425e1a0ceb3e21c11973",
           "wrap": {
             "spine": 0.319,
             "color": "#b1a36c",
@@ -192,19 +189,14 @@
           "sha256": "44e32dcfa01101066bb24bdf0b16acf4fa65a9e2f1979574b00f4d281f0a36e5"
         },
         {
-          "name": "the-anatomy-of-simon-magus-v7-cover-front.png",
-          "bytes": 2440660,
-          "sha256": "44e32dcfa01101066bb24bdf0b16acf4fa65a9e2f1979574b00f4d281f0a36e5"
-        },
-        {
           "name": "the-anatomy-of-simon-magus-v7.epub",
-          "bytes": 2730168,
-          "sha256": "88d074081a3635c67468aacf9e6ce4fd02e4531cdff5c6120f22ec4612cb3cec"
+          "bytes": 2730084,
+          "sha256": "e6b768806ab21f2dad6d0ffdd3a3818bfada33c018f03eaaee59375102541c0b"
         },
         {
           "name": "the-anatomy-of-simon-magus-v7-reader.html",
-          "bytes": 3763410,
-          "sha256": "4fefca6283e83a90da6277fcaf2b0bdbe96ac54411b6af063fd3e76ce9683e3b"
+          "bytes": 3763161,
+          "sha256": "59e2891e8f88b5d2006cb77ae683f851e55945f71f603a2d0a99124c8910051f"
         },
         {
           "name": "the-anatomy-of-simon-magus-v7-compare.html",
@@ -282,6 +274,7 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.5
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-gospel-ministers-maintenance-vindicated-v1.pdf",
@@ -304,11 +297,6 @@
             "spine_image": "the-gospel-ministers-maintenance-vindicated-v1-cover-spine.webp",
             "front": "the-gospel-ministers-maintenance-vindicated-v1-cover-front.webp"
           }
-        },
-        {
-          "name": "the-gospel-ministers-maintenance-vindicated-v1-cover-front.png",
-          "bytes": 1439935,
-          "sha256": "e302e0a2e8c2b1a892791ca1c4e042397d83a9b5a362f98de28bbaa769670830"
         },
         {
           "name": "the-gospel-ministers-maintenance-vindicated-v1-cover-front.png",
@@ -371,6 +359,7 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-gospel-ministers-maintenance-vindicated-v1-modern.pdf",
@@ -487,11 +476,12 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.0
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "all-of-grace-v17.pdf",
           "bytes": 755854,
-          "sha256": "89515fecb9d40000e598560d882322f59132940dee15d752a26445499187643b",
+          "sha256": "ef855e111b3483b202daf2c8ca5c2b050271de45f9d08de3d14d1736e598df51",
           "print": {
             "pages": 119,
             "width": 5.5,
@@ -501,7 +491,7 @@
         {
           "name": "all-of-grace-v17-cover.pdf",
           "bytes": 4349539,
-          "sha256": "546f507a5f4d3a462cf65df203beaaac300a65a6f124f90bec0d6b1043e49f53",
+          "sha256": "c31a8eb9ff6fd9fba4ef261399dfe04ae1654e7a4102894a70164292cb1edce6",
           "wrap": {
             "spine": 0.328,
             "color": "#c1d9e9",
@@ -516,19 +506,14 @@
           "sha256": "fadc50da03b4889a49534619c78f984853a59be0248f7305e9a627e17c5c5814"
         },
         {
-          "name": "all-of-grace-v17-cover-front.png",
-          "bytes": 1124711,
-          "sha256": "fadc50da03b4889a49534619c78f984853a59be0248f7305e9a627e17c5c5814"
-        },
-        {
           "name": "all-of-grace-v17.epub",
-          "bytes": 1420210,
-          "sha256": "55e37948c2472b4c92265027155b51580886ddcef425010f7ac21b14e0e22427"
+          "bytes": 1420125,
+          "sha256": "fa2f2e2c2ccc53220bc75ed0c231efa243cab0e311ff2f46d137104ba4612d94"
         },
         {
           "name": "all-of-grace-v17-reader.html",
-          "bytes": 1984793,
-          "sha256": "f05922d6c8271791b4544f4a03011f7b3c65cc44a845af960cca9ba6138c16cd"
+          "bytes": 1984544,
+          "sha256": "e1455b7a14c3abdebf0a20db5e019f2060fc90746eba3c02f37778c8d57b59f5"
         },
         {
           "name": "all-of-grace-v17-compare.html",
@@ -576,11 +561,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "all-of-grace-v2-modern.pdf",
           "bytes": 754908,
-          "sha256": "e571f673f678d17e9143c6e63744172e6a62236e75a9f05dd66683669a8bab22",
+          "sha256": "7086840ed9f82aa0382d1f6c97482305c5caca69e159f6698f604e5633727e7f",
           "print": {
             "pages": 117,
             "width": 5.5,
@@ -590,7 +576,7 @@
         {
           "name": "all-of-grace-v2-cover-modern.pdf",
           "bytes": 2684687,
-          "sha256": "7f06bd2dcca74664a0d4f9fbfb6af71ff9d646349a3f1dce6ac3e2a7026abf83",
+          "sha256": "0ddd0f76a40dc1d71ac9ffbf6e1222c11209947cd6c781ca0945a87625a2dbbf",
           "wrap": {
             "spine": 0.324,
             "color": "#c0d8e8",
@@ -606,13 +592,13 @@
         },
         {
           "name": "all-of-grace-v2-modern.epub",
-          "bytes": 1422530,
-          "sha256": "b826dcb7bc555c855afe3d10a1140af390a5ebf09afd3bf80ec150151e4ceaaa"
+          "bytes": 1422445,
+          "sha256": "d64e443d62e4bc435ec8fb03137af69f18bb285359561af86dad1d3d8398ec82"
         },
         {
           "name": "all-of-grace-v2-modern-reader.html",
-          "bytes": 1986910,
-          "sha256": "7301e3ee1443fe188d8f2c80c734757115aa19cba4909da5dba8a15d49636948"
+          "bytes": 1986661,
+          "sha256": "78a6bd6f541ae28de428cdd702d4acf90116cb9c7aed500a87a1045b6cea8c60"
         },
         {
           "name": "all-of-grace-v2-cover-modern-back.webp",
@@ -628,6 +614,316 @@
           "name": "all-of-grace-v2-cover-modern-front.webp",
           "bytes": 242628,
           "sha256": "75f51e3b4efeb821410b582f96891d5ed179f90bbdd61236a71dff047902aaa9"
+        }
+      ]
+    },
+    {
+      "book": "charles-spurgeon/morning-and-evening",
+      "unit": "charles-spurgeon/morning-and-evening",
+      "edition": "classic",
+      "folder": "morning-and-evening",
+      "title": "Morning and Evening",
+      "author": "Charles Spurgeon",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Spurgeon's Morning by Morning (1866) and Evening by Evening (1868) in their first text, newly transcribed from the first New York printings' page images with the London first printings' wording, in place of the later revised text most editions follow; one ebook day by day, two paperbacks.",
+      "signed_off": {
+        "tag": "charles-spurgeon/morning-and-evening/v1",
+        "commit": "78cdc8e52c2f452a52f847262e86bbe8e3c434fe",
+        "date": "2026-12-07",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [
+        {
+          "file": "source/morning-and-evening.thml.xml",
+          "description": "The two transcriptions below in one ThML book, day by day (source/transcription/combine.py): the file the pipeline reads",
+          "url": "",
+          "sha256": "dfdb0845522af24cfbc785a9faf2a6f49400617bd9174014063a4ba290db3a35"
+        },
+        {
+          "file": "source/transcription/morning-1866.thml.xml",
+          "description": "Our transcription (CC0) of Morning by Morning (New York: Sheldon and Company, 1866): Kraken OCR of the archive.org scan voted on with Tesseract, other copies' OCR, London 1866 and CCEL, doubts read on the page images; London's wording where it differs: work/morning-and-evening/transcription/REPORT.md",
+          "url": "https://archive.org/details/morningbymorning01spur",
+          "sha256": "9df4d77ac7935dbb7e57c2b8db935e0b37339fec26773e1684b591cf6d2c2cca"
+        },
+        {
+          "file": "source/transcription/evening-1868.thml.xml",
+          "description": "Our transcription (CC0) of Evening by Evening (New York: Robert Carter and Brothers, 1868), made the same way with London 1868 (\"Fifteenth Thousand\"): work/morning-and-evening/transcription-evening/REPORT.md",
+          "url": "https://archive.org/details/eveningbyevenin00spur",
+          "sha256": "5b54da0679f9be64aa0eb6324e60adae20e165e7166d27288a4a9a4733b2f247"
+        },
+        {
+          "file": "source/morneve.ccel.witness.xml",
+          "description": "CCEL ThML of Morning and Evening, Spurgeon's later revised text, kept untouched as a witness only (it voted on words in the transcription)",
+          "url": "https://www.ccel.org/ccel/s/spurgeon/morneve.xml",
+          "sha256": "3512797ae879d4fdbdcde90e5ebc04299e501658fd8fb6c09977c2e2648ad0a4"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "Morning by Morning, London: Passmore and Alabaster, 1866 (Google Books Fec_AAAAcAAJ, its OCR text): the wording where it differs from New York's",
+          "url": "https://books.google.com/books?id=Fec_AAAAcAAJ"
+        },
+        {
+          "description": "Evening by Evening, London: Passmore and Alabaster, 1868, \"Fifteenth Thousand\" (Google Books tddf9C4dlUMC, its OCR text): the wording where it differs from New York's",
+          "url": "https://books.google.com/books?id=tddf9C4dlUMC"
+        },
+        {
+          "description": "Tesseract and archive.org's OCR of other New York copies, voters in the transcription (2026-12-06): work/morning-and-evening/transcription*/REPORT.md",
+          "url": "https://archive.org/details/eveningbyevenin00spur"
+        }
+      ],
+      "coverage": {
+        "words": 266336,
+        "form": 2302,
+        "grammar": 7,
+        "wording": 230,
+        "added": 3,
+        "removed": 106,
+        "by_editor": 4215,
+        "by_machine": 737,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 99.0,
+        "form_pct": 0.9,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.1
+      },
+      "built_with": {
+        "colophon": "0.74.1",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "morning-and-evening-v1-cover-front.png",
+          "bytes": 2282483,
+          "sha256": "a2753c75cbc054bd8517de8674ad108ace2954f479b77656944fbdd1619b9fa9"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-1-front.png",
+          "bytes": 2348939,
+          "sha256": "d0282c859351681a96307793e90bd22d4f091703e59957292a4ac01fb7a5322b"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-1.pdf",
+          "bytes": 9910501,
+          "sha256": "234be34e2117df0e330092c13650e83720d642b353f25e0174debb2b1f1d98aa",
+          "wrap": {
+            "spine": 0.9,
+            "color": "#a3aea8",
+            "back": "morning-and-evening-v1-cover-vol-1-back.webp",
+            "spine_image": "morning-and-evening-v1-cover-vol-1-spine.webp",
+            "front": "morning-and-evening-v1-cover-vol-1-front.webp"
+          }
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-2-front.png",
+          "bytes": 2176080,
+          "sha256": "0f1a35648d54de2ce39f21efa33cdcab1a0cb7c0b189da518abd762de336a2a7"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-2.pdf",
+          "bytes": 9478422,
+          "sha256": "af1888c1043cc41197c3365ec6707d3f67e05cbf4611e801691dfc34e9200636",
+          "wrap": {
+            "spine": 0.902,
+            "color": "#526089",
+            "back": "morning-and-evening-v1-cover-vol-2-back.webp",
+            "spine_image": "morning-and-evening-v1-cover-vol-2-spine.webp",
+            "front": "morning-and-evening-v1-cover-vol-2-front.webp"
+          }
+        },
+        {
+          "name": "morning-and-evening-v1-vol-1.pdf",
+          "bytes": 2115520,
+          "sha256": "201031ec061f5a2f14aba0d095ecbbeceb489ab43b9e64ae3324db707c73a981",
+          "print": {
+            "pages": 373,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "morning-and-evening-v1-vol-2.pdf",
+          "bytes": 2108667,
+          "sha256": "3b5e05cd24cb61bd181bd1b1727400860512c6c529eeb241f9a0304525c3bb71",
+          "print": {
+            "pages": 374,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "morning-and-evening-v1.epub",
+          "bytes": 3576242,
+          "sha256": "3074c9164256cd7eb3bc1f5f98494160db65fd16bf934e1b8db70fc0c9e4565b"
+        },
+        {
+          "name": "morning-and-evening-v1-reader.html",
+          "bytes": 5040694,
+          "sha256": "289383f0c9d7de799dee5905ac5236dcb63872cecfc9083debe57d14bf918623"
+        },
+        {
+          "name": "morning-and-evening-v1-compare.html",
+          "bytes": 3791780,
+          "sha256": "50fd50d22d8835a23dc8d7d2957ab3889a37d6223944a9377d5901f233a6dfbb"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-1-back.webp",
+          "bytes": 16828,
+          "sha256": "32622e2c35fe9aa033dbb5c80f2b7c0332965011ebd5962d8b6cd2b436ee9643"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-1-spine.webp",
+          "bytes": 7420,
+          "sha256": "0edbf9132d466897ce985c19a52f5c6bac11f13fb7637ea56b206444d3eb0233"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-1-front.webp",
+          "bytes": 257546,
+          "sha256": "074491a67ba498bf3de243eab53b15e051ab18a6ae6190db097350f1fb3229dc"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-2-back.webp",
+          "bytes": 21294,
+          "sha256": "ceb5c54502c3bfe657d4a05b30143000660b9790f65ce5143471c60a48296fb9"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-2-spine.webp",
+          "bytes": 7552,
+          "sha256": "8bea338d86518eaa4c55a3626ee00c1468faf29193f24b262c3b1f9bfad00a3b"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-2-front.webp",
+          "bytes": 204686,
+          "sha256": "9ce7fe2197d6cb18f5af7d2ce4d3a25474322b0ab3294d9647dbe7fca51c7496"
+        }
+      ]
+    },
+    {
+      "book": "charles-spurgeon/morning-and-evening",
+      "unit": "charles-spurgeon/morning-and-evening/modern",
+      "edition": "modern",
+      "folder": "morning-and-evening",
+      "title": "Morning and Evening",
+      "author": "Charles Spurgeon",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Spurgeon's Morning by Morning and Evening by Evening in modern English, from the first text of 1866 and 1868: every reading whole, his voice kept, Scripture from the Berean Standard Bible and plural you marked you⁺; one ebook day by day, two paperbacks.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "charles-spurgeon/morning-and-evening/modern/v1",
+        "commit": "78cdc8e52c2f452a52f847262e86bbe8e3c434fe",
+        "date": "2026-12-07",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (charles-spurgeon/morning-and-evening/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.74.1",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "morning-and-evening-v1-cover-modern-front.png",
+          "bytes": 2286898,
+          "sha256": "edcdd6cb3e9f520802906a06011da1184e3789a1e1d5d7d1c9211e76c40f3dea"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-1-modern.pdf",
+          "bytes": 2125542,
+          "sha256": "ca5d72716a3a938640b6d80dbf7af11664df2fba4270f48290d0f5e2f073ae2a",
+          "wrap": {
+            "spine": 0.9,
+            "color": "#a3ada7",
+            "back": "morning-and-evening-v1-cover-vol-1-modern-back.webp",
+            "spine_image": "morning-and-evening-v1-cover-vol-1-modern-spine.webp",
+            "front": "morning-and-evening-v1-cover-vol-1-modern-front.webp"
+          }
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-2-modern.pdf",
+          "bytes": 1915246,
+          "sha256": "34c76a2ee9ed7df291941ece218c92cf5be9dbe5134758928ba355105a5b62c8",
+          "wrap": {
+            "spine": 0.902,
+            "color": "#526089",
+            "back": "morning-and-evening-v1-cover-vol-2-modern-back.webp",
+            "spine_image": "morning-and-evening-v1-cover-vol-2-modern-spine.webp",
+            "front": "morning-and-evening-v1-cover-vol-2-modern-front.webp"
+          }
+        },
+        {
+          "name": "morning-and-evening-v1-modern.epub",
+          "bytes": 3588915,
+          "sha256": "d55bc58a0ceeccf5ed37819b6e42914162a62f55c1b7ff0313180662309f41e6"
+        },
+        {
+          "name": "morning-and-evening-v1-vol-1-modern.pdf",
+          "bytes": 2184614,
+          "sha256": "72de6b8e33e9ae53860619af9f7e064fdc2818821b92120a697e5b878b15fc47",
+          "print": {
+            "pages": 373,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "morning-and-evening-v1-vol-2-modern.pdf",
+          "bytes": 2170697,
+          "sha256": "dbb91a718b7f3181913d77333cccd82dee2418f799d31d27fc65575b35682f54",
+          "print": {
+            "pages": 374,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "morning-and-evening-v1-modern-reader.html",
+          "bytes": 5085530,
+          "sha256": "5cc3e46baaf3cc47af41dfb05a80aac7fea6103803c2a523073b8797bb9235cb"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-1-modern-back.webp",
+          "bytes": 18722,
+          "sha256": "2887b8682304e655123a004e94697eb8ac1226e7fda1ffc535f02e7047264554"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-1-modern-spine.webp",
+          "bytes": 9756,
+          "sha256": "73ab6e8d587c680041bc7ef81c135e3665e4eb43eeb7b96957e0bdc438d862e7"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-1-modern-front.webp",
+          "bytes": 255148,
+          "sha256": "ca05354945b365514920faf23a9212bc8cf0caabe92ab68596c0689ba1894e3a"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-2-modern-back.webp",
+          "bytes": 15972,
+          "sha256": "605468c73b397b51acc30d92bf1093ce58a0d93cc0333977f65f52c95eaa3f30"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-2-modern-spine.webp",
+          "bytes": 9298,
+          "sha256": "76056bc4018df4315a2b744e762cb88d2fa9d80e444f420d1c3200af87b784f3"
+        },
+        {
+          "name": "morning-and-evening-v1-cover-vol-2-modern-front.webp",
+          "bytes": 204736,
+          "sha256": "6bbbf4e1ffcaa23877d434f03280f649a8044af62652f9bff876892927476016"
         }
       ]
     },
@@ -706,11 +1002,12 @@
         "grammar_pct": 0.0,
         "wording_pct": 3.2
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "grace-abounding-v3.pdf",
           "bytes": 900752,
-          "sha256": "fd715a1677be469ba1525eb27c4ae73e38625d9ebd5b2772a3642dd7211335f3",
+          "sha256": "e98763692365a0abfa309506aefe4a97a8d13628d19ba103fae699a919ba6d25",
           "print": {
             "pages": 122,
             "width": 5.5,
@@ -720,7 +1017,7 @@
         {
           "name": "grace-abounding-v3-cover.pdf",
           "bytes": 8169762,
-          "sha256": "3f861586bec0e2ac1dd5dbf3273343897f1a6bcbe62bc19fcd1999befbaaec0c",
+          "sha256": "d5d491a71066df7e874a1d54f17fbb4044f42b370c6d3222c2e5f9a22879f642",
           "wrap": {
             "spine": 0.335,
             "color": "#e0e9ed",
@@ -735,19 +1032,14 @@
           "sha256": "7bb312400205b7f7a50425d6ffeb061620bb250bc0bb6234aa1950b0a3a69c6c"
         },
         {
-          "name": "grace-abounding-v3-cover-front.png",
-          "bytes": 1798498,
-          "sha256": "7bb312400205b7f7a50425d6ffeb061620bb250bc0bb6234aa1950b0a3a69c6c"
-        },
-        {
           "name": "grace-abounding-v3.epub",
-          "bytes": 2095469,
-          "sha256": "6e62e601b70f1625698b14aff3acc7018ac3542b8c450c9d766d966b266d42cd"
+          "bytes": 2095384,
+          "sha256": "b2749ce8bfd36189973f5a8d076fcd265d5896232422748a599aaa3e3fd20187"
         },
         {
           "name": "grace-abounding-v3-reader.html",
-          "bytes": 2927498,
-          "sha256": "decdfa818f23efb187c9c39eca26ed9a56cebab1b3d90a971fdfc6b204b93891"
+          "bytes": 2927249,
+          "sha256": "eb6baeaff0eb97840312b95d3eb5cc487a6b39157995e6b4c614260363ff30cd"
         },
         {
           "name": "grace-abounding-v3-compare.html",
@@ -795,11 +1087,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "grace-abounding-v2-modern.pdf",
           "bytes": 814188,
-          "sha256": "56175c11fd9fc8697fc6d0657d898db8aa3a8c9449c2dec257c19f3eff902941",
+          "sha256": "1e0ee8a1b5c70df4d9d20b5691f94e8fced161d0796afc5d2e0593b95f1f8629",
           "print": {
             "pages": 122,
             "width": 5.5,
@@ -809,7 +1102,7 @@
         {
           "name": "grace-abounding-v2-cover-modern.pdf",
           "bytes": 1892524,
-          "sha256": "f3dffbfb3823da1d1da83d3be2996a55126306815439bb74d09bc5d27965fef4",
+          "sha256": "4d38cd38a2d82ce2192437ed1d9294dd1642406616e47852ae08d074e6d63039",
           "wrap": {
             "spine": 0.335,
             "color": "#dfe9ec",
@@ -825,13 +1118,13 @@
         },
         {
           "name": "grace-abounding-v2-modern.epub",
-          "bytes": 2045814,
-          "sha256": "e4d1ac39a17a7d042cffa55ffb17dc3fe15a5ce2af1c4493b8bab860480ccb1e"
+          "bytes": 2045729,
+          "sha256": "f3d3736482bb648c6ff7b24ad936311b74f0954aab14a6c0eccdf3c91176ee12"
         },
         {
           "name": "grace-abounding-v2-modern-reader.html",
-          "bytes": 2859583,
-          "sha256": "5d43b80f10c62561ba6ef573fed7a8e34626b25ed958b2fc2418f82c31288d75"
+          "bytes": 2859334,
+          "sha256": "12aafed9023ed4cf760526d429bfad76e792f3c6ec3bd02f94888da0c67da332"
         },
         {
           "name": "grace-abounding-v2-cover-modern-back.webp",
@@ -913,11 +1206,12 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.1
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-pilgrims-progress-v17.pdf",
           "bytes": 1766804,
-          "sha256": "8968dbaf5f4db2373ec01174a4d052056eec2cc4a0ac9726e38177845de195f0",
+          "sha256": "8f3283d4b396c67e40118305ca2c057b0c3bbb8c92310147401ea9b0c9ade898",
           "print": {
             "pages": 355,
             "width": 5.5,
@@ -927,7 +1221,7 @@
         {
           "name": "the-pilgrims-progress-v17-cover.pdf",
           "bytes": 7712505,
-          "sha256": "28a6ca75b52132b02e892ca2aab6ca225aaa4740523aed1b450e1a78d6194230",
+          "sha256": "a83f2613997dd4b37318fe420fb494527d3b196ec7d449bc710f62cb64088d83",
           "wrap": {
             "spine": 0.86,
             "color": "#d3d4b3",
@@ -942,14 +1236,9 @@
           "sha256": "b449a5ca8f93b320f808aa81eb049638efbf6455ff5312027d96d033471e45af"
         },
         {
-          "name": "the-pilgrims-progress-v17-cover-front.png",
-          "bytes": 1817755,
-          "sha256": "b449a5ca8f93b320f808aa81eb049638efbf6455ff5312027d96d033471e45af"
-        },
-        {
           "name": "the-pilgrims-progress-v17.epub",
-          "bytes": 2268257,
-          "sha256": "32c194775f2c43ad838fcd5e12f79ebb4a657ec5b7dccd3d52db6abd29d2dffa"
+          "bytes": 2268258,
+          "sha256": "36e645cccb78cde6fece53f01c8110e0d3a92c4fae797230762fd502d24a6187"
         },
         {
           "name": "the-pilgrims-progress-v17-reader.html",
@@ -1002,11 +1291,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-pilgrims-progress-v1-modern.pdf",
           "bytes": 1790611,
-          "sha256": "7187d43c37120c90b049d6672101fd96df63cb56adb21e4209bbb49cbc6f3289",
+          "sha256": "112a2327e189b6fb1f5fcb9f2b77f6ea58e139a2f1d4199438dea562ee939578",
           "print": {
             "pages": 352,
             "width": 5.5,
@@ -1016,7 +1306,7 @@
         {
           "name": "the-pilgrims-progress-v1-cover-modern.pdf",
           "bytes": 2101482,
-          "sha256": "519bb94a17a1569a85d5993db9282d23fe93c2cd5d916403a10a482e9cb7815c",
+          "sha256": "d2df4e9fc02a66c878ea469ad26e377c42e26eeeaacac653d1c89df1827bc435",
           "wrap": {
             "spine": 0.853,
             "color": "#d3d4b2",
@@ -1032,13 +1322,13 @@
         },
         {
           "name": "the-pilgrims-progress-v1-modern.epub",
-          "bytes": 2266498,
-          "sha256": "7c093c9684a0d30a179011db3e2784ef5a5febbdcadf8b796bc13a494a1d16ae"
+          "bytes": 2266393,
+          "sha256": "b32ee99c3ad92b2595bac4247927d411194a21c87115acaf03f1260c363068c6"
         },
         {
           "name": "the-pilgrims-progress-v1-modern-reader.html",
-          "bytes": 3364285,
-          "sha256": "3b4aa013ff6057b36f2a4c248022c3bf919f9d79c8a35a002125eeaf00ccc800"
+          "bytes": 3363986,
+          "sha256": "1c94d8ec4b5928b6bd9458752cedbedc67f85ed9d3eb38dcd02f3fb96679a6da"
         },
         {
           "name": "the-pilgrims-progress-v1-cover-modern-back.webp",
@@ -1128,12 +1418,11 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.6
       },
+      "built_with": {
+        "downloads": "adopted from R2",
+        "print": "adopted from R2"
+      },
       "files": [
-        {
-          "name": "the-resurrection-of-the-dead-v1-cover-front.png",
-          "bytes": 837908,
-          "sha256": "db623bd59d5c5f4641624e784663db52734635c08ed91f60cd4274d6782d0be0"
-        },
         {
           "name": "the-resurrection-of-the-dead-v1-cover-front.png",
           "bytes": 837908,
@@ -1165,11 +1454,6 @@
             "spine_image": "the-resurrection-of-the-dead-v1-cover-spine.webp",
             "front": "the-resurrection-of-the-dead-v1-cover-front.webp"
           }
-        },
-        {
-          "name": "the-resurrection-of-the-dead-v1-cover-front.png",
-          "bytes": 837908,
-          "sha256": "db623bd59d5c5f4641624e784663db52734635c08ed91f60cd4274d6782d0be0"
         },
         {
           "name": "the-resurrection-of-the-dead-v1.1-reader.html",
@@ -1222,6 +1506,7 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-resurrection-of-the-dead-v1-modern.pdf",
@@ -1338,6 +1623,10 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.1
       },
+      "built_with": {
+        "downloads": "adopted from R2",
+        "print": "adopted from R2"
+      },
       "files": [
         {
           "name": "institutes-of-the-christian-religion-v1-cover-vol-1-front.png",
@@ -1402,7 +1691,7 @@
         {
           "name": "institutes-of-the-christian-religion-v1-institutes-vol-1.pdf",
           "bytes": 1814592,
-          "sha256": "0187ce0845d12f7df2ad77aea895347df00a7357d504cede27c7dc8fb3045d5b",
+          "sha256": "29ca67e3ff3441b4b685508bc1c65ba2b6b93a542e1a18685b9d1a6752ecee9c",
           "print": {
             "pages": 258,
             "width": 6.0,
@@ -1412,7 +1701,7 @@
         {
           "name": "institutes-of-the-christian-religion-v1-institutes-vol-2.pdf",
           "bytes": 2259624,
-          "sha256": "b1625df19e1eb3f1a983f9e618e0daecd61207b3d213c13b19c0469d6de4ef97",
+          "sha256": "db8264f8a2b74ddc61efdb03fe10deddc034cb0d59a911c3b4272b009cd803a0",
           "print": {
             "pages": 326,
             "width": 6.0,
@@ -1422,7 +1711,7 @@
         {
           "name": "institutes-of-the-christian-religion-v1-institutes-vol-3.pdf",
           "bytes": 1573775,
-          "sha256": "850aeb258f04b0c1cc6f9f422819850a25e0b5c49aefd3444e44728081d71fdf",
+          "sha256": "62ee7c21b306cdc77a536a34f739ad61cd0cec05176021612eb1cac3e6234685",
           "print": {
             "pages": 212,
             "width": 6.0,
@@ -1432,7 +1721,7 @@
         {
           "name": "institutes-of-the-christian-religion-v1-institutes-vol-4.pdf",
           "bytes": 2186421,
-          "sha256": "3a0c0eda35699efdf5e7493136cd2933f8f7c6d79c29fea5d485c9f3968801e8",
+          "sha256": "82202a570c5dae49c85ee3f1315050ae24f6cc2a5c887a4df012c4c11ec5c3c3",
           "print": {
             "pages": 317,
             "width": 6.0,
@@ -1442,7 +1731,7 @@
         {
           "name": "institutes-of-the-christian-religion-v1-institutes-vol-5.pdf",
           "bytes": 1885886,
-          "sha256": "7a9f54d6c7794b60d1a23eae645e9ff531eb990efbac33da0a503153dccccc43",
+          "sha256": "64773f9ec3e6848a317ed602d257f878acd71d9fdf77c32bc36f486e143f4042",
           "print": {
             "pages": 284,
             "width": 6.0,
@@ -1452,7 +1741,7 @@
         {
           "name": "institutes-of-the-christian-religion-v1-institutes-vol-6.pdf",
           "bytes": 1679851,
-          "sha256": "d50d66b4dfd88e9c7b403690f17fc2feaeec4678ef5cc0ae71fa7cdc61a486f6",
+          "sha256": "80e442fa48635816686870353d30ad1ea0b3bde18b29ad099eec8196cd319744",
           "print": {
             "pages": 244,
             "width": 6.0,
@@ -1462,7 +1751,7 @@
         {
           "name": "institutes-of-the-christian-religion-v1-cover-vol-1.pdf",
           "bytes": 707899,
-          "sha256": "9655f28aec6051825d513a680254d9006a5c85867758342833ee93cf8e12dbdb",
+          "sha256": "f9377ca5ea2bf5c9fc5536bec008e343054690c0532ed1bb1e11cc1bf3f61d39",
           "wrap": {
             "spine": 0.641,
             "color": "#43715e",
@@ -1474,7 +1763,7 @@
         {
           "name": "institutes-of-the-christian-religion-v1-cover-vol-2.pdf",
           "bytes": 707273,
-          "sha256": "c8181dcb4ad1dc4860eb580e1b06c28b823c8a4f1bd77dd72fcf065d0794a030",
+          "sha256": "07251cdec571e53b6437e417074f844d020898427443b41b99d92a311c66569b",
           "wrap": {
             "spine": 0.794,
             "color": "#386d6f",
@@ -1486,7 +1775,7 @@
         {
           "name": "institutes-of-the-christian-religion-v1-cover-vol-3.pdf",
           "bytes": 707728,
-          "sha256": "c222188e14f9875a939bfe46668cf3fc90cb22cc0dd6a599dc5b477a577b2c6c",
+          "sha256": "eba206f1c32ea701f0f0d642b68a88f7c8803c71258e511039beb2032e70873a",
           "wrap": {
             "spine": 0.537,
             "color": "#325e78",
@@ -1498,7 +1787,7 @@
         {
           "name": "institutes-of-the-christian-religion-v1-cover-vol-4.pdf",
           "bytes": 708116,
-          "sha256": "f91a319dc73db8db00657ca3b652be180e5c2047f0d6f6c6b81d231ad80ac790",
+          "sha256": "37025b1f568f97a00b2d015dbc3c9c019dc78bcffa7d2c515d07d8a2ac36aa20",
           "wrap": {
             "spine": 0.774,
             "color": "#33507a",
@@ -1510,7 +1799,7 @@
         {
           "name": "institutes-of-the-christian-religion-v1-cover-vol-5.pdf",
           "bytes": 708223,
-          "sha256": "b775aa37c3f06bc44426ad98a5fcf041d88cbda435ad7baaf1c6dbaeb20c6e8d",
+          "sha256": "646e4438dde441884e9a0246ae0c67be93ce63906485dfefbad9f57daf71b8cf",
           "wrap": {
             "spine": 0.7,
             "color": "#3a4376",
@@ -1522,7 +1811,7 @@
         {
           "name": "institutes-of-the-christian-religion-v1-cover-vol-6.pdf",
           "bytes": 708224,
-          "sha256": "68950d2a7085c8ad8d122a67f84524bf049f82f649396d8217cc50d370aca972",
+          "sha256": "3b0718180e1e24ef91c7866eb6f5d1e88b7d1aa2e418dcb2932fc796126fdabc",
           "wrap": {
             "spine": 0.61,
             "color": "#3f3865",
@@ -1530,96 +1819,6 @@
             "spine_image": "institutes-of-the-christian-religion-v1-cover-vol-6-spine.webp",
             "front": "institutes-of-the-christian-religion-v1-cover-vol-6-front.webp"
           }
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-1-reader.html",
-          "bytes": 1100824,
-          "sha256": "55652a7e74d32007e29b732088f39ee9d655a19a8b252f9218cb8a42e22be68f"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-1-compare.html",
-          "bytes": 1509947,
-          "sha256": "8236edb12a9f0c7971f8bd43a8d346b0de202d2b2f63185def4ac8cef403d756"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-1-parallel.html",
-          "bytes": 1620412,
-          "sha256": "27c4db7dc4744080f52170674f8f3867eba10b516e892ef2001beb22b1bad041"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-2-reader.html",
-          "bytes": 1294928,
-          "sha256": "2be976c8cf2f4f20cecff798f17b80ca05aecec1544a952e74eda34f93a8d21b"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-2-compare.html",
-          "bytes": 2010511,
-          "sha256": "5bad4ed5616825c26dbc0f2ae26874fbee732ac074d0a72a821507a29b642e89"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-2-parallel.html",
-          "bytes": 2166837,
-          "sha256": "9c58e694edd591e457ad0eddf479289b7f4b755174da7e9b139b306261eef68c"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-3-reader.html",
-          "bytes": 1016516,
-          "sha256": "e999458ff0c4dc5ef9a33ffdb095d0c6b7802ae8e065c869bb17508adbad3732"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-3-compare.html",
-          "bytes": 1254259,
-          "sha256": "efdf1b0b196c2da8cfca7c55d61663c21c807e79ba23c316183c1fe88f77d4ae"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-3-parallel.html",
-          "bytes": 1408520,
-          "sha256": "840ea5e556df6f3f4d5cdc72c7375cfc7785e09cb05182d0b7c73c8b2e5df7b8"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-4-reader.html",
-          "bytes": 1278553,
-          "sha256": "ede0ea7de5eb3598d5e8798662e2cc728a2d71cff29e92887259857aac14cf44"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-4-compare.html",
-          "bytes": 1928611,
-          "sha256": "575e153673aebc0acd121649b7a377283759120c54f4203c935d2f09a9cc65a6"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-4-parallel.html",
-          "bytes": 2161422,
-          "sha256": "054568d2758c1c47dac6d0ab397816d14a4b9f5d4d9d054334ab0e9307d08c61"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-5-reader.html",
-          "bytes": 1174969,
-          "sha256": "30a4f903d85d8104a4ae2442b1496f3d9a31f3a32ddddc3f91b9fc374ef54fce"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-5-compare.html",
-          "bytes": 1628545,
-          "sha256": "f30ae49d5bf5863a52090b33282627bbaff27a1e03fc318178a9b269213342bc"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-5-parallel.html",
-          "bytes": 1949711,
-          "sha256": "42c72cbce7cf4ebebf2d24b6f2f2d818ba169654da816d5a35a1ac10eeb975fb"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-6-reader.html",
-          "bytes": 1095918,
-          "sha256": "36a93d74ed0b4542b5fd8268ae74a67f2f45b41e69de18aba38823c309ce6ed0"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-6-compare.html",
-          "bytes": 1472218,
-          "sha256": "1b8196aae8aa2c0a62e27b4dc74b932b5f2249bcee4fe719e239fd510e32e334"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-6-parallel.html",
-          "bytes": 1748154,
-          "sha256": "ab6afaa37eb678d78037c95d32f2c5a0b849742e5c8be92b9c844dcda3580125"
         },
         {
           "name": "institutes-of-the-christian-religion-v1-cover-vol-1-back.webp",
@@ -1737,6 +1936,7 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "institutes-of-the-christian-religion-v1-institutes-vol-1-modern.pdf",
@@ -1931,36 +2131,6 @@
           "sha256": "f7beb7e154800266000b0c55576511a8594f70b05148547f00059e005484e595"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-1-modern-reader.html",
-          "bytes": 1112501,
-          "sha256": "365a7cc0be534b4900149cddb90f2e3b6064b9335068aee0f6369924d1bb5d7d"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-2-modern-reader.html",
-          "bytes": 1301676,
-          "sha256": "e7d0e949631993002a1550a2b97f4f71df0fdb29541fc6db6c88ed5c112ba73f"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-3-modern-reader.html",
-          "bytes": 1006178,
-          "sha256": "4b20b7fa34f9e337963e70153e157c2ef3a555ee562c10ce5159962a46e40663"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-4-modern-reader.html",
-          "bytes": 1258598,
-          "sha256": "caaa872ea4600f2f873e4b89ff64a147629dc004eef95eeb80dee4f65a5d3cc9"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-5-modern-reader.html",
-          "bytes": 1178673,
-          "sha256": "e15c7c5930a3969c750620f30739b0a3cd573aa39883213ad659fdbaa183165d"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-6-modern-reader.html",
-          "bytes": 1097514,
-          "sha256": "c073eeba94e9b4b72208348358a51ec1cbf59a5ec05a612ad6a42bc06ba42a3f"
-        },
-        {
           "name": "institutes-of-the-christian-religion-v1-cover-vol-1-modern-back.webp",
           "bytes": 42752,
           "sha256": "7f147df018580fd959b09130341330c775813b32e218b2d0e808c9abf51c57b6"
@@ -2121,11 +2291,12 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.6
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "indwelling-sin-v3.pdf",
           "bytes": 2033253,
-          "sha256": "0b4a65fcf3c5ff3bd2ce5dc38e22753cae41420c8bad40ce8725018e4bd263c0",
+          "sha256": "63bd64f550a727a7b9d2ec6014e554546cba0ef75047db4f79a5f42dd85d9a8d",
           "print": {
             "pages": 276,
             "width": 5.5,
@@ -2135,7 +2306,7 @@
         {
           "name": "indwelling-sin-v3-cover.pdf",
           "bytes": 124916,
-          "sha256": "569545c3df7fd682572fae9d805ae3c15abca6a49865d2175f92a7472dbfe77b",
+          "sha256": "9c2b0fe2d96405d82c08ea90c0fe82e742d7c8404cdf77c316c5d9913d490143",
           "wrap": {
             "spine": 0.682,
             "color": "#233026",
@@ -2150,19 +2321,14 @@
           "sha256": "7ec23a498b4bb1d83cfa8536ba6a14b12e435f4f09ff6c506f4b910224d077a3"
         },
         {
-          "name": "indwelling-sin-v3-cover-front.png",
-          "bytes": 79351,
-          "sha256": "7ec23a498b4bb1d83cfa8536ba6a14b12e435f4f09ff6c506f4b910224d077a3"
-        },
-        {
           "name": "indwelling-sin-v3.epub",
-          "bytes": 481098,
-          "sha256": "860923aa2a7226f9449667fadd09c7856a0291683a275b5e9d3567b98ccfabad"
+          "bytes": 481014,
+          "sha256": "1f447c8fb30d0e923e507bfd41200fc25ae3b8af7e786b3064afb46b811eb637"
         },
         {
           "name": "indwelling-sin-v3-reader.html",
-          "bytes": 950515,
-          "sha256": "dfce5123d7ed67e2eece07f9053f1752a639b6aae370825086850e1274bd739c"
+          "bytes": 950266,
+          "sha256": "c56235ffc0ce5b5743cd86af1643e8b1feb00ba59958190ad1e69ad978bbbf88"
         },
         {
           "name": "indwelling-sin-v3-compare.html",
@@ -2210,11 +2376,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "indwelling-sin-v1-modern.pdf",
           "bytes": 1969014,
-          "sha256": "95344b022d068adecc99cecb98221a4385be3a832a6d5b35051a881693dcd916",
+          "sha256": "dfa6280d1a97c8c68116fc44620694e6844367c4f708dd46fec964bb2a26fcfe",
           "print": {
             "pages": 274,
             "width": 5.5,
@@ -2224,7 +2391,7 @@
         {
           "name": "indwelling-sin-v1-cover-modern.pdf",
           "bytes": 127529,
-          "sha256": "376af6da43c4d7d3a5c001f25157fa6293ab57271d45256c410c5eb35d3f0b3c",
+          "sha256": "eab9657b6cd0beb33046c2886160d85ca8006ac4dbd23078ad6ef17e2ade1a70",
           "wrap": {
             "spine": 0.677,
             "color": "#233126",
@@ -2240,13 +2407,13 @@
         },
         {
           "name": "indwelling-sin-v1-modern.epub",
-          "bytes": 481945,
-          "sha256": "530df8d1b8665c23aa6a55b92449231a07163c0dbdc56c4ff258172238b1eed4"
+          "bytes": 481860,
+          "sha256": "918befa475e7003970983187ce8ff79fe3cbb1766a366b7ef99c561d6e5fed98"
         },
         {
           "name": "indwelling-sin-v1-modern-reader.html",
-          "bytes": 949087,
-          "sha256": "d914f4a517b86418a5b8165c609e1f18b8216cf2d1d9f06016a266418aa7a092"
+          "bytes": 948838,
+          "sha256": "f079ad84cbc53709fe3122acb57ad0799ccbb09dbe3e7735e5123b69ad86dd62"
         },
         {
           "name": "indwelling-sin-v1-cover-modern-back.webp",
@@ -2328,11 +2495,12 @@
         "grammar_pct": 0.2,
         "wording_pct": 3.2
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "of-temptation-v3.pdf",
           "bytes": 765774,
-          "sha256": "6f133f317a37c6f385e70e5925162167a359f2cf95c84a0f90c1a2e0da7c3bfa",
+          "sha256": "2a3a56c0338d896473cbc155392652f7670ee9cb54e5404b5103404bd475fccf",
           "print": {
             "pages": 104,
             "width": 5.5,
@@ -2342,7 +2510,7 @@
         {
           "name": "of-temptation-v3-cover.pdf",
           "bytes": 97640,
-          "sha256": "eb64805851925278cef26dc2c9017d083fc6b823dc1a2c2d9a15faefe52a64cd",
+          "sha256": "61e589ca816299bd2599460df56a853ee4f1e957e5cc104f0302cb79bd3f6ec2",
           "wrap": {
             "spine": 0.294,
             "color": "#1e2938",
@@ -2357,19 +2525,14 @@
           "sha256": "78ff23618fad4ec3ae63c494a11348650c18f182090291b01288407ccfa6b18b"
         },
         {
-          "name": "of-temptation-v3-cover-front.png",
-          "bytes": 79394,
-          "sha256": "78ff23618fad4ec3ae63c494a11348650c18f182090291b01288407ccfa6b18b"
-        },
-        {
           "name": "of-temptation-v3.epub",
-          "bytes": 359794,
-          "sha256": "060335f5b02d7ff82ffcb1f8a68a237a7aad23081da9b8fb5a141e7e6e91d1f8"
+          "bytes": 359710,
+          "sha256": "ab42f3951096bb5cb1ad74d8ea57a5ae8ecd88cb7ed40f931b19959fefc14167"
         },
         {
           "name": "of-temptation-v3-reader.html",
-          "bytes": 605027,
-          "sha256": "f14808481b4fb26af42521efa3f94d2507def38c2a10affb31970b07bfb48429"
+          "bytes": 604778,
+          "sha256": "ec1bbd20b8176b64faf81c09b7ac9a583d7c3917a03316dafe40d117e35e020a"
         },
         {
           "name": "of-temptation-v3-compare.html",
@@ -2417,11 +2580,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "of-temptation-v1-modern.pdf",
           "bytes": 772980,
-          "sha256": "0fd8ace37ab17d0b209779fe7da7bb78cb6b77f895dddab05767db11adc07011",
+          "sha256": "6c0093d3e42db9c0d696140ab67cd6b2574094cee3146fc31a2a2cbbe8cffaad",
           "print": {
             "pages": 104,
             "width": 5.5,
@@ -2431,7 +2595,7 @@
         {
           "name": "of-temptation-v1-cover-modern.pdf",
           "bytes": 100256,
-          "sha256": "f19e75c6ea1c6655a62acb6f5a6718b91d5076041969bf445b4d225b94e95df6",
+          "sha256": "9302f471aa898e3d6f594a4bb89f9386988cd5019394a633ae00ef4ee69df2c0",
           "wrap": {
             "spine": 0.294,
             "color": "#1e2939",
@@ -2447,13 +2611,13 @@
         },
         {
           "name": "of-temptation-v1-modern.epub",
-          "bytes": 363140,
-          "sha256": "0b60976ca8548207cac310051e9bdb5f6f48b9ef112c20275b57164041ab6355"
+          "bytes": 363040,
+          "sha256": "5d15662f3cb591a0f1a81626f65e59d32d609069ca0885b10aaef6063c36b11b"
         },
         {
           "name": "of-temptation-v1-modern-reader.html",
-          "bytes": 609854,
-          "sha256": "1493a257515bae26778379d8e0144f7dcd93d8cc30ea05f25f83087878f9b00d"
+          "bytes": 609555,
+          "sha256": "ccd73e4b578d3fd9ff31f152849bff7b3fa3db137b91dba46484fb4ad5de32c8"
         },
         {
           "name": "of-temptation-v1-cover-modern-back.webp",
@@ -2507,11 +2671,12 @@
         }
       ],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "owen-on-sin-v2.pdf",
           "bytes": 2032357,
-          "sha256": "0325cc6ad6cbfd19aaf0f1a96a62552960e5a85620176b48757d0c2bfd3bd367",
+          "sha256": "e7e7fdf0c8ccf9fe5d8162952994dc93f6f3fbf2920a21c521151e28d7ee9abf",
           "print": {
             "pages": 257,
             "width": 5.5,
@@ -2521,7 +2686,7 @@
         {
           "name": "owen-on-sin-v2-cover.pdf",
           "bytes": 128676,
-          "sha256": "ebeaf2cc9bcb4dd7a937871268b0ba1c73f61a5176503023f93c767eb7a56cee",
+          "sha256": "220a790156eb4920cd9a4feda68bb1a2ae5341098bf1d3b0eef7277cbea72658",
           "wrap": {
             "spine": 0.639,
             "color": "#30272e",
@@ -2587,11 +2752,12 @@
         }
       ],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "owen-on-sin-v1-modern.pdf",
           "bytes": 1522745,
-          "sha256": "639fa61951b487e2ec875801f5d41244ef67942fbcd43607100bab0a282cd681",
+          "sha256": "8c60fbfcac284ee4aefd5e52194afc84ffeaa6a4c575df7d3d837ba9d58742d3",
           "print": {
             "pages": 257,
             "width": 5.5,
@@ -2601,7 +2767,7 @@
         {
           "name": "owen-on-sin-v1-cover-modern.pdf",
           "bytes": 131327,
-          "sha256": "569825ed49c87d8cbe836509f62e7de4a468fd49b1f0b6adc53e2fdc7172119d",
+          "sha256": "9fe2c1ae5e3dbcd2c1cfc0873d53dbf3798717cd3179bc1418dffef8e9d88270",
           "wrap": {
             "spine": 0.639,
             "color": "#31282e",
@@ -2684,12 +2850,11 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.4
       },
+      "built_with": {
+        "downloads": "adopted from R2",
+        "print": "adopted from R2"
+      },
       "files": [
-        {
-          "name": "the-death-of-death-v3-cover-front.png",
-          "bytes": 91557,
-          "sha256": "4688ab205877695c296d76b0f1d778e4d05780601030c2f7ef76e89b128f59ec"
-        },
         {
           "name": "the-death-of-death-v3-cover-front.png",
           "bytes": 91557,
@@ -2703,7 +2868,7 @@
         {
           "name": "the-death-of-death-v3.pdf",
           "bytes": 2609154,
-          "sha256": "98173aea4bec8ccc93ece873b7b1744cba8c6ab37c5f260dde4c38cb67fe5757",
+          "sha256": "cc9ce114cf46cac4297eb8a0f09957e51859ed56ea3ce24f74abe370b1c3d0fe",
           "print": {
             "pages": 476,
             "width": 5.5,
@@ -2713,7 +2878,7 @@
         {
           "name": "the-death-of-death-v3-cover.pdf",
           "bytes": 125340,
-          "sha256": "c2570621984b224ba27e4a335f8ba36df6b9a92e22bcbcb797f4b2343692c696",
+          "sha256": "718c8e82cac2b5c2b5a07fb6a40f513b43e78450cf48f46c1dd2191204c81bd5",
           "wrap": {
             "spine": 1.132,
             "color": "#232d33",
@@ -2721,11 +2886,6 @@
             "spine_image": "the-death-of-death-v3-cover-spine.webp",
             "front": "the-death-of-death-v3-cover-front.webp"
           }
-        },
-        {
-          "name": "the-death-of-death-v3-cover-front.png",
-          "bytes": 91570,
-          "sha256": "e68fc78d8a2e917596f8630e313e5718421a8ed2a18073b04c9b1218b17ffa06"
         },
         {
           "name": "the-death-of-death-v3.1-reader.html",
@@ -2778,6 +2938,7 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-death-of-death-v1-modern.pdf",
@@ -2902,11 +3063,12 @@
         "grammar_pct": 0.1,
         "wording_pct": 0.8
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-mortification-of-sin-v4.pdf",
           "bytes": 1530584,
-          "sha256": "ef63e20cb0eae7dbdafe90b761b43c21576ca8d333892064eae40d53f06ffa14",
+          "sha256": "9037aaa19bb69d6d9f7ce02be8717473ddbf4b69801be99f8dc20d87ef9ca766",
           "print": {
             "pages": 151,
             "width": 5.5,
@@ -2916,7 +3078,7 @@
         {
           "name": "the-mortification-of-sin-v4-cover.pdf",
           "bytes": 126461,
-          "sha256": "1ad83b3a4e018ac53bdfc409e724c4ac3af9d46523f584224180e6eabcada97f",
+          "sha256": "31296803b138adf48bd1102266998d52eaa67ca982095d065ce49d2299a2f095",
           "wrap": {
             "spine": 0.4,
             "color": "#3f2322",
@@ -2931,19 +3093,14 @@
           "sha256": "eb41188e1c65400ba0dc17e7d5d947c3fa90f1042d072b3d879bad254605db41"
         },
         {
-          "name": "the-mortification-of-sin-v4-cover-front.png",
-          "bytes": 80538,
-          "sha256": "eb41188e1c65400ba0dc17e7d5d947c3fa90f1042d072b3d879bad254605db41"
-        },
-        {
           "name": "the-mortification-of-sin-v4.epub",
-          "bytes": 397553,
-          "sha256": "e83acf9b8449d0799d328d02e2b9d1f9d147dff737a80cffe2f6f21e7d8bb41a"
+          "bytes": 397469,
+          "sha256": "52f7b4c99bcd2e55764a94de3887af9b6e325be412ef24c20fddd4682beaf86f"
         },
         {
           "name": "the-mortification-of-sin-v4-reader.html",
-          "bytes": 699588,
-          "sha256": "590c4678a04d37d1a2accd99dd78066a4c950748fe9c932ae5d8e579426a5b63"
+          "bytes": 699339,
+          "sha256": "dd050f67ea7e6dc087406fc83b5c5959f953b4d795457c30610c5ad6fe5aee52"
         },
         {
           "name": "the-mortification-of-sin-v4-compare.html",
@@ -2991,11 +3148,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-mortification-of-sin-v1-modern.pdf",
           "bytes": 981589,
-          "sha256": "8904d2bdb6bdbdcb7afb5f9ed7e9e10a62c0fde8574668fd8a7c9e73dfa6e2ec",
+          "sha256": "a10df1595bd66e5bb5eecf908ea0b8859528631799b833b7790804a6e640b1d4",
           "print": {
             "pages": 136,
             "width": 5.5,
@@ -3005,7 +3163,7 @@
         {
           "name": "the-mortification-of-sin-v1-cover-modern.pdf",
           "bytes": 101274,
-          "sha256": "bfad0c1fda7643e96fba02c1c6164e40af0a98f1bebbab29adb862f9a1a43d54",
+          "sha256": "7bddbbaebe9f3e1411095c0e0e33352696982e7ebaed069221b10f3169e375e9",
           "wrap": {
             "spine": 0.366,
             "color": "#412524",
@@ -3021,13 +3179,13 @@
         },
         {
           "name": "the-mortification-of-sin-v1-modern.epub",
-          "bytes": 392991,
-          "sha256": "900e3b2c865cb6946fa284614afdb04712119fe1799055acdc8f3b6ea863d870"
+          "bytes": 392896,
+          "sha256": "917482e4b698a9a91c4a60c694d447b422d2f6831d5b8afb8c8f848d285399d2"
         },
         {
           "name": "the-mortification-of-sin-v1-modern-reader.html",
-          "bytes": 674002,
-          "sha256": "a5b6b0fa016fba4c3f25d7cf60b89dc87fb4558714c000b7910fc8ed478c7580"
+          "bytes": 673728,
+          "sha256": "d2770fce92298d6aae1a88374c332ae659eed57b910ce861ad7586a98128ee9d"
         },
         {
           "name": "the-mortification-of-sin-v1-cover-modern-back.webp",
@@ -3186,12 +3344,11 @@
         }
       ],
       "coverage": null,
+      "built_with": {
+        "downloads": "adopted from R2",
+        "print": "adopted from R2"
+      },
       "files": [
-        {
-          "name": "a-surprising-work-of-god-v1-cover-front.png",
-          "bytes": 629794,
-          "sha256": "357eab8f3fdb4fca973a748d4a0079ee63fb22b69399768b05dd8692dab5ea8c"
-        },
         {
           "name": "a-surprising-work-of-god-v1-cover-front.png",
           "bytes": 629794,
@@ -3223,11 +3380,6 @@
             "spine_image": "a-surprising-work-of-god-v1-cover-spine.webp",
             "front": "a-surprising-work-of-god-v1-cover-front.webp"
           }
-        },
-        {
-          "name": "a-surprising-work-of-god-v1-cover-front.png",
-          "bytes": 629794,
-          "sha256": "357eab8f3fdb4fca973a748d4a0079ee63fb22b69399768b05dd8692dab5ea8c"
         },
         {
           "name": "a-surprising-work-of-god-v1.1-reader.html",
@@ -3297,6 +3449,7 @@
         }
       ],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "a-surprising-work-of-god-v1-modern.pdf",
@@ -3419,11 +3572,12 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.2
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "religious-affections-v1.pdf",
           "bytes": 2991406,
-          "sha256": "50aca3f530785980d2fc16d396cb5ca2d440824d9a24fd9806c8b590de0f5754",
+          "sha256": "517f3332b92b2023d51ffda950b0f5b10003161383299abe6b62f6fca0b5cbe9",
           "print": {
             "pages": 426,
             "width": 6.0,
@@ -3433,7 +3587,7 @@
         {
           "name": "religious-affections-v1-cover.pdf",
           "bytes": 2019135,
-          "sha256": "6f4d040993004e448e42a358bed9ceffe3ab66e7ef7ea468d73574950210a2da",
+          "sha256": "c9aa8c9ff074c04ce28acee569427a5dff529cd360977ec8e8dca8f27c9d4e65",
           "wrap": {
             "spine": 1.019,
             "color": "#f0ece1",
@@ -3448,19 +3602,14 @@
           "sha256": "9796a61e4843b341f1d6c80a5607d8d91ec5c2be43353bee3a4f6ae6b8309554"
         },
         {
-          "name": "religious-affections-v1-cover-front.png",
-          "bytes": 525263,
-          "sha256": "9796a61e4843b341f1d6c80a5607d8d91ec5c2be43353bee3a4f6ae6b8309554"
-        },
-        {
           "name": "religious-affections-v1.epub",
-          "bytes": 1103804,
-          "sha256": "f0b20c0c6608c8cac3f48d6cd0ed64011e48b28295d3f5adabaee9f67b4a4918"
+          "bytes": 1103719,
+          "sha256": "e6fac51d4d8f59b17feca0b503fa3e6a783fe429f6b459b15f6f9c4b23716b78"
         },
         {
           "name": "religious-affections-v1-reader.html",
-          "bytes": 2061802,
-          "sha256": "6130986054b592ca45ac7439abc7e726b933945a02971a136d4030e5b685f709"
+          "bytes": 2061553,
+          "sha256": "3defdc586cd48fe2fcfb1ddbb4c110229ad82b91c7886142a7d43f5a6d34338c"
         },
         {
           "name": "religious-affections-v1-compare.html",
@@ -3508,11 +3657,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "religious-affections-v2-modern.pdf",
           "bytes": 2991192,
-          "sha256": "b10559d5c4005344111f737fa8eaa32df32879a383eace4934501fcac10c6a0c",
+          "sha256": "da1b211a9792e25e34fb6bc410ef1b057512ea93e5c54b69949a8a6dc5c27ef1",
           "print": {
             "pages": 422,
             "width": 6.0,
@@ -3522,7 +3672,7 @@
         {
           "name": "religious-affections-v2-cover-modern.pdf",
           "bytes": 790147,
-          "sha256": "e0fb5388a2bebce54b9e2dab4575a1b4c896f863db89d942df4330475ef19c0c",
+          "sha256": "2f7e29ed91d74f74f846ee6c9679f6b3769b96719ab41b5fad48b9c6b8a67204",
           "wrap": {
             "spine": 1.01,
             "color": "#f0ebe0",
@@ -3538,8 +3688,8 @@
         },
         {
           "name": "religious-affections-v2-modern.epub",
-          "bytes": 1102465,
-          "sha256": "ebd6823a32167167cf5ccc6ca3b57bfeeca92f6db7d7122f31145ad7c58aaaca"
+          "bytes": 1102466,
+          "sha256": "fd5cbd269976e4897f4cb3b73024dcb2e7bf34586639267432e8f399b3952100"
         },
         {
           "name": "religious-affections-v2-modern-reader.html",
@@ -3616,11 +3766,12 @@
         "grammar_pct": 0.0,
         "wording_pct": 2.4
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "sinners-in-the-hands-of-an-angry-god-v10.pdf",
           "bytes": 394529,
-          "sha256": "1f699edae9706838460209ac7a7044e9e1664546499f88be2175b056361073a2",
+          "sha256": "3465e08c126f3cfa4ce9bc1206f72b91cee1b7c26d7581e8f473b7dda1cc200b",
           "print": {
             "pages": 38,
             "width": 4.25,
@@ -3630,7 +3781,7 @@
         {
           "name": "sinners-in-the-hands-of-an-angry-god-v10-cover.pdf",
           "bytes": 98774,
-          "sha256": "a87a0274b577e88a0c151f684418be6037bb9df3c94e37a2971bd8151674046d",
+          "sha256": "8f60a9b1fd67d299e804f840558a864d393544bacc3e49d6e51536979ef1bcce",
           "wrap": {
             "spine": 0.146,
             "color": "#511e10",
@@ -3645,19 +3796,14 @@
           "sha256": "d3042dea3e16a22aafc9fca68fc4be09fa8dffa2b90b6470db1f1d77482695bc"
         },
         {
-          "name": "sinners-in-the-hands-of-an-angry-god-v10-cover-front.png",
-          "bytes": 59211,
-          "sha256": "d3042dea3e16a22aafc9fca68fc4be09fa8dffa2b90b6470db1f1d77482695bc"
-        },
-        {
           "name": "sinners-in-the-hands-of-an-angry-god-v10.epub",
-          "bytes": 280420,
-          "sha256": "1601d222b7f2fed8cba924edfa018176d1df0b465a005db3401611f06e958a26"
+          "bytes": 280337,
+          "sha256": "7ae18be8c6f1549058bf9f3de2da9348f1bab8c4b8f9b62b9133fc12d330c146"
         },
         {
           "name": "sinners-in-the-hands-of-an-angry-god-v10-reader.html",
-          "bytes": 412311,
-          "sha256": "8e6764689cbffc12a2622a201d747de8f463387880c9f24c2bf033e9fedd6358"
+          "bytes": 412062,
+          "sha256": "9c7a12814eda0c6aac1f577a2abb3d9afefb132ca52581e6b8afe8337eea0849"
         },
         {
           "name": "sinners-in-the-hands-of-an-angry-god-v10-compare.html",
@@ -3705,11 +3851,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "sinners-in-the-hands-of-an-angry-god-v2-modern.pdf",
           "bytes": 414042,
-          "sha256": "27821f9ebf4b3191b7896823fccee8c2c138c7f8e7e7a389603a55109bd18b5b",
+          "sha256": "ddbe6cb0d84b8ce4804e364e94d2eb19d986afdca0bd3986d784006cc6beae7d",
           "print": {
             "pages": 38,
             "width": 4.25,
@@ -3719,7 +3866,7 @@
         {
           "name": "sinners-in-the-hands-of-an-angry-god-v2-cover-modern.pdf",
           "bytes": 98976,
-          "sha256": "f2aca48f6986374ce1e77da7fb81331f904fcc8479ec03271555f5e815c847ea",
+          "sha256": "c7316a3d0035455af2b3a07eeb63af5c2cc0597f91441085c15bbbd52bee3c8e",
           "wrap": {
             "spine": 0.146,
             "color": "#511e10",
@@ -3735,13 +3882,13 @@
         },
         {
           "name": "sinners-in-the-hands-of-an-angry-god-v2-modern.epub",
-          "bytes": 283758,
-          "sha256": "218913a863a507491148fd19c16b8e431d0b4b606b97837fe4d858e49b64885c"
+          "bytes": 283673,
+          "sha256": "a0b8c5cd7bb2b04acf3f7bb3119d24a098196febd896ca92ef58f04b9a2ae0b4"
         },
         {
           "name": "sinners-in-the-hands-of-an-angry-god-v2-modern-reader.html",
-          "bytes": 417391,
-          "sha256": "e7c67b0f60b36042733bf2882bab90672bcbe2e014e13295fbc8be5335b7fb8c"
+          "bytes": 417142,
+          "sha256": "0a43a6fa016b84ae6b6e093128b3fd04d801a786f929633c2f1fd074e3761f98"
         },
         {
           "name": "sinners-in-the-hands-of-an-angry-god-v2-cover-modern-back.webp",
@@ -3823,6 +3970,7 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.4
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-bruised-reed-v2.pdf",
@@ -3845,11 +3993,6 @@
             "spine_image": "the-bruised-reed-v2-cover-spine.webp",
             "front": "the-bruised-reed-v2-cover-front.webp"
           }
-        },
-        {
-          "name": "the-bruised-reed-v2-cover-front.png",
-          "bytes": 1342307,
-          "sha256": "c3f29023d9600461e25baeef81a8057c918a2192b2e591349faea2d5002fa74a"
         },
         {
           "name": "the-bruised-reed-v2-cover-front.png",
@@ -3912,6 +4055,7 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-bruised-reed-v1-modern.pdf",
@@ -3934,11 +4078,6 @@
             "spine_image": "the-bruised-reed-v1-cover-modern-spine.webp",
             "front": "the-bruised-reed-v1-cover-modern-front.webp"
           }
-        },
-        {
-          "name": "the-bruised-reed-v1-cover-modern-front.png",
-          "bytes": 1344969,
-          "sha256": "f95391719b7dfc33aa4a3f8d4561bf55df86783cead24cae5b4ca63c4453c1b8"
         },
         {
           "name": "the-bruised-reed-v1-cover-modern-front.png",
@@ -4029,11 +4168,12 @@
         "grammar_pct": 0.1,
         "wording_pct": 2.0
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-glorious-feast-of-the-gospel-v16.pdf",
           "bytes": 949332,
-          "sha256": "75986df77129bc0751c82b8147755fb97a26619360eec81955977dc0e49bc80f",
+          "sha256": "f5299131f65ba608fd58c42e352095e0f96ea98fb4be69162339e461cf9b5c01",
           "print": {
             "pages": 164,
             "width": 5.5,
@@ -4043,7 +4183,7 @@
         {
           "name": "the-glorious-feast-of-the-gospel-v16-cover.pdf",
           "bytes": 132014,
-          "sha256": "f790f02aee4905e2890410b2794a59638710d07483c3056a6c008d357c457008",
+          "sha256": "c144e2fba2a33ae98d322f7a8f7dc6b119fe40391949d65972167f1a658683ac",
           "wrap": {
             "spine": 0.429,
             "color": "#5f203b",
@@ -4058,19 +4198,14 @@
           "sha256": "5efc2519ee6fc24b6811cd59fe50dc83ce33cdd117b5e8152898882e5ea985bb"
         },
         {
-          "name": "the-glorious-feast-of-the-gospel-v16-cover-front.png",
-          "bytes": 177808,
-          "sha256": "5efc2519ee6fc24b6811cd59fe50dc83ce33cdd117b5e8152898882e5ea985bb"
-        },
-        {
           "name": "the-glorious-feast-of-the-gospel-v16.epub",
-          "bytes": 493980,
-          "sha256": "a373fad4cf228a538d45672ba7ed7d597ba26c85744745efd8899e09e496276a"
+          "bytes": 493896,
+          "sha256": "77fcf28018ef3e3dad2ed4afef9cdc4652f9f1381961ee4dc581e0ec635145f1"
         },
         {
           "name": "the-glorious-feast-of-the-gospel-v16-reader.html",
-          "bytes": 819327,
-          "sha256": "b8324008e010553de3d94453610a9d36231073c02f75fc1290e449158f3c9d3b"
+          "bytes": 819078,
+          "sha256": "594867206d4a6016061b72b174b8ee0f8267ce90b378f82ac77150fe2b668e66"
         },
         {
           "name": "the-glorious-feast-of-the-gospel-v16-compare.html",
@@ -4118,11 +4253,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-glorious-feast-of-the-gospel-v1-modern.pdf",
           "bytes": 988384,
-          "sha256": "d4a0e5339150600c9a35ccc9cfdc7e288d9cf2a6f6995ed33f94ec8c3e156727",
+          "sha256": "2028381d8cf20b22e63937a89426cd406bd8ffc7a53289a9a059a84cd74d963e",
           "print": {
             "pages": 162,
             "width": 5.5,
@@ -4132,7 +4268,7 @@
         {
           "name": "the-glorious-feast-of-the-gospel-v1-cover-modern.pdf",
           "bytes": 134540,
-          "sha256": "5ff51ed3b13ce791deadb2f2cb8cde01c97968a187ff7a09cd0414ac40850c5a",
+          "sha256": "6c46859e31f96827a9e269b064883ab513d158cf0ed1104473d0b8943977b71c",
           "wrap": {
             "spine": 0.425,
             "color": "#5f213c",
@@ -4148,13 +4284,13 @@
         },
         {
           "name": "the-glorious-feast-of-the-gospel-v1-modern.epub",
-          "bytes": 498629,
-          "sha256": "14d7b568fd6d9f698768fdeb74da16db45064d768d02ed28ed3ba9b7b5a871dc"
+          "bytes": 498533,
+          "sha256": "09c9702c16f765bd18bd44d1019da5680d6d216b443e08189cde2a9c967337c8"
         },
         {
           "name": "the-glorious-feast-of-the-gospel-v1-modern-reader.html",
-          "bytes": 827601,
-          "sha256": "0941aebcbc6c4a14f3ab223f35d9396c84901405f1ecd8e94f0d67b20bfa853d"
+          "bytes": 827327,
+          "sha256": "0fc1bf5403b5dcdadc0aa331919d2639957d72d48f8698eb2617b69fc4ecde24"
         },
         {
           "name": "the-glorious-feast-of-the-gospel-v1-cover-modern-back.webp",
@@ -4240,11 +4376,12 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.1
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-crook-in-the-lot-v3.pdf",
           "bytes": 949694,
-          "sha256": "38efcf5cfc532dc3801bcc39e792d24c5443e4497faf7f6ced5d66032d233a53",
+          "sha256": "cb63505cbd17afcd3a9f5880f06306b26b6bd1f444477331b9d297233996f33e",
           "print": {
             "pages": 131,
             "width": 5.5,
@@ -4254,7 +4391,7 @@
         {
           "name": "the-crook-in-the-lot-v3-cover.pdf",
           "bytes": 5720357,
-          "sha256": "fd74711af08f74c681b1c42df148daaf4f4d534d9b398687856e6ea0091705c1",
+          "sha256": "fa3989e315279a8ccc0d674b144cb7e831fde47ed3aad4f1c58a48c5589fde95",
           "wrap": {
             "spine": 0.355,
             "color": "#e3dbd0",
@@ -4269,14 +4406,9 @@
           "sha256": "3a7a64145b975ee819ef3c4377449c3dfdb59eee422b4440e381ac5165702f7b"
         },
         {
-          "name": "the-crook-in-the-lot-v3-cover-front.png",
-          "bytes": 1329941,
-          "sha256": "3a7a64145b975ee819ef3c4377449c3dfdb59eee422b4440e381ac5165702f7b"
-        },
-        {
           "name": "the-crook-in-the-lot-v3.epub",
-          "bytes": 1634387,
-          "sha256": "41ae129505f839605dea5840ef03ad86e0b96610a7374f6fbcedee61318f5c8f"
+          "bytes": 1634388,
+          "sha256": "23065408e1f2ecb94c236ed8db4bf08473be837366096e3718616226563dcf1c"
         },
         {
           "name": "the-crook-in-the-lot-v3-reader.html",
@@ -4329,11 +4461,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-crook-in-the-lot-v2-modern.pdf",
           "bytes": 1008248,
-          "sha256": "9d64b896ead613c1972920a884de072b1d7c3b1cf93c28d890ab6b127a12259d",
+          "sha256": "69e061e308c82a35d0940607f9d83e81794cf4098d7e8b173a3cf9da82c1630c",
           "print": {
             "pages": 132,
             "width": 5.5,
@@ -4343,7 +4476,7 @@
         {
           "name": "the-crook-in-the-lot-v2-cover-modern.pdf",
           "bytes": 1590249,
-          "sha256": "b8877d480310377ec3cda7f14a2f15023f3fa2256bac507d3712dad358d95763",
+          "sha256": "f15ea922e645cb251b26aa4933ff969e7a8ef67544173bde59ba7fdbb4984e33",
           "wrap": {
             "spine": 0.357,
             "color": "#e2dad0",
@@ -4359,8 +4492,8 @@
         },
         {
           "name": "the-crook-in-the-lot-v2-modern.epub",
-          "bytes": 1636971,
-          "sha256": "1d8880558ef7f8fc97d2be88f488f9b2245988d9469d219081ee78188a6a421f"
+          "bytes": 1636972,
+          "sha256": "3382e094beb03c8d0ae30059c565480e22ec828d080e4461283f9332804d2ad7"
         },
         {
           "name": "the-crook-in-the-lot-v2-modern-reader.html",
@@ -4449,11 +4582,12 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.7
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "precious-remedies-against-satans-devices-v3.pdf",
           "bytes": 3272736,
-          "sha256": "1064376eb255233993156c2e3f752ed91c613e5384888406b244c3edeeb21a0f",
+          "sha256": "fd2dbccc156d1ce79070f15a781833c1bc31c9af7755e515e13aacad0802982c",
           "print": {
             "pages": 348,
             "width": 5.5,
@@ -4463,7 +4597,7 @@
         {
           "name": "precious-remedies-against-satans-devices-v3-cover.pdf",
           "bytes": 1487621,
-          "sha256": "e64346535d1e57781189d15d4a9c06d2e37ad48c5114007263a36438e344cfdb",
+          "sha256": "7c5ab3f75b72ec7df74fd61778ef60d8078d87c6b094818bc1878dd79d5b5a48",
           "wrap": {
             "spine": 0.844,
             "color": "#cbdcd6",
@@ -4478,19 +4612,14 @@
           "sha256": "19701d6eb27e189a27eb2bb025896ffc898f981870151cd727f15ac88d8f2886"
         },
         {
-          "name": "precious-remedies-against-satans-devices-v3-cover-front.png",
-          "bytes": 382905,
-          "sha256": "19701d6eb27e189a27eb2bb025896ffc898f981870151cd727f15ac88d8f2886"
-        },
-        {
           "name": "precious-remedies-against-satans-devices-v3.epub",
-          "bytes": 860159,
-          "sha256": "bc1f91c1b97346f7c970544b92e366f488f748c9547aaf09540602b88b67a9ba"
+          "bytes": 860075,
+          "sha256": "45d776cb91bb493dfb6888757c9dfa11017274adf039ce053099bb421575c8d9"
         },
         {
           "name": "precious-remedies-against-satans-devices-v3-reader.html",
-          "bytes": 1531891,
-          "sha256": "b3275bfbf2ede9bb96f7e286932cc4698c157dfd0a3f70df442545a40bd19d29"
+          "bytes": 1531642,
+          "sha256": "e5def8db50de1edd3a1e9210ed5edcecfb3d5fdf90e7f84773be5ee23fd96f0f"
         },
         {
           "name": "precious-remedies-against-satans-devices-v3-compare.html",
@@ -4538,11 +4667,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "precious-remedies-against-satans-devices-v1-modern.pdf",
           "bytes": 3211631,
-          "sha256": "73a897d4624e312ead050af3b4be986c7a90fbcd50ada5a8c186d7f47e628712",
+          "sha256": "6272ca5d133ff6db27bce8ab2d675d5d69fb302862150df7a1fea99a61edcc7f",
           "print": {
             "pages": 348,
             "width": 5.5,
@@ -4552,7 +4682,7 @@
         {
           "name": "precious-remedies-against-satans-devices-v1-cover-modern.pdf",
           "bytes": 1348757,
-          "sha256": "78fbc9ae4a78edb7953f70b2591a4fafc908ba192ad05ab370b32246577b1eb4",
+          "sha256": "6e8404b5994321f495c0540f3906239a4925a4a2397707fb03d1ba0040a62b44",
           "wrap": {
             "spine": 0.844,
             "color": "#cbdbd5",
@@ -4568,13 +4698,13 @@
         },
         {
           "name": "precious-remedies-against-satans-devices-v1-modern.epub",
-          "bytes": 860844,
-          "sha256": "ade97a91079aeb1c250ed16d7e3dad5d07ec2a67eadf899ef7b603f0afd87fb9"
+          "bytes": 860721,
+          "sha256": "c14b794b82ea053ab4828694c70a6afb8f50175c9f3c7f4d839130c7fc130384"
         },
         {
           "name": "precious-remedies-against-satans-devices-v1-modern-reader.html",
-          "bytes": 1528167,
-          "sha256": "6519867e640d5d940a283f37ad3330a8a87a64861928d387052e7bc054a67dbc"
+          "bytes": 1527818,
+          "sha256": "253dc96de5a1715f3e04c3b5e0df396eb0773cd1521b2eac27835902fc9cf2d5"
         },
         {
           "name": "precious-remedies-against-satans-devices-v1-cover-modern-back.webp",
@@ -4654,11 +4784,12 @@
         "grammar_pct": 0.1,
         "wording_pct": 4.4
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-secret-key-of-heaven-v9.pdf",
           "bytes": 1508537,
-          "sha256": "d0e20099a2ef59b4dbec97b6a076f560699fff4926323294684aad866aed75ac",
+          "sha256": "cc9474c5fe892a23b267c5d1a9608ad32f4a328681a115f9184bb180ac78ecc0",
           "print": {
             "pages": 293,
             "width": 5.5,
@@ -4668,7 +4799,7 @@
         {
           "name": "the-secret-key-of-heaven-v9-cover.pdf",
           "bytes": 123866,
-          "sha256": "29d91eb29e9fec18fef55f99de656578a412ed0a1434472b66412515757e6861",
+          "sha256": "e7cd8ea4539faa7aec243e81ed8cbbe4b7558a463d4ce4704bd2bd73b80e15b6",
           "wrap": {
             "spine": 0.72,
             "color": "#c38e2c",
@@ -4683,19 +4814,14 @@
           "sha256": "b0e6cba4a3d02f4e698a3ac4bec1e24a0ac2ef953e7ee92921b26a1b94e2f49c"
         },
         {
-          "name": "the-secret-key-of-heaven-v9-cover-front.png",
-          "bytes": 62014,
-          "sha256": "b0e6cba4a3d02f4e698a3ac4bec1e24a0ac2ef953e7ee92921b26a1b94e2f49c"
-        },
-        {
           "name": "the-secret-key-of-heaven-v9.epub",
-          "bytes": 454831,
-          "sha256": "85ab225f4d5442d4926c4b9961f37283e3dd127b1bd2f1914a0b57f917eaddb0"
+          "bytes": 454749,
+          "sha256": "ed078448d2a7cfb862dda88f5f8cc78ad71e7ef730645346405e62ee7e0e5be3"
         },
         {
           "name": "the-secret-key-of-heaven-v9-reader.html",
-          "bytes": 852237,
-          "sha256": "9d81a76287e0d3540b59433a0ffc2ef9adee701a00f80577620e162512614668"
+          "bytes": 851988,
+          "sha256": "0fbd8c0d9e2598549c78bdc706896378f703f8cb4445b9ba9f7be5dc80fb0561"
         },
         {
           "name": "the-secret-key-of-heaven-v9-compare.html",
@@ -4743,11 +4869,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-secret-key-of-heaven-v1-modern.pdf",
           "bytes": 1661143,
-          "sha256": "141948462bdebb5c16be6e6a9046abf3d1c36f52f1f6b4f7140faaf56246072e",
+          "sha256": "fcdcd985195ffa7e291bea28b093380c7714f50b3e64d86ced3f91a0a93e7a43",
           "print": {
             "pages": 294,
             "width": 5.5,
@@ -4757,7 +4884,7 @@
         {
           "name": "the-secret-key-of-heaven-v1-cover-modern.pdf",
           "bytes": 126645,
-          "sha256": "cd0a81b969eed788aae0628a11415652767bbc14d3cc97580961cc62c8617310",
+          "sha256": "941b38e6cb701064dd99a342423bcc5e73ff68674e5c8f8c84bb4d27a3fd01f3",
           "wrap": {
             "spine": 0.722,
             "color": "#c28e2c",
@@ -4773,13 +4900,13 @@
         },
         {
           "name": "the-secret-key-of-heaven-v1-modern.epub",
-          "bytes": 458066,
-          "sha256": "5d0018a0de71c4b02c2a00b1f31b8e8a4cce844ea313740d49d1b96ede820941"
+          "bytes": 457955,
+          "sha256": "5dbb3e3251e212bbf38dcf8825f3922127dc0b2e3757eecab861c2ae7f82574e"
         },
         {
           "name": "the-secret-key-of-heaven-v1-modern-reader.html",
-          "bytes": 861835,
-          "sha256": "3b95e790061d3a5df02eea309133e576e5e46af1bc403e1e44aad4846ea448e8"
+          "bytes": 861511,
+          "sha256": "45c5e55dfbb05be1f93ecb23f850b1042389fe015750cccdb30de5ce3a71ad9c"
         },
         {
           "name": "the-secret-key-of-heaven-v1-cover-modern-back.webp",
@@ -4851,11 +4978,12 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.6
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-surest-way-of-thriving-v2.pdf",
           "bytes": 855196,
-          "sha256": "521f7746ae43e94af758f7cbf522b2dc5f3f8c687a2b69a401dfe36a615d1096",
+          "sha256": "5d70b3cbc84dd006c565c2c7d81c5f1ccd2ec7fa429a8ff310c0b0c9ce48d4c8",
           "print": {
             "pages": 101,
             "width": 5.5,
@@ -4865,7 +4993,7 @@
         {
           "name": "the-surest-way-of-thriving-v2-cover.pdf",
           "bytes": 2619022,
-          "sha256": "c374525f331e88c710473b1ada29a4815757da6274ee772ff2e74ee897eab291",
+          "sha256": "3099aa10c3b7198681558efe3c8e1418327cc55e283f066159fa6e682a625e9d",
           "wrap": {
             "spine": 0.287,
             "color": "#2e3321",
@@ -4880,19 +5008,14 @@
           "sha256": "5c6cdf1e3cb1dad5f13560c5f2ec2dbace803163f093bb5f9e76884eeb29a6e6"
         },
         {
-          "name": "the-surest-way-of-thriving-v2-cover-front.png",
-          "bytes": 839212,
-          "sha256": "5c6cdf1e3cb1dad5f13560c5f2ec2dbace803163f093bb5f9e76884eeb29a6e6"
-        },
-        {
           "name": "the-surest-way-of-thriving-v2.epub",
-          "bytes": 1121974,
-          "sha256": "f297444af33896bd860889b26a12b46535ba3cccff32ea073709eed2986c5f85"
+          "bytes": 1121890,
+          "sha256": "af5857f57a8fa64ffa31a912f62d49e01609538c27963112c1b09fea036f0dc5"
         },
         {
           "name": "the-surest-way-of-thriving-v2-reader.html",
-          "bytes": 1607177,
-          "sha256": "84dfdd925321dcced85966a05a216a460cf137cafdde2e09a06b09c3ed7b03d5"
+          "bytes": 1606928,
+          "sha256": "613f158be2816fb83115a99951078c9e9ee4b1e66f7933475ec7c6b2c7eb2cff"
         },
         {
           "name": "the-surest-way-of-thriving-v2-compare.html",
@@ -4940,11 +5063,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "the-surest-way-of-thriving-v2-modern.pdf",
           "bytes": 913959,
-          "sha256": "954053a45780458cedbec3194f325b3bb26a022104372e018ee0b984b7107ca5",
+          "sha256": "31f8c651db2cfac7bf9a04f711379dac2f2834eda235c8e978f7da18b26c2e03",
           "print": {
             "pages": 101,
             "width": 5.5,
@@ -4954,7 +5078,7 @@
         {
           "name": "the-surest-way-of-thriving-v2-cover-modern.pdf",
           "bytes": 2621287,
-          "sha256": "7a7477cf0bf736aa9853dd0e1889b4d3d892196f323501a965b5cea9937d31c7",
+          "sha256": "24c4dc4e70a56f36908a6b366510cf919591e376744f3d8a9954a2826cea8459",
           "wrap": {
             "spine": 0.287,
             "color": "#2e3321",
@@ -4970,13 +5094,13 @@
         },
         {
           "name": "the-surest-way-of-thriving-v2-modern.epub",
-          "bytes": 1124969,
-          "sha256": "55a7851fcd79029c8b5558a6e86ba588536ee3c73d0df515f7e910b09da18887"
+          "bytes": 1124879,
+          "sha256": "4d987c6560f3065a0ce2d6bd0631663c191fe5f82e6d3c5c89e5643f49aba589"
         },
         {
           "name": "the-surest-way-of-thriving-v2-modern-reader.html",
-          "bytes": 1613468,
-          "sha256": "e907740e9b4a9dc8557618fe6c037fa5ec5e1c65000b0a02f0132964eeac652d"
+          "bytes": 1613194,
+          "sha256": "97c6e6494ff2316bc39d75b2cd166810577d42568bfaff6806bdd5aaa5dc3145"
         },
         {
           "name": "the-surest-way-of-thriving-v2-cover-modern-back.webp",
@@ -5064,11 +5188,12 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.6
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "a-divine-cordial-v3.pdf",
           "bytes": 1388835,
-          "sha256": "6c57e41033c3b807f841d230d050a71de3321ee0d85b081c3371de46b92e0880",
+          "sha256": "398bab299b42f83e5a567eec07d72ba9e5434dbb2ee4a501957b5b5d19ca9696",
           "print": {
             "pages": 152,
             "width": 5.5,
@@ -5078,7 +5203,7 @@
         {
           "name": "a-divine-cordial-v3-cover.pdf",
           "bytes": 1841882,
-          "sha256": "ae58a403250c543e97f471f4e239af1d938b4f76441350ee2e2b1fcf483b95ea",
+          "sha256": "07c34f2db7d05e98b5d38ed9901acf85c8faf4fa7a54531e20086d89cd373446",
           "wrap": {
             "spine": 0.402,
             "color": "#c1d4cf",
@@ -5093,19 +5218,14 @@
           "sha256": "9bea2c763cb78c920dcbf86ec5a9ca3e049e7593260f79bb6ec4f2475912fc7a"
         },
         {
-          "name": "a-divine-cordial-v3-cover-front.png",
-          "bytes": 540046,
-          "sha256": "9bea2c763cb78c920dcbf86ec5a9ca3e049e7593260f79bb6ec4f2475912fc7a"
-        },
-        {
           "name": "a-divine-cordial-v3.epub",
-          "bytes": 868784,
-          "sha256": "9eae0082b3093f8dbcdccb9f55d6a89d48870c5c34468d9c4dd1e6f2d0aee6bb"
+          "bytes": 868700,
+          "sha256": "13fea76f2b8e0983f6c07ac02b501d2ab5d88c8f39b14f7773ec975b5b576bd5"
         },
         {
           "name": "a-divine-cordial-v3-reader.html",
-          "bytes": 1321428,
-          "sha256": "cbde2df029be7851a10f1399e37e9c5c2b5ab9e0631f1bd3f36d57950d21117d"
+          "bytes": 1321179,
+          "sha256": "cf4527e6fcf5ab4fe76d67c98a34eb5ba37de0045f9fa65f33e6d16146cd15ed"
         },
         {
           "name": "a-divine-cordial-v3-compare.html",
@@ -5153,11 +5273,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "a-divine-cordial-v2-modern.pdf",
           "bytes": 1389155,
-          "sha256": "4df4caf2399c8c7cb858cfd5291ee859204a314ec290e23ae9562b72666d1096",
+          "sha256": "9e50caac0ddba1bec3d389489f477cfbfa97d8fb83b07572c0e4efdac625f949",
           "print": {
             "pages": 158,
             "width": 5.5,
@@ -5167,7 +5288,7 @@
         {
           "name": "a-divine-cordial-v2-cover-modern.pdf",
           "bytes": 625347,
-          "sha256": "ff0544d5536b06d3c3bd733d33a4655597b47754a0aefd5bbf5f7fecd68c6bb1",
+          "sha256": "f7a2cfd640a38b0cbca25d4f0047c8150092e5f7126ca67446a8abdab7c04f53",
           "wrap": {
             "spine": 0.416,
             "color": "#c1d3ce",
@@ -5183,13 +5304,13 @@
         },
         {
           "name": "a-divine-cordial-v2-modern.epub",
-          "bytes": 874737,
-          "sha256": "33c595172caefc3451a8177645f8fdc6d40e7e9c9f8cdb079c9146ebc59e1ff7"
+          "bytes": 874437,
+          "sha256": "7978b84d6b4e11b9a715b4991d661ed468eb9fffc2b6b7347c9f7146246b623b"
         },
         {
           "name": "a-divine-cordial-v2-modern-reader.html",
-          "bytes": 1333183,
-          "sha256": "63852262ae99428738c09e87d01d034a08799fdbfb2d86ece429c9f6c0d412e6"
+          "bytes": 1332484,
+          "sha256": "a2cf6f8ab4affd6d3f6f3fe37ddf2eb3ffb3df01ec503e1d7f63e01fded662db"
         },
         {
           "name": "a-divine-cordial-v2-cover-modern-back.webp",
@@ -5279,11 +5400,12 @@
         "grammar_pct": 0.1,
         "wording_pct": 0.4
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "domestical-duties-v4-vol-1.pdf",
           "bytes": 3387127,
-          "sha256": "e7e042ee55a5127f62c58e57e9e6f87c04de29afebba8ae64b9bf8a094ffc262",
+          "sha256": "c8d2e65a6fbc21593b9749d938893f59e7fa0a5329b72748fff24a307fa18c3f",
           "print": {
             "pages": 235,
             "width": 5.5,
@@ -5293,7 +5415,7 @@
         {
           "name": "domestical-duties-v4-vol-2.pdf",
           "bytes": 4352134,
-          "sha256": "1193427a5c8617b10e24f2d974a9dd9e3b1aa40d687556b7074fc2310262a0fd",
+          "sha256": "3de8d28d0d30f64efc10c1f553b3a8639e9622a160c6d74922fdc3cd0fe375f8",
           "print": {
             "pages": 344,
             "width": 5.5,
@@ -5303,7 +5425,7 @@
         {
           "name": "domestical-duties-v4-vol-3.pdf",
           "bytes": 2976076,
-          "sha256": "0760f780fac5880b3d4df9999fe9443b021e8d2219374d40bb54d28923515c6d",
+          "sha256": "430d842f1041d9f8923a9b611c046c4826650524b57ba7504ae5a24d65042a25",
           "print": {
             "pages": 232,
             "width": 5.5,
@@ -5313,7 +5435,7 @@
         {
           "name": "domestical-duties-v4-vol-4.pdf",
           "bytes": 2360690,
-          "sha256": "3f866d0a9d0b2224fa4dba8e0c456c5aad237f48d6733831a1d22189db93b736",
+          "sha256": "3aa704706d0f1ac8cd00c738bb663913cedc97740e808eb3f487f0559b00a193",
           "print": {
             "pages": 179,
             "width": 5.5,
@@ -5323,7 +5445,7 @@
         {
           "name": "domestical-duties-v4-cover-vol-1.pdf",
           "bytes": 135783,
-          "sha256": "2f975635183e8b389ca8a3923504f9b13bfb98e9f04f6055d7c11dcd78897866",
+          "sha256": "7eb2ec10ee9f59d3aad229cec4faed6a6e577ac411c752b52aac97654ee1b940",
           "wrap": {
             "spine": 0.589,
             "color": "#ede9d4",
@@ -5335,7 +5457,7 @@
         {
           "name": "domestical-duties-v4-cover-vol-2.pdf",
           "bytes": 136114,
-          "sha256": "762d5bf88f1c6d27358b8598711b3233e0ead629d999dd92dfacde8873b36695",
+          "sha256": "b68b0fd3bc64b414a826bd07eed4be0a7f26839f3ad9c1acffbc962f8d083935",
           "wrap": {
             "spine": 0.835,
             "color": "#e9e2ca",
@@ -5347,7 +5469,7 @@
         {
           "name": "domestical-duties-v4-cover-vol-3.pdf",
           "bytes": 134617,
-          "sha256": "9aaa549d30db8da47b5cc2d54adf4a906a4b16d87c4b3df97ee76c63a8a05450",
+          "sha256": "00219ee53bae28aedbde3033adba5292efe9dc485f1c6734e9a5d97b08ab4cad",
           "wrap": {
             "spine": 0.583,
             "color": "#e3dbbf",
@@ -5359,7 +5481,7 @@
         {
           "name": "domestical-duties-v4-cover-vol-4.pdf",
           "bytes": 134935,
-          "sha256": "80c5a0c1b4b37626ee56684ee310b6822e3131a0a97a4acc242cf49ffd4731ba",
+          "sha256": "fe11b1a8a28ce61da26fb8c11dddf417bf7f194276fcd7752894b5033becbe84",
           "wrap": {
             "spine": 0.463,
             "color": "#ddd3b4",
@@ -5389,49 +5511,29 @@
           "sha256": "8945748145be9b3657b2aefaab0a4e860e8aa1a7ea34d601804fb8f1c4b29d17"
         },
         {
-          "name": "domestical-duties-v4-cover-vol-1-front.png",
-          "bytes": 118584,
-          "sha256": "572b7aad31d04db358217c9c2aff99d30015680edf6456a8708ce377f00025f4"
-        },
-        {
           "name": "domestical-duties-v4-vol-1.epub",
-          "bytes": 514790,
-          "sha256": "5f18d37e7b502cf1a3265499f340d68b3c7602880338947fc747d83b0c05322b"
-        },
-        {
-          "name": "domestical-duties-v4-cover-vol-2-front.png",
-          "bytes": 131319,
-          "sha256": "9876a3d875c03b360a1ac2d37b8cef66b12da3d09abc13566230228d36bc8c38"
+          "bytes": 514707,
+          "sha256": "8487cde8e8da3583b0dcc35520c91ee16166271a6f51df12636a6c77f9687b6e"
         },
         {
           "name": "domestical-duties-v4-vol-2.epub",
-          "bytes": 621826,
-          "sha256": "3ccc0ce787d3d6c8e946d5dd510b6198de040fb1ea4ff43011b11c4204953f6e"
-        },
-        {
-          "name": "domestical-duties-v4-cover-vol-3-front.png",
-          "bytes": 111862,
-          "sha256": "8965f16a555bbb402f60c9e59f8e17eee57d7391dffe858b7ab17841a8e4f09a"
+          "bytes": 621742,
+          "sha256": "6e0a0ed8884af46da3cb5f260d55bdc8bdd18e6c329821f4871bd1c950c3286c"
         },
         {
           "name": "domestical-duties-v4-vol-3.epub",
-          "bytes": 500505,
-          "sha256": "c7667c9ea584089a2fbeecb9d9b7986c042bc41ab4e69f5f6d5fb37f866f5c00"
-        },
-        {
-          "name": "domestical-duties-v4-cover-vol-4-front.png",
-          "bytes": 110478,
-          "sha256": "8945748145be9b3657b2aefaab0a4e860e8aa1a7ea34d601804fb8f1c4b29d17"
+          "bytes": 500420,
+          "sha256": "6013899a8902f7ab4957f9bfbc5dc36baff4d15b32bffc3424890d92685ef7ca"
         },
         {
           "name": "domestical-duties-v4-vol-4.epub",
-          "bytes": 456753,
-          "sha256": "18598a378d8343ca6a335937420e7c7cb608aa0bd617141d4c48034d5d14f386"
+          "bytes": 456669,
+          "sha256": "d13d8d23ba0982865f7b51a5fff3e3dae664df54712a7c53bbf3e020166869ab"
         },
         {
           "name": "domestical-duties-v4-vol-1-reader.html",
-          "bytes": 1087984,
-          "sha256": "165af94e0b67e984c1f243a6f57b16cf0b9cc7831f52da556e603d2d4f0dfad2"
+          "bytes": 1087735,
+          "sha256": "f2d161cfd62fca5385f7c56cc2471465f94e1f91116aeb79294609a701019494"
         },
         {
           "name": "domestical-duties-v4-vol-1-compare.html",
@@ -5440,8 +5542,8 @@
         },
         {
           "name": "domestical-duties-v4-vol-2-reader.html",
-          "bytes": 1376150,
-          "sha256": "5e84da6f80c803711b6ec91a6abf4ea884f7333524825f33e1b440b4016bd101"
+          "bytes": 1375901,
+          "sha256": "0ae492daebbebe5c144a84afa920451c667b2901c9b604c637cb4cfc8c350323"
         },
         {
           "name": "domestical-duties-v4-vol-2-compare.html",
@@ -5450,8 +5552,8 @@
         },
         {
           "name": "domestical-duties-v4-vol-3-reader.html",
-          "bytes": 1038427,
-          "sha256": "9f7b1340b59e86da2a171873cf826c25a5d87b94d0ad1f7494377a2dacb5cf67"
+          "bytes": 1038178,
+          "sha256": "e3af27bb775ccb3a79567da91608119f0b3fa132ae9ce35b56c274cf962bf33f"
         },
         {
           "name": "domestical-duties-v4-vol-3-compare.html",
@@ -5460,8 +5562,8 @@
         },
         {
           "name": "domestical-duties-v4-vol-4-reader.html",
-          "bytes": 892300,
-          "sha256": "55aefce45f3517420282a4069a64c07bc83ed43a8059c2cebfc8981a0dcb9012"
+          "bytes": 892051,
+          "sha256": "e90f6ca8354cb6a7064b7ddb05af085ee0969832cb03a776cc857491857744dc"
         },
         {
           "name": "domestical-duties-v4-vol-4-compare.html",
@@ -5554,11 +5656,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "domestical-duties-v1-vol-1-modern.pdf",
           "bytes": 3316108,
-          "sha256": "1f03310322e2fe1dcd3f8e4772493c9d674919353468953a505759793bdf212a",
+          "sha256": "88e9b453e4022c232533754ab3fb00797f52f1106f5e21d8c4e9a0ad9c3f8728",
           "print": {
             "pages": 235,
             "width": 5.5,
@@ -5568,7 +5671,7 @@
         {
           "name": "domestical-duties-v1-vol-2-modern.pdf",
           "bytes": 4248274,
-          "sha256": "f4d4ff20c42929c258c5d6342d2fa256779ceaf91da9037cba1cffebeec3df43",
+          "sha256": "5f85ab2e090525020e30f62f8ef726bd186558625786809ff6765f8ee4f7e012",
           "print": {
             "pages": 350,
             "width": 5.5,
@@ -5578,7 +5681,7 @@
         {
           "name": "domestical-duties-v1-vol-3-modern.pdf",
           "bytes": 2899095,
-          "sha256": "c4626ea503b392f92c462ec44a93ff9e0099e642e10730b9408e1990e183c803",
+          "sha256": "c3fee83ac82e404108a2416c1a1aa3ca190d3d4016f0a0846efa89a058bf399e",
           "print": {
             "pages": 234,
             "width": 5.5,
@@ -5588,7 +5691,7 @@
         {
           "name": "domestical-duties-v1-vol-4-modern.pdf",
           "bytes": 2295486,
-          "sha256": "38c962a9ced5109cac6a813814e1f5ba417aefcfb6eccd01ddeaed7bbc81834c",
+          "sha256": "3d09efada49499118baab35ac6fc325845e2bdeddb558cc4812e110a152e0bbe",
           "print": {
             "pages": 179,
             "width": 5.5,
@@ -5598,7 +5701,7 @@
         {
           "name": "domestical-duties-v1-cover-vol-1-modern.pdf",
           "bytes": 137442,
-          "sha256": "94184c0f34734e810d99f8e9d90671d7b367ad1708730bebd835fb48a51ce0b0",
+          "sha256": "ce3349d176f0dd242cac20c5a76d6355fe90bdf0dc10b4718b1c37e9fc3e8601",
           "wrap": {
             "spine": 0.589,
             "color": "#ede9d4",
@@ -5610,7 +5713,7 @@
         {
           "name": "domestical-duties-v1-cover-vol-2-modern.pdf",
           "bytes": 137263,
-          "sha256": "518c6fbb63569164bb39581462a8e175807d3df5eaf0740be3d6ea0fed3b1166",
+          "sha256": "d0a7aad102540b463ccc7ed42f745d2695ace435cea8f82c0107328ac4e69785",
           "wrap": {
             "spine": 0.848,
             "color": "#e9e2ca",
@@ -5622,7 +5725,7 @@
         {
           "name": "domestical-duties-v1-cover-vol-3-modern.pdf",
           "bytes": 135359,
-          "sha256": "ffdc065ad31c531ebb3136a838b3b4c347d5e0b8580d387a3f0c0729416bc08d",
+          "sha256": "19f596fce5b66e25c795a2e8bfbfcd6b6ed43c5ce5d5821b86e87f52490d49c2",
           "wrap": {
             "spine": 0.587,
             "color": "#e2dbbe",
@@ -5634,7 +5737,7 @@
         {
           "name": "domestical-duties-v1-cover-vol-4-modern.pdf",
           "bytes": 135893,
-          "sha256": "d288539c09ab8d76ba436ab5625061b3c9710d7a762f6db7a33397f0cb6d3361",
+          "sha256": "7ae57a0180748a0dd91f02defe045dca5a57ae4d9977ce2817e3ec14537fc53b",
           "wrap": {
             "spine": 0.463,
             "color": "#ddd3b3",
@@ -5650,8 +5753,8 @@
         },
         {
           "name": "domestical-duties-v1-vol-1-modern.epub",
-          "bytes": 520924,
-          "sha256": "c6849ae96fe16070417a3d1bba9f7ec8ad79afc9c52623cc44f2c8db02975e8d"
+          "bytes": 520758,
+          "sha256": "f4957c97bd6e7827162b351d6044287519ef7c9c2ea0ebd9f42bf2a0e27e175f"
         },
         {
           "name": "domestical-duties-v1-cover-vol-2-modern-front.png",
@@ -5660,8 +5763,8 @@
         },
         {
           "name": "domestical-duties-v1-vol-2-modern.epub",
-          "bytes": 628735,
-          "sha256": "48878f4fb9e159a19489b04c7c5dc398b0335a579015ccab1a01a45bb897e777"
+          "bytes": 628641,
+          "sha256": "40c6b3ee4076101722d173aacaa5e04a02c1b61c6bc5f7862673754a399594ba"
         },
         {
           "name": "domestical-duties-v1-cover-vol-3-modern-front.png",
@@ -5670,8 +5773,8 @@
         },
         {
           "name": "domestical-duties-v1-vol-3-modern.epub",
-          "bytes": 506802,
-          "sha256": "edb357e258e1a474d2638e90aa2156108a2bce3b1904b227fcfbf73a5b8a36c4"
+          "bytes": 506705,
+          "sha256": "379d362036f570ce01a32c12800addac05d639826fc198c51e2d45f2c4a0823e"
         },
         {
           "name": "domestical-duties-v1-cover-vol-4-modern-front.png",
@@ -5680,28 +5783,28 @@
         },
         {
           "name": "domestical-duties-v1-vol-4-modern.epub",
-          "bytes": 461611,
-          "sha256": "5b9b81cd742df4b3781cb94b56fbf15e005c4a445a7ce4a41f56888442eee32d"
+          "bytes": 461505,
+          "sha256": "c5c5d291ef883e0f33f4e59a015cb4a816d76aa6395530c56abe24831e6f0cfd"
         },
         {
           "name": "domestical-duties-v1-vol-1-modern-reader.html",
-          "bytes": 1095213,
-          "sha256": "f5751a0e5144ca0fc0d94fbf67aaafdc38bba74b382c3ac58cfe505dd5e49a06"
+          "bytes": 1094264,
+          "sha256": "dd6168006339215ba832e1e7d5c56355762dde4ec9f2db16d1a3af636d725b43"
         },
         {
           "name": "domestical-duties-v1-vol-2-modern-reader.html",
-          "bytes": 1385967,
-          "sha256": "132a89baf29b0c7339b2151343c486be5263cdb9b64926f5aae070ec90757d1b"
+          "bytes": 1385668,
+          "sha256": "a1b0fe29456f66059d33d911fb3a34ca4e01e875f585abb1574235f02dfae385"
         },
         {
           "name": "domestical-duties-v1-vol-3-modern-reader.html",
-          "bytes": 1046732,
-          "sha256": "9449c5fb6dee70ef88ecdbd7ab31b31cfed1b7405006a0768da04813f11bbb6c"
+          "bytes": 1046433,
+          "sha256": "655b789df39623614032dd97873edd7370c66f1c6feed5f93e33f788e1d2e671"
         },
         {
           "name": "domestical-duties-v1-vol-4-modern-reader.html",
-          "bytes": 896753,
-          "sha256": "5961e9f670836aba3c8eab5832f2b2af26fbf04f68529701d3087e4be7c2039d"
+          "bytes": 896304,
+          "sha256": "e8522afb93accf4c0e3ca09531a843c6607b213c89590843cf35b876a071aa8b"
         },
         {
           "name": "domestical-duties-v1-cover-vol-1-modern-back.webp",
@@ -5824,11 +5927,12 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.3
       },
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "christian-economy-v5.pdf",
           "bytes": 996510,
-          "sha256": "15ace557626abf50ef3db4f27840804e5da8485fe68956562766967a9d02edd8",
+          "sha256": "6e08cbeef4c936985188bc6440a71c80e377f65771ec8d05ada3bd1436e9910b",
           "print": {
             "pages": 124,
             "width": 5.5,
@@ -5838,7 +5942,7 @@
         {
           "name": "christian-economy-v5-cover.pdf",
           "bytes": 2923387,
-          "sha256": "475d61cc177011c15ca2b1baf5ed0bf22544ba31e04b2ce60e60221a6a2df1a0",
+          "sha256": "c6a4c90aa978a4d6d32ff421b90ecf134168cf8931c15174046d3a2c7bb8657c",
           "wrap": {
             "spine": 0.339,
             "color": "#eadee3",
@@ -5853,19 +5957,14 @@
           "sha256": "d0ad1560dce88f7f9c22f3e967db9fc9cd1d945a9b34f986ea13d9bfab7250c8"
         },
         {
-          "name": "christian-economy-v5-cover-front.png",
-          "bytes": 842918,
-          "sha256": "d0ad1560dce88f7f9c22f3e967db9fc9cd1d945a9b34f986ea13d9bfab7250c8"
-        },
-        {
           "name": "christian-economy-v5.epub",
-          "bytes": 1141830,
-          "sha256": "e197196d73e6fa58377a7520ad900b74795a4577fa9d6d34ff505c6ae3738c1d"
+          "bytes": 1141746,
+          "sha256": "467722638654a5e3dde937d4c2f43b27a57a36084b3108d8d2d4e3cffcbdca3a"
         },
         {
           "name": "christian-economy-v5-reader.html",
-          "bytes": 1635339,
-          "sha256": "7304dcf0a928f9fe73bfbd9cd3346d7fd6822436b9f2c30ac04288f711b6e0f8"
+          "bytes": 1635090,
+          "sha256": "d8bd9a132174a5fccc324e11ac1b9c8408a150d7b7cebadb63d90ce7b6f04f0e"
         },
         {
           "name": "christian-economy-v5-compare.html",
@@ -5913,11 +6012,12 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
+      "built_with": "adopted from R2",
       "files": [
         {
           "name": "christian-economy-v1-modern.pdf",
           "bytes": 934687,
-          "sha256": "4f933e295f0acc28229e32fa7100b7e22293b6236618f7dfd1ddcc509679f3a1",
+          "sha256": "7f17023988d8eefa7e5e431f8e9efc1e7aaf8899501bd1a644909389328c44f3",
           "print": {
             "pages": 124,
             "width": 5.5,
@@ -5927,7 +6027,7 @@
         {
           "name": "christian-economy-v1-cover-modern.pdf",
           "bytes": 1622204,
-          "sha256": "26aa02a9a2d09a68947cc98304b76cbcd9e1a755f18767b5305a22030651ae4f",
+          "sha256": "de06478f08ae6773c2256b0cbe48169a826a5fcf5af23fe5748699a8ad0c6649",
           "wrap": {
             "spine": 0.339,
             "color": "#e9dde2",
@@ -5943,13 +6043,13 @@
         },
         {
           "name": "christian-economy-v1-modern.epub",
-          "bytes": 1144219,
-          "sha256": "6b670c172c6e8a538ef3c6666c82c030ea9ac5b9e12d5527c23c14b44f5c89f9"
+          "bytes": 1144121,
+          "sha256": "afa7e2e8030a5cb410b283de81cb7147319b1bed4f5090cf9c87054dda39459e"
         },
         {
           "name": "christian-economy-v1-modern-reader.html",
-          "bytes": 1636862,
-          "sha256": "2d4d790b563a92869f1f3f20667ec1689f7d263650c2e86c0090b1a8c15ce989"
+          "bytes": 1636588,
+          "sha256": "f9b475b3155d04001e9126e852d38f715885a8e9dcd77af41cc7f7e20f9214c7"
         },
         {
           "name": "christian-economy-v1-cover-modern-back.webp",
