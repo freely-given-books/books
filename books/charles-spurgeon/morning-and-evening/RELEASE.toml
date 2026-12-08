@@ -41,3 +41,11 @@ url = "https://books.google.com/books?id=tddf9C4dlUMC"
 [[witness]]
 description = "Tesseract and archive.org's OCR of other New York copies, voters in the transcription (2026-12-06): work/morning-and-evening/transcription*/REPORT.md"
 url = "https://archive.org/details/eveningbyevenin00spur"
+
+[modern]
+# Its own summary: the book's speaks of the first text as transcribed, which the Modern is not.
+summary = "Spurgeon's Morning by Morning and Evening by Evening in modern English, from the first text of 1866 and 1868: every reading whole, his voice kept, Scripture from the Berean Standard Bible and plural you marked you⁺; one ebook day by day, two paperbacks."
+# The Classic version whose text it follows.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []
