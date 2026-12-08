@@ -62,7 +62,9 @@
   trim-width: 6in,
   trim-height: 9in,
   ink: if style == "edge" { gold } else { cream },
-  accent: gold,
+  // the rules and the Modern English label: near-black with the lettering (gold was faint on the
+  // pale-to-mid sky)
+  accent: if style == "fade" { dark } else { gold },
   label: rgb("#F1E8D2"),
   paper: navy,
   epigraph: epigraph,
