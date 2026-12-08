@@ -89,6 +89,12 @@ for book in "$@"; do
     git push origin "$tag"
 done
 
+# make commits the release on the local stable: start it from the published one, so a
+# checkout that did not make the last releases (2026.12.07: stable still at 2026.11.24.2)
+# does not build on an old base that GitHub then refuses as not a fast-forward
+if git rev-parse -q --verify origin/stable >/dev/null; then
+    git branch -q -f stable origin/stable
+fi
 out=$(./fgb release make "${make_opts[@]}" | tee /dev/stderr)
 name=$(echo "$out" | sed -n 's/^release \([0-9.]*\): .*/\1/p')
 [ -n "$name" ] || die "no release was made"
