@@ -16,7 +16,7 @@ The reverend and learned author of this book has received strength from God (lik
 
 #v(1em)
 
-#align(right)[#smallcaps[Stanley Gower].#footnote[A Puritan divine of considerable eminence, and a member of the Westminster Assembly. He was at first minister of Brampton Bryan, Herefordshire. Later he was a minister at Dorchester, where he seems to have been alive about 1660. — #smallcaps[Ed].]]
+#align(right)[#smallcaps[Stanley Gower].]
 
 #smallcaps[Christian Reader],
 
@@ -30,4 +30,4 @@ When, on earth, the blood can be without the water and the Spirit, — can bear 
 
 #v(1em)
 
-#align(right)[#smallcaps[Richard Byfield].#footnote[Richard Byfield was ejected by the Act of Uniformity from Long Ditton, in the county of Surrey. Besides some sermons and tracts, he was the author of a quarto volume, “The Doctrine of the Sabbath Vindicated,” etc. He suffered suspension and sequestration for four years for not reading the Book of Sports. He was a member of the Westminster Assembly. During the time of Cromwell, a dispute arose between him and the patron of the parish, Sir John Evelyn, about the repairs of the church. Cromwell brought them together, succeeded in reconciling them, and, to cement the reconciliation, generously advanced £100, half of the sum needed for the repairs. Byfield did not know Owen, even by name, when he gave his recommendation to this work. It was then of some importance to our author that he should have the sanction of Byfield’s name; and the favor is repaid when the latter owes most of his own reputation with posterity to the support he gave to the young and rising theological author of his day. — #smallcaps[Ed].]]
+#align(right)[#smallcaps[Richard Byfield].]
