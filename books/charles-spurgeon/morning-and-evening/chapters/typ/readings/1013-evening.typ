@@ -10,7 +10,7 @@ Whose love can this be which is as mighty as the conqueror of monarchs, the dest
 
 #quote[“For every drop of crimson blood \
 #h(1em)Thus shed to make me live, \
-Oh. wherefore, wherefore have not I \
+O wherefore, wherefore have not I \
 #h(1em)A thousand lives to give?”]
 
 Why should I despair of loving Jesus with a love as strong as death? He deserves it: I desire it. The martyrs felt such love, and they were but flesh and blood; then why not I? They mourned their weakness, and yet out of weakness were made strong. Grace gave them all their unflinching constancy — there is the same grace for me. Jesus, lover of my soul, shed abroad such love, even Thy love in my heart, this evening.

@@ -32,6 +32,8 @@ VERSE_LINEBREAKS = True     # verse line by line, as printed
 # ordinary case in the reading text (EDITION-RULES 3, drop-cap words), the orig layer as printed.
 DROP_CAP_CASE = "opening"
 DROP_CAP_NAMES = ("Christ", "Christian")  # "A CHRISTIAN should" (Feb 11 am)
+# another word, not a spelling (card #235, 12-07: Nov 26 pm "O Ziona", a printer's slip for Zion)
+EMENDATION_PAIRS = {("ziona", "zion"), ("tarshish", "nineveh")}
 SMALLCAPS = "smallcaps"
 SMALLCAPS_PHRASES = [tuple(e) if isinstance(e, list) else e
                      for e in json.loads((HERE / "smallcaps.json").read_text(encoding="utf-8"))]
