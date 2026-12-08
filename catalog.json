@@ -1,6 +1,6 @@
 {
-  "release": "2026.12.07.2",
-  "colophon": "0.75.0",
+  "release": "2026.12.08",
+  "colophon": "0.77.1",
   "books": [
     {
       "book": "1689-baptist-confession/1689-baptist-confession",
@@ -777,8 +777,8 @@
         },
         {
           "name": "morning-and-evening-v1-daily.html",
-          "bytes": 1517794,
-          "sha256": "04bc128ed9bf9022d16691b53d6ea3e4140ea6c1f499adf8858f798c1073e271"
+          "bytes": 1520444,
+          "sha256": "172564fa77f5cb794edecb9a52f32df01f4b41698068a3682b9eba936acb8a64"
         },
         {
           "name": "morning-and-evening-v1-cover-vol-1-back.webp",
@@ -902,8 +902,8 @@
         },
         {
           "name": "morning-and-evening-v1-modern-daily.html",
-          "bytes": 1522182,
-          "sha256": "66c0ed00df46dcaacb48ecf7e317ec39307e40a173fbcb3a2a749f08950056e0"
+          "bytes": 1524832,
+          "sha256": "0a8e721ec4076b7ec1370f2ec630d73362e02d73fcc0981824becc6ebf683a8a"
         },
         {
           "name": "morning-and-evening-v1-cover-vol-1-modern-back.webp",
@@ -1831,6 +1831,96 @@
           }
         },
         {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-1-reader.html",
+          "bytes": 1100824,
+          "sha256": "55652a7e74d32007e29b732088f39ee9d655a19a8b252f9218cb8a42e22be68f"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-1-compare.html",
+          "bytes": 1509947,
+          "sha256": "8236edb12a9f0c7971f8bd43a8d346b0de202d2b2f63185def4ac8cef403d756"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-1-parallel.html",
+          "bytes": 1620412,
+          "sha256": "27c4db7dc4744080f52170674f8f3867eba10b516e892ef2001beb22b1bad041"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-2-reader.html",
+          "bytes": 1294928,
+          "sha256": "2be976c8cf2f4f20cecff798f17b80ca05aecec1544a952e74eda34f93a8d21b"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-2-compare.html",
+          "bytes": 2010511,
+          "sha256": "5bad4ed5616825c26dbc0f2ae26874fbee732ac074d0a72a821507a29b642e89"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-2-parallel.html",
+          "bytes": 2166837,
+          "sha256": "9c58e694edd591e457ad0eddf479289b7f4b755174da7e9b139b306261eef68c"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-3-reader.html",
+          "bytes": 1016516,
+          "sha256": "e999458ff0c4dc5ef9a33ffdb095d0c6b7802ae8e065c869bb17508adbad3732"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-3-compare.html",
+          "bytes": 1254259,
+          "sha256": "efdf1b0b196c2da8cfca7c55d61663c21c807e79ba23c316183c1fe88f77d4ae"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-3-parallel.html",
+          "bytes": 1408520,
+          "sha256": "840ea5e556df6f3f4d5cdc72c7375cfc7785e09cb05182d0b7c73c8b2e5df7b8"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-4-reader.html",
+          "bytes": 1278553,
+          "sha256": "ede0ea7de5eb3598d5e8798662e2cc728a2d71cff29e92887259857aac14cf44"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-4-compare.html",
+          "bytes": 1928611,
+          "sha256": "575e153673aebc0acd121649b7a377283759120c54f4203c935d2f09a9cc65a6"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-4-parallel.html",
+          "bytes": 2161422,
+          "sha256": "054568d2758c1c47dac6d0ab397816d14a4b9f5d4d9d054334ab0e9307d08c61"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-5-reader.html",
+          "bytes": 1174969,
+          "sha256": "30a4f903d85d8104a4ae2442b1496f3d9a31f3a32ddddc3f91b9fc374ef54fce"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-5-compare.html",
+          "bytes": 1628545,
+          "sha256": "f30ae49d5bf5863a52090b33282627bbaff27a1e03fc318178a9b269213342bc"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-5-parallel.html",
+          "bytes": 1949711,
+          "sha256": "42c72cbce7cf4ebebf2d24b6f2f2d818ba169654da816d5a35a1ac10eeb975fb"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-6-reader.html",
+          "bytes": 1095918,
+          "sha256": "36a93d74ed0b4542b5fd8268ae74a67f2f45b41e69de18aba38823c309ce6ed0"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-6-compare.html",
+          "bytes": 1472218,
+          "sha256": "1b8196aae8aa2c0a62e27b4dc74b932b5f2249bcee4fe719e239fd510e32e334"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-6-parallel.html",
+          "bytes": 1748154,
+          "sha256": "ab6afaa37eb678d78037c95d32f2c5a0b849742e5c8be92b9c844dcda3580125"
+        },
+        {
           "name": "institutes-of-the-christian-religion-v1-cover-vol-1-back.webp",
           "bytes": 46054,
           "sha256": "01cef4bd9a34ccf7b30fbf9691e865ef9f794c581361aa5141d86c92ac2140f9"
@@ -2139,6 +2229,36 @@
           "name": "institutes-of-the-christian-religion-v1-institutes-vol-6-modern.epub",
           "bytes": 569325,
           "sha256": "f7beb7e154800266000b0c55576511a8594f70b05148547f00059e005484e595"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1-institutes-vol-1-modern-reader.html",
+          "bytes": 1112501,
+          "sha256": "365a7cc0be534b4900149cddb90f2e3b6064b9335068aee0f6369924d1bb5d7d"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1-institutes-vol-2-modern-reader.html",
+          "bytes": 1301676,
+          "sha256": "e7d0e949631993002a1550a2b97f4f71df0fdb29541fc6db6c88ed5c112ba73f"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1-institutes-vol-3-modern-reader.html",
+          "bytes": 1006178,
+          "sha256": "4b20b7fa34f9e337963e70153e157c2ef3a555ee562c10ce5159962a46e40663"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1-institutes-vol-4-modern-reader.html",
+          "bytes": 1258598,
+          "sha256": "caaa872ea4600f2f873e4b89ff64a147629dc004eef95eeb80dee4f65a5d3cc9"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1-institutes-vol-5-modern-reader.html",
+          "bytes": 1178673,
+          "sha256": "e15c7c5930a3969c750620f30739b0a3cd573aa39883213ad659fdbaa183165d"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v1-institutes-vol-6-modern-reader.html",
+          "bytes": 1097514,
+          "sha256": "c073eeba94e9b4b72208348358a51ec1cbf59a5ec05a612ad6a42bc06ba42a3f"
         },
         {
           "name": "institutes-of-the-christian-religion-v1-cover-vol-1-modern-back.webp",
@@ -2810,18 +2930,18 @@
       "folder": "the-death-of-death",
       "title": "The Death of Death in the Death of Christ",
       "author": "John Owen",
-      "version": "v3.1",
-      "lulu_revision": 3,
+      "version": "v4",
+      "lulu_revision": 4,
       "summary": "Owen's Death of Death in the Death of Christ in William Goold's text, as CCEL gives it, with CCEL's slips corrected against Goold's printing and Owen's own wording, chiefly his quotations of Scripture, restored from the 1648 first edition.",
       "signed_off": {
-        "tag": "john-owen/the-death-of-death/v3.1",
-        "commit": "7956f951339bda8ed212bc141fcf2cb796e32fbe",
-        "date": "2026-12-05",
+        "tag": "john-owen/the-death-of-death/v4",
+        "commit": "64f0676d05b4c7261a6c90dd53d84f4e7adc2e53",
+        "date": "2026-12-08",
         "signer": "Courtney",
-        "note": "Print: the same as v3, page for page (Lulu revision 3).\n\nSource refactor for the Modern edition; output identical to v3",
+        "note": "",
         "signature_verified": true
       },
-      "carried": true,
+      "carried": false,
       "template": "fgbooks 0.14.0",
       "sources": [
         {
@@ -2843,84 +2963,84 @@
       ],
       "coverage": {
         "words": 191818,
-        "form": 1893,
+        "form": 1887,
         "grammar": 45,
-        "wording": 853,
-        "added": 165,
-        "removed": 375,
-        "by_editor": 4720,
+        "wording": 842,
+        "added": 156,
+        "removed": 363,
+        "by_editor": 4714,
         "by_machine": 49,
         "gaps": 0,
         "restored": 0,
         "open": 0,
         "notes_added": 0,
-        "notes_dropped": 0,
-        "unchanged": 98.5,
+        "notes_dropped": 17,
+        "unchanged": 98.6,
         "form_pct": 1.0,
         "grammar_pct": 0.0,
         "wording_pct": 0.4
       },
       "built_with": {
-        "downloads": "adopted from R2",
-        "print": "adopted from R2"
+        "colophon": "0.77.1",
+        "typst": "typst 0.15.1 (9dfd3a08)"
       },
       "files": [
         {
-          "name": "the-death-of-death-v3-cover-front.png",
+          "name": "the-death-of-death-v4-cover-front.png",
           "bytes": 91557,
           "sha256": "4688ab205877695c296d76b0f1d778e4d05780601030c2f7ef76e89b128f59ec"
         },
         {
-          "name": "the-death-of-death-v3.1.epub",
-          "bytes": 636630,
-          "sha256": "d8b1c5632142a12d078677ed30b0b5761314a16a0a481ddb00fa6b135fc3e85f"
+          "name": "the-death-of-death-v4-cover.pdf",
+          "bytes": 125331,
+          "sha256": "fa231b32f4b54f3537c1883fdbd9031189f75dc939d721b6e8e77d2ceb11d1b5",
+          "wrap": {
+            "spine": 1.128,
+            "color": "#222c32",
+            "back": "the-death-of-death-v4-cover-back.webp",
+            "spine_image": "the-death-of-death-v4-cover-spine.webp",
+            "front": "the-death-of-death-v4-cover-front.webp"
+          }
         },
         {
-          "name": "the-death-of-death-v3.pdf",
-          "bytes": 2609154,
-          "sha256": "cc9ce114cf46cac4297eb8a0f09957e51859ed56ea3ce24f74abe370b1c3d0fe",
+          "name": "the-death-of-death-v4.epub",
+          "bytes": 632519,
+          "sha256": "6c191e09b7fb4a7dd2c9e8b6c01eedff170aca84354512b8b4a6fa6789f176b0"
+        },
+        {
+          "name": "the-death-of-death-v4.pdf",
+          "bytes": 2573015,
+          "sha256": "b84b147d1e67be3dc333f79a5b959afd828b13d55815eb8a0e2ad24b7c9be5bf",
           "print": {
-            "pages": 476,
+            "pages": 474,
             "width": 5.5,
             "height": 8.5
           }
         },
         {
-          "name": "the-death-of-death-v3-cover.pdf",
-          "bytes": 125340,
-          "sha256": "718c8e82cac2b5c2b5a07fb6a40f513b43e78450cf48f46c1dd2191204c81bd5",
-          "wrap": {
-            "spine": 1.132,
-            "color": "#232d33",
-            "back": "the-death-of-death-v3-cover-back.webp",
-            "spine_image": "the-death-of-death-v3-cover-spine.webp",
-            "front": "the-death-of-death-v3-cover-front.webp"
-          }
+          "name": "the-death-of-death-v4-reader.html",
+          "bytes": 1296585,
+          "sha256": "c27e97665a689fccb4a3f2923054fcf084b612cf33bb9b9d9d91aacb63e95268"
         },
         {
-          "name": "the-death-of-death-v3.1-reader.html",
-          "bytes": 1306362,
-          "sha256": "4e5d658c5207f309ddcf85caa5c68d13d2993451b3a0d4f9c7f5f3cc32ab3930"
+          "name": "the-death-of-death-v4-compare.html",
+          "bytes": 2931541,
+          "sha256": "04de4979b8e3f21afb8c17a89245bd135c26cb9ddac49a5f8c9879022dfe16bb"
         },
         {
-          "name": "the-death-of-death-v3.1-compare.html",
-          "bytes": 2940686,
-          "sha256": "901a9882f28e19a728c4980bc9d50a472fba361c53d9fdade670a21ab6d37fd2"
-        },
-        {
-          "name": "the-death-of-death-v3-cover-back.webp",
+          "name": "the-death-of-death-v4-cover-back.webp",
           "bytes": 19804,
           "sha256": "c5fa4435a77bfd39b93621908d39139a6d91cb0850f918793323d4b8af44a8aa"
         },
         {
-          "name": "the-death-of-death-v3-cover-spine.webp",
-          "bytes": 6870,
-          "sha256": "ca746d67545cadb0ae5ed4ed6fd957a1152fecde676a78496dbb71e065e67136"
+          "name": "the-death-of-death-v4-cover-spine.webp",
+          "bytes": 6830,
+          "sha256": "d4481f0003e748f9e786ddd9436649c0cdf016d79a21fcab6948d243c498820f"
         },
         {
-          "name": "the-death-of-death-v3-cover-front.webp",
-          "bytes": 35648,
-          "sha256": "b63c27ac646724f78f6e63804973224c88bf24f04e3f628d04b323d6c903619b"
+          "name": "the-death-of-death-v4-cover-front.webp",
+          "bytes": 35660,
+          "sha256": "48b6a205f0f59345aa65b8062a775c9262e8946b8b4ccdbdd241c6d9c498298c"
         }
       ]
     },
@@ -2931,16 +3051,16 @@
       "folder": "the-death-of-death",
       "title": "The Death of Death in the Death of Christ (Modern English)",
       "author": "John Owen",
-      "version": "v1",
-      "lulu_revision": 1,
+      "version": "v2",
+      "lulu_revision": 2,
       "summary": "Owen's Death of Death in Modern English, the whole book: the dedication, the attestations and To the Reader, Books I-IV (the end of the death of Christ and what the Father, Son and Holy Spirit each did, the objections answered; the proper end and effect of that death, impetration and application; then the arguments against universal redemption, from the covenant, the role Christ took on, redemption, reconciliation, satisfaction and merit; then Book IV, the objections answered from Scripture and from reason, the chief arguments for the general ransom taken up one by one), and the two appendices (the testimonies of the ancients and the answer on Mr Sprigge).",
-      "based_on": "v3",
+      "based_on": "v4",
       "signed_off": {
-        "tag": "john-owen/the-death-of-death/modern/v1",
-        "commit": "7956f951339bda8ed212bc141fcf2cb796e32fbe",
-        "date": "2026-12-05",
+        "tag": "john-owen/the-death-of-death/modern/v2",
+        "commit": "64f0676d05b4c7261a6c90dd53d84f4e7adc2e53",
+        "date": "2026-12-08",
         "signer": "Courtney",
-        "note": "Based on: the Classic v3 (john-owen/the-death-of-death/v3).",
+        "note": "Based on: the Classic v4 (john-owen/the-death-of-death/v4).",
         "signature_verified": true
       },
       "carried": false,
@@ -2948,59 +3068,62 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.77.1",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
       "files": [
         {
-          "name": "the-death-of-death-v1-modern.pdf",
-          "bytes": 2661137,
-          "sha256": "0f90a20b1111a648e163ee4fc34acde9c8db015382372f6fe6d8398b94ceec5b",
+          "name": "the-death-of-death-v2-cover-modern-front.png",
+          "bytes": 93434,
+          "sha256": "443220e7a7726c66201d909854258992b5cb38794dd2483c8ee885e7776c0b2c"
+        },
+        {
+          "name": "the-death-of-death-v2-cover-modern.pdf",
+          "bytes": 128217,
+          "sha256": "621dd363bf6b2c77b88dccdfe99570bbb78a8aafb26eb25f8c1664818ac1a282",
+          "wrap": {
+            "spine": 1.128,
+            "color": "#232d33",
+            "back": "the-death-of-death-v2-cover-modern-back.webp",
+            "spine_image": "the-death-of-death-v2-cover-modern-spine.webp",
+            "front": "the-death-of-death-v2-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "the-death-of-death-v2-modern.epub",
+          "bytes": 634586,
+          "sha256": "0a60dbc5a68f7a0c5fbbf1c6ad55a67980d75fdaa1e0e24aa37c78594b85fbdc"
+        },
+        {
+          "name": "the-death-of-death-v2-modern.pdf",
+          "bytes": 2627300,
+          "sha256": "c7fdeb49c6cdc6907d92669616937c25319f8cf7a866c88112ebc20283180cc0",
           "print": {
-            "pages": 476,
+            "pages": 474,
             "width": 5.5,
             "height": 8.5
           }
         },
         {
-          "name": "the-death-of-death-v1-cover-modern.pdf",
-          "bytes": 128226,
-          "sha256": "4070670da74d4d1aec3349412b3d233c4704b67d34050fa34f6eaf5fec236752",
-          "wrap": {
-            "spine": 1.132,
-            "color": "#232d33",
-            "back": "the-death-of-death-v1-cover-modern-back.webp",
-            "spine_image": "the-death-of-death-v1-cover-modern-spine.webp",
-            "front": "the-death-of-death-v1-cover-modern-front.webp"
-          }
+          "name": "the-death-of-death-v2-modern-reader.html",
+          "bytes": 1294069,
+          "sha256": "68a17676668230fa58dbe29e81e09271866b026553c28199844a4d2c99ced7fb"
         },
         {
-          "name": "the-death-of-death-v1-cover-modern-front.png",
-          "bytes": 93434,
-          "sha256": "443220e7a7726c66201d909854258992b5cb38794dd2483c8ee885e7776c0b2c"
-        },
-        {
-          "name": "the-death-of-death-v1-modern.epub",
-          "bytes": 638141,
-          "sha256": "26bdbf3c523197298ed1df6f31a7744d49594ca6da6b962acb6077b94720c798"
-        },
-        {
-          "name": "the-death-of-death-v1-modern-reader.html",
-          "bytes": 1302525,
-          "sha256": "d52e5ab0f76b91ce47e4c60de2542d782f80072a9b2bedc95d27f224ef5a532a"
-        },
-        {
-          "name": "the-death-of-death-v1-cover-modern-back.webp",
+          "name": "the-death-of-death-v2-cover-modern-back.webp",
           "bytes": 19664,
           "sha256": "c30bc815fa2862ae79c28947beba2c3e11a8c5ea134e0a61295fcb93dfe93e3c"
         },
         {
-          "name": "the-death-of-death-v1-cover-modern-spine.webp",
-          "bytes": 8556,
-          "sha256": "aac32355769e04975ba88b5894972b63b0d1dc5b33c8d63e3513bc9bfcd5b77f"
+          "name": "the-death-of-death-v2-cover-modern-spine.webp",
+          "bytes": 8450,
+          "sha256": "8cb1b0eb6d474a0c984f41c627632611b8cd27e421ca8684bc56fe3c5fe4ce18"
         },
         {
-          "name": "the-death-of-death-v1-cover-modern-front.webp",
-          "bytes": 37366,
-          "sha256": "347762260cab12ffc900abe628d2ab91f39cc70b11100528c53113724697df92"
+          "name": "the-death-of-death-v2-cover-modern-front.webp",
+          "bytes": 37346,
+          "sha256": "cec0870e4d383fe97e4fe1c7f0e7b695402dbbf567b8366898d2618da7fa2fe3"
         }
       ]
     },

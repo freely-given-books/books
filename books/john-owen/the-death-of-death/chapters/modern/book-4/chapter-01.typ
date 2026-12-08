@@ -59,7 +59,7 @@ Mundus sumitur,
       + Ipsa corruptione.
       + Sede corruptionis.
       + Terrena conditione.
-    + Maledictionis.#footnote[The following is a translation of the above scheme:—The #emph[World] is taken, I. Subjectively, 1. Universally. 2. Partially; for (1.) The visible heaven. (2.) The habitable earth. II. Adjunctively, in respect of, 1. The inhabitants, and that, — (1.) Collectively for the whole. (2.) Distributively; for, — \[1.\] Any. \[2.\] Many. (3.) Specifically, — \[1.\] The good, or elect. \[2.\] The wicked, or reprobate. (4.) Indefinitely, or in common. (5.) Restrictively, or by synecdoche; for, — \[1.\] The chief. \[2.\] The Romans. 2. The accidents; (1.) Of corruption. \[1.\] Corruption itself. \[2.\] The seat of corruption. \[3.\] The earthly condition. (2.) Of the curse. — #smallcaps[Ed].]
+    + Maledictionis.#footnote[In English: the #emph[World] is taken, I. Subjectively, 1. Universally. 2. Partially; for (1.) The visible heaven. (2.) The habitable earth. II. Adjunctively, in respect of, 1. The inhabitants, and that, — (1.) Collectively for the whole. (2.) Distributively; for, — \[1.\] Any. \[2.\] Many. (3.) Specifically, — \[1.\] The good, or elect. \[2.\] The wicked, or reprobate. (4.) Indefinitely, or in common. (5.) Restrictively, or by synecdoche; for, — \[1.\] The chief. \[2.\] The Romans. 2. The accidents; (1.) Of corruption. \[1.\] Corruption itself. \[2.\] The seat of corruption. \[3.\] The earthly condition. (2.) Of the curse.]
 
 All these distinctions in the use of the word are made out in the following observations:—
 
