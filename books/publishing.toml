@@ -18,6 +18,10 @@
 #         2026-11-29). A Modern English edition takes its book's year, description
 #         and tags unless its own table gives them.
 #   description  a sentence or two for readers (not the edition summary)
+#   audio_ready  true: the editor calls this edition's wording final, ready for
+#         books.freely.giving to record as an audiobook (site.json "audioReady"; any
+#         later text change means re-recording). Unset: false, as every book is now
+#         (card #236, 2026-12-07). A Modern English edition has its own, never its book's.
 #   tags  the site's tags; unset = ["classic"]
 #   The site's sync uses year, description and tags only for a book new to the
 #   site (the owner's own values win after that), so a book should have them
