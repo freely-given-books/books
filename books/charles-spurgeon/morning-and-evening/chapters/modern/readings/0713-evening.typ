@@ -1,0 +1,9 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[July 13 ◆ Evening][July 13]
+
+#text-line[#emph[“When I cry to You, then my enemies will turn back. This I know: God is for me.”]]
+
+#text-ref[Psalm 56:9]
+
+It is impossible for any human speech to express the full meaning of this delightful phrase, “#emph[God is for me].” He was “for us” before the worlds were made; He was “for us,” or He would not have given His well-beloved Son; He was “for us” when He struck the only-begotten, and laid the full weight of His wrath on Him — He was “for #emph[us],” though He was against #emph[Him]\; He was “for us” when we were ruined in the fall — He loved us in spite of everything; He was “for us” when we were rebels against Him, and with a high hand were defying Him; He was “for us,” or He would not have brought us humbly to seek His face. He has been “for us” in many struggles; we have been summoned to encounter hosts of dangers; we have been assailed by temptations from without and within — how could we have remained unharmed to this hour if He had not been “for us”? He is “for us” with all the infinity of His being; with all the omnipotence of His love; with all the infallibility of His wisdom; arrayed in all His divine attributes, He is “for us” — eternally and immutably “for us”; “for us” when those blue skies are rolled up like a worn-out garment; “for us” throughout eternity. And because He is “for us,” the voice of prayer will always ensure His help. “#emph[When I cry to You, then my enemies will turn back].” This is no uncertain hope, but a well-grounded assurance — “#emph[this I know].” I will direct my prayer to You, and will look up for the answer, assured that it will come, and that my enemies will be defeated, for “God is for me.” O believer, how happy you are with the King of kings on your side! How safe with such a Protector! How sure your cause, pleaded by such an Advocate! If God is for you, who can be against you?

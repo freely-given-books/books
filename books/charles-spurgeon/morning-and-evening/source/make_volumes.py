@@ -5,7 +5,7 @@
 morning-and-evening-vol-1.typ  Morning by Morning: its preface, then the 366 morning readings
 morning-and-evening-vol-2.typ  Evening by Evening: its preface, then the 366 evening readings
 morning-and-evening-vol-1-modern.typ  the Modern English Morning by Morning, from chapters/modern
-                               (the Evening's Modern comes later: then vol-2-modern the same way)
+morning-and-evening-vol-2-modern.typ  the Modern English Evening by Evening, the same way
 
 The TEI and chapters/typ hold the book in day order (the ebook's order); each volume includes
 its own half. The page design is reading.typ.
@@ -19,8 +19,9 @@ PAGEFIT = {
     # the Morning preface ended with its dateline alone on its last page (stage 3, p. 6)
     1: {"chapters/typ/front/preface-morning.typ": "-0.01em"},
     2: {},
-    # the Modern English volume 1 (chapters/modern)
+    # the Modern English volumes (chapters/modern)
     "1-modern": {},
+    "2-modern": {},
 }
 MONTHS = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
 
@@ -53,9 +54,10 @@ HEAD = """#import "@local/fgbooks:0.15.0": *
 """
 
 
-# the Modern English volumes made so far: (volume, half, title, subtitle (card #231), year)
+# the Modern English volumes: (volume, half, title, subtitle (cards #231, #238), year)
 MODERN = [
     (1, "morning", "Morning by Morning", "Daily Readings for the Family or for Private Prayer", "1866"),
+    (2, "evening", "Evening by Evening", "Evening Readings for the Family or for Private Prayer", "1868"),
 ]
 # the front note (MODERN-ENGLISH-RULES.md §7.8), its capitals clause for this book: God's pronouns
 # are capitalized throughout, in quotations too, whatever the BSB's case (card #233)
