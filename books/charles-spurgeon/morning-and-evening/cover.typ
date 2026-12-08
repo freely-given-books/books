@@ -44,6 +44,8 @@
 // cover(): the Classic's (below); cover-modern.typ calls it with the Modern English label
 #let cover(
   edition: none,
+  // Morning by Morning's own (cover-vol-1.typ); cover-modern.typ passes the Modern's
+  subtitle: [Daily Readings for the Family or the Closet],
   epigraph: [The morning is the gate of the day, and should be well guarded with prayer.],
   epigraph-source: [From the Preface to Morning by Morning],
 ) = plate-cover(
@@ -57,7 +59,7 @@
   title: if style == "edge" { edged[Morning] } else if style == "fade" { ing[Morn] } else [Morning],
   tail: if style == "edge" { edged(w: 0.5pt)[and Evening] } else if style == "fade" { eve } else [and Evening],
   title-size: 40pt,
-  subtitle: if style == "edge" { edged(w: 0.25pt)[Daily Readings] } else if style == "fade" { text(fill: dark)[Daily Readings] } else [Daily Readings],
+  subtitle: if style == "edge" { edged(w: 0.25pt, subtitle) } else if style == "fade" { text(fill: dark, subtitle) } else { subtitle },
   author: if style == "edge" { edged(w: 0.3pt)[C. H. Spurgeon] } else if style == "fade" { text(fill: dark)[C. H. Spurgeon] } else [C. H. Spurgeon],
   spine-title: [Morning and Evening],
   spine-author: [Spurgeon],
