@@ -28,10 +28,18 @@
 #include "chapters/typ/epistle-dedicatory.typ"
 
 #metadata[Two Attestations] <short>
-#include "chapters/typ/attestations.typ"
+// page fit: a short last page / a note off its page; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/typ/attestations.typ"
+]
 
 #metadata[To the Reader] <short>
-#include "chapters/typ/to-the-reader.typ"
+// page fit: a short last page / a note off its page; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.005em)
+  #include "chapters/typ/to-the-reader.typ"
+]
 
 = Book I
 
