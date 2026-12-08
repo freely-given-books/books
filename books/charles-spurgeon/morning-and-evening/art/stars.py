@@ -10,6 +10,7 @@ Positions are computed (RA/Dec -> altitude/azimuth), not drawn by eye. --k is pi
 so the mountains stand some degrees high and hide what is behind them. --x places the belt.
 The sky is found in the coloured image itself: above the first strong line in each column.
 No moon: an evening crescent stands in the west, and this view faces east.
+With --setting: facing west on a spring evening, Orion going down, head to the right (north).
 """
 import math
 import sys
@@ -110,10 +111,11 @@ def altaz(ra_h, dec_d, lst_h):
 
 # find the sidereal time at which the belt (Alnilam) stands at belt_alt, rising
 lst = None
+setting = "--setting" in args  # Orion going down in the west (a spring evening) instead of rising
 for i in range(0, 2400):
     t = i / 100
     a, z = altaz(5.6036, -1.202, t)
-    if z < 180 and a >= belt_alt:
+    if (not setting and z < 180 and a >= belt_alt) or (setting and z > 180 and a <= belt_alt):
         lst = t
         break
 a0, z0 = altaz(5.6036, -1.202, lst)
@@ -163,6 +165,9 @@ light = np.clip(core + halo, 0, 1)
 # fade stars toward the afterglow near the ridge
 fade = np.clip((ridge[None, :] - yy) / (0.04 * H), 0, 1) ** 0.8
 light *= (sky * fade)[..., None]
+if "--dark-only" in args:
+    # a sky that runs from day to night (the combined cover): stars only where it is dark
+    light *= np.clip((0.62 - sm) / 0.25, 0, 1)[..., None]
 out = 1 - (1 - rgb) * (1 - light)  # screen
 Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8)).save(dst)
 Image.fromarray((sky * 255).astype(np.uint8)).resize((W // 4, H // 4)).save(dst.with_name(dst.stem + "-sky.png"))

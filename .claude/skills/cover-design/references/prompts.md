@@ -229,6 +229,116 @@ shining gold. Colours clear but gentle, the white of the paper still showing
 through; no new lines, no texture, no border, no text.
 ```
 
+**Morning and Evening** (Spurgeon, 2026-12-07, card #243: "The morning is the gate of the
+day", Preface). Two paperbacks and a combined ebook from one scene: the gate open at dawn
+(Morning by Morning), shut at night (Evening by Evening), and one day east to west (the
+ebook). A first try with hedges, a cartoon sun with ruled rays and a bird was rejected as
+congested ("GPT kind of sucks at suns"); the editor asked for a large fence, mountains close,
+the astronomy behind them. The engraving:
+
+```
+A wide, open wooden farm gate standing open in a long, sturdy post-and-rail
+fence that crosses the whole picture from side to side. The gate swings open
+toward the viewer, inviting the eye through it along a short grassy track.
+Close behind the fence, steep mountains rise near at hand, their ridgeline
+strong and simple against the sky, a few rocks and scattered pines on the
+lower slopes. Nothing else: an open, quiet, uncluttered scene with plenty of
+space.
+
+Composition: tall portrait, 2:3. The gate sits in the middle of the image,
+slightly below centre; the mountain ridge runs across a little above the
+middle. The top third is completely empty sky, with no sun, no moon, no stars,
+no birds and no clouds, because a title and sky will be added there. The
+bottom sixth is plain grass with little detail, because a small emblem will
+go there. No people, no animals, no buildings.
+
+Style: 19th-century steel engraving, light and open: fine black ink linework
+with sparing cross-hatching, mostly white paper, shading only where needed to
+show form, in the manner of Victorian book illustration, black ink on plain
+white paper, crisp lines. The sky left pure white paper. No colour, no grey
+wash, no glow, no light rays, no paper texture, no vignette shading, no
+border, no text, no signature.
+```
+
+The braces must run from the bottom of the hinge post up to the latch end (the first try had
+them backwards). Gate edits, the leaves selected (each redraws the whole picture a little:
+same composition, trees and hatching differ in detail):
+
+```
+Redraw these two gate leaves closed: the two leaves swung shut so they meet in the middle of the
+opening, each still hung on its own post on the same hinges, the path running up to the closed
+gates. Each leaf keeps five rails and one diagonal brace running from the bottom of its hinge post
+up to the top of its latch end. An iron latch where the two leaves meet. No post, stake or upright
+in the middle of the opening: the two leaves meet each other. Same engraving style and line weight
+as the rest of the picture. Change nothing else.
+```
+```
+Redraw this gate leaf closed: swung shut across the right half of the opening, in line with the
+fence, still hung on its own post on the same hinges, its free end standing free in the middle of
+the opening with a small iron latch on it. No post, stake or upright in the middle of the opening.
+Five rails and one diagonal brace running from the bottom of its hinge post up to the top of its
+latch end. The left gate stays wide open. Same engraving style and line weight as
+the rest of the picture. Change nothing else.
+```
+That put a stake in the middle; "no post in the middle" on its own made ChatGPT open the gate
+again. What worked: the stake alone selected on that try,
+```
+Remove this short post from the middle of the opening. The closed gate's own end stays as it is, its free end standing in the opening with nothing beside it, held shut by an iron drop bolt running down from its lower rail into the ground. Show the grass and path behind where the post was. Change nothing else.
+```
+
+Colour: ChatGPT colours far better than Claude's tint ("you're weak at colors"), and here its
+colouring is used as it is, no transfer (there is no approved line copy of the edited
+versions). The dawn and evening colourings came back on the wrong gates; the gates were then
+edited on the coloured pictures, selected only:
+```
+Hand-colour this engraving as a Victorian colourist would, with soft transparent watercolour
+washes laid under the black lines; keep every line exactly as it is and change nothing in the
+drawing. Early morning just before sunrise, the sun still hidden behind the mountains: no sun, no
+rays, no light beams. The sky pale clear blue overhead, warming through soft cream to a warm gold
+and apricot glow low along the ridge. The snowy peaks catching the first light, their tops a
+delicate rose-gold, the shadowed faces cool blue-violet. The lower slopes and hills fresh
+green-grey, the pine trees deep green, the rocks warm grey. The fence and gates weathered silver-grey
+wood with warm brown in the shadows, the iron hinges dark. The path pale sandy earth, the grass
+tufts dewy green. Colours clear but gentle, the white of the paper still showing through; no new
+lines, no stars, no moon, no birds, no texture, no border, no text.
+```
+```
+Recolour this picture for late evening, the sun long set; keep every line, the gates and the
+mountains exactly as they are, and keep the same soft hand-coloured watercolour style. No sun, no
+rays, no light beams. The sky a deep clear night blue overhead, lightening to a dusky violet and a
+last faint rose afterglow just above the ridge. Leave the sky clean and even: no stars, no moon, no
+clouds. The snowy peaks in cool moonlit blue-grey, a little lighter on their upper faces. The hills
+dark blue-green, the pines deep green-black, the rocks slate grey. The closed gates and fence
+weathered wood in cool grey-brown, the iron latch and hinges dark. The path and grass in soft blue
+shadow. Colours deep but still transparent, the lines clearly readable everywhere; no new lines,
+no texture, no border, no text.
+```
+```
+Close these two gates: swing both leaves shut so they meet in the middle of the opening, each still hung on its own post on the same hinges, an iron latch where they meet. Each leaf keeps five rails and one diagonal brace running from the bottom of its hinge post up to the top of its latch end. No post, stake or upright in the middle. Same lines and the same evening colours as the rest. Change nothing else.
+```
+```
+Open these two gates: swing both leaves wide open toward the viewer, each still hung on its own post on the same hinges, the path running through the open gateway. Each leaf keeps five rails and one diagonal brace running from the bottom of its hinge post up to the top of its latch end. Same lines and the same morning colours as the rest. Change nothing else.
+```
+The ebook's, on the left-open, right-shut drawing:
+```
+Hand-colour this engraving as a Victorian colourist would, with soft transparent watercolour
+washes laid under the black lines; keep every line exactly as it is and change nothing in the
+drawing. One sky passing from morning on the left to night on the right, as if the whole day were
+seen at once. On the left, dawn: pale blue overhead warming to gold and apricot low along the
+ridge. Across the middle, over the highest peak, a soft dusk of rose and lavender. On the right,
+night: deep clear blue overhead, a little violet near the ridge. The change smooth and gradual
+across the whole width, no hard edges or bands. No sun, no rays, no light beams, no stars, no
+moon, no clouds. The land follows the sky: the left side's snow and hills in warm morning light,
+rose-gold tops and fresh green-grey slopes, the open left gate weathered silver-grey wood; the right
+side's snow and hills in cool blue-grey shadow, the closed right gate cool grey-brown. Colours
+clear but gentle, the white of the paper still showing through; no new lines, no texture, no
+border, no text.
+```
+No stars or moon in any prompt: they are laid on afterwards from their real places
+(`art/stars.py`, RA/Dec to altitude and azimuth from London; `--setting` for a west-facing
+sky, `--dark-only` for a sky that runs from day to night, `--clear` boxes so no star sits
+behind the type; `art/venus.py` for the morning star).
+
 ## Marks and devices: woodcut, not engraving
 
 Fine hatching fills in at a quarter inch, so the press's marks are woodcut
