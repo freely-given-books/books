@@ -118,7 +118,11 @@
 #include "chapters/modern/book-3/chapter-05.typ"
 
 #metadata[Reconciliation] <short>
-#include "chapters/modern/book-3/chapter-06.typ"
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/modern/book-3/chapter-06.typ"
+]
 
 #metadata[The Satisfaction of Christ] <short>
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
