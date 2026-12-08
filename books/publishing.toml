@@ -50,6 +50,13 @@ volume_descriptions = [
   "Evening by Evening (1868): Charles Spurgeon's readings for every evening of the year, a short meditation on a verse of Scripture for each day, in its first text.",
 ]
 lulu = ["", ""]
+# books.freely.giving: the two paperbacks as books of their own (the editor, 2026-12-07), each
+# marked an edition of the site's own Morning and Evening (Michael's; editions side by side were
+# his idea, 2026-12-08), which stays its copy; our one ebook (no PDF) is not sent there yet
+site_books = [
+  { volume = 1, title = "Morning by Morning", slug = "morning-by-morning", year = 1866, edition_of = "morning-and-evening" },
+  { volume = 2, title = "Evening by Evening", slug = "evening-by-evening", year = 1868, edition_of = "morning-and-evening" },
+]
 
 ["charles-spurgeon/morning-and-evening/modern"]
 # the Modern English edition's own (the Classic's speak of the first text as transcribed); year as the book's
@@ -59,6 +66,11 @@ volume_descriptions = [
   "Evening by Evening in modern English: Charles Spurgeon's readings for every evening of the year, a short meditation on a verse of Scripture for each day.",
 ]
 lulu = ["", ""]
+# books.freely.giving, as the Classic's: each paired with its Classic by its set
+site_books = [
+  { volume = 1, title = "Morning by Morning (Modern English)", slug = "morning-by-morning-modern", set = "morning-by-morning", year = 1866, edition_of = "morning-and-evening" },
+  { volume = 2, title = "Evening by Evening (Modern English)", slug = "evening-by-evening-modern", set = "evening-by-evening", year = 1868, edition_of = "morning-and-evening" },
+]
 
 ["john-bunyan/grace-abounding"]
 year = 1666
