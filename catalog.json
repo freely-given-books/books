@@ -1,6 +1,6 @@
 {
-  "release": "2026.12.07",
-  "colophon": "0.74.1",
+  "release": "2026.12.07.2",
+  "colophon": "0.75.0",
   "books": [
     {
       "book": "1689-baptist-confession/1689-baptist-confession",
@@ -776,6 +776,11 @@
           "sha256": "50fd50d22d8835a23dc8d7d2957ab3889a37d6223944a9377d5901f233a6dfbb"
         },
         {
+          "name": "morning-and-evening-v1-daily.html",
+          "bytes": 1517794,
+          "sha256": "04bc128ed9bf9022d16691b53d6ea3e4140ea6c1f499adf8858f798c1073e271"
+        },
+        {
           "name": "morning-and-evening-v1-cover-vol-1-back.webp",
           "bytes": 16828,
           "sha256": "32622e2c35fe9aa033dbb5c80f2b7c0332965011ebd5962d8b6cd2b436ee9643"
@@ -894,6 +899,11 @@
           "name": "morning-and-evening-v1-modern-reader.html",
           "bytes": 5085530,
           "sha256": "5cc3e46baaf3cc47af41dfb05a80aac7fea6103803c2a523073b8797bb9235cb"
+        },
+        {
+          "name": "morning-and-evening-v1-modern-daily.html",
+          "bytes": 1522182,
+          "sha256": "66c0ed00df46dcaacb48ecf7e317ec39307e40a173fbcb3a2a749f08950056e0"
         },
         {
           "name": "morning-and-evening-v1-cover-vol-1-modern-back.webp",

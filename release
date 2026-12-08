@@ -89,10 +89,33 @@ for book in "$@"; do
     git push origin "$tag"
 done
 
+# make commits the release on the local stable: start it from the published one, so a
+# checkout that did not make the last releases (2026.12.07: stable still at 2026.11.24.2)
+# does not build on an old base that GitHub then refuses as not a fast-forward
+if git rev-parse -q --verify origin/stable >/dev/null; then
+    git branch -q -f stable origin/stable
+fi
 out=$(./fgb release make "${make_opts[@]}" | tee /dev/stderr)
 name=$(echo "$out" | sed -n 's/^release \([0-9.]*\): .*/\1/p')
 [ -n "$name" ] || die "no release was made"
 dir="dist/release/$name"
+
+# Every book in the release needs its page copy on the site (commonwealpress src/data/books.ts on
+# main: year, hook, description, topics), or the site's build stops (2026-12-07: Morning and
+# Evening was released without it and the site would have shown "0" for its year). Checked
+# here, before anything is published: merge the site's entry first.
+site_copy=$(gh api -H "Accept: application/vnd.github.raw" \
+    repos/freely-given-books/commonwealpress/contents/src/data/books.ts) \
+    || { undo; die "could not read the site's src/data/books.ts (above): not published"; }
+missing=$(SITE_COPY="$site_copy" python3 - "$dir/site.json" <<'EOF'
+import json, os, sys
+site = json.load(open(sys.argv[1]))
+copy = os.environ["SITE_COPY"]
+slugs = sorted({e["book"].split("/")[1] for e in site["books"] + site.get("print_volumes", [])})
+print(" ".join(s for s in slugs if f'slug: "{s}"' not in copy))
+EOF
+)
+[ -z "$missing" ] || { undo; die "no page copy on the site for: $missing. Add each to commonwealpress src/data/books.ts (year, hook, description, topics, kind, level), merge it, then run ./release again: not published"; }
 
 echo
 read -r -p "Publish release $name (push stable, sign and push tag $name, GitHub release)? [y/N] " ok || ok=

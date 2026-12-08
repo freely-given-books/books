@@ -1,4 +1,4 @@
-# Freely Given Books: release 2026.12.07
+# Freely Given Books: release 2026.12.07.2
 
 Get it: `git clone --recursive -b stable https://github.com/freely-given-books/books.git`, then `./fgb build`.
 
@@ -22,7 +22,7 @@ git diff --stat <author>/<book>/vN stable -- books/<author>/<book>   # that edit
 sha256sum -c SHA256SUMS                                         # the downloads
 ```
 
-Built with colophon 0.74.1.
+Built with colophon 0.75.0.
 
 | Book | Author | Edition | Version | Signed off |
 | --- | --- | --- | --- | --- |
@@ -198,7 +198,7 @@ Spurgeon's Morning by Morning (1866) and Evening by Evening (1868) in their firs
 - witness: Morning by Morning, London: Passmore and Alabaster, 1866 (Google Books Fec_AAAAcAAJ, its OCR text): the wording where it differs from New York's <https://books.google.com/books?id=Fec_AAAAcAAJ>
 - witness: Evening by Evening, London: Passmore and Alabaster, 1868, "Fifteenth Thousand" (Google Books tddf9C4dlUMC, its OCR text): the wording where it differs from New York's <https://books.google.com/books?id=tddf9C4dlUMC>
 - witness: Tesseract and archive.org's OCR of other New York copies, voters in the transcription (2026-12-06): work/morning-and-evening/transcription*/REPORT.md <https://archive.org/details/eveningbyevenin00spur>
-- files: `morning-and-evening-v1-cover-front.png`, `morning-and-evening-v1-cover-vol-1-front.png`, `morning-and-evening-v1-cover-vol-1.pdf`, `morning-and-evening-v1-cover-vol-2-front.png`, `morning-and-evening-v1-cover-vol-2.pdf`, `morning-and-evening-v1-vol-1.pdf`, `morning-and-evening-v1-vol-2.pdf`, `morning-and-evening-v1.epub`, `morning-and-evening-v1-reader.html`, `morning-and-evening-v1-compare.html`, `morning-and-evening-v1-cover-vol-1-back.webp`, `morning-and-evening-v1-cover-vol-1-spine.webp`, `morning-and-evening-v1-cover-vol-1-front.webp`, `morning-and-evening-v1-cover-vol-2-back.webp`, `morning-and-evening-v1-cover-vol-2-spine.webp`, `morning-and-evening-v1-cover-vol-2-front.webp`
+- files: `morning-and-evening-v1-cover-front.png`, `morning-and-evening-v1-cover-vol-1-front.png`, `morning-and-evening-v1-cover-vol-1.pdf`, `morning-and-evening-v1-cover-vol-2-front.png`, `morning-and-evening-v1-cover-vol-2.pdf`, `morning-and-evening-v1-vol-1.pdf`, `morning-and-evening-v1-vol-2.pdf`, `morning-and-evening-v1.epub`, `morning-and-evening-v1-reader.html`, `morning-and-evening-v1-compare.html`, `morning-and-evening-v1-daily.html`, `morning-and-evening-v1-cover-vol-1-back.webp`, `morning-and-evening-v1-cover-vol-1-spine.webp`, `morning-and-evening-v1-cover-vol-1-front.webp`, `morning-and-evening-v1-cover-vol-2-back.webp`, `morning-and-evening-v1-cover-vol-2-spine.webp`, `morning-and-evening-v1-cover-vol-2-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
@@ -218,7 +218,7 @@ Spurgeon's Morning by Morning and Evening by Evening in modern English, from the
 - print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
 - its text follows the Classic v1
 - sign-off note: Based on: the Classic v1 (charles-spurgeon/morning-and-evening/v1).
-- files: `morning-and-evening-v1-cover-modern-front.png`, `morning-and-evening-v1-cover-vol-1-modern.pdf`, `morning-and-evening-v1-cover-vol-2-modern.pdf`, `morning-and-evening-v1-modern.epub`, `morning-and-evening-v1-vol-1-modern.pdf`, `morning-and-evening-v1-vol-2-modern.pdf`, `morning-and-evening-v1-modern-reader.html`, `morning-and-evening-v1-cover-vol-1-modern-back.webp`, `morning-and-evening-v1-cover-vol-1-modern-spine.webp`, `morning-and-evening-v1-cover-vol-1-modern-front.webp`, `morning-and-evening-v1-cover-vol-2-modern-back.webp`, `morning-and-evening-v1-cover-vol-2-modern-spine.webp`, `morning-and-evening-v1-cover-vol-2-modern-front.webp`
+- files: `morning-and-evening-v1-cover-modern-front.png`, `morning-and-evening-v1-cover-vol-1-modern.pdf`, `morning-and-evening-v1-cover-vol-2-modern.pdf`, `morning-and-evening-v1-modern.epub`, `morning-and-evening-v1-vol-1-modern.pdf`, `morning-and-evening-v1-vol-2-modern.pdf`, `morning-and-evening-v1-modern-reader.html`, `morning-and-evening-v1-modern-daily.html`, `morning-and-evening-v1-cover-vol-1-modern-back.webp`, `morning-and-evening-v1-cover-vol-1-modern-spine.webp`, `morning-and-evening-v1-cover-vol-1-modern-front.webp`, `morning-and-evening-v1-cover-vol-2-modern-back.webp`, `morning-and-evening-v1-cover-vol-2-modern-spine.webp`, `morning-and-evening-v1-cover-vol-2-modern-front.webp`
 
 ## Grace Abounding to the Chief of Sinners
 
