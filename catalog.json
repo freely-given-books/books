@@ -1,6 +1,6 @@
 {
-  "release": "2026.12.08",
-  "colophon": "0.77.1",
+  "release": "2026.12.08.2",
+  "colophon": "0.77.2",
   "books": [
     {
       "book": "1689-baptist-confession/1689-baptist-confession",
@@ -777,8 +777,8 @@
         },
         {
           "name": "morning-and-evening-v1-daily.html",
-          "bytes": 1520444,
-          "sha256": "172564fa77f5cb794edecb9a52f32df01f4b41698068a3682b9eba936acb8a64"
+          "bytes": 1525760,
+          "sha256": "25e6d5cd27db6c589713545741146418bf53d8bd34969635a47d3b4c003f771d"
         },
         {
           "name": "morning-and-evening-v1-cover-vol-1-back.webp",
@@ -902,8 +902,8 @@
         },
         {
           "name": "morning-and-evening-v1-modern-daily.html",
-          "bytes": 1524832,
-          "sha256": "0a8e721ec4076b7ec1370f2ec630d73362e02d73fcc0981824becc6ebf683a8a"
+          "bytes": 1530148,
+          "sha256": "86a56c24115abab9c4a54c7c8b6b1e0a8c302760fca3c813510d33e705fafe61"
         },
         {
           "name": "morning-and-evening-v1-cover-vol-1-modern-back.webp",
@@ -1842,8 +1842,8 @@
         },
         {
           "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-1-parallel.html",
-          "bytes": 1620412,
-          "sha256": "27c4db7dc4744080f52170674f8f3867eba10b516e892ef2001beb22b1bad041"
+          "bytes": 1622108,
+          "sha256": "807524d5f38b2ac4aa6ee264799d3234c038e0f03bfde26b7af9b38d2504b542"
         },
         {
           "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-2-reader.html",
@@ -1857,8 +1857,8 @@
         },
         {
           "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-2-parallel.html",
-          "bytes": 2166837,
-          "sha256": "9c58e694edd591e457ad0eddf479289b7f4b755174da7e9b139b306261eef68c"
+          "bytes": 2168533,
+          "sha256": "8f8a7b9c017cb944965905dbf8e5566c21797adcac2a55de8ed7934d77c2abfb"
         },
         {
           "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-3-reader.html",
@@ -1872,8 +1872,8 @@
         },
         {
           "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-3-parallel.html",
-          "bytes": 1408520,
-          "sha256": "840ea5e556df6f3f4d5cdc72c7375cfc7785e09cb05182d0b7c73c8b2e5df7b8"
+          "bytes": 1410216,
+          "sha256": "46fbe2a8a01264887e0c183d6f9535a8d80f43bab8a57ad5409e4d297bf1cf63"
         },
         {
           "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-4-reader.html",
@@ -1887,8 +1887,8 @@
         },
         {
           "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-4-parallel.html",
-          "bytes": 2161422,
-          "sha256": "054568d2758c1c47dac6d0ab397816d14a4b9f5d4d9d054334ab0e9307d08c61"
+          "bytes": 2163118,
+          "sha256": "a6f1e69628f541ba0dd455c925b3b6c9611e9664da0085ac8d271c0c82643fdd"
         },
         {
           "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-5-reader.html",
@@ -1902,8 +1902,8 @@
         },
         {
           "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-5-parallel.html",
-          "bytes": 1949711,
-          "sha256": "42c72cbce7cf4ebebf2d24b6f2f2d818ba169654da816d5a35a1ac10eeb975fb"
+          "bytes": 1951407,
+          "sha256": "7c0115beb52932a84a16fae58fa00e54ce9083441228732f252934d9ab1607cc"
         },
         {
           "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-6-reader.html",
@@ -1917,8 +1917,8 @@
         },
         {
           "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-6-parallel.html",
-          "bytes": 1748154,
-          "sha256": "ab6afaa37eb678d78037c95d32f2c5a0b849742e5c8be92b9c844dcda3580125"
+          "bytes": 1749850,
+          "sha256": "2f7e7c6f3fee044bcea47ba232326722b6d2f5a6315a37b07fb6af26758cd990"
         },
         {
           "name": "institutes-of-the-christian-religion-v1-cover-vol-1-back.webp",

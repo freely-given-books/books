@@ -1,4 +1,4 @@
-# Freely Given Books: release 2026.12.08
+# Freely Given Books: release 2026.12.08.2
 
 Get it: `git clone --recursive -b stable https://github.com/freely-given-books/books.git`, then `./fgb build`.
 
@@ -22,7 +22,7 @@ git diff --stat <author>/<book>/vN stable -- books/<author>/<book>   # that edit
 sha256sum -c SHA256SUMS                                         # the downloads
 ```
 
-Built with colophon 0.77.1.
+Built with colophon 0.77.2.
 
 | Book | Author | Edition | Version | Signed off |
 | --- | --- | --- | --- | --- |
