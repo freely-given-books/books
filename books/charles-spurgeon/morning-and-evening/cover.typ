@@ -28,6 +28,12 @@
 // Morn and Eve, the old short words, dark; "ing" and "ning" light (the editor, 2026-12-07: a
 // fade across the n of Evening was tried and "takes away from the morn and eve")
 #let eve = [#text(fill: dark)[and Eve]#text(fill: light)[ning]]
+// the subtitle: dark over the dawn, turning light where it runs into the night (the sky behind it
+// falls through 0.45 at about 0.65 of the title box, art/combined.jpg); --input sub=words keeps
+// it dark and sets only its last words light, as the title's endings
+#let sub-style = sys.inputs.at("sub", default: "turn")
+#let sub-line(body) = block(width: 5in, above: 0pt, below: 0pt, align(center, text(
+  fill: gradient.linear((dark, 0%), (dark, 62%), (light, 74%), (light, 100%)), body)))
 
 // the spine and back (never printed; the ebook shows the front): the dawn edge's colours
 #let ground = (
@@ -59,7 +65,7 @@
   title: if style == "edge" { edged[Morning] } else if style == "fade" { ing[Morn] } else [Morning],
   tail: if style == "edge" { edged(w: 0.5pt)[and Evening] } else if style == "fade" { eve } else [and Evening],
   title-size: 40pt,
-  subtitle: if style == "edge" { edged(w: 0.25pt, subtitle) } else if style == "fade" { text(fill: dark, subtitle) } else { subtitle },
+  subtitle: if style == "edge" { edged(w: 0.25pt, subtitle) } else if style == "fade" { if type(subtitle) == array { [#text(fill: dark, subtitle.at(0))#text(fill: light, subtitle.at(1))] } else if sub-style == "turn" { sub-line(subtitle) } else { text(fill: dark, subtitle) } } else { subtitle },
   author: if style == "edge" { edged(w: 0.3pt)[C. H. Spurgeon] } else if style == "fade" { text(fill: dark)[C. H. Spurgeon] } else [C. H. Spurgeon],
   spine-title: [Morning and Evening],
   spine-author: [Spurgeon],
