@@ -22,9 +22,12 @@
 // as the shared script mixes `ink` for the subtitle).
 #let dark = rgb("#0B1230")
 #let light = rgb("#FFFDF6")
-// the editor's choice (2026-12-07): every word near-black over the dawn, only the "ing" of
-// Morning and Evening near-white, where they stand in the night
+// the editor's choice (2026-12-07): every word near-black over the dawn, only the endings near-white,
+// where they stand in the night
 #let ing(stem) = [#text(fill: dark, stem)#text(fill: light)[ing]]
+// Morn and Eve, the old short words, dark; "ing" and "ning" light (the editor, 2026-12-07: a
+// fade across the n of Evening was tried and "takes away from the morn and eve")
+#let eve = [#text(fill: dark)[and Eve]#text(fill: light)[ning]]
 
 // the spine and back (never printed; the ebook shows the front): the dawn edge's colours
 #let ground = (
@@ -52,7 +55,7 @@
   art: if style == "band" { place(dx: -0.125in, dy: 0.15in, band) },
   seal: press-seal,
   title: if style == "edge" { edged[Morning] } else if style == "fade" { ing[Morn] } else [Morning],
-  tail: if style == "edge" { edged(w: 0.5pt)[and Evening] } else if style == "fade" { ing[and Even] } else [and Evening],
+  tail: if style == "edge" { edged(w: 0.5pt)[and Evening] } else if style == "fade" { eve } else [and Evening],
   title-size: 40pt,
   subtitle: if style == "edge" { edged(w: 0.25pt)[Daily Readings] } else if style == "fade" { text(fill: dark)[Daily Readings] } else [Daily Readings],
   author: if style == "edge" { edged(w: 0.3pt)[C. H. Spurgeon] } else if style == "fade" { text(fill: dark)[C. H. Spurgeon] } else [C. H. Spurgeon],
