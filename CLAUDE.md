@@ -162,7 +162,12 @@ first (`./fgb release record BOOK`, filled in, merged), and its site data in
 printing) and a reader's `description`, per volume too for a book in volumes
 (`volume_descriptions`). The `site` gate refuses an edition without them
 (colophon 0.66.0), because books.freely.giving builds a new book's page from
-them. The steps by hand:
+them. Every book in a release also needs its page copy on commonwealpress.org
+(`src/data/books.ts` on that repository's main: year, hook, description, topics):
+`./release` reads it from GitHub after `make` and stops, publishing nothing, for a
+book without it, and the site's build stops too (2026-12-08; Morning and Evening
+went out without it and the site showed its year as 0). Write the entry when the
+book's draft goes up, and merge it before the release. The steps by hand:
 
 ```sh
 ./fgb release                 # done / held back / not signed off, per book
