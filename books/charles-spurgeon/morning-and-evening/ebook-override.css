@@ -1,0 +1,54 @@
+/* Morning and Evening: the ebook after the print volumes' design (reading.typ). */
+
+/* a month's part page */
+h2 {
+  page-break-after: always;
+  break-after: page;
+  text-align: center;
+  letter-spacing: 0.2em;
+  hyphens: none;
+  border-top: 1px solid;
+  border-bottom: 1px solid;
+  padding: 0.7em 0;
+  margin-top: 30vh;
+  margin-left: 1em;
+  margin-right: 1em;
+  margin-bottom: 0;
+}
+
+/* a reading: "January 1 ◆ Morning", each on a new page */
+h3 {
+  -webkit-column-break-before: always;
+  break-before: page;
+  text-align: center;
+  font-size: 1.2em;
+  font-weight: bold;
+  padding-top: 0.5em;
+  margin-bottom: 1em;
+}
+
+/* the verse line: the text in italics, its reference after it */
+div.epigraph {
+  text-align: center;
+  margin: 0 1em 1.4em;
+  hyphens: none;
+}
+div.epigraph p {
+  text-indent: 0;
+  text-align: center;
+  display: inline;
+}
+p.epigraph-text {
+  font-style: italic;
+}
+p.epigraph-ref::before {
+  content: " — ";
+}
+div.epigraph + p {
+  text-indent: 0;
+}
+
+/* Spurgeon's capital runs, in small capitals throughout */
+span.smallcaps {
+  font-variant: all-small-caps;
+}
