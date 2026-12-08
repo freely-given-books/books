@@ -12,8 +12,13 @@
 #let lead = 0.78
 
 // #chapter[January 1 ◆ Morning][January 1]: a reading's heading (colophon's review reads a #chapter line as the file title). The first argument is the
-// ebook's title; the print volumes set the second, the date alone.
-#let chapter(title, short) = {
+// ebook's title; the print volumes set the second, the date alone. The Modern English ebook is
+// made from these files by Typst's HTML export (tei_epub.py --chapters), so there the heading is
+// the first, as the Classic ebook's from the TEI ("January 1 ◆ Evening").
+#let chapter(title, short) = context if target() == "html" {
+  heading(level: 2, title)
+  v(1.3em)
+} else {
   pagebreak(weak: true)
   // a level-2 heading for the PDF's bookmarks, set as the design's one line
   heading(level: 2, outlined: true, bookmarked: true, short)

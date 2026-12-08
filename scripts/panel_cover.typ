@@ -209,6 +209,10 @@
   // and after the title on the spine.  Four volumes shelved together have to
   // be tellable apart end-on, so the spine carries it in either style.
   volume: none,
+  // the edition, for a second edition of the same book ([Modern English]): a small ruled
+  // label in capitals under the subtitle on the front and a mark after the title on the
+  // spine; the rest is the first edition's (MODERN-ENGLISH-RULES.md §8.5)
+  edition: none,
   pages: 200,
   // The paper caliper of spine-width(); unused now that the spine is Lulu's
   // formula, and kept so older cover files still compile.
@@ -385,6 +389,11 @@
         v(0.25in)
         line(length: 2.2in, stroke: 0.75pt + pal.rule)
       }
+      #if edition != none {
+        v(0.3in)
+        box(stroke: (top: 0.6pt + pal.rule, bottom: 0.6pt + pal.rule), inset: (x: 0.05in, y: 0.07in),
+          text(size: 8.5pt, tracking: 0.22em, fill: pal.rule, upper(edition)))
+      }
 
       #v(1fr)
       #text(size: 12pt, tracking: 0.15em, upper(author))
@@ -463,6 +472,12 @@
           if volume != none {
             h(0.6em)
             text(size: spine-title-size - 1pt, weight: "bold", volume)
+          }
+          if edition != none {
+            h(0.6em)
+            text(size: (spine-title-size - 1pt) * 0.6, fill: pal.rule)[#sym.diamond.filled]
+            h(0.6em)
+            text(size: spine-title-size - 3pt, tracking: 0.12em, fill: pal.rule, upper(edition))
           }
           h(1em)
           text(fill: pal.rule)[|]

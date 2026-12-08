@@ -51,6 +51,15 @@ volume_descriptions = [
 ]
 lulu = ["", ""]
 
+["charles-spurgeon/morning-and-evening/modern"]
+# the Modern English edition's own (the Classic's speak of the first text as transcribed); year as the book's
+description = "Charles Spurgeon's daily readings in modern English, a short meditation on a verse of Scripture for every morning and every evening of the year, from their first text of 1866 and 1868, every reading whole and in his own voice."
+volume_descriptions = [
+  "Morning by Morning in modern English: Charles Spurgeon's readings for every morning of the year, a short meditation on a verse of Scripture for each day.",
+  "Evening by Evening in modern English: Charles Spurgeon's readings for every evening of the year, a short meditation on a verse of Scripture for each day.",
+]
+lulu = ["", ""]
+
 ["john-bunyan/grace-abounding"]
 year = 1666
 description = "One of the most searching and honest spiritual autobiographies in the English language. John Bunyan recounts with piercing candor the story of his conversion — his years of wild youth, his years of agonizing doubt and temptation, and the slow, painful breaking of his soul by the grace of God. Written in Bedford jail, this book is not a polished memoir but a raw, numbered account of God's pursuit of a sinner. Bunyan's struggle with assurance, his terrors of conscience, his flashes of gospel comfort, and his final rest in Christ have brought strength to countless readers who have walked the same dark road.\n\nBunyan's enlarged text as CCEL gives it, with CCEL's slips and lost words corrected against the 1666 first edition and George Offor's 1855 edition."

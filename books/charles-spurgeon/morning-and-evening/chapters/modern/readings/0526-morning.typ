@@ -1,0 +1,9 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[May 26 ◆ Morning][May 26]
+
+#text-line[#emph[“Cast your burden upon the #smallcaps[Lord] and He will sustain you.”]]
+
+#text-ref[Psalm 55:22]
+
+Care, even when spent on proper objects, if carried to excess, has the nature of sin in it. The command to avoid anxious care is earnestly pressed on us by our Savior, again and again; it is repeated by the apostles; and it cannot be neglected without our falling into transgression; for the very essence of anxious care is imagining that we are wiser than God, and thrusting ourselves into His place to do for Him what He has undertaken to do for us. We try to think of what we imagine He will forget; we labor to take our weary burden on ourselves, as if He were unable or unwilling to carry it for us. Now this disobedience to His plain command, this unbelief in His Word, this presumption in intruding on His domain, is all sinful. More than this, anxious care often leads to acts of sin. He who cannot calmly leave his affairs in God’s hand, but will carry his own burden, is very likely to be tempted to use wrong means to help himself. This sin leads to forsaking God as our counselor, and turning instead to human wisdom. This is going to the “broken cisterns” instead of to the “fountain”; a sin that was charged against Israel of old. Anxiety makes us doubt God’s loving kindness, and thus our love for Him grows cold; we feel mistrust, and thus grieve the Spirit of God, so that our prayers are hindered, our consistent example marred, and our life one of self-seeking. Thus a lack of confidence in God leads us to wander far from Him; but if, through simple faith in His promise, we cast each burden on Him as it comes, and are “anxious for nothing” because He undertakes to care for us, it will keep us close to Him, and strengthen us against much temptation. “You will keep in perfect peace the steadfast of mind, because he trusts in You.”

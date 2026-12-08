@@ -111,6 +111,14 @@ def LAYOUT(root):
 EPUB = {"title": "Morning and Evening", "author": "Charles Spurgeon",
         "file": "morning-and-evening.epub", "front": "ebook-front.html", "cover": "cover.typ",
         "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-# vol-1 Morning by Morning, vol-2 Evening by Evening (written by make_volumes.py)
-PRINT = ["morning-and-evening-vol-1.typ", "morning-and-evening-vol-2.typ"]
-COVERS = ["cover-vol-1.typ", "cover-vol-2.typ"]
+# The Modern English edition: one combined ebook, Morning and Evening, as the Classic (print is two
+# volumes, ebook and web one book; the editor, 2026-12-06): both prefaces and the 732 readings day
+# by day, its text from chapters/modern.
+EPUB["modern"] = {"chapters": "chapters/modern", "title": "Morning and Evening",
+                  "file": "morning-and-evening-modern.epub",
+                  "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}
+# vol-1 Morning by Morning, vol-2 Evening by Evening (written by make_volumes.py), and the Modern
+# English vol-1 and vol-2 (make_volumes.py too)
+PRINT = ["morning-and-evening-vol-1.typ", "morning-and-evening-vol-2.typ",
+         "morning-and-evening-vol-1-modern.typ", "morning-and-evening-vol-2-modern.typ"]
+COVERS = ["cover-vol-1.typ", "cover-vol-2.typ", "cover-vol-1-modern.typ", "cover-vol-2-modern.typ"]

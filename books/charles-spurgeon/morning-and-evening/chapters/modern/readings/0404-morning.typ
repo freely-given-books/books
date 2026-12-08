@@ -1,0 +1,9 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[April 4 ◆ Morning][April 4]
+
+#text-line[#emph[“God made Him who knew no sin to be sin on our behalf, so that in Him we might become the righteousness of God.”]]
+
+#text-ref[2 Corinthians 5:21]
+
+Mourning Christian! why are you weeping? Are you mourning over your own corruptions? Look to your perfect Lord, and remember, you are complete in Him; in God’s sight you are as perfect as if you had never sinned; no, more than that, the Lord Our Righteousness has put a divine garment on you, so that you have more than the righteousness of man — you have the righteousness of God. O you who are mourning because of inborn sin and depravity, remember, none of your sins can condemn you. You have learned to hate sin; but you have also learned to know that sin is not yours — it was laid on Christ’s head. Your standing is not in yourself — it is in Christ; your acceptance is not in yourself, but in your Lord; you are as fully accepted by God today, with all your sinfulness, as you will be when you stand before His throne, free from all corruption. Oh, I beg you, lay hold of this precious thought, #emph[perfection in Christ]! For you are “complete in Christ.” With your Savior’s garment on, you are holy as the Holy One. “Who is there to condemn us? For Christ Jesus, who died, and more than that was raised to life, is at the right hand of God — and He is interceding for us.” Christian, let your heart rejoice, for you are “accepted in the Beloved” — what do you have to fear? Let your face always wear a smile; live near your Master; live in the suburbs of the Celestial City; for soon, when your time has come, you will rise up where your Jesus sits, and reign at His right hand, just as He has overcome and has sat down at His Father’s right hand; and all this because God made the divine Lord, who knew no sin, “to be sin on our behalf, so that in Him we might become the righteousness of God.”
