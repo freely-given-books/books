@@ -34,5 +34,41 @@
          evidence="collation 2026-12-08, Part IV p. 93 (1650 img 307): 'but these and such like sinnes on the Sabbath Day are double sinnes'; Kraken and Tesseract read 'and'"/>
     <fix pb="80" before="kindle fire upon this " tcp="lay" print="day" after=","
          evidence="collation 2026-12-08, Part IV p. 80 (1650 img 294), Thesis 7: 'forbidden to kindle fire upon this day, Exod. 35.3.'; the d at the line's start is weakly inked (its bowl faint), which the keyer read as l; the 1649 has 'upon this day'"/>
+    <!-- Next to gaps in Part I (stage 1b, 2026-12-08). -->
+    <fix pb="1" before="principium dat " tcp="esso" print="esse" after=" qua finis"
+         evidence="Part I p. 1 margin (1650 img 29), Gibieuf: 'Deus qua principium dat esse, qua finis firmat'; 'esso' is no Latin word, the film's small type has the e (1649 img 27 'esse')"/>
+    <fix pb="8" before="" tcp="et" print="er" after=". Pral."
+         evidence="Part I p. 8 margin (1650 img 36): 'Camer. Pral. in cap. Mat. 16'; the keyer read the r after the gap as t (1649 img 33 'Camer.')"/>
+    <fix pb="18" before="" tcp="aecopt" print="aecept" after=""
+         evidence="Part I p. 18 margin (1650 img 46): 'Praeceptorum moralium triplex est gradus'; the keyer read the second e as o"/>
+    <fix pb="71" before="" tcp="l" print="t" after=" with the law as too hard"
+         evidence="Part I p. 71 (1650 img 99): 'doth not find fault with the law'; the l is lost in the gap, the keyer read the t as l (1649 img 83 'fault')"/>
+    <fix pb="204" before="that so he may " tcp="s" print="f" after=""
+         evidence="Part I p. 104, printed 204 (1650 img 130): 'that so he may fly to the end thereof'; the keyer read the f as long s (1649 the same words)"/>
+    <!-- Collation of Part I (stage 1b, 2026-12-08); each place read on the 1650 film. -->
+    <fix pb="16" before="with his owne " tcp="worhsip" print="worship" after=", according"
+         evidence="collation 2026-12-08 (candidate 1113), Part I p. 16 (1650 img 44): 'to worship him with his owne worship, according to the second Commandment'"/>
+    <fix pb="17" before="suitable duty, " tcp="" print=" and " after="that be"
+         evidence="collation 2026-12-08 (127), Part I p. 17 (1650 img 45): 'a comely and suitable duty, and that be-/cause herein man followes the example of God'; the keyer dropped 'and'"/>
+    <fix pb="18" before="because it was not " tcp="" print=" in " after="it self imi"
+         evidence="collation 2026-12-08 (131), Part I p. 18 (1650 img 46): 'because it was not in it self imi-/table'; the keyer dropped 'in'"/>
+    <fix pb="20" before="(as we " tcp="lay" print="say" after=")"
+         evidence="collation 2026-12-08 (1120), Part I p. 20 (1650 img 48): 'consequenter only (as we say) and by externall light' (long s read as l)"/>
+    <fix pb="20" before="may be " tcp="suffiently" print="sufficiently" after=" knowne"
+         evidence="collation 2026-12-08 (1122), Part I p. 20 (1650 img 48): 'may be sufficiently knowne by the contrary'"/>
+    <fix pb="21" before="but divine determination " tcp="of" print="is" after=" twofold"
+         evidence="collation 2026-12-08 (139), Part I p. 21 (1650 img 49): 'but divine determination is twofold. 1. Of such things'; both OCRs 'is'"/>
+    <fix pb="21" before="many times onely " tcp="detemines" print="determines" after=" to that"
+         evidence="collation 2026-12-08 (1125), Part I p. 21 (1650 img 49): 'the Commandment which many times onely determines to that which is good'"/>
+    <fix pb="34" before="" tcp="Matt." print="Matth." after=""
+         evidence="collation 2026-12-08 (1149), Part I p. 34 (1650 img 61): 'righteousnesse toward man, Matth. 22. 37, 39.'"/>
+    <fix pb="112" before="That the " tcp="promise" print="promises" after=" of the Gosp"
+         evidence="collation 2026-12-08 (1349), Part I p. 112 (1650 img 138): italic 'That the promises of the Gospel do belong to a sinner'"/>
+    <fix pb="139" before="That some time " tcp="he" print="be" after=" set apart"
+         evidence="collation 2026-12-08 (544 = 1390), Part I p. 139 (1650 img 165): italic 'That some time be set apart, but not morall in respect of the letter'"/>
+    <fix pb="145" before="all the particular " tcp="Jaws" print="laws" after=" which it contains"
+         evidence="collation 2026-12-08 (1402), Part I p. 145 (1650 img 171): 'all the particular laws which it contains are homogeneall parts'"/>
+    <fix pb="145" before="no part of the Law " tcp="of" print="to" after=" Christians"
+         evidence="collation 2026-12-08 (1405), Part I p. 145 (1650 img 171): 'it is no part of the Law to Christians'; the 1649 (img 144) 'to'"/>
   </corrections>
 </supplement>
