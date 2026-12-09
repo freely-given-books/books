@@ -70,5 +70,17 @@
          evidence="collation 2026-12-08 (1402), Part I p. 145 (1650 img 171): 'all the particular laws which it contains are homogeneall parts'"/>
     <fix pb="145" before="no part of the Law " tcp="of" print="to" after=" Christians"
          evidence="collation 2026-12-08 (1405), Part I p. 145 (1650 img 171): 'it is no part of the Law to Christians'; the 1649 (img 144) 'to'"/>
+    <!-- Proofread (stage 3, 2026-12-08): a full read by Claude readers, each settled on the OCRs or the film. -->
+    <fix pb="49" before="which I " tcp="lift" print="list" after=" not to" evidence="Part I p. 49 (1650 img 77, read): long s, 'which I liſt not to mention'; Kraken list; 1649 img 65 same words"/>
+    <fix pb="76" before="vers. " tcp="27" print="77" after=". So that if the question" evidence="Part I p. 76 (1650 img 104): verse 77 printed (Ps 119:77); the keyer read 77 as 27"/>
+    <fix pb="79" before="" tcp="ions" print="ons" after=" upon earth" evidence="Part I p. 79 (1650 img 107): affecti-/ons, Kraken and Tesseract agree; the keyer doubled the i at the line break"/>
+    <fix pb="83" before="and I " tcp="with" print="wish" after=" that those" evidence="Part I p. 83 (1650 img 111): and I wish that those; Kraken and Tesseract read wish (long s), the keyer with"/>
+    <fix pb="100" before="" tcp="Perable" print="Pemble" after="" evidence="Part I p. 100 (1650 img 128): saith learned Pemble; Kraken and Tesseract read Pemble, as the 1649"/>
+    <fix pb="112" before="suroris Dei " tcp="slagellum" print="flagellum" after="" evidence="Part I p. 112 (1650 img 138): flagellum, both OCRs read the f; the keyer s"/>
+    <fix pb="164" before="may be " tcp="saîd" print="said" after=" to be" evidence="TCP keyed a circumflex; print has said (sense; stray keying mark)"/>
+    <fix pb="7" before="fearefull " tcp="left" print="lest" after=" they lose" evidence="Kraken 1650 reads lest; 1649 lest; TCP keyed f for long s"/>
+    <fix pb="69" before="so it " tcp="yeelde" print="yeelds" after=" a more" evidence="Part III p. 69 (1650 img 283): Tesseract reads 'yeelds 3 mare then probable argument'; the keyer's final e is the s; reading 'yields' follows"/>
+    <fix pb="72" before="was it not " tcp="left" print="lest" after=" the Sabbath" evidence="Part III p. 72 (1650 img 286), Thesis 94: the image shows the long-s + t ligature as in Magistrate on the line above (leſt); Kraken reads 'lest'; the keyer took the ligature for ft; reading 'lest' follows"/>
+    <fix pb="71" before="naturall day) " tcp="left" print="lest" after=" mans heart" evidence="Part III p. 71 (1650 img 285): Kraken reads 'lest mans heart' (it gives long s as s); the image at film resolution shows a st ligature as on p. 72; the sense needs lest; reading follows"/>
   </corrections>
 </supplement>

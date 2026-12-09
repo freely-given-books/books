@@ -2,16 +2,16 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 1019 |
-| punctuation | 944 |
-| italic | 570 |
-| emendation | 460 |
-| spacing | 40 |
-| case | 12 |
-| gap | 9 |
+| spelling | 1338 |
+| punctuation | 1267 |
+| emendation | 611 |
+| italic | 592 |
+| case | 431 |
+| spacing | 131 |
+| gap | 14 |
+| grammar | 7 |
 | level | 6 |
 | merge | 4 |
-| grammar | 2 |
 | expansion | 2 |
 | split | 1 |
 | skipped | 1 |
@@ -27,12 +27,17 @@
 ## gap
 
 - [preface.typ] weaknnesses → weaknesses
+- [part-1-morality.typ note] l4 → l. 4
+- [part-1-morality.typ] (as → as
 - [part-1-morality.typ] Christs → Christ's
+- [part-1-morality.typ] 13 → 23
 - [part-1-morality.typ] בחצ הימים → בקץ הימים
+- [part-1-morality.typ] rivet → Rivet
 - [part-1-morality.typ] ולין → ילין
 - [part-1-morality.typ] מבת → שבת
 - [part-2-change.typ] putit → put it
 - [part-3-beginning.typ] week-ly → weekly
+- [part-3-beginning.typ] κέκλικεν ἡ ἡμέρα → κέκλικεν ἡ ἡμέρα, i
 - [part-3-beginning.typ] sanctifiing → sanctifying
 - [part-3-beginning.typ] Saviors → Savior's
 
@@ -43,6 +48,7 @@
 
 ## emendation
 
+- [preface.typ] day light → daylight
 - [preface.typ] out - face → outface
 - [preface.typ] church - men → churchmen
 - [preface.typ] alittle → a little
@@ -56,8 +62,10 @@
 - [preface.typ] Matth . → Matt
 - [preface.typ] then my self → than myself
 - [preface.typ] a bed then → abed than
+- [part-1-morality.typ note] quo que → quoque
 - [part-1-morality.typ note] * . → 
 - [part-1-morality.typ note] Psal . → Ps
+- [part-1-morality.typ note] Ioh . → John
 - [part-1-morality.typ note] Thes . → Thess
 - [part-1-morality.typ note] Thes . → Thess
 - [part-1-morality.typ] PART → 
@@ -74,11 +82,15 @@
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Psal . → Ps
 - [part-1-morality.typ] Matth . → Matt
+- [part-1-morality.typ] obediences → obedience as
+- [part-1-morality.typ] . With → with
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Colos . → Col
 - [part-1-morality.typ] Ephes . → Eph
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] Rom → Rom 10:14
+- [part-1-morality.typ] 10 . 14 → 
 - [part-1-morality.typ] law - giver → lawgiver
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
@@ -89,9 +101,11 @@
 - [part-1-morality.typ] Leviticus → Lev
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] law - giver → lawgiver
+- [part-1-morality.typ] a diaphorous → adiaphorous
 - [part-1-morality.typ] law - giver → lawgiver
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Ephes . → Eph
+- [part-1-morality.typ] laws → laws as
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
@@ -100,6 +114,7 @@
 - [part-1-morality.typ] kings high - way → king's highway
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] our selves → ourselves
+- [part-1-morality.typ] What ever → Whatever
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
@@ -115,26 +130,30 @@
 - [part-1-morality.typ] Psal . → Ps
 - [part-1-morality.typ] Psalm → Ps
 - [part-1-morality.typ] 38 → 28
+- [part-1-morality.typ] . And → and
 - [part-1-morality.typ] Levit . → Lev
-- [part-1-morality.typ] Deut . → Deuteronomy
-- [part-1-morality.typ] Gen . → Genesis
+- [part-1-morality.typ] 5 → 5:45
+- [part-1-morality.typ] 43 → 
+- [part-1-morality.typ] Rev → R
 - [part-1-morality.typ] common - wealth → commonwealth
 - [part-1-morality.typ] Ephes . → Eph
 - [part-1-morality.typ] spend - thrift → spendthrift
 - [part-1-morality.typ] Matth . → Matt
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Deut . → Deuteronomy
-- [part-1-morality.typ] Matth . → Matt
 - [part-1-morality.typ] common - wealth → commonwealth
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] I → ay
 - [part-1-morality.typ] it → in
 - [part-1-morality.typ] common - wealth → commonwealth
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] somethings → some things
 - [part-1-morality.typ] Psalm → Ps
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] by ass → bias
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
@@ -148,16 +167,23 @@
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] our selves → ourselves
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] . And → and
 - [part-1-morality.typ] Matth . → Matt
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Habak . → Hab
+- [part-1-morality.typ] Deuter . → Deut
+- [part-1-morality.typ] . To → to
+- [part-1-morality.typ] 28 → 24
 - [part-1-morality.typ] Rom . → Romans
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Jeremiah → Jer
-- [part-1-morality.typ] 19 → 1
+- [part-1-morality.typ] 17 → 17:26
+- [part-1-morality.typ] 26 → Joel 1
+- [part-1-morality.typ] Joel → 
+- [part-1-morality.typ] 19 → 
 - [part-1-morality.typ] Psalm → Ps
 - [part-1-morality.typ] Jeremiah → Jer
 - [part-1-morality.typ] 3 → 5
@@ -166,32 +192,43 @@
 - [part-1-morality.typ] common - wealth → commonwealth
 - [part-1-morality.typ] Ephesians → Eph
 - [part-1-morality.typ] Mat . → Matt
+- [part-1-morality.typ] fore told → foretold
 - [part-1-morality.typ] Malach . → Mal
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Gal → Galatians
+- [part-1-morality.typ] . And → and
 - [part-1-morality.typ] Col . → Colossians
 - [part-1-morality.typ] Col . → Colossians
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] Iam . → Jas
 - [part-1-morality.typ] fore - fathers → forefathers
 - [part-1-morality.typ] Matth . → Matt
+- [part-1-morality.typ] . And → and
 - [part-1-morality.typ] every where → everywhere
 - [part-1-morality.typ] canker - worm → cankerworm
+- [part-1-morality.typ] into → into the
 - [part-1-morality.typ] cob - webs → cobwebs
-- [part-1-morality.typ] Tit . → Titus
+- [part-1-morality.typ] 3 → 
 - [part-1-morality.typ] Zach . → Zech
 - [part-1-morality.typ] Psalm → Ps
 - [part-1-morality.typ] down - right → downright
 - [part-1-morality.typ] ones self → oneself
 - [part-1-morality.typ] ones self → oneself
+- [part-1-morality.typ] its self → itself
+- [part-1-morality.typ] to → to do
+- [part-1-morality.typ] to → the
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Psal . → Ps
 - [part-1-morality.typ] Psalm → Ps
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Matth . → Matt
 - [part-1-morality.typ] Revel . → Rev
+- [part-1-morality.typ] which → which we
 - [part-1-morality.typ] Ephes . → Eph
 - [part-1-morality.typ] and → 
+- [part-1-morality.typ] 16 → 16:13
+- [part-1-morality.typ] 13 → 
 - [part-1-morality.typ] Psalm → Ps
 - [part-1-morality.typ] ver → v
 - [part-1-morality.typ] vers → v
@@ -202,20 +239,27 @@
 - [part-1-morality.typ] our selves → ourselves
 - [part-1-morality.typ] our selves → ourselves
 - [part-1-morality.typ] our selves → ourselves
+- [part-1-morality.typ] Job . → John
+- [part-1-morality.typ] is → it
 - [part-1-morality.typ] our selves → ourselves
 - [part-1-morality.typ] Matth . → Matt
 - [part-1-morality.typ] our selves → ourselves
+- [part-1-morality.typ] that → 
 - [part-1-morality.typ] Ephes . → Eph
 - [part-1-morality.typ] Mat . → Matt 9:
 - [part-1-morality.typ] 9 → 
 - [part-1-morality.typ] Psalm → Ps
 - [part-1-morality.typ] Psa . → Ps
+- [part-1-morality.typ] . 45 → :4, 5
 - [part-1-morality.typ] our selves → ourselves
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] sometime → some time
 - [part-1-morality.typ] 44 → 4
 - [part-1-morality.typ] Psa . → Ps
 - [part-1-morality.typ] Ephes . → Eph
+- [part-1-morality.typ] Acts → Acts 26:
+- [part-1-morality.typ] 20 . → 
 - [part-1-morality.typ] Tit . → Titus
 - [part-1-morality.typ] bond - woman → bondwoman
 - [part-1-morality.typ] Psalm → Ps
@@ -225,28 +269,50 @@
 - [part-1-morality.typ] out - side → outside
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Mat . → Matt
+- [part-1-morality.typ] . With → with
 - [part-1-morality.typ] Tit . → Titus
+- [part-1-morality.typ] work → work in us, but
+- [part-1-morality.typ] in us : but → 
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] Rom → Rom 1:18
+- [part-1-morality.typ] 1 . 18 → 
+- [part-1-morality.typ] 12 → 22
 - [part-1-morality.typ] Ps . → Psalm
+- [part-1-morality.typ] . With → with
+- [part-1-morality.typ] law → law of
 - [part-1-morality.typ] souls → souls of
+- [part-1-morality.typ] he → be
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] law → law (
 - [part-1-morality.typ] Mat . → Matt
+- [part-1-morality.typ] Ult → 22
+- [part-1-morality.typ] Ult → 21
+- [part-1-morality.typ] Job . → John
+- [part-1-morality.typ] Ult → 36
+- [part-1-morality.typ] Zac . → Zech
 - [part-1-morality.typ] Joh . → John
 - [part-1-morality.typ] Joh . → John
 - [part-1-morality.typ] . & → ;
 - [part-1-morality.typ] Joh . → John
 - [part-1-morality.typ] Act . → Acts
+- [part-1-morality.typ] Ult → 26
 - [part-1-morality.typ] thrr → that
 - [part-1-morality.typ] Joh . → John
+- [part-1-morality.typ] goes → 
+- [part-1-morality.typ] so → so goes
 - [part-1-morality.typ] non - plus → nonplus
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] to day → today
 - [part-1-morality.typ] to morrow → tomorrow
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] 3 → 
 - [part-1-morality.typ] Mat . → Matt
+- [part-1-morality.typ] 3 → 4
 - [part-1-morality.typ] Act . → Acts
 - [part-1-morality.typ] Act . → Acts
 - [part-1-morality.typ] Joh . → John
+- [part-1-morality.typ] . With → with
+- [part-1-morality.typ] . And → and
 - [part-1-morality.typ] Joh . → John
 - [part-1-morality.typ] Joh . → John
 - [part-1-morality.typ] Joh . → John
@@ -254,14 +320,17 @@
 - [part-1-morality.typ] to morrow → tomorrow
 - [part-1-morality.typ] ones self → oneself
 - [part-1-morality.typ] Mat . → Matt
+- [part-1-morality.typ] 14 → 24
 - [part-1-morality.typ] Act . → Acts
 - [part-1-morality.typ] Joh . → John
 - [part-1-morality.typ] ones self → oneself
 - [part-1-morality.typ] ones self → oneself
 - [part-1-morality.typ] Act . → Acts
+- [part-1-morality.typ] anct → and
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] he → be
 - [part-1-morality.typ] Mat . → Matt
 - [part-1-morality.typ] Act . → Acts
 - [part-1-morality.typ] Joh . → John
@@ -276,11 +345,14 @@
 - [part-1-morality.typ] Joh . → John
 - [part-1-morality.typ] our selves → ourselves
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] of → or
 - [part-1-morality.typ] our selves → ourselves
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] land - marks → landmarks
 - [part-1-morality.typ] 224 → 124
+- [part-1-morality.typ] of → or
 - [part-1-morality.typ] or → of
+- [part-1-morality.typ] . 23 . 7 → 33:8
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
@@ -288,57 +360,76 @@
 - [part-1-morality.typ] law - giver → lawgiver
 - [part-1-morality.typ] . & → ;
 - [part-1-morality.typ] Psal . → Ps
+- [part-1-morality.typ] . May → may
 - [part-1-morality.typ] our selves → ourselves
 - [part-1-morality.typ] Joh . → John
+- [part-1-morality.typ] Iam . → Jas
 - [part-1-morality.typ] Mat . → Matt
 - [part-1-morality.typ] Matth . → Matt
 - [part-1-morality.typ] Ex . → Exod
+- [part-1-morality.typ] sanctifica ri → sanctificari
 - [part-1-morality.typ] Gen . → Genesis
 - [part-1-morality.typ] our selves → ourselves
 - [part-1-morality.typ] first - born → firstborn
+- [part-1-morality.typ] . Years → years
 - [part-1-morality.typ] Isa . → Isaiah
 - [part-1-morality.typ] Isa . → Isaiah
 - [part-1-morality.typ] Gen . → Genesis
+- [part-1-morality.typ] . Years → years
 - [part-1-morality.typ] Gen . → Genesis
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Psal . → Ps
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Psal . → Psalm
+- [part-1-morality.typ] week days → weekdays
+- [part-1-morality.typ] week days → weekdays
 - [part-1-morality.typ] Nehem . → Neh
 - [part-1-morality.typ] Psal . → Ps
 - [part-1-morality.typ] Mat . → Matt
 - [part-1-morality.typ] first - borne → firstborn
 - [part-1-morality.typ] first - born → firstborn
 - [part-1-morality.typ] first - born → firstborn
+- [part-1-morality.typ] that → 
 - [part-1-morality.typ] . & → ;
 - [part-1-morality.typ] Joh . → John
-- [part-1-morality.typ] 31 . → 
+- [part-1-morality.typ] 3 → 3:14
+- [part-1-morality.typ] 14 . Which → which
+- [part-1-morality.typ] . 31 . And → and
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] vers → v
 - [part-1-morality.typ] Ezek . → Ezekiel
+- [part-1-morality.typ] . Years → years
 - [part-1-morality.typ] any where → anywhere
 - [part-1-morality.typ] Act . → Acts
 - [part-1-morality.typ] Nehem . → Neh
 - [part-1-morality.typ] Ephes . → Eph
 - [part-1-morality.typ] any where → anywhere
+- [part-1-morality.typ] that → 
 - [part-1-morality.typ] thy self → thyself
 - [part-1-morality.typ] first → 
 - [part-1-morality.typ] common - wealths → commonwealths
 - [part-1-morality.typ] every where → everywhere
 - [part-1-morality.typ] it self → itself
-- [part-1-morality.typ] Show - bread → Showbread
+- [part-1-morality.typ] week days → weekdays
+- [part-1-morality.typ] Show - bread → showbread
 - [part-1-morality.typ] Mat . → Matthew
 - [part-1-morality.typ] Act . → Acts
 - [part-1-morality.typ] then show - bread → than showbread
 - [part-1-morality.typ] Mat . → Matt
 - [part-1-morality.typ] Mat . → Matt
+- [part-1-morality.typ] 15 → 7
 - [part-1-morality.typ] Mat . → Matt
+- [part-1-morality.typ] The → , the
 - [part-1-morality.typ] Colos . → Col
 - [part-1-morality.typ] Ephes . → Eph
 - [part-1-morality.typ] Show - bread → Showbread
 - [part-1-morality.typ] Show - bread → Showbread
 - [part-1-morality.typ] Show - bread → Showbread
+- [part-1-morality.typ] week days → weekdays
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] . Hours → hours
+- [part-1-morality.typ] . Hours → hours
 - [part-1-morality.typ] it self → itself
 - [part-2-change.typ] it self → itself
 - [part-2-change.typ] it self → itself
@@ -346,37 +437,58 @@
 - [part-2-change.typ] it self → itself
 - [part-2-change.typ] it self → itself
 - [part-2-change.typ] Exod . → Exodus
+- [part-2-change.typ] be → he
+- [part-2-change.typ] . Years → years
 - [part-2-change.typ] Revel . → Rev
 - [part-2-change.typ] Joh . → John
+- [part-2-change.typ] Ult → 27
 - [part-2-change.typ] Colos . → Col
 - [part-2-change.typ] Levit . → Lev
 - [part-2-change.typ] Some thing → Something
+- [part-2-change.typ] Numb , → Num
 - [part-2-change.typ] ver → v
+- [part-2-change.typ] at → as
 - [part-2-change.typ] Exod . → Exodus
 - [part-2-change.typ] Exod . → Exodus
 - [part-2-change.typ] Matth . → Matt
 - [part-2-change.typ] in → 
+- [part-2-change.typ] wet → were
 - [part-2-change.typ] Galat . → Gal
 - [part-2-change.typ] it self → itself
 - [part-2-change.typ] it self → itself
 - [part-2-change.typ] Revel . → Rev
+- [part-2-change.typ] 10 → 20
+- [part-2-change.typ] 20 → 20:1
+- [part-2-change.typ] 1 . But → but
 - [part-2-change.typ] . & → ;
 - [part-2-change.typ] . & → ;
+- [part-2-change.typ] 43 → 42
+- [part-2-change.typ] 12 → 22
+- [part-2-change.typ] it → is
 - [part-2-change.typ] Galat . → Gal
 - [part-2-change.typ] Galat . → Gal
+- [part-2-change.typ] Its , → It's
 - [part-2-change.typ] Galat . → Gal
 - [part-2-change.typ] every where → everywhere
+- [part-2-change.typ] ar → as
 - [part-2-change.typ] Revel . → Rev
+- [part-2-change.typ] 3 → :13
 - [part-2-change.typ] it self → itself
 - [part-2-change.typ] Colos . → Col
+- [part-3-beginning.typ note] Nehem , → Neh
+- [part-3-beginning.typ] the → . The
 - [part-3-beginning.typ] sun - set → sunset
 - [part-3-beginning.typ] mid - day → midday
+- [part-3-beginning.typ] most → most ready
+- [part-3-beginning.typ] ready → 
 - [part-3-beginning.typ] in → 
 - [part-3-beginning.typ] Levit . → Lev
 - [part-3-beginning.typ] the Lords → Lord's
 - [part-3-beginning.typ] mid - day → midday
+- [part-3-beginning.typ] O here → Others
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] it self → itself
+- [part-3-beginning.typ] if → if it
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] day - light → daylight
@@ -384,20 +496,26 @@
 - [part-3-beginning.typ] of → 
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] Gen . → Genesis
-- [part-3-beginning.typ] Psal . → Ps
+- [part-3-beginning.typ] Psal → 
+- [part-3-beginning.typ] 4 → 
 - [part-3-beginning.typ] Ex . → Exod
+- [part-3-beginning.typ] when → when we
+- [part-3-beginning.typ] 1 → i
 - [part-3-beginning.typ] Jos . → Josh
 - [part-3-beginning.typ] Psal . → Ps
 - [part-3-beginning.typ] Is . → Isa
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] day - light → daylight
+- [part-3-beginning.typ] day light → daylight
 - [part-3-beginning.typ] night - time → nighttime
 - [part-3-beginning.typ] day - time → daytime
 - [part-3-beginning.typ] our selves → ourselves
 - [part-3-beginning.typ] Ex . → Exod
-- [part-3-beginning.typ] to morrow → tomorrow
+- [part-3-beginning.typ] . That to morrow → , that tomorrow
+- [part-3-beginning.typ] day light → daylight
 - [part-3-beginning.typ] to morrow → tomorrow
 - [part-3-beginning.typ] Mat . → Matt
+- [part-3-beginning.typ] day → day of
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] candle - light → candlelight
 - [part-3-beginning.typ] night - time → nighttime
@@ -408,49 +526,71 @@
 - [part-3-beginning.typ] Gen . → Genesis
 - [part-3-beginning.typ] sun - set → sunset
 - [part-3-beginning.typ] of → 
+- [part-3-beginning.typ] thinkable → think able
 - [part-3-beginning.typ] mid - day → midday
 - [part-3-beginning.typ] Ex . → Exod
 - [part-3-beginning.typ] Ex . → Exod
 - [part-3-beginning.typ] mid - day → midday
 - [part-3-beginning.typ] mid - day → midday
 - [part-3-beginning.typ] mid - day → midday
+- [part-3-beginning.typ] Even → ,
 - [part-3-beginning.typ] sun - set → sunset
 - [part-3-beginning.typ] mid - day → midday
 - [part-3-beginning.typ] mid - night → midnight
 - [part-3-beginning.typ] mid - night → midnight
 - [part-3-beginning.typ] Gen . → Genesis
+- [part-3-beginning.typ] Scripture → Scripture for
+- [part-3-beginning.typ] along → a long
+- [part-3-beginning.typ] day light → daylight
 - [part-3-beginning.typ] Ex . → Exod
 - [part-3-beginning.typ] day - light → daylight
+- [part-3-beginning.typ] day light → daylight
 - [part-3-beginning.typ] Psal . → , Exod 12:
 - [part-3-beginning.typ] mid - day → midday
+- [part-3-beginning.typ] week days → weekdays
 - [part-3-beginning.typ] Mat . → Matt
-- [part-3-beginning.typ] Mat . → Matthew
+- [part-3-beginning.typ] 18 → 28
+- [part-3-beginning.typ] verse → v.
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] Mar . → Mark
 - [part-3-beginning.typ] day - light → daylight
+- [part-3-beginning.typ] 52 → 56
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] sun - light → sunlight
 - [part-3-beginning.typ] ver → v
 - [part-3-beginning.typ] sun - set → sunset
+- [part-3-beginning.typ] I → e
+- [part-3-beginning.typ] vers → v
+- [part-3-beginning.typ] i → i. e
 - [part-3-beginning.typ] John → John 1:
 - [part-3-beginning.typ] 1 . → 
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] Psal . → Ps
 - [part-3-beginning.typ] Levit . → Leviticus
-- [part-3-beginning.typ] Ex . → Exod
+- [part-3-beginning.typ] . Day → day
+- [part-3-beginning.typ] . With → with
 - [part-3-beginning.typ] Numb . → Num
+- [part-3-beginning.typ] . And → and
+- [part-3-beginning.typ] . And → and
 - [part-3-beginning.typ] to morrow → tomorrow
 - [part-3-beginning.typ] Act . → Acts
+- [part-3-beginning.typ] . And → and
+- [part-3-beginning.typ] 14 → 14:31
+- [part-3-beginning.typ] ult . With → with
 - [part-3-beginning.typ] to morrow → tomorrow
+- [part-3-beginning.typ] to morrow day light → tomorrow daylight
 - [part-3-beginning.typ] to morrow → tomorrow
-- [part-3-beginning.typ] to morrow → tomorrow
+- [part-3-beginning.typ] . With → with
+- [part-3-beginning.typ] . And → and
 - [part-3-beginning.typ] day - light → daylight
+- [part-3-beginning.typ] . Hours → hours
 - [part-3-beginning.typ] Gen . → Genesis
 - [part-3-beginning.typ] Gen . → Genesis
 - [part-3-beginning.typ] day - light → daylight
+- [part-3-beginning.typ] day light → daylight
 - [part-3-beginning.typ] it self → itself
 - [part-3-beginning.typ] egg - shell → eggshell
 - [part-3-beginning.typ] night - time → nighttime
@@ -461,40 +601,55 @@
 - [part-3-beginning.typ] the → 
 - [part-3-beginning.typ] Psal . → Ps
 - [part-3-beginning.typ] day - light → daylight
+- [part-3-beginning.typ] day light → daylight
 - [part-3-beginning.typ] Nehem . → Neh
 - [part-3-beginning.typ] mid - night → midnight
 - [part-3-beginning.typ] it self → itself
 - [part-3-beginning.typ] sun - set → sunset
 - [part-3-beginning.typ] Luk . → Luke
+- [part-3-beginning.typ] day light → daylight
+- [part-3-beginning.typ] day light → daylight
 - [part-3-beginning.typ] it self → itself
+- [part-4-sanctification.typ] week day → weekday
 - [part-4-sanctification.typ] what ever → whatever
+- [part-4-sanctification.typ] what every → whatever
 - [part-4-sanctification.typ] Ex . → Exod
-- [part-4-sanctification.typ] Numb . → Num
+- [part-4-sanctification.typ] 6 → 
 - [part-4-sanctification.typ] to day → today
 - [part-4-sanctification.typ] Numb . → Num
 - [part-4-sanctification.typ] Numb . → Num
 - [part-4-sanctification.typ] it self → itself
+- [part-4-sanctification.typ] common - vvealths → commonwealths
 - [part-4-sanctification.typ] Levit . → Lev
+- [part-4-sanctification.typ] week days → weekdays
 - [part-4-sanctification.typ] water - mills → watermills
 - [part-4-sanctification.typ] wind - mills → windmills
+- [part-4-sanctification.typ] week day → weekday
 - [part-4-sanctification.typ] Thes . → Thess
-- [part-4-sanctification.typ] . & → ,
+- [part-4-sanctification.typ] . & → and
 - [part-4-sanctification.typ] Math . → Matt
+- [part-4-sanctification.typ] 24 → 20
 - [part-4-sanctification.typ] Zach . → Zech
+- [part-4-sanctification.typ] week day → weekday
 - [part-4-sanctification.typ] Psal . → Ps
 - [part-4-sanctification.typ] Psalm . → Ps
 - [part-4-sanctification.typ] Psalm . → Ps
+- [part-4-sanctification.typ] week day → weekday
 - [part-4-sanctification.typ] our selves → ourselves
 - [part-4-sanctification.typ] Numb . → Num
 - [part-4-sanctification.typ] Esay → Isa
 - [part-4-sanctification.typ] Psalm → Ps
 - [part-4-sanctification.typ] our selves → ourselves
+- [part-4-sanctification.typ] Levtt . → Lev
 - [part-4-sanctification.typ] Psal . → Ps
 - [part-4-sanctification.typ] it self → itself
-- [part-4-sanctification.typ] week - days → weekdays
+- [part-4-sanctification.typ] week - days of → weekdays or
 - [part-4-sanctification.typ] Psal . → Ps
 - [part-4-sanctification.typ] Ex . → Exod
+- [part-4-sanctification.typ] common Wealths → commonwealths
+- [part-4-sanctification.typ] he → be
 - [part-4-sanctification.typ] Nehem . → Neh
+- [part-4-sanctification.typ] Jeremy → 
 - [part-4-sanctification.typ] Gen . → Genesis
 - [part-4-sanctification.typ] Psal . → Ps
 - [part-4-sanctification.typ] it self → itself
@@ -503,10 +658,16 @@
 - [part-4-sanctification.typ] week - day → weekday
 - [part-4-sanctification.typ] our selves → ourselves
 - [part-4-sanctification.typ] thy self → thyself
+- [part-4-sanctification.typ] it → in
 
 ## grammar
 
+- flxeth → fixeth
 - lest → left
+- respest → respect
+- rest → rest's
+- saith → faith
+- seveth → seventh
 - ye → yea
 
 ## punctuation
@@ -516,20 +677,30 @@
 - [preface.typ] ▪ → 
 - [preface.typ] . → 
 - [preface.typ] . → :
+- [preface.typ] . → 
+- [preface.typ] . → 
 - [preface.typ] ▪ → ,
 - [preface.typ] . → 
 - [preface.typ] . → :
 - [preface.typ] . → :
 - [preface.typ] . → :
+- [preface.typ] . → 
 - [preface.typ] . → :
+- [preface.typ] . → 
 - [preface.typ] ▪ → ,
+- [preface.typ] . → 
+- [preface.typ] . → :
 - [preface.typ] . → 
 - [preface.typ] , → :
+- [preface.typ] . → ,
 - [part-1-morality.typ note] ▪ → .
 - [part-1-morality.typ note] ▪ → .
 - [part-1-morality.typ note] ▪ → .
 - [part-1-morality.typ note] . → :
 - [part-1-morality.typ note] . → 
+- [part-1-morality.typ note] . → :
+- [part-1-morality.typ note] . → :
+- [part-1-morality.typ note] & → ;
 - [part-1-morality.typ note] . → :
 - [part-1-morality.typ note] . → :
 - [part-1-morality.typ note] . → 
@@ -550,6 +721,7 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
@@ -559,9 +731,8 @@
 - [part-1-morality.typ] ▪ → .
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
@@ -576,50 +747,74 @@
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → om
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → eronomy
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → esis
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] & → and
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] ▪ → 
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
@@ -632,9 +827,12 @@
 - [part-1-morality.typ] ▪ → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
@@ -647,20 +845,78 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] ▪ → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] - → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → us
+- [part-1-morality.typ] . → 2:
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
@@ -669,44 +925,10 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
@@ -720,35 +942,44 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] ▪ → ;
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
@@ -766,7 +997,7 @@
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] , → 
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
@@ -782,62 +1013,40 @@
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] ▪ → ;
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
@@ -847,7 +1056,55 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
@@ -857,45 +1114,61 @@
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
+- [part-1-morality.typ] ▪ → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
 - [part-1-morality.typ] ▪ → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] ▪ → ,
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
@@ -911,7 +1184,8 @@
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 4:
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
@@ -920,8 +1194,10 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
@@ -935,13 +1211,17 @@
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] ▪ → ;
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] , → .
 - [part-1-morality.typ] ▪ → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
@@ -952,6 +1232,7 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
@@ -959,6 +1240,7 @@
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] , → :
 - [part-1-morality.typ] ▪ → ,
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
@@ -968,17 +1250,10 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
@@ -994,13 +1269,22 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] ▪ → ;
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] , → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] ▪ → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → 
@@ -1017,61 +1301,85 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] ▪ → ;
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] ▪ → ,
+- [part-1-morality.typ] , → )
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] ▪ → ,
-- [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] ▪ → ,
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
@@ -1079,8 +1387,11 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] ▪ → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
@@ -1090,18 +1401,25 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
+- [part-1-morality.typ] , → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
@@ -1115,21 +1433,28 @@
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] , → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 31:
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
+- [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] ▪ → 
 - [part-1-morality.typ] . → 
@@ -1137,11 +1462,14 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] ▪ → ;
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
@@ -1149,115 +1477,163 @@
 - [part-2-change.typ note] . → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] ▪ → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → 
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] , → 
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → :
-- [part-2-change.typ] . → :
-- [part-2-change.typ] . → 
-- [part-2-change.typ] . → 
-- [part-2-change.typ] . → :
-- [part-2-change.typ] . → 
-- [part-2-change.typ] . → :
-- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → 
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → 
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] ▪ → ,
 - [part-2-change.typ] . → :
 - [part-2-change.typ] ▪ → ,
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → 
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → :
-- [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → :
-- [part-2-change.typ] . → 
-- [part-2-change.typ] . → :
-- [part-2-change.typ] . → :
-- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] , → .
 - [part-2-change.typ] , → :
-- [part-2-change.typ] , → :
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → 
 - [part-2-change.typ] , → .
+- [part-2-change.typ] , → .
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] : → .
 - [part-2-change.typ] . → 
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → :
 - [part-2-change.typ] ▪ → ;
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
-- [part-2-change.typ] . → :
-- [part-2-change.typ] . → 
-- [part-2-change.typ] . → :
-- [part-2-change.typ] . → 
-- [part-2-change.typ] . → :
-- [part-2-change.typ] . → 
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
-- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → 
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → 
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → 
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → 
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
+- [part-2-change.typ] . → 
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → :
+- [part-2-change.typ] . → ,
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → 
 - [part-2-change.typ] . → :
 - [part-2-change.typ] . → :
-- [part-2-change.typ] . → 
-- [part-2-change.typ] . → :
-- [part-2-change.typ] . → 
-- [part-2-change.typ] . → :
-- [part-2-change.typ] . → :
+- [part-3-beginning.typ note] . → :
 - [part-3-beginning.typ note] . → 
 - [part-3-beginning.typ note] . → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
@@ -1265,22 +1641,34 @@
 - [part-3-beginning.typ] ▪ → ,
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] : → ,
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → Gen 1:
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] , → 
+- [part-3-beginning.typ] ? → ;
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] , → :
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → 8:
 - [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → 
@@ -1300,55 +1688,95 @@
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → even
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → 
-- [part-3-beginning.typ] . → 
-- [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → 
-- [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → 
-- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → t
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → . e.
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] & → and
+- [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] , → 
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] ] → ;
 - [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → 
-- [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] ▪ → 
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] ▪ → 
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → od
+- [part-3-beginning.typ] ▪ → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] ▪ → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] ▪ → .
-- [part-3-beginning.typ] . → 
-- [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
@@ -1359,71 +1787,108 @@
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → 
-- [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → 
-- [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] ▪ → ;
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] ) → (
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] ▪ → ;
 - [part-3-beginning.typ] ▪ → ;
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] , → .
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
-- [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → 
-- [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → 
-- [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] ▪ → ,
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → :
 - [part-4-sanctification.typ] . → 
 - [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
 - [part-4-sanctification.typ] . → :
-- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
 - [part-4-sanctification.typ] . → 
-- [part-4-sanctification.typ] . → :
 - [part-4-sanctification.typ] . → 
-- [part-4-sanctification.typ] . → :
-- [part-4-sanctification.typ] . → 
-- [part-4-sanctification.typ] . → :
-- [part-4-sanctification.typ] . → 
-- [part-4-sanctification.typ] . → :
-- [part-4-sanctification.typ] . → :
-- [part-4-sanctification.typ] . → 
-- [part-4-sanctification.typ] . → :
-- [part-4-sanctification.typ] . → 
-- [part-4-sanctification.typ] . → :
 - [part-4-sanctification.typ] . → :
 - [part-4-sanctification.typ] . → 
 - [part-4-sanctification.typ] . → :
 - [part-4-sanctification.typ] . → ,
+- [part-4-sanctification.typ] . → 
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
+- [part-4-sanctification.typ] . → 
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → 
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
+- [part-4-sanctification.typ] . → 
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → 
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → 
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] & → and
+- [part-4-sanctification.typ] . → :
 - [part-4-sanctification.typ] ▪ → ;
 - [part-4-sanctification.typ] . → 
 - [part-4-sanctification.typ] . → :
@@ -1431,155 +1896,421 @@
 - [part-4-sanctification.typ] . → 
 - [part-4-sanctification.typ] . → :
 - [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
 - [part-4-sanctification.typ] . → :
 - [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → 
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
+- [part-4-sanctification.typ] . → 
+- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → 
 - [part-4-sanctification.typ] . → :
 - [part-4-sanctification.typ] . → 
 - [part-4-sanctification.typ] . → :
 - [part-4-sanctification.typ] . → :
 - [part-4-sanctification.typ] . → :
-- [part-4-sanctification.typ] . → :
-- [part-4-sanctification.typ] . → :
-- [part-4-sanctification.typ] . → 
-- [part-4-sanctification.typ] . → :
-- [part-4-sanctification.typ] . → 
+- [part-4-sanctification.typ] . → ,
+- [part-4-sanctification.typ] . → ,
 - [part-4-sanctification.typ] . → :
 - [part-4-sanctification.typ] . → 
+- [part-4-sanctification.typ] ? → ? Jer
 - [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
+- [part-4-sanctification.typ] . → ,
 - [part-4-sanctification.typ] . → :
-- [part-4-sanctification.typ] . → :
-- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
 - [part-4-sanctification.typ] . → 
-- [part-4-sanctification.typ] . → :
 - [part-4-sanctification.typ] ▪ → 
 - [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
 - [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → ,
+- [part-4-sanctification.typ] . → ,
 - [part-4-sanctification.typ] ▪ → ,
+- [part-4-sanctification.typ] - → 
 
 ## case
 
+- And → and (×55)
+- That → that (×45)
+- Which → which (×31)
+- To → to (×24)
+- The → the (×19)
+- Because → because (×17)
+- Is → is (×12)
+- In → in (×9)
+- Where → where (×9)
 - holy → Holy (×9)
+- A → a (×8)
+- But → but (×8)
+- By → by (×8)
+- Was → was (×8)
+- Yet → yet (×7)
+- As → as (×6)
+- So → so (×6)
+- They → they (×6)
+- With → with (×6)
+- He → he (×5)
+- It → it (×5)
+- Upon → upon (×5)
+- When → when (×5)
+- rivet → Rivet (×5)
+- Are → are (×4)
+- Hath → hath (×4)
+- Not → not (×4)
+- Then → then (×4)
+- At → at (×3)
+- I → i (×3)
+- If → if (×3)
+- Verse → verse (×3)
+- Were → were (×3)
+- Who → who (×3)
+- Doth → doth (×2)
+- First → first (×2)
+- No → no (×2)
+- Seems → seems (×2)
 - THESIS → Thesis (×2)
+- What → what (×2)
+- Will → will (×2)
+- Accounting → accounting
+- After → after
+- An → an
+- Began → began
+- Begins → begins
+- Between → between
+- Blood → blood
+- Calls → calls
+- Can → can
+- Conditions → conditions
+- Confession → confession
+- Conveniency → conveniency
+- Countrymen's → countrymen's
+- Did → did
+- Does → does
+- Doing → doing
+- E → e
+- Either → either
+- Especially → especially
+- Far → far
+- Five → five
+- For → for
+- From → from
+- Gr → gr
+- Having → having
+- His → his
+- Holy → holy
+- Judicatures → judicatures
+- Judicials → judicials
+- Just → just
+- Lies → lies
+- Love → love
+- Made → made
+- Manifestly → manifestly
+- May → may
+- Might → might
+- Mortars → mortars
+- Most → most
+- Much → much
+- Never → never
+- Nor → nor
+- Obedience → obedience
+- Of → of
+- Or → or
+- Otherwise → otherwise
+- Past → past
+- Saith → saith
+- Son → son
+- Such → such
+- Supposing → supposing
+- Their → their
+- Therein → therein
+- These → these
+- Translate → translate
+- Under → under
+- Unless → unless
+- Whereby → whereby
+- Wherein → wherein
+- Whose → whose
 - Why → why
+- Word → word
+- Years → years
+- god → God
+- martyr → Martyr
+- supper → Supper
 
 ## spelling
 
-- Gods → God's (×239)
-- then → than (×190)
+- Gods → God's (×238)
+- then → than (×197)
 - Christs → Christ's (×100)
 - Lords → Lord's (×97)
 - mans → man's (×91)
-- mens → men's (×32)
+- its → it's (×66)
+- mens → men's (×31)
+- tis → 'tis (×28)
 - meer → mere (×19)
 - Adams → Adam's (×15)
-- days → day's (×14)
-- days → days' (×14)
-- Apostles → Apostles' (×11)
+- days → day's (×15)
+- days → days' (×15)
+- Apostles → Apostles' (×13)
+- churches → church's (×12)
 - Christians → Christian's (×11)
+- Moses → Moses' (×11)
 - Pauls → Paul's (×11)
 - Isaiah → Isa (×10)
+- Its → It's (×9)
+- days → -day (×9)
 - fals → falls (×7)
 - least → lest (×7)
 - Abrahams → Abraham's (×6)
+- Tis → 'Tis (×6)
+- ones → one's (×6)
 - Believers → Believer's (×5)
 - Brabournes → Brabourne's (×5)
-- ones → one's (×5)
+- Primrose → Primrose's (×5)
+- it's → its (×5)
+- suns → sun's (×5)
 - 3 → 3: (×4)
 - Fathers → Father's (×4)
 - Romans → Rom (×4)
 - peoples → people's (×4)
-- suns → sun's (×4)
+- strait → straight (×4)
+- Christ → Christ's (×3)
+- Jews → Jews' (×3)
+- Levites → Levite's (×3)
+- Matth → Matt (×3)
+- Sabbaths → Sabbath's (×3)
+- churches → churches' (×3)
+- loose → lose (×3)
 - meer → meet (×3)
 - womens → women's (×3)
+- 2 → 2. (×2)
 - 2 → 2: (×2)
+- 4 → 4: (×2)
+- Austins → Austin's (×2)
+- Caesars → Caesar's (×2)
+- Counsels → councils (×2)
 - Ezekiels → Ezekiel's (×2)
-- Levites → Levite's (×2)
-- Matth → Matt (×2)
+- Gomaras → Gomarus (×2)
+- Matthews → Matthew's (×2)
 - Micah → Mic (×2)
 - Nehemiahs → Nehemiah's (×2)
 - Noahs → Noah's (×2)
-- Sabbaths → Sabbath's (×2)
+- Peters → Peter's (×2)
 - duties → duty's (×2)
 - fathers → Father's (×2)
 - moments → moment's (×2)
 - spirits → spirit's (×2)
 - worlds → world's (×2)
+- 1 → 1.
 - 119 → 119:
+- 13 → 1:3
+- 14 → 14.
 - 14 → 14:
 - 16 → 16:
 - 20 → 20:
 - 23 → 23:
 - 28 → 28:
-- 4 → 4:
-- 58 → 58:
+- 5 → 5.
+- 8 → 8:
 - Ahraham → Abraham
+- Alcuinns → Alcuinus
+- Apowle → Apostle
 - Aristotles → Aristotle's
+- Ayr → air
+- Braburne → Brabourne
 - Calvins → Calvin's
+- Cermonial → ceremonial
+- Christ → Christ)
+- Colosians → Colossians
+- Damascenes → Damascene's
 - Davids → David's
+- Desciples → disciples
 - Droctrine → Doctrine
+- Ebionites → Ebionites'
 - Egypts → Egypt's
+- Enlish → English
+- Eving → evening
 - Exodus → Exod
 - Fathers → father's
+- Germane → German
 - Ghnereb → Gnereb
 - Hebrews → Heb
 - Heylins → Heylin's
 - Irsael → Israel
+- Isay → Isa
+- Isay → Isaiah
 - James → Jas
 - Jehovahs → Jehovah's
 - Jerem → Jer
-- Jews → Jews'
+- Jesus → Jesus'
+- Josephs → Joseph's
+- Joshuah → Joshua
 - Joshuas → Joshua's
 - Josuahs → Joshua's
 - Judges → Judg
+- Junius → Junius'
+- Kindome → kingdom
 - Kings → Kgs
+- M → M.
+- Malachy → Mal
+- Maris → Mary's
+- Mathews → Matthew's
+- Numb → Num
+- Paimo → Patmos
 - Papists → Papists'
 - Peter → Pet
 - Revel → Rev
+- Sabbath → Sabbath)
+- Sabbath's → Sabbath,
+- Sabhath → Sabbath
 - Samuel → Sam
 - Satans → Satan's
+- Sceptets → scepters
 - Schoolmens → Schoolmen's
+- Surly → Surely
+- Wisdomes → Wisdom's
+- Word → world
 - Zach → Zech
+- abumbrarentur → obumbrarentur
 - acidentally → accidentally
+- acquant → acquaint
+- affirmitive → affirmative
+- aknowledge → acknowledge
+- and → add
 - answet → answer
+- bat → but
+- bearing → hearing
 - beginnning → beginning
 - believers → believer's
+- bidings → tidings
+- bring → being
+- cal → call
+- catehize → catechize
 - challeng → challenge
 - charg → charge
+- circumwance → circumstance
 - comhends → comprehends
 - commmit → commit
 - contoversy → controversy
+- course → coarse
+- dashed → dash
 - deaths → death's
+- dictinct → distinct
+- drawn → draw
+- drawning → dawning
+- eagles → eagle's
+- east → cast
+- effectionate → affectionate
+- especial → especially
+- essentialls → essentialis
+- expositors → expository
 - fals → false
+- fame → same
+- fellow → follow
+- fit → sit
+- foxes → foxes'
+- gain → gain,
+- had → bad
+- had → head
 - hat → that
+- hear → bear
+- hearts → hearts'
 - himsele → himself
+- his → this
 - hors → horse
 - hours → hours'
 - il → ill
+- imcumbrances → encumbrances
 - indeeed → indeed
+- indefinently → indefinitely
+- indignites → indignities
+- knowled → knowledge
+- later → latter
+- latter → later
 - leaft → least
+- let → set
 - leventh → seventh
+- lewes → Jews
 - lifes → life's
+- lift → list
+- likes → like
+- littele → little
+- loose → loss
+- mad → made
+- magistrates → magistrate's
+- may → many
+- menn → men
+- mens → men
 - months → month's
+- nigh → night
+- not → nor
+- occasion → occasions
 - occassions → occasions
 - others → other's
 - others → others'
+- out → our
+- particularly → particular
+- patriarchs → patriarchs'
+- philosophers → philosopher's
 - physicians → physician's
 - popes → pope's
 - powet → power
+- prepter → propter
 - priests → priest's
+- prophesy → prophecy
+- require → requite
 - rhey → they
+- rome → room
+- s → s.
 - sacrrifices → sacrifices
+- sanctifed → sanctified
+- schoolmasters → schoolmaster,
+- seed → feed
+- sell → fell
+- seprate → separate
 - serlous → serious
 - servants → servant's
+- servants → servants,
+- seventh → seventh-
 - shopwindwes → shop-windows
+- shusted → shuffled
+- similitede → similitude
+- spituall → spiritual
+- spritualized → spiritualized
+- statem → statim
+- steri → fieri
+- sufficent → sufficient
+- suit → fuit
 - tbe → the
+- tedius → tedious
 - tel → tells
+- tell → tells
+- themelves → themselves
+- through → though
 - thtir → their
 - times → time's
 - trangression → transgression
+- typecum → typicum
+- vail → veil
+- warlly → warily
+- were → where
 - whereever → wherever
 - womans → woman's
 - wordly → worldly
 - workly → work
+- world → word
 - worships → worship's
+- years → ears
 
