@@ -1,7 +1,7 @@
 # Editorial settings for Thomas Shepard, Theses Sabbaticae (London: T. R. and E. M. for John
 # Rothwell, 1650; Wing S3145). Read by build_tei.py, tei_extract.py, tcp_structure.py and ./fgb.
 #
-# The base is the 1650 octavo (card #247, option 1 pending): EEBO-TCP A59693 (A59693.tcp.xml,
+# The base is the 1650 octavo (card #247, decided 2026-12-08: editor chose option 1): EEBO-TCP A59693 (A59693.tcp.xml,
 # untouched) is our transcription of it; where it and the page images differ, the page is
 # followed (A59693.supplied.xml, <corrections>). Page images: the EEBO film of the base copy,
 # work/theses-sabbaticae/scan-1650 (313 images, image k = the TCP's k-th <pb>). A suspected

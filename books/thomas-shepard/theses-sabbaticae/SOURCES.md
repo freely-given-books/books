@@ -14,7 +14,8 @@ copy (EEBO image set 57760).
 
 Chosen by `EDITION-RULES.md` §1.1: a TCP text exists. Recorded 2026-12-08, with Vikunja card #247
 (Editor decisions) asking whether the editor would rather have the 1649 first printing as the
-base. The work goes on with this base meanwhile. Why it is a question at all:
+base: decided 2026-12-08 (editor chose option 1, "247 do your recommendation"): the 1650 TCP is
+the base, the 1649 the witness that decides suspected slips. Why it was a question at all:
 
 - **The 1650 is a new setting, not the 1649 sheets reissued** (checked 2026-12-08 at the title page,
   the preface, Part I pp. 1-3, the passage on 1649 p. 76 / 1650 p. 95, the Part II and Part IV
