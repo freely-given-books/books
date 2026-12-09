@@ -2,9 +2,604 @@
 
 | kind | count |
 | --- | --- |
+| punctuation | 380 |
+| spacing | 235 |
+| spelling | 186 |
+| emendation | 166 |
+| italic | 93 |
 | skipped | 1 |
 
 ## skipped
 
 - [to-the-reader.typ] new ¶ before 'Chriſtian' → not a paragraph (e.g. a list heading); kept as is
+
+## emendation
+
+- [part-1-grounds.typ] man - kind → mankind
+- [part-1-grounds.typ] Ex . → Exod
+- [part-1-grounds.typ] it self → itself
+- [part-1-grounds.typ] . & → ;
+- [part-2-directions.typ] Luk . → Luke
+- [part-2-directions.typ] . & → ;
+- [part-2-directions.typ] Luk . → Luke
+- [part-2-directions.typ] . & → ;
+- [part-2-directions.typ] Joh . → John
+- [part-2-directions.typ] . & → ;
+- [part-2-directions.typ] . & → ;
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Mar . → Mark
+- [part-2-directions.typ] . & → ;
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Luk . → Luke
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] . & → ;
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] . & → ; 26:
+- [part-2-directions.typ] 26 . Act . → Acts
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Luk . → Luke
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Jam . → Jas
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Luk . → Luke
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Jam . → Jas
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] vain - glory → vainglory
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Mar . → Mark
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Psal . → Ps
+- [part-2-directions.typ] Psal . → Ps
+- [part-2-directions.typ] Psal . → Ps
+- [part-2-directions.typ] fore - mentioned → forementioned
+- [part-2-directions.typ] Joh . → John
+- [part-2-directions.typ] Mar . → Mark
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Luk . → Luke
+- [part-2-directions.typ] Joh . → John
+- [part-2-directions.typ] Thes . → Thess
+- [part-2-directions.typ] Mar . → Matt
+- [part-2-directions.typ] Jam . → Jas
+- [part-2-directions.typ] Mar . → Mark
+- [part-2-directions.typ] Luk . → Luke
+- [part-2-directions.typ] Thes . → Thess
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Luk . → Luke
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] fore - noon → forenoon
+- [part-2-directions.typ] after - noon → afternoon
+- [part-2-directions.typ] fore - mentioned → forementioned
+- [part-2-directions.typ] Act . → Acts
+- [part-2-directions.typ] Thes . → Thess
+- [part-2-directions.typ] Luk . → Luke
+- [part-2-directions.typ] Joh . → John
+- [part-2-directions.typ] Numb . → Num
+- [part-2-directions.typ] 6 → 9
+- [part-2-directions.typ] before hand → beforehand
+- [part-2-directions.typ] - days → day's
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Mar . → Mark
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Levit . → Lev
+- [part-2-directions.typ] show - bread → showbread
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Eccles . → Eccl
+- [part-2-directions.typ] Mar . → Mark
+- [part-2-directions.typ] Eccles . → Eccl
+- [part-2-directions.typ] our selves → ourselves
+- [part-2-directions.typ] Mar . → Mark
+- [part-2-directions.typ] . & → ;
+- [part-2-directions.typ] fore - mentioned → forementioned
+- [part-2-directions.typ] Psal . → Ps
+- [part-2-directions.typ] some - time → sometime
+- [part-2-directions.typ] then other - wise → than otherwise
+- [part-2-directions.typ] our selves → ourselves
+- [part-2-directions.typ] our selves → ourselves
+- [part-2-directions.typ] . King . → Kgs
+- [part-2-directions.typ] Luk . → Luke
+- [part-2-directions.typ] our selves → ourselves
+- [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] Joh . → John
+- [part-2-directions.typ] some - where → somewhere
+- [part-2-directions.typ] 6 . Mat . → Matt
+- [part-2-directions.typ] Mat . 13 . → Matt 12:
+- [part-2-directions.typ] Luk . → Luke
+- [part-3-proofs.typ note] Mar . → Mark
+- [part-3-proofs.typ note] Mat . → Matt
+- [part-3-proofs.typ note] Mar . → Mark
+- [part-3-proofs.typ] 6 . → 26
+- [part-3-proofs.typ] Lords . Day → Lord's day
+- [part-3-proofs.typ] over - come → overcome
+- [part-3-proofs.typ] Act . → Acts
+- [part-3-proofs.typ] Mat . → Matt
+- [part-3-proofs.typ] Joh . → John
+- [part-3-proofs.typ] a clock → o’clock
+- [part-3-proofs.typ] To morrow → Tomorrow
+- [part-3-proofs.typ] Joh . → John
+- [part-3-proofs.typ] Mar . → Mark
+- [part-3-proofs.typ] it self → itself
+- [part-4-aberrations.typ] 1 → A. 1
+- [part-4-aberrations.typ] Psal . → Ps
+- [part-4-aberrations.typ] Mat . → Matt
+- [part-4-aberrations.typ] over - much → overmuch
+- [part-4-aberrations.typ] over - strict → overstrict
+- [part-4-aberrations.typ] Mat . → Matthew
+- [part-4-aberrations.typ] . & → ;
+- [part-4-aberrations.typ] Joh . → John
+- [part-4-aberrations.typ] fore - noon → forenoon
+- [part-4-aberrations.typ] . 25 . → 21:
+- [part-4-aberrations.typ] Psal . → Ps
+- [part-4-aberrations.typ] 58 → 58 Q.
+- [part-4-aberrations.typ] own → 
+- [part-4-aberrations.typ] work - men → workmen
+- [part-4-aberrations.typ] a bed → abed
+- [part-5-motives.typ note] B . llarm → Bellarm
+- [part-5-motives.typ] 74 → 72
+- [part-5-motives.typ] els - where → elsewhere
+- [part-5-motives.typ] 75 → 73
+- [part-5-motives.typ] 76 → 74
+- [part-5-motives.typ] it self → itself
+- [part-5-motives.typ] . Prince → prince
+- [part-5-motives.typ] Levit . → Lev
+- [part-5-motives.typ] Luk . → Luke
+- [part-5-motives.typ] 77 → 75
+- [part-5-motives.typ] Luk . → Luke
+- [part-5-motives.typ] Act . → Acts
+- [part-5-motives.typ] 9 → 
+- [part-5-motives.typ] Act . → Acts
+- [part-5-motives.typ] 78 → 76
+- [part-5-motives.typ] 79 → 77
+- [part-5-motives.typ] it self → itself
+- [part-5-motives.typ] 80 → 78
+- [part-5-motives.typ] 81 → 79
+- [part-5-motives.typ] 82 → 80
+- [part-5-motives.typ] 83 → 81
+- [part-5-motives.typ] before hand → beforehand
+- [part-5-motives.typ] Exod . → Exodus
+- [part-5-motives.typ] 84 → 82
+- [part-5-motives.typ] ver . → 
+- [part-5-motives.typ] Psal . → Ps
+- [part-5-motives.typ] Dan . → Daniel
+- [part-5-motives.typ] Numb . → Numbers
+- [part-5-motives.typ] Chron . → Chr
+- [part-5-motives.typ] 85 → 83
+- [part-5-motives.typ] Act . → Acts
+
+## punctuation
+
+- [to-the-reader.typ] . → :
+- [to-the-reader.typ] . → 
+- [part-1-grounds.typ] . → 
+- [part-1-grounds.typ] . → :
+- [part-1-grounds.typ] . → :
+- [part-1-grounds.typ] , → 
+- [part-1-grounds.typ] . → :
+- [part-1-grounds.typ] . → 
+- [part-1-grounds.typ] . → :
+- [part-1-grounds.typ] . → :
+- [part-1-grounds.typ] . → 
+- [part-1-grounds.typ] . → :
+- [part-1-grounds.typ] . → 
+- [part-1-grounds.typ] . → :
+- [part-1-grounds.typ] . → 
+- [part-1-grounds.typ] . → :
+- [part-2-directions.typ note] . → 
+- [part-2-directions.typ note] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → ?
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → 6:
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-3-proofs.typ note] . → :
+- [part-3-proofs.typ note] . → 
+- [part-3-proofs.typ note] . → :
+- [part-3-proofs.typ note] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → s
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → :
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → 
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → 
+- [part-4-aberrations.typ] . → 
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → 
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → 
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → 
+- [part-4-aberrations.typ] . → 
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → 
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → 
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] . → 
+- [part-4-aberrations.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → ?
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → s
+- [part-5-motives.typ] . → 5:
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] ? → .
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → :
+
+## spelling
+
+- Lords → Lord's (×71)
+- Gods → God's (×33)
+- then → than (×19)
+- Christs → Christ's (×10)
+- mans → man's (×7)
+- days → day's (×6)
+- mens → men's (×4)
+- peoples → people's (×3)
+- travel → travail (×3)
+- Q → Q. (×2)
+- Sabbaths → Sabbath's (×2)
+- eight → eighth (×2)
+- els → else (×2)
+- 17 → 17:
+- A → A.
+- Adams → Adam's
+- Apostles → Apostles'
+- Chron → Chr
+- Jam → Ja
+- Jews → Jews'
+- King → Kg
+- Mens → Men's
+- accasions → occasions
+- brothers → brother's
+- day → day's
+- disciples → disciples'
+- judgement → judgment
+- least → lest
+- offording → affording
+- opinon → opinion
+- others → others'
+- sarcrifices → sacrifices
+- sevenths → seventh
+- tenn → ten
+- waits → weights
 

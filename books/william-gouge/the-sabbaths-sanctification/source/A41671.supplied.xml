@@ -21,5 +21,16 @@
     (Kraken and Tesseract readings of both filmings collated with the TCP).</desc>
     <fix pb="2" before="Duties of " tcp="Piery" print="Piety" after=" are"
          evidence="collation 2026-12-08, scan 6 (both filmings): the print reads 'Duties of Piety are such as immediately tend to Gods honour'; Kraken reads Piety on both"/>
+    <!-- Found at stage 2 (2026-12-08), reading the reading text: long s keyed for f or m, o for e. -->
+    <fix pb="28" before="much leſſe in " tcp="ſneere" print="meere" after=" reſt"
+         evidence="stage 2, scan 32 (filming b): 'much lesse in meere rest, and cessation from labour'; the m's first stroke is faint, read as long s by the keyer"/>
+    <fix pb="30" before="A. " tcp="Scoſſing" print="Scoffing" after=" at"
+         evidence="stage 2, scan 34: Q. 57 'A. Scoffing at such as make conscience'; Kraken and Tesseract read Scoffing on both filmings"/>
+    <fix pb="31" before="The " tcp="ſoure" print="foure" after=" laſt"
+         evidence="stage 2, scan 35: 'The foure last that follow have respect to men themselves'; Tesseract reads foure on both filmings"/>
+    <fix pb="34" before="over in " tcp="idlenoſſe" print="idleneſſe" after="."
+         evidence="stage 2, scan 38 (filming b): Q. 67 'A. Passing it over in idlenesse.'"/>
+    <fix pb="36" before="Catechiſ. " tcp="1c uit" print="Ieſuit" after="."
+         evidence="stage 2, scan 40 (filming b), margin note: 'Catechis. Iesuit.' (the e like a c in the italic)"/>
   </corrections>
 </supplement>

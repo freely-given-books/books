@@ -123,6 +123,10 @@ description = "\"But thou, when thou prayest, enter into thy closet, and when th
 ready = { date = "2026-11-17", commit = "7efbb30" }
 lulu = "https://www.lulu.com/shop/thomas-brooks-and-courtney-hicks/the-secret-key-of-heaven/paperback/product-65dnrmr.html"
 
+["william-gouge/the-sabbaths-sanctification"]
+year = 1641
+description = "William Gouge's short catechism on keeping the Lord's day, taught for years in his own household: why the Sabbath is moral, how all its hours are to be spent in duties of piety and mercy, why the Lord's day is the Christian's Sabbath, the errors about it, and thirteen motives to keep it holy."
+
 ["william-gouge/domestical-duties"]
 year = 1622
 description = "William Gouge's Of Domestical Duties (1622) in four volumes, on Ephesians 5:21 to 6:9: the duties of husbands and wives, children and parents, servants and masters. The most used English book on family life for a century after it appeared."
