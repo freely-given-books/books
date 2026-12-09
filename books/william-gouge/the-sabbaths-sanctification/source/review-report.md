@@ -4,7 +4,7 @@
 | --- | --- |
 | punctuation | 403 |
 | spacing | 245 |
-| spelling | 187 |
+| spelling | 188 |
 | emendation | 179 |
 | italic | 94 |
 | case | 6 |
@@ -642,6 +642,7 @@
 - accasions → occasions
 - borne → born
 - brothers → brother's
+- creditors → debtors
 - day → day's
 - disciples → disciples'
 - judgement → judgment
