@@ -1,0 +1,49 @@
+#import "@local/fgbooks:0.15.0": *
+
+#show: book.with(
+  title: [Theses Sabbaticae],
+  subtitle: [Or, The Doctrine of the Sabbath],
+  author: "Thomas Shepard",
+  // the Common Weal Press publisher's page, from the template (EDITION-RULES 6: the printing,
+  // the transcription, the spelling modernized; nothing more)
+  publishing-info: publisher-page(note: [
+    Set from the London printing of 1650 (EEBO-TCP A59693), with the spelling modernized.
+  ]),
+  // the second of the title page's two mottoes, in Shepard's words
+  preface: [
+    #align(center + horizon)[
+      #text(size: 12pt)[
+        _If ye hallow the Sabbath to do no work therein, then shall there enter into the gates of this city kings and princes._
+
+        — Jeremiah 17:24–25
+      ]
+    ]
+  ],
+  // 6x9 at 10.5pt: a single book of about 130,000 words, as Religious Affections (the editor's
+  // choice for a book that long, 2026-11-11); at 5.5x8.5 it would run past 400 pages
+  page-width: 6in,
+  page-height: 9in,
+  font-size: 10.5pt,
+  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1in),   // Lulu: 151-400 pages
+)
+
+// Orphans allowed (a paragraph's first line alone at a page's foot), and a note kept whole on
+// its page (as Gouge and Religious Affections).
+#set text(costs: (orphan: 0%))
+#show footnote.entry: it => block(breakable: false, it)
+// lists set as the print sets them: indented lines with their printed numbers, no bullet (every
+// list in the book carries the print's own 1. 2. 3.), as Gouge
+#set list(marker: [], indent: 1.5em)
+
+// contents and running-head labels, one per chapter in order (the template pairs them with the
+// chapters by index)
+#metadata[The Preface] <short>
+#include "chapters/typ/preface.typ"
+#metadata[The Morality of the Sabbath] <short>
+#include "chapters/typ/part-1-morality.typ"
+#metadata[The Change of the Sabbath] <short>
+#include "chapters/typ/part-2-change.typ"
+#metadata[The Beginning of the Sabbath] <short>
+#include "chapters/typ/part-3-beginning.typ"
+#metadata[The Sanctification of the Sabbath] <short>
+#include "chapters/typ/part-4-sanctification.typ"

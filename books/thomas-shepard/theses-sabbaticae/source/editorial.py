@@ -21,7 +21,17 @@ _here = _Path(__file__).parent
 T = "{http://www.tei-c.org/ns/1.0}"
 
 QUOTE_BLOCK = True
+SMALLCAPS = "smallcaps"
+DROP_CAP_CASE = True
+ITALIC_SENTENCE_QUIRK = False
+EXPAND_ETC = True
 TYPST_ENUM = None
+# The margin notes are nearly all Latin (Gibieuf, Valentia, the Fathers): Latin runs are left as
+# printed (LATIN_RUNS); the few English notes are modernized as the text is.
+MODERNIZE_NOTES = True
+LATIN_RUNS = True
+SPELLING = _runpy.run_path(str(_here / "spelling_book.py"))["SPELLING"]
+LOWERCASE_COMMON_NOUNS = _runpy.run_path(str(_here / "nouns.py"))["LOWERCASE_COMMON_NOUNS"]
 
 # Illegible print, read on the page images (work/theses-sabbaticae/scan-1650, and scan-1649 for
 # the same words in the 1649 setting); kept in gaps.py, keyed as build_tei.py --list numbers them.
@@ -31,7 +41,7 @@ GAP_FIXES = _runpy.run_path(str(_here / "gaps.py"))["GAP_FIXES"]
 # print's title page and contents are not reproduced"). Kept in the TEI as printed.
 SKIP_DIVISIONS = {"title_page", "table_of_contents"}
 
-DIV_LEVELS = {"thesis": 2}
+DIV_LEVELS = {"thesis": 3}
 
 PARTS = [
     ("part-1-morality.typ", "The Morality of the Sabbath"),
@@ -61,11 +71,16 @@ def LAYOUT(root):
     for k, (name, title) in enumerate(PARTS):
         text = texts[k]
         body = text.find(f"{T}body/{T}div")
-        files.append({"file": name, "title": title, "parts": layout.sections(body)})
+        # Part I's printed argument ("Wherein the chief Arguments ...", two paragraphs) stays
+        # as the print sets it, under the title; its head "PART. I. The Morality of the
+        # Sabbath." is the file's title. (As a layout subtitle the two paragraphs would run
+        # together with the head.)
+        f = {"file": name, "title": title, "parts": layout.sections(body)}
+        files.append(f)
     return files
 
 
 EPUB = {"title": "Theses Sabbaticae", "author": "Thomas Shepard",
         "file": "theses-sabbaticae.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "css": ["../../resources/css/ebook.css"]}
+        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
 PRINT = ["theses-sabbaticae.typ"]

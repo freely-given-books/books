@@ -1,0 +1,3 @@
+/* lists set as the print sets them: indented lines with their printed numbers, no bullet (the
+   print book's #set list(marker: [])) */
+ul { list-style: none; padding-left: 1.5em; }
