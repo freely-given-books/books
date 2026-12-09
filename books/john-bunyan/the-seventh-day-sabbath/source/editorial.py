@@ -109,10 +109,12 @@ def LAYOUT(root):
 
 REPORT_NOTES = []
 
-# ./fgb epub / pdf / build (paths from the book folder); the cover comes at stage 5
+# ./fgb epub / pdf / build (paths from the book folder); cover.typ is a placeholder until the
+# stage 4 cover card is answered
 EPUB = {"title": "Questions about the Nature and Perpetuity of the Seventh-Day Sabbath",
         "author": "John Bunyan",
         "file": "the-seventh-day-sabbath.epub", "front": "ebook-front.html",
+        "cover": "cover.typ",
         "css": ["../../resources/css/ebook.css", "ebook-override.css"],
         "toc_depth": 4}   # the ebook's contents list Question V's headings (print: chapters only)
 PRINT = ["the-seventh-day-sabbath.typ"]

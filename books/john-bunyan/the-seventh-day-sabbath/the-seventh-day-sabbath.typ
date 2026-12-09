@@ -33,7 +33,11 @@
 #metadata[Question I] <short>
 #include "chapters/typ/question-1.typ"
 #metadata[Question II] <short>
-#include "chapters/typ/question-2.typ"
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.005em)
+  #include "chapters/typ/question-2.typ"
+]
 #metadata[Question III] <short>
 #include "chapters/typ/question-3.typ"
 #metadata[Question IV] <short>
