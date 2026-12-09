@@ -5,7 +5,7 @@
 | punctuation | 403 |
 | spacing | 245 |
 | spelling | 187 |
-| emendation | 178 |
+| emendation | 179 |
 | italic | 94 |
 | case | 6 |
 | grammar | 1 |
@@ -174,6 +174,7 @@
 - [part-5-motives.typ] 77 → 75
 - [part-5-motives.typ] Luk . → Luke
 - [part-5-motives.typ] Act . → Acts
+- [part-5-motives.typ] 30 → 13
 - [part-5-motives.typ] 9 → 
 - [part-5-motives.typ] Act . → Acts
 - [part-5-motives.typ] 78 → 76

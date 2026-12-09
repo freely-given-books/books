@@ -32,7 +32,7 @@ The example of God in this particular is for this end expressly produced in the 
 
 75 #emph[Q. What fifth motive?]
 
-#emph[A. The practice of saints.] Luke 4:16. Acts 16:30. 1 Cor 16:1, 2.
+#emph[A. The practice of saints.] Luke 4:16. Acts 16:13. 1 Cor 16:1, 2.
 
 This, though it be not equal to the former motive, yet it is a motive of great moment: and it is also much pressed in sacred Scripture, as #emph[Ps 99:6. Heb 6:12.] Jas 5:10. Patterns of saints, who were men, subject to like passions that we be, show that what we endeavor after is no other than that which appertaineth to man. Now for this duty, of sanctifying to God a seventh day, we have the examples of saints before the law (Exod 16:30) under the law (Neh 13:19, 22) after the law (Acts 20:7)
 
