@@ -6,7 +6,7 @@ Before I show my reasons for this question, I must also first lay down #emph[tha
 
 Now, then, for the reasons for the question.
 
-First, we do not read that God gave it to any but the seed of #emph[Jacob.] That is why it is said to #emph[Israel,] and to #emph[Israel] only, #emph[the #smallcaps[Lord] has given] \[you#super[+]\] #emph[the Sabbath;] and again, #emph[I also gave] \[them\] #emph[My Sabbaths,] Exod 16:29; Ezek 20:5, 12.
+First, we do not read that God gave it to any but the seed of #emph[Jacob.] Hence it is said to #emph[Israel,] and to #emph[Israel] only, #emph[the #smallcaps[Lord] has given] \[you#super[+]\] #emph[the Sabbath;] and again, #emph[I also gave] \[them\] #emph[My Sabbaths,] Exod 16:29; Ezek 20:5, 12.
 
 Now, if the gift of the #emph[seventh-day Sabbath] was to #emph[Israel] only, as these texts do more than seem to say, then it was not given to the Gentiles as such, unless anyone will conclude that by doing this God raised the Jew to the state of a Gentile, or that by #emph[doing so] he bestowed on them some high Gentile privilege. But this would be very far-fetched. For, to lay reason aside, the text always set the Jew in the #emph[first] place, in the matter of preference (Rom 2:10), and his giving the #emph[seventh-day Sabbath] to them was only a sign and token of this.
 
