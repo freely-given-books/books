@@ -38,5 +38,20 @@
          evidence="p. 403 (img 325) 'among the Samaritans who are called Sabuai' (noted by the gap reader, confirmed by the collation reader on the film)"/>
     <fix pb="438" before="" tcp="repisning" print="repining" after=""
          evidence="p. 438 (img 360) 'there will be repining and rebelling in the flesh' (candidate 753; read by the coordinator on the crop)"/>
+    <!-- Stage 3 proofread (2026-12-09): the readers' flags settled on the OCRs, the second edition and the film (work/day-of-sacred-rest/proof/verdicts-NN.tsv). -->
+    <fix pb="28" before="" tcp="cursiem" print="cursum" after="" evidence="p. 28, Tacitus Hist. 5.4: Kraken 'cursum', Tesseract 'curfnm', ed2 'curſum'; the keyer's slip"/>
+    <fix pb="68" before="" tcp="sixeth" print="fixeth" after="" evidence="p. 68 (img 86): the print reads 'fixeth' (seen); Kraken and Goold 'fixeth'"/>
+    <fix pb="95" before="" tcp="scptimi" print="septimi" after="" evidence="p. 95: Kraken 'septimi', Goold 'septimi'; the keyer read e as c"/>
+    <fix pb="193" before="" tcp="Case,." print="Case," after=" considering" evidence="p. 193 (img 211) Tesseract and Kraken 'Case, considering', no stop; ed2 'Caſe, conſidering'"/>
+    <fix pb="217" before="nor " tcp="Relation and" print="Relation" after="" evidence="p. 217 (img 235) 'and' is the catchword under the last line; p. 218 begins 'to the Law of Moses'; Goold 'nor relation to'"/>
+    <fix pb="251" before="" tcp="that" print="than" after=" is required by the Law" evidence="p. 251 (img 269) Tesseract and Kraken 'Rigidness, than is required'; Goold 'rigidness than is required'"/>
+    <fix pb="253" before="Sabbatical " tcp="Rost" print="Rest" after="" evidence="p. 253 (img 271) italic 'Reſt' on the page; Kraken 'Rest'"/>
+    <fix pb="358" before="transferring " tcp="our" print="over" after=" of the" evidence="p. 358 (img 280): Tesseract 'ovr', Kraken 'orer'; Goold 'transferring over'; the keyer read over as our"/>
+    <fix pb="376" before="of the " tcp="west" print="Rest" after=" to be" evidence="p. 376 (img 298): 'and of the Reſt to be obtained' with a broken R; Kraken 'Rest'; Goold 'the rest'"/>
+    <fix pb="376" before="therein. " tcp="Secondly" print="Secondly," after=" that" evidence="p. 376 (img 298): 'Secondly,' with comma at line end; Kraken 'Secondly,'; Goold 'Secondly,'"/>
+    <fix pb="419" before="and " tcp="resined" print="refined" after=" imaginations" evidence="p. 419 (img 341): both OCRs 'refined'; Goold 'refined imaginations'; the keyer read f as long s"/>
+    <fix pb="415" before="which " tcp="is" print="if" after=" duely" evidence="p. 415 (img 337): both OCRs 'which if duely interpreted'; Goold 'which, if duly interpreted'"/>
+    <fix pb="418" before="penitus " tcp="viterra" print="vi terra" after=" dehiscens" evidence="p. 418 (img 340): 'penitus vi terra dehiſcens' spaced; Kraken 'vi terra'; Virgil Aen. 8.243"/>
+    <fix pb="442" before=" 12. 28, " tcp="2. 9" print="29" after=". " evidence="p. 442 (img 364): Kraken 'Heb. 12.28,29', Tesseract '28,39'; Goold 'Heb. xii. 28, 29'; v. 29 'our God is a consuming fire' is quoted"/>
   </corrections>
 </supplement>
