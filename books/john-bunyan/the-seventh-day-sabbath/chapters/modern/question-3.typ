@@ -6,7 +6,7 @@ Before I show my reasons for this question, I must also first lay down #emph[tha
 
 Now, then, for the reasons for the question.
 
-First, we do not read that God gave it to any but the seed of #emph[Jacob.] Hence it is said to #emph[Israel,] and to #emph[Israel] only, #emph[the #smallcaps[Lord] has given] \[you#super[+]\] #emph[the Sabbath;] and again, #emph[I also gave] \[them\] #emph[My Sabbaths,] Exod 16:29; Ezek 20:5, 12.
+First, we do not read that God gave it to any but the seed of #emph[Jacob.] Hence it is said to #emph[Israel,] and to #emph[Israel] only, “the #smallcaps[Lord] has given \[you#super[+]\] the Sabbath”; and again, “I also gave \[them\] My Sabbaths,” Exod 16:29; Ezek 20:5, 12.
 
 Now, if the gift of the #emph[seventh-day Sabbath] was to #emph[Israel] only, as these texts do more than seem to say, then it was not given to the Gentiles as such, unless anyone will conclude that by doing this God raised the Jew to the state of a Gentile, or that by #emph[doing so] he bestowed on them some high Gentile privilege. But this would be very far-fetched. For, to lay reason aside, the text always set the Jew in the #emph[first] place, in the matter of preference (Rom 2:10), and his giving the #emph[seventh-day Sabbath] to them was only a sign and token of this.
 
@@ -30,7 +30,7 @@ True, good #emph[Nehemiah] did threaten the Gentile merchants for lodging around
 
 But can it be imagined, if the Gentiles had now been concerned with #emph[this Sabbath] by divine law, that so holy a man as #emph[Nehemiah] would have let them escape without a rebuke for so notorious a transgression of it; especially considering that they were also now on God’s ground, that is, #emph[inside] and #emph[outside] the walls of #emph[Jerusalem?]
 
-Fourthly, therefore he says to #emph[Israel] again, #emph[Surely] \[you#super[+]\] #emph[must keep My Sabbaths.] And again, \[You#super[+]\] #emph[must keep the Sabbath.] And again, #emph[the] Israelites #emph[must keep the Sabbath, celebrating it throughout] \[their\] #emph[generations,] Exod 16:29; ch. 31:14, 15, 16.
+Fourthly, therefore he says to #emph[Israel] again, “Surely \[you#super[+]\] must keep My Sabbaths.” And again, “\[You#super[+]\] must keep the Sabbath.” And again, “the Israelites must keep the Sabbath, celebrating it throughout \[their\] generations,” Exod 16:29; ch. 31:14, 15, 16.
 
 With these things standing like this in the Testament of God, what can be plainer than that the #emph[seventh-day Sabbath,] as such, was given to #emph[Israel,] to #emph[Israel] only, and that the Gentiles, as such, were not concerned in it!
 
