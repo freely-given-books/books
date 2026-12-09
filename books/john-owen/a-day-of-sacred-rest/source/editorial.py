@@ -10,9 +10,17 @@
 # no revision; scan-1671-2nd), which decides a suspected slip, and Goold, Works vol. 19 (1854),
 # for hard readings and the Greek and Hebrew (work/day-of-sacred-rest/SOURCES.md).
 #
-# Stage 1 layout (stage 2 settles titles, the Latin heads and the house switches): To the Reader,
-# then one file per Exercitation, each with its printed argument set off under the title,
-# indented both sides (D-019).
+# Layout (stage 2, 2026-12-09): To the Reader, then one file per Exercitation. Each file's title is
+# the printed English head ("The Second Exercitation. Of the Original of the Sabbath."; IV's subject
+# from its Latin head line, "Exercitatio Quarta. Of the Judaical Sabbath."). The Latin heads over
+# I-IV ("Exercitatio Secunda.") only double the English one and are left out of the edition, as a
+# printed "CHAP. II." is never doubled under "Chapter 2" (EDITION-RULES 4); the as-printed layer
+# keeps them (the TEI). The printed argument
+# is set off under the title, inset (D-019). Exercitation I's printed <epigraph> (Heb 4:9 in Greek,
+# printed between the Latin head and the argument) stays a part of the file: the extractor sets it
+# as the centred scripture epigraph, as a layout "epigraph" would, and either way after the inset
+# argument (a layout epigraph is not placed before the subtitle; the <epigraph> wrapper itself
+# is not covered by a layout pair, so check() would lose it).
 
 import layout
 import runpy as _runpy
@@ -24,6 +32,19 @@ T = "{http://www.tei-c.org/ns/1.0}"
 
 QUOTE_BLOCK = True
 SMALLCAPS = "smallcaps"
+# House switches, as Shepard's Theses Sabbaticae (the series' model): drop-cap words in sentence
+# case ("HAving" -> "Having"), &c. -> etc., Latin runs left as printed, the book's own spellings
+# (spelling_book.py) and mid-sentence capitals lowercased (nouns.py).
+DROP_CAP_CASE = True
+ITALIC_SENTENCE_QUIRK = False
+EXPAND_ETC = True
+TYPST_ENUM = None
+LATIN_RUNS = True
+SPELLING = _runpy.run_path(str(_here / "spelling_book.py"))["SPELLING"]
+LOWERCASE_COMMON_NOUNS = _runpy.run_path(str(_here / "nouns.py"))["LOWERCASE_COMMON_NOUNS"]
+# The outline set full width, each numbered point marked by its level (D-018; print:
+# scripts/outline_marks.typ).
+OUTLINE_MARKS = True
 
 # Illegible print and the Greek and Hebrew the TCP could not key, read on the page images
 # (work/day-of-sacred-rest/gapread); kept in gaps.py (written by tools/merge_gaps.py), keyed as
@@ -64,8 +85,15 @@ def LAYOUT(root):
     for div in parts:
         n = div.get("n")
         arg = div.find(f"{T}argument")
-        files.append({"file": f"exercitation-{n}.typ", "title": TITLES[n],
-                      "subtitle": arg, "subtitle_rend": "inset",
-                      "parts": [p for p in layout.sections(div)
-                                if p is not arg and p not in SKIP_BLOCKS(root)]})
+        f = {"file": f"exercitation-{n}.typ", "title": TITLES[n],
+             "subtitle": arg, "subtitle_rend": "inset",
+             "parts": [p for p in layout.sections(div)
+                       if p is not arg and p not in SKIP_BLOCKS(root)]}
+        files.append(f)
     return files
+
+
+EPUB = {"title": "A Day of Sacred Rest", "author": "John Owen",
+        "file": "a-day-of-sacred-rest.epub", "front": "ebook-front.html", "cover": "cover.typ",
+        "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
+PRINT = ["a-day-of-sacred-rest.typ"]

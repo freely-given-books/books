@@ -276,3 +276,9 @@ note = "New author on the site: Benjamin Keach (1640-1704). A public-domain port
 
 ["john-owen/indwelling-sin/modern"]
 description = "Owen on Romans 7:21, “I find then a law, that, when I would do good, evil is present with me”: the power and deceit of the sin that remains in believers, and how it works against the law and grace of God in them."
+
+["john-owen/a-day-of-sacred-rest"]
+# year: the 1671 first edition (London, for Nathaniel Ponder); To the Reader is dated "Jan. 11.
+# 1670", the year reckoned from Lady Day (the second edition of 1671 dates it 1671)
+year = 1671
+description = "Owen's treatise on the Sabbath, written for his commentary on Hebrews and published first on its own. In six exercitations he traces the names of a day of sacred rest, its origin at the creation of the world, the law of nature and of the fourth commandment that requires it, the Jewish Sabbath and its end, and the Lord's day, the first day of the week, founded on Christ's resurrection and rest from his works; the last gives practical directions for keeping it, steering between Pharisaic rigor and careless liberty.\n\nThe 1671 London first edition."
