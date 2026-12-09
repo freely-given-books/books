@@ -13,6 +13,9 @@
 # objections ("Obj."), further questions ("Quest.") and answers ("Answ."), keyed as unheaded
 # divisions. Stage 1 layout: one file per Question; stage 2 may cut Question V at its turns.
 
+import runpy as _runpy
+from pathlib import Path
+
 import layout
 
 T = "{http://www.tei-c.org/ns/1.0}"
@@ -23,6 +26,16 @@ DROP_CAP_CASE = True      # the print's drop capitals ("IT is", "THe")
 EXPAND_ETC = True         # "&c." -> "etc.", as on the rest of the shelf
 ITALIC_SENTENCE_QUIRK = False
 TYPST_ENUM = None
+# The closing "Amen." of Question V is a <closer> with no signature, set as a paragraph of its
+# own (colophon PR "closer-text-only"; colophon 0.77.2 and before dropped it).
+# Headings this edition adds inside Question V (60% of the book), at Bunyan's own turns, in his
+# words: his two kinds of texts ("more close" and "more express"), each objection ("Obj.") and
+# further question ("Quest.") and his closing caution (the reading pass, chapters/typ, synced).
+EDITION_HEADINGS = True
+
+_here = Path(__file__).parent
+LOWERCASE_COMMON_NOUNS = _runpy.run_path(str(_here / "nouns.py"))["LOWERCASE_COMMON_NOUNS"]
+SPELLING = _runpy.run_path(str(_here / "spelling_book.py"))["SPELLING"]
 
 # The title page is the print's, not the edition's (EDITION-RULES 6).
 SKIP_DIVISIONS = {"title_page"}
@@ -95,3 +108,11 @@ def LAYOUT(root):
 
 
 REPORT_NOTES = []
+
+# ./fgb epub / pdf / build (paths from the book folder); the cover comes at stage 5
+EPUB = {"title": "Questions about the Nature and Perpetuity of the Seventh-Day Sabbath",
+        "author": "John Bunyan",
+        "file": "the-seventh-day-sabbath.epub", "front": "ebook-front.html",
+        "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "toc_depth": 4}   # the ebook's contents list Question V's headings (print: chapters only)
+PRINT = ["the-seventh-day-sabbath.typ"]
