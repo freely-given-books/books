@@ -98,16 +98,18 @@ only what he quotes; no "…" inside a quotation (rules §5.7). Read his next se
 - **Exod 16:23, 29**: BSB ("a day of complete rest, a holy Sabbath to the #smallcaps[Lord]"; "the #smallcaps[Lord]
   has given you⁺ the Sabbath"); where Owen discusses שבתון / שבת קדש word by word, his renderings stay. His "We
   render שבתון by rest" speaks of the English translators: "Our translators render".
-- **Heb 4:3-4**: "Now we who have believed enter that rest. As for the others, it is just as God has said: 'So I
-  swore on oath in My anger, "They shall never enter My rest."' And yet His works have been finished since the
-  foundation of the world. For somewhere He has spoken about the seventh day in this manner: 'And on the seventh
-  day God rested from all His works.'" Heb 4:5-8, 11: BSB ("Joshua" in v. 8; "Today, if you⁺ hear His voice, do not
+- **Heb 4:3-4**: "Now we who have believed **enter into rest**. As for the others, it is just as God has said: 'So I
+  swore on oath in My anger, "They shall never enter My rest."' And yet His works were finished **from the
+  foundation of the world**. For somewhere He has spoken about the seventh day in this manner: 'And on the seventh
+  day God rested from all His works.'" (Owen glosses ἀπὸ καταβολῆς κόσμου so, V §16, and speaks of "rest
+  absolutely", V §17.) Heb 4:5-8, 11: BSB ("Joshua" in v. 8; "Today, if you⁺ hear His voice, do not
   harden your⁺ hearts").
 - **Heb 4:9** (every time, the epigraph's bracket included): "There remains, then, **a Sabbath-keeping** for the
   people of God." (Owen's own rendering; see Sabbatism.)
-- **Heb 4:10**: "For **he who has entered into his rest has himself also ceased from his own works, as God did
-  from His**." (Owen reads "he" as Christ, V §§19-23: the BSB's "whoever enters God's rest" would undo his
-  argument. Lowercase "he/his", as ambiguous as the Greek he argues from; "ceased", his refrain.)
+- **Heb 4:10**: "For **he who has entered into his rest has himself also ceased from his works, as God did
+  from His own**." (Owen reads "he" as Christ, V §§19-23: the BSB's "whoever enters God's rest" would undo his
+  argument; "from His own" carries his ἴδια argument. Lowercase "he/his", as ambiguous as the Greek he argues
+  from; "ceased", his refrain.) Heb 4:6 keeps "**unbelief**" (BSB "disobedience").
 - **Col 2:16-17**: "Therefore let no one judge you⁺ by what you⁺ eat or drink, or **with regard to a holy day**, a
   New Moon, or **Sabbaths**. These are a shadow of the things to come, but the body belongs to Christ." (Owen leans
   on "holy day" and the plural σαββάτων; his own glosses "(any part of it, or regard to it)" and "(ἢ σαββάτων) or of
@@ -129,6 +131,21 @@ only what he quotes; no "…" inside a quotation (rules §5.7). Read his next se
 - **Acts 20:7, 1 Cor 16:2**: BSB ("On the first day of the week"; "On the first day of every week").
 - **Exod 31:13-17, Ezek 20:12, Neh 9:14, Deut 5:15, Lev 23:32**: BSB, keeping "sign" and "sanctifies" (both BSB).
 - **Mark 2:27-28** is not quoted in this book; "Lord of the Sabbath" (Matt 12:8) is BSB as it stands.
+
+- **Gen 18:19** (II, VI): "he will command his children and his household after him to keep the way of the
+  #smallcaps[Lord] **by doing justice and judgment**" (Owen pairs "judgment" with the statute and judgment of Exod
+  15:25 and reads "all ordinances" in it); a shorter quotation ends where his does.
+- **Isa 53:11** (III, V): "the fruit of the travail of his soul, and was satisfied" (tense as Owen's sentence; Owen
+  leans on "travail" and "satisfied": Christ's work and rest).
+
+## Settled at the join (stage 3, 2026-12-09)
+
+Gentilism, heathenism → **paganism**; arbitrary (God's appointing) → **sovereign** (sovereign institutions, sovereign
+revelation, sovereignly appointed; "arbitrary" kept for men's choices and conventions, "discretionary" in II §2 for a
+custom men began); Tully → **Cicero**; **superadded / superaddition kept** (Owen's term for what positive law adds to
+moral); Belgic → **Dutch**; complacency (God's) → **delight**; **gospel lowercase** throughout (as the Indwelling Sin
+Modern; "gospel church", "gospel worship"); Palestina → Palestine; Colosse → Colossae (BSB); Sabbatism →
+Sabbath-keeping, Sabbatical rest → Sabbath rest (card #258 option 1).
 
 LORD → `#smallcaps[Lord]`; Holy Ghost → Holy Spirit; God's pronouns in BSB quotations capitalized as the BSB does,
 in Owen's prose as the Classic has them.
