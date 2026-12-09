@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected as the source is read (colophon/sources.py);
+  the TCP file itself is untouched. The 1650 printing decides: the copy the TCP was keyed from,
+  on the EEBO film (work/theses-sabbaticae/scan-1650, image k = the TCP's k-th page break), read
+  with Kraken (CATMuS-Print fondue large, on the CPU) and Tesseract and collated with the TCP
+  (work/theses-sabbaticae/collate); where the film is too faint the 1649 first printing
+  (Princeton photographs, scan-1649), another setting of the same words, shows them. Places at
+  TCP gaps are filled in gaps.py (GAP_FIXES); a fix here takes out the keyer's misreading next
+  to such a gap.
+
+  fix/@pb: the printed page (each part numbers its own pages, so before + tcp + after must be
+  found once over every page of that number). print: what is printed in place of tcp. evidence:
+  kept in a comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread, read on the page images of the 1650 printing.</desc>
+    <!-- Next to gaps (stage 1a, 2026-12-08): the keyer read part of a blotted word. -->
+    <fix pb="1" before="as that they " tcp="can fear" print="can" after=""
+         evidence="Part II p. 1 (1650 img 215): 'that they can scarcely be discerned'; the keyer's 'fear' is the 'scar' of scarcely (long s and c read as f and e), the rest lost in the gap (1649 img 181 the same words)"/>
+    <fix pb="64" before="shewen) " tcp="to that It" print="to that" after=""
+         evidence="Part III p. 64 (1650 img 278): 'to that Iewish Sabbath'; the keyer's 'It' is the 'Ie' of the blotted word, which the gap holds (1649 img 242 'that Jewish Sabbath')"/>
+    <fix pb="64" before="" tcp="on changed" print="changed" after=""
+         evidence="Part III p. 64 (1650 img 278): 'Divine will and Institut[i]-/on changed'; the keyer's 'on' is the word's last syllable, which the gap now holds whole (1649 img 242 'Institution')"/>
+    <fix pb="71" before="" tcp="ther" print="therwise" after=""
+         evidence="Part III p. 71 (1650 img 285): 'that o-/therwise it had been enough to say'; 'wise' blotted, the keyer's gap after 'ther' holds 'it' (the same words in Thesis 72)"/>
+    <fix pb="62" before="" tcp="ll-horse" print="il-horse" after=""
+         evidence="Part IV p. 96, printed 62 (1650 img 310): 'mil-horse and legal Christian' (m, i, one l); the keyer read 'il' as 'll' after the gap (m)"/>
+  </corrections>
+</supplement>
