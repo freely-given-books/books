@@ -135,9 +135,16 @@ only what he quotes; no "…" inside a quotation (rules §5.7). Read his next se
 - **Gen 18:19** (II, VI): "he will command his children and his household after him to keep the way of the
   #smallcaps[Lord] **by doing justice and judgment**" (Owen pairs "judgment" with the statute and judgment of Exod
   15:25 and reads "all ordinances" in it); a shorter quotation ends where his does.
-- **Gen 2:1-3** where Owen argues from "finished on the seventh day" (II ¶¶13, 21): "Thus the heavens and the earth
-  were finished, and all the host of them. And on the seventh day God finished the work He had made, and He rested
-  on the seventh day …" (not the BSB's "by the seventh day"; do not "correct" it back).
+- **Gen 2:1-3** where Owen quotes the English verse and argues from "finished on the seventh day" (II ¶13): "Thus
+  the heavens and the earth were finished, and all the host of them. And on the seventh day God finished the work He
+  had made, and He rested on the seventh day …" (not the BSB's "by the seventh day"; do not "correct" it back).
+  **II ¶21's second quotation is Owen's own rendering** (his pluperfect, argued in §7), kept his, his lowercase
+  pronouns: "And the heavens and the earth and all the host of them were finished; and God had finished on the
+  seventh day all his work that he had made; and he rested on the seventh day from all his work that he had made;
+  and God blessed the seventh day and sanctified it, because on it God rested from all his work that he had created
+  and made." Everywhere else Gen 2:3 is the BSB form above ("Then God blessed …" where the verse is quoted alone;
+  "And" + "God blessed …" where Owen joins it to v. 2, II ¶13); his Hebrew of 2:3a, "And God blessed the seventh
+  day and sanctified it" (I ¶59, the bracket at II ¶18).
 - **Kept off the BSB because Owen leans on the word** (stage 5): Exod 31:13-16 "throughout your⁺/their generations",
   "a perpetual covenant" (IV argues from both); Eph 4:23-24 "new self" (BSB; Owen builds on "new creatures", not the
   person, so rules §5.2 does not call for "new man"); 1 Thess 2:15 "contrary to all men"; Gen 29:27 "fulfill her
@@ -256,6 +263,8 @@ The rules §3.6 table and Owen's earlier glossaries apply. This book's, by sense
 | legal (of the Mosaic law: "legal and evangelical institutions", "the legal administration") | Mosaic ("legal duty / fear / spirit / obedience" stay) |
 | reflections (on persons) | censures |
 | approve themselves (in transgressions) | approve of themselves |
+| observation (the keeping of a day, a law, a feast) | observance ("observation" kept where Owen means noticing or a remark: of the planets, of the course of the world, "the observation about prefixing ה") |
+| primitive (end, institution) | original |
 | indulged (left alone in their opinions) | tolerated |
 | disappointed (a design) | thwarted |
 | proper (own: "its proper end") | own, particular (stays where it reads rightly) |
