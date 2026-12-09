@@ -16,7 +16,7 @@
 | note | 403 |
 | split | 99 |
 | heading | 90 |
-| grammar | 74 |
+| grammar | 72 |
 | gap | 28 |
 | merge | 25 |
 | list | 9 |
@@ -3839,7 +3839,6 @@
 - choisest → choicest (×2)
 - hast → haste (×2)
 - hath → have (×2)
-- loueth → loveth (×2)
 - An → A
 - art → is
 - be → are
