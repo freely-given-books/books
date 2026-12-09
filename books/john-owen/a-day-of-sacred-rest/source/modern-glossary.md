@@ -113,7 +113,7 @@ only what he quotes; no "…" inside a quotation (rules §5.7). Read his next se
 - **Col 2:16-17**: "Therefore let no one judge you⁺ by what you⁺ eat or drink, or **with regard to a holy day**, a
   New Moon, or **Sabbaths**. These are a shadow of the things to come, but the body belongs to Christ." (Owen leans
   on "holy day" and the plural σαββάτων; his own glosses "(any part of it, or regard to it)" and "(ἢ σαββάτων) or of
-  the Sabbaths, or Sabbath days" stay his.)
+  the Sabbaths, or Sabbath days" stay his. IV §13 quotes the closing words: "Col 2:16, “or Sabbaths.”")
 - **Rev 1:10**: "On the Lord's day I was in the Spirit" (BSB).
 - **Eccl 7:29** (I §1, and its refrain "inventions" through §§1-2): "God made **man** upright, but they have sought
   out many **inventions**." (BSB "men … schemes"; Owen leans on "inventions" again and again.) His Hebrew חשבנות
@@ -134,7 +134,9 @@ only what he quotes; no "…" inside a quotation (rules §5.7). Read his next se
 
 - **Gen 18:19** (II, VI): "he will command his children and his household after him to keep the way of the
   #smallcaps[Lord] **by doing justice and judgment**" (Owen pairs "judgment" with the statute and judgment of Exod
-  15:25 and reads "all ordinances" in it); a shorter quotation ends where his does.
+  15:25 and reads "all ordinances" in it); a shorter quotation ends where his does. Where Owen cites it as God's
+  commendation (VI §16): "“I know Abraham,” he says, “that he will command …”" (not the BSB's "I have chosen him,
+  so that").
 - **Gen 2:1-3** where Owen quotes the English verse and argues from "finished on the seventh day" (II ¶13): "Thus
   the heavens and the earth were finished, and all the host of them. And on the seventh day God finished the work He
   had made, and He rested on the seventh day …" (not the BSB's "by the seventh day"; do not "correct" it back).
@@ -269,6 +271,12 @@ The rules §3.6 table and Owen's earlier glossaries apply. This book's, by sense
 | disappointed (a design) | thwarted |
 | proper (own: "its proper end") | own, particular (stays where it reads rightly) |
 | confusion (shame, Phil 3:19) | shame |
+| immediate (divine institution, authority, direction, communion) | direct ("immediate end, cause, object" stay) |
+| church-state, Gospel-church-state | church state, gospel church state (one form) |
+| new creature (the regenerate, V) | new creature (kept; "new creation" is the work Christ rests from) |
+| spirits (vital: "a supply of spirits") | vigor |
+| Topical arguments (from the general heads) | general arguments |
+| dreadful (Sinai) | fearful |
 
 ## you and you⁺
 
