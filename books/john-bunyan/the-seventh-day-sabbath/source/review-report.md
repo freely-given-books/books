@@ -6,7 +6,7 @@
 | spacing | 185 |
 | italic | 126 |
 | spelling | 112 |
-| emendation | 104 |
+| emendation | 105 |
 | level | 102 |
 | case | 42 |
 | heading | 10 |
@@ -100,6 +100,7 @@
 - [question-5.typ] Gen → Gen 30:27)
 - [question-5.typ] 30 . 27 . ) → 
 - [question-5.typ] Chro . → Chr
+- [question-5.typ] LO → TO
 - [question-5.typ] be → he
 - [question-5.typ] Cor → Cor 3)
 - [question-5.typ] 3 . ) ▪ → 
