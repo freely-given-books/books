@@ -18,8 +18,8 @@
 #let cover(edition: none) = plate-cover(
   edition: edition,
   ground: ground,
-  trim-width: 6in,
-  trim-height: 9in,
+  trim-width: 5.5in,
+  trim-height: 8.5in,
   seal: press-seal,
   title: [Theses],
   tail: [Sabbaticae],

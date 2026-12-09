@@ -19,10 +19,10 @@
       ]
     ]
   ],
-  // 6x9 at 10.5pt: a single book of about 130,000 words, as Religious Affections (the editor's
-  // choice for a book that long, 2026-11-11); at 5.5x8.5 it would run past 400 pages
-  page-width: 6in,
-  page-height: 9in,
+  // 5.5x8.5 at 10.5pt (the template's trim; the editor 2026-12-08: "Let's have today's books be
+  // 5.5x8.5"), as Bunyan's Resurrection: 379 pages, under 400, so the 1in inside margin
+  page-width: 5.5in,
+  page-height: 8.5in,
   font-size: 10.5pt,
   page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1in),   // Lulu: 151-400 pages
 )
