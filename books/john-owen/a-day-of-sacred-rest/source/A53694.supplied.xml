@@ -19,5 +19,24 @@
     <!-- Next to gaps (stage 1, 2026-12-08). -->
     <fix pb="27" before="" tcp="; and" print="Shibti; and" after=""
          evidence="p. 27 (img 43) l. 23: 'שבטי Shibti; and שבתאי Shabbetai' (Shibti in italic); the keyer left out the transliteration after the Hebrew (gap 47); ed2 img 39 and Goold p. 279 the same"/>
+    <!-- Collation with Kraken and Tesseract of the film (stage 1, 2026-12-09; work/day-of-sacred-rest/collate/VERDICTS.md). -->
+    <fix pb="35" before="" tcp="Profccio" print="Profecto" after=""
+         evidence="p. 35 (img 51), Polydore Virgil: 'Profecto pudendum est'; the keyer read e and t as c and i (candidate 70; ed2 'Profecto')"/>
+    <fix pb="96" before="" tcp="compeseit" print="compescit" after=""
+         evidence="p. 96 (img 114), the Latin of Neh 13: '&amp; ita compescit, &amp; tandem'; the keyer read c as e (candidate 582)"/>
+    <fix pb="104" before="" tcp="Ciccro" print="Cicero" after=""
+         evidence="p. 104 (img 122) 'So Cicero Orat. de Respon.'; the keyer read e as c (candidate 589)"/>
+    <fix pb="115" before="That " tcp="is" print="it" after=" be congruous"
+         evidence="p. 115 (img 133) '(28) 1. That it be congruous to the known Principles' (candidates 184, 602)"/>
+    <fix pb="162" before="Law " tcp="if" print="it" after=" self"
+         evidence="p. 162 (img 180) 'but that the Law it self concerning it' (candidate 241)"/>
+    <fix pb="214" before="" tcp="Ment" print="Meat" after=""
+         evidence="p. 214 (img 232) 'Let no man therefore judge you in Meat or in Drink' (Col 2:16; candidate 314)"/>
+    <fix pb="365" before="when, " tcp="not" print="nor" after=" what it is"
+         evidence="p. 365 (img 287) 'no divine indication of that time, when, nor what it is, or shall be' (candidates 409, 705; read by the coordinator on the crop)"/>
+    <fix pb="403" before="" tcp="Sabuaei" print="Sabuai" after=""
+         evidence="p. 403 (img 325) 'among the Samaritans who are called Sabuai' (noted by the gap reader, confirmed by the collation reader on the film)"/>
+    <fix pb="438" before="" tcp="repisning" print="repining" after=""
+         evidence="p. 438 (img 360) 'there will be repining and rebelling in the flesh' (candidate 753; read by the coordinator on the crop)"/>
   </corrections>
 </supplement>
