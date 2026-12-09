@@ -27,5 +27,12 @@
          evidence="Part III p. 71 (1650 img 285): 'that o-/therwise it had been enough to say'; 'wise' blotted, the keyer's gap after 'ther' holds 'it' (the same words in Thesis 72)"/>
     <fix pb="62" before="" tcp="ll-horse" print="il-horse" after=""
          evidence="Part IV p. 96, printed 62 (1650 img 310): 'mil-horse and legal Christian' (m, i, one l); the keyer read 'il' as 'll' after the gap (m)"/>
+    <!-- Collation of the front matter and Parts II-IV (stage 1a, 2026-12-08). -->
+    <fix pb="24" before="if they thought most " tcp="meet" print="meer" after=", but"
+         evidence="collation 2026-12-08, Part II p. 24 (1650 img 238): the 1650 prints 'if they thought most meer, but' (a printer's slip; the 1649, img 203, has 'meet', which the reading text follows); the keyer set the sense, not the print"/>
+    <fix pb="93" before="but these " tcp="are" print="and" after=" such like sinnes"
+         evidence="collation 2026-12-08, Part IV p. 93 (1650 img 307): 'but these and such like sinnes on the Sabbath Day are double sinnes'; Kraken and Tesseract read 'and'"/>
+    <fix pb="80" before="kindle fire upon this " tcp="lay" print="day" after=","
+         evidence="collation 2026-12-08, Part IV p. 80 (1650 img 294), Thesis 7: 'forbidden to kindle fire upon this day, Exod. 35.3.'; the d at the line's start is weakly inked (its bowl faint), which the keyer read as l; the 1649 has 'upon this day'"/>
   </corrections>
 </supplement>
