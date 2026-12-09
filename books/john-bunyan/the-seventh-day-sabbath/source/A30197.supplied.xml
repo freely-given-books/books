@@ -54,5 +54,14 @@
          evidence="page check 2026-12-08, scan 147: the print reads 'left by one'; the marks the TCP keyed as quotation marks are specks on the film, as before 'one' and 'you' on the same line"/>
     <fix pb="137" before="For" tcp="consident" print="confident" after="I am,"
          evidence="page check 2026-12-08, scan 149: the print reads 'For confident I am'"/>
+    <!-- stage 3 (proofread, 2026-12-08): Sonnet readers' flags read on the page images -->
+    <fix pb="43" before="" tcp="he" print="be" after="kept? Kept, I"
+         evidence="proofread 2026-12-08, scan 55: the print reads 'How then can this Sabbath now be kept?'"/>
+    <fix pb="53" before="is" tcp="sound," print="found," after="that it has"
+         evidence="proofread 2026-12-08, scan 65: the print reads 'this Seventh-day-sabbath is found, that it has now NO glory' (f, not long s)"/>
+    <fix pb="74" before="put upon it" tcp="us" print="as" after="has the"
+         evidence="proofread 2026-12-08, scan 86: the print reads 'divine Grace put upon it as has the First day'"/>
+    <fix pb="142" before="with whom that worship" tcp="it" print="is" after="not?"
+         evidence="proofread 2026-12-08, scan 154: the print reads 'with whom that worship is not?'"/>
   </corrections>
 </supplement>

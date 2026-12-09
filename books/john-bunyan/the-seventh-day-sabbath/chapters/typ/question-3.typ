@@ -8,13 +8,13 @@ Now then for the ground of the question.
 
 First, we read not that God gave it to any but to the seed of #emph[Jacob.] Hence it is said to #emph[Israel,] and to #emph[Israel] only, #emph[the Lord hath given] \[you\] #emph[his Sabbaths:] and again, #emph[I also gave] \[them\] #emph[my Sabbaths,] Exod 16:29; Ezek 20:5, 12.
 
-Now, if the gift of the #emph[Seventhday-sabbath] was only to #emph[Israel,] as these texts do more than seem to say; then to the Gentiles, as such, it was not given. Unless any shall conclude, that God by thus doing preferred the Jew to a state of Gentilism; or that he bestowed on them by #emph[thus] doing, some high Gentile Privilege. But this would be very fictitious: for, to lay aside reason, the text always, as to preference, did set the Jew in the #emph[first] of places, (Rom 2:10:) nor was his giving the #emph[seventh-day-sabbath] to them but a sign and token thereof.
+Now, if the gift of the #emph[Seventh-day-sabbath] was only to #emph[Israel,] as these texts do more than seem to say; then to the Gentiles, as such, it was not given. Unless any shall conclude, that God by thus doing preferred the Jew to a state of Gentilism; or that he bestowed on them by #emph[thus] doing, some high Gentile privilege. But this would be very fictitious: for, to lay aside reason, the text always, as to preference, did set the Jew in the #emph[first] of places, (Rom 2:10) nor was his giving the #emph[seventh-day-sabbath] to them but a sign and token thereof.
 
 But the great objection is, because the #emph[seventh-day-sabbath] is found amongst the rest of those precepts which is so commonly called the moral law; for thence it is concluded #emph[to be of a perpetual duration.]
 
 But I answer, that neither that as given on #emph[Sinai] is moral; I mean, as to the #emph[manner] and #emph[ends] of its ministration; of which, God permitting, we shall say more in our answer to the fourth question, whither I direct you for satisfaction. But,
 
-Secondly, the Gentiles could not be concerned, as such, with God's giving of a #emph[seventh-day-sabbath] to #emph[Israel,] because, as I have showed before, it was given to #emph[Israel considered as a church of God,] (Acts 7:31)
+Secondly, the Gentiles could not be concerned, as such, with God's giving of a #emph[seventh-day-sabbath] to #emph[Israel,] because, as I have showed before, it was given to #emph[Israel considered as a church of God,] (Acts 7:38).
 
 Nor was it given to them, as such, but with rites and ceremonies thereto belonging, so Lev 24:5, 6, 7, 8, 9. Num 28:9, 10. Neh 13:22. Ezek 46:4.
 
