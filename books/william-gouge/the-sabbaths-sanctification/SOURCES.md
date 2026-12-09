@@ -15,9 +15,15 @@ we have found, and the TCP transcribes it. The author's name rests on Wing and t
 ## Witnesses
 
 - **The 1641 printing, Union Theological Seminary copy**, filmed twice on archive.org
-  (`work/sabbaths-sanctification/scan-1641/`, two PDFs of 47 images). A different copy from the
-  TCP's. It is for OCR (Kraken + Tesseract) and for reading gaps and slips on the page.
-- Monergism and sermonindex.net: to be checked in stage 1. Any copy found there is a witness only.
+  (`work/sabbaths-sanctification/scan-1641/`, two PDFs of 47 images). The TCP's header says it
+  was keyed from this copy too ("Reproduction of original in the Union Theological Seminary
+  Library"; another filming, ProQuest VID 48877), so the scans show the very copy the TCP
+  transcribes. Read with Kraken and Tesseract on both filmings and collated (stage 1,
+  2026-12-08): one keying slip corrected (`source/A41671.supplied.xml`), one illegible letter
+  read (`GAP_FIXES`).
+- Monergism and sermonindex.net: checked 2026-12-08, neither has this book (sermonindex's
+  `/books/letter-s/` and `letter-t/` lists; Monergism's Sabbath topic and William Gouge author
+  pages through the Wayback Machine). No modern witness.
 
 ## Not included
 

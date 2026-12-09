@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected as the source is read (colophon/sources.py);
+  the TCP file itself is untouched. The 1641 printing decides: the Union Theological Seminary
+  copy the TCP was keyed from (its header: "Reproduction of original in the Union Theological
+  Seminary Library"), on archive.org filmed twice (work/sabbaths-sanctification/scan-1641), was
+  read with Kraken (CATMuS-Print fondue large, on the CPU) and Tesseract on both filmings and
+  collated with the TCP on 2026-12-08 (work/sabbaths-sanctification/collate: 3 of 4 readings
+  agreeing, 100 extra-word places and 28 near misses, all OCR noise, running heads or
+  show-through; the looser pairs' near misses filtered to real-word swaps and TCP hapaxes, and
+  each read on the page image). Places at TCP gaps are filled in editorial.py (GAP_FIXES), not
+  here.
+
+  fix/@pb: the printed page. before + tcp + after: the transcription's text there (in one text
+  node; any white space matches any white space), found exactly once on that page. print: what
+  is printed in place of tcp. evidence: kept in a comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread, read on the page images of the 1641 printing
+    (Kraken and Tesseract readings of both filmings collated with the TCP).</desc>
+    <fix pb="2" before="Duties of " tcp="Piery" print="Piety" after=" are"
+         evidence="collation 2026-12-08, scan 6 (both filmings): the print reads 'Duties of Piety are such as immediately tend to Gods honour'; Kraken reads Piety on both"/>
+  </corrections>
+</supplement>
