@@ -5,7 +5,8 @@
   author: "William Gouge",
   // the Common Weal Press publisher's page, from the template (EDITION-RULES 6: the printing,
   // the transcription, the spelling modernized; nothing more)
-  publishing-info: publisher-page(note: [
+  // sized to the small trim's text area (6.875in less 1.5in of margins)
+  publishing-info: publisher-page(height: 5.35in, note: [
     Set from the London printing of 1641 (EEBO-TCP A41671), with the spelling modernized.
   ]),
   preface: [
@@ -17,7 +18,10 @@
       ]
     ]
   ],
-  page-margin: (top: 0.9in, bottom: 0.6in, outside: 0.6in, inside: 0.5in),   // Lulu: under 60 pages
+  // the small trim of Sinners and God Glorified: a household catechism as a pocket book
+  page-height: 6.875in,
+  page-width: 4.25in,
+  page-margin: (top: 0.9in, bottom: 0.6in, outside: 0.6in, inside: 0.625in),   // Lulu: 61-150 pages
 )
 
 // lists set as the print sets them: indented lines with their printed numbers, no bullet (the
@@ -26,7 +30,15 @@
 
 #include "chapters/typ/to-the-reader.typ"
 #include "chapters/typ/part-1-grounds.typ"
-#include "chapters/typ/part-2-directions.typ"
-#include "chapters/typ/part-3-proofs.typ"
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/typ/part-2-directions.typ"
+]
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/typ/part-3-proofs.typ"
+]
 #include "chapters/typ/part-4-aberrations.typ"
 #include "chapters/typ/part-5-motives.typ"

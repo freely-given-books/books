@@ -11,7 +11,7 @@ the copy the TCP was keyed from.
 | --- | --- |
 | `chapters/typ/to-the-reader.typ` | To the Reader |
 | `chapters/typ/part-1-…part-5-*.typ` | the catechism in the five parts its title page names (the grounds of the morality of the Sabbath, directions for sanctifying it, proofs that the Lord's day is the Christian's Sabbath, aberrations, motives); the print heads none of them, so the titles are the edition's, in the title page's words |
-| `the-sabbaths-sanctification.typ` | print edition, 5.5 × 8.5in (imports the `@local/fgbooks` template) |
+| `the-sabbaths-sanctification.typ` | print edition, 4.25 × 6.875in (the small trim of Sinners and God Glorified) (imports the `@local/fgbooks` template) |
 | `cover.typ` | the Lulu cover wrap on `scripts/plate_cover.typ` (a placeholder until the cover art is chosen) |
 | `ebook-front.html`, `ebook-override.css` | ebook front matter and styles |
 | `source/A41671.tcp.xml` | EEBO-TCP [A41671](https://github.com/textcreationpartnership/A41671), untouched |
