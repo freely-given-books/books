@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected as the source is read (colophon/sources.py);
+  the TCP file itself is untouched. The 1685 printing decides (EDITION-RULES 1-2): the printing
+  the TCP was keyed from (archive.org bim_early-english-books-1641-1700_questions-about-the-natu_
+  bunyan-john_1685, work/seventh-day-sabbath/scan-1685; printed p. n = scan n + 12) was read with
+  Kraken (CATMuS-Print fondue large) and Tesseract and collated with the TCP on 2026-12-08
+  (work/seventh-day-sabbath/collate, VERDICTS.md); every candidate was read on the page image.
+  Places at TCP gaps are filled in editorial.py (GAP_FIXES), not here.
+
+  fix/@pb: the printed page. before + tcp + after: the transcription's text there (in one text
+  node; any white space matches any white space), found exactly once on that page. print: what
+  is printed in place of tcp. evidence: kept in a comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread, read on the page images of the 1685 printing
+    (Kraken and Tesseract readings collated with the TCP).</desc>
+    <fix pb="2" before="" tcp="m" print="w" after=" unto himself,"
+         evidence="gap reading 2026-12-08, scan 14: the print reads 'for man is a Law unto himself' (Rom 2:14), the italic w blotted; the TCP keyed it as m after its one-letter gap"/>
+  </corrections>
+</supplement>
