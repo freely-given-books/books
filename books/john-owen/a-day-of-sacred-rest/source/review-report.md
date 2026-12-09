@@ -2,16 +2,25 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 425 |
-| emendation | 268 |
-| spacing | 237 |
-| spelling | 202 |
-| italic | 178 |
+| punctuation | 437 |
+| emendation | 272 |
+| spacing | 243 |
+| spelling | 223 |
+| italic | 187 |
+| level | 59 |
+| case | 46 |
 | gap | 43 |
-| case | 40 |
 | skipped | 8 |
 | inset | 6 |
+| split | 4 |
 | grammar | 2 |
+
+## split
+
+- [exercitation-1.typ] paragraph → 1 split(s) at (
+- [exercitation-3.typ] paragraph → 1 split(s) at First
+- [exercitation-3.typ] paragraph → 1 split(s) at First
+- [exercitation-3.typ] paragraph → 1 split(s) at (
 
 ## skipped
 
@@ -118,6 +127,7 @@
 - [exercitation-2.typ] it self → itself
 - [exercitation-2.typ] some thing → something
 - [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] The → (2.) The
 - [exercitation-2.typ] Numb . → Num
 - [exercitation-2.typ] it self → itself
 - [exercitation-2.typ] to morrow → tomorrow
@@ -233,6 +243,7 @@
 - [exercitation-3.typ] unthe → unto the
 - [exercitation-3.typ] it self → itself
 - [exercitation-4.typ] every where → everywhere
+- [exercitation-4.typ] ( 1 . ) → First,
 - [exercitation-4.typ] it self → itself
 - [exercitation-4.typ] 4 → 
 - [exercitation-4.typ] it self → itself
@@ -272,6 +283,7 @@
 - [exercitation-5.typ] it self → itself
 - [exercitation-5.typ] . v . → :
 - [exercitation-5.typ] it self → itself
+- [exercitation-5.typ] Gods → 2. God's
 - [exercitation-5.typ] First → §. 16 First
 - [exercitation-5.typ] Gen . → Genesis
 - [exercitation-5.typ] it self → itself
@@ -318,6 +330,7 @@
 - [exercitation-6.typ] Joh . → John
 - [exercitation-6.typ] Luk . → Luke
 - [exercitation-6.typ] Ephes . → Eph
+- [exercitation-6.typ] 2 → (2.
 - [exercitation-6.typ] our selves → ourselves
 - [exercitation-6.typ] Lords - day → Lord's Day
 - [exercitation-6.typ] it self → itself
@@ -396,20 +409,21 @@
 - [exercitation-1.typ] . → :
 - [exercitation-1.typ] . → :
 - [exercitation-1.typ] . → :
-- [exercitation-1.typ] . → 
-- [exercitation-1.typ] . → :
-- [exercitation-1.typ] . → :
-- [exercitation-1.typ] . → :
-- [exercitation-1.typ] . → :
-- [exercitation-1.typ] . → 
-- [exercitation-1.typ] . → :
-- [exercitation-1.typ] . → 
 - [exercitation-1.typ] . → :
 - [exercitation-1.typ] . → 
 - [exercitation-1.typ] . → :
 - [exercitation-1.typ] . → :
 - [exercitation-1.typ] . → :
 - [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
 - [exercitation-2.typ] . → 
 - [exercitation-2.typ] . → :
 - [exercitation-2.typ] . → 
@@ -478,6 +492,7 @@
 - [exercitation-2.typ] . → :
 - [exercitation-2.typ] . → 
 - [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → . (1.)
 - [exercitation-2.typ] . → 
 - [exercitation-2.typ] . → :
 - [exercitation-2.typ] . → :
@@ -487,6 +502,7 @@
 - [exercitation-2.typ] . → 7:
 - [exercitation-2.typ] . → 
 - [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → .)
 - [exercitation-2.typ] . → 
 - [exercitation-2.typ] . → :
 - [exercitation-2.typ] . → :
@@ -567,8 +583,10 @@
 - [exercitation-3.typ] . → 
 - [exercitation-3.typ] . → :
 - [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → . (1.)
 - [exercitation-3.typ] . → 
 - [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → .)
 - [exercitation-4.typ] . → 
 - [exercitation-4.typ] . → 
 - [exercitation-4.typ] . → :
@@ -587,6 +605,7 @@
 - [exercitation-4.typ] . → 
 - [exercitation-4.typ] . → :
 - [exercitation-4.typ] § → 
+- [exercitation-4.typ] . → :
 - [exercitation-4.typ] . → 
 - [exercitation-4.typ] . → :
 - [exercitation-4.typ] . → :
@@ -696,21 +715,12 @@
 - [exercitation-5.typ] . → :
 - [exercitation-5.typ] . → 
 - [exercitation-5.typ] . → :
-- [exercitation-5.typ] . → 
-- [exercitation-5.typ] . → :
-- [exercitation-5.typ] . → 
-- [exercitation-5.typ] . → 
-- [exercitation-5.typ] . → :
-- [exercitation-5.typ] . → 
 - [exercitation-5.typ] . → :
 - [exercitation-5.typ] . → 
 - [exercitation-5.typ] . → :
 - [exercitation-5.typ] . → :
 - [exercitation-5.typ] . → 
 - [exercitation-5.typ] . → :
-- [exercitation-5.typ] . → :
-- [exercitation-5.typ] . → :
-- [exercitation-5.typ] . → 
 - [exercitation-5.typ] . → :
 - [exercitation-5.typ] . → 
 - [exercitation-5.typ] . → :
@@ -721,6 +731,19 @@
 - [exercitation-5.typ] . → :
 - [exercitation-5.typ] . → 
 - [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
 - [exercitation-6.typ] . → :
 - [exercitation-6.typ] . → :
 - [exercitation-6.typ] . → 
@@ -757,6 +780,8 @@
 - [exercitation-6.typ] . → :
 - [exercitation-6.typ] . → 
 - [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → .)
+- [exercitation-6.typ] . → 
 - [exercitation-6.typ] . → 
 - [exercitation-6.typ] . → :
 - [exercitation-6.typ] . → 
@@ -777,8 +802,8 @@
 ## case
 
 - day → Day (×23)
+- acts → Acts (×8)
 - WE → We (×2)
-- acts → Acts (×2)
 - man → Man (×2)
 - revelation → Revelation (×2)
 - the → The (×2)
@@ -792,21 +817,30 @@
 
 ## spelling
 
-- Gods → God's (×56)
+- Gods → God's (×55)
 - Lords → Lord's (×26)
 - days → day's (×17)
 - mens → men's (×11)
 - mans → man's (×9)
 - then → than (×7)
+- 1 → 1. (×6)
 - Apostles → Apostle's (×6)
+- 2 → 2. (×5)
+- 3 → 3. (×5)
 - peoples → people's (×3)
 - 8 → 8: (×2)
 - Christs → Christ's (×2)
 - Jews → Jews' (×2)
 - v → vv (×2)
+- 1 → (1
 - 19 → 19:
 - 3 → 3:
+- 4 → (4
+- 4 → 4.
 - 4 → 4:
+- 5 → 5.
+- 6 → (6
+- 6 → 6.
 - Affertion → Assertion
 - Canreades → Carneades
 - Capilular → Capitular

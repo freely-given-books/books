@@ -10,13 +10,12 @@
   publishing-info: publisher-page(note: [
     Set from the London printing of 1671 (EEBO-TCP A53694), with the spelling modernized.
   ]),
-  // 5.5x8.5 at 10.5pt (the editor 2026-12-08: "Let's have today's books be 5.5x8.5"); the inside
-  // margin by page count (Lulu: 1in for 151-400 pages, 1.125in for 401-600): set from the built
-  // page count
+  // 5.5x8.5 at 10.5pt (the editor 2026-12-08: "Let's have today's books be 5.5x8.5"): 297 pages
+  // (stage 2 build), so Lulu's 1in inside margin for 151-400 pages
   page-width: 5.5in,
   page-height: 8.5in,
   font-size: 10.5pt,
-  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1.125in),
+  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1in),
 )
 
 // Orphans not allowed, a note kept whole on its page (as Shepard and Gouge).
