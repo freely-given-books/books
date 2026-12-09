@@ -6,7 +6,7 @@ Upon this Question hangs the stress of all, as to the Subject now under consider
 
 1\. Then, we are not now speaking of #emph[all] manner of worshipping God, nor of #emph[all] times in which #emph[all] manner of worship is to be performed; but of that Worship, which is #emph[Church-worship,] or Worship that is to be performed by the Assembly of Saints, when by the will of God they in all parts of his Dominion assemble together to worship him; which Worship hath a prefixed time alotted to, or for its performance, and without which it cannot, according to the mind of God, be done. This is the time, I say, that we are to discourse of, and not of #emph[ALL] time appointed for all manner of Worship.
 
-I do not question but that Worship by the godly is performed to God every day of the week; yea, and every night too, and that time is appointed or allowed of God for the performance of such Worship. But #emph[this] time is not fixed to the same #emph[moment] or #emph[hour] universally, but is left to the discretion of the Believers, as their frame of Spirit, or Occasions, or Exigencies, or Tenptations, or Duty shall require.
+I do not question but that Worship by the godly is performed to God every day of the week; yea, and every night too, and that time is appointed or allowed of God for the performance of such Worship. But #emph[this] time is not fixed to the same #emph[moment] or #emph[hour] universally, but is left to the discretion of the Believers, as their frame of Spirit, or Occasions, or Exigencies, or Temptations, or Duty shall require.
 
 We meddle then #emph[only] with that #emph[time] that the Worship aforesaid is to be performed in; which #emph[time] the Law of Nature as such #emph[supposes,] but the God of Nature #emph[chuses.] And #emph[this] time as to the Churches of the Gentiles, we have proved is not #emph[that] time which was assigned to the Jews, to wit, #emph[THAT Seventh day] which was imposed upon them by the ministration of death; for, as we have showed already, that Ministration indeed is done away by a better and more glorious Ministration, the Ministration of the Spirit; which Ministration surely would be much more inferior than that which has now no glory, was it defective as to this. That is, if it imposed a Gospel-service, but appointed not time to perform that Worship in: or if notwithstanding all its commendation, it should be forced to borrow of a Ministration inferior to it self; #emph[that,] to wit, the time without which by no means its most solemn worship can be performed.
 
@@ -39,15 +39,15 @@ Thirdly, And on #emph[THIS] day some of the Saints that #emph[slept arose,] and 
 
 Fourthly, The Psalmist speaks of a day that the Lord #emph[Jehovah,] the Son of God, has made; and saith, #emph[We will rejoyce and be glad in it.] But what day is this? Why the day in which Christ was #emph[made the head of the corner,] which must be applied to the day in which he was raised from the dead, which is the first of the Week.
 
-Hence #emph[Peter] saith to the Jews, when he treateth of Christ before them, and particularly of his Resurrection, #emph[This is the stone which] \[was\] #emph[set at nought of you builders which] \[is\] #emph[become the head of the corner.] He #emph[was] set at nought by them, the whole course of his Ministry unto his death, and #emph[was] mad the head of the Corner by God #emph[that] day he rose from the dead. This day therefore is the day that the Lord #emph[Jehovah] has made a day of rejoycing to the Church of Christ and we will rejoyce and be glad in it.
+Hence #emph[Peter] saith to the Jews, when he treateth of Christ before them, and particularly of his Resurrection, #emph[This is the stone which] \[was\] #emph[set at nought of you builders which] \[is\] #emph[become the head of the corner.] He #emph[was] set at nought by them, the whole course of his Ministry unto his death, and #emph[was] made the head of the Corner by God #emph[that] day he rose from the dead. This day therefore is the day that the Lord #emph[Jehovah] has made a day of rejoycing to the Church of Christ and we will rejoyce and be glad in it.
 
 For can it be imagined, that the Spirit by the Prophet should #emph[thus] signalize #emph[this] day #emph[for nothing;] saying, #emph[This is the day which the Lord hath made,] to no purpose? Yes, you may say, for the resurrection of his Son.
 
 But I add, that that is not all, 'tis a day that the Lord has both made for #emph[that,] and that #emph[we might rejoyce and be glad in it.] Rejoyce, that is, before the Lord while solemn divine Worship is performed on it, by all the people that shall partake of the Redemption accomplished then.
 
-Fifthly, #emph[God the Father] again leaves such another stamp of divine note and honour upon this day as he never before did leave upon any; where he saith to our Lord, #emph[Thou art my Son, this day have I begotten thee,] Acts 13. 33. Still, I say, having #emph[respect to the first day of the week;] for that, and no other, is the day here intended by the Apostle. #emph[This] day, saith God, is the day: #emph[And as concerning that he raised him up from the dead, now no more to return to corruption, he saith on this wise, I will give thee the sure mercies of] David: wherefore he saith in another Psalm, #emph[Thou shalt not suffer thine holy one to see corruption.] Wherefore the day in which God did this work, is greater than that in which he finished the work of Creation for his making of the Creation saved it not from corruption, but now he hath done a work which corruption cannot touch, wherefore the day on which he did this, has this note from his own mouth #emph[This day,] as a day that doth transcend.
+Fifthly, #emph[God the Father] again leaves such another stamp of divine note and honour upon this day as he never before did leave upon any; where he saith to our Lord, #emph[Thou art my Son, this day have I begotten thee,] Acts 13. 33. Still, I say, having #emph[respect to the first day of the week;] for that, and no other, is the day here intended by the Apostle. #emph[This] day, saith God, is the day: #emph[And as concerning that he raised him up from the dead, now no more to return to corruption, he saith on this wise, I will give thee the sure mercies of] David: wherefore he saith in another Psalm, #emph[Thou shalt not suffer thine holy one to see corruption.] Wherefore the day in which God did this work, is greater than that in which he finished the work of Creation; for his making of the Creation saved it not from corruption, but now he hath done a work which corruption cannot touch, wherefore the day on which he did this, has this note from his own mouth #emph[This day,] as a day that doth transcend.
 
-And, as I said, #emph[this] day is the #emph[First of the Week;] for 'twas in that day that God begat his beloved So from the dead. This first day of the week therefore on it God found that pleasure which he found not in the #emph[Seventh day] from the World Creation, for that in it his Son did live again to him.
+And, as I said, #emph[this] day is the #emph[First of the Week;] for 'twas in that day that God begat his beloved Son from the dead. This first day of the week therefore on it God found that pleasure which he found not in the #emph[Seventh day] from the World Creation, for that in it his Son did live again to him.
 
 Now shall not Christians, when they do read that God saith, #emph[This day,] and that too with reference to a work done on it by him, so full of delight to him, and so full of life and Heaven to them, set also a remark upon it, saying, #emph[This was the day of Gods pleasure,] for that his Son did rise thereon; #emph[and shall it not be the day of my delight in him!] This is the day in which his Son was both begotten, and born, and became the first-Fruits to God of them that sleep; yea, and in which also he was made by him the chief, and #emph[head of the corner;] and shall not we rejoyce in it? #emph[Acts] 13. 33. #emph[Heb.] 1. 5. #emph[Coloss.] 1. 18. #emph[Revel.] 1. 5.
 
@@ -285,7 +285,7 @@ Now, I say, they still retaining their #emph[nominal] grandeur, though not by vi
 
 Thus then the Old Testament-signs and shadows went off the stage in the Church of Christ among the Jews. They lost their #emph[virtue] and signification when Christ nailed them to his Cross, #emph[Coloss.] 2. But as to their #emph[Name,] and the #emph[Grandeur] that attended that, it continued with many that were weak, and vanished not, #emph[but when the abomination that made them desolate came.]
 
-The sum then and conclusion of the matter is this; the #emph[Seventh-day-sabbath] lost its glory when that #emph[Ministration] in which it was, lost its: But yet the #emph[name] thereof might abide a long time with the Jowish legal Christians, and so might become obligatory still, though not by the Law, to their Conscience, even as #emph[Circumcision] and other Ceremonies did: and to them it would be as grievous to fly on that day, as if by Law it was still in force.
+The sum then and conclusion of the matter is this; the #emph[Seventh-day-sabbath] lost its glory when that #emph[Ministration] in which it was, lost its: But yet the #emph[name] thereof might abide a long time with the Jewish legal Christians, and so might become obligatory still, though not by the Law, to their Conscience, even as #emph[Circumcision] and other Ceremonies did: and to them it would be as grievous to fly on that day, as if by Law it was still in force.
 
 For, I say, to a weak Conscience, that Law which has lost its life, may yet thorough their ignorance, be as binding as if it stood still upon the authority of God.
 
@@ -300,7 +300,7 @@ Also, there remains, notwithstanding this Objection, no divine Sanction in, or u
 
 Some indeed will urge, that Christ here meant the #emph[first day] of the week, which here he puts under the term of Sabbath. But this is forein to me, so I wave it till I receive more satisfaction in the thing.
 
-#emph[Quest.] But if #emph[indeed] the first day of the week be the new Christian Sabbath, why is there no more spoken of its justitution in the Testament of Christ?
+#emph[Quest.] But if #emph[indeed] the first day of the week be the new Christian Sabbath, why is there no more spoken of its institution in the Testament of Christ?
 
 #emph[Answ.] No more! What need is there of more than enough! Yea, there is a great deal found in the Testament of the Lord Jesus to prove its Authority Divine.
 
@@ -334,7 +334,7 @@ But, I say, to an #emph[untainted] and #emph[well-bred] Christian, we have good 
 
 #emph[Ruth] was to mark the place where #emph[Baaz] lay down to sleep, and shall not Christians also mark the day in which our Lord #emph[rose from the dead, Ruth] 3. 4.
 
-I say, shall we not #emph[mark] it, when so many memorable things was done on it #emph[for,] and #emph[LO,] and #emph[IN] the Churches of God! Let Saints be ashamed to think that such a day should be looked over, or counted common (when tempted to it by Satan) when kept to religious Service of old, and when beautifled with so many divine Characters of sanctity as we have proved, by Christ, his Church, the Holy Ghost, and the command of Apostolical Authority it was.
+I say, shall we not #emph[mark] it, when so many memorable things was done on it #emph[for,] and #emph[LO,] and #emph[IN] the Churches of God! Let Saints be ashamed to think that such a day should be looked over, or counted common (when tempted to it by Satan) when kept to religious Service of old, and when beautified with so many divine Characters of sanctity as we have proved, by Christ, his Church, the Holy Ghost, and the command of Apostolical Authority it was.
 
 But why, I say, is #emph[this] day, on which our Lord rose from the dead, #emph[Nominated] as it is? Why was it not sufficient to say #emph[he rose again;] or, be rose again the #emph[third day?] Without a specification of the very #emph[name] of the day▪ For, as was said afore. Christ appeared to his Disciples▪ after his resurrection, on other days also; yea▪ and thereon did Miracles too: Why then did not these days live? Why was their name, for all that, blotted out, and this day only kept alive in the Churches?
 
@@ -356,11 +356,11 @@ Any day of the week #emph[Manna] could be found, but on that day it was not to b
 
 Nor will it out of my mind but that it is a very high piece of ingratitude, and of uncomly behaviour, to deny the Son of God #emph[his] day, the #emph[Lords day,] the day that he #emph[has made:] And as we have showed already, this #emph[first day of the week] is it; yea, and a great piece of #emph[unmannerliness] is it too, for any, notwithstanding the old #emph[Seventh day] is so degraded as it is, to attempt to impose it on the Son of God. To impose a day upon him which yet #emph[Paul] denies to be a branch of the Ministration of the Spirit, and of righteousness. Yea, to impose a part of that Ministration which #emph[HE] says plamly, #emph[Was to be done away;] for that a better Ministration stript it of its glory, is a high attempt indeed, 2 #emph[Cor.] 3.
 
-Yet again, the Apostle #emph[finites] the teachers of the Law upon the mouth, saying, #emph[They understand neither what they say, nor whereof they affirm,] (1 Tim. 1. 7.)
+Yet again, the Apostle #emph[smites] the teachers of the Law upon the mouth, saying, #emph[They understand neither what they say, nor whereof they affirm,] (1 Tim. 1. 7.)
 
 The #emph[Seventh-day-sabbath] was indeed Gods Rest from the works of Creation; but yet the #emph[Rest] that he found in what the #emph[first day] of the week did produce▪ for Christ was born from the dead in it, more pleased him than did all the #emph[Seventh days] that ever the world brought forth; wherefore, as I said before, it cannot be but that the #emph[well-bred] Christian must set apart this day for solemn Worship to God, and to sanctify his name therein.
 
-Must the Church of old be bound to remember that might in which they did come out of #emph[Egypt!] Must #emph[Jeptha]'s daughter have #emph[four] days for the Virgins of #emph[Israel] yearly to lament her hard case in! Yea, must #emph[two] days be kept by the Church of old, yearly, for their being delivered from #emph[Hamon]'s fury! And must not one #emph[to the worlds end] be kept by the Saints for the Son of God their Redeemer, for all he has delivered them from a worse than #emph[Pharaob] or #emph[Haman,] even from the #emph[Devil,] and #emph[Death,] and #emph[Sin,] and #emph[Hell!] Oh stupidity! Exod. 12. 24. Judg. 11. 39, 40. Esth. 9. 26.—32.
+Must the Church of old be bound to remember that night in which they did come out of #emph[Egypt!] Must #emph[Jeptha]'s daughter have #emph[four] days for the Virgins of #emph[Israel] yearly to lament her hard case in! Yea, must #emph[two] days be kept by the Church of old, yearly, for their being delivered from #emph[Hamon]'s fury! And must not one #emph[to the worlds end] be kept by the Saints for the Son of God their Redeemer, for all he has delivered them from a worse than #emph[Pharaob] or #emph[Haman,] even from the #emph[Devil,] and #emph[Death,] and #emph[Sin,] and #emph[Hell!] Oh stupidity! Exod. 12. 24. Judg. 11. 39, 40. Esth. 9. 26.—32.
 
 #emph[A day! Say some, God forbid but he should have a day. But what day? Oh! the old day comprized within the bounds and bowels of the Ministration of death.]
 
@@ -372,7 +372,7 @@ But why the #emph[Seventh day?] What is it? Take but the shadow thereof away: Or
 
 Is there any thing in the works that was done in that day, more than shadow, or that in the least tends #emph[otherwise] to put us in mind of Christ; and he being come, what need have we of that shadow? And I say again, since that day was to be observed by a ceremonial method, and no way else, as we find; and since Ceremonies are ceased, what way by divine appointment is there left to keep that old #emph[Sabbath] by Christians in?
 
-If they say, Ceremonies are ceased. By the same Argument, so is the sanction of the day in which they were to be performed. I would gradly see the place, if it is to be found, where 'tis said, #emph[That day retains its sanction, which yet has lost that method of service which was of God appointed for the performance of worship to him thereon.]
+If they say, Ceremonies are ceased. By the same Argument, so is the sanction of the day in which they were to be performed. I would gladly see the place, if it is to be found, where 'tis said, #emph[That day retains its sanction, which yet has lost that method of service which was of God appointed for the performance of worship to him thereon.]
 
 When #emph[Canaan]-worship fell, the #emph[Sanction] of #emph[Canaan] fell. When #emph[Temple]-worship, and #emph[Altar]-worship, and the Sacrifices of the Levitical Priesthood fell, down also came the things themselves! Likewise so, when the #emph[service] or #emph[shadow] and #emph[ceremonies] of the #emph[Seventh-day-sabbath] fell, the #emph[Seventh-day-Sabbath] fell likewise.
 
@@ -384,7 +384,7 @@ But why should we be bound to seek #emph[Manna] on #emph[that] day, on which God
 
 Perhaps, it will said, #emph[that the sanction of THAT day] would not admit that #emph[Manna] should be gathered #emph[on it.]
 
-But that was not all, for▪ on #emph[that] day there #emph[was] none to be found. And might I choose., I had rather sanctific that day to. God on which I might gather this bread, of God all day long, than set my mind at all upon that in which #emph[no] such bread was to be had.
+But that was not all, for▪ on #emph[that] day there #emph[was] none to be found. And might I choose., I had rather sanctify that day to. God on which I might gather this bread, of God all day long, than set my mind at all upon that in which #emph[no] such bread was to be had.
 
 The #emph[Lords day,] as was said, is to the Christians the principal Mannaday.
 
@@ -398,9 +398,9 @@ Now he calls to their mind some of the eminent passages of his life, and eats an
 
 Thus began the day #emph[after] the Sabbath, and #emph[thus] it has continued thorough all Ages to this very day. Never did the #emph[Seventh-day-sabbath] yield #emph[Manna] to Christians. A #emph[new] world was now begun with the poor Church of God; for so said the Lord of the Sabbath, #emph[Behold, I make all things new.] A #emph[new] Covenant, and why not then a #emph[new] resting-day to the Church? Or why must the #emph[old] Sabbath be joyned to this #emph[new] Ministration? Let him that can show a reason for it.
 
-Christians, if I have not been so large upon things as some might expect; know, that my brevity on this Subject is, from consideration that much needs not be spoken thereto, and because I may have occalion to write a second Part.
+Christians, if I have not been so large upon things as some might expect; know, that my brevity on this Subject is, from consideration that much needs not be spoken thereto, and because I may have occasion to write a second Part.
 
-Christians, beware of being entangled with Old Testament - Miniserations, left 'by' #emph[one] you be brought into #emph[many] Inconveniencies.
+Christians, beware of being entangled with Old Testament - Ministrations, left by #emph[one] you be brought into #emph[many] Inconveniencies.
 
 I have observed, that though the Jewish Rites have lost their Sanction, yet some that are weak in Judgement, do bring themselves into bondage by them. Yea, so high have some been carried as to a pretended Conscience to these, that they have at last proceeded to #emph[Circumcision,] to many Wives; and the observation of many bad things besides.
 
@@ -410,7 +410,7 @@ But do you give no heed to these Jewish Fables #emph[That turn from the truth] (
 
 And this Caution in conclusion I would give, to put stop to this Jewish Ceremony, to wit, That a Seventh-day-Sabbath pursued according to its imposition by Law, (and I know not that it is imposed by the Apostles.) leads to blood and stoning to death those that do but gather Sticks thereon (#emph[Numb.] 15. 32, 33, 34, 35, 36.) A thing which no way becomes the Gospel, that Ministration of the Spirit and of Righteousness (2 #emph[Cor.] 3.) nor yet the professors thereof (#emph[Luke] 9. 54, 55, 56.)
 
-Nor can it with fairness be said, that #emph[that] Sabbath day remains, though the Law thereof is repealed. For consident I am, that there is no more ground to make such a conclusion, than there is to say, that Circumcision is still of force, though the Law for cutting of the uncircumcised is by the Gospel made null and void.
+Nor can it with fairness be said, that #emph[that] Sabbath day remains, though the Law thereof is repealed. For confident I am, that there is no more ground to make such a conclusion, than there is to say, that Circumcision is still of force, though the Law for cutting of the uncircumcised is by the Gospel made null and void.
 
 I told you also in the Epistle, That if the #emph[Fifth] Commandment was the #emph[first] that was with promise; then it follows, that the #emph[Fourth,] or #emph[that] Seventh-day-Sabbath, had no promise intailed to it. Whence it follows, that where you read in the Prophet of a Promise annexed to a Sabbath, it is best to understand it of our #emph[Gospel]-Sabbath, #emph[Isai.] 56.
 

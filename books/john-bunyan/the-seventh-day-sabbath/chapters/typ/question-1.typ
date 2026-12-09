@@ -8,7 +8,7 @@ Something must be here premised, before I show the grounds of this Question.
 
 First then, By the Law or Light of Nature, I mean, #emph[that Law] which was #emph[concreat] with man; that which is natural to him, being Original with, and Essential to himself; consequently that which is invariable and unalterable, as is #emph[that] Nature.
 
-Secondly, I grant that by this Law of Nature, man understands that there is one eternal God; that this God is to be worshiped according to his own will; consequently that #emph[time] must be allowed to do it in: But whether the #emph[Law] or #emph[Light] of Nature teacheth, and, #emph[that of it self,] without the help of Revelation, that the #emph[Seventh day] of the week is #emph[that] time sanctified of God, and set apart for his Worship, that's the Question; and the grounds of it are thefe:
+Secondly, I grant that by this Law of Nature, man understands that there is one eternal God; that this God is to be worshiped according to his own will; consequently that #emph[time] must be allowed to do it in: But whether the #emph[Law] or #emph[Light] of Nature teacheth, and, #emph[that of it self,] without the help of Revelation, that the #emph[Seventh day] of the week is #emph[that] time sanctified of God, and set apart for his Worship, that's the Question; and the grounds of it are these:
 
 First, Because #emph[the Law of Nature] is anticedent to this day▪ yea compleated as a Law before 'twas known or revealed to man that God either did or would sanctify the #emph[Seventh day] of the week at all.
 
