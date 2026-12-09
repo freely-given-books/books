@@ -16,7 +16,7 @@
 #let gold = rgb("#E6C27A")
 #let ground = rgb("#5A2420")
 
-#let cover(edition: none) = plate-cover(
+#let cover(edition: none, epigraph-text: none) = plate-cover(
   edition: edition,
   ground: ground,
   trim-width: 5.5in,
@@ -33,7 +33,8 @@
   accent: gold,
   label: gold,
   paper: rgb("#4A1D1A"),
-  epigraph: [
+  epigraph: if epigraph-text != none { epigraph-text } else {
+[
     The #emph[first day] of the week! That's the day in which, as I hinted before, our Lord was
     wont to preach to his disciples after he rose from the dead; … The day in which he made himself
     #emph[known] to them in #emph[breaking bread:] the day in which he so plentifully poured out the
@@ -41,7 +42,8 @@
     the #emph[Gentiles,] did use to perform to God divine worship … these things were done on the
     #emph[first] day, on the #emph[first] day, on the #emph[first] day of the week, while all other
     days are, as to name, buried, in everlasting oblivion!
-  ],
+  ]
+  },
   epigraph-source: [The Seventh-Day Sabbath, Question V],
 )
 

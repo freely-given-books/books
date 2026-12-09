@@ -116,5 +116,7 @@ EPUB = {"title": "Questions about the Nature and Perpetuity of the Seventh-Day S
         "file": "the-seventh-day-sabbath.epub", "front": "ebook-front.html",
         "cover": "cover.typ",
         "css": ["../../resources/css/ebook.css", "ebook-override.css"],
-        "toc_depth": 4}   # the ebook's contents list Question V's headings (print: chapters only)
-PRINT = ["the-seventh-day-sabbath.typ"]
+        "toc_depth": 4,   # the ebook's contents list Question V's headings (print: chapters only)
+        "modern": {"chapters": "chapters/modern", "file": "the-seventh-day-sabbath-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["the-seventh-day-sabbath.typ", "the-seventh-day-sabbath-modern.typ"]
