@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread or left out, corrected as the source is read
+  (colophon/sources.py); the TCP file itself is untouched. The 1671 first edition decides: the
+  copy the TCP was keyed from, on the EEBO film (work/day-of-sacred-rest/scan-1671/..._1671_0,
+  image k = the TCP's (k-1)-th page break), read with Kraken (CATMuS-Print fondue large, on the
+  CPU) and Tesseract and collated with the TCP (work/day-of-sacred-rest/collate); where the film
+  is too faint the second edition (1671, a page-for-page resetting, scan-1671-2nd) shows the same
+  words. Places at TCP gaps are filled in gaps.py (GAP_FIXES); a fix here takes out the keyer's
+  misreading next to such a gap.
+
+  fix/@pb: the printed page (pp. 38-39 occur twice in the TCP, the film's repeated frames; a fix
+  there must be found once over both). print: what is printed in place of tcp. evidence: kept in
+  a comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread or left out, read on the page images of the 1671 first edition.</desc>
+    <!-- Next to gaps (stage 1, 2026-12-08). -->
+    <fix pb="27" before="" tcp="; and" print="Shibti; and" after=""
+         evidence="p. 27 (img 43) l. 23: 'שבטי Shibti; and שבתאי Shabbetai' (Shibti in italic); the keyer left out the transliteration after the Hebrew (gap 47); ed2 img 39 and Goold p. 279 the same"/>
+  </corrections>
+</supplement>
