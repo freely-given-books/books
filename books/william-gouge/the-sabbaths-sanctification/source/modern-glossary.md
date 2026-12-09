@@ -24,7 +24,7 @@ seventh day". Effectual stays. Doctrinal terms are never traded for vaguer ones.
 
 ## The fourth commandment and the key verses (BSB, adjusted where Gouge leans on the KJV)
 
-- Exod 20:8-11 as the BSB, but "Remember the Sabbath day, to keep it holy" and "the seventh day is the
+- Exod 20:8-11 as the BSB, but "Remember the Sabbath day, to sanctify it" (Gouge's title word, the Fable pass 12-09) and "the seventh day is the
   Sabbath of the LORD your God" stay with the word **Sabbath**; "within your gates" (not "foreign
   resident") where Gouge leans on "the stranger that is within thy gates"; "cattle" for livestock where he
   speaks of beasts at rest.

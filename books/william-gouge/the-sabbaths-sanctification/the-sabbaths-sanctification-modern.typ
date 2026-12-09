@@ -15,7 +15,7 @@
   preface: [
     #align(center + horizon)[
       #text(size: 12pt)[
-        _Remember the Sabbath day, to keep it holy._
+        _Remember the Sabbath day, to sanctify it._
 
         — Exodus 20:8
 

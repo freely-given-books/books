@@ -31,7 +31,7 @@ And because the works of our calling (in which we are most employed in the six d
 
 3\. #emph[Secret.] Mark 1:35.
 
-The various duties of piety which are comprised under these heads are very helpful to one another, and cause the Sabbath to be passed more pleasantly, without its seeming at all tiresome or wearisome.
+The various duties of piety which are comprised under these heads are very helpful to one another, and cause the Sabbath to be passed with more comfort, without its seeming at all tiresome or wearisome.
 
 8 #emph[Q. Where are public duties of piety done?]
 
@@ -247,11 +247,11 @@ Man by sin has brought many infirmities on his body. By them he is much disabled
 
 29 #emph[Q. Of what use is clothing?]
 
-#emph[A.] Clothing also is needful and useful for refreshing the body, and for a decent appearance. It keeps the body warm; it covers our unpresentable parts. We are especially to make ourselves presentable when we go into great assemblies, and the greatest assemblies are usually in churches, on the Lord’s day. In former times they used to put on their best clothing when they went to the house of God (2 Sam 12:20), unless it was a time of humbling, Exod 33:4, 5.
+#emph[A.] Clothing also is needful and useful for refreshing the body, and to be presentable. It keeps the body warm; it covers our unpresentable parts. We are especially to make ourselves presentable when we go into great assemblies, and the greatest assemblies are usually in churches, on the Lord’s day. In former times they used to put on their best clothing when they went to the house of God (2 Sam 12:20), unless it was a time of humbling, Exod 33:4, 5.
 
 30 #emph[Q. What other helps are there?]
 
-#emph[A.] There are various other helps, which arise as occasion requires from various accidents. As in the case of lameness, or weakness of limbs through gout, a sprain, or any other cause, it is a great help to be carried to church; and that carrying may be laborious work for the bearers. So where the church is far off, the help of horse and coach by land, and boat by water, is needful. It appears that many brought to Christ on the Sabbath such friends as could not come by themselves, Mark 1:32; 2:3.
+#emph[A.] There are various other helps, which arise as occasion requires from various circumstances. As in the case of lameness, or weakness of limbs through gout, a sprain, or any other cause, it is a great help to be carried to church; and that carrying may be laborious work for the bearers. So where the church is far off, the help of horse and coach by land, and boat by water, is needful. It appears that many brought to Christ on the Sabbath such friends as could not come by themselves, Mark 1:32; 2:3.
 
 31 #emph[Q. How do the means named above further duties of piety?]
 

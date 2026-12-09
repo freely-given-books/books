@@ -4,7 +4,7 @@
 
 #emph[A. 1. Express precept.] Deut 5:12.
 
-If there were no other motive, this would be sufficient for a pious mind that knows God to be the only Lord, the highest sovereign over all, who has absolute power to command, to whose commandment obedience is expected, and indeed will be exacted, and on those who refuse to obey severe vengeance will be executed.
+If there were no other motive, this would be sufficient for a pious mind that knows God to be the only Lord, the highest sovereign over all, who has absolute power to command, to whose commandment obedience is expected, and indeed will be exacted, and severe vengeance executed on those who refuse to obey.
 
 71 #emph[Q. What other motive?]
 
@@ -16,7 +16,7 @@ The #emph[reminder] set before the precept concerning the Sabbath is this: #emph
 
 #emph[A.] First, the fourth commandment brings special help to all the other precepts, as will be shown distinctly under the #emph[seventh motive.]
 
-Secondly, it indicates man’s aversion to this precept. The morality of none of the ten commandments, written with God’s own fingers on the two tablets of stone, was ever questioned by those who professed themselves Christians, except this one of the #emph[Sabbath.] Indeed, papists in setting down the #emph[ten commandments] (whether in catechisms or elsewhere) leave out the words of the second commandment.#footnote[Catechis. Jesuit. Catechis. Vicelij. Catechis. Bellarm. Lege Alanum Copum cap. 21. Dialogi 4. \[Read Alan Cope, chapter 21, Dialogue 4.\]] Yet they do not deny its morality, for they give this reason for leaving out the words: “The substance of the words left out is in the first commandment; all that is left out is only an explanation of the first.” Though the reason is not sound, much less sufficient to justify so audacious a deed as leaving out what God has so expressly set down with his own fingers, yet it shows that they do not deny the morality of that precept. The #emph[memento,] then, means this much: though there may be many who deny the morality of the Sabbath, yet let those who bear due respect to whatever is given in charge by the law remember this part of it. “Remember the Sabbath day, to keep it holy.” Thus we see that this is a weighty motive.
+Secondly, it indicates man’s aversion to this precept. The morality of none of the ten commandments, written with God’s own fingers on the two tablets of stone, was ever questioned by those who professed themselves Christians, except this one of the #emph[Sabbath.] Indeed, papists in setting down the #emph[ten commandments] (whether in catechisms or elsewhere) leave out the words of the second commandment.#footnote[Catechis. Jesuit. Catechis. Vicelij. Catechis. Bellarm. Lege Alanum Copum cap. 21. Dialogi 4. \[Read Alan Cope, chapter 21, Dialogue 4.\]] Yet they do not deny its morality, for they give this reason for leaving out the words: “The substance of the words left out is in the first commandment; all that is left out is only an explanation of the first.” Though the reason is not sound, much less sufficient to justify so audacious a deed as leaving out what God has so expressly set down with his own fingers, yet it shows that they do not deny the morality of that precept. The #emph[memento,] then, means this much: though there may be many who deny the morality of the Sabbath, yet let those who bear due respect to whatever is given in charge by the law remember this part of it. “Remember the Sabbath day, to sanctify it.” Thus we see that this is a weighty motive.
 
 73 #emph[Q. What third motive?]
 
@@ -70,7 +70,7 @@ Promises, great and precious promises, made by one who is able to perform what h
 
 #emph[A. Threats against those who profane it.]
 
-What promises cannot do on hard hearts, threats may do. For they have force to frighten men, and in a manner to force men to obedience. The Lord therefore, being willing to try every way how men may be worked upon, uses this remedy; and he uses it all the more so that judgment and its execution may be prevented. For this is the proper end of threatenings given beforehand: that later judgments may be avoided. So, in regard of the end they aim at, they appear to be evidences of God’s favor. For these read #emph[Exodus 31:14, 15. Jer 17:27.] Ezek 20:13, 21.
+What promises cannot do on hard hearts, threats may do. For they have force to frighten men, and in a manner to force men to obedience. The Lord therefore, being willing to try every way how men may be worked upon, uses this remedy; and he uses it all the more, in order that judgment and its execution may be prevented. For this is the proper end of threatenings given beforehand: that later judgments may be avoided. So, in regard of the end they aim at, they appear to be evidences of God’s favor. For these read #emph[Exodus 31:14, 15. Jer 17:27.] Ezek 20:13, 21.
 
 82 #emph[Q. What twelfth motive?]
 
