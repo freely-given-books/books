@@ -2,11 +2,13 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 380 |
-| spacing | 235 |
-| spelling | 186 |
-| emendation | 166 |
-| italic | 93 |
+| punctuation | 403 |
+| spacing | 245 |
+| spelling | 187 |
+| emendation | 178 |
+| italic | 94 |
+| case | 6 |
+| grammar | 1 |
 | skipped | 1 |
 
 ## skipped
@@ -30,6 +32,7 @@
 - [part-2-directions.typ] Act . → Acts
 - [part-2-directions.typ] Mar . → Mark
 - [part-2-directions.typ] . & → ;
+- [part-2-directions.typ] , & → ;
 - [part-2-directions.typ] Act . → Acts
 - [part-2-directions.typ] Act . → Acts
 - [part-2-directions.typ] Act . → Acts
@@ -55,6 +58,7 @@
 - [part-2-directions.typ] Act . → Acts
 - [part-2-directions.typ] Jam . → Jas
 - [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] ones self → oneself
 - [part-2-directions.typ] Mat . → Matt
 - [part-2-directions.typ] Mat . → Matt
 - [part-2-directions.typ] vain - glory → vainglory
@@ -63,16 +67,19 @@
 - [part-2-directions.typ] Act . → Acts
 - [part-2-directions.typ] Psal . → Ps
 - [part-2-directions.typ] Psal . → Ps
+- [part-2-directions.typ] ones self → oneself
 - [part-2-directions.typ] Psal . → Ps
+- [part-2-directions.typ] ones self → oneself
 - [part-2-directions.typ] fore - mentioned → forementioned
 - [part-2-directions.typ] Joh . → John
 - [part-2-directions.typ] Mar . → Mark
 - [part-2-directions.typ] Act . → Acts
 - [part-2-directions.typ] Luk . → Luke
 - [part-2-directions.typ] Joh . → John
+- [part-2-directions.typ] , & → ;
 - [part-2-directions.typ] Thes . → Thess
 - [part-2-directions.typ] Mar . → Matt
-- [part-2-directions.typ] Jam . → Jas
+- [part-2-directions.typ] . & Jam . → and Jas
 - [part-2-directions.typ] Mar . → Mark
 - [part-2-directions.typ] Luk . → Luke
 - [part-2-directions.typ] Thes . → Thess
@@ -99,6 +106,7 @@
 - [part-2-directions.typ] Levit . → Lev
 - [part-2-directions.typ] show - bread → showbread
 - [part-2-directions.typ] Mat . → Matt
+- [part-2-directions.typ] church - Wardens → churchwardens
 - [part-2-directions.typ] Mat . → Matt
 - [part-2-directions.typ] Eccles . → Eccl
 - [part-2-directions.typ] Mar . → Mark
@@ -123,7 +131,7 @@
 - [part-2-directions.typ] Luk . → Luke
 - [part-3-proofs.typ note] Mar . → Mark
 - [part-3-proofs.typ note] Mat . → Matt
-- [part-3-proofs.typ note] Mar . → Mark
+- [part-3-proofs.typ note] . & ( Mar . → and Mark
 - [part-3-proofs.typ] 6 . → 26
 - [part-3-proofs.typ] Lords . Day → Lord's day
 - [part-3-proofs.typ] over - come → overcome
@@ -132,7 +140,10 @@
 - [part-3-proofs.typ] Joh . → John
 - [part-3-proofs.typ] a clock → o’clock
 - [part-3-proofs.typ] To morrow → Tomorrow
-- [part-3-proofs.typ] Joh . → John
+- [part-3-proofs.typ] 16 → 
+- [part-3-proofs.typ] And → 
+- [part-3-proofs.typ] 30 → 
+- [part-3-proofs.typ] 17 → 
 - [part-3-proofs.typ] Mar . → Mark
 - [part-3-proofs.typ] it self → itself
 - [part-4-aberrations.typ] 1 → A. 1
@@ -149,6 +160,7 @@
 - [part-4-aberrations.typ] 58 → 58 Q.
 - [part-4-aberrations.typ] own → 
 - [part-4-aberrations.typ] work - men → workmen
+- [part-4-aberrations.typ] trades - man → tradesman
 - [part-4-aberrations.typ] a bed → abed
 - [part-5-motives.typ note] B . llarm → Bellarm
 - [part-5-motives.typ] 74 → 72
@@ -170,6 +182,7 @@
 - [part-5-motives.typ] 80 → 78
 - [part-5-motives.typ] 81 → 79
 - [part-5-motives.typ] 82 → 80
+- [part-5-motives.typ] . And → and
 - [part-5-motives.typ] 83 → 81
 - [part-5-motives.typ] before hand → beforehand
 - [part-5-motives.typ] Exod . → Exodus
@@ -178,9 +191,14 @@
 - [part-5-motives.typ] Psal . → Ps
 - [part-5-motives.typ] Dan . → Daniel
 - [part-5-motives.typ] Numb . → Numbers
-- [part-5-motives.typ] Chron . → Chr
+- [part-5-motives.typ] . And → and
+- [part-5-motives.typ] Chron . → Chronicles
 - [part-5-motives.typ] 85 → 83
 - [part-5-motives.typ] Act . → Acts
+
+## grammar
+
+- begineth → beginneth
 
 ## punctuation
 
@@ -225,12 +243,6 @@
 - [part-2-directions.typ] . → 
 - [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → :
-- [part-2-directions.typ] . → 
-- [part-2-directions.typ] . → :
-- [part-2-directions.typ] . → :
-- [part-2-directions.typ] . → :
-- [part-2-directions.typ] . → 
-- [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → 
 - [part-2-directions.typ] . → :
@@ -238,18 +250,6 @@
 - [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → 
 - [part-2-directions.typ] . → :
-- [part-2-directions.typ] . → 
-- [part-2-directions.typ] . → :
-- [part-2-directions.typ] . → :
-- [part-2-directions.typ] . → :
-- [part-2-directions.typ] . → :
-- [part-2-directions.typ] . → 
-- [part-2-directions.typ] . → :
-- [part-2-directions.typ] . → :
-- [part-2-directions.typ] . → 
-- [part-2-directions.typ] . → :
-- [part-2-directions.typ] . → :
-- [part-2-directions.typ] . → 
 - [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → 
 - [part-2-directions.typ] . → :
@@ -260,6 +260,26 @@
 - [part-2-directions.typ] . → 
 - [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → ,
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → 
@@ -309,6 +329,7 @@
 - [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → :
@@ -363,6 +384,8 @@
 - [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → 
 - [part-2-directions.typ] . → :
+- [part-2-directions.typ] . → 
+- [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → :
 - [part-2-directions.typ] . → 
 - [part-2-directions.typ] . → :
@@ -408,6 +431,9 @@
 - [part-3-proofs.typ note] . → 
 - [part-3-proofs.typ note] . → :
 - [part-3-proofs.typ note] . → 
+- [part-3-proofs.typ note] . → :
+- [part-3-proofs.typ note] . → 
+- [part-3-proofs.typ note] & → and
 - [part-3-proofs.typ] . → :
 - [part-3-proofs.typ] . → :
 - [part-3-proofs.typ] . → 
@@ -419,6 +445,7 @@
 - [part-3-proofs.typ] . → 
 - [part-3-proofs.typ] . → 
 - [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → ,
 - [part-3-proofs.typ] . → 
 - [part-3-proofs.typ] . → 
 - [part-3-proofs.typ] . → :
@@ -432,6 +459,7 @@
 - [part-3-proofs.typ] . → :
 - [part-3-proofs.typ] . → 
 - [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → ?
 - [part-3-proofs.typ] . → 
 - [part-3-proofs.typ] . → s
 - [part-3-proofs.typ] . → :
@@ -440,6 +468,7 @@
 - [part-3-proofs.typ] . → :
 - [part-3-proofs.typ] . → :
 - [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] ) → 
 - [part-3-proofs.typ] . → :
 - [part-3-proofs.typ] . → 
 - [part-3-proofs.typ] . → 
@@ -451,11 +480,16 @@
 - [part-3-proofs.typ] . → 
 - [part-3-proofs.typ] . → :
 - [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 17:16 and 30:
 - [part-3-proofs.typ] . → 
-- [part-3-proofs.typ] . → :
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → 
+- [part-3-proofs.typ] . → n
 - [part-3-proofs.typ] . → :
 - [part-3-proofs.typ] . → :
 - [part-4-aberrations.typ] . → :
+- [part-4-aberrations.typ] ? → !
+- [part-4-aberrations.typ] . → ?
 - [part-4-aberrations.typ] . → :
 - [part-4-aberrations.typ] . → 
 - [part-4-aberrations.typ] . → :
@@ -487,17 +521,21 @@
 - [part-5-motives.typ] . → ?
 - [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → :
+- [part-5-motives.typ] , → 
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → ?
+- [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → :
 - [part-5-motives.typ] . → 
-- [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → :
 - [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → :
 - [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → :
-- [part-5-motives.typ] . → 
-- [part-5-motives.typ] . → :
+- [part-5-motives.typ] ; → ,
+- [part-5-motives.typ] . → !
 - [part-5-motives.typ] . → :
 - [part-5-motives.typ] . → :
 - [part-5-motives.typ] . → 
@@ -522,6 +560,7 @@
 - [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → ?
 - [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → :
@@ -539,18 +578,6 @@
 - [part-5-motives.typ] . → :
 - [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → :
-- [part-5-motives.typ] . → 
-- [part-5-motives.typ] . → :
-- [part-5-motives.typ] . → :
-- [part-5-motives.typ] . → 
-- [part-5-motives.typ] . → :
-- [part-5-motives.typ] . → 
-- [part-5-motives.typ] . → :
-- [part-5-motives.typ] . → 
-- [part-5-motives.typ] . → 
-- [part-5-motives.typ] . → :
-- [part-5-motives.typ] . → 
-- [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → :
 - [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → :
@@ -559,11 +586,33 @@
 - [part-5-motives.typ] . → :
 - [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → :
+- [part-5-motives.typ] . → 
+- [part-5-motives.typ] . → emiah
+- [part-5-motives.typ] . → :
 - [part-5-motives.typ] . → :
 - [part-5-motives.typ] . → :
 - [part-5-motives.typ] . → 
 - [part-5-motives.typ] . → :
 - [part-5-motives.typ] . → :
+
+## case
+
+- And → and (×2)
+- Can → can
+- Son → son
+- Which → which
+- Whom → whom
 
 ## spelling
 
@@ -590,6 +639,7 @@
 - King → Kg
 - Mens → Men's
 - accasions → occasions
+- borne → born
 - brothers → brother's
 - day → day's
 - disciples → disciples'

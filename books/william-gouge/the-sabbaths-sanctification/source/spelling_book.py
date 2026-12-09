@@ -22,6 +22,8 @@ SPELLING = {
     "steddily": "steadily", "stoare": "store", "theeves": "thieves", "thorow": "through",
     "tye": "tie", "wearisomnesse": "wearisomeness", "apparelling": "appareling", "weekely": "weekly", "wherin": "wherein",
     "wholy": "wholly", "againe": "again", "townes": "towns",
+    # stage 3 (proofread, 2026-12-08)
+    "barre": "bar", "lyeth": "lieth", "foules": "fowls",
     # American forms
     "endeavour": "endeavor", "endeavouring": "endeavoring", "favour": "favor", "honour": "honor",
     "honourable": "honorable", "honoured": "honored", "labour": "labor", "neighbour": "neighbor",

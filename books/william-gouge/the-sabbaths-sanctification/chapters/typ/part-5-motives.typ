@@ -16,19 +16,19 @@ The #emph[item] prefixed before the precept concerning the Sabbath is this, #emp
 
 #emph[A.] First, the fourth commandment bringeth a singular help to all the other precepts, as shall be distinctly showed on the #emph[seventh motive.]
 
-Secondly, it intimates man's averseness against this precept. The morality of none of the ten commandments, written with God's own fingers in the two tables of stone, was ever questioned by such as professed themselves Christians, but this of the #emph[Sabbath.] Indeed Papists in setting down the #emph[ten commandments] (whether in #footnote[Catechis. Jesuit. Catechis. Vicelij. Catechis. Bellarm. Lege Alanum Copum cap. 21. Dialogi 4.] catechisms or elsewhere) do leave out the words of the second commandment: yet they do not deny the morality of it: for they render this reason of leaving out the words, #emph[The substance of the words left out is in the first commandment: all that is left out is but an exposition of the first.] Though the reason be not sound, much less sufficient to justify so audacious a fact, as the leaving out of that which God hath so expressly with his own fingers set down, yet it showeth that, they deny not the morality of that precept. The #emph[memento] then intends thus much, That though there may be many that deny the morality of the Sabbath, yet let such as bear a due respect to whatsoever is given in charge by the law, remember this part thereof. #emph[Remember the Sabbath day to sanctify it.] Thus we see that this is a motive of moment.
+Secondly, it intimates man's averseness against this precept. The morality of none of the ten commandments, written with God's own fingers in the two tables of stone, was ever questioned by such as professed themselves Christians, but this of the #emph[Sabbath.] Indeed Papists in setting down the #emph[ten commandments] (whether in #footnote[Catechis. Jesuit. Catechis. Vicelij. Catechis. Bellarm. Lege Alanum Copum cap. 21. Dialogi 4.] catechisms or elsewhere) do leave out the words of the second commandment: yet they do not deny the morality of it: for they render this reason of leaving out the words, #emph[The substance of the words left out is in the first commandment: all that is left out is but an exposition of the first.] Though the reason be not sound, much less sufficient to justify so audacious a fact, as the leaving out of that which God hath so expressly with his own fingers set down, yet it showeth that they deny not the morality of that precept. The #emph[memento] then intends thus much, That though there may be many that deny the morality of the Sabbath, yet let such as bear a due respect to whatsoever is given in charge by the law, remember this part thereof. #emph[Remember the Sabbath day to sanctify it.] Thus we see that this is a motive of moment.
 
 73 #emph[Q. What third motive?]
 
 #emph[A. God's honor.] Isa 58:13.
 
-To have one of the seven days weekly set apart for the worship of God, and to dedicate the same wholly thereunto, must needs make much to the honor of God. And who would not, who should not do all that he can, especially all that that is appointed by God himself, to the honor of God. #emph[Them that honor me, will I honor,] saith the Lord, 1 Sam 2:30.
+To have one of the seven days weekly set apart for the worship of God, and to dedicate the same wholly thereunto, must needs make much to the honor of God. And who would not, who should not do all that he can, especially all that that is appointed by God himself, to the honor of God? #emph[Them that honor me, will I honor,] saith the Lord, 1 Sam 2:30.
 
 74 #emph[Q. What fourth motive?]
 
 #emph[A. God's example.] Gen 2:2. Exod 20:11.
 
-The example of God in this particular is for this end expressly produced in the law, that we should the rather be induced thereby to sanctify the Sabbath, Exod 20:11. To imitate God in that wherein he is to be imitated; must needs be acceptable to God: and most honorable it is in itself. It is a matter of good credit for a child to imitate a good Father, for a subject to imitate a prudent prince, yea for any to imitate those, whose example is worthy imitation. How much more to imitate God. This motive is much pressed in the holy Scriptures. #emph[Lev 19:2. Luke 6:35, 36.] Eph 5:1.
+The example of God in this particular is for this end expressly produced in the law, that we should the rather be induced thereby to sanctify the Sabbath, Exod 20:11. To imitate God in that wherein he is to be imitated, must needs be acceptable to God: and most honorable it is in itself. It is a matter of good credit for a child to imitate a good Father, for a subject to imitate a prudent prince, yea for any to imitate those, whose example is worthy imitation. How much more to imitate God! This motive is much pressed in the holy Scriptures. #emph[Lev 19:2. Luke 6:35, 36.] Eph 5:1.
 
 75 #emph[Q. What fifth motive?]
 
@@ -40,7 +40,7 @@ This, though it be not equal to the former motive, yet it is a motive of great m
 
 #emph[A. The equity of the duty.] Exod 20:9.
 
-The Lord might exact of us every day to be dedicated to the honor of his name. But it pleaseth him in tender respect to our need to afford us six days to do our own work therein. Is it not then most meet and equal, that we should give a seventh to God and to the honor of his name? May not God in this case say, #emph[is not my demand equal?] Do not they who take this day to themselves, deal worse with God than he did with his neighbor, who had many sheep of his own, yet took from his poor neighbor the one only one which he had. 2 Sam 12:4.
+The Lord might exact of us every day to be dedicated to the honor of his name. But it pleaseth him in tender respect to our need to afford us six days to do our own work therein. Is it not then most meet and equal, that we should give a seventh to God and to the honor of his name? May not God in this case say, #emph[is not my demand equal?] Do not they who take this day to themselves, deal worse with God than he did with his neighbor, who had many sheep of his own, yet took from his poor neighbor the one only one which he had? 2 Sam 12:4.
 
 77 #emph[Q. What seventh motive?]
 
@@ -64,7 +64,7 @@ Surely a day's rest in every week is very needful and useful for man and beast: 
 
 #emph[A. Promises to observers thereof.] Isa 58:13, 14.
 
-Promises, great and precious promises being made by one that is able to perform what he promiseth, and withal is true and faithful, and in that kind will not fail to make good his word, are a strong motive to stir up men to do with the uttermost of their power the things whereunto such and such promises are made. But promises, great and many, by God himself, of whose power, and truth no question can be made, are made to such as are conscionable in keeping the Sabbath: as appears Isa 56:2, 4, 6. And 58. 13, 14. Jer 17:24, 25.
+Promises, great and precious promises being made by one that is able to perform what he promiseth, and withal is true and faithful, and in that kind will not fail to make good his word, are a strong motive to stir up men to do with the uttermost of their power the things whereunto such and such promises are made. But promises, great and many, by God himself, of whose power, and truth no question can be made, are made to such as are conscionable in keeping the Sabbath: as appears Isa 56:2, 4, 6 and 58:13, 14. Jer 17:24, 25.
 
 81 #emph[Q. What eleventh motive?]
 
@@ -82,7 +82,7 @@ The first aimeth at him on whom the judgment is executed: by the sense and smart
 
 The second aimeth at others, that if they on whom the judgment is executed be so hardened, as it move them not, yet others may be warned thereby: For this end the judgments on impenitent sinners of old is set before Christians to admonish them. #emph[1 Cor 10:6, etc. Heb 3:12. Jude 5, 6, etc.]
 
-The third aimeth at God: that if neither they on whom judgments are executed, nor others that see them or hear of them, be wrought upon, yet God may be justified. In which respect he is said to be #emph[known by the judgment which he executeth] (Ps 9:16) He thereby is known to be a mighty, a just, a wise God, a God that hateth iniquity. Read Daniel 9:7. And Neh 9:32, 33. Now judgments being terrible to such as feel, and to such as see them, or hear of them, they must needs be a forcible motive to restrain men from profaning the Sabbath. Instances of fearful judgments executed for this sin are in Numbers 15:32. And #emph[2 Chr 36:21.] Neh 13:18.
+The third aimeth at God: that if neither they on whom judgments are executed, nor others that see them or hear of them, be wrought upon, yet God may be justified. In which respect he is said to be #emph[known by the judgment which he executeth] (Ps 9:16) He thereby is known to be a mighty, a just, a wise God, a God that hateth iniquity. Read Daniel 9:7 and Nehemiah 9:32, 33. Now judgments being terrible to such as feel, and to such as see them, or hear of them, they must needs be a forcible motive to restrain men from profaning the Sabbath. Instances of fearful judgments executed for this sin are in Numbers 15:32 and #emph[2 Chronicles 36:21.] Neh 13:18.
 
 83 #emph[Q. What thirteenth motive?]
 

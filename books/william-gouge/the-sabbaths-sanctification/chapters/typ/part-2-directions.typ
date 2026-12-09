@@ -35,11 +35,11 @@ The several duties of piety which are comprised under these heads, are very help
 
 8 #emph[Q. Where are public duties of piety done?]
 
-#emph[A. In the church.] 1 Cor 4:17; 11:20, 22, & 14. 19, 28. Heb 2:12.
+#emph[A. In the church.] 1 Cor 4:17; 11:20, 22; 14:19, 28. Heb 2:12.
 
 Churches are public places, where many of several families meet together. There use to be most frequent assemblies to worship God. The doors of churches use to stand open, for any that will to enter in. There the most solemn duties of piety are performed.
 
-9 #emph[Q. By Whom are they performed?]
+9 #emph[Q. By whom are they performed?]
 
 #emph[A. 1 By the minister.] Acts 13:16.
 
@@ -61,7 +61,7 @@ Yea there are also some duties wherein the minister joineth with the people, and
 
 2 #emph[Preaching it.] Luke 4:20, 21. Acts 13:15.
 
-3 #emph[Praying and praising God.] 1 Cor 14:15, 16. Neh 8:6; 9:5. 6.
+3 #emph[Praying and praising God.] 1 Cor 14:15, 16. Neh 8:6; 9:5, 6.
 
 4 #emph[Administering sacraments.] Matt 28:19; 26:26. Acts 20:11.
 
@@ -69,7 +69,7 @@ Yea there are also some duties wherein the minister joineth with the people, and
 
 In performing the two first (reading and preaching the word) and the two last (administering sacraments, and blessing the people) the minister stands in God's room, and is his mouth: but in the middlemost duty (praying to God and praising him) he is the people's mouth to God.
 
-11 #emph[Q.] What duties are done by the people?
+11 #emph[Q. What duties are done by the people?]
 
 #emph[A. 1 Attending to the Word read and preached.] Acts 10:33.
 
@@ -79,7 +79,7 @@ In performing the two first (reading and preaching the word) and the two last (a
 
 4 #emph[Saying AMEN, audibly to all.] Neh 8:6.
 
-If people attend not to the Word, it is like the seed sown in the way side, which the souls soon pick up, Matt 13:4, 19.
+If people attend not to the Word, it is like the seed sown in the way side, which the fowls soon pick up, Matt 13:4, 19.
 
 If they assent not to the prayers and praises, they are like those that draw near to God with their lips, but have their hearts far off. Matt 15:8.
 
@@ -121,7 +121,7 @@ By such kind of duties of piety performed, as we can, before we go to church, we
 
 15 #emph[Q. Where are secret duties of piety done?]
 
-#emph[A. In some secret place between God and ones self alone.] Matt 14:23.
+#emph[A. In some secret place between God and oneself alone.] Matt 14:23.
 
 No place is exempted from secret duties, so as a Christian may be there alone, and none with him; In relation to such duties, thus saith the Lord, enter into thy chamber, and when thou hast shut thy door, pray, Matt 6:6. Secret duties ought so to be performed, as none but God should know what we are about: so will thy soul be the more upright, and freed from hypocrisy and vainglory: so will the duties bring the more comfort to the performers thereof.
 
@@ -133,9 +133,9 @@ No place is exempted from secret duties, so as a Christian may be there alone, a
 
 3 #emph[Meditating.] Gen 24:63. Ps 63:6.
 
-4 #emph[Examining] ones self. Ps 4:4. 1 Cor 11:28.
+4 #emph[Examining] oneself. Ps 4:4. 1 Cor 11:28.
 
-The two former of these secret duties, are such as may be performed both in private and public: but the difference is in the manner of performing them. But the two latter (meditation and examination of ones self) are most proper to be performed in the most secret places that may be: because they are actions of the mind, and concern a man's own self in particular.
+The two former of these secret duties, are such as may be performed both in private and public: but the difference is in the manner of performing them. But the two latter (meditation and examination of oneself) are most proper to be performed in the most secret places that may be: because they are actions of the mind, and concern a man's own self in particular.
 
 These secret duties of piety would especially be performed first in the morning, and last in the evening; that the Lord's day may be begun with them, (for a better preparation to the other duties) and ended with them, as a means of atonement for all our failings past. The forenamed secret duties are of excellent use to both those purposes.
 
@@ -157,9 +157,9 @@ Man consists of two parts: #emph[Soul] and #emph[Body,] and both of them are sub
 
 3 #emph[Resolving the doubtful.] Luke 24:38, 39.
 
-4 #emph[Comforting troubled souls.] John 11:31, & 14. 1. 2 Cor 2:7. 1 Thess 5:14.
+4 #emph[Comforting troubled souls.] John 11:31; 14:1. 2 Cor 2:7. 1 Thess 5:14.
 
-5 #emph[Informing such as are in error.] Matt 22:29. & Jas 5:19, 20.
+5 #emph[Informing such as are in error.] Matt 22:29 and Jas 5:19, 20.
 
 6 #emph[Reproving the sinner.] Mark 8:33. Luke 3:19. 2 Cor 2:6.
 
@@ -191,13 +191,13 @@ God every day continues the same God: and answerably he is to be so acknowledged
 - 2 Our own ability.
 - 3 God's opportunity: that is, the occasion which by the divine providence is offered unto us. Luke 10:33, 34. 1 John 3:17.
 
-21 #emph[Q. Wherein lyeth the difference betwixt doing works of piety on the Sabbath, and on other days?]
+21 #emph[Q. Wherein lieth the difference betwixt doing works of piety on the Sabbath, and on other days?]
 
 #emph[A. They are on the Sabbath as meat: on other days as sauce.] Num 28:9, 10.
 
 We use to fill our bellies with meat: and to eat as much as we can (I speak of such as eat for strength and not for gluttony) but we take a little sauce, no more than will give a relish to the meat, and sharpen appetite. So on the Sabbath we ought to do as many duties of piety thereon as conveniently we can. To secret duties, private must be added: to secret and private, public. The greater part of the Sabbath day must be spent in these. But it is sufficient on other days, to perform secret and private duties of piety, morning and evening, to season and sanctify the works of our calling thereby: and that by craving pardon of sin, assistance and blessing, and by giving praise to God, yea and by learning directions out of God's word. For which end, some part of the holy Scripture is to be read: and some opportunities are to be taken where they may be had, to hear sermons on week days. But the greatest part of every of the six days is to be spent in the works of our calling, Exod 20:9.
 
-22 #emph[Q. Wherein lyeth the difference betwixt doing works of mercy on the Sabbath and on other days?]
+22 #emph[Q. Wherein lieth the difference betwixt doing works of mercy on the Sabbath and on other days?]
 
 #emph[A. Opportunities for works of mercy, are to be sought on the Sabbath, and taken on other days,] 1 Cor 16:2.
 
@@ -213,13 +213,13 @@ Surely if every one would every Lord's day lay something aside, as God hath pros
 
 Such is God's wisdom, as in all things that he requires, he affords all means that may further the same. And withal, such is God's tender respect to us, as he ordains and orders all things for our good. For our good, namely for the spiritual edification of our souls, he first ordained the Sabbath. The Sabbath was made for man, Mark 2:27. Therefore those ordinances wherein and whereby he is worshipped and honored, are the means of edifying and saving our souls.
 
-But God did so aim at our spiritual good, as he would not on his day have the temporal good of our bodies neglected. If therefore our bodies stand in need of present succor, for the affording whereof duties of piety must be omitted, he suffers us to forbear the external works of piety: and thereby verifies that, which the prophet of old testified (Hos 6:6) and Christ once and again confirmed (Matt 9:13 And 12. 7.) #emph[I will have mercy and not sacrifice.]
+But God did so aim at our spiritual good, as he would not on his day have the temporal good of our bodies neglected. If therefore our bodies stand in need of present succor, for the affording whereof duties of piety must be omitted, he suffers us to forbear the external works of piety: and thereby verifies that, which the prophet of old testified (Hos 6:6) and Christ once and again confirmed (Matt 9:13 and 12:7) #emph[I will have mercy and not sacrifice.]
 
 24 #emph[Q. What servile things may further the proper works of the Sabbath?]
 
 #emph[A. First, external rites about the performing of them,] Lev 24:8. Num 18:9, 10.
 
-Under the law there were sundry rites which required much bodily labor that tended to that worship which God then required: as slaying sacrifices, flaying and cutting them in pieces, laying wood on the altar, and the sacrifices thereon, renewing the lamps, setting the showbread on the table: and many other the like: concerning which Christ thus saith of the performers thereof, #emph[The priests in the temple profane the Sabbath and are blameless.] Matt 12:5. That is, they do such things, as in other cases, not concerning the worship of God, would be a profanation of the Sabbath. (If a butcher in his slaughter-house should so slay, flay, and cut beasts in pieces on the Sabbath, he would therein profane the Sabbath:) But in the case of God's worship they are no profanation, and therefore the performers thereof may justly be acquitted of all blame therein. Thus church-Wardens, and clerks may provide good bread and wine for the communion, and water for baptism, and bring them to church. Thus collectors may receive, tell out, and distribute money to the poor. Thus ministers may study for their sermons. And other like works may be done that tend to the principal duties of the Sabbath.
+Under the law there were sundry rites which required much bodily labor that tended to that worship which God then required: as slaying sacrifices, flaying and cutting them in pieces, laying wood on the altar, and the sacrifices thereon, renewing the lamps, setting the showbread on the table: and many other the like: concerning which Christ thus saith of the performers thereof, #emph[The priests in the temple profane the Sabbath and are blameless.] Matt 12:5. That is, they do such things, as in other cases, not concerning the worship of God, would be a profanation of the Sabbath. (If a butcher in his slaughter-house should so slay, flay, and cut beasts in pieces on the Sabbath, he would therein profane the Sabbath:) But in the case of God's worship they are no profanation, and therefore the performers thereof may justly be acquitted of all blame therein. Thus churchwardens, and clerks may provide good bread and wine for the communion, and water for baptism, and bring them to church. Thus collectors may receive, tell out, and distribute money to the poor. Thus ministers may study for their sermons. And other like works may be done that tend to the principal duties of the Sabbath.
 
 25 #emph[Q. What other servile things may further the proper works of the Sabbath?]
 

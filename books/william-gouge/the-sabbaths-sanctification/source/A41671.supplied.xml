@@ -32,5 +32,8 @@
          evidence="stage 2, scan 38 (filming b): Q. 67 'A. Passing it over in idlenesse.'"/>
     <fix pb="36" before="Catechiſ. " tcp="1c uit" print="Ieſuit" after="."
          evidence="stage 2, scan 40 (filming b), margin note: 'Catechis. Iesuit.' (the e like a c in the italic)"/>
+    <!-- Found at stage 3 (2026-12-08), the proofread. -->
+    <fix pb="5" before="which the " tcp="ſoules" print="foules" after=" ſoone"
+         evidence="stage 3, scan 9 (both filmings, filming b at 600 dpi): Q. 11 'the seed sowne in the way side, which the foules soone pick up, Mat. 13. 4, 19.' The first letter is heavily inked, its bar at x-height running into the o (an f; the long s at the line's start, 'seed', has none); the parable's birds (Matt 13:4 'the fowls came and devoured them') decide"/>
   </corrections>
 </supplement>
