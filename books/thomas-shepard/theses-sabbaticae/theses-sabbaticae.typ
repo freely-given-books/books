@@ -27,9 +27,9 @@
   page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1in),   // Lulu: 151-400 pages
 )
 
-// Orphans allowed (a paragraph's first line alone at a page's foot), and a note kept whole on
+// Orphans not allowed (page fit: a thesis heading with one line under it fell at a page foot), a note kept whole on
 // its page (as Gouge and Religious Affections).
-#set text(costs: (orphan: 0%))
+#set text(costs: (orphan: 100%))
 #show footnote.entry: it => block(breakable: false, it)
 // lists set as the print sets them: indented lines with their printed numbers, no bullet (every
 // list in the book carries the print's own 1. 2. 3.), as Gouge
@@ -40,7 +40,11 @@
 #metadata[The Preface] <short>
 #include "chapters/typ/preface.typ"
 #metadata[The Morality of the Sabbath] <short>
-#include "chapters/typ/part-1-morality.typ"
+// page fit: a heading fell at a page's foot; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: 0.015em)
+  #include "chapters/typ/part-1-morality.typ"
+]
 #metadata[The Change of the Sabbath] <short>
 #include "chapters/typ/part-2-change.typ"
 #metadata[The Beginning of the Sabbath] <short>
