@@ -400,7 +400,7 @@ The law is not of faith, why then should grace be by Christians expected by obse
 
 But why should we be bound to seek #emph[manna] on #emph[that] day, on which God says, #emph[None shall be found.]
 
-Perhaps, it will said, #emph[that the sanction of that day] would not admit that #emph[manna] should be gathered #emph[on it.]
+Perhaps, it will be said, #emph[that the sanction of that day] would not admit that #emph[manna] should be gathered #emph[on it.]
 
 But that was not all, for on #emph[that] day there #emph[was] none to be found. And might I choose, I had rather sanctify that day to God on which I might gather this bread, of God all day long, than set my mind at all upon that in which #emph[no] such bread was to be had.
 

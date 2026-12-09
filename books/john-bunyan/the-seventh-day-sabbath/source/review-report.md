@@ -5,9 +5,9 @@
 | punctuation | 354 |
 | spacing | 185 |
 | italic | 126 |
-| spelling | 108 |
+| spelling | 112 |
+| emendation | 104 |
 | level | 102 |
-| emendation | 101 |
 | case | 42 |
 | heading | 10 |
 | grammar | 2 |
@@ -59,6 +59,7 @@
 - [question-4.typ] Matth . → Mal
 - [question-4.typ] Cor → Cor 3)
 - [question-4.typ] 3 . ) wherefore → Wherefore
+- [question-4.typ] Fourthly → Thirdly
 - [question-4.typ] it → if
 - [question-4.typ] Levit . → Lev
 - [question-4.typ] Numb . → Num
@@ -67,6 +68,7 @@
 - [question-4.typ] 9 → 8
 - [question-4.typ] Coloss . → Col
 - [question-4.typ] Isai . → Isa
+- [question-4.typ] Eighthly → Seventhly
 - [question-4.typ] . Intends → intends
 - [question-4.typ] . Were → were
 - [question-4.typ] Isai . → Isa
@@ -108,6 +110,7 @@
 - [question-5.typ] was → 
 - [question-5.typ] Joh . → John
 - [question-5.typ] Isai . → Isa
+- [question-5.typ] will → will be
 - [question-5.typ] Levit . → Lev
 - [question-5.typ] Tit → Titus 1:14)
 - [question-5.typ] 1 . 14 . ) do → Do
@@ -520,15 +523,19 @@
 - 56 → 56)
 - Baaz → Boaz
 - Ezekiel → Ezek
+- Fifthly → Fourthly
 - Gollections → collections
 - Hamon → Haman
 - Israels → Israel's
 - Mans → Man's
 - Matth → Matt
+- Ninthly → Eighthly
 - Paul → Paul's
 - Pharaob → Pharaoh
 - Psal → Ps
 - Seventh → Seventh-
+- Seventhly → Sixthly
+- Sixthly → Fifthly
 - Turky → Turkey
 - brothers → brother's
 - concreat → concreate
