@@ -352,7 +352,7 @@ But, I say, to an #emph[untainted] and #emph[well-bred] Christian, we have good 
 
 #emph[Ruth] was to mark the place where #emph[Boaz] lay down to sleep, and shall not Christians also mark the day in which our Lord #emph[rose from the dead,] Ruth 3:4.
 
-I say, shall we not #emph[mark] it, when so many memorable things was done on it #emph[for,] and #emph[LO,] and #emph[IN] the churches of God! Let saints be ashamed to think that such a day should be looked over, or counted common (when tempted to it by Satan) when kept to religious service of old, and when beautified with so many divine characters of sanctity as we have proved, by Christ, his church, the Holy Ghost, and the command of Apostolical authority it was.
+I say, shall we not #emph[mark] it, when so many memorable things was done on it #emph[for,] and #emph[TO,] and #emph[IN] the churches of God! Let saints be ashamed to think that such a day should be looked over, or counted common (when tempted to it by Satan) when kept to religious service of old, and when beautified with so many divine characters of sanctity as we have proved, by Christ, his church, the Holy Ghost, and the command of Apostolical authority it was.
 
 But why, I say, is #emph[this] day, on which our Lord rose from the dead, #emph[Nominated] as it is? Why was it not sufficient to say #emph[he rose again;] or, he rose again the #emph[third day?] Without a specification of the very #emph[name] of the day; for, as was said afore, Christ appeared to his disciples after his resurrection, on other days also; yea, and thereon did miracles too: why then did not these days live? Why was their name, for all that, blotted out, and this day only kept alive in the churches?
 
