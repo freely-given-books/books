@@ -135,6 +135,14 @@ only what he quotes; no "…" inside a quotation (rules §5.7). Read his next se
 - **Gen 18:19** (II, VI): "he will command his children and his household after him to keep the way of the
   #smallcaps[Lord] **by doing justice and judgment**" (Owen pairs "judgment" with the statute and judgment of Exod
   15:25 and reads "all ordinances" in it); a shorter quotation ends where his does.
+- **Gen 2:1-3** where Owen argues from "finished on the seventh day" (II ¶¶13, 21): "Thus the heavens and the earth
+  were finished, and all the host of them. And on the seventh day God finished the work He had made, and He rested
+  on the seventh day …" (not the BSB's "by the seventh day"; do not "correct" it back).
+- **Kept off the BSB because Owen leans on the word** (stage 5): Exod 31:13-16 "throughout your⁺/their generations",
+  "a perpetual covenant" (IV argues from both); Eph 4:23-24 "new self" (BSB; Owen builds on "new creatures", not the
+  person, so rules §5.2 does not call for "new man"); 1 Thess 2:15 "contrary to all men"; Gen 29:27 "fulfill her
+  week"; Prov 16:4 "for Himself"; Heb 5:9 "author"; Gal 4:24 "bondage"; 2 Cor 3:17 "liberty"; Rom 8:15 "Spirit of
+  adoption"; Exod 23:13 "mention". Mal 1:13 "Look, what a weariness it is!" one way.
 - **Isa 53:11** (III, V): "the fruit of the travail of his soul, and was satisfied" (tense as Owen's sentence; Owen
   leans on "travail" and "satisfied": Christ's work and rest).
 
@@ -236,6 +244,22 @@ The rules §3.6 table and Owen's earlier glossaries apply. This book's, by sense
 | the creature(s) | created things, creatures, by sense |
 | scrupulosities | scruples |
 | divers | various |
+| immediately (without means between: "spoken immediately by God") | directly ("immediately" in time stays) |
+| mediately or immediately | indirectly or directly |
+| indefinitely (time in general, no fixed portion) | in general |
+| by consequence | by implication |
+| at large (argued, shown) | at length |
+| insist(ed) on (where "demand" would be read) | urge(d), stress(ed), dwell(t) on, rely on, in question, by sense ("insist on" = dwell on kept where it reads rightly) |
+| resolve(d) into | trace(d) back to, rest(s) on, come(s) down to |
+| estate (condition) | state, condition |
+| manners (morals) | conduct |
+| legal (of the Mosaic law: "legal and evangelical institutions", "the legal administration") | Mosaic ("legal duty / fear / spirit / obedience" stay) |
+| reflections (on persons) | censures |
+| approve themselves (in transgressions) | approve of themselves |
+| indulged (left alone in their opinions) | tolerated |
+| disappointed (a design) | thwarted |
+| proper (own: "its proper end") | own, particular (stays where it reads rightly) |
+| confusion (shame, Phil 3:19) | shame |
 
 ## you and you⁺
 
