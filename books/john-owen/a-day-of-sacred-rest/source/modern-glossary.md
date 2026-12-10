@@ -54,8 +54,8 @@ Gendered language stays (man, men, he, brethren).
 | Classic | Modern English | Why |
 |---|---|---|
 | the Lord's Day (42), Lord's Day Sabbath | **the Lord's day**, the Lord's day Sabbath | as Rev 1:10 BSB and the Gouge and Bunyan Moderns; headings in title case keep "Lord's Day" ("The Fifth Exercitation: Of the Lord's Day") |
-| Sabbatism (10) **(editor?)** | **Sabbath-keeping** | Owen's own second rendering of σαββατισμός (V: "There remains a Sabbath-keeping for the people of God"); his argument rests on the word being other than "rest" (κατάπαυσις): "a Sabbath-keeping, or one day in seven" |
-| Sabbatical rest (49) **(editor?)** | **Sabbath rest** | "sabbatical" now reads as a sabbatical leave; Owen means a rest of the Sabbath kind; option: keep "sabbatical rest" (lowercase) |
+| Sabbatism (10), the editor 2026-12-09 (card #258, option 1) | **Sabbath-keeping** | Owen's own second rendering of σαββατισμός (V: "There remains a Sabbath-keeping for the people of God"); his argument rests on the word being other than "rest" (κατάπαυσις): "a Sabbath-keeping, or one day in seven" |
+| Sabbatical rest (49), the editor 2026-12-09 (card #258, option 1) | **Sabbath rest** | "sabbatical" now reads as a sabbatical leave; Owen means a rest of the Sabbath kind |
 | Sabbatize, Sabbatizing (5) | keep the Sabbath (with the Jews); Sabbath-keeping | |
 | כי בו שבת, "because he sabbatized thereon" (III) | "because on it he kept Sabbath himself" | Owen's rendering, kept as his, in modern words: the day takes its name from God's resting |
 | Sabbath-day | Sabbath day | |
