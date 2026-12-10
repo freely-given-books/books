@@ -184,10 +184,13 @@ and citation abbreviations throughout the notes.
 
 ## Names
 
-Opponents and authorities as the Classic, modern forms: **Master / M. / Mr. Primrose → Mr. Primrose** (David
-Primrose, one form throughout), Mr. Brabourne (Theophilus Brabourne), Mr. Ironside, Mr. Broad, Gomarus, Walaeus for
+Opponents and authorities as the Classic, modern forms: **titles before names follow the Classic (Master / Mr. as
+printed)** (the editor, 2026-12-10, reversing stage 3's "Mr." for every Master): Master X stays Master X, Mr. X stays
+Mr. X, case by case, never made one form (Master Primrose and Mr. Primrose both stand; David Primrose); the print's
+abbreviation "M. X" is read as Master X, Brabourne (Theophilus
+Brabourne), Ironside, Broad, Gomarus, Walaeus for
 Wallaeus, Rivet, Junius, Ames, Zanchius (also for Zanchy, in the text and the notes), Calvin, Beza, **Heylin** as printed (text and notes; set at
-stage 3), Mr. for every Master / M. (Mr. Saltmarsh, Mr. Breerwood, Mr. Carpenter's), Augustine for Austin, Constantine, Clement (of Alexandria) for Clemens, the Ebionites.
+stage 3), Master for every Master / M. (Master Saltmarsh, Master Breerwood, Master Carpenter's), Augustine for Austin, Constantine, Clement (of Alexandria) for Clemens, the Ebionites.
 Names in italics stay italic where the Classic has them so.
 
 ## False friends and old words (replaced in the text, never glossed)
@@ -304,7 +307,7 @@ Jer 3:22, Gal 4:10) and where he turns on his opponents as a group. A general "y
 | bowels (of Christ) | **tender heart** | "the poisonous bowels of … ingenuity" (an image) stays |
 | jot or tittle (Matt 5:18) | **letter or stroke** (BSB); "jot, prick or tittle" → **letter, dot or stroke**; tittle alone → **stroke** | "not a jot" (idiom) stays |
 | postillers; proctors | **commentators**; **advocates** | |
-| Zanchy; Master / M. X; Wallaeus; Heylin | **Zanchius**; **Mr. X**; **Walaeus**; **Heylin** | |
+| Zanchy; Master / M. X; Mr. X; Wallaeus; Heylin | **Zanchius**; **Master X** (a title, kept; editor 2026-12-10); **Mr. X** where the Classic prints Mr.; **Walaeus**; **Heylin** | |
 | Exod 20:9-10 (Part I, Thesis 122) | "Six days you shall labor, but the seventh day is the Sabbath of the #smallcaps[Lord] your God" | Shepard's own splice (as the Classic), the glossary's verse wording |
 | Acts 10:43 | "everyone who believes in Him receives **remission** of sins" | the book's word in the argument round it |
 | Ps 19:12 | "Who can discern his own errors? **Lord**, cleanse me from my hidden faults." | his added "Lord" kept |
