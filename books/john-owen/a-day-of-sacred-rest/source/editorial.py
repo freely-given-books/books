@@ -95,8 +95,10 @@ def LAYOUT(root):
 
 EPUB = {"title": "A Day of Sacred Rest", "author": "John Owen",
         "file": "a-day-of-sacred-rest.epub", "front": "ebook-front.html", "cover": "cover.typ",
-        "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["a-day-of-sacred-rest.typ"]
+        "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "a-day-of-sacred-rest-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["a-day-of-sacred-rest.typ", "a-day-of-sacred-rest-modern.typ"]
 
 # Another word, not a spelling (the Classic-suspect check, 2026-12-09): VI §10 "possessed with robbery",
 # p. 433, where the sense and Goold read "without".

@@ -289,3 +289,12 @@ Exod 16:29, Heb 4:7, Lev 23:32 "your Sabbath") and in quoted speech to the Jews.
 
 "Jehovah" occurs once, inside Heddigerus's Latin (II §18): the Latin stays as printed; its bracketed translation
 says "Yahweh" (rules §7b). No other divine name needs it.
+
+## From the Classic-suspect check (2026-12-09)
+
+The Classic's corrections against the 1671 page images (work/day-of-sacred-rest-modern/stage4/verdicts.tsv)
+carried into the Modern: the seventh month (Lev 23:24), Matt 12:1, Heb 4:3-4, the sixth day, "possessed
+without robbery", the Latin and names as the page has them (Syncellus, Autolycum, Anthemius, Manasseh ben
+Israel, …). Owen's own slips said as he means them: "the cardinal number for the ordinal" (I §11), Woden,
+Apion. Kept: Phaedo (Owen's memory, the passage is Phaedrus 263a), Col 2:16 "or Sabbaths" (his plural),
+Ps 16:7, Hegesippus "4. 21".

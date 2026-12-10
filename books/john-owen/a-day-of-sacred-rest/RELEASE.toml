@@ -29,3 +29,14 @@ url = "https://archive.org/details/bim_early-english-books-1641-1700_exercitatio
 [[witness]]
 description = "The Works of John Owen, ed. William H. Goold, vol. 19 (Edinburgh, 1854): a cross-check for the Greek and Hebrew and the outline"
 url = "https://archive.org/details/worksofjohnowend0019owen"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (john-owen/a-day-of-sacred-rest/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+# summary = ""
+# The Classic version whose text it follows.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []
