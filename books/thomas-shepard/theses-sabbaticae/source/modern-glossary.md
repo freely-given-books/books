@@ -310,5 +310,39 @@ Jer 3:22, Gal 4:10) and where he turns on his opponents as a group. A general "y
 | Zanchy; Master / M. X; Mr. X; Wallaeus; Heylin | **Zanchius**; **Master X** (a title, kept; editor 2026-12-10); **Mr. X** where the Classic prints Mr.; **Walaeus**; **Heylin** | |
 | Exod 20:9-10 (Part I, Thesis 122) | "Six days you shall labor, but the seventh day is the Sabbath of the #smallcaps[Lord] your God" | Shepard's own splice (as the Classic), the glossary's verse wording |
 | Acts 10:43 | "everyone who believes in Him receives **remission** of sins" | the book's word in the argument round it |
-| Ps 19:12 | "Who can discern his own errors? **Lord**, cleanse me from my hidden faults." | his added "Lord" kept |
+| Ps 19:12 | "Who can discern his own errors? **Lord**, cleanse me from my hidden **sins**." | his added "Lord" kept; "sins" (his "secret sins") at stage 5: he argues sins of ignorance are sins |
 
+## Settled at stage 5 (false-friend scan, referent and Scripture checks)
+
+| Shepard | Modern English | Note |
+|---|---|---|
+| vanity (empty show; trifles) | **emptiness**; **idle fancies**; "vanity of mind" → **futility of mind** (Eph 4:17) | |
+| bowels (figurative, of a thing) | **depths** | of Christ: **tender heart** (stage 3) |
+| confusion (= ruin) | **ruin**, where it means overthrow | "confusion" = disorder stays |
+| resolve into | **reduce to**; "being resolved" (of doubts) → **having their doubts settled** | |
+| admire (= wonder at) | **marvel** | |
+| offices (of the law) | **functions** | |
+| tutors and governors (Gal 4:2) | **guardians and trustees** (BSB) | "schoolmaster" (Gal 3:24) as settled |
+| affecting (= effecting) condition | **producing** | |
+| profession (= avowal) | **declaration** | profession of faith stays |
+| cunning (= skill) | **ingenuity** | "political cunning" (craft) stays |
+| per accidens | \[**incidentally**\] | |
+| universal (obedience) | **complete** | "universal" = everywhere stays |
+| arbitrary (a type) | \[**one chosen at will**\] | |
+| sensual (of the senses) | **bodily** | |
+| transportation (of colonies) | **relocation** | |
+| exercised (Augustine's *exercemur*) | **trained** | |
+| X years / days together | **in a row** | |
+| just consequence | **sound consequence** | |
+| scandal (= stumbling) | **offense** | |
+| civil nation(s) (= its civil reckoning) | **the civil custom of the nation(s)** | civil magistrate / civil use stay |
+| probable grounds | **well-founded** grounds | "plausible" = only seeming |
+| creatures (of their preservation) | **created things** where "creatures" would read as animals | elsewhere "creatures" stays |
+| vile (of no account) | **worthless** | |
+| pretended (= alleged) | **alleged** | |
+| meddle with | **touch** | |
+| appearances (of God) | **manifestations** | |
+| Ps 119:4 | "You have **commanded** us to keep Your precepts diligently" | he argues "because God had commanded" (Part I ¶220) |
+| Ps 92:2 | "and Your faithfulness **every night**" | Part III: "the Hebrew word for every night" |
+| 1 John 2:3 | "By this we **know** that we have come to know Him" | he argues "may know" |
+| Hos 9:7 (preface) | "your iniquity" (no ⁺) | the Classic's "thine", Israel singular |
