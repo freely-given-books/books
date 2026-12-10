@@ -8,6 +8,8 @@
 #let H = 1.7em
 // an answer or head shorter than this (characters: two or three lines) hangs in its column
 #let short = 160
+// the room a question needs at a page's foot: two lines of question, the answer, one more
+#let room = 4 * 1.56em
 // a paragraph's text, enough to tell its kind
 #let plain-text(c) = if c.func() == h { " " } else if c.has("text") { c.text } else if c.has("children") {
   c.children.map(plain-text).join(default: "")
@@ -34,17 +36,20 @@
     let t = plain-text(it.body)
     let num = split-num(it.body)
     if t.match(regex("^\d+ ?Q\.")) != none and num != none {
-      // the question: a small heading, kept with its answer
+      // the question: a small heading, never split over a page, and only begun where there is
+      // room for it, its answer and a line or two after (an empty unbreakable block of that height
+      // goes first: when it does not fit it moves to the next page and the question with it)
       let (n, rest) = num
       show emph: set text(style: "normal")
-      block(sticky: true, above: 1.4em, below: 0.78em, width: 100%,
+      block(breakable: false, height: room, above: 1.4em, below: 0pt)
+      v(-room)
+      block(sticky: true, breakable: false, above: 0pt, below: 0.78em, width: 100%,
         [#par(first-line-indent: 0pt, hanging-indent: H, justify: false)[#box(width: H)[#strong[#n]]#text(weight: "semibold")[#rest]]<qa>])
     } else if t.starts-with("A.") {
       // a short answer hangs in the column under the question; a long one (an answer that runs
       // on into Gouge's exposition, as in Part 1) starts there and runs on full width
-      // the answer, under the question, kept with what follows it (a question and its answer
-      // never left alone at a page's foot)
-      block(sticky: true, above: 0.78em, below: 0.78em,
+      // the answer, under the question
+      block(above: 0.78em, below: 0.78em,
         [#par(first-line-indent: 0pt, hanging-indent: if t.len() < short { H } else { 0pt })[#h(H)#it.body]<qa>])
     } else if t.match(regex("^\d+\.? ")) != none and num != none {
       // a numbered head under an answer: short ones in a column, long ones (Part 1's grounds) run
