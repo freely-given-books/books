@@ -640,7 +640,7 @@
 - [vol-2/03-marital-unity-and-sexual-faithfulness.typ] such → such a
 - [vol-2/03-marital-unity-and-sexual-faithfulness.typ] Tit . → Titus
 - [vol-2/03-marital-unity-and-sexual-faithfulness.typ] have → have no
-- [vol-2/03-marital-unity-and-sexual-faithfulness.typ] adult eress → adulteress
+- [vol-2/03-marital-unity-and-sexual-faithfulness.typ] adult eresse → adulteress
 - [vol-2/03-marital-unity-and-sexual-faithfulness.typ] party → party (
 - [vol-2/03-marital-unity-and-sexual-faithfulness.typ] all → will
 - [vol-2/03-marital-unity-and-sexual-faithfulness.typ] Levit . → Lev
@@ -6485,7 +6485,7 @@
 - praecsse → praeesse
 - praescriptun → praescriptum
 - prince → price
-- profanenss → profaneness
+- profanensse → profaneness
 - pronider → provider
 - prostitatione → prostitutione
 - purchaesing → purchasing
