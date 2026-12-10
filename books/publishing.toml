@@ -22,6 +22,11 @@
 #         books.freely.giving to record as an audiobook (site.json "audioReady"; any
 #         later text change means re-recording). Unset: false, as every book is now
 #         (card #236, 2026-12-07). A Modern English edition has its own, never its book's.
+#   locked  the date the editor locked this edition (./fgb release lock BOOK [--modern]
+#         --reason TEXT, the editor 2026-12-10): printed, no edits (ebook included) until
+#         enough fixes in books/pending-edits/ deserve a reprint; sign refuses it, and it is
+#         ready for audio as audio_ready = true is. ./fgb release unlock takes it out.
+#   locked_reason  why, e.g. "printed: Lulu revision 2"
 #   tags  the site's tags; unset = ["classic"]
 #   The site's sync uses year, description and tags only for a book new to the
 #   site (the owner's own values win after that), so a book should have them
