@@ -15,7 +15,7 @@ sha256 = "3821f0769c8a409495e1e5bf8171976c6ebe76a6d7b506165c20db6d516974c6"
 file = "source/A53694.supplied.xml"
 description = "The transcription's keying slips corrected to the 1671 page, each read on the page images (the TCP file untouched)"
 url = "https://archive.org/details/bim_early-english-books-1641-1700_exercitations-concerning_owen-john_1671_0"
-sha256 = "dbb16e1168b4040a4ed4848a06267022770cae29e3788a4ebba6a13dc47bf580"
+sha256 = "e37d1cc1ff2ef4b7e5dbf3d228a20681b6f9068a5f99d4f955faf3d572382aec"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
