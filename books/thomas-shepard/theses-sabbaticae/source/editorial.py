@@ -40,7 +40,7 @@ EMENDATION_PAIRS = {("eternall", "external"), ("luxurant", "luxuriant"), ("sure"
                     ("suroris", "furoris"), ("those", "these"), ("him", "them"), ("nor", "now"),
                     ("now", "not"), ("promissive", "permissive"), ("eum", "cum"), ("definit", "desinit"),
                     ("affectus", "effectus"), ("evident", "evidently"), ("mentioned", "mention"),
-                    ("whereby", "were by")}
+                    ("whereby", "were by"), ("men", "man")}
 LOWERCASE_COMMON_NOUNS = _runpy.run_path(str(_here / "nouns.py"))["LOWERCASE_COMMON_NOUNS"]
 
 # Illegible print, read on the page images (work/theses-sabbaticae/scan-1650, and scan-1649 for
