@@ -82,5 +82,7 @@
     <fix pb="69" before="so it " tcp="yeelde" print="yeelds" after=" a more" evidence="Part III p. 69 (1650 img 283): Tesseract reads 'yeelds 3 mare then probable argument'; the keyer's final e is the s; reading 'yields' follows"/>
     <fix pb="72" before="was it not " tcp="left" print="lest" after=" the Sabbath" evidence="Part III p. 72 (1650 img 286), Thesis 94: the image shows the long-s + t ligature as in Magistrate on the line above (leſt); Kraken reads 'lest'; the keyer took the ligature for ft; reading 'lest' follows"/>
     <fix pb="71" before="naturall day) " tcp="left" print="lest" after=" mans heart" evidence="Part III p. 71 (1650 img 285): Kraken reads 'lest mans heart' (it gives long s as s); the image at film resolution shows a st ligature as on p. 72; the sense needs lest; reading follows"/>
+    <!-- Modern stage 4 (Classic suspects, 2026-12-10) -->
+    <fix pb="82" before="froth of the " tcp="sume" print="fume" after=" of the bottomlesse" evidence="Part I p. 82 (1650 img 110, read at 250 dpi): 'the very filth of the froth of the fume of the bottomlesse pit', the f with its bar as in filth and froth beside it; Kraken fume; the keyer s"/>
   </corrections>
 </supplement>
