@@ -14,7 +14,7 @@ A Jewish seventh-day Sabbath has no promise of grace belonging to it, if what #e
 
 It also follows from this that the Sabbath that has a promise attached to keeping it is rather the one which the Lord Jesus will give to the churches of the Gentiles, #emph[Isa 56.]
 
-Perhaps my method here may not in everything keep to the common path of argument taken by those who have gone before me; but I trust the godly and wise will find a taste of Scripture truth in what I present them with concerning the sanction of our Christian Sabbath.
+Perhaps my method here may not in everything keep to the common path of argument taken by those who have gone before me; but I trust the godly and wise will find a taste of Scripture truth in what I present them with concerning the sacred authority of our Christian Sabbath.
 
 I have #emph[here,] by handling four questions, proved that the seventh-day Sabbath was not moral. For that must necessarily be done before it can be shown that the first day of the week is the Sabbath day for Christians. But it also follows that if the #emph[seventh-day Sabbath] was not moral, the first day is not moral either. What is it then? Why, a Sabbath for holy worship is moral; but #emph[this] or #emph[that] day appointed for such service is sanctified by precept or by approved example. The timing of a Sabbath for us, then, lies in God, not man; in grace, not nature; and not in the ministration of death, written and engraved on stones. For God always reserves to himself a power to #emph[alter] and #emph[change] both the #emph[time] and the #emph[modes] of worship according to his own will.
 

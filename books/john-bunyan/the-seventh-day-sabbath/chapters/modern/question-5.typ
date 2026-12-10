@@ -37,7 +37,7 @@ First, for those texts that are #emph[more veiled,] yet have a divine intimation
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[Surely, had the Lord Jesus intended to establish the #emph[seventh day] for the churches of the Gentiles, he would himself, in the first place, have rested from his own works on it. But since he passed by #emph[that] day and took #emph[no] notice of it as to the finishing of his own works, as God took notice of it when he had finished his, it follows that he fixed on another day, that is, the first of the week. On that day, by his rising again and showing himself to his disciples before his passion, he made it plain that he had chosen that day, #emph[as Lord of the Sabbath,] for his own rest; and consequently for the rest of his churches, and for his worship to be solemnized in.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[Thirdly, on #emph[this] day some of the saints who had #emph[fallen asleep arose] and began their eternal #emph[Sabbath,] Matt 27:52, 53. See how the Lord Jesus had glorified #emph[this] day! Never was such a stamp of divine honor put on any other day, no, not since the world began. “The tombs broke open, and the bodies of many saints who had fallen asleep arose and came out of the tombs after Jesus’ resurrection,” etc. That is, they rose as soon as he was risen. But why was all this not done on the #emph[seventh day?] No, that day was set apart so that saints might adore God for the works of creation, and so that saints might through that look for redemption by Christ. But now a work more glorious than that is to be done, and therefore another day is assigned to do it in. A work, I say, of redemption completed: therefore a day by itself must be assigned for this. And some of the saints are to begin their eternal Sabbath with God in heaven: therefore a day by itself must be appointed for this. Yes, and so that this day might not lack #emph[that] glory which might draw the most dim-sighted Christian to a desire for its sanction, the resurrection of Christ and also of those saints met together on it: #emph[yes, they both began their eternal rest on it.]]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[Thirdly, on #emph[this] day some of the saints who had #emph[fallen asleep arose] and began their eternal #emph[Sabbath,] Matt 27:52, 53. See how the Lord Jesus had glorified #emph[this] day! Never was such a stamp of divine honor put on any other day, no, not since the world began. “The tombs broke open, and the bodies of many saints who had fallen asleep arose and came out of the tombs after Jesus’ resurrection,” etc. That is, they rose as soon as he was risen. But why was all this not done on the #emph[seventh day?] No, that day was set apart so that saints might adore God for the works of creation, and so that saints might through that look for redemption by Christ. But now a work more glorious than that is to be done, and therefore another day is assigned to do it in. A work, I say, of redemption completed: therefore a day by itself must be assigned for this. And some of the saints are to begin their eternal Sabbath with God in heaven: therefore a day by itself must be appointed for this. Yes, and so that this day might not lack #emph[that] glory which might draw the most dim-sighted Christian to a desire for its sacredness, the resurrection of Christ and also of those saints met together on it: #emph[yes, they both began their eternal rest on it.]]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[Fourthly, the psalmist speaks of a day that the Lord #emph[Yahweh,] the Son of God, has made, and says, “we will rejoice and be glad in it.” But what day is this? Why, the day on which Christ was #emph[made the head of the corner,] which must be applied to the day on which he was raised from the dead, which is the first of the week.]]
 
@@ -109,7 +109,7 @@ Secondly, then,
 
 #emph[Answer.] The names of all those days on which he did so are obliterated and blotted out, so that they might not be idolized; for Christ did not set them apart for worship. #emph[But this] day, #emph[the first day of the week, by its name,] is kept alive in the church, the Holy Spirit surely signifying this much: that however hidden other days were, Christ would have #emph[his] day, the #emph[first day,] held in everlasting remembrance among saints.
 
-Churches also meet together now on weekdays, and have the presence of Christ with them too in what they do there; but that does not take away from them the sanction of the #emph[first day] of the week, any more than it would take away the sanction of the old #emph[seventh day,] had it still continued holy to them. Therefore this is no hindrance or objection to keep us from sanctifying the first day of the week to our God. But
+Churches also meet together now on weekdays, and have the presence of Christ with them too in what they do there; but that does not take away from them the sacred authority of the #emph[first day] of the week, any more than it would take away the sacred authority of the old #emph[seventh day,] had it still continued holy to them. Therefore this is no hindrance or objection to keep us from sanctifying the first day of the week to our God. But
 
 Thirdly, add to this that on #emph[Pentecost,] which was the #emph[first day of the week,] mention is made of their being together again; for #emph[Pentecost] was always the day after the #emph[Sabbath,] the old #emph[seventh-day Sabbath.] On #emph[this] day, I say, the Holy Spirit says that “they were again together with one accord in one place.”
 
@@ -173,7 +173,7 @@ Now, I say, since we have so ample an example, not only of the church at #emph[J
 
 Fifthly, we will add another text to this. “Now,” says #emph[Paul,] “about the collection for the saints, you#super[+] are to do as I have given orders to the churches of Galatia. On the first day of the week, each of you#super[+] should set aside a portion of his income, saving it up, so that when I come no collections will be needed,” 1 Cor 16:1, 2.
 
-Some have greatly sought to evade this text, counting the duty to be done here on this day too lowly a duty for the sanction of an old #emph[seventh-day Sabbath;] when yet to show mercy to a #emph[donkey] on the old Sabbath was a work which our Lord in no way condemns, Luke 13:15; ch. 14:5.
+Some have greatly sought to evade this text, counting the duty to be done here on this day too lowly a duty for the sacredness of an old #emph[seventh-day Sabbath;] when yet to show mercy to a #emph[donkey] on the old Sabbath was a work which our Lord in no way condemns, Luke 13:15; ch. 14:5.
 
 But to pursue our design: we have a duty enjoined here, and that of no lowly sort, #emph[if love is indeed, as it is, the very bond of perfect unity,] and if without it #emph[ALL] our doings, yes, and our sufferings too, are not worth so much as a rush, 1 Cor 13. Col 3:14.
 
@@ -187,7 +187,7 @@ From this it follows that a holy respect was given to the first day of the week,
 
 Further, I also find by #emph[this] text that this order is #emph[universal.] “I have,” he says, “given this order not only to you#super[+], but to the churches in Galatia”: consequently to all others that were concerned in this collection, 2 Cor 8. And 9. chap. #emph[etc.]
 
-Now this, whatever others may think, puts yet more glory on the #emph[first day] of the week. For since all the churches are commanded both to make their collections and to make them on #emph[this] day, what does it mean but that #emph[this] day, because of the sanction that Christ put on it, had power to sanctify the offering through and by Christ Jesus, as the #emph[altar] and #emph[temple] before sanctified the gift and the gold that were on them and were offered on them? The proverb is, “the better day, the better deed.” And I believe that things done in his worship on the Lord’s day are better done than on other days of the week.
+Now this, whatever others may think, puts yet more glory on the #emph[first day] of the week. For since all the churches are commanded both to make their collections and to make them on #emph[this] day, what does it mean but that #emph[this] day, because of the sacred authority that Christ put on it, had power to sanctify the offering through and by Christ Jesus, as the #emph[altar] and #emph[temple] before sanctified the gift and the gold that were on them and were offered on them? The proverb is, “the better day, the better deed.” And I believe that things done in his worship on the Lord’s day are better done than on other days of the week.
 
 === Objection: There Are No Orders Here to Keep This Day Holy
 
@@ -199,13 +199,13 @@ Now this, whatever others may think, puts yet more glory on the #emph[first day]
 
 3\. The #emph[universality] of the duty, enjoined for this day, presupposes that this day was already kept as holy by the churches universally.
 
-4\. And let him who has scruples about this show me, if he can, that God, by the mouth of his apostles, ever commanded all the churches to be bound to this or that #emph[duty] on #emph[such] a day, and yet put no sanction on that day. Or let him show that God has commanded this work to be done on the first day of the week, and yet has reserved other church ordinances, as the public solemn celebration of his worship, to be done on #emph[another] day, as on a day #emph[more] fit, #emph[more] holy.
+4\. And let him who has scruples about this show me, if he can, that God, by the mouth of his apostles, ever commanded all the churches to be bound to this or that #emph[duty] on #emph[such] a day, and yet gave that day no sacred authority. Or let him show that God has commanded this work to be done on the first day of the week, and yet has reserved other church ordinances, as the public solemn celebration of his worship, to be done on #emph[another] day, as on a day #emph[more] fit, #emph[more] holy.
 
-5\. If charity, if a general collection for the saints in the churches, is commanded on this day, and on no #emph[other] day but this day (for church collection is commanded on no other), there must be a reason for it. And if that reason had no regard to the sanction of the day, I do not know why the duty should be so strictly confined to it.
+5\. If charity, if a general collection for the saints in the churches, is commanded on this day, and on no #emph[other] day but this day (for church collection is commanded on no other), there must be a reason for it. And if that reason had no regard to the sacredness of the day, I do not know why the duty should be so strictly confined to it.
 
 6\. But for the apostle #emph[now] to give with this a particular command to the churches to sanctify that day as holy to the Lord would have been utterly superfluous. For they had already done that, and done it with the approval of their Lord and of his church at #emph[Jerusalem.]
 
-Before this, I say, it had become a custom, as is clear from what has been said already. Why then should so solemn a practice of theirs be imposed on the brethren again? A hint now of a continued respect for it, by the very #emph[naming] of the day, is enough to keep its sanctity alive in the churches. How much more, then, when the Lord is always adding #emph[holy duty] to #emph[holy duty,] to be performed on #emph[that] day! So then, in writing to the churches to do this holy duty on the #emph[first day] of the week, the apostle reminds them of the sanction of the day, and hints that he would have them continue to keep a due respect for it.
+Before this, I say, it had become a custom, as is clear from what has been said already. Why then should so solemn a practice of theirs be imposed on the brethren again? A hint now of a continued respect for it, by the very #emph[naming] of the day, is enough to keep its sanctity alive in the churches. How much more, then, when the Lord is always adding #emph[holy duty] to #emph[holy duty,] to be performed on #emph[that] day! So then, in writing to the churches to do this holy duty on the #emph[first day] of the week, the apostle reminds them of the sacredness of the day, and hints that he would have them continue to keep a due respect for it.
 
 === Question: Another Reason for the Collection on This Day
 
@@ -227,7 +227,7 @@ This is the day on which, #emph[at first,] it rained manna all day long from hea
 
 The thought of this will do much with an #emph[honest mind.] This is the day, I say, on which the first saints #emph[DID] find, and later saints #emph[do] find, the blessings of God coming down on them; and therefore this is the day commanded here to be set apart for holy duties.
 
-And although what I have said may be little valued by some, yet, as a closing word on this, I do think that if even half as much could be produced, from the day Christ rose from the dead all the way down, for the sanction of a #emph[seventh-day Sabbath] in the churches of the Gentiles, it would weigh much with me. But the truth is that neither the apostle #emph[Paul] nor any of his fellows speaks so much as one word to the churches that shows the least regard, as a matter of conscience toward God, for a #emph[seventh-day Sabbath] any more. No, the #emph[first day,] the #emph[first day,] the #emph[first day,] is now the whole cry in the churches by the apostles, for performing church worship to God. Christ began it on #emph[that] day; then the Holy Spirit seconded it on #emph[that] day; then the churches practiced it on #emph[that] day. And to conclude, the apostle, by the command now under consideration, continues the sanction of #emph[that] day to the churches to the end of the world.
+And although what I have said may be little valued by some, yet, as a closing word on this, I do think that if even half as much could be produced, from the day Christ rose from the dead all the way down, for the sacred authority of a #emph[seventh-day Sabbath] in the churches of the Gentiles, it would weigh much with me. But the truth is that neither the apostle #emph[Paul] nor any of his fellows speaks so much as one word to the churches that shows the least regard, as a matter of conscience toward God, for a #emph[seventh-day Sabbath] any more. No, the #emph[first day,] the #emph[first day,] the #emph[first day,] is now the whole cry in the churches by the apostles, for performing church worship to God. Christ began it on #emph[that] day; then the Holy Spirit seconded it on #emph[that] day; then the churches practiced it on #emph[that] day. And to conclude, the apostle, by the command now under consideration, continues the sacred authority of #emph[that] day to the churches to the end of the world.
 
 But as to the old #emph[seventh-day Sabbath,] as has been said before in this treatise, #emph[Paul,] who is the apostle of the Gentiles, has so taken away that whole ministration in the heart of which it lies, indeed, has so stripped it of its Old Testament grandeur, both by terms and by arguments, that it is strange to me that anyone should still keep it up in the churches; especially since the same apostle, and at the same time, has put a better ministration in its place, 2 Cor 3.
 
@@ -245,9 +245,9 @@ I say, he preached on that day to them and their proselytes because that day was
 
 Therefore, if you#super[+] observe, you#super[+] will always find that where it is said that he preached on #emph[that] day, it was to #emph[that] people, not to the churches of Christ. See Acts 9:20; ch. 13:14, 15, 16; ch. 16:13; ch. 17:1, 2, 3; ch. 18:4.
 
-Thus, though he had put away the sanction of #emph[that] day as to himself, and had left the Christians who were weak to their liberty in conscience about it, yet he takes the occasion it gives to preach the faith to the Jews who were still wedded to it, that they might be saved by grace.
+Thus, though he had put away the sacred authority of #emph[that] day as to himself, and had left the Christians who were weak to their liberty in conscience about it, yet he takes the occasion it gives to preach the faith to the Jews who were still wedded to it, that they might be saved by grace.
 
-#emph[Paul] also did many other things that were #emph[Jewish] and #emph[ceremonial,] for which he had, at that time, no conscience at all, as to any sanction that he believed was in them.
+#emph[Paul] also did many other things that were #emph[Jewish] and #emph[ceremonial,] for which he had, at that time, no conscience at all, as to any sacred authority that he believed was in them.
 
 Such as his #emph[circumcising] of #emph[Timothy.]
 
@@ -261,13 +261,13 @@ His #emph[implicit] acknowledging of #emph[Ananias] as high priest after Christ 
 
 He tells us also that “to the Jew he became like a Jew, that he might save the Jew; and to those without the law, like one without the law, that he might win them too.” Indeed, he became, as he says, “all things to all men, that he might win the more,” as it is, 1 Cor 9:19, 20, 21, 22, 23.
 
-But these things, as I said, he did not do out of conscience toward the things themselves; for he #emph[knew] that their sanction was gone. Nor would he allow them to be imposed on the churches, directly or indirectly; no, not by #emph[Peter] himself, Gal 2.
+But these things, as I said, he did not do out of conscience toward the things themselves; for he #emph[knew] that their sacred authority was gone. Nor would he allow them to be imposed on the churches, directly or indirectly; no, not by #emph[Peter] himself, Gal 2.
 
 If I were in #emph[Turkey] with a church of Jesus Christ, I would keep the #emph[first day] of the week #emph[to God,] and for the edification of his people; and I would also preach the word to the infidels on #emph[their] Sabbath day, which is our #emph[Friday;] and be glad too, if I might have such an opportunity to try to persuade them to a love of their own salvation.
 
 === Objection: “Pray That Your#super[+] Flight Will Not Occur on the Sabbath”
 
-Objection. #emph[But if the seventh-day Sabbath is, as you say, to be laid aside by the churches of the Gentiles, why does Christ say to his own,] “Pray that your#super[+] flight will not occur in the winter or on the Sabbath”? #emph[For, some say, by this saying it appears that the old seventh-day Sabbath, as you have called it, will remain in force, as to its sanction, after Christ has ascended into heaven.]
+Objection. #emph[But if the seventh-day Sabbath is, as you say, to be laid aside by the churches of the Gentiles, why does Christ say to his own,] “Pray that your#super[+] flight will not occur in the winter or on the Sabbath”? #emph[For, some say, by this saying it appears that the old seventh-day Sabbath, as you have called it, will remain in force, as to its sacred authority, after Christ has ascended into heaven.]
 
 #emph[Answer.] I say, first, these words were spoken to the Jewish Christians, not to the Gentile churches; and the reason for this first hint you#super[+] will see more clearly afterward.
 
@@ -275,13 +275,13 @@ The Jews had various Sabbaths: their #emph[seventh-day Sabbath,] their #emph[mon
 
 And I say again: that Christ should suppose their flight would, or might, last a considerable part of a winter, and yet that they should then have their rest on those #emph[seventh-day Sabbaths,] is somewhat beyond my reason, if it is also considered that the Gentiles before whom they were then to flee were enemies of #emph[their] Sabbath, and so would take the opportunity of their Sabbaths to afflict them all the more. Therefore I wish that those who plead from this text for a continuation of the #emph[seventh-day Sabbath] would consider better both #emph[it] and the incoherence that seems to be between #emph[such] a Sabbath and a #emph[winter.]
 
-But again, if it were granted that it is the #emph[seventh-day Sabbath] that Christ intends here, yet since, as we have proved, its sanction was taken away #emph[before] this (I mean, #emph[before] this flight would come), he did not press them to pray this way because by any law of heaven they would then be commanded to keep it holy, but because some would, #emph[through their weakness,] have a conscience about it until then. And if their flight should happen on it, such people would be as much grieved and perplexed as if it still stood #emph[obligatory] on them by a law.
+But again, if it were granted that it is the #emph[seventh-day Sabbath] that Christ intends here, yet since, as we have proved, its sacred authority was taken away #emph[before] this (I mean, #emph[before] this flight would come), he did not press them to pray this way because by any law of heaven they would then be commanded to keep it holy, but because some would, #emph[through their weakness,] have a conscience about it until then. And if their flight should happen on it, such people would be as much grieved and perplexed as if it still stood #emph[obligatory] on them by a law.
 
 This seems to have some truth in it, because among the Jews who believed there remained for a long time many who were still wedded to the law, to its ceremonial part, and were not so clearly evangelized as the churches of the Gentiles were. “You see, brother,” said #emph[James] to #emph[Paul,] “how many thousands of Jews have believed, and all of them are zealous for the law,” Acts 15:5; ch. 21:20.
 
 Perhaps Christ speaks of these, and of such weak unbelieving Jews, when he gives them this exhortation to pray this way. He knew their consciences would be weak, and being weak, would bind them, when they were entangled with an error, as fast as if they were bound by a law indeed.
 
-Again, though the #emph[seventh-day Sabbath] and the ceremonies lost their sanction at the resurrection of Christ, yet they kept some kind of being in the church of the Jews until the #emph[desolation spoken of by] Daniel #emph[should come.]
+Again, though the #emph[seventh-day Sabbath] and the ceremonies lost their sacred authority at the resurrection of Christ, yet they kept some kind of being in the church of the Jews until the #emph[desolation spoken of by] Daniel #emph[should come.]
 
 Hence it is said that #emph[then] the offering and sacrifices will cease, Dan 9:27. And hence it is that #emph[Jerusalem] and the #emph[temple] are #emph[still] called the holy place, right up to the time of this flight, Matt 24:15.
 
@@ -312,7 +312,7 @@ Things, then, become obligatory in these two ways.
 
 This is my answer, on the supposition that the #emph[seventh-day Sabbath] is intended in this text; and the answer, I think, stands firm and good.
 
-Also, in spite of this objection, no divine sanction remains in or on the old #emph[seventh-day Sabbath.]
+Also, in spite of this objection, no divine authority remains in or on the old #emph[seventh-day Sabbath.]
 
 Some indeed will urge that Christ meant here the #emph[first day] of the week, which he puts here under the name of Sabbath. But this is foreign to my thinking, so I set it aside until I am better satisfied in the matter.
 
@@ -390,9 +390,9 @@ But why the #emph[seventh day?] What is it? Just take its shadow away: or what s
 
 Is there anything in the works that were done on that day more than shadow, or that in the least tends #emph[otherwise] to remind us of Christ? And since he has come, what need have we of that shadow? And I say again: since that day was to be kept by a ceremonial method, and no other way, as we find, and since ceremonies have ceased, what way by divine appointment is left for Christians to keep that old #emph[Sabbath] in?
 
-If they say ceremonies have ceased, then by the same argument so has the sanction of the day on which they were to be performed. I would gladly see the place, if it is to be found, where it is said #emph[that a day keeps its sanction when it has lost the method of service which God appointed for performing worship to him on it.]
+If they say ceremonies have ceased, then by the same argument so has the sacred authority of the day on which they were to be performed. I would gladly see the place, if it is to be found, where it is said #emph[that a day keeps its sacredness when it has lost the method of service which God appointed for performing worship to him on it.]
 
-When #emph[Canaan] worship fell, the #emph[sanction] of #emph[Canaan] fell. When #emph[temple] worship, and #emph[altar] worship, and the sacrifices of the Levitical priesthood fell, the things themselves came down too! In the same way, when the #emph[service] or #emph[shadow] and #emph[ceremonies] of the #emph[seventh-day Sabbath] fell, the #emph[seventh-day Sabbath] fell likewise.
+When #emph[Canaan] worship fell, the #emph[sacredness] of #emph[Canaan] fell. When #emph[temple] worship, and #emph[altar] worship, and the sacrifices of the Levitical priesthood fell, the things themselves came down too! In the same way, when the #emph[service] or #emph[shadow] and #emph[ceremonies] of the #emph[seventh-day Sabbath] fell, the #emph[seventh-day Sabbath] fell likewise.
 
 On the #emph[seventh-day Sabbath,] as I told you#super[+], #emph[manna] was not to be found. But why? Because #emph[that] day was of #emph[Moses] and of the ministration of death. But #emph[manna] was not of him: “It was not Moses,” says Christ, “who gave you#super[+] the bread from heaven,” John 6:31, 32. #emph[Moses,] as was said, gave that #emph[Sabbath] on tables of stone, and God gave that #emph[manna] from heaven. Neither Christ nor his Father gives grace by the law; no, not by that law in which the old #emph[seventh-day Sabbath] itself is contained.
 
@@ -400,7 +400,7 @@ The law is not based on faith; why, then, should Christians expect grace by keep
 
 But why should we be bound to seek #emph[manna] on #emph[that] day, on which God says, “None will be found.”
 
-Perhaps it will be said #emph[that the sanction of that day] would not allow #emph[manna] to be gathered #emph[on it.]
+Perhaps it will be said #emph[that the sacredness of that day] would not allow #emph[manna] to be gathered #emph[on it.]
 
 But that was not all; for on #emph[that] day there #emph[was] none to be found. And if I might choose, I would rather sanctify to God the day on which I might gather this bread of God all day long than set my mind at all on the one in which #emph[no] such bread was to be had.
 
@@ -422,7 +422,7 @@ Christians, if I have not dealt with things as fully as some might expect, know 
 
 Christians, beware of being entangled with Old Testament ministrations, lest by #emph[one] you#super[+] be brought into #emph[many] troubles.
 
-I have observed that, though the Jewish rites have lost their sanction, yet some who are weak in judgment bring themselves into bondage by them. Indeed, some have been carried so far by what they claim as conscience toward these that they have at last gone on to #emph[circumcision,] to many wives, and to the observance of many other bad things besides.
+I have observed that, though the Jewish rites have lost their sacred authority, yet some who are weak in judgment bring themselves into bondage by them. Indeed, some have been carried so far by what they claim as conscience toward these that they have at last gone on to #emph[circumcision,] to many wives, and to the observance of many other bad things besides.
 
 Indeed, I have talked with some who claim to be Christians, who have said, #emph[and affirmed,] as well as they could, that the Jewish sacrifices must be set up again.
 
@@ -450,11 +450,11 @@ Nor can I believe that any part of our religion, as we are Christians, stands in
 
 Certainly it must be an error to impose these things by divine authority on New Testament believers, since our worship stands #emph[now] in things more weighty, spiritual, and heavenly.
 
-Nor can it be proved, as I have hinted before, that this day was, or is, to be imposed without those ordinances, together with others mentioned and added in other places for the sanction of that day, since they were made necessary parts of the worship that was to be performed on it.
+Nor can it be proved, as I have hinted before, that this day was, or is, to be imposed without those ordinances, together with others mentioned and added in other places to make that day holy, since they were made necessary parts of the worship that was to be performed on it.
 
 I have charity for those who wrong themselves and their Lord by their preposterous zeal and affection for continuing this day in the churches. For I conclude that if they either believed or thought about the incoherence that this day, with its rites and ceremonies, has with the ministration of the Spirit, our New Testament ministration, they would not stand in their own light as they do, nor plead so stubbornly for a place for it in the churches of the Gentiles. But as #emph[Paul] hints in other cases, there is a tendency in men to be under the law because they do not hear it, Gal 4.
 
-Nor can I get it out of my mind that, if the seventh-day Sabbath was by divine authority, and to be kept holy by the churches of the Gentiles, it would not have remained so among the Jews, Christ’s deadliest enemies, and have been kept so hidden from the believers, his best friends. For who has kept the claimed sanction of that day from Christ’s time all the way down in the world, but the Jews and a few Jewish Gentiles (I will except some)? But, I say, since a Sabbath is that without which the great worship of God under the Gospel cannot be well performed, how can it be thought that the knowledge of it should be confined to so blasphemous a generation of the Jews, with whom that worship is not found?
+Nor can I get it out of my mind that, if the seventh-day Sabbath was by divine authority, and to be kept holy by the churches of the Gentiles, it would not have remained so among the Jews, Christ’s deadliest enemies, and have been kept so hidden from the believers, his best friends. For who has kept the claimed sacredness of that day from Christ’s time all the way down in the world, but the Jews and a few Jewish Gentiles (I will except some)? But, I say, since a Sabbath is that without which the great worship of God under the Gospel cannot be well performed, how can it be thought that the knowledge of it should be confined to so blasphemous a generation of the Jews, with whom that worship is not found?
 
 I would rather conclude that those Gentile professing Christians who hold to it are Jewified, legalized, and to that extent gone back from the authority of God, who has set his churches free from such bondage.
 

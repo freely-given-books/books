@@ -42,6 +42,7 @@ Jews, the Gentiles; the covenant; type and antitype; shadow; sanctify; the new c
 | Bunyan | Modern English |
 |---|---|
 | stint (the apostle stints it) | limit |
+| sanction (of a day, a law, rites) | sacred authority; sacredness where the sentence speaks of a day's holiness; authority where it is a law's force (the editor, 2026-12-09, card #257: replaced everywhere, never kept) |
 | premised | laid down first |
 | antecedent | prior, before |
 | institute / instituted (worship) | keep: "instituted worship" is his term |
