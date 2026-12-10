@@ -2,14 +2,14 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 563 |
-| emendation | 316 |
-| spelling | 298 |
-| case | 279 |
-| spacing | 274 |
+| punctuation | 562 |
+| emendation | 324 |
+| spelling | 317 |
+| case | 282 |
+| spacing | 273 |
 | italic | 208 |
 | level | 59 |
-| gap | 43 |
+| gap | 44 |
 | grammar | 17 |
 | skipped | 8 |
 | inset | 6 |
@@ -66,6 +66,7 @@
 - [exercitation-3.typ] κοινὸν δὲ, τὸ κατὰ φύσιν· ἔστι γὰρ ὃ μαντεύονταί τι πάντες φύσει κοινὸν δίκαιον ἢ ἀδικὸν καὶ μηδεμία κοινωνία πρὸς ἀλλήλους, κἂν ἦ, μήδε συνθήκη → κοινὸν δὲ, τὸ κατὰ φύσιν· ἔστι γὰρ ὃ μαντεύονταί τι πάντες φύσει κοινὸν δίκαιον ἢ ἄδικον καὶ μηδεμία κοινωνία πρὸς ἀλλήλους, κἂν ᾖ, μηδὲ συνθήκη
 - [exercitation-3.typ] πανταχοῦ τὴν αὐτὴν ἔχει δύναμιν, καὶ οὐ τῷ δόκειν ἢ μή → πανταχοῦ τὴν αὐτὴν ἔχει δύναμιν, καὶ οὐ τῷ δοκεῖν ἢ μή
 - [exercitation-3.typ] ποιον ἔθνος ἐστὶ, πρὸς τῶν θεῶν, ἔξω τοῦ οὐ προσκυνήσεις θεοῖς ἑτέροις, καὶ τοῦ μνήσθητι τῶν σαββάτων, ὃ μὴ τὰς ἄλλας οἴεται χρῆναι φυλάττειν ἐντολάς → ποῖον ἔθνος ἐστὶ, πρὸς τῶν θεῶν, ἔξω τοῦ οὐ προσκυνήσεις θεοῖς ἑτέροις, καὶ τοῦ μνήσθητι τῶν σαββάτων, ὃ μὴ τὰς ἄλλας οἴεται χρῆναι φυλάττειν ἐντολάς
+- [exercitation-5.typ] עתיד עולם → עתיד עולם.
 - [exercitation-5.typ] עלהעחיך לבא לעולם שכולו שבת ומנוחה והם ימי המשיח → על העתיד לבא לעולם שכולו שבת ומנוחה והם ימי המשיח
 - [exercitation-5.typ] τα ἔργα → τὰ ἔργα
 - [exercitation-5.typ] acitation → a citation
@@ -112,8 +113,10 @@
 - [exercitation-1.typ] Chap . → Chapter
 - [exercitation-1.typ] Levit . → Lev
 - [exercitation-1.typ] fore - fathers → forefathers
+- [exercitation-1.typ] second → seventh
 - [exercitation-1.typ] Levit . → Lev
 - [exercitation-1.typ] Matth . → Matt
+- [exercitation-1.typ] 11 → 1
 - [exercitation-1.typ] . And → and
 - [exercitation-1.typ] All → §. 14 All
 - [exercitation-1.typ] Revel . → Rev
@@ -129,8 +132,11 @@
 - [exercitation-2.typ] Numb . → Num
 - [exercitation-2.typ] Numb . → Num
 - [exercitation-2.typ] Psal . → Psalm
+- [exercitation-2.typ] 4 → 4:3
+- [exercitation-2.typ] 5 , 6 → 4
 - [exercitation-2.typ] Gen . → Genesis
 - [exercitation-2.typ] Psal . → Ps
+- [exercitation-2.typ] first → sixth
 - [exercitation-2.typ] it self → itself
 - [exercitation-2.typ] it self → itself
 - [exercitation-2.typ] some thing → something
@@ -338,6 +344,9 @@
 - [exercitation-5.typ] Act . → Acts
 - [exercitation-5.typ] it self → itself
 - [exercitation-5.typ] where by → whereby
+- [exercitation-5.typ] G → q
+- [exercitation-5.typ] decultsanct → de cult
+- [exercitation-5.typ] Lib → sanct. lib
 - [exercitation-5.typ] Psal . → Ps
 - [exercitation-5.typ] it self → itself
 - [exercitation-5.typ] Lords - day → Lord's Day
@@ -524,7 +533,6 @@
 - [exercitation-2.typ] . → 
 - [exercitation-2.typ] . → :
 - [exercitation-2.typ] . → ,
-- [exercitation-2.typ] , → :
 - [exercitation-2.typ] . → 
 - [exercitation-2.typ] . → :
 - [exercitation-2.typ] . → 
@@ -974,7 +982,7 @@
 
 ## case
 
-- Lib → lib (×27)
+- Lib → lib (×26)
 - Judgment → judgment (×25)
 - day → Day (×23)
 - And → and (×18)
@@ -1022,13 +1030,11 @@
 - Declaring → declaring
 - Defining → defining
 - Did → did
-- Ect → ect
 - Endeavors → endeavors
 - Favor → favor
 - Flaming → flaming
 - For → for
 - From → from
-- G → g
 - Having → having
 - IT → It
 - Is → is
@@ -1054,16 +1060,22 @@
 - Though → though
 - Whereon → whereon
 - Whose → whose
+- blessing → Blessing
+- church → Church
 - command → Command
 - consideration → Consideration
 - divine → Divine
+- foundation → Foundation
 - granting → Granting
 - instruction → Instruction
 - light → Light
+- magnes → Magnes
 - morally → Morally
 - natural → Natural
+- necessity → Necessity
 - objections → Objections
 - opinion → Opinion
+- penalty → Penalty
 - rest → Rest
 - things → Things
 - time → Time
@@ -1086,9 +1098,11 @@
 - 2 → 2. (×5)
 - 3 → 3. (×5)
 - Jews → Jews' (×4)
+- Manas → Manasse (×3)
 - peoples → people's (×3)
 - 8 → 8: (×2)
 - Christs → Christ's (×2)
+- God → God. (×2)
 - Obedidience → obedience (×2)
 - Psal → Ps (×2)
 - dye → die (×2)
@@ -1103,6 +1117,9 @@
 - 6 → (6
 - 6 → 6.
 - Affertion → Assertion
+- Antolychum → Autolycum
+- Authemius → Anthemius
+- Banns → Bannes
 - Canreades → Carneades
 - Capilular → Capitular
 - Chaldaeáns → Chaldeans
@@ -1112,11 +1129,11 @@
 - Decalogne → Decalogue
 - Declararion → Declaration
 - Ditinction → Distinction
+- Ect → etc
 - Excelency → Excellency
 - Exodus → Exod
 - Fositive → Positive
 - Gentiles → Gentiles'
-- God → God.
 - Gods → God
 - Hefiod → Hesiod
 - Hicrome → Hierome
@@ -1138,15 +1155,22 @@
 - Sabbaths → Sabbath's
 - Saorifices → sacrifices
 - Solenm → Solemn
+- Syncallus → Syncellus
 - Toke → Yoke
 - Tradion → Tradition
 - Travel → travail
 - Tuse → Tusc
 - adversaries → adversaries'
 - aná → and
+- asserunt → afferunt
 - assirm → affirm
+- assirunt → asserunt
+- celeberemus → celebremus
+- choram → chorum
+- choreaes → choreas
 - churches → churches'
 - clocata → elocata
+- cum → eum
 - days → days'
 - dedirated → dedicated
 - deiverted → diverted
@@ -1161,10 +1185,13 @@
 - immorial → immemorial
 - infisted → insisted
 - invarilably → invariably
+- it → it.
+- justorum → ipsorum
 - knwon → known
 - lands → land's
 - minds → mind's
 - natarally → naturally
+- natural → naturale
 - necessity → necessity.
 - nunne → nonne
 - of → off
@@ -1186,6 +1213,7 @@
 - stea' → steal
 - stedfast → steadfast
 - taht → that
+- tenuis → tenuisse
 - than → then
 - thencé → thence
 - tho → the

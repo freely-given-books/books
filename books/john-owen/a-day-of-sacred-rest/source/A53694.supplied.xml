@@ -53,5 +53,15 @@
     <fix pb="415" before="which " tcp="is" print="if" after=" duely" evidence="p. 415 (img 337): both OCRs 'which if duely interpreted'; Goold 'which, if duly interpreted'"/>
     <fix pb="418" before="penitus " tcp="viterra" print="vi terra" after=" dehiscens" evidence="p. 418 (img 340): 'penitus vi terra dehiſcens' spaced; Kraken 'vi terra'; Virgil Aen. 8.243"/>
     <fix pb="442" before=" 12. 28, " tcp="2. 9" print="29" after=". " evidence="p. 442 (img 364): Kraken 'Heb. 12.28,29', Tesseract '28,39'; Goold 'Heb. xii. 28, 29'; v. 29 'our God is a consuming fire' is quoted"/>
+    <!-- The Modern's Classic-suspect check against the page images (2026-12-09; work/day-of-sacred-rest-modern/stage4/verdicts.tsv). -->
+    <fix pb="28" before="seu quod " tcp="c" print="e" after=" septem" evidence="p. 28 (img 44): 'ſeu quod e ſeptem ſyderibus' (Tacitus); the keyer read e as c; Goold 'e septem sideribus'"/>
+    <fix pb="33" before="Animad. in " tcp="Epiphar." print="Epiphan." after="" evidence="p. 33 (img 49): 'Animad. in Epiphan.' (Petavius on Epiphanius); the keyer read n as r; Goold 'Epiphan.'"/>
+    <fix pb="33" before="diem " tcp="folis," print="solis," after="" evidence="p. 33 (img 49): 'diem ſolis'; the keyer read long s as f; Goold 'diem solis'"/>
+    <fix pb="35" before="non " tcp="antebac" print="antehac" after=" data" evidence="p. 35 (img 51): 'antehac', the italic h as in 'haberent' in the same quotation; Goold 'antehac'"/>
+    <fix pb="70" before="creationis " tcp="Mundipenes" print="Mundi penes" after=" Abrahamum" evidence="p. 70 (img 88): 'Mundi penes Abrahamum' (Manasseh ben Israel); the keyer ran the words together"/>
+    <fix pb="70" before="fuit; " tcp="it a" print="ita" after=" etiam" evidence="p. 70 (img 88): 'ita etiam'; the keyer split the word"/>
+    <fix pb="70" before="affirmant " tcp="veteros," print="veteres," after="" evidence="p. 70 (img 88): 'veteres'; the keyer read e as o"/>
+    <fix pb="70" before="suisse " tcp="c" print="e" after=" regione" evidence="p. 70 (img 88): 'e regione'; the keyer read e as c"/>
+    <fix pb="70" before="de " tcp="Jasepho," print="Josepho," after="" evidence="p. 70 (img 88): 'Joſepho'; the keyer read o as a"/>
   </corrections>
 </supplement>
