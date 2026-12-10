@@ -43,6 +43,7 @@ seventh day". Effectual stays. Doctrinal terms are never traded for vaguer ones.
 |---|---|
 | doth / hath / -eth, thou, thy | does / has / -s, you, your (see you⁺ below) |
 | too too many | all too many |
+| aberrations (Part 4, Q. 51-69) | kept: "aberrations", a departure from the right way, not "failings" as in Domestical Duties (the editor, 2026-12-09, card #256) |
 | comfortable (passing the day) | pleasant, strengthening, by sense |
 | conscionable | conscientious |
 | tedious | wearisome, tiresome, by sense |
