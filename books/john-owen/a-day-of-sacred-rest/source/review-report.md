@@ -3,8 +3,8 @@
 | kind | count |
 | --- | --- |
 | punctuation | 562 |
-| emendation | 324 |
-| spelling | 317 |
+| emendation | 325 |
+| spelling | 318 |
 | case | 282 |
 | spacing | 273 |
 | italic | 208 |
@@ -386,6 +386,7 @@
 - [exercitation-6.typ] our selves → ourselves
 - [exercitation-6.typ] Lords - day → Lord's Day
 - [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] with → without
 - [exercitation-6.typ] Lords - day → Lord's Day
 - [exercitation-6.typ] Lords - day → Lord's Day
 - [exercitation-6.typ] our selves → ourselves
@@ -1149,6 +1150,7 @@
 - Obserservance → Observance
 - Offendor → Offender
 - Pakstine → Palestine
+- Parasecue → Parasceue
 - Plutarcb → Plutarch
 - Preceps → precepts
 - Profanes → Profaneness
