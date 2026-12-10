@@ -4,7 +4,7 @@
 | --- | --- |
 | spelling | 1369 |
 | punctuation | 1271 |
-| emendation | 657 |
+| emendation | 658 |
 | italic | 593 |
 | case | 434 |
 | spacing | 136 |
@@ -220,6 +220,7 @@
 - [part-1-morality.typ] Matth . → Matt
 - [part-1-morality.typ] . And 11 . So → and 10, so
 - [part-1-morality.typ] every where → everywhere
+- [part-1-morality.typ] men → man
 - [part-1-morality.typ] canker - worm → cankerworm
 - [part-1-morality.typ] into → into the
 - [part-1-morality.typ] cob - webs → cobwebs
