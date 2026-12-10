@@ -97,3 +97,7 @@ EPUB = {"title": "A Day of Sacred Rest", "author": "John Owen",
         "file": "a-day-of-sacred-rest.epub", "front": "ebook-front.html", "cover": "cover.typ",
         "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
 PRINT = ["a-day-of-sacred-rest.typ"]
+
+# Another word, not a spelling (the Classic-suspect check, 2026-12-09): VI §10 "possessed with robbery",
+# p. 433, where the sense and Goold read "without".
+EMENDATION_PAIRS = {("with", "without")}
