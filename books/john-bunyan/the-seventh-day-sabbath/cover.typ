@@ -6,11 +6,12 @@
 // #260, mock-ups in work/sabbath-series/cover/): each sets its own title, no house title block, on
 // a pale ground of its own with one accent, under the series line "On the Lord's Day". Bunyan's:
 // a band of barley-brown down the left edge, the author top right over a rule, the title stacked
-// left, "Sabbath" in the accent; in a small arch, the plough laid by at first light (Question V:
+// left, "Sabbath" in the accent; under it, centred and unframed, the plough laid by at first light (Question V:
 // "he also hath ceased from his own works as God did from his", Heb 4:10, and Lev 23, "you shall
 // do no servile work therein"), chosen over the wave-sheaf ("We already have sheaves with
 // Bunyan"). art/plate.jpg: ChatGPT's engraving and its colouring, the colour laid under the
-// approved lines and warmed toward the ground (art/transfer.py). The plough faces a little across
+// approved lines, warmed toward the ground, cropped wide and faded at the edges into the ground
+// (art/transfer.py). The plough faces a little across
 // the furrows; the editor kept it (2026-12-09) over an edit that broke it.
 // The back quotes Question V, exact but for the ellipses.
 //
@@ -30,11 +31,6 @@
 #let lines(align-to: left, ..parts) = stack(dir: ttb, ..parts.pos().map(x =>
   if type(x) == length { v(x) } else { align(align-to, x) }))
 
-// the plate in a round-topped arch, cut to it
-#let arch(w, h) = block(width: w, height: h, clip: true, radius: (top-left: w / 2, top-right: w / 2),
-  stroke: 0.7pt + accent,
-  place(top + left, dx: -0.13in, dy: -0.95in, image("art/plate.jpg", width: 2.2in, height: 3.3in)))
-
 #let front(edition) = box(width: 5.5in, height: 8.5in, {
   let label = if edition != none { (0.12in, C(7.5pt, tracking: 2.5pt)[#edition]) } else { () }
   // the band starts at the fold (the spine keeps the back's ground) and runs into the head and
@@ -51,7 +47,9 @@
     G(32pt, style: "italic")[The], 0.1in,
     G(58pt, weight: "medium")[Seventh-Day], 0.22in,
     G(70pt, weight: "medium", fill: accent)[Sabbath]))
-  place(top + right, dx: -0.55in, dy: 4.25in, arch(1.95in, 2.35in))
+  // centred over the seal, unframed: its edges fade into the wheat (the editor, 2026-12-09, over
+  // an arch and a ruled frame)
+  place(top + center, dy: 4.2in, image("art/plate.jpg", width: 3.9in))
 })
 
 // edition: the Modern English edition's label (cover-modern.typ), set under the author: the house

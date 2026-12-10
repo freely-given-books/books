@@ -1,7 +1,7 @@
 # How art/plate.jpg is made: the colour of ChatGPT's coloured copy ("Seventh-Day Sabbath
 # (plough laid by, coloured)") lifted off its lines and laid under the approved
 # engraving's own lines, so no line, face or hand can change (Grace Abounding's
-# art/transfer.py). Usage: uv run --with numpy,pillow transfer.py LINE-2x.png COLOURED.png OUT.jpg
+# art/transfer.py). Usage: uv run --with numpy,pillow transfer.py LINE.png COLOURED.png plate.jpg
 
 """Colour transfer: wash = the coloured copy with its dark lines closed over
 (max filter) and softened; plate = wash x the original line. The copy is
@@ -36,10 +36,14 @@ wash = ImageEnhance.Color(wash).enhance(0.8)
 wash = Image.blend(wash, Image.new("RGB", wash.size, (239, 227, 200)), 0.18)
 plate = ImageChops.multiply(wash, lines)
 
-pad = int(sys.argv[sys.argv.index("--pad") + 1]) if "--pad" in sys.argv else 0
-if pad:                                   # carry the sky up, as tint.py does
-    top = plate.crop((0, 0, W, 8)).resize((1, 1)).getpixel((0, 0))
-    tall = Image.new("RGB", (W, H + pad), top)
-    tall.paste(plate, (0, pad))
-    plate = tall
+# the cover's picture: the field cropped wide, doubled for print (Lanczos, a light unsharp), its
+# edges faded into the ground through a blurred rounded rectangle; opaque
+ground = (239, 227, 200)                  # wheat, the cover's ground
+plate = plate.crop((0, 720, W, 720 + 648)).resize((2 * W, 1296), Image.LANCZOS)
+plate = plate.filter(ImageFilter.UnsharpMask(radius=1.2, percent=50, threshold=2))
+mask = Image.new("L", plate.size, 0)
+from PIL import ImageDraw
+ImageDraw.Draw(mask).rounded_rectangle((150, 110, 2 * W - 150, 1296 - 110), 120, fill=255)
+mask = mask.filter(ImageFilter.GaussianBlur(70))
+plate = Image.composite(plate, Image.new("RGB", plate.size, ground), mask)
 plate.save(out, quality=93, subsampling=0)
