@@ -140,7 +140,10 @@ BSB word, read his next sentences (rules §7.9).
 - **Col 2:16-17**: "Therefore let no one judge you⁺ by what you⁺ eat or drink, or **with regard to a holy day**, a
   New Moon, or **Sabbaths**. These are a shadow of the things to come, but the body belongs to Christ." (as Owen.)
 - **Gal 4:10**: BSB "You⁺ are observing special days and months and seasons and years!" (plural marked; "special"
-  dropped only if he leans on "days" alone); **Rom 14:5**: BSB.
+  dropped only if he leans on "days" alone). Settled at stage 3: Part I Thesis 73 (his gradation from days up to
+  years) quotes "You⁺ are observing days and months and seasons and years", and his talk of the verse follows
+  ("from months … to seasons", "observing *seasons*, καίροι"); his short forms are "You⁺ are observing days" and
+  (Part II, loose, italic) *You⁺ are observing* (says he) *days and seasons*. **Rom 14:5**: BSB.
 - **Mark 2:27-28**: "The Sabbath was made for man, not man for the Sabbath." "the Son of Man is Lord even of the
   Sabbath" (BSB; "even" here is today's sense).
 - **Isa 58:13**: BSB, "call the Sabbath a delight, and the #smallcaps[Lord]'s holy day honorable" (as Owen).
@@ -183,7 +186,8 @@ and citation abbreviations throughout the notes.
 
 Opponents and authorities as the Classic, modern forms: **Master / M. / Mr. Primrose → Mr. Primrose** (David
 Primrose, one form throughout), Mr. Brabourne (Theophilus Brabourne), Mr. Ironside, Mr. Broad, Gomarus, Walaeus for
-Wallaeus, Rivet, Junius, Ames, Zanchius (also for Zanchy), Calvin, Beza, Heylyn for Heylin, Augustine for Austin, Constantine, Clement (of Alexandria) for Clemens, the Ebionites.
+Wallaeus, Rivet, Junius, Ames, Zanchius (also for Zanchy, in the text and the notes), Calvin, Beza, **Heylin** as printed (text and notes; set at
+stage 3), Mr. for every Master / M. (Mr. Saltmarsh, Mr. Breerwood, Mr. Carpenter's), Augustine for Austin, Constantine, Clement (of Alexandria) for Clemens, the Ebionites.
 Names in italics stay italic where the Classic has them so.
 
 ## False friends and old words (replaced in the text, never glossed)
@@ -271,3 +275,37 @@ Every plural you / your / yours / yourselves is marked `you#super[+]` (rules §4
 Shepard writes mostly in the third person and the first person plural ("we", "our"), and the Preface addresses the
 single "Christian reader" (plain "you"). The plurals are in Scripture (Col 2:16, Matt 24:20, Lev 23:32, Exod 16,
 Jer 3:22, Gal 4:10) and where he turns on his opponents as a group. A general "you" (= anyone) is plain.
+
+## Settled at stage 3 (one rendering per shared term; from the drafters' glossary-gaps)
+
+| Shepard | Modern English | Note |
+|---|---|---|
+| immediately / mediately (of means) | **directly / through means**; "mediately by faith" → **by means of faith** | Part I ¶48 (laws "mediately" suitable): "less directly". "immediate / mediate" conclusions in logic (Part I, Thesis 195) kept: he explains them |
+| comely / comeliness | **becoming / seemliness** | |
+| usher (an outward instructor) | **teacher**, **tutor** by sense | not the school's under-master in this book |
+| manners (= morals) | **conduct** | |
+| equal (= just); rule of equality | **fair**; **rule of equity** | "equal" = the same stays |
+| comprehend (under) | **include (under)** | |
+| color (= pretext); "any color of proof / reason / Scripture"; "colors and pretenses" | **pretext**; **any show of** proof / reason / Scripture; **disguises and pretexts** | "color and banner" (a flag) stays "colors and banner" |
+| observation (of a day) | **observance** | "a right observation" (noticing) stays |
+| proper (own; strictly) | **own**, **particular** (against "common"), **strictly** | |
+| ceremonials / judicials / morals (nouns) | **ceremonial / judicial / moral laws** (things: ceremonial things) | |
+| stinted (time) | **stated** | |
+| candor; candidly | **charity**; **fairly** | |
+| virtually (of grace, with "meritoriously") | **in power and by merit**; elsewhere **in effect** | |
+| significant, significative (of a sign) | **symbolic** | |
+| profaneness | **ungodliness**; of the day **profanity** | |
+| apparent, apparently | **evident, plainly** | |
+| scope | **aim** | "full scope of time" (room) stays; "suit our purpose" stays |
+| improper speech | **loose manner of speech** | |
+| argue (= show / prove) | **show** or **prove** by sense | |
+| credit | **belief**; give credit to → **believe**; "credit" (= trustworthy) by sense | |
+| destination, destinated | **designation, designated** | |
+| bowels (of Christ) | **tender heart** | "the poisonous bowels of … ingenuity" (an image) stays |
+| jot or tittle (Matt 5:18) | **letter or stroke** (BSB); "jot, prick or tittle" → **letter, dot or stroke**; tittle alone → **stroke** | "not a jot" (idiom) stays |
+| postillers; proctors | **commentators**; **advocates** | |
+| Zanchy; Master / M. X; Wallaeus; Heylin | **Zanchius**; **Mr. X**; **Walaeus**; **Heylin** | |
+| Exod 20:9-10 (Part I, Thesis 122) | "Six days you shall labor, but the seventh day is the Sabbath of the #smallcaps[Lord] your God" | Shepard's own splice (as the Classic), the glossary's verse wording |
+| Acts 10:43 | "everyone who believes in Him receives **remission** of sins" | the book's word in the argument round it |
+| Ps 19:12 | "Who can discern his own errors? **Lord**, cleanse me from my hidden faults." | his added "Lord" kept |
+
