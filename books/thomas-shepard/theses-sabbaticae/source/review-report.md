@@ -6,7 +6,7 @@
 | punctuation | 1271 |
 | emendation | 658 |
 | italic | 593 |
-| case | 434 |
+| case | 435 |
 | spacing | 136 |
 | gap | 19 |
 | grammar | 7 |
@@ -2050,6 +2050,7 @@
 - Blood → blood
 - Calls → calls
 - Can → can
+- Ci → ci
 - Conditions → conditions
 - Confession → confession
 - Conveniency → conveniency

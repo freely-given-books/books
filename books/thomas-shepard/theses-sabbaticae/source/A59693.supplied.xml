@@ -84,5 +84,8 @@
     <fix pb="71" before="naturall day) " tcp="left" print="lest" after=" mans heart" evidence="Part III p. 71 (1650 img 285): Kraken reads 'lest mans heart' (it gives long s as s); the image at film resolution shows a st ligature as on p. 72; the sense needs lest; reading follows"/>
     <!-- Modern stage 4 (Classic suspects, 2026-12-10) -->
     <fix pb="82" before="froth of the " tcp="sume" print="fume" after=" of the bottomlesse" evidence="Part I p. 82 (1650 img 110, read at 250 dpi): 'the very filth of the froth of the fume of the bottomlesse pit', the f with its bar as in filth and froth beside it; Kraken fume; the keyer s"/>
+    <!-- Fable read of the Modern (2026-12-10): Junius's two Latin terms, each followed by Shepard's English. -->
+    <fix pb="12" before="" tcp="vill" print="vilis" after="" evidence="Part II p. 12 (1650 img 226), Thesis 22: read at 300 dpi, the italic 'Ci-/vilis or Civil'; the keyer took the -is for a second l, so the Classic read 'civil or civil'"/>
+    <fix pb="12" before="" tcp="Ceremoniall" print="Ceremonialis" after="" evidence="Part II p. 12 (1650 img 226), Thesis 22: the italic 'Ceremonialis or Ceremonial' at 300 dpi; the keyer read 'Ceremoniall'"/>
   </corrections>
 </supplement>
