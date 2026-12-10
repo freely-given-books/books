@@ -31,6 +31,16 @@ TYPST_ENUM = None
 MODERNIZE_NOTES = True
 LATIN_RUNS = True
 SPELLING = _runpy.run_path(str(_here / "spelling_book.py"))["SPELLING"]
+# Printer's errors corrected in the reading edition that look like spellings (colophon EMENDATION_PAIRS),
+# Modern stage 4 (2026-12-10), each with its evidence in work/theses-sabbaticae/stage2/stage4_edits.py:
+# the 1649 has the word (eternall/external, luxurant/luxuriant, sure/suit "sute", suroris/furoris, those/these,
+# him/them, Nor/Now), or the sense and the Latin decide (now/not, promissive/permissive, eum/cum,
+# definit/desinit, affectus/effectus, evident/evidently).
+EMENDATION_PAIRS = {("eternall", "external"), ("luxurant", "luxuriant"), ("sure", "suit"),
+                    ("suroris", "furoris"), ("those", "these"), ("him", "them"), ("nor", "now"),
+                    ("now", "not"), ("promissive", "permissive"), ("eum", "cum"), ("definit", "desinit"),
+                    ("affectus", "effectus"), ("evident", "evidently"), ("mentioned", "mention"),
+                    ("whereby", "were by")}
 LOWERCASE_COMMON_NOUNS = _runpy.run_path(str(_here / "nouns.py"))["LOWERCASE_COMMON_NOUNS"]
 
 # Illegible print, read on the page images (work/theses-sabbaticae/scan-1650, and scan-1649 for

@@ -2,13 +2,13 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 1338 |
-| punctuation | 1267 |
-| emendation | 611 |
-| italic | 592 |
-| case | 431 |
-| spacing | 131 |
-| gap | 14 |
+| spelling | 1369 |
+| punctuation | 1271 |
+| emendation | 657 |
+| italic | 593 |
+| case | 434 |
+| spacing | 136 |
+| gap | 19 |
 | grammar | 7 |
 | level | 6 |
 | merge | 4 |
@@ -27,8 +27,11 @@
 ## gap
 
 - [preface.typ] weaknnesses → weaknesses
+- [part-1-morality.typ note] pral → prael
+- [part-1-morality.typ note] eum → cum
 - [part-1-morality.typ note] l4 → l. 4
 - [part-1-morality.typ] (as → as
+- [part-1-morality.typ] velle → velle)
 - [part-1-morality.typ] Christs → Christ's
 - [part-1-morality.typ] 13 → 23
 - [part-1-morality.typ] בחצ הימים → בקץ הימים
@@ -38,7 +41,9 @@
 - [part-2-change.typ] putit → put it
 - [part-3-beginning.typ] week-ly → weekly
 - [part-3-beginning.typ] κέκλικεν ἡ ἡμέρα → κέκλικεν ἡ ἡμέρα, i
+- [part-3-beginning.typ] the daies → the days
 - [part-3-beginning.typ] sanctifiing → sanctifying
+- [part-3-beginning.typ] the Day and that according to a morall rule, → the Day and that according to a moral rule,
 - [part-3-beginning.typ] Saviors → Savior's
 
 ## expansion
@@ -51,6 +56,7 @@
 - [preface.typ] day light → daylight
 - [preface.typ] out - face → outface
 - [preface.typ] church - men → churchmen
+- [preface.typ] are → are else
 - [preface.typ] alittle → a little
 - [preface.typ] who ever → whoever
 - [preface.typ] fire - brands → firebrands
@@ -63,10 +69,12 @@
 - [preface.typ] then my self → than myself
 - [preface.typ] a bed then → abed than
 - [part-1-morality.typ note] quo que → quoque
+- [part-1-morality.typ note] 51 → 5.
 - [part-1-morality.typ note] * . → 
 - [part-1-morality.typ note] Psal . → Ps
 - [part-1-morality.typ note] Ioh . → John
 - [part-1-morality.typ note] Thes . → Thess
+- [part-1-morality.typ note] . 28 . → 38:
 - [part-1-morality.typ note] Thes . → Thess
 - [part-1-morality.typ] PART → 
 - [part-1-morality.typ] I → 
@@ -127,18 +135,21 @@
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Matth . → Matthew
 - [part-1-morality.typ] Matth . → Matt
+- [part-1-morality.typ] 3 → 2
 - [part-1-morality.typ] Psal . → Ps
 - [part-1-morality.typ] Psalm → Ps
 - [part-1-morality.typ] 38 → 28
 - [part-1-morality.typ] . And → and
 - [part-1-morality.typ] Levit . → Lev
-- [part-1-morality.typ] 5 → 5:45
+- [part-1-morality.typ] mentioned → mention
+- [part-1-morality.typ] 5 → 5:46
 - [part-1-morality.typ] 43 → 
 - [part-1-morality.typ] Rev → R
 - [part-1-morality.typ] common - wealth → commonwealth
 - [part-1-morality.typ] Ephes . → Eph
 - [part-1-morality.typ] spend - thrift → spendthrift
 - [part-1-morality.typ] Matth . → Matt
+- [part-1-morality.typ] 1 → 10:27
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Deut . → Deuteronomy
 - [part-1-morality.typ] common - wealth → commonwealth
@@ -157,11 +168,13 @@
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] fear → fear of
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] times → duty's
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] it self → itself
@@ -189,6 +202,7 @@
 - [part-1-morality.typ] 3 → 5
 - [part-1-morality.typ] Leviticus → Lev
 - [part-1-morality.typ] Leviticus → Lev
+- [part-1-morality.typ] 19 → 15
 - [part-1-morality.typ] common - wealth → commonwealth
 - [part-1-morality.typ] Ephesians → Eph
 - [part-1-morality.typ] Mat . → Matt
@@ -204,7 +218,7 @@
 - [part-1-morality.typ] Iam . → Jas
 - [part-1-morality.typ] fore - fathers → forefathers
 - [part-1-morality.typ] Matth . → Matt
-- [part-1-morality.typ] . And → and
+- [part-1-morality.typ] . And 11 . So → and 10, so
 - [part-1-morality.typ] every where → everywhere
 - [part-1-morality.typ] canker - worm → cankerworm
 - [part-1-morality.typ] into → into the
@@ -269,8 +283,12 @@
 - [part-1-morality.typ] out - side → outside
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Mat . → Matt
+- [part-1-morality.typ] . ) → ,
 - [part-1-morality.typ] . With → with
-- [part-1-morality.typ] Tit . → Titus
+- [part-1-morality.typ] 17 → 16
+- [part-1-morality.typ] Tit → 
+- [part-1-morality.typ] 2 → 
+- [part-1-morality.typ] 14 → 1:74, 75
 - [part-1-morality.typ] work → work in us, but
 - [part-1-morality.typ] in us : but → 
 - [part-1-morality.typ] it self → itself
@@ -281,6 +299,8 @@
 - [part-1-morality.typ] . With → with
 - [part-1-morality.typ] law → law of
 - [part-1-morality.typ] souls → souls of
+- [part-1-morality.typ] least → least their
+- [part-1-morality.typ] him → them
 - [part-1-morality.typ] he → be
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] law → law (
@@ -305,12 +325,14 @@
 - [part-1-morality.typ] to day → today
 - [part-1-morality.typ] to morrow → tomorrow
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] suroris → furoris
 - [part-1-morality.typ] 3 → 
 - [part-1-morality.typ] Mat . → Matt
 - [part-1-morality.typ] 3 → 4
 - [part-1-morality.typ] Act . → Acts
 - [part-1-morality.typ] Act . → Acts
 - [part-1-morality.typ] Joh . → John
+- [part-1-morality.typ] 17 → 18
 - [part-1-morality.typ] . With → with
 - [part-1-morality.typ] . And → and
 - [part-1-morality.typ] Joh . → John
@@ -360,6 +382,8 @@
 - [part-1-morality.typ] law - giver → lawgiver
 - [part-1-morality.typ] . & → ;
 - [part-1-morality.typ] Psal . → Ps
+- [part-1-morality.typ] 6 → 7
+- [part-1-morality.typ] 7 → 8
 - [part-1-morality.typ] . May → may
 - [part-1-morality.typ] our selves → ourselves
 - [part-1-morality.typ] Joh . → John
@@ -367,6 +391,7 @@
 - [part-1-morality.typ] Mat . → Matt
 - [part-1-morality.typ] Matth . → Matt
 - [part-1-morality.typ] Ex . → Exod
+- [part-1-morality.typ] promissive → permissive
 - [part-1-morality.typ] sanctifica ri → sanctificari
 - [part-1-morality.typ] Gen . → Genesis
 - [part-1-morality.typ] our selves → ourselves
@@ -376,8 +401,10 @@
 - [part-1-morality.typ] Isa . → Isaiah
 - [part-1-morality.typ] Gen . → Genesis
 - [part-1-morality.typ] . Years → years
+- [part-1-morality.typ] evident → evidently
 - [part-1-morality.typ] Gen . → Genesis
 - [part-1-morality.typ] it self → itself
+- [part-1-morality.typ] affectus → effectus
 - [part-1-morality.typ] Psal . → Ps
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] Psal . → Psalm
@@ -386,6 +413,7 @@
 - [part-1-morality.typ] Nehem . → Neh
 - [part-1-morality.typ] Psal . → Ps
 - [part-1-morality.typ] Mat . → Matt
+- [part-1-morality.typ] now → not
 - [part-1-morality.typ] first - borne → firstborn
 - [part-1-morality.typ] first - born → firstborn
 - [part-1-morality.typ] first - born → firstborn
@@ -399,6 +427,7 @@
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] vers → v
 - [part-1-morality.typ] Ezek . → Ezekiel
+- [part-1-morality.typ] luxurant → luxuriant
 - [part-1-morality.typ] . Years → years
 - [part-1-morality.typ] any where → anywhere
 - [part-1-morality.typ] Act . → Acts
@@ -406,12 +435,14 @@
 - [part-1-morality.typ] Ephes . → Eph
 - [part-1-morality.typ] any where → anywhere
 - [part-1-morality.typ] that → 
+- [part-1-morality.typ] held → held the
 - [part-1-morality.typ] thy self → thyself
 - [part-1-morality.typ] first → 
 - [part-1-morality.typ] common - wealths → commonwealths
 - [part-1-morality.typ] every where → everywhere
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] week days → weekdays
+- [part-1-morality.typ] will → will not
 - [part-1-morality.typ] Show - bread → showbread
 - [part-1-morality.typ] Mat . → Matthew
 - [part-1-morality.typ] Act . → Acts
@@ -426,6 +457,7 @@
 - [part-1-morality.typ] Show - bread → Showbread
 - [part-1-morality.typ] Show - bread → Showbread
 - [part-1-morality.typ] Show - bread → Showbread
+- [part-1-morality.typ] Nor → Now
 - [part-1-morality.typ] week days → weekdays
 - [part-1-morality.typ] it self → itself
 - [part-1-morality.typ] . Hours → hours
@@ -435,6 +467,7 @@
 - [part-2-change.typ] it self → itself
 - [part-2-change.typ] first - born → firstborn
 - [part-2-change.typ] it self → itself
+- [part-2-change.typ] Gods rest from the work of Gods → God's
 - [part-2-change.typ] it self → itself
 - [part-2-change.typ] Exod . → Exodus
 - [part-2-change.typ] be → he
@@ -453,6 +486,7 @@
 - [part-2-change.typ] Matth . → Matt
 - [part-2-change.typ] in → 
 - [part-2-change.typ] wet → were
+- [part-2-change.typ] after → observe
 - [part-2-change.typ] Galat . → Gal
 - [part-2-change.typ] it self → itself
 - [part-2-change.typ] it self → itself
@@ -473,6 +507,7 @@
 - [part-2-change.typ] ar → as
 - [part-2-change.typ] Revel . → Rev
 - [part-2-change.typ] 3 → :13
+- [part-2-change.typ] 10 → 9
 - [part-2-change.typ] it self → itself
 - [part-2-change.typ] Colos . → Col
 - [part-3-beginning.typ note] Nehem , → Neh
@@ -483,6 +518,7 @@
 - [part-3-beginning.typ] ready → 
 - [part-3-beginning.typ] in → 
 - [part-3-beginning.typ] Levit . → Lev
+- [part-3-beginning.typ] 23 → 32
 - [part-3-beginning.typ] the Lords → Lord's
 - [part-3-beginning.typ] mid - day → midday
 - [part-3-beginning.typ] O here → Others
@@ -500,6 +536,7 @@
 - [part-3-beginning.typ] 4 → 
 - [part-3-beginning.typ] Ex . → Exod
 - [part-3-beginning.typ] when → when we
+- [part-3-beginning.typ] of → and
 - [part-3-beginning.typ] 1 → i
 - [part-3-beginning.typ] Jos . → Josh
 - [part-3-beginning.typ] Psal . → Ps
@@ -521,8 +558,9 @@
 - [part-3-beginning.typ] night - time → nighttime
 - [part-3-beginning.typ] then day - light → than daylight
 - [part-3-beginning.typ] Is . → Isa
-- [part-3-beginning.typ] Psal . → Ps
-- [part-3-beginning.typ] Psal . → Ps
+- [part-3-beginning.typ] Psal → Ps 63:6
+- [part-3-beginning.typ] 63 → 
+- [part-3-beginning.typ] 7 → 
 - [part-3-beginning.typ] Gen . → Genesis
 - [part-3-beginning.typ] sun - set → sunset
 - [part-3-beginning.typ] of → 
@@ -544,6 +582,7 @@
 - [part-3-beginning.typ] day light → daylight
 - [part-3-beginning.typ] Ex . → Exod
 - [part-3-beginning.typ] day - light → daylight
+- [part-3-beginning.typ] 13 → :12
 - [part-3-beginning.typ] day light → daylight
 - [part-3-beginning.typ] Psal . → , Exod 12:
 - [part-3-beginning.typ] mid - day → midday
@@ -565,6 +604,8 @@
 - [part-3-beginning.typ] I → e
 - [part-3-beginning.typ] vers → v
 - [part-3-beginning.typ] i → i. e
+- [part-3-beginning.typ] sure → suit
+- [part-3-beginning.typ] persuade → persuade not
 - [part-3-beginning.typ] John → John 1:
 - [part-3-beginning.typ] 1 . → 
 - [part-3-beginning.typ] day - light → daylight
@@ -578,7 +619,7 @@
 - [part-3-beginning.typ] to morrow → tomorrow
 - [part-3-beginning.typ] Act . → Acts
 - [part-3-beginning.typ] . And → and
-- [part-3-beginning.typ] 14 → 14:31
+- [part-3-beginning.typ] 14 → 
 - [part-3-beginning.typ] ult . With → with
 - [part-3-beginning.typ] to morrow → tomorrow
 - [part-3-beginning.typ] to morrow day light → tomorrow daylight
@@ -592,16 +633,20 @@
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] day light → daylight
 - [part-3-beginning.typ] it self → itself
+- [part-3-beginning.typ] whereby → were by
 - [part-3-beginning.typ] egg - shell → eggshell
 - [part-3-beginning.typ] night - time → nighttime
+- [part-3-beginning.typ] 3 → 4
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] the → 
 - [part-3-beginning.typ] Psal . → Ps
+- [part-3-beginning.typ] 2 → 3
 - [part-3-beginning.typ] day - light → daylight
 - [part-3-beginning.typ] day light → daylight
+- [part-3-beginning.typ] definit → desinit
 - [part-3-beginning.typ] Nehem . → Neh
 - [part-3-beginning.typ] mid - night → midnight
 - [part-3-beginning.typ] it self → itself
@@ -615,9 +660,13 @@
 - [part-4-sanctification.typ] what every → whatever
 - [part-4-sanctification.typ] Ex . → Exod
 - [part-4-sanctification.typ] 6 → 
+- [part-4-sanctification.typ] 30 → 32
 - [part-4-sanctification.typ] to day → today
 - [part-4-sanctification.typ] Numb . → Num
+- [part-4-sanctification.typ] those → these
+- [part-4-sanctification.typ] 1 → i
 - [part-4-sanctification.typ] Numb . → Num
+- [part-4-sanctification.typ] 30 → 32
 - [part-4-sanctification.typ] it self → itself
 - [part-4-sanctification.typ] common - vvealths → commonwealths
 - [part-4-sanctification.typ] Levit . → Lev
@@ -629,6 +678,8 @@
 - [part-4-sanctification.typ] . & → and
 - [part-4-sanctification.typ] Math . → Matt
 - [part-4-sanctification.typ] 24 → 20
+- [part-4-sanctification.typ] 2 → 1:5, 6, 7
+- [part-4-sanctification.typ] 17 → 15
 - [part-4-sanctification.typ] Zach . → Zech
 - [part-4-sanctification.typ] week day → weekday
 - [part-4-sanctification.typ] Psal . → Ps
@@ -703,8 +754,6 @@
 - [part-1-morality.typ note] & → ;
 - [part-1-morality.typ note] . → :
 - [part-1-morality.typ note] . → :
-- [part-1-morality.typ note] . → 
-- [part-1-morality.typ note] . → :
 - [part-1-morality.typ note] . → :
 - [part-1-morality.typ note] . → 
 - [part-1-morality.typ note] . → 
@@ -744,6 +793,7 @@
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] , → 
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
@@ -893,7 +943,6 @@
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
-- [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
@@ -1080,7 +1129,6 @@
 - [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
-- [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → ,
 - [part-1-morality.typ] . → 
@@ -1105,7 +1153,8 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → ,
-- [part-1-morality.typ] . → :
+- [part-1-morality.typ] . → 
+- [part-1-morality.typ] . → Luke
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] ▪ → ;
@@ -1202,6 +1251,7 @@
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] ) → ;
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → 
@@ -1314,6 +1364,7 @@
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → ,
+- [part-1-morality.typ] - → 
 - [part-1-morality.typ] . → :
 - [part-1-morality.typ] . → ,
 - [part-1-morality.typ] ▪ → ;
@@ -1473,6 +1524,7 @@
 - [part-1-morality.typ] ▪ → ;
 - [part-1-morality.typ] . → 
 - [part-1-morality.typ] . → :
+- [part-1-morality.typ] , → .
 - [part-2-change.typ note] . → 
 - [part-2-change.typ note] . → :
 - [part-2-change.typ] . → 
@@ -1656,7 +1708,9 @@
 - [part-3-beginning.typ] , → 
 - [part-3-beginning.typ] ? → ;
 - [part-3-beginning.typ] . → :
-- [part-3-beginning.typ] . → :
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → ,
@@ -1772,6 +1826,7 @@
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → ,
+- [part-3-beginning.typ] , → .
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] ▪ → :
@@ -1803,7 +1858,7 @@
 - [part-3-beginning.typ] . → ,
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → 
-- [part-3-beginning.typ] . → 
+- [part-3-beginning.typ] . → 24:18
 - [part-3-beginning.typ] . → :
 - [part-3-beginning.typ] . → 
 - [part-3-beginning.typ] . → :
@@ -1892,7 +1947,7 @@
 - [part-4-sanctification.typ] ▪ → ;
 - [part-4-sanctification.typ] . → 
 - [part-4-sanctification.typ] . → :
-- [part-4-sanctification.typ] . → :
+- [part-4-sanctification.typ] . → 
 - [part-4-sanctification.typ] . → 
 - [part-4-sanctification.typ] . → :
 - [part-4-sanctification.typ] . → :
@@ -1958,11 +2013,11 @@
 - Was → was (×8)
 - Yet → yet (×7)
 - As → as (×6)
-- So → so (×6)
 - They → they (×6)
 - With → with (×6)
 - He → he (×5)
 - It → it (×5)
+- So → so (×5)
 - Upon → upon (×5)
 - When → when (×5)
 - rivet → Rivet (×5)
@@ -1983,9 +2038,11 @@
 - THESIS → Thesis (×2)
 - What → what (×2)
 - Will → will (×2)
+- martyr → Martyr (×2)
 - Accounting → accounting
 - After → after
 - An → an
+- Any → any
 - Began → began
 - Begins → begins
 - Between → between
@@ -2013,6 +2070,7 @@
 - Judicatures → judicatures
 - Judicials → judicials
 - Just → just
+- Labor → labor
 - Lies → lies
 - Love → love
 - Made → made
@@ -2046,13 +2104,13 @@
 - Word → word
 - Years → years
 - god → God
-- martyr → Martyr
+- savior → Savior
 - supper → Supper
 
 ## spelling
 
-- Gods → God's (×238)
-- then → than (×197)
+- Gods → God's (×236)
+- then → than (×198)
 - Christs → Christ's (×100)
 - Lords → Lord's (×97)
 - mans → man's (×91)
@@ -2060,15 +2118,15 @@
 - mens → men's (×31)
 - tis → 'tis (×28)
 - meer → mere (×19)
+- days → days' (×16)
 - Adams → Adam's (×15)
 - days → day's (×15)
-- days → days' (×15)
-- Apostles → Apostles' (×13)
 - churches → church's (×12)
 - Christians → Christian's (×11)
 - Moses → Moses' (×11)
 - Pauls → Paul's (×11)
 - Isaiah → Isa (×10)
+- Apostles → Apostles' (×9)
 - Its → It's (×9)
 - days → -day (×9)
 - fals → falls (×7)
@@ -2082,18 +2140,21 @@
 - it's → its (×5)
 - suns → sun's (×5)
 - 3 → 3: (×4)
+- Apostles → Apostle's (×4)
 - Fathers → Father's (×4)
+- Levites → Levite's (×4)
 - Romans → Rom (×4)
 - peoples → people's (×4)
 - strait → straight (×4)
 - Christ → Christ's (×3)
 - Jews → Jews' (×3)
-- Levites → Levite's (×3)
 - Matth → Matt (×3)
 - Sabbaths → Sabbath's (×3)
+- borne → born (×3)
 - churches → churches' (×3)
 - loose → lose (×3)
 - meer → meet (×3)
+- prophesy → prophecy (×3)
 - womens → women's (×3)
 - 2 → 2. (×2)
 - 2 → 2: (×2)
@@ -2108,7 +2169,7 @@
 - Nehemiahs → Nehemiah's (×2)
 - Noahs → Noah's (×2)
 - Peters → Peter's (×2)
-- duties → duty's (×2)
+- counsel → council (×2)
 - fathers → Father's (×2)
 - moments → moment's (×2)
 - spirits → spirit's (×2)
@@ -2117,7 +2178,6 @@
 - 119 → 119:
 - 13 → 1:3
 - 14 → 14.
-- 14 → 14:
 - 16 → 16:
 - 20 → 20:
 - 23 → 23:
@@ -2131,9 +2191,12 @@
 - Ayr → air
 - Braburne → Brabourne
 - Calvins → Calvin's
+- Carpenters → Carpenter's
+- Cassanders → Cassander's
 - Cermonial → ceremonial
 - Christ → Christ)
 - Colosians → Colossians
+- Consi → Consid
 - Damascenes → Damascene's
 - Davids → David's
 - Desciples → disciples
@@ -2141,13 +2204,16 @@
 - Ebionites → Ebionites'
 - Egypts → Egypt's
 - Enlish → English
+- Eutichus → Eutychus
 - Eving → evening
 - Exodus → Exod
 - Fathers → father's
+- Fryar → friar
 - Germane → German
 - Ghnereb → Gnereb
 - Hebrews → Heb
 - Heylins → Heylin's
+- Iacob → Jacob
 - Irsael → Israel
 - Isay → Isa
 - Isay → Isaiah
@@ -2159,6 +2225,7 @@
 - Joshuah → Joshua
 - Joshuas → Joshua's
 - Josuahs → Joshua's
+- Judaiz → Judaize
 - Judges → Judg
 - Junius → Junius'
 - Kindome → kingdom
@@ -2171,6 +2238,8 @@
 - Paimo → Patmos
 - Papists → Papists'
 - Peter → Pet
+- Pral → Prael
+- Psal → Ps
 - Revel → Rev
 - Sabbath → Sabbath)
 - Sabbath's → Sabbath,
@@ -2179,7 +2248,9 @@
 - Satans → Satan's
 - Sceptets → scepters
 - Schoolmens → Schoolmen's
+- Sob → Sab
 - Surly → Surely
+- Testament → Testament)
 - Wisdomes → Wisdom's
 - Word → world
 - Zach → Zech
@@ -2203,18 +2274,23 @@
 - circumwance → circumstance
 - comhends → comprehends
 - commmit → commit
+- condition → conditione
 - contoversy → controversy
 - course → coarse
 - dashed → dash
 - deaths → death's
 - dictinct → distinct
+- dissers → dissert
 - drawn → draw
 - drawning → dawning
+- duties → duty's
+- duties → time's
 - eagles → eagle's
 - east → cast
 - effectionate → affectionate
 - especial → especially
 - essentialls → essentialis
+- eternal → external
 - expositors → expository
 - fals → false
 - fame → same
@@ -2241,6 +2317,7 @@
 - latter → later
 - leaft → least
 - let → set
+- leven → leaven
 - leventh → seventh
 - lewes → Jews
 - lifes → life's
@@ -2256,6 +2333,7 @@
 - months → month's
 - nigh → night
 - not → nor
+- observation → observatione
 - occasion → occasions
 - occassions → occasions
 - others → other's
@@ -2263,15 +2341,19 @@
 - out → our
 - particularly → particular
 - patriarchs → patriarchs'
+- perfecta → perfectae
 - philosophers → philosopher's
 - physicians → physician's
 - popes → pope's
 - powet → power
+- prac → praec.
+- praes → praec
 - prepter → propter
 - priests → priest's
-- prophesy → prophecy
+- quast → quaest
 - require → requite
 - rhey → they
+- righteousness → unrighteousness
 - rome → room
 - s → s.
 - sacrrifices → sacrifices
@@ -2284,11 +2366,14 @@
 - servants → servant's
 - servants → servants,
 - seventh → seventh-
+- shewen: → shown:
 - shopwindwes → shop-windows
 - shusted → shuffled
 - similitede → similitude
+- sow → sew
 - spituall → spiritual
 - spritualized → spiritualized
+- staid → stayed
 - statem → statim
 - steri → fieri
 - sufficent → sufficient
@@ -2300,8 +2385,8 @@
 - themelves → themselves
 - through → though
 - thtir → their
-- times → time's
 - trangression → transgression
+- traveling → travailing
 - typecum → typicum
 - vail → veil
 - warlly → warily
