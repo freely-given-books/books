@@ -28,7 +28,9 @@
   column-gutter: gutter, align: horizon,
   line(length: 100%, stroke: stroke + accent), body, line(length: 100%, stroke: stroke + accent))
 
-#let front(edition) = box(width: 5.5in, height: 8.5in, {
+// or-line: the "Or," over the subtitle, which the Modern drops (its title "Theses Sabbaticae: The
+// Doctrine of the Sabbath", card #263)
+#let front(edition, or-line) = box(width: 5.5in, height: 8.5in, {
   let label = if edition != none { (0.22in, C(8pt, tracking: 2.5pt)[#edition]) } else { () }
   let gap = if edition != none { 1.08in } else { 1.3in }
   place(top + left, dx: 0.32in, dy: 0.32in, rect(width: 4.86in, height: 7.86in, stroke: 1.1pt + accent))
@@ -42,7 +44,8 @@
     0.25in,
     line(length: 100%, stroke: 0.6pt + accent), 0.05in, line(length: 100%, stroke: 0.3pt + accent),
     0.35in,
-    G(15pt, style: "italic")[Or,], 0.1in,
+    // the Modern keeps the line's height, so the author stays where the Classic has it
+    if or-line { G(15pt, style: "italic")[Or,] } else { hide(G(15pt, style: "italic")[Or,]) }, 0.1in,
     C(12.5pt, fill: ink, tracking: 3.5pt)[The Doctrine of the Sabbath],
     ..label,
     gap,
@@ -52,13 +55,16 @@
 
 // edition: the Modern English edition's label (cover-modern.typ), set under the title: the house
 // title block, which would carry it, is not used here
-#let cover(edition: none) = plate-cover(
+// back: the Modern's own wording of the motto (cover-modern.typ, §8.5)
+#let cover(edition: none, or-line: true, back: none) = plate-cover(
   ground: ground,
   trim-width: 5.5in,
   trim-height: 8.5in,
   seal: press-seal,
   title: [], author: [], title-y: -6in,
-  art: front(edition),
+  art: front(edition, or-line),
+  // the spine mark (MODERN-ENGLISH-RULES §8.5); the house title block that would also carry it is set off the page
+  edition: edition,
   spine-title: [Theses Sabbaticae],
   spine-author: [Shepard],
   pages: 300,
@@ -66,7 +72,7 @@
   accent: accent,
   label: accent,
   paper: ground,
-  epigraph: [
+  epigraph: if back != none { back } else [
     #emph[If ye hallow the Sabbath to do no work therein, then shall there enter into the gates of
     this city kings and princes.]
   ],
