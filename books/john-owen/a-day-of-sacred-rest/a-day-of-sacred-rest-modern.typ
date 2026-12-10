@@ -5,7 +5,7 @@
 
 #show: book.with(
   title: [A Day of Sacred Rest],
-  subtitle: [Exercitations Concerning the Name, Original, Nature, Use and Continuance of a Day of Sacred Rest \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[MODERN ENGLISH]],
+  subtitle: [Exercitations Concerning the Name, Origin, Nature, Use and Continuance of a Day of Sacred Rest \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[MODERN ENGLISH]],
   author: "John Owen",
   // the Common Weal Press publisher's page, from the template (EDITION-RULES 6: the printing,
   // the transcription, the spelling modernized; nothing more)
