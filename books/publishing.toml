@@ -91,6 +91,13 @@ year = 1665
 description = "Written in Bedford jail, Bunyan's treatise on Paul's hope, that there shall be a resurrection of the dead, both of the just and unjust. He proves the rising of the body from Scripture, shows how the saints will rise and give their account and the wicked come out of their graves, and then sets the great judgment before the reader: the books opened, the witnesses heard, the sentence passed, and the final end of all things."
 note = "New book by John Bunyan (already on the site). The text is the 1665 first edition (EEBO-TCP A30200), checked against the page images."
 
+["john-bunyan/the-seventh-day-sabbath"]
+# year: the 1685 printing (London, for Nath. Ponder), the only one in Bunyan's lifetime; his
+# address to the reader is not dated
+year = 1685
+description = "Bunyan's answer to those who would bring the Jewish seventh-day Sabbath back upon the churches, put as five questions: whether the seventh day is known by the light of nature, whether it was kept before Moses, whether the Gentiles were bound by it, whether it fell with the other ceremonies, and what day Christians are to keep. He shows from the resurrection, the meetings of the first churches, Pentecost and the collections for the saints that the first day of the week, the Lord's day, is the Christian Sabbath."
+note = "New book by John Bunyan (already on the site). The text is the 1685 printing (EEBO-TCP A30197), checked against the page images."
+
 ["richard-sibbes/the-bruised-reed"]
 # year: first printed in 1630; this edition's text is the 1635 printing, Sibbes's last revision
 # (the enlarged text of 1631 with later touches); neither the epistle nor the preface is dated
@@ -280,6 +287,12 @@ note = "New author on the site: Benjamin Keach (1640-1704). A public-domain port
 
 ["john-owen/indwelling-sin/modern"]
 description = "Owen on Romans 7:21, “I find then a law, that, when I would do good, evil is present with me”: the power and deceit of the sin that remains in believers, and how it works against the law and grace of God in them."
+
+["john-owen/a-day-of-sacred-rest"]
+# year: the 1671 first edition (London, for Nathaniel Ponder); To the Reader is dated "Jan. 11.
+# 1670", the year reckoned from Lady Day (the second edition of 1671 dates it 1671)
+year = 1671
+description = "Owen's treatise on the Sabbath, written for his commentary on Hebrews and published first on its own. In six exercitations he traces the names of a day of sacred rest, its origin at the creation of the world, the law of nature and of the fourth commandment that requires it, the Jewish Sabbath and its end, and the Lord's day, the first day of the week, founded on Christ's resurrection and rest from his works; the last gives practical directions for keeping it, steering between Pharisaic rigor and careless liberty.\n\nThe 1671 London first edition."
 
 ["thomas-shepard/theses-sabbaticae"]
 # year: first printed in 1649 (London, quarto); this edition's text is the 1650 octavo, a new

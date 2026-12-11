@@ -21,3 +21,9 @@ sha256 = "683c5f84fae735a02dd0657362d1053096ff8023040c90e63eebddb85a5d8261"
 [[witness]]
 description = "The 1641 printing, the Union Theological Seminary copy the TCP was keyed from, on archive.org filmed twice: local OCR (Kraken and Tesseract) of both filmings collated with the TCP, and the numbering, gaps and doubtful words read on the page images"
 url = "https://archive.org/details/bim_early-english-books-1641-1700_the-sabbaths-sanctificat_gouge-william_1641"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (william-gouge/the-sabbaths-sanctification/modern/vN: ./fgb release sign BOOK --modern).
+[modern]
+# The Classic version whose text it follows (the Classic is not signed yet: its first version).
+based_on = "v1"
