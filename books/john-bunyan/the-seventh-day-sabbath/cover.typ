@@ -5,7 +5,7 @@
 // the four sabbath books (Gouge, Shepard, Bunyan, Owen; the editor's scheme of 2026-12-09, card
 // #260, mock-ups in work/sabbath-series/cover/): each sets its own title, no house title block, on
 // a pale ground of its own with one accent, under the series line "On the Lord's Day". Bunyan's:
-// a band of barley-brown down the left edge, the author top right over a rule, the title stacked
+// a band of barley-brown over the spine, as wide on the back as on the front, the author top right over a rule, the title stacked
 // left, "Sabbath" in the accent; under it, centred and unframed, the plough laid by at first light (Question V:
 // "he also hath ceased from his own works as God did from his", Heb 4:10, and Lev 23, "you shall
 // do no servile work therein"), chosen over the wave-sheaf ("We already have sheaves with
@@ -33,11 +33,7 @@
 
 #let front(edition) = box(width: 5.5in, height: 8.5in, {
   let label = if edition != none { (0.12in, C(7.5pt, tracking: 2.5pt)[#edition]) } else { () }
-  // the band starts at the fold (the spine keeps the back's ground) and runs into the head and
-  // foot bleed; a fold off by 1/8in only makes it a little wider or narrower
-  place(top + left, dy: -0.125in, rect(width: 0.355in, height: 8.75in, fill: accent))
-  place(top + left, dx: 0.4in, dy: -0.125in, line(length: 8.75in, angle: 90deg, stroke: 0.6pt + accent))
-  place(top + left, dx: 0.46in, dy: -0.125in, line(length: 8.75in, angle: 90deg, stroke: 0.3pt + accent))
+  // the band of barley-brown is laid across the spine (band, below), not here
   place(top + right, dx: -0.5in, dy: 0.5in, lines(align-to: right,
     C(7pt, tracking: 2.2pt)[On the Lord’s Day], 0.2in,
     C(15pt, fill: ink, tracking: 3pt)[John], 0.1in,
@@ -52,6 +48,14 @@
   place(top + center, dy: 4.2in, image("art/plate.jpg", width: 3.9in))
 })
 
+// The band: the spine in barley-brown, running the same width onto the back and the front (the
+// editor, 2026-12-10: "ensure that red spine covers the front and back of the cover equally"; the
+// two thin rules beside it on the front were dropped the same day). Into the head and foot bleed;
+// a fold off by 1/8in only makes one side a little wider.
+#let band-side = 0.355in
+#let band(spine-x, spine, page-height) = place(top + left, dx: spine-x - band-side,
+  rect(width: spine + 2 * band-side, height: page-height, fill: accent))
+
 // edition: the Modern English edition's label (cover-modern.typ), set under the author: the house
 // title block, which would carry it, is not used here
 #let cover(edition: none, epigraph-text: none) = plate-cover(
@@ -61,6 +65,7 @@
   seal: press-seal,
   title: [], author: [], title-y: -6in,
   art: front(edition),
+  wrap-art: band,
   spine-title: [The Seventh-Day Sabbath],
   spine-author: [Bunyan],
   pages: 70,
