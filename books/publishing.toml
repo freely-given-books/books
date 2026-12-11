@@ -280,3 +280,11 @@ note = "New author on the site: Benjamin Keach (1640-1704). A public-domain port
 
 ["john-owen/indwelling-sin/modern"]
 description = "Owen on Romans 7:21, “I find then a law, that, when I would do good, evil is present with me”: the power and deceit of the sin that remains in believers, and how it works against the law and grace of God in them."
+
+["thomas-shepard/theses-sabbaticae"]
+# year: first printed in 1649 (London, quarto); this edition's text is the 1650 octavo, a new
+# setting of the same text (Shepard died in August 1649, so neither is his revision), with the
+# 1649 deciding the 1650's misprints; the preface is not dated
+year = 1649
+description = "Thomas Shepard of Cambridge, New England, on the fourth commandment, in numbered theses first preached as sermons to his congregation. He argues that a seventh part of our time is owed to God by a moral and perpetual law, not a ceremony of Moses; that the Sabbath was rightly changed to the first day of the week, the Lord's day of Christ's resurrection; that the day begins at evening; and how it is to be kept holy. Along the way he takes up whether the moral law is a rule of life to the believer, against the antinomians of his day.\n\nThe 1650 London printing, with the 1649 first printing deciding its misprints."
+note = "New author on the site: Thomas Shepard (1605-1649), pastor at Cambridge, Massachusetts. The text is the 1650 octavo, the EEBO-TCP transcription checked against its page images, with the 1649 first printing as the witness for misprints."

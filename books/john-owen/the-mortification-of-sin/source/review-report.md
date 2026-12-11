@@ -8,7 +8,7 @@
 | italic | 239 |
 | level | 191 |
 | spacing | 121 |
-| grammar | 37 |
+| grammar | 36 |
 | heading | 20 |
 | inset | 14 |
 | case | 6 |
@@ -412,7 +412,6 @@
 - commiteth → committeth
 - denyest → deniest
 - encreaseth → increaseth
-- loueth → loveth
 - middest → midst
 - readyest → readiest
 - rejoyceth → rejoiceth
