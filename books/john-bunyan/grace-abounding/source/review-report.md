@@ -8,7 +8,7 @@
 | spelling | 943 |
 | spacing | 691 |
 | italic | 376 |
-| grammar | 21 |
+| grammar | 20 |
 | merge | 2 |
 | split | 1 |
 | skipped | 1 |
@@ -1081,7 +1081,6 @@
 - thee → thee’ (×2)
 - blest → blessed
 - laboureth → laboureth’
-- loueth → loveth
 - speaketh → speaketh’
 
 ## punctuation
