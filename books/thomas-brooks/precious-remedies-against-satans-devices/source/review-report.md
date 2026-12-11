@@ -14,7 +14,7 @@
 | case | 136 |
 | italic | 123 |
 | gap | 33 |
-| grammar | 26 |
+| grammar | 20 |
 | note moved | 5 |
 | expansion | 3 |
 | split | 2 |
@@ -606,7 +606,6 @@
 
 ## grammar
 
-- loueth → loveth (×6)
 - doest → dost (×5)
 - abhorest → abhorrest
 - applyeth → applieth
@@ -2260,7 +2259,7 @@
 - gour → gout
 - graviera → graviora
 - greatning → greatening
-- gtoss → gross
+- gtosse → gross
 - guilded → gilded
 - gves → gives
 - habeant → habeat
@@ -2540,7 +2539,7 @@
 - underpropt → underpropped
 - undiscernably → undiscernibly
 - unexpressabl → unexpressible
-- ungodlinss → ungodliness
+- ungodlinsse → ungodliness
 - unkindness → unkindnesses
 - unkle → uncle
 - unles → unless

@@ -94,7 +94,7 @@
          </textClass>
       </profileDesc>
       <revisionDesc>
-         <change xml:id="review" when="2026-11-08" who="#editor">Enriched edition built from the TCP file and the reviewed Typst chapters.</change>
+         <change xml:id="review" when="2026-12-09" who="#editor">Enriched edition built from the TCP file and the reviewed Typst chapters.</change>
          <change>
             <date>2007-06</date>
             <label>TCP</label>Assigned for keying and markup</change>
@@ -3616,7 +3616,7 @@ others, <choice><orig>&amp;</orig><reg resp="#editor" type="punctuation">and</re
 will not<choice><orig>;</orig><reg resp="#editor" type="punctuation">.”</reg></choice></hi> <choice><orig>he</orig><reg resp="#editor" type="case">He</reg></choice> <choice><orig>feares</orig><reg resp="#auto" type="spelling">fears</reg></choice> every man more than
 <choice><orig>himſelfe</orig><reg resp="#auto" type="spelling">himself</reg></choice><choice><orig>:</orig><reg resp="#editor" type="punctuation">.</reg></choice> But when our Saviour <choice><orig>after<g ref="char:EOLhyphen"/>wards</orig><reg resp="#editor" type="spelling">afterward</reg></choice>
 comes to him<choice><orig> </orig><reg resp="#editor" type="spacing"/></choice><choice><orig>&amp;</orig><reg resp="#editor" type="punctuation">, and</reg></choice> puts him directly
-upon the <choice><orig>compariſon</orig><reg resp="#auto" type="spelling">comparison</reg></choice><choice><orig>,</orig><reg resp="#editor" type="punctuation">, “</reg></choice><choice><orig> </orig><reg resp="#editor" type="spacing"/></choice><hi ana="#print-only" change="#review">Simon Peter<choice><orig> </orig><reg resp="#editor" type="spacing"/></choice><choice><orig>lo<g ref="char:EOLhyphen"/>veſt</orig><reg resp="#editor" type="emendation">, lovest</reg><reg resp="#auto" type="spelling">louest</reg></choice>
+upon the <choice><orig>compariſon</orig><reg resp="#auto" type="spelling">comparison</reg></choice><choice><orig>,</orig><reg resp="#editor" type="punctuation">, “</reg></choice><choice><orig> </orig><reg resp="#editor" type="spacing"/></choice><hi ana="#print-only" change="#review">Simon <choice><orig>Peter</orig><reg resp="#editor" type="spelling">Peter,</reg></choice> <choice><orig>lo<g ref="char:EOLhyphen"/>veſt</orig><reg resp="#auto" type="spelling">lovest</reg></choice>
 <pb n="121" facs="tcp:115354:65"/>
 thou me<choice><orig>,</orig><reg resp="#editor" type="punctuation"></reg></choice> more than <choice><orig>theſe</orig><reg resp="#editor" type="emendation">these?” John 21:15</reg><reg resp="#auto" type="spelling">these</reg></choice>,</hi> <choice><orig>Joh. 21.
 15. <choice><orig>he</orig><reg resp="#auto" type="spelling">He</reg></choice></orig><reg resp="#editor" type="emendation">he</reg></choice> hath done comparing <choice><orig>himſelfe</orig><reg resp="#auto" type="spelling">himself</reg></choice>
