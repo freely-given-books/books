@@ -100,5 +100,7 @@ def LAYOUT(root):
 
 EPUB = {"title": "The Sabbath’s Sanctification", "author": "William Gouge",
         "file": "the-sabbaths-sanctification.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["the-sabbaths-sanctification.typ"]
+        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "the-sabbaths-sanctification-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["the-sabbaths-sanctification.typ", "the-sabbaths-sanctification-modern.typ"]
