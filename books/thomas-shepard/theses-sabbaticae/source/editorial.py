@@ -92,5 +92,7 @@ def LAYOUT(root):
 
 EPUB = {"title": "Theses Sabbaticae", "author": "Thomas Shepard",
         "file": "theses-sabbaticae.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["theses-sabbaticae.typ"]
+        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "theses-sabbaticae-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["theses-sabbaticae.typ", "theses-sabbaticae-modern.typ"]
