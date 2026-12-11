@@ -4,13 +4,13 @@
 | --- | --- |
 | punctuation | 562 |
 | emendation | 325 |
-| spelling | 318 |
+| spelling | 311 |
 | case | 282 |
 | spacing | 273 |
 | italic | 208 |
 | level | 59 |
 | gap | 44 |
-| grammar | 17 |
+| grammar | 15 |
 | skipped | 8 |
 | inset | 6 |
 | split | 3 |
@@ -411,8 +411,6 @@
 
 - lyeth → lieth (×8)
 - whilest → whilst (×5)
-- diuest → divest
-- inuiteth → inviteth
 - sussiceth → sufficeth
 - tyeth → tieth
 
@@ -1099,7 +1097,6 @@
 - 2 → 2. (×5)
 - 3 → 3. (×5)
 - Jews → Jews' (×4)
-- Manas → Manasse (×3)
 - peoples → people's (×3)
 - 8 → 8: (×2)
 - Christs → Christ's (×2)
@@ -1120,12 +1117,10 @@
 - Affertion → Assertion
 - Antolychum → Autolycum
 - Authemius → Anthemius
-- Banns → Bannes
 - Canreades → Carneades
 - Capilular → Capitular
 - Chaldaeáns → Chaldeans
 - Chap → Chapter
-- Coloss → Colosse
 - Decacalogue → Decalogue
 - Decalogne → Decalogue
 - Declararion → Declaration
@@ -1193,7 +1188,6 @@
 - lands → land's
 - minds → mind's
 - natarally → naturally
-- natural → naturale
 - necessity → necessity.
 - nunne → nonne
 - of → off
@@ -1215,7 +1209,6 @@
 - stea' → steal
 - stedfast → steadfast
 - taht → that
-- tenuis → tenuisse
 - than → then
 - thencé → thence
 - tho → the
