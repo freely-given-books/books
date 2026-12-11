@@ -13,9 +13,9 @@ sha256 = "515d095ac942d238cb223ee3584baf5defe6d5f62917f5a22f74cb8475f86276"
 
 [[source]]
 file = "source/A30197.supplied.xml"
-description = "Our corrections to the transcription (CC0): 20 places where the TCP differs from the 1685 page, each read on the page image of the same British Library copy, with its evidence"
+description = "Our corrections to the transcription (CC0): 23 places where the TCP differs from the 1685 page, each read on the page image of the same British Library copy, with its evidence"
 url = "https://archive.org/details/bim_early-english-books-1641-1700_questions-about-the-natu_bunyan-john_1685"
-sha256 = "a4a6cb407f1da9c0d0b46860f782cd08689647291695151ab9c50ebdb2e8f841"
+sha256 = "e49ad706b5e193be72ca7ab4a0aabe346a862edb52b09432c7d87a1bdcbba481"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
