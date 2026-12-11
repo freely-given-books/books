@@ -169,7 +169,9 @@ them too; for what the uneducated can understand is no less appealing to the edu
     and **therefore, hence, then** stay at his conclusions (not "So"; 2.2 is for the joining words of
     an old period). Replace only what is obsolete or misleading (3.2, 3.6). Morning by Morning,
     January: eight conclusions had become "So", and scabbard → sheath, hastens → hurries (the editor,
-    2026-12-06, #234, from the Morning by Morning January sample).
+    2026-12-06, #234, from the Morning by Morning January sample); Theses Sabbaticae, 13 more found by the Fable pass, 2026-12-10). `check.py` flags each
+    paragraph where a sentence or clause opening with therefore/wherefore/hence comes through without
+    therefore/hence/thus, so drafters fix it before handing in.
 11. **Archaic "even".** "even so" (= in the same way) → "in the same way"; "even X" (= namely) →
     "that is, X" or "X itself"; "even as" → "just as". Today "even so" reads as "nevertheless" (the
     editor, 2026-12-06, #234, from the Morning by Morning January sample).
