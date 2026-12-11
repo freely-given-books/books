@@ -9,7 +9,7 @@
 | emendation | 402 |
 | level | 204 |
 | case | 35 |
-| grammar | 32 |
+| grammar | 31 |
 | inset | 17 |
 | heading | 16 |
 | gap | 5 |
@@ -434,7 +434,6 @@
 - chuseth → chooseth (×5)
 - an → a
 - dispossest → dispossessed
-- diuest → divest
 - endeavoureth → endeavoreth
 - intangleth → entangleth
 - intermedleth → intermeddleth

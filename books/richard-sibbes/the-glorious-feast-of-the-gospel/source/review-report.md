@@ -15,7 +15,7 @@
 | note | 385 |
 | spacing | 183 |
 | split | 67 |
-| grammar | 51 |
+| grammar | 49 |
 | merge | 29 |
 | list | 22 |
 | quotation | 15 |
@@ -913,7 +913,6 @@
 - disgest → digest (×2)
 - exprest → expressed (×2)
 - inrageth → enrageth (×2)
-- inuiteth → inviteth (×2)
 - joyneth → joineth (×2)
 - lyeth → lieth (×2)
 - prest → pressed (×2)
