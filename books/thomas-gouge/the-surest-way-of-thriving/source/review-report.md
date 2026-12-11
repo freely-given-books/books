@@ -9,7 +9,7 @@
 | level | 100 |
 | italic | 87 |
 | case | 13 |
-| grammar | 13 |
+| grammar | 9 |
 | list | 6 |
 | note | 1 |
 | skipped | 1 |
@@ -187,9 +187,7 @@
 
 ## grammar
 
-- Louest → Lovest (×2)
 - applyeth → applieth (×2)
-- louest → lovest (×2)
 - whilest → whilst (×2)
 - abhoreth → abhorreth
 - cryeth → crieth
