@@ -1,0 +1,10 @@
+p {
+  text-indent: 0;
+  margin-top: 0.6em;
+  margin-bottom: 0.6em;
+}
+
+/* Owen's argument under each Exercitation's title: a line's space before the first paragraph */
+p.inset.summary {
+  margin-bottom: 1.6em;
+}

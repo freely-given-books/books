@@ -58,7 +58,7 @@
 
 // edition: the Modern English edition's label (cover-modern.typ), set under the author: the house
 // title block, which would carry it, is not used here
-#let cover(edition: none) = plate-cover(
+#let cover(edition: none, epigraph-text: none) = plate-cover(
   ground: ground,
   trim-width: 5.5in,
   trim-height: 8.5in,
@@ -73,7 +73,8 @@
   accent: accent,
   label: accent,
   paper: ground,
-  epigraph: [
+  // the Modern gives its own wording of the passage (cover-modern.typ)
+  epigraph: if epigraph-text != none { epigraph-text } else [
     The #emph[first day] of the week! That's the day in which, as I hinted before, our Lord was
     wont to preach to his disciples after he rose from the dead; … The day in which he made himself
     #emph[known] to them in #emph[breaking bread:] the day in which he so plentifully poured out the
