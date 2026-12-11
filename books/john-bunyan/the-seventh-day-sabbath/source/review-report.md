@@ -10,7 +10,7 @@
 | level | 102 |
 | case | 42 |
 | heading | 10 |
-| grammar | 2 |
+| grammar | 1 |
 
 ## emendation
 
@@ -122,7 +122,6 @@
 
 ## grammar
 
-- loueth → loveth
 - suteth → suiteth
 
 ## punctuation

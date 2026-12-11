@@ -92,7 +92,7 @@
          </textClass>
       </profileDesc>
       <revisionDesc>
-         <change xml:id="review" when="2026-12-09" who="#editor">Enriched edition built from the TCP file and the reviewed Typst chapters.</change>
+         <change xml:id="review" when="2026-12-10" who="#editor">Enriched edition built from the TCP file and the reviewed Typst chapters.</change>
          <change>
             <date>2005-02</date>
             <label>TCP</label>Assigned for keying and markup</change>
@@ -271,7 +271,7 @@ Christ quite leaves out the <hi>seventh day,</hi> and puts him upon the other.</
                <p>As in <hi ana="#print-only" change="#review"><choice><orig>Rom.</orig><reg resp="#editor" type="reference">Romans</reg></choice></hi> 13<choice><orig>.</orig><reg resp="#editor" type="reference">:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>7, 8, 9, 10.</p>
                <p>As in 1 <hi ana="#print-only" change="#review"><choice><orig>Tim.</orig><reg resp="#editor" type="reference">Timothy</reg></choice></hi> 1<choice><orig>.</orig><reg resp="#editor" type="reference">:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>8, 9, 10, 11.</p>
                <p>
-                  <hi>He that <choice><orig>loveth</orig><reg resp="#editor" type="grammar">loveth</reg><reg resp="#auto" type="spelling">loueth</reg></choice> another,</hi> saith he,
+                  <hi>He that loveth another,</hi> saith he,
 <pb n="20" facs="tcp:48479:17"/>
                   <hi>hath fulfilled the law. For this, <choice><orig>Thou</orig><reg resp="#auto" type="spelling">thou</reg></choice> shalt not commit adultery, <choice><orig>Thou</orig><reg resp="#auto" type="spelling">thou</reg></choice> shalt not kill, thou shalt not steal, <choice><orig>Thou</orig><reg resp="#auto" type="spelling">thou</reg></choice> shalt not co<g ref="char:EOLhyphen"/>vet: and if there be any other com<g ref="char:EOLhyphen"/>mandment, it is briefly comprehended under this saying, <choice><orig>Thou</orig><reg resp="#auto" type="spelling">thou</reg></choice> shalt love thy <choice><orig>neighbour</orig><reg resp="#auto" type="spelling">neighbor</reg></choice> as thy self. Love worketh no ill to his <choice><orig>neighbour</orig><reg resp="#auto" type="spelling">neighbor</reg></choice>, therefore love is the fulfilling of the <choice><orig>Law</orig><reg resp="#auto" type="spelling">law</reg></choice>.</hi>
                </p>
