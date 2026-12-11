@@ -27,16 +27,12 @@
 // lists set as the print sets them: indented lines with their printed numbers, no bullet (the
 // brace branches, the rules for mercy, the scheme of aberrations), as Domestical Duties
 #set list(marker: [], indent: 2em)
-// page fit: a short list is never split over a page, and an answer that is only its label ("A."
-// before Q. 6's two heads) is kept on the page of the list it opens
+// page fit: a short list is never split over a page
 #show list: set block(breakable: false)
-#let plain-text(c) = if c.func() == h { " " } else if c.has("text") { c.text } else if c.has("children") {
-  c.children.map(plain-text).join(default: "")
-} else if c.has("body") { plain-text(c.body) } else { "" }
-#show par: it => if plain-text(it.body) == "A." {
-  // the paragraph indent restored by hand, as a block's first paragraph has none
-  block(sticky: true, above: 0.78em, below: 0.78em, { h(12pt); it.body })
-} else { it }
+// the catechism set as questions and answers (qa-layout.typ); it also keeps an answer that is only
+// its label ("A." before Q. 6's two heads) on the page of the list it opens
+#import "qa-layout.typ": qa-layout
+#show: qa-layout
 
 // contents and running-head labels, one per chapter in order (the template pairs them with the
 // chapters by index): part 1 without its "The", as the other four parts are titled, so its
@@ -57,7 +53,11 @@
   #metadata[Proofs That the Lord’s Day Is the Christian’s Sabbath] <short>
   #include "chapters/typ/part-3-proofs.typ"
 ]
-#metadata[Aberrations about the Sabbath] <short>
-#include "chapters/typ/part-4-aberrations.typ"
+// page fit: the chapter would end on two lines alone (with the Q&A layout); its letter spacing set so it falls well
+#[
+  #set text(tracking: -0.01em)
+  #metadata[Aberrations about the Sabbath] <short>
+  #include "chapters/typ/part-4-aberrations.typ"
+]
 #metadata[Motives to Sanctify the Sabbath] <short>
 #include "chapters/typ/part-5-motives.typ"
