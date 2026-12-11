@@ -1,0 +1,27 @@
+# Release record of Questions about the Nature and Perpetuity of the Seventh-Day Sabbath: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, john-bunyan/the-seventh-day-sabbath/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Bunyan's Questions about the Nature and Perpetuity of the Seventh-Day Sabbath in the words and italics of the 1685 printing, the only one in his lifetime: the EEBO-TCP transcription checked against the page images, its slips and gaps read from the page, in modern spelling."
+
+[[source]]
+file = "source/A30197.tcp.xml"
+description = "EEBO-TCP A30197: Questions about the Nature and Perpetuity of the Seventh-day-Sabbath (London: for Nath. Ponder, 1685; Wing B5587), keyed from the British Library copy (EEBO image set 48479): source/SOURCES.md"
+url = "https://github.com/textcreationpartnership/A30197"
+sha256 = "515d095ac942d238cb223ee3584baf5defe6d5f62917f5a22f74cb8475f86276"
+
+[[source]]
+file = "source/A30197.supplied.xml"
+description = "Our corrections to the transcription (CC0): 20 places where the TCP differs from the 1685 page, each read on the page image of the same British Library copy, with its evidence"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_questions-about-the-natu_bunyan-john_1685"
+sha256 = "a4a6cb407f1da9c0d0b46860f782cd08689647291695151ab9c50ebdb2e8f841"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The 1685 printing, EEBO microfilm of the British Library copy (archive.org, 157 page images), read with Kraken and Tesseract and collated with the TCP; every gap filled and every candidate read from it: source/SOURCES.md"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_questions-about-the-natu_bunyan-john_1685"
+
+[[witness]]
+description = "The Works of John Bunyan, ed. George Offor (Glasgow: Blackie, 1853-55), vol. 2, archive.org scan and Project Gutenberg's transcription (#6047); for words lost in the film's gutter and to check misprints and references"
+url = "https://archive.org/details/worksofjohnbunya02buny"

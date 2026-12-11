@@ -66,6 +66,11 @@
   // front, its origin the front's top-left trim corner (it may run into the
   // bleed). Drawn after the plate, before the title.
   art: none,
+  // art laid across the whole wrap (back, spine and front) after the grounds and before the
+  // type: a function of (spine-x, spine, page-height) giving content whose origin is the sheet's
+  // top-left corner, bleed included (Bunyan's band across the spine, 2026-12-10). On a
+  // front-only render (the ebook cover) the front's part shows.
+  wrap-art: none,
   // the front's own ground when it differs from the spine and back's (a
   // radial glow behind a vignette): a fill; none uses `ground`
   front-ground: none,
@@ -173,6 +178,9 @@
     }
     // the ground pass ends here; the rest is the type over it
     if layer != "ground" {
+    if wrap-art != none {
+      place(top + left, wrap-art(spine-x, spine, page-height))
+    }
     if art != none {
       place(top + left, dx: front-x, box(width: trim-width + BLEED, height: page-height, clip: true,
         place(dy: BLEED, art)))
