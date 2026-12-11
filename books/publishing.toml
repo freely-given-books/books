@@ -130,6 +130,10 @@ description = "\"But thou, when thou prayest, enter into thy closet, and when th
 ready = { date = "2026-11-17", commit = "7efbb30" }
 lulu = "https://www.lulu.com/shop/thomas-brooks-and-courtney-hicks/the-secret-key-of-heaven/paperback/product-65dnrmr.html"
 
+["william-gouge/the-sabbaths-sanctification"]
+year = 1641
+description = "William Gouge's short catechism on keeping the Lord's day, taught for years in his own household: why the Sabbath is moral, how all its hours are to be spent in duties of piety and mercy, why the Lord's day is the Christian's Sabbath, the errors about it, and thirteen motives to keep it holy."
+
 ["william-gouge/domestical-duties"]
 year = 1622
 description = "William Gouge's Of Domestical Duties (1622) in four volumes, on Ephesians 5:21 to 6:9: the duties of husbands and wives, children and parents, servants and masters. The most used English book on family life for a century after it appeared."
@@ -283,6 +287,12 @@ note = "New author on the site: Benjamin Keach (1640-1704). A public-domain port
 
 ["john-owen/indwelling-sin/modern"]
 description = "Owen on Romans 7:21, “I find then a law, that, when I would do good, evil is present with me”: the power and deceit of the sin that remains in believers, and how it works against the law and grace of God in them."
+
+["john-owen/a-day-of-sacred-rest"]
+# year: the 1671 first edition (London, for Nathaniel Ponder); To the Reader is dated "Jan. 11.
+# 1670", the year reckoned from Lady Day (the second edition of 1671 dates it 1671)
+year = 1671
+description = "Owen's treatise on the Sabbath, written for his commentary on Hebrews and published first on its own. In six exercitations he traces the names of a day of sacred rest, its origin at the creation of the world, the law of nature and of the fourth commandment that requires it, the Jewish Sabbath and its end, and the Lord's day, the first day of the week, founded on Christ's resurrection and rest from his works; the last gives practical directions for keeping it, steering between Pharisaic rigor and careless liberty.\n\nThe 1671 London first edition."
 
 ["thomas-shepard/theses-sabbaticae"]
 # year: first printed in 1649 (London, quarto); this edition's text is the 1650 octavo, a new
