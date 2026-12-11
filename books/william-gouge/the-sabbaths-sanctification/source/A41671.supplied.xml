@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected as the source is read (colophon/sources.py);
+  the TCP file itself is untouched. The 1641 printing decides: the Union Theological Seminary
+  copy the TCP was keyed from (its header: "Reproduction of original in the Union Theological
+  Seminary Library"), on archive.org filmed twice (work/sabbaths-sanctification/scan-1641), was
+  read with Kraken (CATMuS-Print fondue large, on the CPU) and Tesseract on both filmings and
+  collated with the TCP on 2026-12-08 (work/sabbaths-sanctification/collate: 3 of 4 readings
+  agreeing, 100 extra-word places and 28 near misses, all OCR noise, running heads or
+  show-through; the looser pairs' near misses filtered to real-word swaps and TCP hapaxes, and
+  each read on the page image). Places at TCP gaps are filled in editorial.py (GAP_FIXES), not
+  here.
+
+  fix/@pb: the printed page. before + tcp + after: the transcription's text there (in one text
+  node; any white space matches any white space), found exactly once on that page. print: what
+  is printed in place of tcp. evidence: kept in a comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread, read on the page images of the 1641 printing
+    (Kraken and Tesseract readings of both filmings collated with the TCP).</desc>
+    <fix pb="2" before="Duties of " tcp="Piery" print="Piety" after=" are"
+         evidence="collation 2026-12-08, scan 6 (both filmings): the print reads 'Duties of Piety are such as immediately tend to Gods honour'; Kraken reads Piety on both"/>
+    <!-- Found at stage 2 (2026-12-08), reading the reading text: long s keyed for f or m, o for e. -->
+    <fix pb="28" before="much leſſe in " tcp="ſneere" print="meere" after=" reſt"
+         evidence="stage 2, scan 32 (filming b): 'much lesse in meere rest, and cessation from labour'; the m's first stroke is faint, read as long s by the keyer"/>
+    <fix pb="30" before="A. " tcp="Scoſſing" print="Scoffing" after=" at"
+         evidence="stage 2, scan 34: Q. 57 'A. Scoffing at such as make conscience'; Kraken and Tesseract read Scoffing on both filmings"/>
+    <fix pb="31" before="The " tcp="ſoure" print="foure" after=" laſt"
+         evidence="stage 2, scan 35: 'The foure last that follow have respect to men themselves'; Tesseract reads foure on both filmings"/>
+    <fix pb="34" before="over in " tcp="idlenoſſe" print="idleneſſe" after="."
+         evidence="stage 2, scan 38 (filming b): Q. 67 'A. Passing it over in idlenesse.'"/>
+    <fix pb="36" before="Catechiſ. " tcp="1c uit" print="Ieſuit" after="."
+         evidence="stage 2, scan 40 (filming b), margin note: 'Catechis. Iesuit.' (the e like a c in the italic)"/>
+    <!-- Found at stage 3 (2026-12-08), the proofread. -->
+    <fix pb="5" before="which the " tcp="ſoules" print="foules" after=" ſoone"
+         evidence="stage 3, scan 9 (both filmings, filming b at 600 dpi): Q. 11 'the seed sowne in the way side, which the foules soone pick up, Mat. 13. 4, 19.' The first letter is heavily inked, its bar at x-height running into the o (an f; the long s at the line's start, 'seed', has none); the parable's birds (Matt 13:4 'the fowls came and devoured them') decide"/>
+  </corrections>
+</supplement>
