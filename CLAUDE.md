@@ -11,7 +11,7 @@ reading edition, typesetting, what still goes to the editor). Follow it without 
 question, once the editor answers it, becomes a rule there. The Modern English edition's rules are
 in `MODERN-ENGLISH-RULES.md`; decisions, and what each book still owes, in `decisions.toml`.
 
-**`PROCESS.md` is the book lifecycle**: stages 0-10 from intake to release, who decides at each,
+**`PROCESS.md` is the book lifecycle**: stages 0-10 from intake to release (11: a printed edition locked until a reprint), who decides at each,
 and the exit checklist that must pass before the next stage, plus the flows for editor questions,
 rule changes and colophon changes. Every worker brief follows `.claude/skills/BRIEF-TEMPLATE.md`;
 every PR body follows `.github/pull_request_template.md` (questions for the editor go on Vikunja
@@ -184,6 +184,17 @@ records the date and commit in `books/publishing.toml` (`--clear` takes it
 back), `./fgb release` shows "ready to sign since …", or "changed since" if
 the book's folder has moved on, and the site's unsigned preview
 (`npm run build:unsigned`) marks the book "Ready to sign".
+
+**Locked editions** (the editor, 2026-12-10; colophon 0.80.0; PROCESS.md stage 11): once an
+edition is printed, `./fgb release lock BOOK [--modern] --reason "printed: Lulu revision N"` records
+`locked` and `locked_reason` under its unit in `books/publishing.toml`; `./fgb release unlock BOOK
+[--modern]` takes them out. A locked edition takes no edits, ebook included, until a reprint: `sign`
+refuses it (whole or point), `./fgb release` shows "locked since DATE (N pending edits)", the
+`releases` workflow warns on a PR touching its files, and `make` carries its last signed version.
+Fixes found meanwhile go in `books/pending-edits/<author>--<book>.toml` (README there), not the
+chapters; at unlock they are applied in one PR and the editor signs a whole version and reprints.
+Locking also marks the edition ready for audio (`audioReady` in `site.json`, as `audio_ready = true`
+does); unlocking turns that off.
 
 **Downloads on R2** (the editor, 2026-11-23; through the Worker from 2026-12-06): the PDFs,
 EPUBs, covers and print-ready zips go to the Cloudflare R2 bucket under their release names, and

@@ -4,7 +4,7 @@
 
 ## Stage and gate output
 
-<!-- The PROCESS.md stage this PR closes (0-10, or flow B / C), and the output of the commands its
+<!-- The PROCESS.md stage this PR closes (0-11, or flow B / C), and the output of the commands its
      checklist names (./fgb check, ./fgb release, ./fgb build warnings, skill scripts), trimmed to
      the result lines. Say which proofread recipe ran (GPU / Sonnet / sample read), the model and
      seed, and the counts. -->

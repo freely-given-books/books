@@ -20,3 +20,10 @@ jobs:
       - uses: astral-sh/setup-uv@v6
       - name: ./fgb release
         run: ./fgb release
+      # a PR touching a locked edition (printed; no edits until a reprint) warns,
+      # naming the lock: its fixes belong in books/pending-edits/ (PROCESS.md)
+      - name: locked editions
+        if: github.event_name == 'pull_request'
+        run: >
+          FGB_LIBRARY="$PWD" uv run --quiet --locked --project colophon
+          python .github/scripts/locked_editions.py "origin/${{ github.base_ref }}"

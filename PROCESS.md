@@ -292,6 +292,30 @@ site, clean, print and epub only.)
 - **Close:** Signing card to Done (bucket 52), ticked; the book's Nextcloud `drafts/<book>/` folder
   removed; `decisions.toml` "applied" lists updated; the handoff note replaced, not appended.
 
+## Stage 11. Locked edition (after a print), pending edits, reprint
+
+The editor, 2026-12-10: once a paperback is printed, an edition may be **locked**: "stop editing
+this book until it gets enough errors that it gets a worthy update", ebooks included. Per edition
+(Classic and Modern are separate units and Lulu books).
+
+- **Lock:** after the print is made (Lulu revision N on sale), on E's word, A runs
+  `./fgb release lock BOOK [--modern] --reason "printed: Lulu revision N"` (colophon 0.80.0): it
+  writes `locked` (the date) and `locked_reason` under the unit in `books/publishing.toml` (outside
+  the book folders: no re-sign), and A commits it in a small PR. Only a signed edition can be locked.
+  A locked edition is **ready for audio**: site.json sends `"audioReady": true` from the next release
+  (so lock before sending Michael a book to record).
+- **While locked:** `./fgb release` shows "locked since DATE (N pending edits)"; `sign` refuses it,
+  whole or point version; a release carries its last signed version (frozen files), as before. A fix
+  found meanwhile (a reader's note, a proofread, a rule change by flow B) goes into
+  `books/pending-edits/<author>--<book>.toml` as an `[[edit]]` entry, not into the chapters (README
+  there). A PR that touches a locked edition's files gets a warning from the `releases` workflow
+  naming the lock. A slip so bad it cannot wait (a wrong word that changes doctrine) is a card for E.
+- **Reprint:** when E judges the list worth a reprint, A runs `./fgb release unlock BOOK [--modern]`,
+  applies every entry for that edition in one PR (deleting them from the file; the edits go through
+  the usual proofread and stages 5-6 as their size needs), and E signs a whole version (vN+1, a new
+  Lulu revision). Then the edition may be locked again. Unlocking turns `audioReady` off: tell
+  books.freely.giving that a recording must follow the new wording.
+
 ---
 
 ## Flow A. Editor questions
