@@ -25,3 +25,9 @@ url = "https://archive.org/details/bim_early-english-books-1641-1700_questions-a
 [[witness]]
 description = "The Works of John Bunyan, ed. George Offor (Glasgow: Blackie, 1853-55), vol. 2, archive.org scan and Project Gutenberg's transcription (#6047); for words lost in the film's gutter and to check misprints and references"
 url = "https://archive.org/details/worksofjohnbunya02buny"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (john-bunyan/the-seventh-day-sabbath/modern/vN: ./fgb release sign BOOK --modern).
+[modern]
+# The Classic version whose text it follows (the Classic is not signed yet: its first version).
+based_on = "v1"
