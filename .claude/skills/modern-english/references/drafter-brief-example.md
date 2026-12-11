@@ -138,7 +138,7 @@ head changed); no straight quotes: `grep -n "[\"']" chapters/modern/*.typ`; no a
 Before drafting each passage (rules 2.6, 3.10–3.12, 4.5, 5.6, 5.7; the editor, 2026-12-06, #234): list the
 words the prose quotes back from a Bible text, hymn or allusion and keep them the same in both (the refrain
 check); repeat a word the author repeats; leave current words alone (therefore/hence/then stay at his
-conclusions); archaic "even" → "in the same way" / "that is" / "just as"; want → need only where it means lack;
+conclusions: a sentence or clause he opens with "Therefore", "Wherefore" or "Hence" keeps "Therefore"/"Hence"/"Thus", never "So" or "That is why"; check.py flags each one lost); archaic "even" → "in the same way" / "that is" / "just as"; want → need only where it means lack;
 mark you⁺ inside quotations too; no "…" inside a Scripture quotation.
 
 ## Reply
