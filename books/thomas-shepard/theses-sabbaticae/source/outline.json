@@ -1,0 +1,13 @@
+{
+ "files": [
+  "preface.typ",
+  "part-1-morality.typ",
+  "part-2-change.typ",
+  "part-3-beginning.typ",
+  "part-4-sanctification.typ"
+ ],
+ "overrides": {
+  "part-1-morality.typ:3\\. The law being principally revealed, ": 1,
+  "part-1-morality.typ:4\\. That so the true preaching and minis": 2
+ }
+}

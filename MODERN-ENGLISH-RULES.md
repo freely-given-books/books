@@ -308,6 +308,8 @@ Reviewers and correction passes do not reopen these; a finding against one is no
 - The author's own slips stay in both editions, as printed: Watson's "Corinthians" for the
   Macedonians (2 Cor 8:3, A Divine Cordial ch. 7); Owen's "the deceit of sin" (Indwelling Sin
   ch. 10), though "desert" may be meant. Only printers' errors and wrong references are corrected.
+- Titles before names follow the Classic exactly: "Master" stays Master, "Mr." stays Mr.; an abbreviated
+  "M." before a name is written out as "Master" (the editor, 2026-12-10, Theses Sabbaticae).
 
 ## 7a. The meaning audit (every book, before the editor's read)
 
