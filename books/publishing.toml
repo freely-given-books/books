@@ -22,6 +22,11 @@
 #         books.freely.giving to record as an audiobook (site.json "audioReady"; any
 #         later text change means re-recording). Unset: false, as every book is now
 #         (card #236, 2026-12-07). A Modern English edition has its own, never its book's.
+#   locked  the date the editor locked this edition (./fgb release lock BOOK [--modern]
+#         --reason TEXT, the editor 2026-12-10): printed, no edits (ebook included) until
+#         enough fixes in books/pending-edits/ deserve a reprint; sign refuses it, and it is
+#         ready for audio as audio_ready = true is. ./fgb release unlock takes it out.
+#   locked_reason  why, e.g. "printed: Lulu revision 2"
 #   tags  the site's tags; unset = ["classic"]
 #   The site's sync uses year, description and tags only for a book new to the
 #   site (the owner's own values win after that), so a book should have them
@@ -91,6 +96,13 @@ year = 1665
 description = "Written in Bedford jail, Bunyan's treatise on Paul's hope, that there shall be a resurrection of the dead, both of the just and unjust. He proves the rising of the body from Scripture, shows how the saints will rise and give their account and the wicked come out of their graves, and then sets the great judgment before the reader: the books opened, the witnesses heard, the sentence passed, and the final end of all things."
 note = "New book by John Bunyan (already on the site). The text is the 1665 first edition (EEBO-TCP A30200), checked against the page images."
 
+["john-bunyan/the-seventh-day-sabbath"]
+# year: the 1685 printing (London, for Nath. Ponder), the only one in Bunyan's lifetime; his
+# address to the reader is not dated
+year = 1685
+description = "Bunyan's answer to those who would bring the Jewish seventh-day Sabbath back upon the churches, put as five questions: whether the seventh day is known by the light of nature, whether it was kept before Moses, whether the Gentiles were bound by it, whether it fell with the other ceremonies, and what day Christians are to keep. He shows from the resurrection, the meetings of the first churches, Pentecost and the collections for the saints that the first day of the week, the Lord's day, is the Christian Sabbath."
+note = "New book by John Bunyan (already on the site). The text is the 1685 printing (EEBO-TCP A30197), checked against the page images."
+
 ["richard-sibbes/the-bruised-reed"]
 # year: first printed in 1630; this edition's text is the 1635 printing, Sibbes's last revision
 # (the enlarged text of 1631 with later touches); neither the epistle nor the preface is dated
@@ -122,6 +134,10 @@ year = 1665
 description = "\"But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret; and thy Father which seeth in secret shall reward thee openly.\" — Matthew 6:6\n\nBrooks wrote this treatise because he could find no other. He asked old disciples whether they had ever heard one sermon on closet prayer among the thousands they had heard, or read any book on it, and they answered no. So he set himself to the neglected duty, and pressed it home with twenty arguments: that the most eminent saints have been most in secret prayer, that Christ Himself much exercised it, that it distinguishes the Christian from the hypocrite, that in secret we may freely unbosom our souls to God, that secret duties shall have open rewards, and that \"every man is that really which he is secretly. There are many that sweat upon the stage that are key-cold in their closets.\"\n\nThe second half is all application — searching words for those who neglect closet prayer, answers to the six objections men commonly raise against it (we have much business, we are servants with no time of our own, we lack the gifts others have, God already knows our wants, we have no convenient place, our weaknesses shut us up), and eleven particulars of counsel for praying well in secret.\n\nSet from Thomas Brooks's The Privy Key of Heaven (1665) and lightly modernized."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 lulu = "https://www.lulu.com/shop/thomas-brooks-and-courtney-hicks/the-secret-key-of-heaven/paperback/product-65dnrmr.html"
+
+["william-gouge/the-sabbaths-sanctification"]
+year = 1641
+description = "William Gouge's short catechism on keeping the Lord's day, taught for years in his own household: why the Sabbath is moral, how all its hours are to be spent in duties of piety and mercy, why the Lord's day is the Christian's Sabbath, the errors about it, and thirteen motives to keep it holy."
 
 ["william-gouge/domestical-duties"]
 year = 1622
@@ -276,3 +292,17 @@ note = "New author on the site: Benjamin Keach (1640-1704). A public-domain port
 
 ["john-owen/indwelling-sin/modern"]
 description = "Owen on Romans 7:21, “I find then a law, that, when I would do good, evil is present with me”: the power and deceit of the sin that remains in believers, and how it works against the law and grace of God in them."
+
+["john-owen/a-day-of-sacred-rest"]
+# year: the 1671 first edition (London, for Nathaniel Ponder); To the Reader is dated "Jan. 11.
+# 1670", the year reckoned from Lady Day (the second edition of 1671 dates it 1671)
+year = 1671
+description = "Owen's treatise on the Sabbath, written for his commentary on Hebrews and published first on its own. In six exercitations he traces the names of a day of sacred rest, its origin at the creation of the world, the law of nature and of the fourth commandment that requires it, the Jewish Sabbath and its end, and the Lord's day, the first day of the week, founded on Christ's resurrection and rest from his works; the last gives practical directions for keeping it, steering between Pharisaic rigor and careless liberty.\n\nThe 1671 London first edition."
+
+["thomas-shepard/theses-sabbaticae"]
+# year: first printed in 1649 (London, quarto); this edition's text is the 1650 octavo, a new
+# setting of the same text (Shepard died in August 1649, so neither is his revision), with the
+# 1649 deciding the 1650's misprints; the preface is not dated
+year = 1649
+description = "Thomas Shepard of Cambridge, New England, on the fourth commandment, in numbered theses first preached as sermons to his congregation. He argues that a seventh part of our time is owed to God by a moral and perpetual law, not a ceremony of Moses; that the Sabbath was rightly changed to the first day of the week, the Lord's day of Christ's resurrection; that the day begins at evening; and how it is to be kept holy. Along the way he takes up whether the moral law is a rule of life to the believer, against the antinomians of his day.\n\nThe 1650 London printing, with the 1649 first printing deciding its misprints."
+note = "New author on the site: Thomas Shepard (1605-1649), pastor at Cambridge, Massachusetts. The text is the 1650 octavo, the EEBO-TCP transcription checked against its page images, with the 1649 first printing as the witness for misprints."

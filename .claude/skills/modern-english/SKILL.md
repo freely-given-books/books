@@ -222,7 +222,7 @@ gives the second reading, and opus or fable drafts and judges. Pass `model` and 
 | Script | Does |
 |---|---|
 | `slice.py`, `join.py` | slices in book order (long chapters cut at headings) and back, by `plan.json` |
-| `check.py` | one slice or book: paragraph and mark counts, references, notes, length, archaic forms (VERSE=1 for verse) |
+| `check.py` | one slice or book: paragraph and mark counts, references, notes, length, archaic forms, lost conclusions (Therefore/Hence → "So", rules §3.10) (VERSE=1 for verse) |
 | `harmonize.py` | LORD, Holy Spirit, quotes, headings after the join |
 | `audit-pairs.py` | `pairs.jsonl` + `pairs-<file>.md`, in book order |
 | `lint.py` | whole-book mechanical checks |

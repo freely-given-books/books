@@ -169,7 +169,9 @@ them too; for what the uneducated can understand is no less appealing to the edu
     and **therefore, hence, then** stay at his conclusions (not "So"; 2.2 is for the joining words of
     an old period). Replace only what is obsolete or misleading (3.2, 3.6). Morning by Morning,
     January: eight conclusions had become "So", and scabbard → sheath, hastens → hurries (the editor,
-    2026-12-06, #234, from the Morning by Morning January sample).
+    2026-12-06, #234, from the Morning by Morning January sample); Theses Sabbaticae, 13 more found by the Fable pass, 2026-12-10). `check.py` flags each
+    paragraph where a sentence or clause opening with therefore/wherefore/hence comes through without
+    therefore/hence/thus, so drafters fix it before handing in.
 11. **Archaic "even".** "even so" (= in the same way) → "in the same way"; "even X" (= namely) →
     "that is, X" or "X itself"; "even as" → "just as". Today "even so" reads as "nevertheless" (the
     editor, 2026-12-06, #234, from the Morning by Morning January sample).
@@ -308,6 +310,8 @@ Reviewers and correction passes do not reopen these; a finding against one is no
 - The author's own slips stay in both editions, as printed: Watson's "Corinthians" for the
   Macedonians (2 Cor 8:3, A Divine Cordial ch. 7); Owen's "the deceit of sin" (Indwelling Sin
   ch. 10), though "desert" may be meant. Only printers' errors and wrong references are corrected.
+- Titles before names follow the Classic exactly: "Master" stays Master, "Mr." stays Mr.; an abbreviated
+  "M." before a name is written out as "Master" (the editor, 2026-12-10, Theses Sabbaticae).
 
 ## 7a. The meaning audit (every book, before the editor's read)
 

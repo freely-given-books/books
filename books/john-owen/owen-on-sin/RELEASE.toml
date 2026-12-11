@@ -11,11 +11,11 @@ summary = "Owen's Of Temptation (1658) and The Mortification of Sin (1656) in on
 
 [[book]]
 book = "john-owen/of-temptation"
-version = "v3"
+version = "v3.1"
 
 [[book]]
 book = "john-owen/the-mortification-of-sin"
-version = "v4"
+version = "v4.1"
 
 # The Modern English edition of this volume: a paperback of its own, made from the
 # books' Modern English editions (its -modern print file), signed off on its own

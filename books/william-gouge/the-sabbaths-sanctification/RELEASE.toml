@@ -1,0 +1,29 @@
+# Release record of The Sabbath’s Sanctification: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, william-gouge/the-sabbaths-sanctification/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "William Gouge's The Sabbath's Sanctification (1641), a catechism of 83 questions on the morality of the Sabbath, the duties of the Lord's day, its proofs, the aberrations about it and the motives to keep it, in modern spelling from the EEBO-TCP transcription of the 1641 printing, checked against its page images."
+
+[[source]]
+file = "source/A41671.tcp.xml"
+description = "EEBO-TCP A41671: The Sabbaths Sanctification (London, G. M. for Joshua Kirton and Thomas Warren, 1641; Wing G1395)"
+url = "https://github.com/textcreationpartnership/A41671"
+sha256 = "63c43917ef1847f318a995ab7ccba16df392424df827db849564e877ac9f75d6"
+
+[[source]]
+file = "source/A41671.supplied.xml"
+description = "The transcription's keying slips corrected to the 1641 page, each read on the page images (the TCP file untouched)"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_the-sabbaths-sanctificat_gouge-william_1641"
+sha256 = "bc319b7c5513db2f475f63bb02be8c193008780ae3388c351af846579a9f8d58"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The 1641 printing, the Union Theological Seminary copy the TCP was keyed from, on archive.org filmed twice: local OCR (Kraken and Tesseract) of both filmings collated with the TCP, and the numbering, gaps and doubtful words read on the page images"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_the-sabbaths-sanctificat_gouge-william_1641"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (william-gouge/the-sabbaths-sanctification/modern/vN: ./fgb release sign BOOK --modern).
+[modern]
+# The Classic version whose text it follows (the Classic is not signed yet: its first version).
+based_on = "v1"

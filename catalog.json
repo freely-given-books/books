@@ -1,6 +1,6 @@
 {
-  "release": "2026.12.08.2",
-  "colophon": "0.77.2",
+  "release": "2026.12.11",
+  "colophon": "0.80.1",
   "books": [
     {
       "book": "1689-baptist-confession/1689-baptist-confession",
@@ -777,8 +777,8 @@
         },
         {
           "name": "morning-and-evening-v1-daily.html",
-          "bytes": 1525760,
-          "sha256": "25e6d5cd27db6c589713545741146418bf53d8bd34969635a47d3b4c003f771d"
+          "bytes": 1525680,
+          "sha256": "04d87c8d24ee21cdbd66e22178660dbdd779ae790c79af46f6cd5e6690396daf"
         },
         {
           "name": "morning-and-evening-v1-cover-vol-1-back.webp",
@@ -902,8 +902,8 @@
         },
         {
           "name": "morning-and-evening-v1-modern-daily.html",
-          "bytes": 1530148,
-          "sha256": "86a56c24115abab9c4a54c7c8b6b1e0a8c302760fca3c813510d33e705fafe61"
+          "bytes": 1530068,
+          "sha256": "dd96352bc154e71b2d1b4ca072c1354fbd73000b14f06c63f81548ee67ce46e8"
         },
         {
           "name": "morning-and-evening-v1-cover-vol-1-modern-back.webp",
@@ -944,15 +944,15 @@
       "folder": "grace-abounding",
       "title": "Grace Abounding to the Chief of Sinners",
       "author": "John Bunyan",
-      "version": "v3",
+      "version": "v3.1",
       "lulu_revision": 3,
       "summary": "Bunyan's Grace Abounding to the Chief of Sinners in the words and italics of the sixth edition (1688), the last printed in his lifetime, newly transcribed from the page images, in modern spelling, with the passages that edition cut kept from the first (1666).",
       "signed_off": {
-        "tag": "john-bunyan/grace-abounding/v3",
-        "commit": "2e1a14cd758b09d30d567d22ac9be7ddedcdec03",
-        "date": "2026-11-18",
+        "tag": "john-bunyan/grace-abounding/v3.1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
         "signer": "Courtney",
-        "note": "",
+        "note": "Print: the same as v3, page for page (Lulu revision 3).",
         "signature_verified": true
       },
       "carried": false,
@@ -996,11 +996,11 @@
       "coverage": {
         "words": 44253,
         "form": 3659,
-        "grammar": 22,
+        "grammar": 20,
         "wording": 1413,
         "added": 307,
         "removed": 439,
-        "by_editor": 6810,
+        "by_editor": 6809,
         "by_machine": 193,
         "gaps": 0,
         "restored": 0,
@@ -1012,8 +1012,22 @@
         "grammar_pct": 0.0,
         "wording_pct": 3.2
       },
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": "adopted from R2"
+      },
       "files": [
+        {
+          "name": "grace-abounding-v3-cover-front.png",
+          "bytes": 1798498,
+          "sha256": "7bb312400205b7f7a50425d6ffeb061620bb250bc0bb6234aa1950b0a3a69c6c"
+        },
+        {
+          "name": "grace-abounding-v3.1.epub",
+          "bytes": 2095468,
+          "sha256": "003149a9ecac38431fbb2ede9bb33e2996e160e9c1134c829f7f65b5ae9b8010"
+        },
         {
           "name": "grace-abounding-v3.pdf",
           "bytes": 900752,
@@ -1037,24 +1051,14 @@
           }
         },
         {
-          "name": "grace-abounding-v3-cover-front.png",
-          "bytes": 1798498,
-          "sha256": "7bb312400205b7f7a50425d6ffeb061620bb250bc0bb6234aa1950b0a3a69c6c"
+          "name": "grace-abounding-v3.1-reader.html",
+          "bytes": 2927502,
+          "sha256": "c17b0fbd2f9b52e26f3bb28533c1b5a6b8194f1e8d1c4096247a25db6b9469ae"
         },
         {
-          "name": "grace-abounding-v3.epub",
-          "bytes": 2095384,
-          "sha256": "b2749ce8bfd36189973f5a8d076fcd265d5896232422748a599aaa3e3fd20187"
-        },
-        {
-          "name": "grace-abounding-v3-reader.html",
-          "bytes": 2927249,
-          "sha256": "eb6baeaff0eb97840312b95d3eb5cc487a6b39157995e6b4c614260363ff30cd"
-        },
-        {
-          "name": "grace-abounding-v3-compare.html",
-          "bytes": 2132433,
-          "sha256": "bb9224df3713da0db014a8dbb695b452d64dc1c54bdefc8e1396ce1f94fbd737"
+          "name": "grace-abounding-v3.1-compare.html",
+          "bytes": 2132173,
+          "sha256": "9952e755d2e1cf64c6ce19636e1e3d49ef8b1af708a716a88f28368ff219db59"
         },
         {
           "name": "grace-abounding-v3-cover-back.webp",
@@ -1569,6 +1573,216 @@
           "name": "the-resurrection-of-the-dead-v1-cover-modern-front.webp",
           "bytes": 145326,
           "sha256": "4845ca4decda86f0e51d6f8bb6ff22a25c87925293099b3b6fd491f05ba8dccf"
+        }
+      ]
+    },
+    {
+      "book": "john-bunyan/the-seventh-day-sabbath",
+      "unit": "john-bunyan/the-seventh-day-sabbath",
+      "edition": "classic",
+      "folder": "the-seventh-day-sabbath",
+      "title": "Questions about the Nature and Perpetuity of the Seventh-Day Sabbath",
+      "author": "John Bunyan",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Bunyan's Questions about the Nature and Perpetuity of the Seventh-Day Sabbath in the words and italics of the 1685 printing, the only one in his lifetime: the EEBO-TCP transcription checked against the page images, its slips and gaps read from the page, in modern spelling.",
+      "signed_off": {
+        "tag": "john-bunyan/the-seventh-day-sabbath/v1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [
+        {
+          "file": "source/A30197.tcp.xml",
+          "description": "EEBO-TCP A30197: Questions about the Nature and Perpetuity of the Seventh-day-Sabbath (London: for Nath. Ponder, 1685; Wing B5587), keyed from the British Library copy (EEBO image set 48479): source/SOURCES.md",
+          "url": "https://github.com/textcreationpartnership/A30197",
+          "sha256": "515d095ac942d238cb223ee3584baf5defe6d5f62917f5a22f74cb8475f86276"
+        },
+        {
+          "file": "source/A30197.supplied.xml",
+          "description": "Our corrections to the transcription (CC0): 23 places where the TCP differs from the 1685 page, each read on the page image of the same British Library copy, with its evidence",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_questions-about-the-natu_bunyan-john_1685",
+          "sha256": "e49ad706b5e193be72ca7ab4a0aabe346a862edb52b09432c7d87a1bdcbba481"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The 1685 printing, EEBO microfilm of the British Library copy (archive.org, 157 page images), read with Kraken and Tesseract and collated with the TCP; every gap filled and every candidate read from it: source/SOURCES.md",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_questions-about-the-natu_bunyan-john_1685"
+        },
+        {
+          "description": "The Works of John Bunyan, ed. George Offor (Glasgow: Blackie, 1853-55), vol. 2, archive.org scan and Project Gutenberg's transcription (#6047); for words lost in the film's gutter and to check misprints and references",
+          "url": "https://archive.org/details/worksofjohnbunya02buny"
+        }
+      ],
+      "coverage": {
+        "words": 24312,
+        "form": 2245,
+        "grammar": 1,
+        "wording": 90,
+        "added": 37,
+        "removed": 42,
+        "by_editor": 791,
+        "by_machine": 1906,
+        "gaps": 20,
+        "restored": 20,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 90.4,
+        "form_pct": 9.2,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.4
+      },
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-seventh-day-sabbath-v1-cover-front.png",
+          "bytes": 442156,
+          "sha256": "37d18d5ad13a319987898d624e8bdf1edd69cf6f6b7a696ceb9df82d3577d3f2"
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1-cover.pdf",
+          "bytes": 931864,
+          "sha256": "38ef4ebf686fa88e9bbcb0dc663413612b2981291aa67a3a0355af6a80288ed5",
+          "wrap": {
+            "spine": 0.218,
+            "color": "#9a5a1e",
+            "back": "the-seventh-day-sabbath-v1-cover-back.webp",
+            "spine_image": "the-seventh-day-sabbath-v1-cover-spine.webp",
+            "front": "the-seventh-day-sabbath-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1.epub",
+          "bytes": 698472,
+          "sha256": "73a5515bbe3b60c20f4fac9a8cc58d1104c5c230ed7416b449b2a0824ba61733"
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1.pdf",
+          "bytes": 763021,
+          "sha256": "e9a82499abddfab9687ebdc7692bdf3a23e0f93bc7ab4801564a4df8daf9b5f0",
+          "print": {
+            "pages": 70,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1-reader.html",
+          "bytes": 1024343,
+          "sha256": "b1ba780177e0810f98c65cebc592ed526d58a79b83bd184faae1e1c3679e95ad"
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1-compare.html",
+          "bytes": 930843,
+          "sha256": "7e7be03c4cc9621da2dfd4bf98fd8fa6a8ba088524fb5cc39648f0e0934d2fdd"
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1-cover-back.webp",
+          "bytes": 51686,
+          "sha256": "86424f30ed99b1135ce1e995508e2bd4e5cd8879da02aefa38ec10d8599bc040"
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1-cover-spine.webp",
+          "bytes": 200,
+          "sha256": "a8bd8b1944c0d3e3e9a08a91e7663e04d7cf22dfc637ad9df6a0ac8755ae631c"
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1-cover-front.webp",
+          "bytes": 78592,
+          "sha256": "3e32dc22943352a8aaf0258a874bc13f5eac993d3ca3541697f37d99acaddc29"
+        }
+      ]
+    },
+    {
+      "book": "john-bunyan/the-seventh-day-sabbath",
+      "unit": "john-bunyan/the-seventh-day-sabbath/modern",
+      "edition": "modern",
+      "folder": "the-seventh-day-sabbath",
+      "title": "Questions about the Nature and Perpetuity of the Seventh-Day Sabbath (Modern English)",
+      "author": "John Bunyan",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Bunyan's Questions about the Nature and Perpetuity of the Seventh-Day Sabbath in the words and italics of the 1685 printing, the only one in his lifetime: the EEBO-TCP transcription checked against the page images, its slips and gaps read from the page, in modern spelling.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "john-bunyan/the-seventh-day-sabbath/modern/v1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (john-bunyan/the-seventh-day-sabbath/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-seventh-day-sabbath-v1-cover-modern-front.png",
+          "bytes": 444185,
+          "sha256": "76dbc590aba9647c40067de29d8a3efa199d6cd6d74a38aa5c7c8f5b32578b65"
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1-cover-modern.pdf",
+          "bytes": 932601,
+          "sha256": "12065a87256e44d5c81df5233c5351eb05756024c7a8f09509de32f04df37fb2",
+          "wrap": {
+            "spine": 0.218,
+            "color": "#9a5a1e",
+            "back": "the-seventh-day-sabbath-v1-cover-modern-back.webp",
+            "spine_image": "the-seventh-day-sabbath-v1-cover-modern-spine.webp",
+            "front": "the-seventh-day-sabbath-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1-modern.epub",
+          "bytes": 700653,
+          "sha256": "8e51cd0935ca676ec7f30550193bc8e1335d4cbb9f78a0aebddcd1bbd896b3c7"
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1-modern.pdf",
+          "bytes": 760659,
+          "sha256": "5a4c60589de975dd4453872e5313d8575e2f0d974601054acf5bcbc5cd6cc336",
+          "print": {
+            "pages": 70,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1-modern-reader.html",
+          "bytes": 1027051,
+          "sha256": "ea6247981433f980b50c14e12f36ea75b24c972c9f11f981fce178bdc10af2b6"
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1-cover-modern-back.webp",
+          "bytes": 49716,
+          "sha256": "fd100fcb913c7b3d2b57149675833cb65ac608276f1cd84a3b9a97df43b6be9e"
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1-cover-modern-spine.webp",
+          "bytes": 200,
+          "sha256": "a8bd8b1944c0d3e3e9a08a91e7663e04d7cf22dfc637ad9df6a0ac8755ae631c"
+        },
+        {
+          "name": "the-seventh-day-sabbath-v1-cover-modern-front.webp",
+          "bytes": 79604,
+          "sha256": "c8614f335f0e617b78a978eb77545fb24c51aebe6d9f70eb8e168d6c6066cb82"
         }
       ]
     },
@@ -2353,21 +2567,235 @@
       ]
     },
     {
+      "book": "john-owen/a-day-of-sacred-rest",
+      "unit": "john-owen/a-day-of-sacred-rest",
+      "edition": "classic",
+      "folder": "a-day-of-sacred-rest",
+      "title": "A Day of Sacred Rest",
+      "author": "John Owen",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "John Owen's Exercitations concerning the name, original, nature, use and continuance of a day of sacred rest (1671), six exercitations on the Sabbath from its institution at creation to the Lord's day, written for his commentary on Hebrews; in modern spelling from the EEBO-TCP transcription of the 1671 London first edition, checked against its page images, with every Greek and Hebrew passage the transcription lacked read from the page.",
+      "signed_off": {
+        "tag": "john-owen/a-day-of-sacred-rest/v1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [
+        {
+          "file": "source/A53694.tcp.xml",
+          "description": "EEBO-TCP A53694: Exercitations Concerning the Name, Original, Nature, Use, and Continuance of a Day of Sacred Rest (London, R. W. for Nath. Ponder, 1671; Wing O751)",
+          "url": "https://github.com/textcreationpartnership/A53694",
+          "sha256": "3821f0769c8a409495e1e5bf8171976c6ebe76a6d7b506165c20db6d516974c6"
+        },
+        {
+          "file": "source/A53694.supplied.xml",
+          "description": "The transcription's keying slips corrected to the 1671 page, each read on the page images (the TCP file untouched)",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_exercitations-concerning_owen-john_1671_0",
+          "sha256": "e37d1cc1ff2ef4b7e5dbf3d228a20681b6f9068a5f99d4f955faf3d572382aec"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The 1671 first edition, the Union Theological Seminary copy the TCP was keyed from (EEBO film): local OCR (Kraken and Tesseract) collated with the TCP, every candidate and all 234 gaps (218 of them Greek or Hebrew) read on the page images",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_exercitations-concerning_owen-john_1671_0"
+        },
+        {
+          "description": "The second edition (London, 1671), a page-for-page resetting with no revision found: a check on hard readings and the Greek and Hebrew",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_exercitations-concerning_owen-john_1671"
+        },
+        {
+          "description": "The Works of John Owen, ed. William H. Goold, vol. 19 (Edinburgh, 1854): a cross-check for the Greek and Hebrew and the outline",
+          "url": "https://archive.org/details/worksofjohnowend0019owen"
+        }
+      ],
+      "coverage": {
+        "words": 104783,
+        "form": 13748,
+        "grammar": 15,
+        "wording": 450,
+        "added": 16,
+        "removed": 192,
+        "by_editor": 1798,
+        "by_machine": 11769,
+        "gaps": 232,
+        "restored": 232,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 86.4,
+        "form_pct": 13.1,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.4
+      },
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "a-day-of-sacred-rest-v1.epub",
+          "bytes": 492939,
+          "sha256": "99904e480a2b3e5a2845c7ad2e98032e4aefde6886de00ccbe5af82f916d952e"
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1.pdf",
+          "bytes": 2484463,
+          "sha256": "4ce12984441cb4f995cb68ecf06b271ddb984daaaa1d0e65c978e2682824ab33",
+          "print": {
+            "pages": 285,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-cover-front.png",
+          "bytes": 76116,
+          "sha256": "0adecf09084ca1b889d917f12f511d94b5673b5d9e6f0a88b48a54f66077a31f"
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-cover.pdf",
+          "bytes": 130672,
+          "sha256": "853a2d59b6bcb8d302c8e2a9510c6731101e892129aa7cb9d2cabdd0cf939b91",
+          "wrap": {
+            "spine": 0.702,
+            "color": "#ebd9d2",
+            "back": "a-day-of-sacred-rest-v1-cover-back.webp",
+            "spine_image": "a-day-of-sacred-rest-v1-cover-spine.webp",
+            "front": "a-day-of-sacred-rest-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-reader.html",
+          "bytes": 1046489,
+          "sha256": "9995ece3dddba25163a8f3792319fe76fd44c24e3020783d8941d1932b1adf77"
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-compare.html",
+          "bytes": 4338255,
+          "sha256": "610d82acd3617fa624da9e919f864cb9506ad9fba84cc876ce8361cdfc4f265b"
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-cover-back.webp",
+          "bytes": 22168,
+          "sha256": "fe55dd59b6b2a8af1585447156fa752a4d4cb5456318f7bce715c5f92f5558bb"
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-cover-spine.webp",
+          "bytes": 6594,
+          "sha256": "0788906a1e46f984e4146fc941f53d817da1b78dcf98870764c9a4e27ec11d8a"
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-cover-front.webp",
+          "bytes": 30826,
+          "sha256": "2742622c759e5bae0523c91b997f9da16b229a3b5dd03d04eba64c18d446594d"
+        }
+      ]
+    },
+    {
+      "book": "john-owen/a-day-of-sacred-rest",
+      "unit": "john-owen/a-day-of-sacred-rest/modern",
+      "edition": "modern",
+      "folder": "a-day-of-sacred-rest",
+      "title": "A Day of Sacred Rest (Modern English)",
+      "author": "John Owen",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "John Owen's Exercitations concerning the name, original, nature, use and continuance of a day of sacred rest (1671), six exercitations on the Sabbath from its institution at creation to the Lord's day, written for his commentary on Hebrews; in modern spelling from the EEBO-TCP transcription of the 1671 London first edition, checked against its page images, with every Greek and Hebrew passage the transcription lacked read from the page.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "john-owen/a-day-of-sacred-rest/modern/v1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (john-owen/a-day-of-sacred-rest/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "a-day-of-sacred-rest-v1-modern.epub",
+          "bytes": 496573,
+          "sha256": "a2aa77a713843fbfdde5aa9bb51bba55b361f35fa681ea28050d77c0c639ffae"
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-modern.pdf",
+          "bytes": 2474803,
+          "sha256": "22a9f1e9d300a80843c395f3b9669d7466ca1f3d831e0880a7c8eb72d55b84af",
+          "print": {
+            "pages": 291,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-cover-modern-front.png",
+          "bytes": 79373,
+          "sha256": "fd1ee9a65af42c582dc82625fe8fe4337cfe88c966efa58b6065d0519c67cf0f"
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-cover-modern.pdf",
+          "bytes": 131982,
+          "sha256": "696dae20f997e6ec8a6437fd8b424f709c51a32ba9c141407955a03f3a07f465",
+          "wrap": {
+            "spine": 0.715,
+            "color": "#ebd8d1",
+            "back": "a-day-of-sacred-rest-v1-cover-modern-back.webp",
+            "spine_image": "a-day-of-sacred-rest-v1-cover-modern-spine.webp",
+            "front": "a-day-of-sacred-rest-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-modern-reader.html",
+          "bytes": 1045525,
+          "sha256": "020a2297e9e19cb18f03a39b4cf1db1a9854357fc2bdba046e18c167a99c317d"
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-cover-modern-back.webp",
+          "bytes": 21174,
+          "sha256": "50fe9ef2f3cbacb5c7170c1aaf6c6fc5b122be8866b1575f7613a7cd518d8d10"
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-cover-modern-spine.webp",
+          "bytes": 6556,
+          "sha256": "93749a28979f4edccc2876e2e8db7be71e1bd05b4ffe52a866a3c2a7496133d4"
+        },
+        {
+          "name": "a-day-of-sacred-rest-v1-cover-modern-front.webp",
+          "bytes": 31856,
+          "sha256": "3eff5a6e63782b2f9a3b8c6dedb1db372222e485022acbe88bda791a869aec9f"
+        }
+      ]
+    },
+    {
       "book": "john-owen/indwelling-sin",
       "unit": "john-owen/indwelling-sin",
       "edition": "classic",
       "folder": "indwelling-sin",
       "title": "Indwelling Sin",
       "author": "John Owen",
-      "version": "v3",
+      "version": "v3.1",
       "lulu_revision": 3,
       "summary": "Owen's Indwelling Sin from the second edition (London, 1675), EEBO-TCP A53712, its gaps restored from the page and the transcription's slips corrected, with the first edition (1668) and Goold's text (1850-53) as witnesses.",
       "signed_off": {
-        "tag": "john-owen/indwelling-sin/v3",
-        "commit": "c5dee0bf4f668d91adb22f81d69459462d91a3b9",
-        "date": "2026-11-22",
+        "tag": "john-owen/indwelling-sin/v3.1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
         "signer": "Courtney",
-        "note": "",
+        "note": "Print: changed since v3 (indwelling-sin.pdf: 1 page(s) differ: 227); not a Lulu revision.",
         "signature_verified": true
       },
       "carried": false,
@@ -2404,13 +2832,13 @@
       ],
       "coverage": {
         "words": 88925,
-        "form": 1662,
-        "grammar": 32,
+        "form": 1661,
+        "grammar": 31,
         "wording": 507,
         "added": 7,
         "removed": 229,
-        "by_editor": 2444,
-        "by_machine": 603,
+        "by_editor": 2443,
+        "by_machine": 602,
         "gaps": 214,
         "restored": 214,
         "open": 0,
@@ -2421,8 +2849,22 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.6
       },
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": "adopted from R2"
+      },
       "files": [
+        {
+          "name": "indwelling-sin-v3-cover-front.png",
+          "bytes": 79351,
+          "sha256": "7ec23a498b4bb1d83cfa8536ba6a14b12e435f4f09ff6c506f4b910224d077a3"
+        },
+        {
+          "name": "indwelling-sin-v3.1.epub",
+          "bytes": 481096,
+          "sha256": "62753e277a23cffda82b4a78ddb74ff47dc3b74afa3ecd42edc6095b7c18ea81"
+        },
         {
           "name": "indwelling-sin-v3.pdf",
           "bytes": 2033253,
@@ -2446,24 +2888,14 @@
           }
         },
         {
-          "name": "indwelling-sin-v3-cover-front.png",
-          "bytes": 79351,
-          "sha256": "7ec23a498b4bb1d83cfa8536ba6a14b12e435f4f09ff6c506f4b910224d077a3"
+          "name": "indwelling-sin-v3.1-reader.html",
+          "bytes": 950519,
+          "sha256": "4c6e10bcde4a8e858877e8a125eb48c9a3bb09b317e10f163979ee2a019eb29d"
         },
         {
-          "name": "indwelling-sin-v3.epub",
-          "bytes": 481014,
-          "sha256": "1f447c8fb30d0e923e507bfd41200fc25ae3b8af7e786b3064afb46b811eb637"
-        },
-        {
-          "name": "indwelling-sin-v3-reader.html",
-          "bytes": 950266,
-          "sha256": "c56235ffc0ce5b5743cd86af1643e8b1feb00ba59958190ad1e69ad978bbbf88"
-        },
-        {
-          "name": "indwelling-sin-v3-compare.html",
-          "bytes": 1952577,
-          "sha256": "665d7567355309175017f885e53ee414fd1a3588c4f04c61b79924a7ebd3070d"
+          "name": "indwelling-sin-v3.1-compare.html",
+          "bytes": 1952111,
+          "sha256": "509be1c517beee56ced91070a6f310163f46c0cf22932acc80578b01bd2a06bf"
         },
         {
           "name": "indwelling-sin-v3-cover-back.webp",
@@ -2569,15 +3001,15 @@
       "folder": "of-temptation",
       "title": "Of Temptation",
       "author": "John Owen",
-      "version": "v3",
+      "version": "v3.1",
       "lulu_revision": 3,
       "summary": "Owen's Of Temptation from the first edition (Oxford, 1658), EEBO-TCP A90277, its printer's errata and the transcription's slips corrected, with Goold's text (1850-53) as the guide to modern wording.",
       "signed_off": {
-        "tag": "john-owen/of-temptation/v3",
-        "commit": "2e1a14cd758b09d30d567d22ac9be7ddedcdec03",
-        "date": "2026-11-18",
+        "tag": "john-owen/of-temptation/v3.1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
         "signer": "Courtney",
-        "note": "",
+        "note": "Print: the same as v3, page for page (Lulu revision 3).",
         "signature_verified": true
       },
       "carried": false,
@@ -2608,13 +3040,13 @@
       ],
       "coverage": {
         "words": 33135,
-        "form": 7926,
+        "form": 7929,
         "grammar": 71,
-        "wording": 1046,
+        "wording": 1044,
         "added": 176,
-        "removed": 338,
-        "by_editor": 6009,
-        "by_machine": 5235,
+        "removed": 337,
+        "by_editor": 6008,
+        "by_machine": 5236,
         "gaps": 10,
         "restored": 10,
         "open": 0,
@@ -2625,8 +3057,22 @@
         "grammar_pct": 0.2,
         "wording_pct": 3.2
       },
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": "adopted from R2"
+      },
       "files": [
+        {
+          "name": "of-temptation-v3-cover-front.png",
+          "bytes": 79394,
+          "sha256": "78ff23618fad4ec3ae63c494a11348650c18f182090291b01288407ccfa6b18b"
+        },
+        {
+          "name": "of-temptation-v3.1.epub",
+          "bytes": 359794,
+          "sha256": "21d021065e84b58ce34ee28e88a7e30f3dcd637fbf39a1e4bb4ba6b8b75d3352"
+        },
         {
           "name": "of-temptation-v3.pdf",
           "bytes": 765774,
@@ -2650,24 +3096,14 @@
           }
         },
         {
-          "name": "of-temptation-v3-cover-front.png",
-          "bytes": 79394,
-          "sha256": "78ff23618fad4ec3ae63c494a11348650c18f182090291b01288407ccfa6b18b"
+          "name": "of-temptation-v3.1-reader.html",
+          "bytes": 605031,
+          "sha256": "0f033b8fc0e101a656dc1dc89323bc449e7bb95ce92d17e99db41f0f6f7dd7c6"
         },
         {
-          "name": "of-temptation-v3.epub",
-          "bytes": 359710,
-          "sha256": "ab42f3951096bb5cb1ad74d8ea57a5ae8ecd88cb7ed40f931b19959fefc14167"
-        },
-        {
-          "name": "of-temptation-v3-reader.html",
-          "bytes": 604778,
-          "sha256": "ec1bbd20b8176b64faf81c09b7ac9a583d7c3917a03316dafe40d117e35e020a"
-        },
-        {
-          "name": "of-temptation-v3-compare.html",
-          "bytes": 3271819,
-          "sha256": "cad13949e0512552a2a8ba887982feb00a7153b6ca115b218c353cc650aa437d"
+          "name": "of-temptation-v3.1-compare.html",
+          "bytes": 3271710,
+          "sha256": "dd86d5fc1f234765ee4cef75634696431fe4949ea9bad606e7b278689177da6b"
         },
         {
           "name": "of-temptation-v3-cover-back.webp",
@@ -2773,15 +3209,15 @@
       "folder": "owen-on-sin",
       "title": "Owen on Sin",
       "author": "John Owen",
-      "version": "v2",
+      "version": "v2.1",
       "lulu_revision": 2,
       "summary": "Owen's Of Temptation (1658) and The Mortification of Sin (1656) in one paperback, Of Temptation first: each is the text of its own edition here, unchanged, with its own ebook and record of every change.",
       "signed_off": {
-        "tag": "john-owen/owen-on-sin/v2",
-        "commit": "241b37a54c0972f031862badb06975ac08701c1f",
-        "date": "2026-11-22",
+        "tag": "john-owen/owen-on-sin/v2.1",
+        "commit": "f391c1f2ad115429f5dc6e9cde6ef3bbd3ac38d9",
+        "date": "2026-12-11",
         "signer": "Courtney",
-        "note": "Made from: Of Temptation v3 (john-owen/of-temptation/v3); The Mortification of Sin v4 (john-owen/the-mortification-of-sin/v4).",
+        "note": "Made from: Of Temptation v3.1 (john-owen/of-temptation/v3.1); The Mortification of Sin v4.1 (john-owen/the-mortification-of-sin/v4.1).\n\nPrint: the same as v2, page for page (Lulu revision 2).",
         "signature_verified": true
       },
       "carried": false,
@@ -2791,13 +3227,13 @@
       "made_from": [
         {
           "book": "john-owen/of-temptation",
-          "version": "v3",
-          "tag": "john-owen/of-temptation/v3"
+          "version": "v3.1",
+          "tag": "john-owen/of-temptation/v3.1"
         },
         {
           "book": "john-owen/the-mortification-of-sin",
-          "version": "v4",
-          "tag": "john-owen/the-mortification-of-sin/v4"
+          "version": "v4.1",
+          "tag": "john-owen/the-mortification-of-sin/v4.1"
         }
       ],
       "coverage": null,
@@ -3134,15 +3570,15 @@
       "folder": "the-mortification-of-sin",
       "title": "The Mortification of Sin",
       "author": "John Owen",
-      "version": "v4",
+      "version": "v4.1",
       "lulu_revision": 4,
       "summary": "Owen's Of the Mortification of Sin in Believers from the second edition (London, 1668), the last in Owen's lifetime, EEBO-TCP A53715, its gaps restored from the page and the transcription's slips corrected, with Goold's text (1850-53) as a witness; and a Modern English edition of it.",
       "signed_off": {
-        "tag": "john-owen/the-mortification-of-sin/v4",
-        "commit": "c5dee0bf4f668d91adb22f81d69459462d91a3b9",
-        "date": "2026-11-22",
+        "tag": "john-owen/the-mortification-of-sin/v4.1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
         "signer": "Courtney",
-        "note": "",
+        "note": "Print: the same as v4, page for page (Lulu revision 4).",
         "signature_verified": true
       },
       "carried": false,
@@ -3180,11 +3616,11 @@
       "coverage": {
         "words": 43857,
         "form": 1309,
-        "grammar": 37,
+        "grammar": 36,
         "wording": 369,
         "added": 10,
         "removed": 116,
-        "by_editor": 1342,
+        "by_editor": 1341,
         "by_machine": 655,
         "gaps": 163,
         "restored": 163,
@@ -3196,8 +3632,22 @@
         "grammar_pct": 0.1,
         "wording_pct": 0.8
       },
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": "adopted from R2"
+      },
       "files": [
+        {
+          "name": "the-mortification-of-sin-v4-cover-front.png",
+          "bytes": 80538,
+          "sha256": "eb41188e1c65400ba0dc17e7d5d947c3fa90f1042d072b3d879bad254605db41"
+        },
+        {
+          "name": "the-mortification-of-sin-v4.1.epub",
+          "bytes": 397553,
+          "sha256": "7c8b0e243b0913152bb3a3dbf675fc93ad385eb1d4b76c7b62c10722695b26d9"
+        },
         {
           "name": "the-mortification-of-sin-v4.pdf",
           "bytes": 1530584,
@@ -3221,24 +3671,14 @@
           }
         },
         {
-          "name": "the-mortification-of-sin-v4-cover-front.png",
-          "bytes": 80538,
-          "sha256": "eb41188e1c65400ba0dc17e7d5d947c3fa90f1042d072b3d879bad254605db41"
+          "name": "the-mortification-of-sin-v4.1-reader.html",
+          "bytes": 699592,
+          "sha256": "faf44e924c1ae57585422f54313d8d10c0971140c0b6d418517e026f58def84f"
         },
         {
-          "name": "the-mortification-of-sin-v4.epub",
-          "bytes": 397469,
-          "sha256": "52f7b4c99bcd2e55764a94de3887af9b6e325be412ef24c20fddd4682beaf86f"
-        },
-        {
-          "name": "the-mortification-of-sin-v4-reader.html",
-          "bytes": 699339,
-          "sha256": "dd050f67ea7e6dc087406fc83b5c5959f953b4d795457c30610c5ad6fe5aee52"
-        },
-        {
-          "name": "the-mortification-of-sin-v4-compare.html",
-          "bytes": 1126287,
-          "sha256": "8e5feb22cb6ae74f32acf106bcf80046c4af6508520ef8549418286f89d05d1b"
+          "name": "the-mortification-of-sin-v4.1-compare.html",
+          "bytes": 1126027,
+          "sha256": "072b8ec83d958f91656c7f0b52c041cd8d5d272529fdd9d03dfb6f168bfc12d0"
         },
         {
           "name": "the-mortification-of-sin-v4-cover-back.webp",
@@ -3645,15 +4085,15 @@
       "folder": "religious-affections",
       "title": "Religious Affections",
       "author": "Jonathan Edwards",
-      "version": "v1",
+      "version": "v1.1",
       "lulu_revision": 1,
       "summary": "Jonathan Edwards's A Treatise Concerning Religious Affections (Boston, 1746), in modern spelling from the Evans-TCP transcription of the first edition; illegible letters restored and transcription slips corrected from the 1746 page images, with the printed errata applied.",
       "signed_off": {
-        "tag": "jonathan-edwards/religious-affections/v1",
-        "commit": "c5dee0bf4f668d91adb22f81d69459462d91a3b9",
-        "date": "2026-11-22",
+        "tag": "jonathan-edwards/religious-affections/v1.1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
         "signer": "Courtney",
-        "note": "",
+        "note": "Print: changed since v1 (religious-affections.pdf: 1 page(s) differ: 177); not a Lulu revision.",
         "signature_verified": true
       },
       "carried": false,
@@ -3688,13 +4128,13 @@
       ],
       "coverage": {
         "words": 181653,
-        "form": 36389,
-        "grammar": 20,
+        "form": 36385,
+        "grammar": 4,
         "wording": 429,
         "added": 16,
         "removed": 30,
-        "by_editor": 5819,
-        "by_machine": 31581,
+        "by_editor": 5802,
+        "by_machine": 31580,
         "gaps": 1377,
         "restored": 1377,
         "open": 0,
@@ -3705,8 +4145,22 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.2
       },
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": "adopted from R2"
+      },
       "files": [
+        {
+          "name": "religious-affections-v1-cover-front.png",
+          "bytes": 525263,
+          "sha256": "9796a61e4843b341f1d6c80a5607d8d91ec5c2be43353bee3a4f6ae6b8309554"
+        },
+        {
+          "name": "religious-affections-v1.1.epub",
+          "bytes": 1103804,
+          "sha256": "024f6ea330589360796d13662041a16f12c2a425159e1d25384853e6460fc2be"
+        },
         {
           "name": "religious-affections-v1.pdf",
           "bytes": 2991406,
@@ -3730,24 +4184,14 @@
           }
         },
         {
-          "name": "religious-affections-v1-cover-front.png",
-          "bytes": 525263,
-          "sha256": "9796a61e4843b341f1d6c80a5607d8d91ec5c2be43353bee3a4f6ae6b8309554"
+          "name": "religious-affections-v1.1-reader.html",
+          "bytes": 2061807,
+          "sha256": "5ef89aa83327a3b5b36c61c5c3ab76f331b2e1f16ed04034736d0e608ee309b1"
         },
         {
-          "name": "religious-affections-v1.epub",
-          "bytes": 1103719,
-          "sha256": "e6fac51d4d8f59b17feca0b503fa3e6a783fe429f6b459b15f6f9c4b23716b78"
-        },
-        {
-          "name": "religious-affections-v1-reader.html",
-          "bytes": 2061553,
-          "sha256": "3defdc586cd48fe2fcfb1ddbb4c110229ad82b91c7886142a7d43f5a6d34338c"
-        },
-        {
-          "name": "religious-affections-v1-compare.html",
-          "bytes": 10648815,
-          "sha256": "300f16116fee2e2e0dac4d8c2db53b16b5ab823553d6e1f96020b9c3c0ce7361"
+          "name": "religious-affections-v1.1-compare.html",
+          "bytes": 10644674,
+          "sha256": "769e4f21b589418970bf55c9c24fa1bac481531fe49711720ded9daac8b0ddc3"
         },
         {
           "name": "religious-affections-v1-cover-back.webp",
@@ -3773,16 +4217,16 @@
       "folder": "religious-affections",
       "title": "Religious Affections (Modern English)",
       "author": "Jonathan Edwards",
-      "version": "v2",
+      "version": "v2.1",
       "lulu_revision": 2,
       "summary": "Jonathan Edwards's A Treatise Concerning Religious Affections (Boston, 1746), in modern spelling from the Evans-TCP transcription of the first edition; illegible letters restored and transcription slips corrected from the 1746 page images, with the printed errata applied.",
       "based_on": "v1",
       "signed_off": {
-        "tag": "jonathan-edwards/religious-affections/modern/v2",
-        "commit": "68bc44e41d279a9342b2ecd123d06ecc742dedbb",
-        "date": "2026-11-27",
+        "tag": "jonathan-edwards/religious-affections/modern/v2.1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
         "signer": "Courtney",
-        "note": "Based on: the Classic v1 (jonathan-edwards/religious-affections/v1).",
+        "note": "Based on: the Classic v1 (jonathan-edwards/religious-affections/v1).\n\nPrint: changed since v2 (religious-affections-modern.pdf: 1 page(s) differ: 178); not a Lulu revision.",
         "signature_verified": true
       },
       "carried": false,
@@ -3790,8 +4234,22 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": "adopted from R2"
+      },
       "files": [
+        {
+          "name": "religious-affections-v2-cover-modern-front.png",
+          "bytes": 528746,
+          "sha256": "455916158ea28b97f3b3d2736ab999a827a7233bfbc8202f9ed26de235c7127a"
+        },
+        {
+          "name": "religious-affections-v2.1-modern.epub",
+          "bytes": 1102465,
+          "sha256": "77dd19314f2b016586c913c61a69c113957ebc32fd6c7967cf6f830751c36817"
+        },
         {
           "name": "religious-affections-v2-modern.pdf",
           "bytes": 2991192,
@@ -3815,19 +4273,9 @@
           }
         },
         {
-          "name": "religious-affections-v2-cover-modern-front.png",
-          "bytes": 528746,
-          "sha256": "455916158ea28b97f3b3d2736ab999a827a7233bfbc8202f9ed26de235c7127a"
-        },
-        {
-          "name": "religious-affections-v2-modern.epub",
-          "bytes": 1102466,
-          "sha256": "fd5cbd269976e4897f4cb3b73024dcb2e7bf34586639267432e8f399b3952100"
-        },
-        {
-          "name": "religious-affections-v2-modern-reader.html",
-          "bytes": 2055942,
-          "sha256": "1866ef9018cc33c459f1fcef8d7eecfd49a661c582c4d964405f99029b5f6d35"
+          "name": "religious-affections-v2.1-modern-reader.html",
+          "bytes": 2055945,
+          "sha256": "469ec35f845bf1a18ab9152ba093516cf14167dc6f79e6c9897a9d2503f94be0"
         },
         {
           "name": "religious-affections-v2-cover-modern-back.webp",
@@ -4047,15 +4495,15 @@
       "folder": "the-bruised-reed",
       "title": "The Bruised Reed and Smoking Flax",
       "author": "Richard Sibbes",
-      "version": "v2",
+      "version": "v2.1",
       "lulu_revision": 2,
       "summary": "Sibbes's The Bruised Reed and Smoking Flax in the words and italics of the 1635 printing, the last of his lifetime and the fullest text, with his enlargements of 1631-35: our own transcription from the page images, made from the EEBO-TCP text of the first edition (1630), in modern spelling.",
       "signed_off": {
-        "tag": "richard-sibbes/the-bruised-reed/v2",
-        "commit": "b7c0e8c31b05b99e5d1eb4da07db28bdb1630287",
-        "date": "2026-12-05",
+        "tag": "richard-sibbes/the-bruised-reed/v2.1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
         "signer": "Courtney",
-        "note": "",
+        "note": "Print: changed since v2 (the-bruised-reed.pdf: 6 page(s) differ: 20, 60, 71, 96, 117, 129); not a Lulu revision.",
         "signature_verified": true
       },
       "carried": false,
@@ -4086,25 +4534,39 @@
       ],
       "coverage": {
         "words": 41748,
-        "form": 4989,
+        "form": 4983,
         "grammar": 0,
         "wording": 154,
         "added": 107,
         "removed": 91,
         "by_editor": 755,
-        "by_machine": 4712,
+        "by_machine": 4706,
         "gaps": 0,
         "restored": 0,
         "open": 0,
         "notes_added": 0,
         "notes_dropped": 134,
         "unchanged": 87.7,
-        "form_pct": 12.0,
+        "form_pct": 11.9,
         "grammar_pct": 0.0,
         "wording_pct": 0.4
       },
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": "adopted from R2"
+      },
       "files": [
+        {
+          "name": "the-bruised-reed-v2-cover-front.png",
+          "bytes": 1342307,
+          "sha256": "c3f29023d9600461e25baeef81a8057c918a2192b2e591349faea2d5002fa74a"
+        },
+        {
+          "name": "the-bruised-reed-v2.1.epub",
+          "bytes": 1677270,
+          "sha256": "e14a45ab24049093c6f12b24c363f96a7331f9ba610109bddbd087d75f7356e0"
+        },
         {
           "name": "the-bruised-reed-v2.pdf",
           "bytes": 1603278,
@@ -4128,24 +4590,14 @@
           }
         },
         {
-          "name": "the-bruised-reed-v2-cover-front.png",
-          "bytes": 1342307,
-          "sha256": "c3f29023d9600461e25baeef81a8057c918a2192b2e591349faea2d5002fa74a"
+          "name": "the-bruised-reed-v2.1-reader.html",
+          "bytes": 2421346,
+          "sha256": "c1c1d915117b37dbca12d4e9a747b5c821d6b6c0f4ea4fd8b0dedcce098f0aa2"
         },
         {
-          "name": "the-bruised-reed-v2.epub",
-          "bytes": 1677272,
-          "sha256": "fcee630c54587847a63b53ecb61f720c035cb8eecbcf6792fd1df5cb741de674"
-        },
-        {
-          "name": "the-bruised-reed-v2-reader.html",
-          "bytes": 2421342,
-          "sha256": "200746cc2f5eb242a4500640c8ebf50057aca930d90a6cb11b1fecac8d96c55b"
-        },
-        {
-          "name": "the-bruised-reed-v2-compare.html",
-          "bytes": 1788404,
-          "sha256": "35eaf627b03c84fd4012554ff052d35894f616945226e02640ed02cb36babc88"
+          "name": "the-bruised-reed-v2.1-compare.html",
+          "bytes": 1787266,
+          "sha256": "9f8c3b3d6b4920ee30b282da0e0d9ec48db99f868306da63fe37471c84f131de"
         },
         {
           "name": "the-bruised-reed-v2-cover-back.webp",
@@ -4251,15 +4703,15 @@
       "folder": "the-glorious-feast-of-the-gospel",
       "title": "The Glorious Feast of the Gospel",
       "author": "Richard Sibbes",
-      "version": "v16",
+      "version": "v16.1",
       "lulu_revision": 16,
       "summary": "Sibbes's sermons on Isaiah 25:6-9 from the first edition (1650), in modern spelling; an earlier copy's misprints and dropped words corrected against the 1650 text, and its Greek and illegible places restored from the page images.",
       "signed_off": {
-        "tag": "richard-sibbes/the-glorious-feast-of-the-gospel/v16",
-        "commit": "c5dee0bf4f668d91adb22f81d69459462d91a3b9",
-        "date": "2026-11-22",
+        "tag": "richard-sibbes/the-glorious-feast-of-the-gospel/v16.1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
         "signer": "Courtney",
-        "note": "",
+        "note": "Print: the same as v16, page for page (Lulu revision 16).",
         "signature_verified": true
       },
       "carried": false,
@@ -4285,11 +4737,11 @@
       "coverage": {
         "words": 56190,
         "form": 13235,
-        "grammar": 53,
+        "grammar": 50,
         "wording": 1121,
         "added": 822,
         "removed": 356,
-        "by_editor": 6745,
+        "by_editor": 6743,
         "by_machine": 9276,
         "gaps": 12,
         "restored": 12,
@@ -4301,8 +4753,22 @@
         "grammar_pct": 0.1,
         "wording_pct": 2.0
       },
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": "adopted from R2"
+      },
       "files": [
+        {
+          "name": "the-glorious-feast-of-the-gospel-v16-cover-front.png",
+          "bytes": 177808,
+          "sha256": "5efc2519ee6fc24b6811cd59fe50dc83ce33cdd117b5e8152898882e5ea985bb"
+        },
+        {
+          "name": "the-glorious-feast-of-the-gospel-v16.1.epub",
+          "bytes": 493980,
+          "sha256": "7816d5dd75865b0f668394d4ca791f91b2c1c7c70d8f39ac652b7d6fd8b477ae"
+        },
         {
           "name": "the-glorious-feast-of-the-gospel-v16.pdf",
           "bytes": 949332,
@@ -4326,24 +4792,14 @@
           }
         },
         {
-          "name": "the-glorious-feast-of-the-gospel-v16-cover-front.png",
-          "bytes": 177808,
-          "sha256": "5efc2519ee6fc24b6811cd59fe50dc83ce33cdd117b5e8152898882e5ea985bb"
+          "name": "the-glorious-feast-of-the-gospel-v16.1-reader.html",
+          "bytes": 819331,
+          "sha256": "732190014bbd8f58103be4eefac028807b2713137c4ca5977d0d41ae6cdd8e31"
         },
         {
-          "name": "the-glorious-feast-of-the-gospel-v16.epub",
-          "bytes": 493896,
-          "sha256": "77fcf28018ef3e3dad2ed4afef9cdc4652f9f1381961ee4dc581e0ec635145f1"
-        },
-        {
-          "name": "the-glorious-feast-of-the-gospel-v16-reader.html",
-          "bytes": 819078,
-          "sha256": "594867206d4a6016061b72b174b8ee0f8267ce90b378f82ac77150fe2b668e66"
-        },
-        {
-          "name": "the-glorious-feast-of-the-gospel-v16-compare.html",
-          "bytes": 4190867,
-          "sha256": "8949033626c3b03e97b771f69a43b303fd99962e691100f2f290f845389a4c47"
+          "name": "the-glorious-feast-of-the-gospel-v16.1-compare.html",
+          "bytes": 4190321,
+          "sha256": "e7f1b89d589d8db9bbdac54b5250faf27fd30c0c1513173d7bdc22e577e2d88a"
         },
         {
           "name": "the-glorious-feast-of-the-gospel-v16-cover-back.webp",
@@ -4657,15 +5113,15 @@
       "folder": "precious-remedies-against-satans-devices",
       "title": "Precious Remedies Against Satan’s Devices",
       "author": "Thomas Brooks",
-      "version": "v3",
+      "version": "v3.1",
       "lulu_revision": 3,
       "summary": "Brooks's Precious Remedies Against Satan's Devices from the second edition (1653, corrected and enlarged), lightly modernized, its lost Greek and Hebrew restored from the 1652 and 1658 printings and the text proofread twice against Grosart's edition (1866).",
       "signed_off": {
-        "tag": "thomas-brooks/precious-remedies-against-satans-devices/v3",
-        "commit": "2e1a14cd758b09d30d567d22ac9be7ddedcdec03",
-        "date": "2026-11-18",
+        "tag": "thomas-brooks/precious-remedies-against-satans-devices/v3.1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
         "signer": "Courtney",
-        "note": "",
+        "note": "Print: the same as v3, page for page (Lulu revision 3).",
         "signature_verified": true
       },
       "carried": false,
@@ -4699,11 +5155,11 @@
       "coverage": {
         "words": 102836,
         "form": 23459,
-        "grammar": 29,
+        "grammar": 23,
         "wording": 693,
         "added": 336,
         "removed": 456,
-        "by_editor": 4001,
+        "by_editor": 3995,
         "by_machine": 20337,
         "gaps": 438,
         "restored": 438,
@@ -4715,8 +5171,22 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.7
       },
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": "adopted from R2"
+      },
       "files": [
+        {
+          "name": "precious-remedies-against-satans-devices-v3-cover-front.png",
+          "bytes": 382905,
+          "sha256": "19701d6eb27e189a27eb2bb025896ffc898f981870151cd727f15ac88d8f2886"
+        },
+        {
+          "name": "precious-remedies-against-satans-devices-v3.1.epub",
+          "bytes": 860157,
+          "sha256": "16e78bcd5f9465df622adaabc0448a78e07a576f1f7e9ff4b20a00523ae7ec30"
+        },
         {
           "name": "precious-remedies-against-satans-devices-v3.pdf",
           "bytes": 3272736,
@@ -4740,24 +5210,14 @@
           }
         },
         {
-          "name": "precious-remedies-against-satans-devices-v3-cover-front.png",
-          "bytes": 382905,
-          "sha256": "19701d6eb27e189a27eb2bb025896ffc898f981870151cd727f15ac88d8f2886"
+          "name": "precious-remedies-against-satans-devices-v3.1-reader.html",
+          "bytes": 1531895,
+          "sha256": "44393fb22e399f98edc8fccc435af7f6bb812aef2dd39650d21e96d4fed0b376"
         },
         {
-          "name": "precious-remedies-against-satans-devices-v3.epub",
-          "bytes": 860075,
-          "sha256": "45d776cb91bb493dfb6888757c9dfa11017274adf039ce053099bb421575c8d9"
-        },
-        {
-          "name": "precious-remedies-against-satans-devices-v3-reader.html",
-          "bytes": 1531642,
-          "sha256": "e5def8db50de1edd3a1e9210ed5edcecfb3d5fdf90e7f84773be5ee23fd96f0f"
-        },
-        {
-          "name": "precious-remedies-against-satans-devices-v3-compare.html",
-          "bytes": 6651620,
-          "sha256": "3fbff3767eeb9ce1cd4ee6a29c3a26e55b56edaf68633a69f538ef2087348493"
+          "name": "precious-remedies-against-satans-devices-v3.1-compare.html",
+          "bytes": 6650054,
+          "sha256": "836cfc339d569581c8e70ddf877c7c39539439619e2a4062dc8e4f9ffaadc79b"
         },
         {
           "name": "precious-remedies-against-satans-devices-v3-cover-back.webp",
@@ -4863,15 +5323,15 @@
       "folder": "the-secret-key-of-heaven",
       "title": "The Secret Key of Heaven",
       "author": "Thomas Brooks",
-      "version": "v9",
+      "version": "v9.1",
       "lulu_revision": 9,
       "summary": "Brooks's The Privie Key of Heaven (1665) in modern spelling, from an earlier copy corrected against the 1665 printing; its dropped clauses, Latin, Greek and Hebrew restored from the page images.",
       "signed_off": {
-        "tag": "thomas-brooks/the-secret-key-of-heaven/v9",
-        "commit": "c5dee0bf4f668d91adb22f81d69459462d91a3b9",
-        "date": "2026-11-22",
+        "tag": "thomas-brooks/the-secret-key-of-heaven/v9.1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
         "signer": "Courtney",
-        "note": "",
+        "note": "Print: the same as v9, page for page (Lulu revision 9).",
         "signature_verified": true
       },
       "carried": false,
@@ -4900,13 +5360,13 @@
       ],
       "coverage": {
         "words": 102975,
-        "form": 20934,
-        "grammar": 76,
+        "form": 20933,
+        "grammar": 74,
         "wording": 4569,
         "added": 2521,
         "removed": 2027,
-        "by_editor": 16571,
-        "by_machine": 13246,
+        "by_editor": 16569,
+        "by_machine": 13245,
         "gaps": 72,
         "restored": 66,
         "open": 6,
@@ -4917,8 +5377,22 @@
         "grammar_pct": 0.1,
         "wording_pct": 4.4
       },
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": "adopted from R2"
+      },
       "files": [
+        {
+          "name": "the-secret-key-of-heaven-v9-cover-front.png",
+          "bytes": 62014,
+          "sha256": "b0e6cba4a3d02f4e698a3ac4bec1e24a0ac2ef953e7ee92921b26a1b94e2f49c"
+        },
+        {
+          "name": "the-secret-key-of-heaven-v9.1.epub",
+          "bytes": 454829,
+          "sha256": "d33fa4c9e655d364d8a02514dfb852286def6710374e4216e546d931e8fdee6d"
+        },
         {
           "name": "the-secret-key-of-heaven-v9.pdf",
           "bytes": 1508537,
@@ -4942,24 +5416,14 @@
           }
         },
         {
-          "name": "the-secret-key-of-heaven-v9-cover-front.png",
-          "bytes": 62014,
-          "sha256": "b0e6cba4a3d02f4e698a3ac4bec1e24a0ac2ef953e7ee92921b26a1b94e2f49c"
+          "name": "the-secret-key-of-heaven-v9.1-reader.html",
+          "bytes": 852241,
+          "sha256": "6a850a7f44184a0e43637a7966b4b256a7fb01ce7ecfa0b98793baeec2ddf254"
         },
         {
-          "name": "the-secret-key-of-heaven-v9.epub",
-          "bytes": 454749,
-          "sha256": "ed078448d2a7cfb862dda88f5f8cc78ad71e7ef730645346405e62ee7e0e5be3"
-        },
-        {
-          "name": "the-secret-key-of-heaven-v9-reader.html",
-          "bytes": 851988,
-          "sha256": "0fbd8c0d9e2598549c78bdc706896378f703f8cb4445b9ba9f7be5dc80fb0561"
-        },
-        {
-          "name": "the-secret-key-of-heaven-v9-compare.html",
-          "bytes": 7557888,
-          "sha256": "22997bac549b0a1f6661b78f286a08e26f74fe5988b6968223583a630da2a17a"
+          "name": "the-secret-key-of-heaven-v9.1-compare.html",
+          "bytes": 7557366,
+          "sha256": "74d10cacd12886d1ef41ccc42cbaa9c23edbe57051310b621f81845f33c32943"
         },
         {
           "name": "the-secret-key-of-heaven-v9-cover-back.webp",
@@ -5065,15 +5529,15 @@
       "folder": "the-surest-way-of-thriving",
       "title": "The Surest and Safest Way of Thriving",
       "author": "Thomas Gouge",
-      "version": "v2",
+      "version": "v2.1",
       "lulu_revision": 2,
       "summary": "Thomas Gouge's The Surest and Safest Way of Thriving (1673), on giving to the poor and to ministers, in modern spelling from the EEBO-TCP transcription of the first edition; its Greek restored from the 1676 printing.",
       "signed_off": {
-        "tag": "thomas-gouge/the-surest-way-of-thriving/v2",
-        "commit": "352420046d08239f970ef997e0a811537bb542d6",
-        "date": "2026-11-22",
+        "tag": "thomas-gouge/the-surest-way-of-thriving/v2.1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
         "signer": "Courtney",
-        "note": "",
+        "note": "Print: changed since v2 (the-surest-way-of-thriving.pdf: 1 page(s) differ: 70); not a Lulu revision.",
         "signature_verified": true
       },
       "carried": false,
@@ -5094,13 +5558,13 @@
       ],
       "coverage": {
         "words": 30283,
-        "form": 1890,
-        "grammar": 13,
+        "form": 1888,
+        "grammar": 9,
         "wording": 180,
         "added": 20,
         "removed": 81,
-        "by_editor": 933,
-        "by_machine": 1402,
+        "by_editor": 929,
+        "by_machine": 1401,
         "gaps": 23,
         "restored": 23,
         "open": 0,
@@ -5111,8 +5575,22 @@
         "grammar_pct": 0.0,
         "wording_pct": 0.6
       },
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": "adopted from R2"
+      },
       "files": [
+        {
+          "name": "the-surest-way-of-thriving-v2-cover-front.png",
+          "bytes": 839212,
+          "sha256": "5c6cdf1e3cb1dad5f13560c5f2ec2dbace803163f093bb5f9e76884eeb29a6e6"
+        },
+        {
+          "name": "the-surest-way-of-thriving-v2.1.epub",
+          "bytes": 1121974,
+          "sha256": "6e4c49533be9164cbc9fb75911c850b1948aca31ce42f5a6a28d3bdbed5d6189"
+        },
         {
           "name": "the-surest-way-of-thriving-v2.pdf",
           "bytes": 855196,
@@ -5136,24 +5614,14 @@
           }
         },
         {
-          "name": "the-surest-way-of-thriving-v2-cover-front.png",
-          "bytes": 839212,
-          "sha256": "5c6cdf1e3cb1dad5f13560c5f2ec2dbace803163f093bb5f9e76884eeb29a6e6"
+          "name": "the-surest-way-of-thriving-v2.1-reader.html",
+          "bytes": 1607181,
+          "sha256": "94fdb555b07c112ee058177b7f53b8a398202e78a752021fca699cf5b1fabb4b"
         },
         {
-          "name": "the-surest-way-of-thriving-v2.epub",
-          "bytes": 1121890,
-          "sha256": "af5857f57a8fa64ffa31a912f62d49e01609538c27963112c1b09fea036f0dc5"
-        },
-        {
-          "name": "the-surest-way-of-thriving-v2-reader.html",
-          "bytes": 1606928,
-          "sha256": "613f158be2816fb83115a99951078c9e9ee4b1e66f7933475ec7c6b2c7eb2cff"
-        },
-        {
-          "name": "the-surest-way-of-thriving-v2-compare.html",
-          "bytes": 912264,
-          "sha256": "9dad32e09b729727b8ccac78cf00296911b209e3a97361589835c65c5e7b7f53"
+          "name": "the-surest-way-of-thriving-v2.1-compare.html",
+          "bytes": 911012,
+          "sha256": "b84d954b978650cc1cc2b69bcf53669244b12ff6ea6404d755737d7c9db3fd60"
         },
         {
           "name": "the-surest-way-of-thriving-v2-cover-back.webp",
@@ -5249,6 +5717,220 @@
           "name": "the-surest-way-of-thriving-v2-cover-modern-front.webp",
           "bytes": 123192,
           "sha256": "071d0bbd35317979d115a9a7413a11c5f5838952764bdc742d2ab22a4f1ffa54"
+        }
+      ]
+    },
+    {
+      "book": "thomas-shepard/theses-sabbaticae",
+      "unit": "thomas-shepard/theses-sabbaticae",
+      "edition": "classic",
+      "folder": "theses-sabbaticae",
+      "title": "Theses Sabbaticae",
+      "author": "Thomas Shepard",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Thomas Shepard's Theses Sabbaticae (1649), the doctrine of the Sabbath in four parts (its morality, its change to the Lord's day, its beginning at evening, and its sanctification), first preached as sermons at Cambridge in New England; in modern spelling from the EEBO-TCP transcription of the 1650 London printing, checked against its page images, with the 1649 first printing deciding the 1650's misprints.",
+      "signed_off": {
+        "tag": "thomas-shepard/theses-sabbaticae/v1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [
+        {
+          "file": "source/A59693.tcp.xml",
+          "description": "EEBO-TCP A59693: Theses Sabbaticae. Or, The Doctrine of the Sabbath (London, T. R. and E. M. for John Rothwell, 1650; Wing S3145)",
+          "url": "https://github.com/textcreationpartnership/A59693",
+          "sha256": "d045adf7e10ec8111cf7a38cf63a0f1fddda520a0ae6b1d4ab60eb4739878e72"
+        },
+        {
+          "file": "source/A59693.supplied.xml",
+          "description": "The transcription's keying slips corrected to the 1650 page, each read on the page images (the TCP file untouched)",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_theses-sabbatic-or-th_shepard-thomas_1650",
+          "sha256": "583ce27039f7afbe0f2942307adc59f82fdbec6cad342e9bf80694fe2320ab1d"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The 1650 printing, the Union Theological Seminary copy the TCP was keyed from (EEBO film): local OCR (Kraken and Tesseract) collated with the TCP, every candidate and all 497 gaps (43 of them Greek or Hebrew) read on the page images",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_theses-sabbatic-or-th_shepard-thomas_1650"
+        },
+        {
+          "description": "The 1649 first printing (London, quarto; Princeton copy, which lacks Part IV pp. 39-42), a separate setting: the Greek and Hebrew read on its clean pages, and the reading where the 1650 slips (meet, seventh, that, sanctifying, put it, Gnereb, the Hebrew word for Sabbath)",
+          "url": "https://archive.org/details/thesessabbaticae00shep"
+        },
+        {
+          "description": "The Works of Thomas Shepard, vol. 3 (Boston, 1853): a cross-check for the Greek and Hebrew",
+          "url": "https://archive.org/details/worksofthomasshe03shep"
+        }
+      ],
+      "coverage": {
+        "words": 132290,
+        "form": 14064,
+        "grammar": 7,
+        "wording": 814,
+        "added": 96,
+        "removed": 376,
+        "by_editor": 3829,
+        "by_machine": 11457,
+        "gaps": 489,
+        "restored": 489,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 88.7,
+        "form_pct": 10.6,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.6
+      },
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "theses-sabbaticae-v1-cover-front.png",
+          "bytes": 55854,
+          "sha256": "bb4b6f8dd3e7c3acf5e73aad557b12c133c449994d16aafbcc3d1814b54eae99"
+        },
+        {
+          "name": "theses-sabbaticae-v1-cover.pdf",
+          "bytes": 126935,
+          "sha256": "04d63b3c0675c7673e3cbb6c44b337ce4024fd7f441235aafac9d1d3bb25f201",
+          "wrap": {
+            "spine": 0.936,
+            "color": "#e5ddd4",
+            "back": "theses-sabbaticae-v1-cover-back.webp",
+            "spine_image": "theses-sabbaticae-v1-cover-spine.webp",
+            "front": "theses-sabbaticae-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "theses-sabbaticae-v1.epub",
+          "bytes": 500359,
+          "sha256": "8ff22365d1835e302f4ea651b2f643be9f4bf874b19cb0a75a8a30be1a2083d6"
+        },
+        {
+          "name": "theses-sabbaticae-v1.pdf",
+          "bytes": 2729116,
+          "sha256": "112e045f7e37826efb012673c9214794ec8b703edb9c8884fd9ab08ea81dc30b",
+          "print": {
+            "pages": 389,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "theses-sabbaticae-v1-reader.html",
+          "bytes": 1125368,
+          "sha256": "59e8c16952a70fcebbf614f838a491b8cbcef7c321945a1c9d866b5ec62a952b"
+        },
+        {
+          "name": "theses-sabbaticae-v1-compare.html",
+          "bytes": 5113522,
+          "sha256": "d425ef9e9f37d4f7afeb6a67cc7428639821b518e2a84fb3bfebc6bbd76d3ea3"
+        },
+        {
+          "name": "theses-sabbaticae-v1-cover-back.webp",
+          "bytes": 16090,
+          "sha256": "fdf7df61b57208fb0880d85d5f3ba7f61b41ce452ce356adaff347a6d38c3ff2"
+        },
+        {
+          "name": "theses-sabbaticae-v1-cover-spine.webp",
+          "bytes": 6242,
+          "sha256": "c44b839b8504f6c7845382d3e9db6bb895915bec8aa34cbf2b7cfa6c48a3036c"
+        },
+        {
+          "name": "theses-sabbaticae-v1-cover-front.webp",
+          "bytes": 25240,
+          "sha256": "c57fc055077fce62a78af9968706ec0946e3e650a4a67665e09c8c9d110febbd"
+        }
+      ]
+    },
+    {
+      "book": "thomas-shepard/theses-sabbaticae",
+      "unit": "thomas-shepard/theses-sabbaticae/modern",
+      "edition": "modern",
+      "folder": "theses-sabbaticae",
+      "title": "Theses Sabbaticae (Modern English)",
+      "author": "Thomas Shepard",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Thomas Shepard's Theses Sabbaticae (1649), the doctrine of the Sabbath in four parts (its morality, its change to the Lord's day, its beginning at evening, and its sanctification), first preached as sermons at Cambridge in New England; in modern spelling from the EEBO-TCP transcription of the 1650 London printing, checked against its page images, with the 1649 first printing deciding the 1650's misprints.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "thomas-shepard/theses-sabbaticae/modern/v1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (thomas-shepard/theses-sabbaticae/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "theses-sabbaticae-v1-cover-modern-front.png",
+          "bytes": 57321,
+          "sha256": "8aedf1ee32cadb40951bdecbef3277802d837cce1cc9776b4a8c7f3f99c7d80b"
+        },
+        {
+          "name": "theses-sabbaticae-v1-cover-modern.pdf",
+          "bytes": 129586,
+          "sha256": "145ebcc6031668026ed7f71fdfe4f01b32a35157ac7473e8a36131cd428467bc",
+          "wrap": {
+            "spine": 0.918,
+            "color": "#e5dcd4",
+            "back": "theses-sabbaticae-v1-cover-modern-back.webp",
+            "spine_image": "theses-sabbaticae-v1-cover-modern-spine.webp",
+            "front": "theses-sabbaticae-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "theses-sabbaticae-v1-modern.epub",
+          "bytes": 502566,
+          "sha256": "8e3a76767a3516a6156fe7017b77b2509352b1267f738cb7207323f1563bd12e"
+        },
+        {
+          "name": "theses-sabbaticae-v1-modern.pdf",
+          "bytes": 2648334,
+          "sha256": "33b6e7bcbae870d0f578fc0e1ead916733403762cf85f03194974d84d1148268",
+          "print": {
+            "pages": 381,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "theses-sabbaticae-v1-modern-reader.html",
+          "bytes": 1129916,
+          "sha256": "892f77a1c46eb498525d433724bf5781465b7c5d882eb58df989a1e731c89c76"
+        },
+        {
+          "name": "theses-sabbaticae-v1-cover-modern-back.webp",
+          "bytes": 16684,
+          "sha256": "f134ffea2160f4f0eabd749b56de5f7260faa7c6d5f1fdcd33135a264ef81654"
+        },
+        {
+          "name": "theses-sabbaticae-v1-cover-modern-spine.webp",
+          "bytes": 7478,
+          "sha256": "29ac867c7c069a687db66f743ffdc009112f3d1c90059ac1d137ceef7d4a3ff3"
+        },
+        {
+          "name": "theses-sabbaticae-v1-cover-modern-front.webp",
+          "bytes": 26104,
+          "sha256": "9a9f89d900af277f6e78713c2959f41f1d27beda7eb0eb8e5ab43d7465aeeb3a"
         }
       ]
     },
@@ -5469,15 +6151,15 @@
       "folder": "domestical-duties",
       "title": "Of Domestical Duties",
       "author": "William Gouge",
-      "version": "v4",
+      "version": "v4.1",
       "lulu_revision": 4,
       "summary": "Gouge's Of Domesticall Duties (1622), all eight treatises in four volumes, in modern spelling with his wording kept; the transcription corrected against the 1622 page images, its Greek and Hebrew restored, six missing pages supplied from a second 1622 copy, and the printer's errata applied.",
       "signed_off": {
-        "tag": "william-gouge/domestical-duties/v4",
-        "commit": "c5dee0bf4f668d91adb22f81d69459462d91a3b9",
-        "date": "2026-11-22",
+        "tag": "william-gouge/domestical-duties/v4.1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
         "signer": "Courtney",
-        "note": "",
+        "note": "Print: the same as v4, page for page (Lulu revision 4).",
         "signature_verified": true
       },
       "carried": false,
@@ -5533,8 +6215,52 @@
         "grammar_pct": 0.1,
         "wording_pct": 0.4
       },
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": "adopted from R2"
+      },
       "files": [
+        {
+          "name": "domestical-duties-v4-cover-vol-1-front.png",
+          "bytes": 118584,
+          "sha256": "572b7aad31d04db358217c9c2aff99d30015680edf6456a8708ce377f00025f4"
+        },
+        {
+          "name": "domestical-duties-v4-cover-vol-2-front.png",
+          "bytes": 131319,
+          "sha256": "9876a3d875c03b360a1ac2d37b8cef66b12da3d09abc13566230228d36bc8c38"
+        },
+        {
+          "name": "domestical-duties-v4-cover-vol-3-front.png",
+          "bytes": 111862,
+          "sha256": "8965f16a555bbb402f60c9e59f8e17eee57d7391dffe858b7ab17841a8e4f09a"
+        },
+        {
+          "name": "domestical-duties-v4-cover-vol-4-front.png",
+          "bytes": 110478,
+          "sha256": "8945748145be9b3657b2aefaab0a4e860e8aa1a7ea34d601804fb8f1c4b29d17"
+        },
+        {
+          "name": "domestical-duties-v4.1-vol-1.epub",
+          "bytes": 514790,
+          "sha256": "3d7f516f22a383f77f5efdeb3ed9bd4c037eaf2a42cf3d3986c3a94217f452c3"
+        },
+        {
+          "name": "domestical-duties-v4.1-vol-2.epub",
+          "bytes": 621826,
+          "sha256": "63fffde5b6a3830bb22f4b7e1598c806b031ca891732c4e8761549416f574dff"
+        },
+        {
+          "name": "domestical-duties-v4.1-vol-3.epub",
+          "bytes": 500504,
+          "sha256": "e50e498759ed30ed31c0203c33f8d2afccdcab16ff1975bebd4201275fd182ba"
+        },
+        {
+          "name": "domestical-duties-v4.1-vol-4.epub",
+          "bytes": 456752,
+          "sha256": "38a905cae72d5412595942e8df329830be9eacdede0b13e364c57456c493f933"
+        },
         {
           "name": "domestical-duties-v4-vol-1.pdf",
           "bytes": 3387127,
@@ -5624,84 +6350,44 @@
           }
         },
         {
-          "name": "domestical-duties-v4-cover-vol-1-front.png",
-          "bytes": 118584,
-          "sha256": "572b7aad31d04db358217c9c2aff99d30015680edf6456a8708ce377f00025f4"
+          "name": "domestical-duties-v4.1-vol-1-reader.html",
+          "bytes": 1087988,
+          "sha256": "36618ad93c2564f0d1407fb535a02e29a731a4faab5a89b5539aa136bda5fa8c"
         },
         {
-          "name": "domestical-duties-v4-cover-vol-2-front.png",
-          "bytes": 131319,
-          "sha256": "9876a3d875c03b360a1ac2d37b8cef66b12da3d09abc13566230228d36bc8c38"
+          "name": "domestical-duties-v4.1-vol-1-compare.html",
+          "bytes": 5358504,
+          "sha256": "4d872a7a9f8719433d21d61320fb44c1a21de5d445e2e7a382977c0a1d0785cb"
         },
         {
-          "name": "domestical-duties-v4-cover-vol-3-front.png",
-          "bytes": 111862,
-          "sha256": "8965f16a555bbb402f60c9e59f8e17eee57d7391dffe858b7ab17841a8e4f09a"
+          "name": "domestical-duties-v4.1-vol-2-reader.html",
+          "bytes": 1376154,
+          "sha256": "f1e358702a41fcf9ca3ab8ef40f7f81ddd07c39ee3157348d5b027a36efdbe29"
         },
         {
-          "name": "domestical-duties-v4-cover-vol-4-front.png",
-          "bytes": 110478,
-          "sha256": "8945748145be9b3657b2aefaab0a4e860e8aa1a7ea34d601804fb8f1c4b29d17"
+          "name": "domestical-duties-v4.1-vol-2-compare.html",
+          "bytes": 7837795,
+          "sha256": "33d5d679e3157fb4db65f442fac381ade6e407e4902e11e8fc66cfc0d1380f9c"
         },
         {
-          "name": "domestical-duties-v4-vol-1.epub",
-          "bytes": 514707,
-          "sha256": "8487cde8e8da3583b0dcc35520c91ee16166271a6f51df12636a6c77f9687b6e"
+          "name": "domestical-duties-v4.1-vol-3-reader.html",
+          "bytes": 1038431,
+          "sha256": "df15bfecd1c46a6ad353f4a4a887c7e2978e0efa0799aef31ac7bddbc7e16838"
         },
         {
-          "name": "domestical-duties-v4-vol-2.epub",
-          "bytes": 621742,
-          "sha256": "6e0a0ed8884af46da3cb5f260d55bdc8bdd18e6c329821f4871bd1c950c3286c"
+          "name": "domestical-duties-v4.1-vol-3-compare.html",
+          "bytes": 5035899,
+          "sha256": "6d83dd27e45d6f8313dbc86c80e320e9984587edf89a950ceb24adf60acbefbf"
         },
         {
-          "name": "domestical-duties-v4-vol-3.epub",
-          "bytes": 500420,
-          "sha256": "6013899a8902f7ab4957f9bfbc5dc36baff4d15b32bffc3424890d92685ef7ca"
+          "name": "domestical-duties-v4.1-vol-4-reader.html",
+          "bytes": 892304,
+          "sha256": "7afb94fcfa3a2bdffb0210c12578adb58a5e21ae8ef99a188725a1d29788c307"
         },
         {
-          "name": "domestical-duties-v4-vol-4.epub",
-          "bytes": 456669,
-          "sha256": "d13d8d23ba0982865f7b51a5fff3e3dae664df54712a7c53bbf3e020166869ab"
-        },
-        {
-          "name": "domestical-duties-v4-vol-1-reader.html",
-          "bytes": 1087735,
-          "sha256": "f2d161cfd62fca5385f7c56cc2471465f94e1f91116aeb79294609a701019494"
-        },
-        {
-          "name": "domestical-duties-v4-vol-1-compare.html",
-          "bytes": 5358502,
-          "sha256": "abc6a8bd79c693633a73ea2e142c680912ca34820f98f5feb3099b95c1e5b9ef"
-        },
-        {
-          "name": "domestical-duties-v4-vol-2-reader.html",
-          "bytes": 1375901,
-          "sha256": "0ae492daebbebe5c144a84afa920451c667b2901c9b604c637cb4cfc8c350323"
-        },
-        {
-          "name": "domestical-duties-v4-vol-2-compare.html",
-          "bytes": 7837792,
-          "sha256": "de9eb5ba5454d603681290108ffc55298c44c778c226935bfd18a83a784fc4ad"
-        },
-        {
-          "name": "domestical-duties-v4-vol-3-reader.html",
-          "bytes": 1038178,
-          "sha256": "e3af27bb775ccb3a79567da91608119f0b3fa132ae9ce35b56c274cf962bf33f"
-        },
-        {
-          "name": "domestical-duties-v4-vol-3-compare.html",
-          "bytes": 5035895,
-          "sha256": "b3f92597defc07d1d1a09e5b8945c07cbe7bb4cf4a4cd91da4ad19ccd988da32"
-        },
-        {
-          "name": "domestical-duties-v4-vol-4-reader.html",
-          "bytes": 892051,
-          "sha256": "e90f6ca8354cb6a7064b7ddb05af085ee0969832cb03a776cc857491857744dc"
-        },
-        {
-          "name": "domestical-duties-v4-vol-4-compare.html",
-          "bytes": 4129195,
-          "sha256": "75c97971b1e9cec7900f386ec074bd713978abcad13d9c79b55bed215794e4d6"
+          "name": "domestical-duties-v4.1-vol-4-compare.html",
+          "bytes": 4129197,
+          "sha256": "3fd239579673715c400ed656d410903ba427dd4e34eed01027074eafb60515aa"
         },
         {
           "name": "domestical-duties-v4-cover-vol-1-back.webp",
@@ -5998,6 +6684,212 @@
           "name": "domestical-duties-v1-cover-vol-4-modern-front.webp",
           "bytes": 38782,
           "sha256": "30549eeb4635451d736ceec944beebcd6cefcc2c663df1cc281c035535257500"
+        }
+      ]
+    },
+    {
+      "book": "william-gouge/the-sabbaths-sanctification",
+      "unit": "william-gouge/the-sabbaths-sanctification",
+      "edition": "classic",
+      "folder": "the-sabbaths-sanctification",
+      "title": "The Sabbath’s Sanctification",
+      "author": "William Gouge",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "William Gouge's The Sabbath's Sanctification (1641), a catechism of 83 questions on the morality of the Sabbath, the duties of the Lord's day, its proofs, the aberrations about it and the motives to keep it, in modern spelling from the EEBO-TCP transcription of the 1641 printing, checked against its page images.",
+      "signed_off": {
+        "tag": "william-gouge/the-sabbaths-sanctification/v1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [
+        {
+          "file": "source/A41671.tcp.xml",
+          "description": "EEBO-TCP A41671: The Sabbaths Sanctification (London, G. M. for Joshua Kirton and Thomas Warren, 1641; Wing G1395)",
+          "url": "https://github.com/textcreationpartnership/A41671",
+          "sha256": "63c43917ef1847f318a995ab7ccba16df392424df827db849564e877ac9f75d6"
+        },
+        {
+          "file": "source/A41671.supplied.xml",
+          "description": "The transcription's keying slips corrected to the 1641 page, each read on the page images (the TCP file untouched)",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_the-sabbaths-sanctificat_gouge-william_1641",
+          "sha256": "bc319b7c5513db2f475f63bb02be8c193008780ae3388c351af846579a9f8d58"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The 1641 printing, the Union Theological Seminary copy the TCP was keyed from, on archive.org filmed twice: local OCR (Kraken and Tesseract) of both filmings collated with the TCP, and the numbering, gaps and doubtful words read on the page images",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_the-sabbaths-sanctificat_gouge-william_1641"
+        }
+      ],
+      "coverage": {
+        "words": 12797,
+        "form": 2776,
+        "grammar": 1,
+        "wording": 121,
+        "added": 10,
+        "removed": 51,
+        "by_editor": 1012,
+        "by_machine": 2379,
+        "gaps": 1,
+        "restored": 1,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 77.4,
+        "form_pct": 21.7,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.9
+      },
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-sabbaths-sanctification-v1-cover-front.png",
+          "bytes": 110958,
+          "sha256": "c18d9eece219e34c88b484717b09c928eee2f52953fb62cbc1ce75b4d73327ed"
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1-cover.pdf",
+          "bytes": 2784754,
+          "sha256": "17fed32018e9af1ee499a691724d8cdeffa57e6c14a6a7bb779485b47ed3edd3",
+          "wrap": {
+            "spine": 0.238,
+            "color": "#e6e3cb",
+            "back": "the-sabbaths-sanctification-v1-cover-back.webp",
+            "spine_image": "the-sabbaths-sanctification-v1-cover-spine.webp",
+            "front": "the-sabbaths-sanctification-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1.epub",
+          "bytes": 347030,
+          "sha256": "a9dc036c4066e8ebb9280afb3d18948688061f3d643c430e7c02aa1b35a558ad"
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1.pdf",
+          "bytes": 611583,
+          "sha256": "a1ce3ebf965263a2001d7684c917823fd4ccf27c5277b8bdc656cfc1dc1bae97",
+          "print": {
+            "pages": 79,
+            "width": 4.25,
+            "height": 6.875
+          }
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1-reader.html",
+          "bytes": 516355,
+          "sha256": "3ca826c57df4310158dd6b8e2cd9acba6d39b781916f27110960fbfa942b360b"
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1-compare.html",
+          "bytes": 935388,
+          "sha256": "56182d510783a5cee74ced856a435dc6868132e64ef6e74ee88ed8d9d483342f"
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1-cover-back.webp",
+          "bytes": 16498,
+          "sha256": "7ddd61f0508a9c1a0fa6634c3b70c732e67343fd2a2806a2bcde553eff2422f5"
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1-cover-spine.webp",
+          "bytes": 236,
+          "sha256": "19b429b30663cad23af17c75f63fda25219fb9f41db30f0e55242d775fc2cac5"
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1-cover-front.webp",
+          "bytes": 37426,
+          "sha256": "0901bd86724b11ab4aa093c4e67ac2588419332362dc78963d8a96ddac56d6e3"
+        }
+      ]
+    },
+    {
+      "book": "william-gouge/the-sabbaths-sanctification",
+      "unit": "william-gouge/the-sabbaths-sanctification/modern",
+      "edition": "modern",
+      "folder": "the-sabbaths-sanctification",
+      "title": "The Sabbath’s Sanctification (Modern English)",
+      "author": "William Gouge",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "William Gouge's The Sabbath's Sanctification (1641), a catechism of 83 questions on the morality of the Sabbath, the duties of the Lord's day, its proofs, the aberrations about it and the motives to keep it, in modern spelling from the EEBO-TCP transcription of the 1641 printing, checked against its page images.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "william-gouge/the-sabbaths-sanctification/modern/v1",
+        "commit": "68f5518243c2c4a2d50ca2c02aa5c28285dacb41",
+        "date": "2026-12-11",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (william-gouge/the-sabbaths-sanctification/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.80.1",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-sabbaths-sanctification-v1-cover-modern-front.png",
+          "bytes": 112855,
+          "sha256": "1dcf19b3b537e5f6067dff91b77725428d10655a9c76a9668c69e36bb0bf3aa2"
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1-cover-modern.pdf",
+          "bytes": 2785037,
+          "sha256": "8caf51e13d8afb0876d461f16fb5d48226acde25d666f65961020ed64ff60d65",
+          "wrap": {
+            "spine": 0.238,
+            "color": "#e6e3cb",
+            "back": "the-sabbaths-sanctification-v1-cover-modern-back.webp",
+            "spine_image": "the-sabbaths-sanctification-v1-cover-modern-spine.webp",
+            "front": "the-sabbaths-sanctification-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1-modern.epub",
+          "bytes": 349154,
+          "sha256": "e2ddbcdac7b68704b605b6f40a22841d93fbaf796f651758668bb777571499f0"
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1-modern.pdf",
+          "bytes": 602015,
+          "sha256": "f43cd0072fde9a1f8609de272f634162564954df7a2d351da5209c403dcf140d",
+          "print": {
+            "pages": 79,
+            "width": 4.25,
+            "height": 6.875
+          }
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1-modern-reader.html",
+          "bytes": 518749,
+          "sha256": "83606a0cfc3565454342a08e028e444cb1bfcd0f3493a214c89a59672649c44f"
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1-cover-modern-back.webp",
+          "bytes": 16498,
+          "sha256": "7ddd61f0508a9c1a0fa6634c3b70c732e67343fd2a2806a2bcde553eff2422f5"
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1-cover-modern-spine.webp",
+          "bytes": 236,
+          "sha256": "19b429b30663cad23af17c75f63fda25219fb9f41db30f0e55242d775fc2cac5"
+        },
+        {
+          "name": "the-sabbaths-sanctification-v1-cover-modern-front.webp",
+          "bytes": 38366,
+          "sha256": "b864f6f834931effbd37c5500fc328527b133c1dd2c87d87ecb2b17d12d476a9"
         }
       ]
     },

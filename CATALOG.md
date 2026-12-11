@@ -1,4 +1,4 @@
-# Freely Given Books: release 2026.12.08.2
+# Freely Given Books: release 2026.12.11
 
 Get it: `git clone --recursive -b stable https://github.com/freely-given-books/books.git`, then `./fgb build`.
 
@@ -22,7 +22,7 @@ git diff --stat <author>/<book>/vN stable -- books/<author>/<book>   # that edit
 sha256sum -c SHA256SUMS                                         # the downloads
 ```
 
-Built with colophon 0.77.2.
+Built with colophon 0.80.1.
 
 | Book | Author | Edition | Version | Signed off |
 | --- | --- | --- | --- | --- |
@@ -34,46 +34,54 @@ Built with colophon 0.77.2.
 | [All of Grace (Modern English)](#all-of-grace-modern-english) | Charles Spurgeon | Modern English | v2 | 2026-11-22 |
 | [Morning and Evening](#morning-and-evening) | Charles Spurgeon | Classic | v1 | 2026-12-07 |
 | [Morning and Evening](#morning-and-evening) | Charles Spurgeon | Modern English | v1 | 2026-12-07 |
-| [Grace Abounding to the Chief of Sinners](#grace-abounding-to-the-chief-of-sinners) | John Bunyan | Classic | v3 | 2026-11-18 |
+| [Grace Abounding to the Chief of Sinners](#grace-abounding-to-the-chief-of-sinners) | John Bunyan | Classic | v3.1 (between Lulu revisions) | 2026-12-11 |
 | [Grace Abounding to the Chief of Sinners (Modern English)](#grace-abounding-to-the-chief-of-sinners-modern-english) | John Bunyan | Modern English | v2 | 2026-11-22 |
 | [The Pilgrim's Progress](#the-pilgrims-progress) | John Bunyan | Classic | v17 | 2026-11-27 |
 | [The Pilgrim's Progress (Modern English)](#the-pilgrims-progress-modern-english) | John Bunyan | Modern English | v1 | 2026-11-22 |
 | [The Resurrection of the Dead and Eternal Judgment](#the-resurrection-of-the-dead-and-eternal-judgment) | John Bunyan | Classic | v1.1 (between Lulu revisions) | 2026-12-05 |
 | [The Resurrection of the Dead and Eternal Judgment (Modern English)](#the-resurrection-of-the-dead-and-eternal-judgment-modern-english) | John Bunyan | Modern English | v1 | 2026-12-05 |
+| [Questions about the Nature and Perpetuity of the Seventh-Day Sabbath](#questions-about-the-nature-and-perpetuity-of-the-seventh-day-sabbath) | John Bunyan | Classic | v1 | 2026-12-11 |
+| [Questions about the Nature and Perpetuity of the Seventh-Day Sabbath (Modern English)](#questions-about-the-nature-and-perpetuity-of-the-seventh-day-sabbath-modern-english) | John Bunyan | Modern English | v1 | 2026-12-11 |
 | [Institutes of the Christian Religion](#institutes-of-the-christian-religion) | John Calvin | Classic | v1.2 (between Lulu revisions) | 2026-12-05 |
 | [Institutes of the Christian Religion (Modern English)](#institutes-of-the-christian-religion-modern-english) | John Calvin | Modern English | v1 | 2026-12-05 |
-| [Indwelling Sin](#indwelling-sin) | John Owen | Classic | v3 | 2026-11-22 |
+| [A Day of Sacred Rest](#a-day-of-sacred-rest) | John Owen | Classic | v1 | 2026-12-11 |
+| [A Day of Sacred Rest (Modern English)](#a-day-of-sacred-rest-modern-english) | John Owen | Modern English | v1 | 2026-12-11 |
+| [Indwelling Sin](#indwelling-sin) | John Owen | Classic | v3.1 (between Lulu revisions) | 2026-12-11 |
 | [Indwelling Sin (Modern English)](#indwelling-sin-modern-english) | John Owen | Modern English | v1 | 2026-11-22 |
-| [Of Temptation](#of-temptation) | John Owen | Classic | v3 | 2026-11-18 |
+| [Of Temptation](#of-temptation) | John Owen | Classic | v3.1 (between Lulu revisions) | 2026-12-11 |
 | [Of Temptation (Modern English)](#of-temptation-modern-english) | John Owen | Modern English | v1 | 2026-11-22 |
-| [Owen on Sin](#owen-on-sin) | John Owen | Classic | v2 | 2026-11-22 |
+| [Owen on Sin](#owen-on-sin) | John Owen | Classic | v2.1 (between Lulu revisions) | 2026-12-11 |
 | [Owen on Sin (Modern English)](#owen-on-sin-modern-english) | John Owen | Modern English | v1 | 2026-11-22 |
 | [The Death of Death in the Death of Christ](#the-death-of-death-in-the-death-of-christ) | John Owen | Classic | v4 | 2026-12-08 |
 | [The Death of Death in the Death of Christ (Modern English)](#the-death-of-death-in-the-death-of-christ-modern-english) | John Owen | Modern English | v2 | 2026-12-08 |
-| [The Mortification of Sin](#the-mortification-of-sin) | John Owen | Classic | v4 | 2026-11-22 |
+| [The Mortification of Sin](#the-mortification-of-sin) | John Owen | Classic | v4.1 (between Lulu revisions) | 2026-12-11 |
 | [The Mortification of Sin (Modern English)](#the-mortification-of-sin-modern-english) | John Owen | Modern English | v1 | 2026-11-22 |
 | [A Surprising Work of God](#a-surprising-work-of-god) | Jonathan Edwards | Classic | v1.1 (between Lulu revisions) | 2026-12-05 |
 | [A Surprising Work of God (Modern English)](#a-surprising-work-of-god-modern-english) | Jonathan Edwards | Modern English | v1 | 2026-12-05 |
-| [Religious Affections](#religious-affections) | Jonathan Edwards | Classic | v1 | 2026-11-22 |
-| [Religious Affections (Modern English)](#religious-affections-modern-english) | Jonathan Edwards | Modern English | v2 | 2026-11-27 |
+| [Religious Affections](#religious-affections) | Jonathan Edwards | Classic | v1.1 (between Lulu revisions) | 2026-12-11 |
+| [Religious Affections (Modern English)](#religious-affections-modern-english) | Jonathan Edwards | Modern English | v2.1 (between Lulu revisions) | 2026-12-11 |
 | [Sinners in the Hands of an Angry God](#sinners-in-the-hands-of-an-angry-god) | Jonathan Edwards | Classic | v10 | 2026-11-18 |
 | [Sinners in the Hands of an Angry God (Modern English)](#sinners-in-the-hands-of-an-angry-god-modern-english) | Jonathan Edwards | Modern English | v2 | 2026-11-22 |
-| [The Bruised Reed and Smoking Flax](#the-bruised-reed-and-smoking-flax) | Richard Sibbes | Classic | v2 | 2026-12-05 |
+| [The Bruised Reed and Smoking Flax](#the-bruised-reed-and-smoking-flax) | Richard Sibbes | Classic | v2.1 (between Lulu revisions) | 2026-12-11 |
 | [The Bruised Reed and Smoking Flax (Modern English)](#the-bruised-reed-and-smoking-flax-modern-english) | Richard Sibbes | Modern English | v1 | 2026-12-05 |
-| [The Glorious Feast of the Gospel](#the-glorious-feast-of-the-gospel) | Richard Sibbes | Classic | v16 | 2026-11-22 |
+| [The Glorious Feast of the Gospel](#the-glorious-feast-of-the-gospel) | Richard Sibbes | Classic | v16.1 (between Lulu revisions) | 2026-12-11 |
 | [The Glorious Feast of the Gospel (Modern English)](#the-glorious-feast-of-the-gospel-modern-english) | Richard Sibbes | Modern English | v1 | 2026-11-22 |
 | [The Crook in the Lot](#the-crook-in-the-lot) | Thomas Boston | Classic | v3 | 2026-11-27 |
 | [The Crook in the Lot (Modern English)](#the-crook-in-the-lot-modern-english) | Thomas Boston | Modern English | v2 | 2026-11-27 |
-| [Precious Remedies Against Satan’s Devices](#precious-remedies-against-satans-devices) | Thomas Brooks | Classic | v3 | 2026-11-18 |
+| [Precious Remedies Against Satan’s Devices](#precious-remedies-against-satans-devices) | Thomas Brooks | Classic | v3.1 (between Lulu revisions) | 2026-12-11 |
 | [Precious Remedies Against Satan’s Devices (Modern English)](#precious-remedies-against-satans-devices-modern-english) | Thomas Brooks | Modern English | v1 | 2026-11-22 |
-| [The Secret Key of Heaven](#the-secret-key-of-heaven) | Thomas Brooks | Classic | v9 | 2026-11-22 |
+| [The Secret Key of Heaven](#the-secret-key-of-heaven) | Thomas Brooks | Classic | v9.1 (between Lulu revisions) | 2026-12-11 |
 | [The Secret Key of Heaven (Modern English)](#the-secret-key-of-heaven-modern-english) | Thomas Brooks | Modern English | v1 | 2026-11-22 |
-| [The Surest and Safest Way of Thriving](#the-surest-and-safest-way-of-thriving) | Thomas Gouge | Classic | v2 | 2026-11-22 |
+| [The Surest and Safest Way of Thriving](#the-surest-and-safest-way-of-thriving) | Thomas Gouge | Classic | v2.1 (between Lulu revisions) | 2026-12-11 |
 | [The Surest and Safest Way of Thriving (Modern English)](#the-surest-and-safest-way-of-thriving-modern-english) | Thomas Gouge | Modern English | v2 | 2026-11-22 |
+| [Theses Sabbaticae](#theses-sabbaticae) | Thomas Shepard | Classic | v1 | 2026-12-11 |
+| [Theses Sabbaticae (Modern English)](#theses-sabbaticae-modern-english) | Thomas Shepard | Modern English | v1 | 2026-12-11 |
 | [A Divine Cordial](#a-divine-cordial) | Thomas Watson | Classic | v3 | 2026-11-18 |
 | [A Divine Cordial (Modern English)](#a-divine-cordial-modern-english) | Thomas Watson | Modern English | v2 | 2026-11-22 |
-| [Of Domestical Duties](#of-domestical-duties) | William Gouge | Classic | v4 | 2026-11-22 |
+| [Of Domestical Duties](#of-domestical-duties) | William Gouge | Classic | v4.1 (between Lulu revisions) | 2026-12-11 |
 | [Of Domestical Duties (Modern English)](#of-domestical-duties-modern-english) | William Gouge | Modern English | v1 | 2026-11-22 |
+| [The Sabbath’s Sanctification](#the-sabbaths-sanctification) | William Gouge | Classic | v1 | 2026-12-11 |
+| [The Sabbath’s Sanctification (Modern English)](#the-sabbaths-sanctification-modern-english) | William Gouge | Modern English | v1 | 2026-12-11 |
 | [Christian Economy](#christian-economy) | William Perkins | Classic | v5 | 2026-11-22 |
 | [Christian Economy (Modern English)](#christian-economy-modern-english) | William Perkins | Modern English | v1 | 2026-11-22 |
 
@@ -225,9 +233,11 @@ Spurgeon's Morning by Morning and Evening by Evening in modern English, from the
 Bunyan's Grace Abounding to the Chief of Sinners in the words and italics of the sixth edition (1688), the last printed in his lifetime, newly transcribed from the page images, in modern spelling, with the passages that edition cut kept from the first (1666).
 
 - folder: `books/john-bunyan/grace-abounding`
-- version v3: tag `john-bunyan/grace-abounding/v3`, signed off 2026-11-18 by Courtney
+- version v3.1: tag `john-bunyan/grace-abounding/v3.1`, signed off 2026-12-11 by Courtney
 - template: fgbooks 0.14.0
 - print: Lulu revision 3 of this paperback
+- a point version: an improved ebook after Lulu revision 3; the print PDFs are that revision's (v3, built from its tag)
+- sign-off note: Print: the same as v3, page for page (Lulu revision 3).
 - source: Our transcription (CC0) of Grace Abounding, the sixth edition (London: Nath. Ponder, 1688): Kraken OCR of the British Library copy (EEBO microfilm, archive.org) corrected by six witnesses and the page images, the words the film lost in the gutter supplied from the 1692 copy, the 1666 first edition or the RTS text: source/transcription-report.md <https://archive.org/details/bim_early-english-books-1641-1700_grace-abounding-to-the-c_bunyan-john_1688>, `source/grace-abounding-1688.tcp.xml` (sha256 `e0d3b26abe8f9df5…`)
 - source: EEBO-TCP A30143: Grace Abounding to the Chief of Sinners (London, George Larkin, 1666), the first edition, a witness and the text of the passages 1688 cut: source/witness-report.md <https://github.com/textcreationpartnership/A30143>, `source/A30143.witness.xml` (sha256 `6d927ab6622091da…`)
 - witness: CCEL ThML of Grace Abounding (a later printing's text), the previous edition's source, kept as source/grace.ccel.witness.xml: source/witness-report.md <https://www.ccel.org/ccel/b/bunyan/grace.xml>
@@ -235,13 +245,13 @@ Bunyan's Grace Abounding to the Chief of Sinners in the words and italics of the
 - witness: GLM-OCR, Tesseract and archive.org's OCR of the 1688 scan, voters in the transcription (2026-11-01; the GLM and Tesseract texts in source/ocr/): source/transcription-report.md <https://archive.org/details/bim_early-english-books-1641-1700_grace-abounding-to-the-c_bunyan-john_1688>
 - witness: The Works of John Bunyan, ed. George Offor (1855), vol. 1, archive.org scan and OCR, the witness for the passages added after 1666 (previous edition): source/proofread-report.md <https://archive.org/details/worksofjohnbunya01buny>
 - witness: Grace Abounding, Religious Tract Society edition (1905), 'as nearly as possible' the eighth edition: Project Gutenberg #654, transcribed by David Price; a voter in the transcription: source/transcription-report.md <https://www.gutenberg.org/ebooks/654>
-- files: `grace-abounding-v3.pdf`, `grace-abounding-v3-cover.pdf`, `grace-abounding-v3-cover-front.png`, `grace-abounding-v3.epub`, `grace-abounding-v3-reader.html`, `grace-abounding-v3-compare.html`, `grace-abounding-v3-cover-back.webp`, `grace-abounding-v3-cover-spine.webp`, `grace-abounding-v3-cover-front.webp`
+- files: `grace-abounding-v3-cover-front.png`, `grace-abounding-v3.1.epub`, `grace-abounding-v3.pdf`, `grace-abounding-v3-cover.pdf`, `grace-abounding-v3.1-reader.html`, `grace-abounding-v3.1-compare.html`, `grace-abounding-v3-cover-back.webp`, `grace-abounding-v3-cover-spine.webp`, `grace-abounding-v3-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
 - 44,253 printed words; 88.5% as printed
 - changed in form only (spelling, case, punctuation): 3,659 words (8.3%)
-- grammar modernized (hath -> has, thou -> you): 22 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 20 words (0.0%)
 - changed in wording (emendations): 1,413 words (3.2%); 307 words added, 439 removed
 - gaps in the transcription: none
 
@@ -331,6 +341,40 @@ Bunyan's The Resurrection of the Dead, and Eternal Judgment in the words and ita
 - sign-off note: Based on: the Classic v1.1 (john-bunyan/the-resurrection-of-the-dead/v1.1).
 - files: `the-resurrection-of-the-dead-v1-modern.pdf`, `the-resurrection-of-the-dead-v1-cover-modern.pdf`, `the-resurrection-of-the-dead-v1-cover-modern-front.png`, `the-resurrection-of-the-dead-v1-modern.epub`, `the-resurrection-of-the-dead-v1-modern-reader.html`, `the-resurrection-of-the-dead-v1-cover-modern-back.webp`, `the-resurrection-of-the-dead-v1-cover-modern-spine.webp`, `the-resurrection-of-the-dead-v1-cover-modern-front.webp`
 
+## Questions about the Nature and Perpetuity of the Seventh-Day Sabbath
+
+Bunyan's Questions about the Nature and Perpetuity of the Seventh-Day Sabbath in the words and italics of the 1685 printing, the only one in his lifetime: the EEBO-TCP transcription checked against the page images, its slips and gaps read from the page, in modern spelling.
+
+- folder: `books/john-bunyan/the-seventh-day-sabbath`
+- version v1: tag `john-bunyan/the-seventh-day-sabbath/v1`, signed off 2026-12-11 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- source: EEBO-TCP A30197: Questions about the Nature and Perpetuity of the Seventh-day-Sabbath (London: for Nath. Ponder, 1685; Wing B5587), keyed from the British Library copy (EEBO image set 48479): source/SOURCES.md <https://github.com/textcreationpartnership/A30197>, `source/A30197.tcp.xml` (sha256 `515d095ac942d238…`)
+- source: Our corrections to the transcription (CC0): 23 places where the TCP differs from the 1685 page, each read on the page image of the same British Library copy, with its evidence <https://archive.org/details/bim_early-english-books-1641-1700_questions-about-the-natu_bunyan-john_1685>, `source/A30197.supplied.xml` (sha256 `e49ad706b5e193be…`)
+- witness: The 1685 printing, EEBO microfilm of the British Library copy (archive.org, 157 page images), read with Kraken and Tesseract and collated with the TCP; every gap filled and every candidate read from it: source/SOURCES.md <https://archive.org/details/bim_early-english-books-1641-1700_questions-about-the-natu_bunyan-john_1685>
+- witness: The Works of John Bunyan, ed. George Offor (Glasgow: Blackie, 1853-55), vol. 2, archive.org scan and Project Gutenberg's transcription (#6047); for words lost in the film's gutter and to check misprints and references <https://archive.org/details/worksofjohnbunya02buny>
+- files: `the-seventh-day-sabbath-v1-cover-front.png`, `the-seventh-day-sabbath-v1-cover.pdf`, `the-seventh-day-sabbath-v1.epub`, `the-seventh-day-sabbath-v1.pdf`, `the-seventh-day-sabbath-v1-reader.html`, `the-seventh-day-sabbath-v1-compare.html`, `the-seventh-day-sabbath-v1-cover-back.webp`, `the-seventh-day-sabbath-v1-cover-spine.webp`, `the-seventh-day-sabbath-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 24,312 printed words; 90.4% as printed
+- changed in form only (spelling, case, punctuation): 2,245 words (9.2%)
+- grammar modernized (hath -> has, thou -> you): 1 words (0.0%)
+- changed in wording (emendations): 90 words (0.4%); 37 words added, 42 removed
+- gaps in the transcription: 20, 20 restored, 0 left open
+
+## Questions about the Nature and Perpetuity of the Seventh-Day Sabbath (Modern English)
+
+Bunyan's Questions about the Nature and Perpetuity of the Seventh-Day Sabbath in the words and italics of the 1685 printing, the only one in his lifetime: the EEBO-TCP transcription checked against the page images, its slips and gaps read from the page, in modern spelling.
+
+- folder: `books/john-bunyan/the-seventh-day-sabbath`
+- version v1: tag `john-bunyan/the-seventh-day-sabbath/modern/v1`, signed off 2026-12-11 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (john-bunyan/the-seventh-day-sabbath/v1).
+- files: `the-seventh-day-sabbath-v1-cover-modern-front.png`, `the-seventh-day-sabbath-v1-cover-modern.pdf`, `the-seventh-day-sabbath-v1-modern.epub`, `the-seventh-day-sabbath-v1-modern.pdf`, `the-seventh-day-sabbath-v1-modern-reader.html`, `the-seventh-day-sabbath-v1-cover-modern-back.webp`, `the-seventh-day-sabbath-v1-cover-modern-spine.webp`, `the-seventh-day-sabbath-v1-cover-modern-front.webp`
+
 ## Institutes of the Christian Religion
 
 Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (Calvin Translation Society, Edinburgh, 1845), in six volumes: the CCEL text checked word for word against the 1845 printing and restored to it where CCEL departs.
@@ -368,26 +412,63 @@ Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (
 - sign-off note: Based on: the Classic v1.2 (john-calvin/institutes-of-the-christian-religion/v1.2).
 - files: `institutes-of-the-christian-religion-v1-institutes-vol-1-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-2-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-3-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-4-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-5-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-6-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-1-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-2-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-3-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-4-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-5-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-6-modern.epub`, `institutes-of-the-christian-religion-v1-institutes-vol-1-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-2-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-3-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-4-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-5-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-6-modern-reader.html`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-front.webp`
 
+## A Day of Sacred Rest
+
+John Owen's Exercitations concerning the name, original, nature, use and continuance of a day of sacred rest (1671), six exercitations on the Sabbath from its institution at creation to the Lord's day, written for his commentary on Hebrews; in modern spelling from the EEBO-TCP transcription of the 1671 London first edition, checked against its page images, with every Greek and Hebrew passage the transcription lacked read from the page.
+
+- folder: `books/john-owen/a-day-of-sacred-rest`
+- version v1: tag `john-owen/a-day-of-sacred-rest/v1`, signed off 2026-12-11 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- source: EEBO-TCP A53694: Exercitations Concerning the Name, Original, Nature, Use, and Continuance of a Day of Sacred Rest (London, R. W. for Nath. Ponder, 1671; Wing O751) <https://github.com/textcreationpartnership/A53694>, `source/A53694.tcp.xml` (sha256 `3821f0769c8a4094…`)
+- source: The transcription's keying slips corrected to the 1671 page, each read on the page images (the TCP file untouched) <https://archive.org/details/bim_early-english-books-1641-1700_exercitations-concerning_owen-john_1671_0>, `source/A53694.supplied.xml` (sha256 `e37d1cc1ff2ef4b7…`)
+- witness: The 1671 first edition, the Union Theological Seminary copy the TCP was keyed from (EEBO film): local OCR (Kraken and Tesseract) collated with the TCP, every candidate and all 234 gaps (218 of them Greek or Hebrew) read on the page images <https://archive.org/details/bim_early-english-books-1641-1700_exercitations-concerning_owen-john_1671_0>
+- witness: The second edition (London, 1671), a page-for-page resetting with no revision found: a check on hard readings and the Greek and Hebrew <https://archive.org/details/bim_early-english-books-1641-1700_exercitations-concerning_owen-john_1671>
+- witness: The Works of John Owen, ed. William H. Goold, vol. 19 (Edinburgh, 1854): a cross-check for the Greek and Hebrew and the outline <https://archive.org/details/worksofjohnowend0019owen>
+- files: `a-day-of-sacred-rest-v1.epub`, `a-day-of-sacred-rest-v1.pdf`, `a-day-of-sacred-rest-v1-cover-front.png`, `a-day-of-sacred-rest-v1-cover.pdf`, `a-day-of-sacred-rest-v1-reader.html`, `a-day-of-sacred-rest-v1-compare.html`, `a-day-of-sacred-rest-v1-cover-back.webp`, `a-day-of-sacred-rest-v1-cover-spine.webp`, `a-day-of-sacred-rest-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 104,783 printed words; 86.4% as printed
+- changed in form only (spelling, case, punctuation): 13,748 words (13.1%)
+- grammar modernized (hath -> has, thou -> you): 15 words (0.0%)
+- changed in wording (emendations): 450 words (0.4%); 16 words added, 192 removed
+- gaps in the transcription: 232, 232 restored, 0 left open
+
+## A Day of Sacred Rest (Modern English)
+
+John Owen's Exercitations concerning the name, original, nature, use and continuance of a day of sacred rest (1671), six exercitations on the Sabbath from its institution at creation to the Lord's day, written for his commentary on Hebrews; in modern spelling from the EEBO-TCP transcription of the 1671 London first edition, checked against its page images, with every Greek and Hebrew passage the transcription lacked read from the page.
+
+- folder: `books/john-owen/a-day-of-sacred-rest`
+- version v1: tag `john-owen/a-day-of-sacred-rest/modern/v1`, signed off 2026-12-11 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (john-owen/a-day-of-sacred-rest/v1).
+- files: `a-day-of-sacred-rest-v1-modern.epub`, `a-day-of-sacred-rest-v1-modern.pdf`, `a-day-of-sacred-rest-v1-cover-modern-front.png`, `a-day-of-sacred-rest-v1-cover-modern.pdf`, `a-day-of-sacred-rest-v1-modern-reader.html`, `a-day-of-sacred-rest-v1-cover-modern-back.webp`, `a-day-of-sacred-rest-v1-cover-modern-spine.webp`, `a-day-of-sacred-rest-v1-cover-modern-front.webp`
+
 ## Indwelling Sin
 
 Owen's Indwelling Sin from the second edition (London, 1675), EEBO-TCP A53712, its gaps restored from the page and the transcription's slips corrected, with the first edition (1668) and Goold's text (1850-53) as witnesses.
 
 - folder: `books/john-owen/indwelling-sin`
-- version v3: tag `john-owen/indwelling-sin/v3`, signed off 2026-11-22 by Courtney
+- version v3.1: tag `john-owen/indwelling-sin/v3.1`, signed off 2026-12-11 by Courtney
 - template: fgbooks 0.14.0
 - print: Lulu revision 3 of this paperback
+- a point version: an improved ebook after Lulu revision 3; the print PDFs are that revision's (v3, built from its tag)
+- sign-off note: Print: changed since v3 (indwelling-sin.pdf: 1 page(s) differ: 227); not a Lulu revision.
 - source: EEBO-TCP A53712: John Owen, The Nature, Power, Deceit, and Prevalency of the Remainders of Indwelling-Sin in Believers (London: printed for Thomas Cockerill, 1675), the second edition, the last in Owen's lifetime: the text <https://github.com/textcreationpartnership/A53712>, `source/A53712.tcp.xml` (sha256 `87a10f8feec4f69d…`)
 - source: The transcription's keying slips corrected to the 1675 page, each read on the page image (the TCP file untouched) <https://archive.org/details/bim_early-english-books-1641-1700_the-nature-power-decei_owen-john_1675>, `source/A53712.supplied.xml` (sha256 `2260217c597f9f24…`)
 - source: CCEL ThML: John Owen, Indwelling Sin, from The Works of John Owen, ed. William H. Goold, vol. 6 (1850-53): a witness, and the guide to the outline levels <https://www.ccel.org/ccel/o/owen/indwellingsin.xml>, `source/indwellingsin.ccel.witness.xml` (sha256 `d96a21545e33e34e…`)
 - witness: The 1675 printing (archive.org scan, EEBO microfilm), read with Kraken and Tesseract and collated with the TCP: the gaps restored (Greek and Hebrew from the page) and the keying slips <https://archive.org/details/bim_early-english-books-1641-1700_the-nature-power-decei_owen-john_1675>
 - witness: The first edition (London: Elizabeth Calvert, 1668), read with Kraken and Tesseract: Owen's revisions checked (none of substance) and the 1675 printer's slips settled <https://archive.org/details/bim_early-english-books-1641-1700_the-nature-power-decei_owen-john_1668>
-- files: `indwelling-sin-v3.pdf`, `indwelling-sin-v3-cover.pdf`, `indwelling-sin-v3-cover-front.png`, `indwelling-sin-v3.epub`, `indwelling-sin-v3-reader.html`, `indwelling-sin-v3-compare.html`, `indwelling-sin-v3-cover-back.webp`, `indwelling-sin-v3-cover-spine.webp`, `indwelling-sin-v3-cover-front.webp`
+- files: `indwelling-sin-v3-cover-front.png`, `indwelling-sin-v3.1.epub`, `indwelling-sin-v3.pdf`, `indwelling-sin-v3-cover.pdf`, `indwelling-sin-v3.1-reader.html`, `indwelling-sin-v3.1-compare.html`, `indwelling-sin-v3-cover-back.webp`, `indwelling-sin-v3-cover-spine.webp`, `indwelling-sin-v3-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
 - 88,925 printed words; 97.5% as printed
-- changed in form only (spelling, case, punctuation): 1,662 words (1.9%)
-- grammar modernized (hath -> has, thou -> you): 32 words (0.0%)
+- changed in form only (spelling, case, punctuation): 1,661 words (1.9%)
+- grammar modernized (hath -> has, thou -> you): 31 words (0.0%)
 - changed in wording (emendations): 507 words (0.6%); 7 words added, 229 removed
 - gaps in the transcription: 214, 214 restored, 0 left open
 
@@ -408,21 +489,23 @@ Owen's Indwelling Sin from the second edition (London, 1675), EEBO-TCP A53712, i
 Owen's Of Temptation from the first edition (Oxford, 1658), EEBO-TCP A90277, its printer's errata and the transcription's slips corrected, with Goold's text (1850-53) as the guide to modern wording.
 
 - folder: `books/john-owen/of-temptation`
-- version v3: tag `john-owen/of-temptation/v3`, signed off 2026-11-18 by Courtney
+- version v3.1: tag `john-owen/of-temptation/v3.1`, signed off 2026-12-11 by Courtney
 - template: fgbooks 0.14.0
 - print: Lulu revision 3 of this paperback
+- a point version: an improved ebook after Lulu revision 3; the print PDFs are that revision's (v3, built from its tag)
+- sign-off note: Print: the same as v3, page for page (Lulu revision 3).
 - source: EEBO-TCP A90277: John Owen, Of Temptation: the Nature and Power of It (Oxford: Leon. Lichfield for Tho. Robinson, 1658), the first edition: the text <https://github.com/textcreationpartnership/A90277>, `source/A90277.tcp.xml` (sha256 `9270022961e61afb…`)
 - source: CCEL ThML: John Owen, Of Temptation, from The Works of John Owen, ed. William H. Goold, vol. 6 (1850-53), a witness and the modernization layer's guide: source/wording-decisions.md <https://www.ccel.org/ccel/o/owen/temptation.xml>, `source/temptation.ccel.witness.xml` (sha256 `6b5231f59965fe7b…`)
 - witness: The 1721 printing (archive.org scan, EEBO microfilm), read with Kraken and Tesseract and collated with the TCP (work/of-temptation/collate-3m): the TCP's keying slips, source/errata.md <https://archive.org/details/bim_eighteenth-century_of-temptation-the-natur_owen-john_1721>
 - witness: The Works of John Owen, ed. William H. Goold, vol. 6 (Johnstone and Hunter, 1850-53), the printing CCEL follows <https://archive.org/details/worksofjohnowe185006owen>
-- files: `of-temptation-v3.pdf`, `of-temptation-v3-cover.pdf`, `of-temptation-v3-cover-front.png`, `of-temptation-v3.epub`, `of-temptation-v3-reader.html`, `of-temptation-v3-compare.html`, `of-temptation-v3-cover-back.webp`, `of-temptation-v3-cover-spine.webp`, `of-temptation-v3-cover-front.webp`
+- files: `of-temptation-v3-cover-front.png`, `of-temptation-v3.1.epub`, `of-temptation-v3.pdf`, `of-temptation-v3-cover.pdf`, `of-temptation-v3.1-reader.html`, `of-temptation-v3.1-compare.html`, `of-temptation-v3-cover-back.webp`, `of-temptation-v3-cover-spine.webp`, `of-temptation-v3-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
 - 33,135 printed words; 72.7% as printed
-- changed in form only (spelling, case, punctuation): 7,926 words (23.9%)
+- changed in form only (spelling, case, punctuation): 7,929 words (23.9%)
 - grammar modernized (hath -> has, thou -> you): 71 words (0.2%)
-- changed in wording (emendations): 1,046 words (3.2%); 176 words added, 338 removed
+- changed in wording (emendations): 1,044 words (3.2%); 176 words added, 337 removed
 - gaps in the transcription: 10, 10 restored, 0 left open
 - notes: 0 added by the editor, 5 printed notes left out
 
@@ -443,11 +526,14 @@ Owen's Of Temptation from the first edition (Oxford, 1658), EEBO-TCP A90277, its
 Owen's Of Temptation (1658) and The Mortification of Sin (1656) in one paperback, Of Temptation first: each is the text of its own edition here, unchanged, with its own ebook and record of every change.
 
 - folder: `books/john-owen/owen-on-sin`
-- version v2: tag `john-owen/owen-on-sin/v2`, signed off 2026-11-22 by Courtney
+- version v2.1: tag `john-owen/owen-on-sin/v2.1`, signed off 2026-12-11 by Courtney
 - template: fgbooks 0.14.0
 - print: Lulu revision 2 of this paperback
-- a print volume, made from: john-owen/of-temptation v3 (`john-owen/of-temptation/v3`), john-owen/the-mortification-of-sin v4 (`john-owen/the-mortification-of-sin/v4`)
-- sign-off note: Made from: Of Temptation v3 (john-owen/of-temptation/v3); The Mortification of Sin v4 (john-owen/the-mortification-of-sin/v4).
+- a point version of a print volume: made from newer sign-offs of its books, its print the same as Lulu revision 2's, page for page (the print PDFs are v2's, built from its tag)
+- a print volume, made from: john-owen/of-temptation v3.1 (`john-owen/of-temptation/v3.1`), john-owen/the-mortification-of-sin v4.1 (`john-owen/the-mortification-of-sin/v4.1`)
+- sign-off note: Made from: Of Temptation v3.1 (john-owen/of-temptation/v3.1); The Mortification of Sin v4.1 (john-owen/the-mortification-of-sin/v4.1).
+
+Print: the same as v2, page for page (Lulu revision 2).
 - files: `owen-on-sin-v2.pdf`, `owen-on-sin-v2-cover.pdf`, `owen-on-sin-v2-cover-front.png`, `owen-on-sin-v2-cover-back.webp`, `owen-on-sin-v2-cover-spine.webp`, `owen-on-sin-v2-cover-front.webp`
 
 ## Owen on Sin (Modern English)
@@ -501,21 +587,23 @@ Owen's Death of Death in Modern English, the whole book: the dedication, the att
 Owen's Of the Mortification of Sin in Believers from the second edition (London, 1668), the last in Owen's lifetime, EEBO-TCP A53715, its gaps restored from the page and the transcription's slips corrected, with Goold's text (1850-53) as a witness; and a Modern English edition of it.
 
 - folder: `books/john-owen/the-mortification-of-sin`
-- version v4: tag `john-owen/the-mortification-of-sin/v4`, signed off 2026-11-22 by Courtney
+- version v4.1: tag `john-owen/the-mortification-of-sin/v4.1`, signed off 2026-12-11 by Courtney
 - template: fgbooks 0.14.0
 - print: Lulu revision 4 of this paperback
+- a point version: an improved ebook after Lulu revision 4; the print PDFs are that revision's (v4, built from its tag)
+- sign-off note: Print: the same as v4, page for page (Lulu revision 4).
 - source: EEBO-TCP A53715: John Owen, Of the Mortification of Sin in Believers (London: printed for Nathanael Ponder, 1668), the second edition: the text <https://github.com/textcreationpartnership/A53715>, `source/A53715.tcp.xml` (sha256 `4603d4fd73838e69…`)
 - source: The transcription's keying slips corrected to the 1668 page, each read on the page image (the TCP file untouched) <https://archive.org/details/bim_early-english-books-1641-1700_of-the-mortification-of-_owen-john-dd_1668>, `source/A53715.supplied.xml` (sha256 `ecee4bd05ea2b304…`)
 - source: CCEL ThML: John Owen, Of the Mortification of Sin in Believers, from The Works of John Owen, ed. William H. Goold, vol. 6 (1850-53): a witness, and the guide to the outline levels <https://www.ccel.org/ccel/o/owen/mort.xml>, `source/mort.ccel.witness.xml` (sha256 `e3577b8e81583250…`)
 - witness: The 1668 printing (archive.org scan, EEBO microfilm), read with Kraken and Tesseract and collated with the TCP: the gaps restored (Greek from the page) and the keying slips <https://archive.org/details/bim_early-english-books-1641-1700_of-the-mortification-of-_owen-john-dd_1668>
 - witness: The Works of John Owen, ed. William H. Goold, vol. 6 (Johnstone and Hunter, 1850-53), the edition's base until 2026-11-14: wording and references compared <https://archive.org/details/worksofjohnowe185006owen>
-- files: `the-mortification-of-sin-v4.pdf`, `the-mortification-of-sin-v4-cover.pdf`, `the-mortification-of-sin-v4-cover-front.png`, `the-mortification-of-sin-v4.epub`, `the-mortification-of-sin-v4-reader.html`, `the-mortification-of-sin-v4-compare.html`, `the-mortification-of-sin-v4-cover-back.webp`, `the-mortification-of-sin-v4-cover-spine.webp`, `the-mortification-of-sin-v4-cover-front.webp`
+- files: `the-mortification-of-sin-v4-cover-front.png`, `the-mortification-of-sin-v4.1.epub`, `the-mortification-of-sin-v4.pdf`, `the-mortification-of-sin-v4-cover.pdf`, `the-mortification-of-sin-v4.1-reader.html`, `the-mortification-of-sin-v4.1-compare.html`, `the-mortification-of-sin-v4-cover-back.webp`, `the-mortification-of-sin-v4-cover-spine.webp`, `the-mortification-of-sin-v4-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
 - 43,857 printed words; 96.1% as printed
 - changed in form only (spelling, case, punctuation): 1,309 words (3.0%)
-- grammar modernized (hath -> has, thou -> you): 37 words (0.1%)
+- grammar modernized (hath -> has, thou -> you): 36 words (0.1%)
 - changed in wording (emendations): 369 words (0.8%); 10 words added, 116 removed
 - gaps in the transcription: 163, 163 restored, 0 left open
 
@@ -601,21 +689,23 @@ Based on: the Classic v1.1 (jonathan-edwards/a-surprising-work-of-god/v1.1).
 Jonathan Edwards's A Treatise Concerning Religious Affections (Boston, 1746), in modern spelling from the Evans-TCP transcription of the first edition; illegible letters restored and transcription slips corrected from the 1746 page images, with the printed errata applied.
 
 - folder: `books/jonathan-edwards/religious-affections`
-- version v1: tag `jonathan-edwards/religious-affections/v1`, signed off 2026-11-22 by Courtney
+- version v1.1: tag `jonathan-edwards/religious-affections/v1.1`, signed off 2026-12-11 by Courtney
 - template: fgbooks 0.15.0
 - print: Lulu revision 1 of this paperback
+- a point version: an improved ebook after Lulu revision 1; the print PDFs are that revision's (v1, built from its tag)
+- sign-off note: Print: changed since v1 (religious-affections.pdf: 1 page(s) differ: 177); not a Lulu revision.
 - source: Evans-TCP N04635: A Treatise Concerning Religious Affections, in Three Parts (Boston, S. Kneeland and T. Green, 1746; Evans 5767) <https://github.com/textcreationpartnership/N04635>, `source/N04635.tcp.xml` (sha256 `238dbbe338902d11…`)
 - source: Corrections to the TCP transcription, read on the 1746 page images (dropped and misread words, f for s, among others) <https://archive.org/details/treatiseconcerni1746edwa>, `source/N04635.supplied.xml` (sha256 `2cfb23614e997a11…`)
 - witness: The 1746 printing, Princeton Theological Seminary copy, archive.org scan: local OCR (Kraken and Tesseract) collated with the TCP; gaps, slips and the errata page read on its page images <https://archive.org/details/treatiseconcerni1746edwa>
 - witness: The 1768 New York edition (J. Parker for G. Noel, set from 1746), archive.org scan, local OCR collated as a second reading <https://archive.org/details/treatiseconcerni00edwa>
 - witness: CCEL's modern-spelling text (the Worcester line), a check on case and spelling only <https://www.ccel.org/ccel/edwards/affections.html>
-- files: `religious-affections-v1.pdf`, `religious-affections-v1-cover.pdf`, `religious-affections-v1-cover-front.png`, `religious-affections-v1.epub`, `religious-affections-v1-reader.html`, `religious-affections-v1-compare.html`, `religious-affections-v1-cover-back.webp`, `religious-affections-v1-cover-spine.webp`, `religious-affections-v1-cover-front.webp`
+- files: `religious-affections-v1-cover-front.png`, `religious-affections-v1.1.epub`, `religious-affections-v1.pdf`, `religious-affections-v1-cover.pdf`, `religious-affections-v1.1-reader.html`, `religious-affections-v1.1-compare.html`, `religious-affections-v1-cover-back.webp`, `religious-affections-v1-cover-spine.webp`, `religious-affections-v1-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
 - 181,653 printed words; 79.7% as printed
-- changed in form only (spelling, case, punctuation): 36,389 words (20.0%)
-- grammar modernized (hath -> has, thou -> you): 20 words (0.0%)
+- changed in form only (spelling, case, punctuation): 36,385 words (20.0%)
+- grammar modernized (hath -> has, thou -> you): 4 words (0.0%)
 - changed in wording (emendations): 429 words (0.2%); 16 words added, 30 removed
 - gaps in the transcription: 1377, 1377 restored, 0 left open
 
@@ -624,12 +714,15 @@ Fidelity to the source (counted from the TEI's record of every decision; ./fgb c
 Jonathan Edwards's A Treatise Concerning Religious Affections (Boston, 1746), in modern spelling from the Evans-TCP transcription of the first edition; illegible letters restored and transcription slips corrected from the 1746 page images, with the printed errata applied.
 
 - folder: `books/jonathan-edwards/religious-affections`
-- version v2: tag `jonathan-edwards/religious-affections/modern/v2`, signed off 2026-11-27 by Courtney
+- version v2.1: tag `jonathan-edwards/religious-affections/modern/v2.1`, signed off 2026-12-11 by Courtney
 - template: fgbooks 0.15.0
 - print: Lulu revision 2 of the Modern English paperback, a Lulu book of its own
 - its text follows the Classic v1
+- a point version: an improved ebook after Lulu revision 2; the print PDFs are that revision's (v2, built from its tag)
 - sign-off note: Based on: the Classic v1 (jonathan-edwards/religious-affections/v1).
-- files: `religious-affections-v2-modern.pdf`, `religious-affections-v2-cover-modern.pdf`, `religious-affections-v2-cover-modern-front.png`, `religious-affections-v2-modern.epub`, `religious-affections-v2-modern-reader.html`, `religious-affections-v2-cover-modern-back.webp`, `religious-affections-v2-cover-modern-spine.webp`, `religious-affections-v2-cover-modern-front.webp`
+
+Print: changed since v2 (religious-affections-modern.pdf: 1 page(s) differ: 178); not a Lulu revision.
+- files: `religious-affections-v2-cover-modern-front.png`, `religious-affections-v2.1-modern.epub`, `religious-affections-v2-modern.pdf`, `religious-affections-v2-cover-modern.pdf`, `religious-affections-v2.1-modern-reader.html`, `religious-affections-v2-cover-modern-back.webp`, `religious-affections-v2-cover-modern-spine.webp`, `religious-affections-v2-cover-modern-front.webp`
 
 ## Sinners in the Hands of an Angry God
 
@@ -668,19 +761,21 @@ Edwards's Enfield sermon (1741) from its second edition, in modern spelling, a s
 Sibbes's The Bruised Reed and Smoking Flax in the words and italics of the 1635 printing, the last of his lifetime and the fullest text, with his enlargements of 1631-35: our own transcription from the page images, made from the EEBO-TCP text of the first edition (1630), in modern spelling.
 
 - folder: `books/richard-sibbes/the-bruised-reed`
-- version v2: tag `richard-sibbes/the-bruised-reed/v2`, signed off 2026-12-05 by Courtney
+- version v2.1: tag `richard-sibbes/the-bruised-reed/v2.1`, signed off 2026-12-11 by Courtney
 - template: fgbooks 0.15.0
 - print: Lulu revision 2 of this paperback
+- a point version: an improved ebook after Lulu revision 2; the print PDFs are that revision's (v2, built from its tag)
+- sign-off note: Print: changed since v2 (the-bruised-reed.pdf: 6 page(s) differ: 20, 60, 71, 96, 117, 129); not a Lulu revision.
 - source: Our transcription of the 1635 printing (London: M.F. for R. Dawlman, 1635) (CC0): the 1630 TCP text corrected to the 1635 page word by word, with every passage, word and margin note 1635 adds read from the page images; where the 1635 film is unreadable, the 1630 reading is marked as supplied. Method and accuracy: source/transcription-report.md <https://archive.org/details/bim_early-english-books-1475-1640_the-bruised-reed-and-smo_sibbes-richard_1635>, `source/bruised-reed-1635.tcp.xml` (sha256 `e0d5c25935df0bea…`)
 - source: EEBO-TCP A12171: The Bruised Reede, and Smoaking Flax (London, 1630; STC 22479), the first edition (CC0), keyed from EEBO image set 2554: the starting text of our transcription, kept untouched as a witness: source/SOURCES.md <https://github.com/textcreationpartnership/A12171>, `source/A12171.witness.xml` (sha256 `89497fe6c95628ba…`)
 - witness: The 1630, 1631 (second, enlarged), 1631 (third) and 1632 (fourth) printings, EEBO microfilm on archive.org: where Sibbes's enlargements first appear, and the 1632 title page that stands for the one the 1635 film lacks: source/SOURCES.md <https://archive.org/details/bim_early-english-books-1475-1640_the-bruised-reede-and-s_sibbes-richard_1632>
 - witness: The Complete Works of Richard Sibbes, ed. A. B. Grosart, vol. 1 (Edinburgh: Nichol, 1862), archive.org OCR; prints the 1635 text with the earlier readings in notes; places to look only <https://archive.org/details/completeworksofr01sibbuoft>
-- files: `the-bruised-reed-v2.pdf`, `the-bruised-reed-v2-cover.pdf`, `the-bruised-reed-v2-cover-front.png`, `the-bruised-reed-v2.epub`, `the-bruised-reed-v2-reader.html`, `the-bruised-reed-v2-compare.html`, `the-bruised-reed-v2-cover-back.webp`, `the-bruised-reed-v2-cover-spine.webp`, `the-bruised-reed-v2-cover-front.webp`
+- files: `the-bruised-reed-v2-cover-front.png`, `the-bruised-reed-v2.1.epub`, `the-bruised-reed-v2.pdf`, `the-bruised-reed-v2-cover.pdf`, `the-bruised-reed-v2.1-reader.html`, `the-bruised-reed-v2.1-compare.html`, `the-bruised-reed-v2-cover-back.webp`, `the-bruised-reed-v2-cover-spine.webp`, `the-bruised-reed-v2-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
 - 41,748 printed words; 87.7% as printed
-- changed in form only (spelling, case, punctuation): 4,989 words (12.0%)
+- changed in form only (spelling, case, punctuation): 4,983 words (11.9%)
 - grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
 - changed in wording (emendations): 154 words (0.4%); 107 words added, 91 removed
 - gaps in the transcription: none
@@ -703,19 +798,21 @@ Sibbes's The Bruised Reed and Smoking Flax in the words and italics of the 1635 
 Sibbes's sermons on Isaiah 25:6-9 from the first edition (1650), in modern spelling; an earlier copy's misprints and dropped words corrected against the 1650 text, and its Greek and illegible places restored from the page images.
 
 - folder: `books/richard-sibbes/the-glorious-feast-of-the-gospel`
-- version v16: tag `richard-sibbes/the-glorious-feast-of-the-gospel/v16`, signed off 2026-11-22 by Courtney
+- version v16.1: tag `richard-sibbes/the-glorious-feast-of-the-gospel/v16.1`, signed off 2026-12-11 by Courtney
 - template: fgbooks 0.14.0
 - print: Lulu revision 16 of this paperback
+- a point version: an improved ebook after Lulu revision 16; the print PDFs are that revision's (v16, built from its tag)
+- sign-off note: Print: the same as v16, page for page (Lulu revision 16).
 - source: EEBO-TCP A93248: The Glorious Feast of the Gospel (London, John Rothwell, 1650) <https://github.com/textcreationpartnership/A93248>, `source/A93248.tcp.xml` (sha256 `d95173b14fc232a3…`)
 - witness: Monergism's modernized text (from the SDG reprint; (c) Monergism Books 2017), a check only: source/witness-report.md <https://www.monergism.com/>
 - witness: The earlier Freely Given Books copy (a Grosart-type text, 1862), corrected against 1650
-- files: `the-glorious-feast-of-the-gospel-v16.pdf`, `the-glorious-feast-of-the-gospel-v16-cover.pdf`, `the-glorious-feast-of-the-gospel-v16-cover-front.png`, `the-glorious-feast-of-the-gospel-v16.epub`, `the-glorious-feast-of-the-gospel-v16-reader.html`, `the-glorious-feast-of-the-gospel-v16-compare.html`, `the-glorious-feast-of-the-gospel-v16-cover-back.webp`, `the-glorious-feast-of-the-gospel-v16-cover-spine.webp`, `the-glorious-feast-of-the-gospel-v16-cover-front.webp`
+- files: `the-glorious-feast-of-the-gospel-v16-cover-front.png`, `the-glorious-feast-of-the-gospel-v16.1.epub`, `the-glorious-feast-of-the-gospel-v16.pdf`, `the-glorious-feast-of-the-gospel-v16-cover.pdf`, `the-glorious-feast-of-the-gospel-v16.1-reader.html`, `the-glorious-feast-of-the-gospel-v16.1-compare.html`, `the-glorious-feast-of-the-gospel-v16-cover-back.webp`, `the-glorious-feast-of-the-gospel-v16-cover-spine.webp`, `the-glorious-feast-of-the-gospel-v16-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
 - 56,190 printed words; 74.4% as printed
 - changed in form only (spelling, case, punctuation): 13,235 words (23.6%)
-- grammar modernized (hath -> has, thou -> you): 53 words (0.1%)
+- grammar modernized (hath -> has, thou -> you): 50 words (0.1%)
 - changed in wording (emendations): 1,121 words (2.0%); 822 words added, 356 removed
 - gaps in the transcription: 12, 12 restored, 0 left open
 - notes: 0 added by the editor, 385 printed notes left out
@@ -772,21 +869,23 @@ Boston's The Crook in the Lot in full, from Samuel M'Millan's edition of his Who
 Brooks's Precious Remedies Against Satan's Devices from the second edition (1653, corrected and enlarged), lightly modernized, its lost Greek and Hebrew restored from the 1652 and 1658 printings and the text proofread twice against Grosart's edition (1866).
 
 - folder: `books/thomas-brooks/precious-remedies-against-satans-devices`
-- version v3: tag `thomas-brooks/precious-remedies-against-satans-devices/v3`, signed off 2026-11-18 by Courtney
+- version v3.1: tag `thomas-brooks/precious-remedies-against-satans-devices/v3.1`, signed off 2026-12-11 by Courtney
 - template: fgbooks 0.14.0
 - print: Lulu revision 3 of this paperback
+- a point version: an improved ebook after Lulu revision 3; the print PDFs are that revision's (v3, built from its tag)
+- sign-off note: Print: the same as v3, page for page (Lulu revision 3).
 - source: EEBO-TCP A77614: Precious Remedies against Satans Devices (London, M. Simmons for John Hancock, 1653), the second edition <https://github.com/textcreationpartnership/A77614>, `source/A77614.tcp.xml` (sha256 `0d7babe825595733…`)
 - witness: The Complete Works of Thomas Brooks, ed. A. B. Grosart (1866), vol. 1, archive.org scan and OCR: source/proofread-report.md <https://archive.org/details/completeworksoft01broouoft>
 - witness: Precious Remedies (1652), the first edition, archive.org scan of the EEBO microfilm: the Greek and Hebrew the TCP left out, source/gap_fixes.py <https://archive.org/details/bim_early-english-books-1641-1700_precious-remedies_brookes-thomas_1652>
 - witness: Precious Remedies (1658), archive.org scan of the EEBO microfilm: gaps, source/gap_fixes.py <https://archive.org/details/bim_early-english-books-1641-1700_precious-remedies-_brookes-thomas_1658>
 - witness: Monergism's keyed text of Grosart's edition, compared only
-- files: `precious-remedies-against-satans-devices-v3.pdf`, `precious-remedies-against-satans-devices-v3-cover.pdf`, `precious-remedies-against-satans-devices-v3-cover-front.png`, `precious-remedies-against-satans-devices-v3.epub`, `precious-remedies-against-satans-devices-v3-reader.html`, `precious-remedies-against-satans-devices-v3-compare.html`, `precious-remedies-against-satans-devices-v3-cover-back.webp`, `precious-remedies-against-satans-devices-v3-cover-spine.webp`, `precious-remedies-against-satans-devices-v3-cover-front.webp`
+- files: `precious-remedies-against-satans-devices-v3-cover-front.png`, `precious-remedies-against-satans-devices-v3.1.epub`, `precious-remedies-against-satans-devices-v3.pdf`, `precious-remedies-against-satans-devices-v3-cover.pdf`, `precious-remedies-against-satans-devices-v3.1-reader.html`, `precious-remedies-against-satans-devices-v3.1-compare.html`, `precious-remedies-against-satans-devices-v3-cover-back.webp`, `precious-remedies-against-satans-devices-v3-cover-spine.webp`, `precious-remedies-against-satans-devices-v3-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
 - 102,836 printed words; 76.5% as printed
 - changed in form only (spelling, case, punctuation): 23,459 words (22.8%)
-- grammar modernized (hath -> has, thou -> you): 29 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 23 words (0.0%)
 - changed in wording (emendations): 693 words (0.7%); 336 words added, 456 removed
 - gaps in the transcription: 438, 438 restored, 0 left open
 - notes: 0 added by the editor, 222 printed notes left out
@@ -808,20 +907,22 @@ Brooks's Precious Remedies Against Satan's Devices from the second edition (1653
 Brooks's The Privie Key of Heaven (1665) in modern spelling, from an earlier copy corrected against the 1665 printing; its dropped clauses, Latin, Greek and Hebrew restored from the page images.
 
 - folder: `books/thomas-brooks/the-secret-key-of-heaven`
-- version v9: tag `thomas-brooks/the-secret-key-of-heaven/v9`, signed off 2026-11-22 by Courtney
+- version v9.1: tag `thomas-brooks/the-secret-key-of-heaven/v9.1`, signed off 2026-12-11 by Courtney
 - template: fgbooks 0.14.0
 - print: Lulu revision 9 of this paperback
+- a point version: an improved ebook after Lulu revision 9; the print PDFs are that revision's (v9, built from its tag)
+- sign-off note: Print: the same as v9, page for page (Lulu revision 9).
 - source: EEBO-TCP A29703: The Privie Key of Heaven (London, John Hancock, 1665) <https://github.com/textcreationpartnership/A29703>, `source/A29703.tcp.xml` (sha256 `b6742bf2f0d59f51…`)
 - witness: Chapel Library's edition (Private Key to Heaven, EPUB, text in the public domain), which the earlier copy followed: source/proofread-report.md <https://www.chapellibrary.org/>
 - witness: The 1665 printing's page images (archive.org), for the Greek, Hebrew and illegible places <https://archive.org/details/bim_early-english-books-1641-1700_the-privie-key-of-heaven_brookes-thomas_1665>
 - witness: The earlier Freely Given Books copy (lightly modernized), folded in as the review
-- files: `the-secret-key-of-heaven-v9.pdf`, `the-secret-key-of-heaven-v9-cover.pdf`, `the-secret-key-of-heaven-v9-cover-front.png`, `the-secret-key-of-heaven-v9.epub`, `the-secret-key-of-heaven-v9-reader.html`, `the-secret-key-of-heaven-v9-compare.html`, `the-secret-key-of-heaven-v9-cover-back.webp`, `the-secret-key-of-heaven-v9-cover-spine.webp`, `the-secret-key-of-heaven-v9-cover-front.webp`
+- files: `the-secret-key-of-heaven-v9-cover-front.png`, `the-secret-key-of-heaven-v9.1.epub`, `the-secret-key-of-heaven-v9.pdf`, `the-secret-key-of-heaven-v9-cover.pdf`, `the-secret-key-of-heaven-v9.1-reader.html`, `the-secret-key-of-heaven-v9.1-compare.html`, `the-secret-key-of-heaven-v9-cover-back.webp`, `the-secret-key-of-heaven-v9-cover-spine.webp`, `the-secret-key-of-heaven-v9-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
 - 102,975 printed words; 75.2% as printed
-- changed in form only (spelling, case, punctuation): 20,934 words (20.3%)
-- grammar modernized (hath -> has, thou -> you): 76 words (0.1%)
+- changed in form only (spelling, case, punctuation): 20,933 words (20.3%)
+- grammar modernized (hath -> has, thou -> you): 74 words (0.1%)
 - changed in wording (emendations): 4,569 words (4.4%); 2,521 words added, 2,027 removed
 - gaps in the transcription: 72, 66 restored, 6 left open
 - notes: 0 added by the editor, 403 printed notes left out
@@ -843,18 +944,20 @@ Brooks's The Privie Key of Heaven (1665) in modern spelling, from an earlier cop
 Thomas Gouge's The Surest and Safest Way of Thriving (1673), on giving to the poor and to ministers, in modern spelling from the EEBO-TCP transcription of the first edition; its Greek restored from the 1676 printing.
 
 - folder: `books/thomas-gouge/the-surest-way-of-thriving`
-- version v2: tag `thomas-gouge/the-surest-way-of-thriving/v2`, signed off 2026-11-22 by Courtney
+- version v2.1: tag `thomas-gouge/the-surest-way-of-thriving/v2.1`, signed off 2026-12-11 by Courtney
 - template: fgbooks 0.15.0
 - print: Lulu revision 2 of this paperback
+- a point version: an improved ebook after Lulu revision 2; the print PDFs are that revision's (v2, built from its tag)
+- sign-off note: Print: changed since v2 (the-surest-way-of-thriving.pdf: 1 page(s) differ: 70); not a Lulu revision.
 - source: EEBO-TCP A41657: The Surest & Safest Way of Thriving, or, A Conviction of That Grand Mistake in Many, That What Is Given to the Poor Is a Loss to Their Estate (London, for William Rawlins, 1673) <https://github.com/textcreationpartnership/A41657>, `source/A41657.tcp.xml` (sha256 `8e82bc0f604502a0…`)
 - witness: The 1676 printing (London, Nevil Simmons), archive.org scan: the Greek the TCP left out, the stops it could not read, and the print's numbering, read on its page images; local OCR collated with the TCP <https://archive.org/details/bim_early-english-books-1641-1700_the-surest-safest-way-_gouge-thomas_1676>
-- files: `the-surest-way-of-thriving-v2.pdf`, `the-surest-way-of-thriving-v2-cover.pdf`, `the-surest-way-of-thriving-v2-cover-front.png`, `the-surest-way-of-thriving-v2.epub`, `the-surest-way-of-thriving-v2-reader.html`, `the-surest-way-of-thriving-v2-compare.html`, `the-surest-way-of-thriving-v2-cover-back.webp`, `the-surest-way-of-thriving-v2-cover-spine.webp`, `the-surest-way-of-thriving-v2-cover-front.webp`
+- files: `the-surest-way-of-thriving-v2-cover-front.png`, `the-surest-way-of-thriving-v2.1.epub`, `the-surest-way-of-thriving-v2.pdf`, `the-surest-way-of-thriving-v2-cover.pdf`, `the-surest-way-of-thriving-v2.1-reader.html`, `the-surest-way-of-thriving-v2.1-compare.html`, `the-surest-way-of-thriving-v2-cover-back.webp`, `the-surest-way-of-thriving-v2-cover-spine.webp`, `the-surest-way-of-thriving-v2-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
 - 30,283 printed words; 93.1% as printed
-- changed in form only (spelling, case, punctuation): 1,890 words (6.2%)
-- grammar modernized (hath -> has, thou -> you): 13 words (0.0%)
+- changed in form only (spelling, case, punctuation): 1,888 words (6.2%)
+- grammar modernized (hath -> has, thou -> you): 9 words (0.0%)
 - changed in wording (emendations): 180 words (0.6%); 20 words added, 81 removed
 - gaps in the transcription: 23, 23 restored, 0 left open
 - notes: 1 added by the editor, 0 printed notes left out
@@ -870,6 +973,41 @@ Thomas Gouge's The Surest and Safest Way of Thriving (1673), on giving to the po
 - its text follows the Classic v2
 - sign-off note: Based on: the Classic v2 (thomas-gouge/the-surest-way-of-thriving/v2).
 - files: `the-surest-way-of-thriving-v2-modern.pdf`, `the-surest-way-of-thriving-v2-cover-modern.pdf`, `the-surest-way-of-thriving-v2-cover-modern-front.png`, `the-surest-way-of-thriving-v2-modern.epub`, `the-surest-way-of-thriving-v2-modern-reader.html`, `the-surest-way-of-thriving-v2-cover-modern-back.webp`, `the-surest-way-of-thriving-v2-cover-modern-spine.webp`, `the-surest-way-of-thriving-v2-cover-modern-front.webp`
+
+## Theses Sabbaticae
+
+Thomas Shepard's Theses Sabbaticae (1649), the doctrine of the Sabbath in four parts (its morality, its change to the Lord's day, its beginning at evening, and its sanctification), first preached as sermons at Cambridge in New England; in modern spelling from the EEBO-TCP transcription of the 1650 London printing, checked against its page images, with the 1649 first printing deciding the 1650's misprints.
+
+- folder: `books/thomas-shepard/theses-sabbaticae`
+- version v1: tag `thomas-shepard/theses-sabbaticae/v1`, signed off 2026-12-11 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- source: EEBO-TCP A59693: Theses Sabbaticae. Or, The Doctrine of the Sabbath (London, T. R. and E. M. for John Rothwell, 1650; Wing S3145) <https://github.com/textcreationpartnership/A59693>, `source/A59693.tcp.xml` (sha256 `d045adf7e10ec811…`)
+- source: The transcription's keying slips corrected to the 1650 page, each read on the page images (the TCP file untouched) <https://archive.org/details/bim_early-english-books-1641-1700_theses-sabbatic-or-th_shepard-thomas_1650>, `source/A59693.supplied.xml` (sha256 `583ce27039f7afbe…`)
+- witness: The 1650 printing, the Union Theological Seminary copy the TCP was keyed from (EEBO film): local OCR (Kraken and Tesseract) collated with the TCP, every candidate and all 497 gaps (43 of them Greek or Hebrew) read on the page images <https://archive.org/details/bim_early-english-books-1641-1700_theses-sabbatic-or-th_shepard-thomas_1650>
+- witness: The 1649 first printing (London, quarto; Princeton copy, which lacks Part IV pp. 39-42), a separate setting: the Greek and Hebrew read on its clean pages, and the reading where the 1650 slips (meet, seventh, that, sanctifying, put it, Gnereb, the Hebrew word for Sabbath) <https://archive.org/details/thesessabbaticae00shep>
+- witness: The Works of Thomas Shepard, vol. 3 (Boston, 1853): a cross-check for the Greek and Hebrew <https://archive.org/details/worksofthomasshe03shep>
+- files: `theses-sabbaticae-v1-cover-front.png`, `theses-sabbaticae-v1-cover.pdf`, `theses-sabbaticae-v1.epub`, `theses-sabbaticae-v1.pdf`, `theses-sabbaticae-v1-reader.html`, `theses-sabbaticae-v1-compare.html`, `theses-sabbaticae-v1-cover-back.webp`, `theses-sabbaticae-v1-cover-spine.webp`, `theses-sabbaticae-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 132,290 printed words; 88.7% as printed
+- changed in form only (spelling, case, punctuation): 14,064 words (10.6%)
+- grammar modernized (hath -> has, thou -> you): 7 words (0.0%)
+- changed in wording (emendations): 814 words (0.6%); 96 words added, 376 removed
+- gaps in the transcription: 489, 489 restored, 0 left open
+
+## Theses Sabbaticae (Modern English)
+
+Thomas Shepard's Theses Sabbaticae (1649), the doctrine of the Sabbath in four parts (its morality, its change to the Lord's day, its beginning at evening, and its sanctification), first preached as sermons at Cambridge in New England; in modern spelling from the EEBO-TCP transcription of the 1650 London printing, checked against its page images, with the 1649 first printing deciding the 1650's misprints.
+
+- folder: `books/thomas-shepard/theses-sabbaticae`
+- version v1: tag `thomas-shepard/theses-sabbaticae/modern/v1`, signed off 2026-12-11 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (thomas-shepard/theses-sabbaticae/v1).
+- files: `theses-sabbaticae-v1-cover-modern-front.png`, `theses-sabbaticae-v1-cover-modern.pdf`, `theses-sabbaticae-v1-modern.epub`, `theses-sabbaticae-v1-modern.pdf`, `theses-sabbaticae-v1-modern-reader.html`, `theses-sabbaticae-v1-cover-modern-back.webp`, `theses-sabbaticae-v1-cover-modern-spine.webp`, `theses-sabbaticae-v1-cover-modern-front.webp`
 
 ## A Divine Cordial
 
@@ -912,16 +1050,18 @@ Thomas Watson's A Divine Cordial (1663), in modern spelling from the EEBO-TCP tr
 Gouge's Of Domesticall Duties (1622), all eight treatises in four volumes, in modern spelling with his wording kept; the transcription corrected against the 1622 page images, its Greek and Hebrew restored, six missing pages supplied from a second 1622 copy, and the printer's errata applied.
 
 - folder: `books/william-gouge/domestical-duties`
-- version v4: tag `william-gouge/domestical-duties/v4`, signed off 2026-11-22 by Courtney
+- version v4.1: tag `william-gouge/domestical-duties/v4.1`, signed off 2026-12-11 by Courtney
 - template: fgbooks 0.15.0
 - print: Lulu revision 4 of this paperback
+- a point version: an improved ebook after Lulu revision 4; the print PDFs are that revision's (v4, built from its tag)
+- sign-off note: Print: the same as v4, page for page (Lulu revision 4).
 - source: EEBO-TCP A68107: Of Domesticall Duties, Eight Treatises (London, John Haviland for William Bladen, 1622) <https://github.com/textcreationpartnership/A68107>, `source/A68107.tcp.xml` (sha256 `d7404af2ca63812e…`)
 - source: Pages 191-196 of the 1622 edition, missing from the copy the TCP transcribed, transcribed from a second 1622 copy (archive.org, n220-n225); and the places where the TCP misreads the print, corrected from the page images <https://archive.org/details/bim_early-english-books-1475-1640_of-domesticall-duties_gouge-william_1622>, `source/A68107.supplied.xml` (sha256 `e7541ceaa9342c27…`)
 - witness: The 1622 page images of the copy the TCP was made from (archive.org), for the Greek and Hebrew, illegible letters and the proofread: source/proofread-report.md <https://archive.org/details/bim_early-english-books-1475-1640_of-domesticall-duties-ei_gouge-william_1622>
 - witness: The second edition (1626, in The Workes of William Gouge), consulted for single readings <https://archive.org/details/bim_early-english-books-1475-1640_of-domesticall-duties-_gouge-william_1626>
 - witness: The third edition (1634), consulted for single readings and the errata <https://archive.org/details/bim_early-english-books-1475-1640_of-domesticall-duties-_gouge-william_1634>
 - witness: The earlier Freely Given Books edition (made with the converter before the TEI): source/migration-differences.md
-- files: `domestical-duties-v4-vol-1.pdf`, `domestical-duties-v4-vol-2.pdf`, `domestical-duties-v4-vol-3.pdf`, `domestical-duties-v4-vol-4.pdf`, `domestical-duties-v4-cover-vol-1.pdf`, `domestical-duties-v4-cover-vol-2.pdf`, `domestical-duties-v4-cover-vol-3.pdf`, `domestical-duties-v4-cover-vol-4.pdf`, `domestical-duties-v4-cover-vol-1-front.png`, `domestical-duties-v4-cover-vol-2-front.png`, `domestical-duties-v4-cover-vol-3-front.png`, `domestical-duties-v4-cover-vol-4-front.png`, `domestical-duties-v4-vol-1.epub`, `domestical-duties-v4-vol-2.epub`, `domestical-duties-v4-vol-3.epub`, `domestical-duties-v4-vol-4.epub`, `domestical-duties-v4-vol-1-reader.html`, `domestical-duties-v4-vol-1-compare.html`, `domestical-duties-v4-vol-2-reader.html`, `domestical-duties-v4-vol-2-compare.html`, `domestical-duties-v4-vol-3-reader.html`, `domestical-duties-v4-vol-3-compare.html`, `domestical-duties-v4-vol-4-reader.html`, `domestical-duties-v4-vol-4-compare.html`, `domestical-duties-v4-cover-vol-1-back.webp`, `domestical-duties-v4-cover-vol-1-spine.webp`, `domestical-duties-v4-cover-vol-1-front.webp`, `domestical-duties-v4-cover-vol-2-back.webp`, `domestical-duties-v4-cover-vol-2-spine.webp`, `domestical-duties-v4-cover-vol-2-front.webp`, `domestical-duties-v4-cover-vol-3-back.webp`, `domestical-duties-v4-cover-vol-3-spine.webp`, `domestical-duties-v4-cover-vol-3-front.webp`, `domestical-duties-v4-cover-vol-4-back.webp`, `domestical-duties-v4-cover-vol-4-spine.webp`, `domestical-duties-v4-cover-vol-4-front.webp`
+- files: `domestical-duties-v4-cover-vol-1-front.png`, `domestical-duties-v4-cover-vol-2-front.png`, `domestical-duties-v4-cover-vol-3-front.png`, `domestical-duties-v4-cover-vol-4-front.png`, `domestical-duties-v4.1-vol-1.epub`, `domestical-duties-v4.1-vol-2.epub`, `domestical-duties-v4.1-vol-3.epub`, `domestical-duties-v4.1-vol-4.epub`, `domestical-duties-v4-vol-1.pdf`, `domestical-duties-v4-vol-2.pdf`, `domestical-duties-v4-vol-3.pdf`, `domestical-duties-v4-vol-4.pdf`, `domestical-duties-v4-cover-vol-1.pdf`, `domestical-duties-v4-cover-vol-2.pdf`, `domestical-duties-v4-cover-vol-3.pdf`, `domestical-duties-v4-cover-vol-4.pdf`, `domestical-duties-v4.1-vol-1-reader.html`, `domestical-duties-v4.1-vol-1-compare.html`, `domestical-duties-v4.1-vol-2-reader.html`, `domestical-duties-v4.1-vol-2-compare.html`, `domestical-duties-v4.1-vol-3-reader.html`, `domestical-duties-v4.1-vol-3-compare.html`, `domestical-duties-v4.1-vol-4-reader.html`, `domestical-duties-v4.1-vol-4-compare.html`, `domestical-duties-v4-cover-vol-1-back.webp`, `domestical-duties-v4-cover-vol-1-spine.webp`, `domestical-duties-v4-cover-vol-1-front.webp`, `domestical-duties-v4-cover-vol-2-back.webp`, `domestical-duties-v4-cover-vol-2-spine.webp`, `domestical-duties-v4-cover-vol-2-front.webp`, `domestical-duties-v4-cover-vol-3-back.webp`, `domestical-duties-v4-cover-vol-3-spine.webp`, `domestical-duties-v4-cover-vol-3-front.webp`, `domestical-duties-v4-cover-vol-4-back.webp`, `domestical-duties-v4-cover-vol-4-spine.webp`, `domestical-duties-v4-cover-vol-4-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
@@ -943,6 +1083,39 @@ Gouge's Of Domesticall Duties (1622), all eight treatises in four volumes, in mo
 - its text follows the Classic v4
 - sign-off note: Based on: the Classic v4 (william-gouge/domestical-duties/v4).
 - files: `domestical-duties-v1-vol-1-modern.pdf`, `domestical-duties-v1-vol-2-modern.pdf`, `domestical-duties-v1-vol-3-modern.pdf`, `domestical-duties-v1-vol-4-modern.pdf`, `domestical-duties-v1-cover-vol-1-modern.pdf`, `domestical-duties-v1-cover-vol-2-modern.pdf`, `domestical-duties-v1-cover-vol-3-modern.pdf`, `domestical-duties-v1-cover-vol-4-modern.pdf`, `domestical-duties-v1-cover-vol-1-modern-front.png`, `domestical-duties-v1-vol-1-modern.epub`, `domestical-duties-v1-cover-vol-2-modern-front.png`, `domestical-duties-v1-vol-2-modern.epub`, `domestical-duties-v1-cover-vol-3-modern-front.png`, `domestical-duties-v1-vol-3-modern.epub`, `domestical-duties-v1-cover-vol-4-modern-front.png`, `domestical-duties-v1-vol-4-modern.epub`, `domestical-duties-v1-vol-1-modern-reader.html`, `domestical-duties-v1-vol-2-modern-reader.html`, `domestical-duties-v1-vol-3-modern-reader.html`, `domestical-duties-v1-vol-4-modern-reader.html`, `domestical-duties-v1-cover-vol-1-modern-back.webp`, `domestical-duties-v1-cover-vol-1-modern-spine.webp`, `domestical-duties-v1-cover-vol-1-modern-front.webp`, `domestical-duties-v1-cover-vol-2-modern-back.webp`, `domestical-duties-v1-cover-vol-2-modern-spine.webp`, `domestical-duties-v1-cover-vol-2-modern-front.webp`, `domestical-duties-v1-cover-vol-3-modern-back.webp`, `domestical-duties-v1-cover-vol-3-modern-spine.webp`, `domestical-duties-v1-cover-vol-3-modern-front.webp`, `domestical-duties-v1-cover-vol-4-modern-back.webp`, `domestical-duties-v1-cover-vol-4-modern-spine.webp`, `domestical-duties-v1-cover-vol-4-modern-front.webp`
+
+## The Sabbath’s Sanctification
+
+William Gouge's The Sabbath's Sanctification (1641), a catechism of 83 questions on the morality of the Sabbath, the duties of the Lord's day, its proofs, the aberrations about it and the motives to keep it, in modern spelling from the EEBO-TCP transcription of the 1641 printing, checked against its page images.
+
+- folder: `books/william-gouge/the-sabbaths-sanctification`
+- version v1: tag `william-gouge/the-sabbaths-sanctification/v1`, signed off 2026-12-11 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- source: EEBO-TCP A41671: The Sabbaths Sanctification (London, G. M. for Joshua Kirton and Thomas Warren, 1641; Wing G1395) <https://github.com/textcreationpartnership/A41671>, `source/A41671.tcp.xml` (sha256 `63c43917ef1847f3…`)
+- source: The transcription's keying slips corrected to the 1641 page, each read on the page images (the TCP file untouched) <https://archive.org/details/bim_early-english-books-1641-1700_the-sabbaths-sanctificat_gouge-william_1641>, `source/A41671.supplied.xml` (sha256 `bc319b7c5513db2f…`)
+- witness: The 1641 printing, the Union Theological Seminary copy the TCP was keyed from, on archive.org filmed twice: local OCR (Kraken and Tesseract) of both filmings collated with the TCP, and the numbering, gaps and doubtful words read on the page images <https://archive.org/details/bim_early-english-books-1641-1700_the-sabbaths-sanctificat_gouge-william_1641>
+- files: `the-sabbaths-sanctification-v1-cover-front.png`, `the-sabbaths-sanctification-v1-cover.pdf`, `the-sabbaths-sanctification-v1.epub`, `the-sabbaths-sanctification-v1.pdf`, `the-sabbaths-sanctification-v1-reader.html`, `the-sabbaths-sanctification-v1-compare.html`, `the-sabbaths-sanctification-v1-cover-back.webp`, `the-sabbaths-sanctification-v1-cover-spine.webp`, `the-sabbaths-sanctification-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 12,797 printed words; 77.4% as printed
+- changed in form only (spelling, case, punctuation): 2,776 words (21.7%)
+- grammar modernized (hath -> has, thou -> you): 1 words (0.0%)
+- changed in wording (emendations): 121 words (0.9%); 10 words added, 51 removed
+- gaps in the transcription: 1, 1 restored, 0 left open
+
+## The Sabbath’s Sanctification (Modern English)
+
+William Gouge's The Sabbath's Sanctification (1641), a catechism of 83 questions on the morality of the Sabbath, the duties of the Lord's day, its proofs, the aberrations about it and the motives to keep it, in modern spelling from the EEBO-TCP transcription of the 1641 printing, checked against its page images.
+
+- folder: `books/william-gouge/the-sabbaths-sanctification`
+- version v1: tag `william-gouge/the-sabbaths-sanctification/modern/v1`, signed off 2026-12-11 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (william-gouge/the-sabbaths-sanctification/v1).
+- files: `the-sabbaths-sanctification-v1-cover-modern-front.png`, `the-sabbaths-sanctification-v1-cover-modern.pdf`, `the-sabbaths-sanctification-v1-modern.epub`, `the-sabbaths-sanctification-v1-modern.pdf`, `the-sabbaths-sanctification-v1-modern-reader.html`, `the-sabbaths-sanctification-v1-cover-modern-back.webp`, `the-sabbaths-sanctification-v1-cover-modern-spine.webp`, `the-sabbaths-sanctification-v1-cover-modern-front.webp`
 
 ## Christian Economy
 
