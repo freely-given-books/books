@@ -4,10 +4,10 @@
 | --- | --- |
 | italic | 2303 |
 | punctuation | 2251 |
-| spelling | 1215 |
+| spelling | 1216 |
 | case | 937 |
-| emendation | 846 |
-| spacing | 741 |
+| emendation | 845 |
+| spacing | 740 |
 | grammar | 67 |
 | merge | 54 |
 | split | 27 |
@@ -607,7 +607,6 @@
 - [chapter-06.typ] hovv vvofull → how woful,
 - [chapter-06.typ] 4th → fourth
 - [chapter-06.typ] to → to “
-- [chapter-06.typ] louest → , lovest
 - [chapter-06.typ] these → these?” John 21:15
 - [chapter-06.typ] Joh . 21 . 15 . He → he
 - [chapter-06.typ] cryeth → crieth, “
@@ -3554,13 +3553,13 @@
 - trialls → trials (×7)
 - yea → yea, (×7)
 - 3 → [3 (×6)
+- Peter → Peter, (×6)
 - dye → die (×6)
 - mens → men’s (×6)
 - namely → namely, (×6)
 - the → “The (×6)
 - vvhen → when (×6)
 - Oh → Oh, (×5)
-- Peter → Peter, (×5)
 - Temptation → temptation, (×5)
 - enquiry → inquiry (×5)
 - say → say, (×5)
