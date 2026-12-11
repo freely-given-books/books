@@ -15,7 +15,7 @@ sha256 = "d045adf7e10ec8111cf7a38cf63a0f1fddda520a0ae6b1d4ab60eb4739878e72"
 file = "source/A59693.supplied.xml"
 description = "The transcription's keying slips corrected to the 1650 page, each read on the page images (the TCP file untouched)"
 url = "https://archive.org/details/bim_early-english-books-1641-1700_theses-sabbatic-or-th_shepard-thomas_1650"
-sha256 = "570e045e5b20fd0e75060e69f1efd80975ee2c290a917adde42c5de61cfb7791"
+sha256 = "583ce27039f7afbe0f2942307adc59f82fdbec6cad342e9bf80694fe2320ab1d"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
