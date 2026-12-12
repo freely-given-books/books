@@ -1081,3 +1081,17 @@ check = "source/transcription/modernize.py --verse-refs (stops on a verse line n
 back_apply = "none"
 pending = []
 note = "Items 2-5 of the same card (or ere, Ay, for aye, betwixt: one place each) are WORDING in modernize.py; items 6-16 kept."
+
+[[decision]]
+id = "D-055"
+date = 2026-12-12
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Proofread: Qwen 4 (qwen4:latest) with its own small-word prompt and a think-off retry flags the slips; the gap marker stays on qwen3.8:27b."
+source = "Vikunja card #269 (Editor decisions); measured on The Young Man's Guide: 25 real corrections in 55 min vs qwen3.8:27b's 17 in 101 (work/young-mans-guide/proof, work/qwen4-bench)"
+doc = "EDITION-RULES.md#5-proofread"
+check = "colophon proof/proofread.py MODEL, QWEN4_PROMPT (0.81.0)"
+back_apply = "none"
+pending = []
+note = "Refines D-002 (the model and prompt of its flagging pass). Released books are not re-proofread."
