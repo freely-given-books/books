@@ -7,7 +7,7 @@
 
 #v(0.9em)
 
-#smallcaps[III]. #emph[BE Moderate in the pursuit of worldly things, in seeking after riches, that thou maist not be drowned in the cares of them.] John 6:27. #emph[Labor not for the meat which perisheth, but for the meat which endureth to everlasting life] where by #emph[Meat] our savior meaneth all things which this world affordeth for the use of man: one kind being by a #emph[Synecdoche] put for all other kinds. And by #emph[laboring] he meaneth an inordinate, and immoderate endeavor, after the things of this world. For the word in the Greek ἐργάζεσθε, signifieth to endeavor after things with the greatest earnestness, pain, and diligence. So that our savior doth not simply forbid the laboring for earthly things, but,
+#smallcaps[III]. #emph[BE Moderate in the pursuit of worldly things, in seeking after riches, that thou maist not be drowned in the cares of them.] John 6:27. #emph[Labor not for the meat which perisheth, but for the meat which endureth to everlasting life.] Where by #emph[Meat] our savior meaneth all things which this world affordeth for the use of man: one kind being by a #emph[Synecdoche] put for all other kinds. And by #emph[laboring] he meaneth an inordinate, and immoderate endeavor, after the things of this world. For the word in the Greek ἐργάζεσθε, signifieth to endeavor after things with the greatest earnestness, pain, and diligence. So that our savior doth not simply forbid the laboring for earthly things, but,
 
 1\. #emph[The inordinate intention of the mind of him that laboreth, when it is filled with zeal for, and with carking, distrustful thoughts about these earthly things.] Oh the carnal distrust of many Worldlings, who think they shall never have enough to keep them when they are old! Which is a sinful anxiety, however vailed under the appearance of providence against future necessity, whereby they do but anticipate their cares, and create a needless Distraction to themselves.
 
@@ -41,7 +41,7 @@ Be wise, O Young man; if thou hast no more Grace, yet learn more Wit than thus i
 
 Suppose a man have an affluency of this world's goods, yet what profit or privilege hath he above him that enjoyeth but a competency? A little will be enough to a prudent mind, and enough is a feast. When thou hast the most, what wilt thou have more than for Food and Raiment, out of all thy store? For what's over and above, thou must be Accountant to thy Lord and master at the great day, how and where thou hast bestowed it for him.
 
-Obi. #emph[It may be thou wilt reply, that the rich may have daintier Diet, and more costly Apparel, than the poorer sort of people.]
+Obj. #emph[It may be thou wilt reply, that the rich may have daintier Diet, and more costly Apparel, than the poorer sort of people.]
 
 #emph[A.] To which I answer, that the rich have no greater privilege or profit thereby: because the pleasure of eating and drinking consisteth not so much in the daintiness of the fare, as in the goodness of the stomach. He who feedeth on his coarse fare with an hungry appetite, taketh more delight in his Meat, than he who is glutted with often feeding on his delicious fare. Neither hath the rich man any more benefit by his costly Apparel, than the poor man by his plain habit, which keeps him as warm as the finer and richer.
 

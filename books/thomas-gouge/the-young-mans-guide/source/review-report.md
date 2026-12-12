@@ -2,21 +2,26 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 702 |
+| spelling | 769 |
 | punctuation | 571 |
-| spacing | 347 |
+| spacing | 348 |
 | level | 309 |
-| emendation | 250 |
+| emendation | 253 |
 | italic | 119 |
-| grammar | 13 |
+| grammar | 14 |
 | case | 12 |
 | heading | 2 |
+| gap | 1 |
 | skipped | 1 |
 | verse | 1 |
 
 ## skipped
 
 - [epistle.typ] new ¶ before 'SIRS' → not a paragraph (e.g. a list heading); kept as is
+
+## gap
+
+- [chapter-13.typ] Bruit → brute
 
 ## emendation
 
@@ -193,6 +198,7 @@
 - [chapter-18.typ] Matth . → Matt
 - [chapter-18.typ] up - rising → uprising
 - [chapter-18.typ] Psal . → Ps
+- [chapter-18.typ] up on → upon
 - [chapter-18.typ] where - ever → wherever
 - [chapter-18.typ] heaven - ward → heavenward
 - [chapter-19.typ] CHAP . XIX . → 
@@ -228,6 +234,7 @@
 - [chapter-23.typ] 1 → 3
 - [chapter-23.typ] bed - side → bedside
 - [chapter-24.typ] CHAP . XXIV . → 
+- [chapter-24.typ] where → . Where
 - [chapter-24.typ] Fore - man → Foreman
 - [chapter-24.typ] suck ▪ d → sucked
 - [chapter-24.typ] Eccles . → Eccl
@@ -261,6 +268,7 @@
 - [chapter-29.typ] Shoo - maker → shoemaker
 - [chapter-29.typ] Mat . → Matt
 - [chapter-29.typ] Luk . → Luke
+- [chapter-29.typ] forth with → forthwith
 - [chapter-30.typ] CHAP . XXX . → 
 - [chapter-30.typ] Well - spring → wellspring
 - [chapter-30.typ] Mother - → mother
@@ -279,6 +287,7 @@
 - endeavoureth → endeavoreth
 - laboureth → laboreth
 - restifieth → testifieth
+- seiseth → seizeth
 - thy → they
 
 ## punctuation
@@ -870,13 +879,16 @@
 ## spelling
 
 - Gods → God's (×63)
+- Lye → lie (×35)
 - Saviour → savior (×29)
 - labour → labor (×17)
 - honour → honor (×16)
 - mans → man's (×16)
 - mens → men's (×16)
+- lye → lie (×15)
 - Neighbour → neighbor (×13)
 - favour → favor (×12)
+- Obi → Obj (×10)
 - imbrace → embrace (×9)
 - labours → labors (×9)
 - endeavour → endeavor (×8)
@@ -926,6 +938,7 @@
 - I'le → I'll (×2)
 - Lyars → Liars (×2)
 - Lyars → liars (×2)
+- Lye → Lie (×2)
 - Mans → man's (×2)
 - Marriners → mariners (×2)
 - Ministery → ministry (×2)
@@ -938,6 +951,7 @@
 - Villany → Villainy (×2)
 - Worlds → world's (×2)
 - Zacheus → Zacchaeus (×2)
+- bruit → brute (×2)
 - cloaths → clothes (×2)
 - cryed → cried (×2)
 - deflowring → deflowering (×2)
@@ -985,9 +999,11 @@
 - Aegyptian → Egyptian
 - Aegypts → Egypt's
 - Apostraphe → Apostrophe
+- Ballance → balance
 - Ballances → balances
 - Be → Bee
 - Beggery → beggary
+- Bruit → brute
 - Bruitish → Brutish
 - Childrens → children's
 - Conquerour → conqueror
@@ -1057,6 +1073,7 @@
 - assutedly → assuredly
 - babling → babbling
 - back'd → backed
+- ballance → balance
 - bearing → hearing
 - became → become
 - befal → befall
