@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[Sets forth various frauds and deceits too often practiced in matters of Commerce and Trading between neighbor and neighbor, with some general Rules for the preventing of them.]
+  #strong[Sets out the frauds and deceits too often practiced when neighbors buy and sell with one another, with some general rules to prevent them.]
 ]]
 
 #v(0.9em)

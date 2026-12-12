@@ -111,7 +111,7 @@ plural "ye" / "you" is you⁺ inside quotations too.
   in your ordinary communication" → "not in your⁺ ordinary speech".
 - **Eph 4:25** (ch. 16): BSB, unless he leans on "lying" (then “put off lying”); **Prov 12:22; Rev 21:8; John 8:44**:
   BSB.
-- **Lev 19:16** (ch. 17): “You must not go about as a talebearer among your people” *adjusted*: the chapter's vice.
+- **Lev 19:16** (ch. 17): “You must not go about spreading slander among your people” (the BSB as printed; the editor, 2026-12-12: talebearing → gossip).
 - **Eph 4:29; Eph 5:4; Matt 12:34, 36-37; Prov 10:19** (ch. 19): BSB; "corrupt communication" → BSB "unwholesome
   talk".
 - **Phil 1:27; Gal 6:16; 1 Tim 1:5; Titus 2:12; 2 Cor 5:14** (ch. 20): BSB ("conduct yourselves⁺ in a manner worthy
@@ -152,7 +152,7 @@ plural "ye" / "you" is you⁺ inside quotations too.
 | Relations (people one stands in a relationship to); Relative Duties vs general Duties | relationships (relatives where kin are meant); the duties of our relationships vs general duties (ch. 30 subtitle: "Shows the Necessity of Performing the Duties of Our Relationships") |
 | Governors (and Masters) of Families | heads (and masters) of families |
 | the six vices: Rash and hasty Anger; Drunkenness; Wantonness and Uncleanness; Profane and rash Swearing; Lying; Backbiting or Talebearing | rash and hasty anger; drunkenness; **lust and uncleanness** (the editor, card #270, 2026-12-12: wanton → lustful, wantonness → lust; "bold" where it
-  means forward, ch. 21 "brisk and bold looks"; ch. 14 "wantonly attired" → "provocatively dressed"; "uncleanness" kept); profane and rash swearing (kept: oaths, Matt 5:34); lying; backbiting or talebearing (kept) |
+  means forward, ch. 21 "brisk and bold looks"; ch. 14 "wantonly attired" → "provocatively dressed"; "uncleanness" kept); profane and rash swearing (kept: oaths, Matt 5:34); lying; backbiting or gossip (the editor, 2026-12-12: talebearing → gossip, talebearer → gossip) |
 | whereunto (young men) are addicted | to which (young men) are prone (his own word in ch. 12: "exceedingly prone") |
 | whoremonger(s), harlot(s), adulterers | kept outside Scripture (understood, his words, §3.8); BSB inside quotations |
 | the strange woman (Proverbs, in his prose) | the adulteress (as Morning and Evening's glossary) |
