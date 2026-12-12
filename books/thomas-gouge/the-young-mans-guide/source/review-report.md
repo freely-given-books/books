@@ -6,7 +6,7 @@
 | punctuation | 571 |
 | spacing | 347 |
 | level | 309 |
-| emendation | 249 |
+| emendation | 250 |
 | italic | 119 |
 | grammar | 13 |
 | case | 12 |
@@ -253,6 +253,7 @@
 - [chapter-27.typ] Joh . → John
 - [chapter-28.typ] CHAP . XXVIII . → 
 - [chapter-28.typ] Luk . → Luke
+- [chapter-28.typ] to → from
 - [chapter-28.typ] Phil . → Philippians
 - [chapter-28.typ] Jam . 1 . → :
 - [chapter-29.typ] CHAP . XXIX . → 
