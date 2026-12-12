@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 684 |
+| spelling | 685 |
 | punctuation | 556 |
 | spacing | 336 |
 | level | 309 |
@@ -994,6 +994,7 @@
 - appaled → appalled
 - appall'd → appalled
 - appearence → appearance
+- are → art
 - assutedly → assuredly
 - babling → babbling
 - back'd → backed
