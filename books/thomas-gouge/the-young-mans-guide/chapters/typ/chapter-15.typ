@@ -15,7 +15,7 @@ Swearing in our ordinary discourse is an undoubted evidence of a profane person,
 
 O Young man, let me prevail with thee deeply to abhor, and watch diligently against this wicked, and most unreasonable practice. Remember the account thou must make at the dreadful day: an account must be given of #emph[every idle word,] much more of #emph[every vain and bloody Oath.] If they shall not escape unpunished who have spoken idly, and vainly, how fearful shall their condemnation be, who in their ordinary discourse have most impiously and profanely abused the name of the most great and holy God?
 
-#emph[I know there are several vain excuses common in the mouths of men for this sin, which, if they be weighed in the Ballance of the sanctuary, will be found very light.]
+#emph[I know there are several vain excuses common in the mouths of men for this sin, which, if they be weighed in the balance of the sanctuary, will be found very light.]
 
 I. Some excuse themselves, that they use only small and little Oaths, as #emph[faith] and #emph[Troth,] forbearing great Oaths, #emph[as to swear by the name of God,] etc.
 
@@ -31,7 +31,7 @@ I. Some excuse themselves, that they use only small and little Oaths, as #emph[f
 
 #par(first-line-indent: (amount: 12pt, all: true))[II. Some excuse themselves by saying, they shall not be believed, except they swear, and second their words with an Oath.]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[A. #emph[Thou wilt rather be less believed for thine Oath.] Certainly every honest man will be jealous and suspicious of the truth of that man's words, who hath seconded them with an Oath; because he who maketh no conscience of an Oath, will make as little conscience of a Lye: he that maketh no conscience of dishonoring God by taking his name in vain, will make little conscience of deceiving his neighbor, by telling him a Lye.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[A. #emph[Thou wilt rather be less believed for thine Oath.] Certainly every honest man will be jealous and suspicious of the truth of that man's words, who hath seconded them with an Oath; because he who maketh no conscience of an Oath, will make as little conscience of a lie: he that maketh no conscience of dishonoring God by taking his name in vain, will make little conscience of deceiving his neighbor, by telling him a lie.]]
 
 #par(first-line-indent: (amount: 12pt, all: true))[III. Some allege that Oaths are a Grace to their Speech.]
 

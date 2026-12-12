@@ -42,5 +42,8 @@
     <!-- read 2026-12-12 from the Modern drafters' suspects (slips/drafter-suspects.md) -->
   <fix pb="54" before="retain the" tcp="favour" print="savour" after="of such"
          evidence="p. 54 (scan 68): 'thou shalt retain the ſavour of such a gracious beginning', long s (nub on the left only, as in 'ſuch' beside it; the f of 'of' has the full crossbar); Gouge's own repeat on p. 103 reads 'retain the savour of so good a beginning' (slips/crops/ds-r33-favour-600.png, ds-r33-such-600.png)"/>
+    <!-- read 2026-12-12 in the Classic sample read (proof/sample-read.md) -->
+    <fix pb="27" before="thereby thou deceivest thine own" tcp="Soule" print="Soul." after=""
+       evidence="p. 27 (scan 41): 'know that thereby thou deceiveſt thine own Soul.' at the line's end, then 'For no reſolution'; the stop sits low after the l, no e (tcp-collate/crops/sp01z-1676.png, proof/crops/sp01z-right.png, 600 dpi); 1680 'thine own Soul. For no resolution' (scan 41)"/>
   </corrections>
 </supplement>

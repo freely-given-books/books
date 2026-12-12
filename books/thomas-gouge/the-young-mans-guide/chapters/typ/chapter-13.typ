@@ -20,13 +20,13 @@ II. #emph[The heinousness of this sin doth appear by the fearful sad effects the
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[First, Excellently set forth by the Wise man, Prov 23:29 etc. #emph[Who hath woe? Who hath sorrow? Who hath contentions? Who hath babbling? Who hath wounds without cause? Who hath redness of eyes? They that tarry long at the Wine, they that go to seek mixed Wine.] This text I may call #emph[the Drunkards looking glass,] wherein they may see the woes and sorrows that attend them. As if #emph[Solomon] had said, #emph[You Drunkards promise your selves mirth, pleasure and jollity in your Cups; but for one drop of your mad mirth, be sure of Gallons of Gall and Wormwood, of woe and sorrow, both here and hereafter.] Other sinners shall taste of the Cup of God's Wrath, but you after your tasting, and turning off so many Cups of pleasure, shall drink off the dregs of the Cup of God's wrath and displeasure.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[O Young man, what a madness is it for the enjoyment of a little Wine, or Ale here, to drink the Vials of God's Wrath, and lye in Seas of misery for ever!]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[O Young man, what a madness is it for the enjoyment of a little Wine, or Ale here, to drink the Vials of God's Wrath, and lie in Seas of misery for ever!]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[More particularly the effects of Drunkenness are these.]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. It defaces the image of God in man, and transforms him into the likeness of the Beasts that perish. The image of God in man stands;]]
 
-#pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. #emph[In his Knowledge and Understanding.] And where is the understanding of a Drunkard? Is not this man above all others become #emph[Brutish in his knowledge?] Jer 10:14. Or as the words there signify, is more a Bruit than to know? What's spoken there of the Idolater, is it not fully applicable to the Drunkard? Who when he is drunken is a very bruit; yea, and commonly even when he is sober, is but a very Sot.]]
+#pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. #emph[In his Knowledge and Understanding.] And where is the understanding of a Drunkard? Is not this man above all others become #emph[Brutish in his knowledge?] Jer 10:14. Or as the words there signify, is more a brute than to know? What's spoken there of the Idolater, is it not fully applicable to the Drunkard? Who when he is drunken is a very brute; yea, and commonly even when he is sober, is but a very Sot.]]
 
 #pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. #emph[The image of God in man stands in righteousness and Holiness.] And what a Swine is this holy soul become? If Swearing and Cursing, if Raving and Madness, if Whoring, and all manner of filthiness, if this be holiness, then this Beast is still a very holy man.]]
 
@@ -62,7 +62,7 @@ II. #emph[The heinousness of this sin doth appear by the fearful sad effects the
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[5\. #emph[Avoid the Society and company of Drunkards,] Prov 23:20. #emph[Be not amongst Wine-bibbers;] that is, frequent not the company of such as are given to drinking and tippling. For though they do not find thee like unto themselves, yet if thou consort with them, they will make thee such. #emph[For as he that walketh with wise men, shall be wise; so a Companion of Fools shall be destroyed,] Prov 13:20. As associating thy self with wise men, is an excellent means of getting Knowledge and Wisdom: so contrariwise, associating thy self with Drunkards, is the high way to drunkenness and folly; their company is no less contagious to such as adjoin themselves to them, than such as are infected with the Plague, or Leprosy.]]
 
-#par(first-line-indent: (amount: 12pt, all: true))[There are two Arguments which are very prevalent with many Young men to persuade them to go on in this so heinous and dangerous a sin: but being weighed in the ballance of the sanctuary, they will be found very light.]
+#par(first-line-indent: (amount: 12pt, all: true))[There are two Arguments which are very prevalent with many Young men to persuade them to go on in this so heinous and dangerous a sin: but being weighed in the balance of the sanctuary, they will be found very light.]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1 #emph[Arg.] Taken from the hope of Repentance; they flatter themselves with a conceit, that they can repent when they list, and that heaven-gate will open to them at the first knock.]]
 
