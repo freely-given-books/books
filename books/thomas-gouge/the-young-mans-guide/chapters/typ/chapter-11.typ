@@ -7,7 +7,7 @@
 
 #v(0.9em)
 
-1\. #emph[#smallcaps[How] many do use all the art they can to make their Wares look better and fairer than indeed they are,] that so they may get more for their commodities than in truth they deserve? Which is one kind of deceit
+1\. #emph[#smallcaps[How] many do use all the art they can to make their Wares look better and fairer than indeed they are,] that so they may get more for their commodities than in truth they deserve? Which is one kind of deceit.
 
 2\. #emph[How many by lying, and equivocating do put off their bad wares at the highest prices!] Commending that for the best of the kind, which they know to be stark naught; and so sell their Consciences with their commodities for a very inconsiderable advantage. Surely those are sad gains, that make a man lose peace of conscience, and heaven at last.
 

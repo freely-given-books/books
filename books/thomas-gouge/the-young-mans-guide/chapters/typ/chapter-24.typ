@@ -11,7 +11,7 @@
 
 1\. #emph[The inordinate intention of the mind of him that laboreth, when it is filled with zeal for, and with carking, distrustful thoughts about these earthly things.] Oh the carnal distrust of many Worldlings, who think they shall never have enough to keep them when they are old! Which is a sinful anxiety, however vailed under the appearance of providence against future necessity, whereby they do but anticipate their cares, and create a needless Distraction to themselves.
 
-2 #emph[The manner of laboring; when temporal things are preferred before spiritual and Heavenly:] therefore our savior addeth, #emph[but labor for the meat which endureth to everlasting life;] that is, chiefly and especially. Look how much more excellent the soul is than the body, things eternal than those that are temporal, so much more ought we, both in our judgements and affections to prefer, and pursue spiritual grace, and Heavenly glory, before these temporary trifles.
+2\. #emph[The manner of laboring; when temporal things are preferred before spiritual and Heavenly:] therefore our savior addeth, #emph[but labor for the meat which endureth to everlasting life;] that is, chiefly and especially. Look how much more excellent the soul is than the body, things eternal than those that are temporal, so much more ought we, both in our judgements and affections to prefer, and pursue spiritual grace, and Heavenly glory, before these temporary trifles.
 
 3\. #emph[The measure of laboring,] when we never think we have laid up enough, but are continually and eagerly seeking after more, our hungry hearts crying still in our ears, #emph[Gather, Gather, lay up for the days to come.] When we cannot be content with food convenient, but seek after more than is needful both for the present and future maintenance of the charge God hath committed to us.
 
@@ -43,7 +43,7 @@ Suppose a man have an affluency of this world's goods, yet what profit or privil
 
 Obi. #emph[It may be thou wilt reply, that the rich may have daintier Diet, and more costly Apparel, than the poorer sort of people.]
 
-#emph[A.] To which I answer, that the rich have no greater privilege or profit thereby: because the pleasure of eating and drinking consisteth not so much in the daintiness of the fare, as in the goodness of the stomach. He who feedeth on his course fare with an hungry appetite, taketh more delight in his Meat, than he who is glutted with often feeding on his delicious fare. Neither hath the rich man any more benefit by his costly Apparel, than the poor man by his plain habit, which keeps him as warm as the finer and richer.
+#emph[A.] To which I answer, that the rich have no greater privilege or profit thereby: because the pleasure of eating and drinking consisteth not so much in the daintiness of the fare, as in the goodness of the stomach. He who feedeth on his coarse fare with an hungry appetite, taketh more delight in his Meat, than he who is glutted with often feeding on his delicious fare. Neither hath the rich man any more benefit by his costly Apparel, than the poor man by his plain habit, which keeps him as warm as the finer and richer.
 
 But how many rich Misers are there, who though they have abundance of this world's goods, yet have not the heart to use them, but spare from their own backs, and pinch their own Bellies to fill their Purses! What profit or benefit have such by their riches, but only the beholding them with their eyes?
 
