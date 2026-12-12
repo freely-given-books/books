@@ -60,7 +60,7 @@ A #emph[Sporting] Lye, or a Lye in jest, is that which is made merely to make on
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[4\. #emph[The heinousness of Lying appeareth, in that it is a sin against knowledge and conscience.] It cannot be committed ignorantly, but against knowledge, and consequently against conscience, if it be not past feeling.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[5\. #emph[The heinousness of this sin appears in that it is ordinarily an aggravation of other sins] it is often made use of as a covering for sin. When men are faulty, a Lie must be contrived to conceal the matter. #emph[Thy servant went no whither,] said #emph[Gehazi,] when he had been taking a Bribe. Let his Leprosy speak what advantage his Lye got him.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[5\. #emph[The heinousness of this sin appears in that it is ordinarily an aggravation of other sins.] It is often made use of as a covering for sin. When men are faulty, a Lie must be contrived to conceal the matter. #emph[Thy servant went no whither,] said #emph[Gehazi,] when he had been taking a Bribe. Let his Leprosy speak what advantage his Lye got him.]]
 
 Dare to be true, nothing can need a Lye.
 

@@ -2,11 +2,11 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 682 |
+| spelling | 684 |
 | punctuation | 556 |
-| spacing | 335 |
+| spacing | 336 |
 | level | 309 |
-| emendation | 220 |
+| emendation | 221 |
 | italic | 116 |
 | grammar | 11 |
 | case | 4 |
@@ -147,6 +147,7 @@
 - [chapter-16.typ] Burnt - Offering → burnt offering
 - [chapter-16.typ] whore - mongers → whoremongers
 - [chapter-16.typ] 1 → 4
+- [chapter-16.typ] it → . It
 - [chapter-16.typ] oft - times → ofttimes
 - [chapter-16.typ] Lev . → Leviticus
 - [chapter-16.typ] Joh . → John
@@ -906,6 +907,7 @@
 - inticing → enticing (×2)
 - joyned → joined (×2)
 - laboured → labored (×2)
+- least → lest (×2)
 - mony → money (×2)
 - noysom → noisome (×2)
 - of → off (×2)
@@ -1055,7 +1057,6 @@
 - inobled → ennobled
 - intailed → entailed
 - intollerable → intolerable
-- least → lest
 - litterally → literally
 - loaths → loathes
 - loathsom → loathsome
@@ -1111,6 +1112,7 @@
 - terrours → terrors
 - themselvs → themselves
 - thereuno → thereunto
+- they → thy
 - thorow → through
 - tipling → tippling
 - tthe → the
