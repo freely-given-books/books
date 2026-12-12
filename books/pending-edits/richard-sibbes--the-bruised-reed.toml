@@ -1,0 +1,56 @@
+# Pending edits of richard-sibbes/the-bruised-reed: see README.md. Found 6 on 2026-12-12 (a scan for the colophon faults found on The Young Man's Guide).
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch03-grace-is-little-at-the-first.typ"
+current = "small seeds of plants lye hid both bulk"
+change = "small seeds of plants lie hid both bulk"
+why = "old spelling the spelling pass missed: the dictionary accepts \"lye\""
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch03-grace-is-little-at-the-first.typ"
+current = "In a few principles lye hid all comfortable"
+change = "In a few principles lie hid all comfortable"
+why = "old spelling the spelling pass missed: the dictionary accepts \"lye\""
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch06-examine-whether-we-be-such.typ"
+current = "confused, and lets sin lye quiet.]]"
+change = "confused, and lets sin lie quiet.]]"
+why = "old spelling the spelling pass missed: the dictionary accepts \"lye\""
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch15-christs-government-is-victorious.typ"
+current = "hath shined. It is a lye, and founded"
+change = "hath shined. It is a lie, and founded"
+why = "old spelling the spelling pass missed: the dictionary accepts \"lye\""
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch15-christs-government-is-victorious.typ"
+current = "founded upon a lye, upon the"
+change = "founded upon a lie, upon the"
+why = "old spelling the spelling pass missed: the dictionary accepts \"lye\""
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch17-set-up-by-christ-alone.typ"
+current = "the undertaker will lye under it:"
+change = "the undertaker will lie under it:"
+why = "old spelling the spelling pass missed: the dictionary accepts \"lye\""
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
