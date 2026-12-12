@@ -7,7 +7,7 @@
 
 #v(0.9em)
 
-#smallcaps[II]. #emph[BE moderate in thy Sports and Recreations.] Spend not too much of thy precious time therein. Certainly if thou didst but seriously weigh and consider, how much work lieth before thee, and how little time remaining for the doing of it, thou wouldst not trifle away so much thereof in vanity and pleasure; but wouldst rather spend the greatest part of that time thou canst spare from thy particular calling, in renewing thy peace with God, in clearing up thine interest in Christ, and making thy calling and Election sure.
+#smallcaps[II]. #emph[Be moderate in thy Sports and Recreations.] Spend not too much of thy precious time therein. Certainly if thou didst but seriously weigh and consider, how much work lieth before thee, and how little time remaining for the doing of it, thou wouldst not trifle away so much thereof in vanity and pleasure; but wouldst rather spend the greatest part of that time thou canst spare from thy particular calling, in renewing thy peace with God, in clearing up thine interest in Christ, and making thy calling and Election sure.
 
 I deny not but Recreations are lawful, and may be used; provided,
 

@@ -7,7 +7,7 @@
 
 #v(0.9em)
 
-#smallcaps[IV]. #emph[BE careful of thy company, especially whom thou makest thy bosom and familiar friends;] for that is a matter of exceeding great concernment to thy spiritual Welfare. This I shall branch into two Heads.
+#smallcaps[IV]. #emph[Be careful of thy company, especially whom thou makest thy bosom and familiar friends;] for that is a matter of exceeding great concernment to thy spiritual Welfare. This I shall branch into two Heads.
 
 - 1\. #emph[Avoid the Society of wicked and profane persons.]
 - 2\. #emph[Desire and embrace the company of the Godly.]

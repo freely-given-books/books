@@ -8,8 +8,8 @@
 | level | 309 |
 | emendation | 253 |
 | italic | 119 |
+| case | 23 |
 | grammar | 14 |
-| case | 12 |
 | heading | 2 |
 | gap | 1 |
 | skipped | 1 |
@@ -866,10 +866,15 @@
 
 ## case
 
+- BE → Be (×6)
 - holy → Holy (×3)
+- AS → As (×2)
 - Exhorteth → exhorteth (×2)
+- AT → At
 - For → for
+- IS → Is
 - Not → not
+- OF → Of
 - Or → or
 - Though → though
 - Worlds → worlds
