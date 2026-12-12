@@ -14,7 +14,7 @@ sha256 = "a5dac550643f6c904a06b4d4f763b28bae14e9ea99d7a7e0bb8856a4f6f2be48"
 [[source]]
 file = "source/A41668.supplied.xml"
 description = "Supplement: words the TCP misread, corrected to the 1676 print as read on its page images"
-sha256 = "457eecd32dbae2903122cbbf80f43ce6b211f28e4a735880570bd75ab85df546"
+sha256 = "50c933c07ddc94a2222b4e0f5947c011b40277a4b1b0a325d3725e27dd16fbc2"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]

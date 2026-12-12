@@ -16,11 +16,11 @@ In the opening this Vice, I shall show you,
 - 3\. #emph[The greatness and heinousness of the sin.]
 - 4\. #emph[Some Motives and Arguments against it.]
 
-I. For the first, #emph[A Lye is a deceitful expression of ones mind against his mind.] Or, #emph[it is à speaking an untruth wittingly and willingly, with a purpose to deceive.]
+I. For the first, #emph[A Lye is a deceitful expression of ones mind against his mind.] Or, #emph[it is a speaking an untruth wittingly and willingly, with a purpose to deceive.]
 
 II. For the sorts or kinds of lies, they are commonly three, #emph[viz.] An #emph[Officious.] A #emph[Sporting.] And a #emph[Pernicious Lye.]
 
-An #emph[Officious] Lye, is that which is intended to prevent some danger, or procure some good, either to our selves or neighbor. Many of these are mentioned in Scripture, as the #emph[Midwives of Egypt's] Lye, Exod 1:19. #emph[Rahab's] Lye, Josh 2:4. #emph[Michael's] Lye, 1 Sam 19:14.
+An #emph[Officious] Lye, is that which is intended to prevent some danger, or procure some good, either to our selves or neighbor. Many of these are mentioned in Scripture, as the #emph[Midwives of Egypt's] Lye, Exod 1:19. #emph[Rahab's] Lye, Josh 2:4. #emph[Michal's] Lye, 1 Sam 19:14.
 
 A #emph[Sporting] Lye, or a Lye in jest, is that which is made merely to make one merry, to pass away time, with the like; such are old Wives tales of #emph[Robin Hood, Fortunatus,] and the like.
 
@@ -42,7 +42,7 @@ A #emph[Sporting] Lye, or a Lye in jest, is that which is made merely to make on
 
 #pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[3\. Men may not Lye for God, much less for a man, Isa 61:8. #emph[I hate Robbery for burnt offering;] and he that hates to be served by Theft, does as much hate to be served by a Lye.]]
 
-#pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Obi.] Many saints, and holy servants of God have used 'this Officious Lye, as #emph[Rebecca,] and #emph[Jacob,] Gen 27:18, 19. #emph[Abraham,] Gen 20:2.]]
+#pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Obi.] Many saints, and holy servants of God have used this Officious Lye, as #emph[Rebecca,] and #emph[Jacob,] Gen 27:18, 19. #emph[Abraham,] Gen 20:2.]]
 
 #pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[A. #emph[The best have their sins, and we are to follow their Virtues, and to fear their faults.] Their faults were never recorded for our #emph[imitation,] but for our #emph[Caution.]]]
 
@@ -72,9 +72,9 @@ A Fault that needs it most, grows two thereby.
 
 #par(first-line-indent: (amount: 12pt, all: true))[#emph[Motives] or #emph[Arguments] against the sin of Lying.]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. #emph[It is as expressly against the letter of the law as any other sin.] Read Leviticus 19:11. #emph[Ye shall not steal, neither deal falsely, neither lye one to another.] And Col: 3. 9. #emph[Lye not one to another.]]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. #emph[It is as expressly against the letter of the law as any other sin.] Read Leviticus 19:11. #emph[Ye shall not steal, neither deal falsely, neither lye one to another.] And Col 3:9. #emph[Lye not one to another.]]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. #emph[Lying is a mark of the Devils children,] John 8:44. #emph[Ye are of your Father the devil—he abode not in the truth, because there is not truth in him. When he speaketh a lye, he speaketh of his own, for he is a liar and the Father of it.] God is a God of truth, and his children are #emph[children that will not Lye,] Isa 63:8. Satan is said, act. 5. 3. #emph[To fill the heart to Lye. Why hath Satan filled thine heart to Lye to the Holy Ghost?]]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. #emph[Lying is a mark of the Devils children,] John 8:44. #emph[Ye are of your Father the devil—he abode not in the truth, because there is not truth in him. When he speaketh a lye, he speaketh of his own, for he is a liar and the Father of it.] God is a God of truth, and his children are #emph[children that will not Lye,] Isa 63:8. Satan is said, Acts 5:3. #emph[To fill the heart to Lye. Why hath Satan filled thine heart to Lye to the Holy Ghost?]]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[Speak liar, when thou speakest a Lye, whose Language is this? 'Tis the #emph[Devils mother tongue:] whenever thou hast a Lye in thy mouth, 'tis a sign the devil is in thine heart. But whose Child art thou the while? None of God's, he is the God of truth: 'tis sure thou art the Devils Child, for he is a liar, and the Father of it. O Friend, is it nothing to be the Devils Child? And to have thine own tongue proclaiming it? It will not be long, if thou use this trade, ere thou be carried down to thy father's house, the place of liars, Rev 21:8.]]
 

@@ -2,14 +2,14 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 687 |
-| punctuation | 550 |
-| spacing | 337 |
+| spelling | 702 |
+| punctuation | 571 |
+| spacing | 347 |
 | level | 309 |
-| emendation | 227 |
-| italic | 118 |
-| grammar | 11 |
-| case | 4 |
+| emendation | 249 |
+| italic | 119 |
+| grammar | 13 |
+| case | 12 |
 | heading | 2 |
 | skipped | 1 |
 | verse | 1 |
@@ -24,7 +24,8 @@
 - [epistle.typ] Chron . → Chr
 - [epistle.typ] King . → Kgs
 - [epistle.typ] Ephes . → Eph
-- [epistle.typ] Tit . → Titus
+- [epistle.typ] 12 → :1
+- [epistle.typ] Tit → 
 - [epistle.typ] Prov . → Proverbs
 - [epistle.typ] Luk . → Luke
 - [chapter-01.typ] CHAP . I . → 
@@ -38,14 +39,18 @@
 - [chapter-02.typ] bet - ter → better
 - [chapter-02.typ] Psal . → Ps
 - [chapter-02.typ] he → be
+- [chapter-02.typ] act . → Acts 9:
+- [chapter-02.typ] 9 → 
 - [chapter-02.typ] Luk . → Luke
 - [chapter-02.typ] oft - times → ofttimes
 - [chapter-02.typ] the → 
+- [chapter-02.typ] 1 → 2
 - [chapter-03.typ] CHAP . III . → 
 - [chapter-03.typ] Chap . → Chapter
 - [chapter-03.typ] first - born → firstborn
 - [chapter-04.typ] CHAP . IV . → 
 - [chapter-04.typ] Psal . → Ps
+- [chapter-04.typ] 2 → 3
 - [chapter-04.typ] mis - spent → misspent
 - [chapter-05.typ] CHAP . V . → 
 - [chapter-05.typ] Matth . → Matt
@@ -78,25 +83,33 @@
 - [chapter-06.typ] Ephes . → Eph
 - [chapter-06.typ] Psal . → Ps
 - [chapter-06.typ] Joh . → John
+- [chapter-06.typ] act . → Acts
 - [chapter-06.typ] Matth . → Matt
 - [chapter-06.typ] Psal . → Ps
 - [chapter-06.typ] Psal . → Ps
 - [chapter-07.typ] CHAP . VII . → 
 - [chapter-07.typ] Matth . → Matt
+- [chapter-07.typ] 9 → 3
 - [chapter-07.typ] Matth . → Matt
 - [chapter-07.typ] Psal . → Ps
 - [chapter-07.typ] be → 
 - [chapter-08.typ] CHAP . VIII . → 
+- [chapter-08.typ] a new → anew
+- [chapter-08.typ] a new → anew
 - [chapter-08.typ] he → be
 - [chapter-08.typ] be → he
 - [chapter-08.typ] Jam . → Jas
 - [chapter-08.typ] all → 
+- [chapter-08.typ] 9 → 29
 - [chapter-09.typ] CHAP . IX . → 
 - [chapter-09.typ] Matth . → Matt
+- [chapter-09.typ] act . → Acts
+- [chapter-09.typ] act . → Acts
 - [chapter-09.typ] Jam . → Jas
 - [chapter-10.typ] CHAP . X . → 
 - [chapter-10.typ] Cor . → Corinthians
 - [chapter-10.typ] Birth - right → birthright
+- [chapter-10.typ] 27 → 2
 - [chapter-10.typ] Luk . → Luke
 - [chapter-10.typ] Chap . → Chapter
 - [chapter-10.typ] Levit . → Lev
@@ -130,6 +143,7 @@
 - [chapter-13.typ] mis - spend → misspend
 - [chapter-13.typ] Luk . → Luke
 - [chapter-13.typ] Luk . → Luke
+- [chapter-13.typ] 22 → 11
 - [chapter-13.typ] Luk . → Luke
 - [chapter-13.typ] Chap . → Chapter
 - [chapter-13.typ] Matth . → Matt
@@ -141,6 +155,7 @@
 - [chapter-14.typ] head - long → headlong
 - [chapter-14.typ] Matth . → Matt
 - [chapter-14.typ] Whore - master → Whoremaster
+- [chapter-14.typ] 22 → 32
 - [chapter-14.typ] 23 → 33
 - [chapter-14.typ] Prov . → Proverbs
 - [chapter-14.typ] vers → v
@@ -148,6 +163,7 @@
 - [chapter-15.typ] Matth . → Matt
 - [chapter-15.typ] Matth . → Matt
 - [chapter-16.typ] CHAP . XVI . → 
+- [chapter-16.typ] à → a
 - [chapter-16.typ] Robbin - hood → Robin Hood
 - [chapter-16.typ] Burnt - Offering → burnt offering
 - [chapter-16.typ] whore - mongers → whoremongers
@@ -155,7 +171,10 @@
 - [chapter-16.typ] it → . It
 - [chapter-16.typ] oft - times → ofttimes
 - [chapter-16.typ] Lev . → Leviticus
+- [chapter-16.typ] Col → Col 3
+- [chapter-16.typ] 3 . → 
 - [chapter-16.typ] Joh . → John
+- [chapter-16.typ] act . → Acts
 - [chapter-16.typ] Mother - → mother
 - [chapter-17.typ] CHAP . XVII . → 
 - [chapter-17.typ] Back - biting → Backbiting
@@ -206,6 +225,7 @@
 - [chapter-23.typ] mis - spending → misspending
 - [chapter-23.typ] death - bed → deathbed
 - [chapter-23.typ] death - bed → deathbed
+- [chapter-23.typ] 1 → 3
 - [chapter-23.typ] bed - side → bedside
 - [chapter-24.typ] CHAP . XXIV . → 
 - [chapter-24.typ] Fore - man → Foreman
@@ -214,6 +234,8 @@
 - [chapter-24.typ] Eccles . → Eccl
 - [chapter-24.typ] Matth . → Matt
 - [chapter-25.typ] CHAP . XXV . → 
+- [chapter-25.typ] 13 → 15
+- [chapter-25.typ] 14 → 16
 - [chapter-25.typ] Joh . → John
 - [chapter-26.typ] CHAP . XXVI . → 
 - [chapter-26.typ] endeavours ▪ → endeavors
@@ -241,7 +263,7 @@
 - [chapter-30.typ] CHAP . XXX . → 
 - [chapter-30.typ] Well - spring → wellspring
 - [chapter-30.typ] Mother - → mother
-- [chapter-30.typ] Ephes . → Eph
+- [chapter-30.typ] 5 → 
 - [chapter-30.typ] V → 4
 - [chapter-30.typ] Chron . → Chr
 - [chapter-30.typ] Eccles . → Eccl
@@ -251,10 +273,11 @@
 ## grammar
 
 - whilest → whilst (×5)
-- Whilest → Whilst (×2)
-- Whilest → whilst
+- Whilest → Whilst (×3)
+- defereth → deferreth
 - endeavoureth → endeavoreth
 - laboureth → laboreth
+- restifieth → testifieth
 - thy → they
 
 ## punctuation
@@ -274,8 +297,10 @@
 - [epistle.typ] . → 
 - [epistle.typ] . → :
 - [epistle.typ] . → 
-- [epistle.typ] . → :
-- [epistle.typ] . → :
+- [epistle.typ] . → 
+- [epistle.typ] . → ,
+- [epistle.typ] . → 
+- [epistle.typ] . → . Titus 2:
 - [epistle.typ] . → 
 - [epistle.typ] . → :
 - [epistle.typ] . → :
@@ -286,6 +311,7 @@
 - [chapter-01.typ] . → :
 - [chapter-01.typ] . → 
 - [chapter-01.typ] . → :
+- [chapter-01.typ] ( → ]
 - [chapter-01.typ] . → 
 - [chapter-01.typ] . → :
 - [chapter-02.typ] . → 
@@ -307,6 +333,7 @@
 - [chapter-02.typ] - → 
 - [chapter-02.typ] ▪ → 
 - [chapter-02.typ] - → 
+- [chapter-02.typ] . → 
 - [chapter-02.typ] . → :
 - [chapter-02.typ] - → 
 - [chapter-02.typ] . → 
@@ -321,6 +348,8 @@
 - [chapter-02.typ] . → :
 - [chapter-02.typ] . → 
 - [chapter-03.typ] . → 
+- [chapter-03.typ] . → :
+- [chapter-03.typ] . → ;
 - [chapter-03.typ] . → :
 - [chapter-03.typ] . → 
 - [chapter-03.typ] . → :
@@ -342,6 +371,7 @@
 - [chapter-05.typ] . → 
 - [chapter-05.typ] , → :
 - [chapter-05.typ] . → :
+- [chapter-05.typ] ? → ;
 - [chapter-05.typ] . → 
 - [chapter-05.typ] . → :
 - [chapter-05.typ] . → :
@@ -385,12 +415,14 @@
 - [chapter-06.typ] . → 
 - [chapter-06.typ] . → :
 - [chapter-06.typ] . → :
-- [chapter-06.typ] . → 
 - [chapter-06.typ] . → :
 - [chapter-06.typ] . → 
 - [chapter-06.typ] . → :
+- [chapter-06.typ] . → 
+- [chapter-06.typ] . → :
 - [chapter-06.typ] . → :
 - [chapter-06.typ] . → 
+- [chapter-06.typ] . → :
 - [chapter-06.typ] . → :
 - [chapter-06.typ] . → 
 - [chapter-06.typ] . → :
@@ -418,6 +450,7 @@
 - [chapter-07.typ] ▪ → -
 - [chapter-07.typ] . → 
 - [chapter-07.typ] . → :
+- [chapter-07.typ] ? → ,
 - [chapter-07.typ] . → 
 - [chapter-07.typ] . → :
 - [chapter-07.typ] . → :
@@ -440,6 +473,7 @@
 - [chapter-08.typ] . → :
 - [chapter-08.typ] . → :
 - [chapter-08.typ] . → :
+- [chapter-08.typ] , → .
 - [chapter-08.typ] . → :
 - [chapter-08.typ] . → 
 - [chapter-08.typ] . → :
@@ -450,8 +484,11 @@
 - [chapter-08.typ] . → 
 - [chapter-08.typ] . → :
 - [chapter-09.typ] . → :
+- [chapter-09.typ] ? → :
 - [chapter-09.typ] . → :
 - [chapter-09.typ] ▪ → .
+- [chapter-09.typ] . → :
+- [chapter-09.typ] . → :
 - [chapter-09.typ] . → :
 - [chapter-09.typ] . → 
 - [chapter-09.typ] . → :
@@ -464,7 +501,7 @@
 - [chapter-10.typ] . → :
 - [chapter-10.typ] . → :
 - [chapter-10.typ] . → 
-- [chapter-10.typ] . → :
+- [chapter-10.typ] . → 5:
 - [chapter-10.typ] . → 
 - [chapter-10.typ] . → :
 - [chapter-10.typ] . → 
@@ -512,6 +549,7 @@
 - [chapter-12.typ] . → 
 - [chapter-12.typ] . → :
 - [chapter-12.typ] . → :
+- [chapter-12.typ] . → ,
 - [chapter-12.typ] . → :
 - [chapter-12.typ] . → 
 - [chapter-12.typ] . → :
@@ -541,6 +579,7 @@
 - [chapter-13.typ] . → :
 - [chapter-13.typ] . → 
 - [chapter-13.typ] . → :
+- [chapter-13.typ] ? → ;
 - [chapter-13.typ] . → 
 - [chapter-13.typ] . → :
 - [chapter-13.typ] . → 
@@ -561,6 +600,7 @@
 - [chapter-13.typ] . → 
 - [chapter-13.typ] . → :
 - [chapter-13.typ] . → :
+- [chapter-13.typ] . → ,
 - [chapter-13.typ] . → 
 - [chapter-13.typ] . → :
 - [chapter-13.typ] . → :
@@ -614,6 +654,7 @@
 - [chapter-14.typ] . → :
 - [chapter-14.typ] . → 
 - [chapter-14.typ] . → :
+- [chapter-14.typ] ; → ,
 - [chapter-14.typ] . → 
 - [chapter-14.typ] . → :
 - [chapter-14.typ] . → 
@@ -652,6 +693,7 @@
 - [chapter-16.typ] . → :
 - [chapter-16.typ] . → 
 - [chapter-16.typ] . → :
+- [chapter-16.typ] . → :
 - [chapter-16.typ] . → 
 - [chapter-16.typ] . → :
 - [chapter-16.typ] . → 
@@ -682,6 +724,7 @@
 - [chapter-19.typ] . → 
 - [chapter-19.typ] . → :
 - [chapter-19.typ] . → :
+- [chapter-19.typ] . → ,
 - [chapter-19.typ] . → 
 - [chapter-19.typ] . → :
 - [chapter-19.typ] . → :
@@ -796,7 +839,8 @@
 - [chapter-30.typ] . → :
 - [chapter-30.typ] . → 
 - [chapter-30.typ] . → :
-- [chapter-30.typ] . → :
+- [chapter-30.typ] . → 
+- [chapter-30.typ] . → 6:
 - [chapter-30.typ] . → :
 - [chapter-30.typ] . → :
 - [chapter-30.typ] . → 
@@ -813,6 +857,13 @@
 ## case
 
 - holy → Holy (×3)
+- Exhorteth → exhorteth (×2)
+- For → for
+- Not → not
+- Or → or
+- Though → though
+- Worlds → worlds
+- Yea → yea
 - but → But
 
 ## spelling
@@ -824,7 +875,7 @@
 - mans → man's (×16)
 - mens → men's (×16)
 - Neighbour → neighbor (×13)
-- favour → favor (×13)
+- favour → favor (×12)
 - imbrace → embrace (×9)
 - labours → labors (×9)
 - endeavour → endeavor (×8)
@@ -852,7 +903,6 @@
 - Cloaths → clothes (×3)
 - Harbour → harbor (×3)
 - Labour → Labor (×3)
-- Worlds → world's (×3)
 - anothers → another's (×3)
 - chearfully → cheerfully (×3)
 - cloathing → clothing (×3)
@@ -864,6 +914,7 @@
 - meer → mere (×3)
 - mispending → misspending (×3)
 - rejoyce → rejoice (×3)
+- savour → savor (×3)
 - unsavoury → unsavory (×3)
 - Aegypt → Egypt (×2)
 - Brethrens → brethren's (×2)
@@ -884,6 +935,7 @@
 - Publick → public (×2)
 - Rejoyce → rejoice (×2)
 - Villany → Villainy (×2)
+- Worlds → world's (×2)
 - Zacheus → Zacchaeus (×2)
 - cloaths → clothes (×2)
 - cryed → cried (×2)
@@ -914,7 +966,6 @@
 - outragious → outrageous (×2)
 - perswades → persuades (×2)
 - repentence → repentance (×2)
-- savour → savor (×2)
 - stollen → stolen (×2)
 - strengthning → strengthening (×2)
 - stroak → stroke (×2)
@@ -925,6 +976,8 @@
 - vigour → vigor (×2)
 - woing → wooing (×2)
 - worlds → world's (×2)
+- 'this → this
+- 2 → 2.
 - 95 → 95:
 - Aarons → Aaron's
 - Achitophels → Achitophel's
@@ -942,6 +995,8 @@
 - Enochs → Enoch's
 - Epha → Ephah
 - Epha → ephah
+- Ephes → Eph
+- Executors' → Executors,
 - Fabrick → fabric
 - Favour → favor
 - Feaver → fever
@@ -960,17 +1015,18 @@
 - Joh → John
 - Labouring → laboring
 - Lordre → Lord
-- Lords → Lord's
 - Malachy → Mal
 - Malachy → Malachi
+- Marry → Mary
 - Mens → Men's
 - Merchantadventurers → Merchant-adventurers
 - Micah → Mic
-- Michaels → Michael's
+- Michaels → Michal's
 - Mistris → mistress
 - Noahs → Noah's
 - Physick → physic
 - Plaister → plaster
+- Presidents → Precedents
 - Priviledge → privilege
 - Prophaneness → profaneness
 - Rabah → Rahab
@@ -1000,7 +1056,9 @@
 - assutedly → assuredly
 - babling → babbling
 - back'd → backed
+- bearing → hearing
 - became → become
+- befal → befall
 - befel → befell
 - beggery → beggary
 - bezel'd → bezzled
@@ -1014,10 +1072,12 @@
 - colour → color
 - concupiscense → concupiscence
 - connivence → connivance
+- course → coarse
 - cripled → crippled
 - darkned → darkened
 - deathproof → death-proof
 - debauch'd → debauched
+- deceit → deceit.
 - denyed → denied
 - dishonourable → dishonorable
 - disswaded → dissuaded
@@ -1026,6 +1086,7 @@
 - dreggs → dregs
 - drench'd → drenched
 - e're → e'er
+- earnings → yearnings
 - enclining → inclining
 - encrease → increase
 - enlightned → enlightened
@@ -1061,6 +1122,7 @@
 - intailed → entailed
 - intollerable → intolerable
 - litterally → literally
+- loath → loathe
 - loaths → loathes
 - loathsom → loathsome
 - look'd → looked
@@ -1076,15 +1138,18 @@
 - needlesly → needlessly
 - neighbours → neighbors
 - nor → not
+- oblatum → ablatum
 - odour → odor
 - off → of
 - oftner → oftener
+- ought → aught
 - oughts → oughtest
 - overintention → over-intention
 - pass → past
 - patience → patience,
 - pilfring → pilfering
 - poysoned → poisoned
+- price → prize
 - prophanely → profanely
 - prophaneness → profaneness
 - publick → public
@@ -1094,6 +1159,7 @@
 - rejoycedst → rejoicedst
 - revengful → revengeful
 - robb'd → robbed
+- rots → rot
 - rotteness → rottenness
 - sellow → fellow
 - sensless → senseless
@@ -1116,6 +1182,7 @@
 - themselvs → themselves
 - thereuno → thereunto
 - they → thy
+- thinks → think
 - thorow → through
 - tipling → tippling
 - tthe → the

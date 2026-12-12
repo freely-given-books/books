@@ -39,5 +39,8 @@
          evidence="p. 58 (scan 72): italic 'the Soul of the diligent shall be made fat' (Prov 13:4), f with its crossbar; 1680 'made fat' (proof/crops/z29-fat.png)"/>
     <fix pb="71" before="pure hands" tcp="he" print="be" after="lift up"
          evidence="p. 71 (scan 85): italic 'pure hands be lift up without wrath' (1 Tim 2:8), the closed bowl of b beside the open-legged h of hands; 1680 'be lift up' (proof/crops/t38-hands.png)"/>
+    <!-- read 2026-12-12 from the Modern drafters' suspects (slips/drafter-suspects.md) -->
+  <fix pb="54" before="retain the" tcp="favour" print="savour" after="of such"
+         evidence="p. 54 (scan 68): 'thou shalt retain the ſavour of such a gracious beginning', long s (nub on the left only, as in 'ſuch' beside it; the f of 'of' has the full crossbar); Gouge's own repeat on p. 103 reads 'retain the savour of so good a beginning' (slips/crops/ds-r33-favour-600.png, ds-r33-such-600.png)"/>
   </corrections>
 </supplement>
