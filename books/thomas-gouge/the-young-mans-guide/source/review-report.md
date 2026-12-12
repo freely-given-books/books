@@ -5,10 +5,12 @@
 | punctuation | 528 |
 | spelling | 478 |
 | spacing | 328 |
+| level | 309 |
 | emendation | 199 |
 | italic | 115 |
 | grammar | 8 |
 | case | 3 |
+| heading | 2 |
 | skipped | 1 |
 | verse | 1 |
 

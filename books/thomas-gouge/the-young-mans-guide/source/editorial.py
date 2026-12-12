@@ -23,6 +23,8 @@ ITALIC_SENTENCE_QUIRK = False
 EXPAND_ETC = True
 TYPST_ENUM = None
 OUTLINE_MARKS = True
+# chapter 6's four-level outline gets two edition headings (=== lines in chapters/typ)
+EDITION_HEADINGS = True
 
 # the printed title page and contents are not reproduced (EDITION-RULES 6)
 SKIP_DIVISIONS = {"title_page", "contents"}

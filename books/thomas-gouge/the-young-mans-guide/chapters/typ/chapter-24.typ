@@ -27,11 +27,11 @@ For the better taking you off from an immoderate seeking after worldly riches, w
 
 All worldly things are said to be extremely vain,
 
-1\. #emph[Because there is no permanency in them,] Being all subject to change and corruption.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. #emph[Because there is no permanency in them,] Being all subject to change and corruption.]]
 
-2\. #emph[Because they are false and deceitful,] deceiving such as trust in them. They promise much content, and satisfaction, but they are so far from yielding the same, that they often bring much grief and trouble of mind.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. #emph[Because they are false and deceitful,] deceiving such as trust in them. They promise much content, and satisfaction, but they are so far from yielding the same, that they often bring much grief and trouble of mind.]]
 
-2\. #emph[Consider they are not only vanity, but vexation of Spirit,] Eccl 2:11. Though riches are nothing in themselves, yet are they full of power and activity to inflict vexation upon the spirit of a man. For there is vexation in getting them, vexation and care in keeping, and vexation in parting with them. So that Worldliness is not only a sin, but a torment and vexation, it is its own punishment. Most sins carry a delight in their face, as this also doth; but they have a sting in their Tails: that which is so beautiful in thine eye, will be gall in thine heart, and Wormwood in thy belly. As those that live godly, so thou also that wilt live worldlily, must suffer tribulation; #emph[and through those many tribulations must thou enter into the kingdom of everlasting darkness.]
+#par(first-line-indent: (amount: 12pt, all: true))[2\. #emph[Consider they are not only vanity, but vexation of Spirit,] Eccl 2:11. Though riches are nothing in themselves, yet are they full of power and activity to inflict vexation upon the spirit of a man. For there is vexation in getting them, vexation and care in keeping, and vexation in parting with them. So that Worldliness is not only a sin, but a torment and vexation, it is its own punishment. Most sins carry a delight in their face, as this also doth; but they have a sting in their Tails: that which is so beautiful in thine eye, will be gall in thine heart, and Wormwood in thy belly. As those that live godly, so thou also that wilt live worldlily, must suffer tribulation; #emph[and through those many tribulations must thou enter into the kingdom of everlasting darkness.]]
 
 3\. #emph[Consider that they are empty and unsavory, yielding no true contentment to them who enjoy them.] For how many do we see abounding with wealth, who yet have unquiet and discontented spirits? Whereby it appears, that it is not in the power of outward things to satisfy the heart of man. True it is, these worldly riches promise contentment; and the Worldlings heart deceiving him, makes him believe, that when he hath raised his estate to such a proportion, he will then rest satisfied, and contented: but when he hath obtained the estate, where is the contentment? #emph[He shall not feel quietness in his Belly, but in the fulness of his sufficiency he shall be in straits,] Job 20:20, 22.
 
@@ -51,10 +51,10 @@ Besides, no outward riches can make us better in the best things. They cannot ma
 
 5\. #emph[Consider how riches are not only unprofitable, but also hurtful and pernicious to those, who setting their hearts upon them, do inordinately seek after the same.] Hurtful they are not in themselves, and in their own nature, but through our corruption, whereby we are apt to abuse them unto evil.
 
-1\. The immoderate seeking after riches, will both keep us from the performance of Holy and Religious Duties, and distract us therein.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. The immoderate seeking after riches, will both keep us from the performance of Holy and Religious Duties, and distract us therein.]]
 
-2\. It will expose us to manifold temptations; as 1 Tim 6:9. And put us upon the committing of any sin for the obtaining a little worldly wealth.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. It will expose us to manifold temptations; as 1 Tim 6:9. And put us upon the committing of any sin for the obtaining a little worldly wealth.]]
 
-3\. It will hinder us from attaining unto Heavenly Happiness; and like the camels bunch, keep us from entering into the strait Gate.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[3\. It will hinder us from attaining unto Heavenly Happiness; and like the camels bunch, keep us from entering into the strait Gate.]]
 
-These considerations seriously weighed, will be a special means to take off thine heart from an immoderate seeking after worldly riches.
+#par(first-line-indent: (amount: 12pt, all: true))[These considerations seriously weighed, will be a special means to take off thine heart from an immoderate seeking after worldly riches.]

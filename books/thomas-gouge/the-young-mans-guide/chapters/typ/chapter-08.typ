@@ -19,13 +19,13 @@ But #emph[Grace] always proveth an exceeding great advantage to the owners there
 
 I know some tell us of falling away from Grace. True it is, a Christian may lose,
 
-1\. #emph[The comfortable sense, and feeling of Grace,] so that in his own apprehension it may be utterly lost.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. #emph[The comfortable sense, and feeling of Grace,] so that in his own apprehension it may be utterly lost.]]
 
-2\. #emph[He may lose some degree of saving Grace;] for faith is sometimes more lively and strong: and sometimes more dull and weak. Yea all Graces have their full and wane, their ebbings and flowings.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. #emph[He may lose some degree of saving Grace;] for faith is sometimes more lively and strong: and sometimes more dull and weak. Yea all Graces have their full and wane, their ebbings and flowings.]]
 
-3\. #emph[He may lose the powerful operation of Grace,] I mean the acts of faith, and other Graces may be intermitted and suspended, when as the Graces themselves are not abolished, but continue with us for ever.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[3\. #emph[He may lose the powerful operation of Grace,] I mean the acts of faith, and other Graces may be intermitted and suspended, when as the Graces themselves are not abolished, but continue with us for ever.]]
 
-In which respects you may discern the transcendent excellency of Grace above riches.
+#par(first-line-indent: (amount: 12pt, all: true))[In which respects you may discern the transcendent excellency of Grace above riches.]
 
 How should the consideration thereof prevail with you to labour in the use of all means God hath sanctified for the attainment thereof.
 
