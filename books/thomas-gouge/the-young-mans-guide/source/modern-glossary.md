@@ -13,7 +13,7 @@ An Epistle Dedicatory ("Sirs", to the young men; every "you" in it is plural: yo
 the text opened (1), the doctrine and six Reasons (2), two Uses, reproof and exhortation (3-4), Objections answered
 (5), then Directions (6-30): be grounded in religion; return to the Lord (the nature of conversion, two arguments,
 7); a stock of grace (8); a godly life (9-11: prayer at waking and alone, the particular calling, honest dealing);
-the six vices (12-17: rash anger, drunkenness, wantonness and uncleanness, swearing, lying, backbiting); thoughts,
+the six vices (12-17: rash anger, drunkenness, lust and uncleanness, swearing, lying, backbiting); thoughts,
 words and actions well ordered (18-20); particular directions (21-25: moderation in food and drink, sports, riches;
 company); carriage towards others (26-30: peaceable, affable, humble, serviceable, merciful, restitution, the duties
 of one's relationships). The printed contents page (`source/A41668.tcp.xml`) gives the outline in full.
@@ -66,8 +66,10 @@ plural "ye" / "you" is you⁺ inside quotations too.
 - **Ps 95:7-8 / Heb 3:7-8** (ch. 2, 5): “Today, if you⁺ hear His voice, do not harden your⁺ hearts.”
 - **Jer 13:23** (ch. 2): “Can the Ethiopian change his skin, or the leopard his spots? Neither are you⁺ able to do
   good—you⁺ who are accustomed to doing evil.” (Italics on "Ethiopian", "Leopard" as the Classic.)
-- **Gen 22:16-17** (ch. 2): “Because you have done this … I will surely bless you” (BSB; trim to his span).
-- **Ps 63:1** (ch. 4): his "thou wilt seek him early" is a paraphrase: "you will seek Him early". "Early" is the
+- **Gen 22:16-17** (ch. 2): two quotations, no "…" inside one: “Because you have done this,” and, “I will surely
+  bless you” (BSB; trim to his span).
+- **Ps 63:1** (ch. 4): his "thou wilt seek him early" is a paraphrase in his own prose: "you will seek him early" (lowercase: pronouns
+  follow the print). "Early" is the
   book's word (seek God early, early seeking and serving): never "earnestly".
 - **Mal 1:8, 1:14** (ch. 3): BSB.
 - **Matt 5:11; Luke 6:22-23; Matt 19:29** (ch. 5): BSB, you⁺.
@@ -99,7 +101,8 @@ plural "ye" / "you" is you⁺ inside quotations too.
 - **Prov 23:33** (ch. 13): “Your eyes will see strange women” *adjusted* (BSB "strange things"): he explains it
   himself, "that is, Harlots", and his explanation stays.
 - **Prov 23:21** (ch. 5, 13): “the drunkard and the glutton will come to poverty”.
-- **Luke 21:34** (ch. 13, 22): BSB, you⁺ ("watch yourselves⁺ …").
+- **Luke 21:34** (ch. 13, 22): BSB, you⁺: “Watch yourselves⁺, or your⁺ hearts will be weighed down by dissipation,
+  drunkenness …” (ch. 22 too, where he leans on gluttony: "dissipation" covers it; never "surfeiting").
 - **Prov 7:7; Prov 5:20; Prov 6:26; Heb 13:4; 1 Cor 6:9-10** (ch. 14): BSB.
 - **1 Cor 15:33** (ch. 14, printed "15:23"; ch. 19): “Evil talk corrupts good character” *adjusted*: he applies it to
   speech both times (lustful talk; the chapter on words), so BSB's "Bad company" would break his point. One rendering
@@ -113,7 +116,8 @@ plural "ye" / "you" is you⁺ inside quotations too.
   talk".
 - **Phil 1:27; Gal 6:16; 1 Tim 1:5; Titus 2:12; 2 Cor 5:14** (ch. 20): BSB ("conduct yourselves⁺ in a manner worthy
   of the gospel"; Gal 6:16 keeps "rule", which he leans on: "his law be thy Rule").
-- **John 6:27; Eccl 1:2; Eccl 2:11** (ch. 24): John 6:27 BSB ("Do not work for food that perishes"). Where he leans
+- **John 6:27; Eccl 1:2; Eccl 2:11** (ch. 24): John 6:27 BSB *adjusted*: “Do not labor for food that perishes, but for food that endures to eternal life” (the
+  chapter expounds "the manner of laboring" and "him who labors" from this verb; stage 3, one rendering). Where he leans
   on "vanity" ("not only vanity, but vexation of spirit"), the Ecclesiastes quotations keep it, BSB *adjusted*
   ("futility" → "vanity"): Eccl 1:2 “Vanity of vanities, vanity of vanities! Everything is vanity!”; Eccl 2:11
   “vanity and a pursuit of the wind”.
@@ -147,7 +151,8 @@ plural "ye" / "you" is you⁺ inside quotations too.
 | Ejaculatory Prayer(s), ejaculatory Apostrophe | short prayer(s) sent up to God; Moses' sudden cry to God (by context; never "ejaculatory") |
 | Relations (people one stands in a relationship to); Relative Duties vs general Duties | relationships (relatives where kin are meant); the duties of our relationships vs general duties (ch. 30 subtitle: "Shows the Necessity of Performing the Duties of Our Relationships") |
 | Governors (and Masters) of Families | heads (and masters) of families |
-| the six vices: Rash and hasty Anger; Drunkenness; Wantonness and Uncleanness; Profane and rash Swearing; Lying; Backbiting or Talebearing | rash and hasty anger; drunkenness; **wantonness and uncleanness (FOR THE EDITOR, STATE.md Q1; drafted as recommended: "lust and uncleanness", wanton → lustful)**; profane and rash swearing (kept: oaths, Matt 5:34); lying; backbiting or talebearing (kept) |
+| the six vices: Rash and hasty Anger; Drunkenness; Wantonness and Uncleanness; Profane and rash Swearing; Lying; Backbiting or Talebearing | rash and hasty anger; drunkenness; **lust and uncleanness** (the editor, card #270, 2026-12-12: wanton → lustful, wantonness → lust; "bold" where it
+  means forward, ch. 21 "brisk and bold looks"; ch. 14 "wantonly attired" → "provocatively dressed"; "uncleanness" kept); profane and rash swearing (kept: oaths, Matt 5:34); lying; backbiting or talebearing (kept) |
 | whereunto (young men) are addicted | to which (young men) are prone (his own word in ch. 12: "exceedingly prone") |
 | whoremonger(s), harlot(s), adulterers | kept outside Scripture (understood, his words, §3.8); BSB inside quotations |
 | the strange woman (Proverbs, in his prose) | the adulteress (as Morning and Evening's glossary) |
@@ -232,6 +237,26 @@ reading of the hits; counts are in the Classic. Replace by sense, never gloss.
 | vile (4) | kept |
 | starve (4) | kept where of hunger ("I starve, I am ready to perish") |
 | abroad (2) | out, about ("blazing abroad" → "spreading about") |
+| wanton (17), wantonness (8), wantonly (1) | lustful, lust (sexual sense); bold (forward: ch. 21); "provocatively dressed" (ch. 14); the editor, card #270 |
+| divines (3), Divinity | theologians (one rendering, stage 3); theology; "doctors of divinity" kept |
+| S. Austin, S. Paul, S. John | St. Augustine, St. Paul, St. John (one form, stage 3) |
+| admiration | wonder |
+| competency | sufficiency |
+| communicate (himself, to the poor) | share, impart |
+| haply, happily (= perhaps), peradventure | perhaps |
+| comfortable, uncomfortable (= cheering) | comforting, full of comfort, comfortless |
+| convictions | the accusations of your conscience |
+| interest in Christ | a share in Christ |
+| discover, discoveries | reveal, revelations |
+| concupiscence | desire(s), evil desires |
+| lewd (courses, companions) | wicked, dissolute ("lust and lewdness" kept) |
+| complexion, constitution | temperament, constitution |
+| seasonable | timely |
+| ingenuity, ingenuous | noble-mindedness, noble-minded |
+| never so (fair, much) | however (fair, much) |
+| Bondslave, Bond-woman | slave, slave woman |
+| Officious lie | helpful lie ("Sporting", "Pernicious" kept) |
+| gaming | gambling |
 
 Kept as current and read rightly: argument, worth, resolve, sensual, profitable, affection, ordinary, sport(s),
 recreation, temperance, pleasure, the means of grace, mortify, Papists, Quakers.
