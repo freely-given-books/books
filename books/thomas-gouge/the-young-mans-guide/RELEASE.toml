@@ -1,0 +1,17 @@
+# Release record of The Young Man's Guide: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, thomas-gouge/the-young-mans-guide/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Thomas Gouge's The Young Man's Guide (1676), counsel to young men on Ecclesiastes 12:1, in modern spelling from the EEBO-TCP transcription of the 1676 printing; its gaps and Greek read from that printing's page images."
+
+[[source]]
+file = "source/A41668.tcp.xml"
+description = "EEBO-TCP A41668: The Young Man's Guide through the Wilderness of This World to the Heavenly Canaan (London: by S. and B. G. for Nevil Simmons, 1676)"
+url = "https://github.com/textcreationpartnership/A41668"
+sha256 = "a5dac550643f6c904a06b4d4f763b28bae14e9ea99d7a7e0bb8856a4f6f2be48"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The 1676 printing, archive.org scan: the gaps and the Greek the TCP left out, read on its page images"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_the-young-mans-guide-th_gouge-thomas_1676"
