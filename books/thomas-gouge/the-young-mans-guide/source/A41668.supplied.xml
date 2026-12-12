@@ -30,5 +30,14 @@
          evidence="p. 121 (scan 135): 'Is the judgement to come but / a bugbear?', a thin space after the line-initial a (slips/crops/abugbear-600.png)"/>
     <fix pb="124" before="It" tcp="dulletb" print="dulleth" after="the Wit,"
          evidence="p. 124 (scan 138): 'It dulleth the Wit, infatuateth the Mind', the italic h, the same sort as in infatuateth (slips/crops/dulletb.png)"/>
+    <!-- read 2026-12-12 from the Qwen 4 proofread flags (proof/settled.md) -->
+    <fix pb="1" before="nor the years draw" tcp="night" print="nigh" after=","
+         evidence="p. 1 (scan 15): italic 'nor the / years draw nigh, when thou shalt say' (Eccl 12:1); no t; 1680 'nigh' (proof/crops/f01.png)"/>
+    <fix pb="5" before="time that can" tcp="he" print="be" after="given"
+         evidence="p. 5 (scan 19): italic 'the fittest time that can be given unto God', the closed bowl of b (the h of this italic ends in an open leg); 1680 'can be given' (proof/crops/t03-canbe.png)"/>
+    <fix pb="58" before="shall be made" tcp="sat" print="fat" after="."
+         evidence="p. 58 (scan 72): italic 'the Soul of the diligent shall be made fat' (Prov 13:4), f with its crossbar; 1680 'made fat' (proof/crops/z29-fat.png)"/>
+    <fix pb="71" before="pure hands" tcp="he" print="be" after="lift up"
+         evidence="p. 71 (scan 85): italic 'pure hands be lift up without wrath' (1 Tim 2:8), the closed bowl of b beside the open-legged h of hands; 1680 'be lift up' (proof/crops/t38-hands.png)"/>
   </corrections>
 </supplement>

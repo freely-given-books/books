@@ -11,7 +11,7 @@
 
 For thy help therein take these #emph[Directions.]
 
-I. #emph[Direction, at thy first awaking in the morning lift up thine heart to God in a thankful acknowledgment of his mercy to thee the night pass,] in giving thee such quiet rest and sleep, whereby thy body is refreshed, and thou enabled for the duties of the day. And beg of God that he would so assist thee with his Grace and Holy Spirit, that all the thoughts of thy heart, and words of thy mouth, and works of thy hands, the day following, may be acceptable in his sight.
+I. #emph[Direction, at thy first awaking in the morning lift up thine heart to God in a thankful acknowledgment of his mercy to thee the night past,] in giving thee such quiet rest and sleep, whereby thy body is refreshed, and thou enabled for the duties of the day. And beg of God that he would so assist thee with his Grace and Holy Spirit, that all the thoughts of thy heart, and words of thy mouth, and works of thy hands, the day following, may be acceptable in his sight.
 
 And in regard the devil, at thy first awaking, is very watchful to take possession of thine heart, by casting in some wicked, worldly, wanton thoughts; it will be thy wisdom to prevent him, by fixing thy heart on some spiritual subject; as on God, his word, or Works, his providence, or Properties. Good thoughts in the morning will so season thine heart, that thou shalt retain the favor of such a gracious beginning all the day after.
 

@@ -2,13 +2,13 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 669 |
+| spelling | 682 |
 | punctuation | 556 |
 | spacing | 335 |
 | level | 309 |
-| emendation | 213 |
+| emendation | 220 |
 | italic | 116 |
-| grammar | 10 |
+| grammar | 11 |
 | case | 4 |
 | heading | 2 |
 | skipped | 1 |
@@ -36,8 +36,10 @@
 - [chapter-02.typ] King → Kgs
 - [chapter-02.typ] bet - ter → better
 - [chapter-02.typ] Psal . → Ps
+- [chapter-02.typ] he → be
 - [chapter-02.typ] Luk . → Luke
 - [chapter-02.typ] oft - times → ofttimes
+- [chapter-02.typ] the → 
 - [chapter-03.typ] CHAP . III . → 
 - [chapter-03.typ] Chap . → Chapter
 - [chapter-03.typ] first - born → firstborn
@@ -80,8 +82,12 @@
 - [chapter-07.typ] Matth . → Matt
 - [chapter-07.typ] Matth . → Matt
 - [chapter-07.typ] Psal . → Ps
+- [chapter-07.typ] be → 
 - [chapter-08.typ] CHAP . VIII . → 
+- [chapter-08.typ] he → be
+- [chapter-08.typ] be → he
 - [chapter-08.typ] Jam . → Jas
+- [chapter-08.typ] all → 
 - [chapter-09.typ] CHAP . IX . → 
 - [chapter-09.typ] Matth . → Matt
 - [chapter-09.typ] Jam . → Jas
@@ -110,6 +116,7 @@
 - [chapter-12.typ] Gun - powder → gunpowder
 - [chapter-12.typ] Chap . → Chapter
 - [chapter-12.typ] Ephes . → Eph
+- [chapter-12.typ] or → at
 - [chapter-12.typ] head - strong → headstrong
 - [chapter-12.typ] Bed - fellow → bedfellow
 - [chapter-12.typ] over - much → overmuch
@@ -241,6 +248,7 @@
 - Whilest → whilst
 - endeavoureth → endeavoreth
 - laboureth → laboreth
+- thy → they
 
 ## punctuation
 
@@ -855,7 +863,6 @@
 - meer → mere (×3)
 - mispending → misspending (×3)
 - rejoyce → rejoice (×3)
-- thorow → through (×3)
 - unsavoury → unsavory (×3)
 - Aegypt → Egypt (×2)
 - Brethrens → brethren's (×2)
@@ -901,6 +908,7 @@
 - laboured → labored (×2)
 - mony → money (×2)
 - noysom → noisome (×2)
+- of → off (×2)
 - outragious → outrageous (×2)
 - perswades → persuades (×2)
 - repentence → repentance (×2)
@@ -910,6 +918,7 @@
 - stroak → stroke (×2)
 - succour → succor (×2)
 - terrour → terror (×2)
+- thorow → thorough (×2)
 - truely → truly (×2)
 - vigour → vigor (×2)
 - woing → wooing (×2)
@@ -921,6 +930,7 @@
 - Aegypts → Egypt's
 - Apostraphe → Apostrophe
 - Ballances → balances
+- Be → Bee
 - Beggery → beggary
 - Bruitish → Brutish
 - Childrens → children's
@@ -935,6 +945,7 @@
 - Feaver → fever
 - Ghoss → Ghost
 - Godlyness → godliness
+- Grate → Grace
 - Hereticks → heretics
 - Herods → Herod's
 - Heynousness → Heinousness
@@ -984,6 +995,7 @@
 - assutedly → assuredly
 - babling → babbling
 - back'd → backed
+- became → become
 - befel → befell
 - beggery → beggary
 - bezel'd → bezzled
@@ -1020,6 +1032,7 @@
 - frendship → friendship
 - graee → grace
 - greace → grace
+- hail → hale
 - happyness → happiness
 - horrours → horrors
 - hoth → both
@@ -1042,6 +1055,7 @@
 - inobled → ennobled
 - intailed → entailed
 - intollerable → intolerable
+- least → lest
 - litterally → literally
 - loaths → loathes
 - loathsom → loathsome
@@ -1057,9 +1071,14 @@
 - mispent → misspent
 - needlesly → needlessly
 - neighbours → neighbors
+- nor → not
 - odour → odor
+- off → of
 - oftner → oftener
+- oughts → oughtest
 - overintention → over-intention
+- pass → past
+- patience → patience,
 - pilfring → pilfering
 - poysoned → poisoned
 - prophanely → profanely
@@ -1081,6 +1100,7 @@
 - sollicitations → solicitations
 - sollow → follow
 - solly → folly
+- stare → state
 - stomack → stomach
 - strise → strife
 - subsistance → subsistence
@@ -1091,6 +1111,7 @@
 - terrours → terrors
 - themselvs → themselves
 - thereuno → thereunto
+- thorow → through
 - tipling → tippling
 - tthe → the
 - tye → tie

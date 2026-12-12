@@ -12,7 +12,7 @@
 - 1\. #emph[Avoid the Society of wicked and profane persons.]
 - 2\. #emph[Desire and embrace the company of the Godly.]
 
-I. #emph[Avoid the Society of wicked men, which hath been the bane and ruin of thousands of Young men.] I do not say that all manner of Society with graceless and profane persons is sinful and unlawful, and that thou oughts not to come at all into their company, nor to have any intercourse and commerce with them in buying, selling, and the like. But thy care must be to avoid all intimate society and familiarity, yea, and all needless and unnecessary conversing with them.
+I. #emph[Avoid the Society of wicked men, which hath been the bane and ruin of thousands of Young men.] I do not say that all manner of Society with graceless and profane persons is sinful and unlawful, and that thou oughtest not to come at all into their company, nor to have any intercourse and commerce with them in buying, selling, and the like. But thy care must be to avoid all intimate society and familiarity, yea, and all needless and unnecessary conversing with them.
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. For first, #emph[it is exceeding dangerous without a just Warrant, and calling, to be much in the company of wicked and profane men,] especially such as are Scoffers of religion, and Traducers of good men, who by their loose Conversation, and continual railing against religion, and the professors thereof, will take off thine heart from all love and delight in holy and Religious exercises, and work in thee a distaste and contempt of the ways of godliness.]]
 

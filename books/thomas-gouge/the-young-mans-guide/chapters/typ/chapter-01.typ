@@ -12,7 +12,7 @@
     #set par(justify: false)
     #text(size: 0.9em, weight: 600)[Eccl 12:1.]
 
-    #text(style: "italic")[Remember now thy Creator in the days of thy Youth, while the evil days come not, nor the years draw night, when thou shalt say, I have no pleasure in them.]
+    #text(style: "italic")[Remember now thy Creator in the days of thy Youth, while the evil days come not, nor the years draw nigh, when thou shalt say, I have no pleasure in them.]
   ]
 ]
 
