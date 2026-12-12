@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected to the 1676 print as the source is read
+  (colophon/sources.py); the TCP file itself is untouched. Each read on the page image of the
+  archive.org scan of the 1676 printing (scan page = printed page + 14), 2026-12-12
+  (work/young-mans-guide/slips/readings.md, crops in slips/crops).
+
+  fix/@pb: the printed page.  before + tcp + after: the transcription's text there (in one text
+  node; any white space matches any white space), found exactly once on that page.  print: what
+  is printed in place of tcp.  evidence: kept in a comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread or left out, corrected to the print (archive.org scan of the 1676 printing).</desc>
+    <fix pb="43" before="" tcp="thristy" print="thrifty" after="World,"
+         evidence="p. 43 (scan 57): 'Commodity is the great argument of the thrifty World', italic f with its crossbar (slips/crops/thristy-z.png)"/>
+    <fix pb="71" before="upon a man" tcp="pasiio" print="passio"
+         evidence="p. 71 (scan 85): 'If you look upon a man passio-/nately angry', the ſſ ligature (slips/crops/pasiionately.png)"/>
+    <fix pb="73" before="quam qui" tcp="sortissima" print="fortissima" after="Vin"
+         evidence="p. 73 (scan 87): 'Fortior est qui se, quam qui fortissima Vin-/cit Moenia', italic f with its crossbar; the Latin needs fortissima (slips/crops/sortissima-z.png)"/>
+    <fix pb="94" before="a narrow" tcp="warch" print="watch" after="over"
+         evidence="p. 94 (scan 108): 'Keep a narrow watch over thy tongue', italic t, not r (slips/crops/warch2-t.png)"/>
+    <fix pb="97" before="" tcp="Rahah" print="Rabah" after=","
+         evidence="p. 97 (scan 111): italic 'Rabah,', b and h transposed by the printer (closed bowl third, open hooked h fifth; the 1680 resetting, scan 120, prints 'Rahab' with the two shapes the other way round); the reading text corrects it to Rahab (slips/crops/rahah-600.png, 1680-rahab.png)"/>
+    <fix pb="104" before="bring forth as" tcp="favoury" print="savoury"
+         evidence="p. 104 (scan 118): 'able to bring forth as savoury discour-/ses', long s (nub on the left only), not f (slips/crops/favoury-600.png)"/>
+    <fix pb="107" before="" tcp="Iam" print="Jam" after="."
+         evidence="p. 107 (scan 121): 'or to no purpose, Jam. 1. 26.', italic J with its descender (James 1:26) (slips/crops/iam.png)"/>
+    <fix pb="121" before="come but" tcp="abugbear" print="a bugbear" after="?"
+         evidence="p. 121 (scan 135): 'Is the judgement to come but / a bugbear?', a thin space after the line-initial a (slips/crops/abugbear-600.png)"/>
+    <fix pb="124" before="It" tcp="dulletb" print="dulleth" after="the Wit,"
+         evidence="p. 124 (scan 138): 'It dulleth the Wit, infatuateth the Mind', the italic h, the same sort as in infatuateth (slips/crops/dulletb.png)"/>
+  </corrections>
+</supplement>

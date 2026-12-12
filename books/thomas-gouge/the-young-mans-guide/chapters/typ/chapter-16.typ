@@ -48,7 +48,7 @@ A #emph[Sporting] Lye, or a Lye in jest, is that which is made merely to make on
 
 #pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Obi.] Yea but God commendeth and rewarded many for their Officious Lye.]]
 
-#pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[A. #emph[It is not so. God never commended, nor rewarded any for their Lye;] Indeed many did excellent works by this means, (which had yet been better had they not used a Lye) as #emph[Rahah,] the #emph[Egyptian Midwives,] and others. In their works they gave great testimony of their faith, though in their Lye of their frailty. Now it was their faith which God commended, and the things they did, not the manner of doing them, for therein they failed, and God was merciful to them. So much for the several kinds of lies.]]
+#pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[A. #emph[It is not so. God never commended, nor rewarded any for their Lye;] Indeed many did excellent works by this means, (which had yet been better had they not used a Lye) as #emph[Rahab,] the #emph[Egyptian Midwives,] and others. In their works they gave great testimony of their faith, though in their Lye of their frailty. Now it was their faith which God commended, and the things they did, not the manner of doing them, for therein they failed, and God was merciful to them. So much for the several kinds of lies.]]
 
 #par(first-line-indent: (amount: 12pt, all: true))[III. For the third particular, namely #emph[the greatness and heinousness of this sin of Lying.] Surely of sins that are lightly accounted of in the world, and commonly committed, it's one of the most heinous, which appeareth.]
 
@@ -56,9 +56,9 @@ A #emph[Sporting] Lye, or a Lye in jest, is that which is made merely to make on
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. #emph[It tends to the utter overthrow of humane Society.] For what comfortable Society, or commerce can there be, where men regard not what they say? How shall a man know what to look for, or what to trust to, unless men speak the truth one to another? He that uses to Lye, how can he be believed when he speaks truth?]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[3\. Liars in Scripture are reckoned amongst Murderers, Idolaters, and other heinous sinners, whose lot and portion, without true and unfeigned Repentance, will be hell-fire to all eternity, Rev 21:8. But the Fearful and Unbelivers, and Murderers, and whoremongers, and Sorcerers, and Idolaters, and all liars, shall have their part in the Lake which burneth with fire and brimstone.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[3\. Liars in Scripture are reckoned amongst Murderers, Idolaters, and other heinous sinners, whose lot and portion, without true and unfeigned Repentance, will be hell-fire to all eternity, Rev 21:8. But the Fearful and Unbelievers, and Murderers, and whoremongers, and Sorcerers, and Idolaters, and all liars, shall have their part in the Lake which burneth with fire and brimstone.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. #emph[The heinousness of Lying appeareth, in that it is a sin against knowledge and conscience.] It cannot be committed ignorantly, but against knowledge, and consequently against conscience, if it be not past feeling.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[4\. #emph[The heinousness of Lying appeareth, in that it is a sin against knowledge and conscience.] It cannot be committed ignorantly, but against knowledge, and consequently against conscience, if it be not past feeling.]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[5\. #emph[The heinousness of this sin appears in that it is ordinarily an aggravation of other sins] it is often made use of as a covering for sin. When men are faulty, a Lie must be contrived to conceal the matter. #emph[Thy servant went no whither,] said #emph[Gehazi,] when he had been taking a Bribe. Let his Leprosy speak what advantage his Lye got him.]]
 

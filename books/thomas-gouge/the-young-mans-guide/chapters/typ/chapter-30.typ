@@ -23,7 +23,7 @@ A. 1. #emph[Let your houses be daily perfumed by a morning and Evening sacrifice
 
 Content not thy self with a dead, distracted manner of serving God, but stir up thy self to a lively, spiritual performing those holy duties thou takest in hand. To draw near unto God with our bodies, and honour him with our lips, when our hearts and spirits are removed from him, is no better than a mocking of God, which he abhors and detests.
 
-V. #emph[As a means and help for the constant performing these family-duties, have special care of the choice of thy Yoke-sellow, that thou marry a Virtuous woman, one who is related to Christ, at least one that liketh and approveth the best things.] If thy wife be not a promoter of godliness in the family, she will be a hinderer thereof. The Scripture in setting forth the wickedness of #emph[Jehoram,] renders this as the reason thereof, #emph[that he had the Daughter of] Ahab #emph[to wife,] 2 Chr 21:6.
+4\. #emph[As a means and help for the constant performing these family-duties, have special care of the choice of thy Yoke-fellow, that thou marry a Virtuous woman, one who is related to Christ, at least one that liketh and approveth the best things.] If thy wife be not a promoter of godliness in the family, she will be a hinderer thereof. The Scripture in setting forth the wickedness of #emph[Jehoram,] renders this as the reason thereof, #emph[that he had the Daughter of] Ahab #emph[to wife,] 2 Chr 21:6.
 
 Therefore, O Young man, in seeking after a wife, it will be thy wisdom:
 
@@ -31,7 +31,7 @@ Therefore, O Young man, in seeking after a wife, it will be thy wisdom:
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[A wife, as well as an husband, is the greatest outward comfort or cross in the world: so that to err once in the choice of a wife, is in a manner to be undone for ever. Therefore, O Young man, be sure thou seek unto God by Prayer, for his direction and assistance in this great work, upon which much of thy future happiness or misery doth depend.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. #emph[Next to piety, Prudence and Discretion is to be looked at in a wife.] For #emph[wisdom exceeds solly, as much as light exceeds darkness,] Eccl 2:13. And indeed #emph[what is Beauty without discretion, but as a Jewel of gold in a Swines snout,] Prov 11:22. And #emph[Solomon,] by way of commendation, setteth forth a prudent wife to be a special gift, and principal blessing of God, such as exceleth all other temporal blessings whatsoever.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. #emph[Next to piety, Prudence and Discretion is to be looked at in a wife.] For #emph[wisdom exceeds folly, as much as light exceeds darkness,] Eccl 2:13. And indeed #emph[what is Beauty without discretion, but as a Jewel of gold in a Swines snout,] Prov 11:22. And #emph[Solomon,] by way of commendation, setteth forth a prudent wife to be a special gift, and principal blessing of God, such as exceleth all other temporal blessings whatsoever.]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[3\. #emph[Marriage-affection requires some external amiableness, that she be a pleasing person in whom thou mayst delight: though] (as the Wise man speaketh, Prov 31:30) #emph[favour be deceitful, and beauty vain;] because they are subject many ways to decay, and vanish away; yet favour and beauty may serve for the rooting, and settling of affection at the first.]]
 
@@ -44,7 +44,7 @@ Well, what sayst thou? Wilt thou henceforth adventure thy soul on conjectural an
 - 1\. #emph[Nothing temporal can be made sure.]
 - 2\. #emph[If things eternal be made sure, it's no great matter though things temporal remain at the greatest uncertainties.]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. #emph[Nothing temporal can be made sure.] This world is a world of uncertainties; #emph[the riches of it are uncertain riches,] 2 Tim. 6. 17. The pleasures of it are uncertain pleasures, worldly friends are uncertain friends.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. #emph[Nothing temporal can be made sure.] This world is a world of uncertainties; #emph[the riches of it are uncertain riches,] 1 Tim 6:17. The pleasures of it are uncertain pleasures, worldly friends are uncertain friends.]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[The Wheel of providence is ever turning: now one's at the top of the Wheel, and then another and another; and he that was just now at the top, by and by tumbles down, and the Wheel runs over him. How often do rich men break, and poor men get up in their rooms, and then tumble down after them, and give place to him that comes next. To day thou hast an estate, but who can tell what thou mayst have to morrow? Such an uncertain world this is, and at such uncertainties are the things thereof, and there's no preventing it.]]
 

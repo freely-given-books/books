@@ -2,12 +2,12 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 528 |
-| spelling | 478 |
-| spacing | 328 |
+| punctuation | 535 |
+| spelling | 504 |
+| spacing | 334 |
 | level | 309 |
-| emendation | 199 |
-| italic | 115 |
+| emendation | 210 |
+| italic | 116 |
 | grammar | 8 |
 | case | 3 |
 | heading | 2 |
@@ -34,6 +34,7 @@
 - [chapter-02.typ] wellpleased → well pleased
 - [chapter-02.typ] Chron . → Chr
 - [chapter-02.typ] King → Kgs
+- [chapter-02.typ] bet - ter → better
 - [chapter-02.typ] Psal . → Ps
 - [chapter-02.typ] Luk . → Luke
 - [chapter-02.typ] oft - times → ofttimes
@@ -48,6 +49,8 @@
 - [chapter-05.typ] oft - times → ofttimes
 - [chapter-05.typ] Matth . → Matthew
 - [chapter-05.typ] Luk . → Luke
+- [chapter-05.typ] Matth . → Matt
+- [chapter-05.typ] 36 → 33
 - [chapter-05.typ] over - plus → overplus
 - [chapter-05.typ] Psal . → Ps
 - [chapter-05.typ] Joh . → John
@@ -57,9 +60,12 @@
 - [chapter-05.typ] Death - bed → deathbed
 - [chapter-05.typ] Psal . → Ps
 - [chapter-05.typ] head - strong → headstrong
+- [chapter-05.typ] givup → give up
 - [chapter-05.typ] sea - shore → seashore
+- [chapter-05.typ] 1 → I
 - [chapter-05.typ] Ezek . → Ezekiel
 - [chapter-05.typ] death - bed → deathbed
+- [chapter-05.typ] 11 → II
 - [chapter-05.typ] Psal . → Ps
 - [chapter-05.typ] Pro . → Prov
 - [chapter-05.typ] Psal . → Ps
@@ -88,8 +94,10 @@
 - [chapter-10.typ] vers → v
 - [chapter-10.typ] vers → v
 - [chapter-10.typ] Thes . → Thess
+- [chapter-10.typ] the → . The
 - [chapter-11.typ] CHAP . XI . → 
 - [chapter-11.typ] over - reach → overreach
+- [chapter-11.typ] ata → at a
 - [chapter-11.typ] Matth . → Matt
 - [chapter-11.typ] over - reached → overreached
 - [chapter-11.typ] over - reach → overreach
@@ -131,6 +139,7 @@
 - [chapter-16.typ] Robbin - hood → Robin Hood
 - [chapter-16.typ] Burnt - Offering → burnt offering
 - [chapter-16.typ] whore - mongers → whoremongers
+- [chapter-16.typ] 1 → 4
 - [chapter-16.typ] oft - times → ofttimes
 - [chapter-16.typ] Lev . → Leviticus
 - [chapter-16.typ] Joh . → John
@@ -216,8 +225,10 @@
 - [chapter-30.typ] Well - spring → wellspring
 - [chapter-30.typ] Mother - → mother
 - [chapter-30.typ] Ephes . → Eph
+- [chapter-30.typ] V → 4
 - [chapter-30.typ] Chron . → Chr
 - [chapter-30.typ] Eccles . → Eccl
+- [chapter-30.typ] 2 → 1
 - [chapter-30.typ] Ephes . → Eph
 
 ## grammar
@@ -265,6 +276,7 @@
 - [chapter-02.typ] . → :
 - [chapter-02.typ] . → 
 - [chapter-02.typ] . → :
+- [chapter-02.typ] - → 
 - [chapter-02.typ] . → 
 - [chapter-02.typ] . → :
 - [chapter-02.typ] - → 
@@ -299,6 +311,7 @@
 - [chapter-05.typ] . → 
 - [chapter-05.typ] . → :
 - [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
 - [chapter-05.typ] . → :
 - [chapter-05.typ] . → 
 - [chapter-05.typ] , → :
@@ -624,6 +637,9 @@
 - [chapter-18.typ] . → :
 - [chapter-18.typ] . → :
 - [chapter-18.typ] . → :
+- [chapter-19.typ] ▪ → -
+- [chapter-19.typ] . → s
+- [chapter-19.typ] . → :
 - [chapter-19.typ] . → 
 - [chapter-19.typ] . → :
 - [chapter-19.typ] . → :
@@ -753,6 +769,8 @@
 - [chapter-30.typ] . → 
 - [chapter-30.typ] . → :
 - [chapter-30.typ] . → 
+- [chapter-30.typ] . → 
+- [chapter-30.typ] . → :
 - [chapter-30.typ] . → :
 - [chapter-30.typ] . → 
 - [chapter-30.typ] . → :
@@ -865,15 +883,19 @@
 - Epha → ephah
 - Fabrick → fabric
 - Feaver → fever
+- Ghoss → Ghost
 - Godlyness → godliness
 - Hereticks → heretics
 - Herods → Herod's
 - Heynousness → Heinousness
 - Heynousness → heinousness
+- Horodias → Herodias
 - Imployments → employments
 - Ingage → Engage
+- Jam → Ja
 - James → Jas
 - Joh → John
+- Lordre → Lord
 - Lords → Lord's
 - Malachy → Mal
 - Malachy → Malachi
@@ -886,15 +908,19 @@
 - Plaister → plaster
 - Priviledge → privilege
 - Prophaneness → profaneness
+- Rabah → Rahab
 - Rahabs → Rahab's
 - Ribauldry → ribaldry
 - Rotteness → rottenness
 - Schollars → scholars
 - Soveraignty → sovereignty
+- Swearer → Swearers
 - Sythe → scythe
 - Thamar → Tamar
 - Thred → thread
 - Tipling → tippling
+- Tongueservice → Tongue-service
+- Unbelivers → Unbelievers
 - Villany → villainy
 - Womens → women's
 - Zenophon → Xenophon
@@ -903,11 +929,14 @@
 - appaled → appalled
 - appall'd → appalled
 - appearence → appearance
+- assutedly → assuredly
 - back'd → backed
 - befel → befell
 - beggery → beggary
 - bezel'd → bezzled
+- butthen → burthen
 - carryed → carried
+- causleslly → causelessly
 - cholerick → choleric
 - chuses → chooses
 - clamours → clamors
@@ -933,8 +962,12 @@
 - fathers → father's
 - fetch'd → fetched
 - flouds → floods
+- frendship → friendship
+- graee → grace
+- greace → grace
 - happyness → happiness
 - horrours → horrors
+- hoth → both
 - humours → humors
 - imbraces → embraces
 - imbracing → embracing
@@ -964,6 +997,7 @@
 - lyed → lied
 - lyes → lies
 - melancholly → melancholy
+- member → remember
 - mispend → misspend
 - mispent → misspent
 - needlesly → needlessly
@@ -980,27 +1014,37 @@
 - revengful → revengeful
 - robb'd → robbed
 - rotteness → rottenness
+- sellow → fellow
 - sensless → senseless
 - shipwrack → shipwreck
 - snapt → snapped
 - snatch'd → snatched
 - softned → softened
 - sollicitations → solicitations
+- sollow → follow
+- solly → folly
 - stomack → stomach
+- strise → strife
 - subsistance → subsistence
 - surprized → surprised
 - surseiting → surfeiting
 - suspitious → suspicious
 - swoln → swollen
 - terrours → terrors
+- themselvs → themselves
+- thereuno → thereunto
 - tipling → tippling
+- tthe → the
 - tye → tie
 - unchastly → unchastely
 - unskilful → unskillful
 - unskilfulness → unskillfulness
 - unwelcom → unwelcome
+- uot → not
 - we'l → we'll
 - welcom → welcome
 - wholy → wholly
+- wordlings → worldlings
+- yeuth → youth
 - yoaked → yoked
 

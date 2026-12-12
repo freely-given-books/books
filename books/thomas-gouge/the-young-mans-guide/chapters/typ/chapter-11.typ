@@ -23,7 +23,7 @@ Or when poor people expose their Wares to sale which they have wrought up, to bu
 
 6\. #emph[How many buy such goods as they know, or have just cause to suspect, that they are stolen!] Thereby making themselves accessary to the theft, and making thieves: if there were fewer Receivers, there would be fewer Thieves.
 
-7\. #emph[How many do make a gain by promise breaking,] who will readily promise to pay ata day, but make no conscience of keeping their word, or their time; not regarding how much their neighbour suffers by being disappointed at his day. Christians should be men of their words; should consider before they promise, and then make conscience of punctual performance.
+7\. #emph[How many do make a gain by promise breaking,] who will readily promise to pay at a day, but make no conscience of keeping their word, or their time; not regarding how much their neighbour suffers by being disappointed at his day. Christians should be men of their words; should consider before they promise, and then make conscience of punctual performance.
 
 8\. #emph[How many seek to put off all the bad money they can, though thy know it to be bad, even for good Wares?]
 

@@ -2,18 +2,18 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[Of the well▪ ordering and governing our Words.]
+  #strong[Of the well-ordering and governing our Words.]
 ]]
 
 #v(0.9em)
 
-#smallcaps[II]. #emph[AS thy thoughts must be well ordered and governed, so likewise thy words,] which is of special importance for preservation both of our outward and inward peace; and wherein consisteth much of the truth and reality of our religion. #emph[For if a man seem to be Religious, and bridleth not his tongue,] but breaketh out into bitter and reviling speeches, #emph[that man's religion is vain,] or to no purpose, #emph[Iam.] 1. 26. Though his profession be glorious, yet it will little advantage his soul. Therefore #emph[Solomon] adviseth, next to the keeping our hearts, to keep our tongues, Prov 4:23, 24. We ought to be the more careful of our tongues.
+#smallcaps[II]. #emph[AS thy thoughts must be well ordered and governed, so likewise thy words,] which is of special importance for preservation both of our outward and inward peace; and wherein consisteth much of the truth and reality of our religion. #emph[For if a man seem to be Religious, and bridleth not his tongue,] but breaketh out into bitter and reviling speeches, #emph[that man's religion is vain,] or to no purpose, Jas 1:26. Though his profession be glorious, yet it will little advantage his soul. Therefore #emph[Solomon] adviseth, next to the keeping our hearts, to keep our tongues, Prov 4:23, 24. We ought to be the more careful of our tongues.
 
 1\. #emph[Because we are very prone to offend therein;] corrupt speaking being the ordinary issue of our corrupt nature.
 
 2\. Christ hath delivered it as a certain truth, #emph[that for every idle word that men shall speak, they must give account in the day of judgment.] And that #emph[by our words we shall be justified, and by our words we shall be condemned,] Matt 12:36, 37. Because men's words do declare what their inward disposition is; therefore by their words are they justified, or condemned.
 
-Beware therefore, O Young man, that thou dost not vainly and causleslly increase thy accounts, either by rotten and unsavory, or by idle and unprofitable discourses. Far be it from thee to use this wind of words, as Bellows to kindle against thy self the flame of God's wrath here, and the fire of Hell in the life to come. But rather let it be thy care with the prophet #emph[David, to take heed to thy ways, that thou offend not with thy tongue,] Ps 39:1.
+Beware therefore, O Young man, that thou dost not vainly and causelessly increase thy accounts, either by rotten and unsavory, or by idle and unprofitable discourses. Far be it from thee to use this wind of words, as Bellows to kindle against thy self the flame of God's wrath here, and the fire of Hell in the life to come. But rather let it be thy care with the prophet #emph[David, to take heed to thy ways, that thou offend not with thy tongue,] Ps 39:1.
 
 For thy better help therein, take these few Directions.
 
