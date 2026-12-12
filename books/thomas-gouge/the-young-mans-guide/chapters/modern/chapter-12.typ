@@ -26,7 +26,7 @@ So that you#super[+] may discern the heinousness of it, observe these considerat
 
 2\. The effects of this anger are likewise very violent, for
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. #emph[It disorders the whole body, within and without.] It disfigures a man’s face and countenance; it makes his speech very confused, his actions rude, and his whole behavior unseemly. If you#super[+] look at a man in a fit of anger, you will see his eyes glaring, his head and hand shaking, his mouth foaming, his tongue stammering, and the whole man robbed even of himself.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. #emph[It disorders the whole body, within and without.] It disfigures a man’s face and countenance; it makes his speech very confused, his actions rude, and his whole behavior unseemly. If you#super[+] look at a man in a fit of anger, you#super[+] will see his eyes glaring, his head and hand shaking, his mouth foaming, his tongue stammering, and the whole man robbed even of himself.]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. #emph[Among the more sober sort of people, it perverts every good thing they take in hand. It hinders prayer,] by filling the head with revengeful thoughts. Therefore the #emph[Apostle] commands men to pray “lifting up holy hands, without anger,” 1 Tim 2:8. #emph[It hinders profitable hearing of the word;] therefore the Apostle #emph[James,] Chapter 1:19, exhorts us to be “quick to listen” and “slow to anger.” For whoever goes to hear the word with a mind disordered by anger will carry away only a little of what he hears.]]
 
