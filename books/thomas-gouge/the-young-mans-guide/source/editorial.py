@@ -51,7 +51,7 @@ SHORT = [
 
 # the Modern English edition's short titles: the same, in its words (wantonness = lust, card #270)
 SHORT_MODERN = {"Following Thy Calling": "Following Your Calling", "Wantonness and Uncleanness": "Lust and Uncleanness",
-                "Back-biting": "Backbiting", "Meat and Drink": "Food and Drink",
+                "Back-biting": "Backbiting", "A Stock of Grace": "A Store of Grace", "Meat and Drink": "Food and Drink",
                 "Carriage towards Others": "Conduct toward Others",
                 "Restoring Ill-gotten Goods": "Restoring Goods Wrongly Gained",
                 "Relative Duties": "The Duties of Our Relationships"}

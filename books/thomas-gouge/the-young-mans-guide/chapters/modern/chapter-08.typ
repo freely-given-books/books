@@ -2,12 +2,12 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[Contains a direction to Young men on how to get a stock of Grace.]
+  #strong[Contains a direction to Young men on how to get a store of Grace.]
 ]]
 
 #v(0.9em)
 
-#smallcaps[III]. #emph[When you first set up in business, do not content yourself with a sufficient stock of money to start out in the world with, but be sure also to get a good stock of grace.] You are to carry on two trades together, a trade for your body and a trade for your soul, and each trade must have its own stock to be kept going on. It is likely to be only poor trading where there is no stock to begin with. You may as well carry on a trade for your body without a stock of money as a trade for your soul without a stock of grace. Get a stock of saving grace, a stock of faith and love and habitual holiness. By the wise use of this you will grow rich toward God. This is the true riches, the best riches; a little of it is worth more than all the world. For,
+#smallcaps[III]. #emph[When you first set up in business, do not content yourself with a sufficient store of money to start out in the world with, but be sure also to get a good store of grace.] You are to carry on two trades together, a trade for your body and a trade for your soul, and each trade must have its own store to keep it going. It is likely to be only poor trading where there is no store to begin with. You may as well carry on a trade for your body without a store of money as a trade for your soul without a store of grace. Get a store of saving grace, a store of faith and love and habitual holiness. By the wise use of this you will grow rich toward God. This is the true riches, the best riches; a little of it is worth more than all the world. For,
 
 1\. #emph[Riches often turn out hurtful to their owners,] Eccl 5:13: “There is a grievous evil I have seen under the sun: wealth hoarded to the harm of its owner.” They often turn out to be occasions of sin to them, being the bellows of pride and the fuel of lust.
 

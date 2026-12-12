@@ -51,7 +51,7 @@
 #include "chapters/modern/chapter-06.typ"
 #metadata[Chapter 7: Two Arguments to Conversion] <short>
 #include "chapters/modern/chapter-07.typ"
-#metadata[Chapter 8: A Stock of Grace] <short>
+#metadata[Chapter 8: A Store of Grace] <short>
 #include "chapters/modern/chapter-08.typ"
 // page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
 #[

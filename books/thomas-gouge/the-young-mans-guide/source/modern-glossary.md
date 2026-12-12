@@ -12,7 +12,7 @@ interest, liberal). Stage 1, 2026-12-12; drafters add the recurring terms it lac
 An Epistle Dedicatory ("Sirs", to the young men; every "you" in it is plural: you⁺) and 30 chapters on Eccl 12:1:
 the text opened (1), the doctrine and six Reasons (2), two Uses, reproof and exhortation (3-4), Objections answered
 (5), then Directions (6-30): be grounded in religion; return to the Lord (the nature of conversion, two arguments,
-7); a stock of grace (8); a godly life (9-11: prayer at waking and alone, the particular calling, honest dealing);
+7); a store of grace (8); a godly life (9-11: prayer at waking and alone, the particular calling, honest dealing);
 the six vices (12-17: rash anger, drunkenness, lust and uncleanness, swearing, lying, backbiting); thoughts,
 words and actions well ordered (18-20); particular directions (21-25: moderation in food and drink, sports, riches;
 company); carriage towards others (26-30: peaceable, affable, humble, serviceable, merciful, restitution, the duties
@@ -143,8 +143,8 @@ plural "ye" / "you" is you⁺ inside quotations too.
 | Conversion, convert(s), be converted, turn to the Lord | kept (the Reformed register); capitals as modern prose (conversion) |
 | carnal; carnal security | kept; carnal complacency |
 | godliness, a godly life, holiness, grace, saints, means of grace | kept |
-| a stock of grace; at thy first setting up; to begin the world withal | a stock of grace (kept); when you first set up in business; to start out in the world with |
-| a competent stock | a sufficient stock |
+| a stock of grace; at thy first setting up; to begin the world withal | a store of grace (the editor, 2026-12-12: "stock" reads as shares today; Gouge's is a tradesman's capital, the reserve he trades with); when you first set up in business; to start out in the world with |
+| a competent stock | a sufficient store (of money); "stock and patrimony" → capital and inheritance; lying "hath a great stock" in trades → a large stake |
 | particular calling; calling; thy calling (trade) | particular calling; calling (kept: still read as one's work and station; "your calling and work" where a sentence needs it) |
 | a godly design; design for eternity | kept |
 | closet (once, ch. 8: "make thy closet an House of mourning") | private room (§3.6 table: "make your private room a house of mourning") |
