@@ -25,6 +25,6 @@ That thou mayst be the more watchful against this intemperance, consider the man
 
 2\. #emph[It dulletb the Wit, infatuateth the Mind, emasculateth the soul, and the powers thereof; quencheth and devoureth the vigour of the spirits, whereby a man is often made fit for nothing, but to be a Sleeper, or an idle Drone.] Is this thy thankfulness for the bounty of the Lord to thee, to make such use of it, that thou art good for just nothing?
 
-3\. #emph[It is a great incentive to Lust; when men 〈◊〉 provision for the flesh, they soon fulfil the lusts there•…,] Rom 13:14. Forbear to pamper nature, lest it pr•…ve wanton and impetuous.
+3\. #emph[It is a great incentive to Lust; when men make provision for the flesh, they soon fulfil the lusts thereof,] Rom 13:14. Forbear to pamper nature, lest it prove wanton and impetuous.
 
 4\. #emph[I would ask such as give up themselves to the satisfying their carnal appetite, making their Bellies their God's, whether they do not think, that they must one day answer for the good Creatures of God which they have vainly consumed?] If they make any question thereof, hearken to what the Wise man speaketh, Eccl 11:9. #emph[Rejoice, O Young man, in thy Youth, and let thine heart cheer thee in the days of thy Youth: but know thou, that for all these things, God will bring thee into judgment.] As if he had said, Take thy course, O Young man, give up thy self to thy Lusts, and please thy sensual appetite, eat, drink, be merry; but know, thou shalt one day full dearly answer for the same.

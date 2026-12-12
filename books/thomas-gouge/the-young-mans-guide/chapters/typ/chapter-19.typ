@@ -37,7 +37,7 @@ Know then, O Young men, it doth highly concern you in special, to be watchful ov
 
 O Young man, how doth it then concern thee to be watchful over thy words, and speeches? Oh think not vain and unprofitable discourses to be so light as not to be regarded. Consider to what end God made thy Tongue; namely, to glorify him, and edify thy brother. Consider also what a precious thing time is, (which we ought by all means to redeem) and thou shalt find, that to pervert the right end of the Tongue by ▪babbling foolish things, and to misspend so much precious time thereby, is no light or small sin.
 
-3\. #emph[Jesting] is the next kind of evil speaking, mentioned by the Apostle, Eph 5:4. Whereby he especially meaneth such jesting as tends to the abusing of Scripture, or deriding such as fear God, or mocking of our Neighbour. The word 〈 in non-Latin alphabet 〉, in the text, #emph[Aristotle] sets down for a #emph[Virtue,] which the Apostle there condemneth for a #emph[Vice.] And truly #emph[Jesting] (especially without great watchfulness, as to the matter and measure of it) doth very ill become Christians. For,
+3\. #emph[Jesting] is the next kind of evil speaking, mentioned by the Apostle, Eph 5:4. Whereby he especially meaneth such jesting as tends to the abusing of Scripture, or deriding such as fear God, or mocking of our Neighbour. The word εὐτραπελία, in the text, #emph[Aristotle] sets down for a #emph[Virtue,] which the Apostle there condemneth for a #emph[Vice.] And truly #emph[Jesting] (especially without great watchfulness, as to the matter and measure of it) doth very ill become Christians. For,
 
 1\. #emph[It's not agreeable to our profession,] which requireth a very grave and serious Spirit, and behaviour.
 

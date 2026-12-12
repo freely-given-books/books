@@ -7,7 +7,7 @@
 
 #v(0.9em)
 
-#smallcaps[III]. #emph[BE Moderate in the pursuit of worldly things, in seeking after riches, that thou maist not be drowned in the cares of them.] John 6:27. #emph[Labour not for the meat which perisheth, but for the meat which endureth to everlasting life] where by #emph[Meat] our Saviour meaneth all things which this world affordeth for the use of man: one kind being by a #emph[Synecdoche] put for all other kinds. And by #emph[labouring] he meaneth an inordinate, and immoderate endeavour, after the things of this world. For the word in the Greek 〈 in non-Latin alphabet 〉, signifieth to endeavour after things with the greatest earnestness, pain, and diligence. So that our Saviour doth not simply forbid the labouring for earthly things, but,
+#smallcaps[III]. #emph[BE Moderate in the pursuit of worldly things, in seeking after riches, that thou maist not be drowned in the cares of them.] John 6:27. #emph[Labour not for the meat which perisheth, but for the meat which endureth to everlasting life] where by #emph[Meat] our Saviour meaneth all things which this world affordeth for the use of man: one kind being by a #emph[Synecdoche] put for all other kinds. And by #emph[labouring] he meaneth an inordinate, and immoderate endeavour, after the things of this world. For the word in the Greek ἐργάζεσθε, signifieth to endeavour after things with the greatest earnestness, pain, and diligence. So that our Saviour doth not simply forbid the labouring for earthly things, but,
 
 1\. #emph[The inordinate intention of the mind of him that laboureth, when it is filled with zeal for, and with carking, distrustful thoughts about these earthly things.] Oh the carnal distrust of many Worldlings, who think they shall never have enough to keep them when they are old! Which is a sinful anxiety, however vailed under the appearance of providence against future necessity, whereby they do but anticipate their cares, and create a needless Distraction to themselves.
 
@@ -19,7 +19,7 @@ It is recorded of #emph[Esau,] that though he was a profane, earthly-minded man,
 
 Consider, I beseech you, how little good your wealth can do you? Can it free you from cares? Can it lengthen your days? Can it keep you from the Dropsy, fever, Gout, or other bodily Diseases? Can it preserve you from death, or obtain the pardon of your sins? You may indeed procure the Popes pardon, but will God sell you a pardon for money? Had you all the wealth in the world, it could not purchase heaven for you, nor free you from hell▪ no nor procure you a drop of water to cool your tongue, or quench your thirst there. O who would lay out himself wholly upon that which cannot help him in his greatest distresses! #emph[Riches avail not in the day of wrath.]
 
-I beseech you therefore in the name of Christ, to cast out this Worldliness, and cherish it no longer: know it will prove a Murderer of your souls; it will cheat you of everlasting happiness, and entice you into Hell by pretences of profit and advantage. It is observable, that we 〈◊〉 not in all the Scripture that any saint was guilty of this sin, of setting his heart upon the world, and seeking immoderately after earthly riches. We read of #emph[Aaron's] Idolatry, #emph[Lots] Incest, #emph[Noah's] Drunkenness, #emph[Davids] Adultery, #emph[Peters] denial of his master. But where do you read in Scripture of any saint that was overcome with this sin? It is not to be denied, but that as the seeds of all sin are in the best of men, so likewise the seeds of this sin: but that any saint was given up to the power thereof, we do not read. How should this consideration stir you up to a greater watchfulness against the same?
+I beseech you therefore in the name of Christ, to cast out this Worldliness, and cherish it no longer: know it will prove a Murderer of your souls; it will cheat you of everlasting happiness, and entice you into Hell by pretences of profit and advantage. It is observable, that we find not in all the Scripture that any saint was guilty of this sin, of setting his heart upon the world, and seeking immoderately after earthly riches. We read of #emph[Aaron's] Idolatry, #emph[Lots] Incest, #emph[Noah's] Drunkenness, #emph[Davids] Adultery, #emph[Peters] denial of his master. But where do you read in Scripture of any saint that was overcome with this sin? It is not to be denied, but that as the seeds of all sin are in the best of men, so likewise the seeds of this sin: but that any saint was given up to the power thereof, we do not read. How should this consideration stir you up to a greater watchfulness against the same?
 
 For the better taking you off from an immoderate seeking after worldly riches, weigh these few considerations.
 
@@ -27,7 +27,7 @@ For the better taking you off from an immoderate seeking after worldly riches, w
 
 All worldly things are said to be extremely vain,
 
-1\. #emph[Because there is no permanen•…y in them,] Being all subject to change and corruption.
+1\. #emph[Because there is no permanency in them,] Being all subject to change and corruption.
 
 2\. #emph[Because they are false and deceitful,] deceiving such as trust in them. They promise much content, and satisfaction, but they are so far from yielding the same, that they often bring much grief and trouble of mind.
 

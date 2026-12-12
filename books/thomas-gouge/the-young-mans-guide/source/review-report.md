@@ -2,9 +2,9 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 526 |
+| punctuation | 528 |
 | spelling | 478 |
-| spacing | 327 |
+| spacing | 328 |
 | emendation | 199 |
 | italic | 115 |
 | grammar | 8 |
@@ -574,6 +574,8 @@
 - [chapter-14.typ] . → :
 - [chapter-14.typ] . → 
 - [chapter-14.typ] . → :
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
 - [chapter-14.typ] . → :
 - [chapter-14.typ] . → 
 - [chapter-14.typ] . → :
