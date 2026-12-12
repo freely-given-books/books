@@ -3,7 +3,7 @@
 | kind | count |
 | --- | --- |
 | punctuation | 535 |
-| spelling | 504 |
+| spelling | 506 |
 | spacing | 334 |
 | level | 309 |
 | emendation | 210 |
@@ -900,6 +900,7 @@
 - Malachy → Mal
 - Malachy → Malachi
 - Mens → Men's
+- Merchantadventurers → Merchant-adventurers
 - Micah → Mic
 - Michaels → Michael's
 - Mistris → mistress
@@ -1002,6 +1003,7 @@
 - mispent → misspent
 - needlesly → needlessly
 - oftner → oftener
+- overintention → over-intention
 - pilfring → pilfering
 - poysoned → poisoned
 - prophanely → profanely
