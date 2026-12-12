@@ -119,6 +119,9 @@
   // (an SVG from Typst's export draws each glyph as a path); drawn-diamonds the ◆ as drawn lozenges
   press-name: none,
   drawn-diamonds: false,
+  // edition-art: the edition's spine mark as a drawing, a function of the cap height (h => image(..., height: h)),
+  // for a spine too narrow for its label to reach the checker's minimum size
+  edition-art: none,
   // the back: a passage and its source
   epigraph: none,
   epigraph-source: none,
@@ -269,7 +272,7 @@
             place(top + center, dy: top-y, rotate(90deg, reflow: true,
               box(width: foot - top-y, height: safe, align(center + horizon, {
                 text(font: DISPLAY, weight: "bold", size: title-size, fill: ink, spine-title)
-                if edition != none { h(0.1in); diamond(6pt, accent, drawn: drawn-diamonds); h(0.1in); text(font: SERIF, weight: "medium", size: title-size * 0.6, tracking: 0.1em, fill: accent, upper(edition)) }
+                if edition != none { h(0.1in); diamond(6pt, accent, drawn: drawn-diamonds); h(0.1in); if edition-art != none { box(baseline: 0pt, edition-art(title-size * 0.6 * 0.66)) } else { text(font: SERIF, weight: "medium", size: title-size * 0.6, tracking: 0.1em, fill: accent, upper(edition)) } }
               }))))
           } else {
             // a thin spine: the name runs down it from the same place, then the title
@@ -280,7 +283,7 @@
                 diamond(6pt, accent, drawn: drawn-diamonds)
                 h(0.12in)
                 text(font: DISPLAY, weight: "bold", size: title-size, fill: ink, spine-title)
-                if edition != none { h(0.1in); diamond(6pt, accent, drawn: drawn-diamonds); h(0.1in); text(font: SERIF, weight: "medium", size: title-size * 0.6, tracking: 0.1em, fill: accent, upper(edition)) }
+                if edition != none { h(0.1in); diamond(6pt, accent, drawn: drawn-diamonds); h(0.1in); if edition-art != none { box(baseline: 0pt, edition-art(title-size * 0.6 * 0.66)) } else { text(font: SERIF, weight: "medium", size: title-size * 0.6, tracking: 0.1em, fill: accent, upper(edition)) } }
               }))))
           }
         }
@@ -314,7 +317,7 @@
             box(height: size * 0.7, align(horizon, rotate(45deg, square(size: size * 0.22, fill: accent))))
             h(0.1in)
             text(font: DISPLAY, weight: "bold", size: size, fill: ink, upper(spine-title))
-            if edition != none { h(0.1in); box(height: size * 0.7, align(horizon, rotate(45deg, square(size: size * 0.22, fill: accent)))); h(0.1in); text(font: SERIF, weight: "medium", size: size * 0.7, tracking: 0.1em, fill: accent, upper(edition)) }
+            if edition != none { h(0.1in); box(height: size * 0.7, align(horizon, rotate(45deg, square(size: size * 0.22, fill: accent)))); h(0.1in); if edition-art != none { box(baseline: 0pt, edition-art(size * 0.7 * 0.66)) } else { text(font: SERIF, weight: "medium", size: size * 0.7, tracking: 0.1em, fill: accent, upper(edition)) } }
           }))))
       }))
     }
