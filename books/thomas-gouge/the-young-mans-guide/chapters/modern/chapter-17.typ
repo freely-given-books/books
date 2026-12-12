@@ -1,4 +1,4 @@
-== Chapter XVII
+== Chapter 17
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)

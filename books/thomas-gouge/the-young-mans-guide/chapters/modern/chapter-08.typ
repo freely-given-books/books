@@ -1,4 +1,4 @@
-== Chapter VIII
+== Chapter 8
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)

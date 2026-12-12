@@ -1,4 +1,4 @@
-== Chapter XIII
+== Chapter 13
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)

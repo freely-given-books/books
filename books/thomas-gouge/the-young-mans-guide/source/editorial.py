@@ -78,7 +78,7 @@ def LAYOUT(root):
     for k, div in enumerate(chapters, 1):
         files.append({"file": f"chapter-{k:02d}.typ", "title": f"Chapter {ROMAN[k - 1]}",
                       "short": f"Chapter {ROMAN[k - 1]}: {SHORT[k - 1]}",
-                      "short_modern": f"Chapter {ROMAN[k - 1]}: {SHORT_MODERN.get(SHORT[k - 1], SHORT[k - 1])}",
+                      "short_modern": f"Chapter {k}: {SHORT_MODERN.get(SHORT[k - 1], SHORT[k - 1])}",   # the Modern in plain numbers (the editor, 2026-12-12)
                       "subtitle": div.find(f"{T}head"), "subtitle_rend": "strong",
                       "parts": layout.sections(div)})
     return files
