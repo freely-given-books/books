@@ -7,7 +7,7 @@
 
 #v(0.9em)
 
-#smallcaps[VI]. Another Vice whereunto Young men are addicted is #emph[Lying,] which doth usually accompany #emph[swearing;] therefore Hos 4:2. We find #emph[swearing] and #emph[lying] yoked together. Common Swearers, I know, do ordinarily twit those who make conscience of an Oath, #emph[that though they will not swear, yet they can lye.] But sure we are, that they, who make no conscience of an Oath, will make less conscience of a lye: they who make no bones of dishonoring God by taking his name in vain, will make no bones of deceiving their neighbor by a Lye.
+#smallcaps[V]. Another Vice whereunto Young men are addicted is #emph[Lying,] which doth usually accompany #emph[swearing;] therefore Hos 4:2. We find #emph[swearing] and #emph[lying] yoked together. Common Swearers, I know, do ordinarily twit those who make conscience of an Oath, #emph[that though they will not swear, yet they can lye.] But sure we are, that they, who make no conscience of an Oath, will make less conscience of a lye: they who make no bones of dishonoring God by taking his name in vain, will make no bones of deceiving their neighbor by a Lye.
 
 In the opening this Vice, I shall show you,
 

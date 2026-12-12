@@ -25,7 +25,7 @@ V. #emph[BE merciful towards such as are in misery,] Luke 6:36. This mercifulnes
 
 #pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. #emph[We are not so much Lord's of our Estates, as Stewards; and therefore ought not to appropriate all unto our selves, but to communicate some part thereof to the Poor, unto whom something out of our estate doth belong.]]]
 
-#pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[3\. #emph[All profession of religion, without works of charity, is but hypocritical. For this is pure religion, and undefiled before God, to visit the fatherless and Widows in their afflictions,] 1 Jas 1:27. That is, the comforting and supporting such as are in want and misery, doth evidence the truth of our religion.]]
+#pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[3\. #emph[All profession of religion, without works of charity, is but hypocritical. For this is pure religion, and undefiled before God, to visit the fatherless and Widows in their afflictions,] Jas 1:27. That is, the comforting and supporting such as are in want and misery, doth evidence the truth of our religion.]]
 
 #pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[4\. #emph[Consider the benefits which follow and accompany our works of charity.] For thereby we bring glory to God, adorn our Christian religion and profession; and not only make glad the hearts of the poor, whom we relieve, but likewise refresh our own Souls, in that our works of charity will evidence, as the truth of our religion, so likewise of our faith; for #emph[faith without works is dead,] it's not a living, but a dead faith, which manifests not its life by working.]]
 
