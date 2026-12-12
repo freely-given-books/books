@@ -2,12 +2,12 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 685 |
-| punctuation | 556 |
-| spacing | 336 |
+| spelling | 687 |
+| punctuation | 550 |
+| spacing | 337 |
 | level | 309 |
-| emendation | 221 |
-| italic | 116 |
+| emendation | 227 |
+| italic | 118 |
 | grammar | 11 |
 | case | 4 |
 | heading | 2 |
@@ -28,7 +28,8 @@
 - [epistle.typ] Prov . → Proverbs
 - [epistle.typ] Luk . → Luke
 - [chapter-01.typ] CHAP . I . → 
-- [chapter-01.typ] vers → v
+- [chapter-01.typ] vers → Eccl 11:9
+- [chapter-01.typ] 4 → 
 - [chapter-01.typ] Chron . → Chr
 - [chapter-02.typ] CHAP . II . → 
 - [chapter-02.typ] wellpleased → well pleased
@@ -58,6 +59,7 @@
 - [chapter-05.typ] Joh . → John
 - [chapter-05.typ] Psal . → Ps
 - [chapter-05.typ] oft - times → ofttimes
+- [chapter-05.typ] . 5 . 7 → 57:20
 - [chapter-05.typ] Psal . → Ps
 - [chapter-05.typ] Death - bed → deathbed
 - [chapter-05.typ] Psal . → Ps
@@ -72,6 +74,7 @@
 - [chapter-05.typ] Pro . → Prov
 - [chapter-05.typ] Psal . → Ps
 - [chapter-06.typ] CHAP . VI . → 
+- [chapter-06.typ] 1 → I
 - [chapter-06.typ] Ephes . → Eph
 - [chapter-06.typ] Psal . → Ps
 - [chapter-06.typ] Joh . → John
@@ -116,6 +119,7 @@
 - [chapter-12.typ] Gun - powder → gunpowder
 - [chapter-12.typ] Chap . → Chapter
 - [chapter-12.typ] Ephes . → Eph
+- [chapter-12.typ] . 11 . → 7:
 - [chapter-12.typ] or → at
 - [chapter-12.typ] head - strong → headstrong
 - [chapter-12.typ] Bed - fellow → bedfellow
@@ -137,6 +141,7 @@
 - [chapter-14.typ] head - long → headlong
 - [chapter-14.typ] Matth . → Matt
 - [chapter-14.typ] Whore - master → Whoremaster
+- [chapter-14.typ] 23 → 33
 - [chapter-14.typ] Prov . → Proverbs
 - [chapter-14.typ] vers → v
 - [chapter-15.typ] CHAP . XV . → 
@@ -177,7 +182,7 @@
 - [chapter-19.typ] vers → v
 - [chapter-19.typ] Chap . → Chapter
 - [chapter-19.typ] Ephes . → Eph
-- [chapter-19.typ] Matth . → Matt
+- [chapter-19.typ] Matth . 13 . → Matt 12:
 - [chapter-19.typ] ▪ babling → babbling
 - [chapter-20.typ] CHAP . XX . → 
 - [chapter-20.typ] Jam . → Jas
@@ -187,7 +192,7 @@
 - [chapter-21.typ] Matth . → Matt
 - [chapter-21.typ] Luk . → Luke
 - [chapter-21.typ] Mat . → Matt
-- [chapter-21.typ] Psal . → Ps
+- [chapter-21.typ] Psal . 116 . 9 → Ps 119:6
 - [chapter-21.typ] Jam . → Jas
 - [chapter-21.typ] oft - times → ofttimes
 - [chapter-21.typ] over - reaching → overreaching
@@ -213,12 +218,13 @@
 - [chapter-26.typ] CHAP . XXVI . → 
 - [chapter-26.typ] endeavours ▪ → endeavors
 - [chapter-26.typ] Matth . → Matt
+- [chapter-26.typ] 19 → 39
 - [chapter-26.typ] Exod . → Exodus
 - [chapter-26.typ] Luk . → Luke
 - [chapter-26.typ] Matth . → Matt
 - [chapter-26.typ] Mat . → Matt
 - [chapter-27.typ] CHAP . XXVII . → 
-- [chapter-27.typ] Psal . → Ps
+- [chapter-27.typ] Psal . 38 . → Ps 138:
 - [chapter-27.typ] Mat . → Matt
 - [chapter-27.typ] Mat . → Matt
 - [chapter-27.typ] Eccles . → Eccl
@@ -226,7 +232,7 @@
 - [chapter-28.typ] CHAP . XXVIII . → 
 - [chapter-28.typ] Luk . → Luke
 - [chapter-28.typ] Phil . → Philippians
-- [chapter-28.typ] Jam . → Jas
+- [chapter-28.typ] Jam . 1 . → :
 - [chapter-29.typ] CHAP . XXIX . → 
 - [chapter-29.typ] Luk . → Luke
 - [chapter-29.typ] Shoo - maker → shoemaker
@@ -278,6 +284,7 @@
 - [epistle.typ] . → :
 - [chapter-01.typ] . → 
 - [chapter-01.typ] . → :
+- [chapter-01.typ] . → 
 - [chapter-01.typ] . → :
 - [chapter-01.typ] . → 
 - [chapter-01.typ] . → :
@@ -338,8 +345,6 @@
 - [chapter-05.typ] . → 
 - [chapter-05.typ] . → :
 - [chapter-05.typ] . → :
-- [chapter-05.typ] . → :
-- [chapter-05.typ] . → 
 - [chapter-05.typ] . → :
 - [chapter-05.typ] . → 
 - [chapter-05.typ] . → :
@@ -523,8 +528,6 @@
 - [chapter-12.typ] . → 
 - [chapter-12.typ] . → :
 - [chapter-12.typ] . → 
-- [chapter-12.typ] . → :
-- [chapter-12.typ] . → 
 - [chapter-12.typ] . → 
 - [chapter-12.typ] . → :
 - [chapter-13.typ] . → 
@@ -682,7 +685,6 @@
 - [chapter-19.typ] . → 
 - [chapter-19.typ] . → :
 - [chapter-19.typ] . → :
-- [chapter-19.typ] . → :
 - [chapter-19.typ] . → 
 - [chapter-19.typ] . → :
 - [chapter-19.typ] . → 
@@ -710,7 +712,6 @@
 - [chapter-21.typ] . → :
 - [chapter-21.typ] . → :
 - [chapter-21.typ] ▪ → 
-- [chapter-21.typ] . → :
 - [chapter-21.typ] . → :
 - [chapter-21.typ] . → :
 - [chapter-21.typ] . → 
@@ -764,7 +765,6 @@
 - [chapter-27.typ] . → :
 - [chapter-27.typ] . → 
 - [chapter-27.typ] . → :
-- [chapter-27.typ] . → :
 - [chapter-27.typ] . → 
 - [chapter-27.typ] . → :
 - [chapter-27.typ] . → :
@@ -780,7 +780,7 @@
 - [chapter-28.typ] . → 
 - [chapter-28.typ] . → :
 - [chapter-28.typ] . → :
-- [chapter-28.typ] . → :
+- [chapter-28.typ] , → , Jas
 - [chapter-28.typ] . → 
 - [chapter-28.typ] . → :
 - [chapter-29.typ] . → 
@@ -986,6 +986,8 @@
 - Tipling → tippling
 - Tongueservice → Tongue-service
 - Unbelivers → Unbelievers
+- VI → V
+- VII → VI
 - Villany → villainy
 - Womens → women's
 - Zenophon → Xenophon

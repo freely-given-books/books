@@ -34,7 +34,7 @@ That you may discern the heinousness of it, observe these considerations.
 
 4\. #emph[As Anger driveth away the Spirit of God, so it maketh room for the devil,] Eph 4:26, 27. #emph[Be angry and sin not,] and then followeth, #emph[give not place to the devil,] if you gave way to Anger, you thereby give place to the devil; that furious devil within opens the doors to let in the unclean devil without.
 
-5\. #emph[Hasty Anger is a Badge and mark of a very fool. He that is soon angry dealeth foolishly,] saith the Wise man, Prov 14:17. That is, he both speaketh and doth many absurd things, which maketh him a laughing stock to others. Therefore he adviseth, Eccl 11:9. #emph[Be not hasty in thy spirit to be angry: for anger resteth in the bosom of fools.]
+5\. #emph[Hasty Anger is a Badge and mark of a very fool. He that is soon angry dealeth foolishly,] saith the Wise man, Prov 14:17. That is, he both speaketh and doth many absurd things, which maketh him a laughing stock to others. Therefore he adviseth, Eccl 7:9. #emph[Be not hasty in thy spirit to be angry: for anger resteth in the bosom of fools.]
 
 Having showed you in several particulars the heinousness of unjust Anger. I come now to show you some #emph[Remedies.]
 
