@@ -2,7 +2,7 @@
 
 Sirs,
 
-#smallcaps[Though] I fear you#super[+] are not all of you#super[+] in so good a condition for your#super[+] souls that I may apply to you#super[+] without exception those words in 1 John 2:14: “I have written to you#super[+], young men, because you#super[+] are strong, and the word of God abides in you#super[+], and you#super[+] have overcome the evil one.” Yet the Searcher of all hearts knows that I have written this preface, and the treatise that follows, to you#super[+] out of an earnest desire that it might be so with you#super[+].
+#smallcaps[Though] I fear you#super[+] are not all of you#super[+] in so good a condition for your#super[+] souls that I may apply to you#super[+] without exception those words in 1 John 2:14: “I have written to you#super[+], young men, because you#super[+] are strong, and the word of God abides in you#super[+], and you#super[+] have overcome the evil one,” yet the Searcher of all hearts knows that I have written this preface, and the treatise that follows, to you#super[+] out of an earnest desire that it might be so with you#super[+].
 
 I myself, and others who stand on the brink of eternity because of age, can see better than you#super[+] yourselves#super[+] (because we have had experience of it) that your#super[+] youthful time is a dangerous time. However much you#super[+] may rejoice in it now, yet if you#super[+] do not take heed, you#super[+] may bring such guilt on your#super[+] souls as may make you#super[+] mourn hereafter, yes, forever, Prov 5:11, 12, 13.
 

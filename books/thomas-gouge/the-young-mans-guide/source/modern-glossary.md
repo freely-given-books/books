@@ -238,6 +238,25 @@ reading of the hits; counts are in the Classic. Replace by sense, never gloss.
 | starve (4) | kept where of hunger ("I starve, I am ready to perish") |
 | abroad (2) | out, about ("blazing abroad" → "spreading about") |
 | wanton (17), wantonness (8), wantonly (1) | lustful, lust (sexual sense); bold (forward: ch. 21); "provocatively dressed" (ch. 14); the editor, card #270 |
+| put off (= fobbed off: "put off with skin and bones", "God will not be put off") | fobbed off; "put off" = postpone kept (stage 5) |
+| against (the day of wrath) | for ("treasuring up wrath for the day of wrath") |
+| cry out of (aches) | complain of |
+| properly (= strictly, in itself) | truly |
+| desperate (risk, hazard) | dire |
+| formal (prayer; formal professors) | mechanical (a formal way of prayer); nominal ("nominal professing Christians") |
+| to the purpose (= effectually) | to any effect |
+| sensual (delight of flowers, through the senses) | sensory; "sensual" of sinful pleasure kept |
+| no more X than Y (= not more) | not more X than Y |
+| scandal (offense that makes others stumble) | a stumbling block |
+| may not unfitly | may fittingly |
+| narrowly (pry, search) | closely |
+| speculative (filthiness) | mental |
+| profession (alone, "our Christian profession") | profession of faith (where it could read as a career) |
+| quicken (you on) | spur on |
+| entertain (a sin, with no "harbor" beside it) | welcome; "entertain and harbor" kept |
+| confounded (with shame) | overwhelmed |
+| inconveniences | hardships |
+| kept after stage 5 review | capable, distracted, aggravating, lively (sense), presume, execution (carrying out), pretend (ironic claim), stout, want (= desire, ch. 8), passions (strong feeling) |
 | divines (3), Divinity | theologians (one rendering, stage 3); theology; "doctors of divinity" kept |
 | S. Austin, S. Paul, S. John | St. Augustine, St. Paul, St. John (one form, stage 3) |
 | admiration | wonder |
