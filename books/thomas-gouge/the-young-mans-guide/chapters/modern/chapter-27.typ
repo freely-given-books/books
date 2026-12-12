@@ -13,7 +13,7 @@ This will greatly grace your#super[+] conduct, and make your#super[+] company we
 
 On the other hand, #emph[churlishness, bitterness, testiness,] and other such vices, which are contrary to this virtue, turn men’s minds away from those who show them; indeed, they set men angrily against them.
 
-But take note besides that this courtesy and gentleness must not make you either a hypocrite and dissembler, or over-familiar with your inferiors, especially those under your authority. For God’s image, which all superiors carry, must be respected by them, and they must carry themselves accordingly.
+But take note besides that this courtesy and gentleness must not make you either a hypocrite and dissembler, or over-familiar with your inferiors, especially those under your authority. For superiors must themselves respect God’s image, which they all carry, and must carry themselves accordingly.
 
 Nor must this make anyone too slack in reproving offenders; for so this becoming virtue would be turned into a hurtful and dangerous vice. Indeed, it serves to sweeten reproofs, so that they may be better accepted. Be courteous to all, but beware of conniving at evil men in their sins, much more of going along with them. Do not let the pretense of being courteous draw you aside into vice.
 

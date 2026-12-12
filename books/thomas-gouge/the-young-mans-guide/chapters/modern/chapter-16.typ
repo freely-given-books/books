@@ -9,7 +9,7 @@
 
 #smallcaps[V]. Another vice to which young men are prone is #emph[lying,] which usually goes along with #emph[swearing;] therefore in Hos 4:2 we find #emph[swearing] and #emph[lying] yoked together. Common swearers, I know, ordinarily taunt those who make conscience of an oath, #emph[that though they will not swear, yet they can lie.] But we are sure of this: those who make no conscience of an oath will make less conscience of a lie. Those who make no bones about dishonoring God by taking his name in vain will make no bones about deceiving their neighbor by a lie.
 
-In opening up this vice, I will show you:
+In opening up this vice, I will show you#super[+]:
 
 - 1\. #emph[What a lie is.]
 - 2\. #emph[What the kinds and sorts of lies are.]

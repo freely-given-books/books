@@ -25,11 +25,11 @@ I know some tell us of falling away from grace. It is true that a Christian may 
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[3\. #emph[He may lose the powerful working of grace.] I mean that the acts of faith and of other graces may be interrupted and suspended, while the graces themselves are not abolished, but continue with us forever.]]
 
-#par(first-line-indent: (amount: 12pt, all: true))[In these respects you may discern the surpassing excellence of grace above riches.]
+#par(first-line-indent: (amount: 12pt, all: true))[In these respects you#super[+] may discern the surpassing excellence of grace above riches.]
 
-How the consideration of this should prevail with you to labor in the use of all the means God has sanctified for obtaining it!
+How the consideration of this should prevail with you#super[+] to labor in the use of all the means God has sanctified for obtaining it!
 
-To help you in this, take these Directions.
+To help you#super[+] in this, take these Directions.
 
 1\. #emph[Mourn and weep (if possible) for your graceless condition.] Take up a lamentation and say, “Woe and alas, that I was ever born, and especially that I have lived so long in a graceless condition, without God and without Christ in the world! Oh, what will become of me if I die in this state? Surely hell and damnation must be my portion to all eternity.” In this way make your private room a house of mourning, and know that the mourning of your soul will stir the yearnings of God’s tender love toward you, so that he will not deny grace to a mourning soul.
 
@@ -53,7 +53,7 @@ O young man, may grace be had for the asking? Ask, and ask again; never keep sil
 
 Go, therefore, you poor sinful soul who to this day never yet had one drop of grace within you; go to the throne of grace, go to the fountain of grace. Lament your sinful, barren heart before God, and plead his promise of #emph[pouring the spiritual water of grace on the barren, thirsty soul.] Say to him, “Lord, make good this good promise to me. Look on the dry and barren heart, on which no dew or rain from above has ever fallen; pity this hard and parched soul. A drop, Lord, a drop from the fountain of living water! God of grace, give grace to me, and effectually work it in me.” And know for your comfort that if God has given you a sense of your lack of grace, and a heart to pray for it, it is a hopeful sign that he intends to give it to you.
 
-5\. #emph[Stir up in your soul an earnest, longing desire for grace.] To that end consider its excellence. Consider, I say, the excellence of grace. It is the beam of the divine nature, a spark and ray of glory, which puts such an excellence on a person that all others are vile persons in comparison with him. A gracious soul is the rarest piece of all God’s workmanship, of more worth than all the wealth and riches in the world. Nothing so graces a man as grace does, for it is the image of God in man, by which he becomes like his Creator; and that is the greatest excellence that can be conferred on a creature.
+5\. #emph[Stir up in your soul an earnest, longing desire for grace.] To that end consider its excellence. Consider, I say, the excellence of grace. It is the beam of the divine nature, a spark and ray of glory, which puts such an excellence on a person that all others are worthless persons in comparison with him. A gracious soul is the rarest piece of all God’s workmanship, of more worth than all the wealth and riches in the world. Nothing so graces a man as grace does, for it is the image of God in man, by which he becomes like his Creator; and that is the greatest excellence that can be conferred on a creature.
 
 It was this that made all God’s servants so famous in their generation. It was not their wealth, their abilities, or the like, but their graces: their #emph[faith,] their #emph[patience,] their #emph[zeal] for God, and the like. These kept their names fresh, when the names of wicked, graceless wretches rot and perish. Grace is #emph[aromatic;] it embalms the living names of dead saints. This is why a gracious person, when he dies, is said to carry a good conscience with him and to leave a good name behind him.
 

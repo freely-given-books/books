@@ -7,7 +7,7 @@
 
 #v(0.9em)
 
-1\. #emph[#smallcaps[How] many use all the art they can to make their wares look better and fairer than they really are,] so that they may get more for their goods than they are truly worth! Which is one kind of deceit
+1\. #emph[#smallcaps[How] many use all the art they can to make their wares look better and fairer than they really are,] so that they may get more for their goods than they are truly worth! Which is one kind of deceit.
 
 2\. #emph[How many, by lying and equivocating, pass off their bad wares at the highest prices!] They commend as the best of its kind what they know to be utterly worthless; and so they sell their consciences with their goods for a very small advantage. Surely those are sad gains that make a man lose peace of conscience, and heaven at last.
 
@@ -23,7 +23,7 @@ It is an evil rule which some men set for themselves, and think justified enough
 
 6\. #emph[How many buy goods which they know, or have just cause to suspect, are stolen!] By this they make themselves accessories to the theft, and make thieves: if there were fewer receivers of stolen goods, there would be fewer thieves.
 
-7\. #emph[How many make a gain by breaking their promises!] They will readily promise to pay on a set day, but make no conscience of keeping their word or their time, not regarding how much their neighbor suffers by being disappointed on his day. Christians should be men of their word; they should consider before they promise, and then make conscience of punctual performance.
+7\. #emph[How many make a gain by breaking their promises!] They will readily promise to pay on a set day, but make it no matter of conscience to keep their word or their time, not regarding how much their neighbor suffers by being disappointed on his day. Christians should be men of their word; they should consider before they promise, and then make it a matter of conscience to give punctual performance.
 
 8\. #emph[How many seek to pass off all the bad money they can, though they know it to be bad, even for good wares!]
 
@@ -33,7 +33,7 @@ Thus you#super[+] see what mysteries of iniquity there are in most trades, which
 
 1\. #emph[Always observe that Golden Rule of our Savior,] Matt 7:12: “In everything, then, do to others as you#super[+] would have them do to you#super[+].” As you would not have mixed wares sold to you for what is pure, nor what is adulterated and worthless for what is perfect and good, do not offer the like to others. As you would not be wronged or overreached by others, do not set about wronging or overreaching others. But #emph[whatever you would have men do to you, do so to them, for this is the Law and the Prophets;] that is, this is what every book of the Law and the Prophets requires of us; this is the sum of what is delivered in the Law and the Prophets concerning our conduct and behavior toward our neighbor.
 
-2\. #emph[Whenever you are summing up your gains and earnings, put all your unrighteous gains in one scale, and in the other your soul, which you have put up for sale for them by your unjust and deceitful dealing; and consider besides how light all those gains and earnings are compared with your soul.] And this, through God’s blessing, may be a means to draw you off from all dishonest dealings. For what is the gain of many thousands, no, of all the wealth in the world, to the loss of your precious soul? Surely all the wealth and riches in the world can no more make up for the loss of one soul than all the dirt of the street can make up for the loss of a rich jewel.
+2\. #emph[Whenever you are summing up your gains and earnings, put all your unrighteous gains in one scale, and in the other your soul, which you have put up for sale for them by your unjust and deceitful dealing; and consider besides how light all those gains and earnings are compared with your soul.] And this, through God’s blessing, may be a means to draw you off from all dishonest dealings. For what is the gain of many thousands, indeed of all the wealth in the world, to the loss of your precious soul? Surely all the wealth and riches in the world can no more make up for the loss of one soul than all the dirt of the street can make up for the loss of a rich jewel.
 
 Young man, you are now going out into the world, and your eyes and your heart are set on getting an estate and gathering wealth for yourself against the time to come. But beware that you do not lay up an evil treasure, a treasure of lies and oaths and deceit, along with your treasure of money or goods. Resolve from the very first to have nothing by you but honest gain. If God increases you, bless him for it; but resolve rather to be poor than not to be honest and upright: “Riches are worthless in the day of wrath, but righteousness brings deliverance from death,” Prov 11:4.
 
