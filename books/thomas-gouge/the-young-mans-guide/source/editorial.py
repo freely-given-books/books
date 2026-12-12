@@ -49,6 +49,14 @@ SHORT = [
 ]
 
 
+# the Modern English edition's short titles: the same, in its words (wantonness = lust, card #270)
+SHORT_MODERN = {"Following Thy Calling": "Following Your Calling", "Wantonness and Uncleanness": "Lust and Uncleanness",
+                "Back-biting": "Backbiting", "Meat and Drink": "Food and Drink",
+                "Carriage towards Others": "Conduct toward Others",
+                "Restoring Ill-gotten Goods": "Restoring Goods Wrongly Gained",
+                "Relative Duties": "The Duties of Our Relationships"}
+
+
 def SKIP_BLOCKS(root):
     """The printed "FINIS." at the end (as Bunyan, Sibbes, Edwards)."""
     return list(root.iter(f"{T}trailer"))
@@ -69,7 +77,8 @@ def LAYOUT(root):
     assert [d.get("n") for d in chapters] == [str(k) for k in range(1, 31)]
     for k, div in enumerate(chapters, 1):
         files.append({"file": f"chapter-{k:02d}.typ", "title": f"Chapter {ROMAN[k - 1]}",
-                      "short": f"Chapter {k}: {SHORT[k - 1]}",
+                      "short": f"Chapter {ROMAN[k - 1]}: {SHORT[k - 1]}",
+                      "short_modern": f"Chapter {ROMAN[k - 1]}: {SHORT_MODERN.get(SHORT[k - 1], SHORT[k - 1])}",
                       "subtitle": div.find(f"{T}head"), "subtitle_rend": "strong",
                       "parts": layout.sections(div)})
     return files
@@ -79,5 +88,6 @@ REPORT_NOTES = []
 
 EPUB = {"title": "The Young Man's Guide", "author": "Thomas Gouge",
         "file": "the-young-mans-guide.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
+        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "toc_short": True}
 PRINT = ["the-young-mans-guide.typ"]
