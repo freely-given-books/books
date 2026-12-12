@@ -58,6 +58,9 @@
   // at the plates' sizes), the diamonds drawn
   press-name: (front: image("art/press-name-front.svg", height: 4.225pt), back: image("art/press-name-back.svg", height: 4.55pt)),
   drawn-diamonds: true,
+  edition: edition,
+  // the spine's MODERN ENGLISH mark (5pt at this spine's width) as a drawing too
+  edition-art: if edition != none { h => image("art/modern-english-spine.svg", height: h) } else { none },
   epigraph: if epigraph-text != none { epigraph-text } else [Wherewithal shall a young man cleanse his way? by taking heed thereto, according to thy word.],
   epigraph-source: if epigraph-source != none { epigraph-source } else [Psalm 119:9, on the title page of 1676],
 )
