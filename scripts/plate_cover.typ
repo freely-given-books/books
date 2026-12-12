@@ -224,7 +224,8 @@
             text(style: "italic", size: 11pt, fill: color.mix((ink, 85%), (paper, 15%)), subtitle)
           })
         }
-        if edition != none {
+        // (a cover with edition-art sets its own front label in its art: The Young Man's Guide)
+        if edition != none and edition-art == none {
           v(0.24in)
           box(stroke: (top: 0.6pt + accent, bottom: 0.6pt + accent), inset: (x: 0.04in, y: 0.07in),
             caps(edition, 8pt, accent))
