@@ -79,5 +79,7 @@ REPORT_NOTES = []
 
 EPUB = {"title": "The Young Man's Guide", "author": "Thomas Gouge",
         "file": "the-young-mans-guide.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["the-young-mans-guide.typ"]
+        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "the-young-mans-guide-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["the-young-mans-guide.typ", "the-young-mans-guide-modern.typ"]
