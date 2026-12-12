@@ -7,7 +7,7 @@
 
 #v(0.9em)
 
-#smallcaps[VI]. Another Vice whereunto Young men are addicted is #emph[Lying,] which doth usually accompany #emph[swearing;] therefore Hos 4:2. We find #emph[swearing] and #emph[lying] yoked together. Common Swearers, I know, do ordinarily twit those who make conscience of an Oath, #emph[that though they will not swear, yet they can lye.] But sure we are, that they, who make no conscience of an Oath, will make less conscience of a lye: they who make no bones of dishonoring God by taking his name in vain, will make no bones of deceiving their Neighbour by a Lye.
+#smallcaps[VI]. Another Vice whereunto Young men are addicted is #emph[Lying,] which doth usually accompany #emph[swearing;] therefore Hos 4:2. We find #emph[swearing] and #emph[lying] yoked together. Common Swearers, I know, do ordinarily twit those who make conscience of an Oath, #emph[that though they will not swear, yet they can lye.] But sure we are, that they, who make no conscience of an Oath, will make less conscience of a lye: they who make no bones of dishonoring God by taking his name in vain, will make no bones of deceiving their neighbor by a Lye.
 
 In the opening this Vice, I shall show you,
 
@@ -16,15 +16,15 @@ In the opening this Vice, I shall show you,
 - 3\. #emph[The greatness and heinousness of the sin.]
 - 4\. #emph[Some Motives and Arguments against it.]
 
-I. For the first, #emph[A Lye is a deceitful expression of ones mind against his mind.] Or▪ #emph[it is à speaking an untruth wittingly and willingly, with a purpose to deceive.]
+I. For the first, #emph[A Lye is a deceitful expression of ones mind against his mind.] Or, #emph[it is à speaking an untruth wittingly and willingly, with a purpose to deceive.]
 
 II. For the sorts or kinds of lies, they are commonly three, #emph[viz.] An #emph[Officious.] A #emph[Sporting.] And a #emph[Pernicious Lye.]
 
-An #emph[Officious] Lye, is that which is intended to prevent some danger, or procure some good, either to our selves or neighbour. Many of these are mentioned in Scripture, as the #emph[Midwives of Egypt's] Lye, Exod 1:19. #emph[Rahab's] Lye, Josh 2:4. #emph[Michael's] Lye, 1 Sam 19:14.
+An #emph[Officious] Lye, is that which is intended to prevent some danger, or procure some good, either to our selves or neighbor. Many of these are mentioned in Scripture, as the #emph[Midwives of Egypt's] Lye, Exod 1:19. #emph[Rahab's] Lye, Josh 2:4. #emph[Michael's] Lye, 1 Sam 19:14.
 
 A #emph[Sporting] Lye, or a Lye in jest, is that which is made merely to make one merry, to pass away time, with the like; such are old Wives tales of #emph[Robin Hood, Fortunatus,] and the like.
 
-#emph[A Pernicious] Lye, is that which is made for some evil, hurtful, and dangerous intent against our Neighbour.
+#emph[A Pernicious] Lye, is that which is made for some evil, hurtful, and dangerous intent against our neighbor.
 
 #emph[Q.] Are all these kind of lies sinful?
 
@@ -82,10 +82,10 @@ A Fault that needs it most, grows two thereby.
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[4\. #emph[As this sin is hateful in it self unto God, so it makes the practisers thereof to be odious and abominable unto him.] Prov 6:16. #emph[These things doth the Lord hate, yea, they are abomination unto him, A proud look, a lying tongue,] etc. Though God hates and abhors all sin, yet some are more abominable unto him than others, amongst which #emph[Lying] is one. And Prov 12:22. #emph[Lying lips are abomination to the Lord.]]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[O Young men, how should the consideration of these things effectually prevail with you to keep a strict watch over your selves, that you break not forth into this sin of #emph[Lying,] but as the Apostle exhorteth, Eph 4:25. #emph[Putting away lying speak every man truth with his Neighbour.]]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[O Young men, how should the consideration of these things effectually prevail with you to keep a strict watch over your selves, that you break not forth into this sin of #emph[Lying,] but as the Apostle exhorteth, Eph 4:25. #emph[Putting away lying speak every man truth with his neighbor.]]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Obi.] Some object, and say, there is no living, or at least, no thriving, without lying. To tie our selves always to speak the truth, must needs be a great hindrance to our profit.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[A. #emph[That profit thou gettest by Lying, will be little profitable unto thee.] For thereby thou sellest thy soul unto the devil; and that is a miserable bargain, where the soul is given in to boot for some trifling gain, which cannot be ransomed with the whole world. Men commonly think, that that gain is sweet, and comes easily in, that is gotten by lying: but alas, what sweetness or comfort can there be in that gain, that brings God's Curse with it? Will thy gain (if it were the gaining of the whole world) be able to countervail the loss of God's favour, and thine own salvation?]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[A. #emph[That profit thou gettest by Lying, will be little profitable unto thee.] For thereby thou sellest thy soul unto the devil; and that is a miserable bargain, where the soul is given in to boot for some trifling gain, which cannot be ransomed with the whole world. Men commonly think, that that gain is sweet, and comes easily in, that is gotten by lying: but alas, what sweetness or comfort can there be in that gain, that brings God's Curse with it? Will thy gain (if it were the gaining of the whole world) be able to countervail the loss of God's favor, and thine own salvation?]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[O Young man, think on these things: and whatever thy trade be, have nothing to do with the trade of Lying. Now that thou art setting up thy trade, let not Lying, (which hath a great stock going in almost every trade) have any thing in thine. Resolve to be true and honest; content thy self with righteous gains. But if thou wilt yet be a liar, never henceforth count that God, but the devil is thy Father: and know, that though thou lye unto men, yet God will not lye unto thee: he that is true in his promises, will be true in his threatenings. God hath said, #emph[Liars shall be shut out of his kingdom, and shut up in the lake of fire:] God will not lye unto thee. If this be thy practice, Hell will be thy place, and thy portion, as sure as God is true.]]
