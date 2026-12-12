@@ -7,7 +7,7 @@
 
 #v(0.9em)
 
-V. #emph[BE merciful towards such as are in misery,] Luke 6:36. This mercifulness, or mercy, is such a compassion of the heart, whereby a man is moved to help and succor others in their misery. So that true mercy hath in it two things.
+V. #emph[Be merciful towards such as are in misery,] Luke 6:36. This mercifulness, or mercy, is such a compassion of the heart, whereby a man is moved to help and succor others in their misery. So that true mercy hath in it two things.
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. #emph[A compassion, or laying to heart the miseries of others.]]]
 

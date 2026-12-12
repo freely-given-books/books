@@ -7,7 +7,7 @@
 
 #v(0.9em)
 
-I. #emph[BE peaceable towards all.] Rom 12:18. #emph[If it be possible, as much as lieth in you, live peaceably with all men.] Those two phrases, #emph[if it be possible;] and, #emph[as much as lieth in you,] though they may seem limitations of the duty, yet they are also amplifications thereof: and show, that there must be nothing wanting in our endeavors, but our utmost ability must be put forth in following after peace. A peaceable Disposition consisteth in these eight things.
+I. #emph[Be peaceable towards all.] Rom 12:18. #emph[If it be possible, as much as lieth in you, live peaceably with all men.] Those two phrases, #emph[if it be possible;] and, #emph[as much as lieth in you,] though they may seem limitations of the duty, yet they are also amplifications thereof: and show, that there must be nothing wanting in our endeavors, but our utmost ability must be put forth in following after peace. A peaceable Disposition consisteth in these eight things.
 
 1\. #emph[In a backwardness to give offence unto others.] A man of a peaceable disposition will forbear all provoking language, and carriage, or whatsoever may stir up others unto wrath. I confess too many Young men are like unto the troubled sea, continually casting forth the foam of passion and fury: but he who hath peace in his heart, will show it in his words and actions.
 

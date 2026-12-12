@@ -7,7 +7,7 @@
 
 #v(0.9em)
 
-V. #emph[BE moderate in all things,] more Particularly,
+V. #emph[Be moderate in all things,] more Particularly,
 
 - 1\. #emph[In the use of Meats and Drinks.]
 - 2\. #emph[In Sports and Recreations.]

@@ -7,7 +7,7 @@
 
 #v(0.9em)
 
-#smallcaps[II]. #emph[AS thy thoughts must be well ordered and governed, so likewise thy words,] which is of special importance for preservation both of our outward and inward peace; and wherein consisteth much of the truth and reality of our religion. #emph[For if a man seem to be Religious, and bridleth not his tongue,] but breaketh out into bitter and reviling speeches, #emph[that man's religion is vain,] or to no purpose, Jas 1:26. Though his profession be glorious, yet it will little advantage his soul. Therefore #emph[Solomon] adviseth, next to the keeping our hearts, to keep our tongues, Prov 4:23, 24. We ought to be the more careful of our tongues.
+#smallcaps[II]. #emph[As thy thoughts must be well ordered and governed, so likewise thy words,] which is of special importance for preservation both of our outward and inward peace; and wherein consisteth much of the truth and reality of our religion. #emph[For if a man seem to be Religious, and bridleth not his tongue,] but breaketh out into bitter and reviling speeches, #emph[that man's religion is vain,] or to no purpose, Jas 1:26. Though his profession be glorious, yet it will little advantage his soul. Therefore #emph[Solomon] adviseth, next to the keeping our hearts, to keep our tongues, Prov 4:23, 24. We ought to be the more careful of our tongues.
 
 1\. #emph[Because we are very prone to offend therein;] corrupt speaking being the ordinary issue of our corrupt nature.
 
