@@ -225,8 +225,10 @@ deleted). Every PDF build builds the EPUB with it (2026-10-28).
 ## 5. Proofread
 
 The house routine for a book over about 15,000 words (`proof/`, measured on Sinners 2026-10-25,
-ceiling set by the editor 2026-12-01): on the GPU, Qwen (qwen3.8:27b, think on, the small-word
-`--focus` prompt) flags small-word slips and the gap marker scores every word; Claude settles every
+ceiling set by the editor 2026-12-01): on the GPU, Qwen 4 (`qwen4:latest`, think on, its own small-word
+prompt, a failed chunk asked again with thinking off; colophon 0.81.0, the editor 2026-12-12, card #269:
+on The Young Man's Guide it found 25 real corrections in 55 minutes against qwen3.8:27b's 17 in 101)
+flags small-word slips and the gap marker (qwen3.8:27b) scores every word; Claude settles every
 flag against the base printing and its witnesses, then reads the top 15% of sentences by score and
 one random 5% of the rest. The paragraphs Qwen cannot answer (long ones) are read in full, and
 every reference's quotation is checked against its verse. No full read of the text or of the page
