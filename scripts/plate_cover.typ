@@ -51,10 +51,17 @@
 #let caps(body, size, fill, tracking: 0.3em) = text(font: SERIF, size: size,
   tracking: tracking, fill: fill, upper(body))
 
-#let diamond-rule(colour, width: 1.1in) = box(width: width, grid(
+// a filled diamond: the glyph, or (drawn: true) a drawn lozenge of the same size, so a cover can carry no
+// small text for Lulu's checker to flag (The Young Man's Guide, 2026-12-12)
+#let diamond(size, colour, drawn: false) = if drawn {
+  let s = size * 0.36
+  box(baseline: -size * 0.12, polygon(fill: colour, (0pt, s), (s, 0pt), (2 * s, s), (s, 2 * s)))
+} else { text(size: size, fill: colour, sym.diamond.filled) }
+
+#let diamond-rule(colour, width: 1.1in, drawn: false) = box(width: width, grid(
   columns: (1fr, auto, 1fr), column-gutter: 0.08in, align: horizon,
   line(length: 100%, stroke: 0.6pt + colour),
-  text(size: 7pt, fill: colour, sym.diamond.filled),
+  diamond(7pt, colour, drawn: drawn),
   line(length: 100%, stroke: 0.6pt + colour)))
 
 #let plate-cover(
@@ -107,6 +114,11 @@
   accent: rgb("#7E6220"),
   label: rgb("#1E3524"),
   paper: rgb("#F0E6CC"),
+  // small type as drawings (opt-in; Lulu's checker flags text under its minimum size): press-name the
+  // press's name for the front plate and the back as outlined images, (front: image(...), back: image(...))
+  // (an SVG from Typst's export draws each glyph as a path); drawn-diamonds the ◆ as drawn lozenges
+  press-name: none,
+  drawn-diamonds: false,
   // the back: a passage and its source
   epigraph: none,
   epigraph-source: none,
@@ -144,7 +156,7 @@
       place(center + top, dy: at-y, seal(width: size, roundel: label, fountain: paper))
     }
     place(center + top, dy: at-y + size + 0.1in, box(fill: label, inset: (x: 0.13in, y: 0.065in),
-      caps([Common Weal Press], 6.5pt, paper)))
+      if press-name != none { press-name.front } else { caps([Common Weal Press], 6.5pt, paper) }))
   }
 
   let wrap(body) = if front-only {
@@ -193,7 +205,7 @@
         set par(spacing: 0pt, leading: 0.3em, justify: false)
         caps(author, 10pt, accent)
         v(0.16in)
-        if title-align == left { line(length: 0.9in, stroke: 1.3pt + accent) } else { diamond-rule(accent) }
+        if title-align == left { line(length: 0.9in, stroke: 1.3pt + accent) } else { diamond-rule(accent, drawn: drawn-diamonds) }
         v(0.2in)
         text(font: DISPLAY, weight: "bold", size: title-size, fill: ink, title)
         if tail != none {
@@ -252,12 +264,12 @@
           if across >= 7pt {
             place(top + center, dy: name-y, name-text(across))
             place(top + center, dy: name-y + across * 1.25 + 0.06in,
-              text(size: 6pt, fill: accent, sym.diamond.filled))
+              diamond(6pt, accent, drawn: drawn-diamonds))
             let top-y = name-y + across * 1.25 + 0.28in
             place(top + center, dy: top-y, rotate(90deg, reflow: true,
               box(width: foot - top-y, height: safe, align(center + horizon, {
                 text(font: DISPLAY, weight: "bold", size: title-size, fill: ink, spine-title)
-                if edition != none { h(0.1in); text(size: 6pt, fill: accent, sym.diamond.filled); h(0.1in); text(font: SERIF, weight: "medium", size: title-size * 0.6, tracking: 0.1em, fill: accent, upper(edition)) }
+                if edition != none { h(0.1in); diamond(6pt, accent, drawn: drawn-diamonds); h(0.1in); text(font: SERIF, weight: "medium", size: title-size * 0.6, tracking: 0.1em, fill: accent, upper(edition)) }
               }))))
           } else {
             // a thin spine: the name runs down it from the same place, then the title
@@ -265,10 +277,10 @@
               box(width: foot - name-y, height: safe, align(left + horizon, {
                 name-text(calc.min(10.5pt, safe / 1in * 72pt * 0.55))
                 h(0.12in)
-                text(size: 6pt, fill: accent, sym.diamond.filled)
+                diamond(6pt, accent, drawn: drawn-diamonds)
                 h(0.12in)
                 text(font: DISPLAY, weight: "bold", size: title-size, fill: ink, spine-title)
-                if edition != none { h(0.1in); text(size: 6pt, fill: accent, sym.diamond.filled); h(0.1in); text(font: SERIF, weight: "medium", size: title-size * 0.6, tracking: 0.1em, fill: accent, upper(edition)) }
+                if edition != none { h(0.1in); diamond(6pt, accent, drawn: drawn-diamonds); h(0.1in); text(font: SERIF, weight: "medium", size: title-size * 0.6, tracking: 0.1em, fill: accent, upper(edition)) }
               }))))
           }
         }
@@ -313,7 +325,7 @@
         set align(center)
         v(0.55in)
         if epigraph != none {
-          diamond-rule(accent, width: 1.2in)
+          diamond-rule(accent, width: 1.2in, drawn: drawn-diamonds)
           v(0.3in)
           block(width: 100%, inset: (x: 0.1in), {
             set par(justify: false, leading: 0.7em)
@@ -324,7 +336,7 @@
             caps(epigraph-source, 8.5pt, accent, tracking: 0.16em)
           }
           v(0.3in)
-          diamond-rule(accent, width: 1.2in)
+          diamond-rule(accent, width: 1.2in, drawn: drawn-diamonds)
         }
         v(1fr)
         // the press at the foot, left; the lower right kept clear for a
@@ -333,7 +345,7 @@
         grid(columns: (1fr, auto), align: (left + bottom, right + bottom),
           grid(columns: 2, column-gutter: 0.12in, align: left + horizon,
             if seal != none { seal(width: 0.46in, roundel: label, fountain: paper) },
-            caps([Common Weal Press], 7pt, accent, tracking: 0.2em)),
+            if press-name != none { press-name.back } else { caps([Common Weal Press], 7pt, accent, tracking: 0.2em) }),
           if isbn != none {
             stack(box(fill: white, width: 2in, height: 1.2in), v(0.06in),
               text(size: 7.5pt)[ISBN #isbn])
