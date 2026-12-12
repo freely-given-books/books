@@ -33,7 +33,7 @@
 // page fit: chapter 3 (under three pages) ends on two lines at any tracking within ±0.015em; its word
 // spacing closed a little as well (page-fit skill)
 #[
-  #set text(tracking: -0.015em, spacing: 85%)
+  #set text(tracking: 0.015em, spacing: 115%)
   #include "chapters/typ/chapter-03.typ"
 ]
 #include "chapters/typ/chapter-04.typ"
