@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. VI.] Containeth Directions suitable to Young Men.]
+  #strong[Containeth Directions suitable to Young Men.]
 ]]
 
 #v(0.9em)

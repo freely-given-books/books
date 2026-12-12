@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XXIV.] Of Moderation in seeking after Riches]
+  #strong[Of Moderation in seeking after Riches]
 ]]
 
 #v(0.9em)

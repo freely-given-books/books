@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XXIII.] Of Moderation in Sports and Recreations.]
+  #strong[Of Moderation in Sports and Recreations.]
 ]]
 
 #v(0.9em)

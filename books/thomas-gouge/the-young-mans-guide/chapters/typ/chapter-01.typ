@@ -2,12 +2,10 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[THE Young Man's Guide.]
+  #strong[The Exposition of the Words.]
 ]]
 
 #v(0.9em)
-
-#align(center)[#emph[CHAP. I.] The Exposition of the Words.]
 
 #align(center)[
   #block(width: 85%, breakable: false)[

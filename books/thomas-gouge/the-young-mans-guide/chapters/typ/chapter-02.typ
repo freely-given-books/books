@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. II.] Containeth the grand proposition, with the Reasons thereof.]
+  #strong[Containeth the grand proposition, with the Reasons thereof.]
 ]]
 
 #v(0.9em)

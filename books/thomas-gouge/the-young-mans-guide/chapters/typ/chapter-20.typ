@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XX.] Of the well-ordering our Actions.]
+  #strong[Of the well-ordering our Actions.]
 ]]
 
 #v(0.9em)

@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. VIII.] Containeth a direction unto Young men how to get a stock of Grace.]
+  #strong[Containeth a direction unto Young men how to get a stock of Grace.]
 ]]
 
 #v(0.9em)

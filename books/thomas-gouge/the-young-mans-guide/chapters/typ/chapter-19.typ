@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XIX.] Of the well▪ ordering and governing our Words.]
+  #strong[Of the well▪ ordering and governing our Words.]
 ]]
 
 #v(0.9em)

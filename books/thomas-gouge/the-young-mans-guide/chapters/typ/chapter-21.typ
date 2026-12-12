@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XXI.] Containeth particular Directions for the ordering our lives, and actions, according to Godliness.]
+  #strong[Containeth particular Directions for the ordering our lives, and actions, according to Godliness.]
 ]]
 
 #v(0.9em)

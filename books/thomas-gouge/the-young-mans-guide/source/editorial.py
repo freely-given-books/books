@@ -54,8 +54,10 @@ def SKIP_BLOCKS(root):
 
 def LAYOUT(root):
     """The epistle to the youth of England, then the thirty chapters, one file each: the edition's
-    "Chapter N" with Gouge's printed chapter head set under it (Watson's shape), the treatise's
-    printed title over Chapter I."""
+    "Chapter N" with Gouge's printed chapter head set under it (Watson's shape; its printed
+    "CHAP. N." is dropped in the review, work/young-mans-guide/typ_edits.py, so the number is not
+    doubled). The treatise's printed title over Chapter I ("THE Young Man's Guide.") is the
+    book's title, not a part: left out, as the title page is."""
     divs = layout.top_divs(root)
     files = [{"file": "epistle.typ", "title": "The Epistle Dedicatory",
               "short": "The Epistle Dedicatory",
@@ -64,12 +66,9 @@ def LAYOUT(root):
     chapters = [d for d in text if layout.local(d) == "div" and d.get("type") == "chapter"]
     assert [d.get("n") for d in chapters] == [str(k) for k in range(1, 31)]
     for k, div in enumerate(chapters, 1):
-        sub = [div.find(f"{T}head")]
-        if k == 1:
-            sub = [text.find(f"{T}head")] + sub
         files.append({"file": f"chapter-{k:02d}.typ", "title": f"Chapter {ROMAN[k - 1]}",
                       "short": f"Chapter {k}: {SHORT[k - 1]}",
-                      "subtitle": sub, "subtitle_rend": "strong",
+                      "subtitle": div.find(f"{T}head"), "subtitle_rend": "strong",
                       "parts": layout.sections(div)})
     return files
 

@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XII.] Showeth the Vices whereunto Young Men are addicted. One is #emph[Rash and hasty Anger.]]
+  #strong[Showeth the Vices whereunto Young Men are addicted. One is #emph[Rash and hasty Anger.]]
 ]]
 
 #v(0.9em)

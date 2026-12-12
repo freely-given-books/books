@@ -5,7 +5,7 @@
 | punctuation | 526 |
 | spelling | 478 |
 | spacing | 327 |
-| emendation | 169 |
+| emendation | 199 |
 | italic | 115 |
 | grammar | 8 |
 | case | 3 |
@@ -25,18 +25,23 @@
 - [epistle.typ] Tit . → Titus
 - [epistle.typ] Prov . → Proverbs
 - [epistle.typ] Luk . → Luke
+- [chapter-01.typ] CHAP . I . → 
 - [chapter-01.typ] vers → v
 - [chapter-01.typ] Chron . → Chr
+- [chapter-02.typ] CHAP . II . → 
 - [chapter-02.typ] wellpleased → well pleased
 - [chapter-02.typ] Chron . → Chr
 - [chapter-02.typ] King → Kgs
 - [chapter-02.typ] Psal . → Ps
 - [chapter-02.typ] Luk . → Luke
 - [chapter-02.typ] oft - times → ofttimes
+- [chapter-03.typ] CHAP . III . → 
 - [chapter-03.typ] Chap . → Chapter
 - [chapter-03.typ] first - born → firstborn
+- [chapter-04.typ] CHAP . IV . → 
 - [chapter-04.typ] Psal . → Ps
 - [chapter-04.typ] mis - spent → misspent
+- [chapter-05.typ] CHAP . V . → 
 - [chapter-05.typ] Matth . → Matt
 - [chapter-05.typ] oft - times → ofttimes
 - [chapter-05.typ] Matth . → Matthew
@@ -56,18 +61,23 @@
 - [chapter-05.typ] Psal . → Ps
 - [chapter-05.typ] Pro . → Prov
 - [chapter-05.typ] Psal . → Ps
+- [chapter-06.typ] CHAP . VI . → 
 - [chapter-06.typ] Ephes . → Eph
 - [chapter-06.typ] Psal . → Ps
 - [chapter-06.typ] Joh . → John
 - [chapter-06.typ] Matth . → Matt
 - [chapter-06.typ] Psal . → Ps
 - [chapter-06.typ] Psal . → Ps
+- [chapter-07.typ] CHAP . VII . → 
 - [chapter-07.typ] Matth . → Matt
 - [chapter-07.typ] Matth . → Matt
 - [chapter-07.typ] Psal . → Ps
+- [chapter-08.typ] CHAP . VIII . → 
 - [chapter-08.typ] Jam . → Jas
+- [chapter-09.typ] CHAP . IX . → 
 - [chapter-09.typ] Matth . → Matt
 - [chapter-09.typ] Jam . → Jas
+- [chapter-10.typ] CHAP . X . → 
 - [chapter-10.typ] Cor . → Corinthians
 - [chapter-10.typ] Birth - right → birthright
 - [chapter-10.typ] Luk . → Luke
@@ -76,6 +86,7 @@
 - [chapter-10.typ] vers → v
 - [chapter-10.typ] vers → v
 - [chapter-10.typ] Thes . → Thess
+- [chapter-11.typ] CHAP . XI . → 
 - [chapter-11.typ] over - reach → overreach
 - [chapter-11.typ] Matth . → Matt
 - [chapter-11.typ] over - reached → overreached
@@ -85,12 +96,14 @@
 - [chapter-11.typ] Psal . → Ps
 - [chapter-11.typ] vers → v
 - [chapter-11.typ] Jeremiah → Jer
+- [chapter-12.typ] CHAP . XII . → 
 - [chapter-12.typ] Gun - powder → gunpowder
 - [chapter-12.typ] Chap . → Chapter
 - [chapter-12.typ] Ephes . → Eph
 - [chapter-12.typ] head - strong → headstrong
 - [chapter-12.typ] Bed - fellow → bedfellow
 - [chapter-12.typ] over - much → overmuch
+- [chapter-13.typ] CHAP . XIII . → 
 - [chapter-13.typ] Psal . → Ps
 - [chapter-13.typ] Looking - → looking
 - [chapter-13.typ] mis - spend → misspend
@@ -103,13 +116,16 @@
 - [chapter-13.typ] mis - spent → misspent
 - [chapter-13.typ] Jam . → Jas
 - [chapter-13.typ] Eccles . → Eccl
+- [chapter-14.typ] CHAP . XIV . → 
 - [chapter-14.typ] head - long → headlong
 - [chapter-14.typ] Matth . → Matt
 - [chapter-14.typ] Whore - master → Whoremaster
 - [chapter-14.typ] Prov . → Proverbs
 - [chapter-14.typ] vers → v
+- [chapter-15.typ] CHAP . XV . → 
 - [chapter-15.typ] Matth . → Matt
 - [chapter-15.typ] Matth . → Matt
+- [chapter-16.typ] CHAP . XVI . → 
 - [chapter-16.typ] Robbin - hood → Robin Hood
 - [chapter-16.typ] Burnt - Offering → burnt offering
 - [chapter-16.typ] whore - mongers → whoremongers
@@ -117,6 +133,7 @@
 - [chapter-16.typ] Lev . → Leviticus
 - [chapter-16.typ] Joh . → John
 - [chapter-16.typ] Mother - → mother
+- [chapter-17.typ] CHAP . XVII . → 
 - [chapter-17.typ] Back - biting → Backbiting
 - [chapter-17.typ] Tale - bearing → Talebearing
 - [chapter-17.typ] Back - biting → Backbiting
@@ -127,6 +144,7 @@
 - [chapter-17.typ] Tale - bearer → Talebearer
 - [chapter-17.typ] Matth . → Matt
 - [chapter-17.typ] by - word → byword
+- [chapter-18.typ] CHAP . XVIII . → 
 - [chapter-18.typ] out - side → outside
 - [chapter-18.typ] Psal . → Ps
 - [chapter-18.typ] Matth . → Matt
@@ -134,15 +152,18 @@
 - [chapter-18.typ] Psal . → Ps
 - [chapter-18.typ] where - ever → wherever
 - [chapter-18.typ] heaven - ward → heavenward
+- [chapter-19.typ] CHAP . XIX . → 
 - [chapter-19.typ] Mat . → Matt
 - [chapter-19.typ] Psal . → Ps
 - [chapter-19.typ] vers → v
 - [chapter-19.typ] Chap . → Chapter
 - [chapter-19.typ] Ephes . → Eph
 - [chapter-19.typ] Matth . → Matt
+- [chapter-20.typ] CHAP . XX . → 
 - [chapter-20.typ] Jam . → Jas
 - [chapter-20.typ] Psal . → Ps
 - [chapter-20.typ] Tit . → Titus
+- [chapter-21.typ] CHAP . XXI . → 
 - [chapter-21.typ] Matth . → Matt
 - [chapter-21.typ] Luk . → Luke
 - [chapter-21.typ] Mat . → Matt
@@ -152,35 +173,44 @@
 - [chapter-21.typ] over - reaching → overreaching
 - [chapter-21.typ] Ephes . → Eph
 - [chapter-21.typ] Worm - wood → wormwood
+- [chapter-22.typ] CHAP . XXII . → 
 - [chapter-22.typ] Luk . → Luke
 - [chapter-22.typ] Eccles . → Eccl
+- [chapter-23.typ] CHAP . XXIII . → 
 - [chapter-23.typ] Pass - time → Pastime
 - [chapter-23.typ] mis - spending → misspending
 - [chapter-23.typ] death - bed → deathbed
 - [chapter-23.typ] death - bed → deathbed
 - [chapter-23.typ] bed - side → bedside
+- [chapter-24.typ] CHAP . XXIV . → 
 - [chapter-24.typ] Fore - man → Foreman
 - [chapter-24.typ] Eccles . → Eccl
 - [chapter-24.typ] Eccles . → Eccl
 - [chapter-24.typ] Matth . → Matt
+- [chapter-25.typ] CHAP . XXV . → 
 - [chapter-25.typ] Joh . → John
+- [chapter-26.typ] CHAP . XXVI . → 
 - [chapter-26.typ] Matth . → Matt
 - [chapter-26.typ] Exod . → Exodus
 - [chapter-26.typ] Luk . → Luke
 - [chapter-26.typ] Matth . → Matt
 - [chapter-26.typ] Mat . → Matt
+- [chapter-27.typ] CHAP . XXVII . → 
 - [chapter-27.typ] Psal . → Ps
 - [chapter-27.typ] Mat . → Matt
 - [chapter-27.typ] Mat . → Matt
 - [chapter-27.typ] Eccles . → Eccl
 - [chapter-27.typ] Joh . → John
+- [chapter-28.typ] CHAP . XXVIII . → 
 - [chapter-28.typ] Luk . → Luke
 - [chapter-28.typ] Phil . → Philippians
 - [chapter-28.typ] Jam . → Jas
+- [chapter-29.typ] CHAP . XXIX . → 
 - [chapter-29.typ] Luk . → Luke
 - [chapter-29.typ] Shoo - maker → shoemaker
 - [chapter-29.typ] Mat . → Matt
 - [chapter-29.typ] Luk . → Luke
+- [chapter-30.typ] CHAP . XXX . → 
 - [chapter-30.typ] Well - spring → wellspring
 - [chapter-30.typ] Mother - → mother
 - [chapter-30.typ] Ephes . → Eph

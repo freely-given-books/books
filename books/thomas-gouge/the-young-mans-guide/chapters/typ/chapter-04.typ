@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. IV.] Containeth an Use of Exhortation unto all young men, to offer unto God the First-fruits of their lives.]
+  #strong[Containeth an Use of Exhortation unto all young men, to offer unto God the First-fruits of their lives.]
 ]]
 
 #v(0.9em)

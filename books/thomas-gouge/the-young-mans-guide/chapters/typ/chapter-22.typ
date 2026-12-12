@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XXII.] Of Moderation in the Use of Meat and Drink.]
+  #strong[Of Moderation in the Use of Meat and Drink.]
 ]]
 
 #v(0.9em)

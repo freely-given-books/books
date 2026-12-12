@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XXVI.] Showeth wherein a peaceable Disposition consisteth.]
+  #strong[Showeth wherein a peaceable Disposition consisteth.]
 ]]
 
 #v(0.9em)

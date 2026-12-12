@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XXVIII.] Of Mercy towards such as are in misery; which implieth both a compassionate heart, and an helping hand.]
+  #strong[Of Mercy towards such as are in misery; which implieth both a compassionate heart, and an helping hand.]
 ]]
 
 #v(0.9em)

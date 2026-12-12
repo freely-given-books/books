@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XIII.] Of #emph[Drunkenness,] which is another Vice, whereunto Young Men are addicted.]
+  #strong[Of #emph[Drunkenness,] which is another Vice, whereunto Young Men are addicted.]
 ]]
 
 #v(0.9em)

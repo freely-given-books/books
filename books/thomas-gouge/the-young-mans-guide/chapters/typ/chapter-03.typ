@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. III.] Containeth a sharp reproof of those who devote their Flower and Prime to the service of Satan, and their sinful lusts, and reserve their decayed strength for God.]
+  #strong[Containeth a sharp reproof of those who devote their Flower and Prime to the service of Satan, and their sinful lusts, and reserve their decayed strength for God.]
 ]]
 
 #v(0.9em)

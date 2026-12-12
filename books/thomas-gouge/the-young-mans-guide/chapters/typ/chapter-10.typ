@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. X.] Containeth Directions for the manner of following thy particular Calling.]
+  #strong[Containeth Directions for the manner of following thy particular Calling.]
 ]]
 
 #v(0.9em)

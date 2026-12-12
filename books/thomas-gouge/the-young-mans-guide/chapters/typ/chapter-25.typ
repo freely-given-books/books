@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XXV.] Showeth the danger of bad Company, and the advantage of good Company.]
+  #strong[Showeth the danger of bad Company, and the advantage of good Company.]
 ]]
 
 #v(0.9em)

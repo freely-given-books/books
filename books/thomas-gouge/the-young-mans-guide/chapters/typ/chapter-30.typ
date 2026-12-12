@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XXX.] Showeth the necessity of performing Relative Duties.]
+  #strong[Showeth the necessity of performing Relative Duties.]
 ]]
 
 #v(0.9em)

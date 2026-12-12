@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. V.] Containeth several Objections of many Young Men against their early seeking and serving of God.]
+  #strong[Containeth several Objections of many Young Men against their early seeking and serving of God.]
 ]]
 
 #v(0.9em)

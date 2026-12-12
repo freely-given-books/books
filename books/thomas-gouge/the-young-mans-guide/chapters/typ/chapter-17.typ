@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XVII.] Of #emph[Backbiting,] or #emph[Talebearing,] which is another Vice whereunto Young Men are addicted.]
+  #strong[Of #emph[Backbiting,] or #emph[Talebearing,] which is another Vice whereunto Young Men are addicted.]
 ]]
 
 #v(0.9em)

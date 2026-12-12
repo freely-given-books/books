@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XI.] Setteth forth several frauds and deceits too frequently acted in matters of Commerce and Trading between Neighbour and Neighbour, with some general Rules for the preventing of them.]
+  #strong[Setteth forth several frauds and deceits too frequently acted in matters of Commerce and Trading between Neighbour and Neighbour, with some general Rules for the preventing of them.]
 ]]
 
 #v(0.9em)

@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. IX.] Containeth Directions how to live a godly and gracious Life.]
+  #strong[Containeth Directions how to live a godly and gracious Life.]
 ]]
 
 #v(0.9em)

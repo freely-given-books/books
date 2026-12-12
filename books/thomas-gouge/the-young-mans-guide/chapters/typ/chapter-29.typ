@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. XXIX.] Showeth the necessity of restoring ill-gotten Goods.]
+  #strong[Showeth the necessity of restoring ill-gotten Goods.]
 ]]
 
 #v(0.9em)

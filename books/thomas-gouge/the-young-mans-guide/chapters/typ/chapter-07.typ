@@ -2,7 +2,7 @@
 
 #align(center)[#block(width: 85%)[
   #set par(justify: false)
-  #strong[#emph[CHAP. VII.] Containing two main Arguments to Conversion.]
+  #strong[Containing two main Arguments to Conversion.]
 ]]
 
 #v(0.9em)
