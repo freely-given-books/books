@@ -1,0 +1,11 @@
+# Pending edits of jonathan-edwards/religious-affections: see README.md. Found 1 on 2026-12-12 (a scan for the colophon faults found on The Young Man's Guide).
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/part-3/sign-12.typ"
+current = "an even ballance"
+change = "an even balance"
+why = "old spelling the spelling pass missed (Job 31:6)"
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+

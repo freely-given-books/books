@@ -161,18 +161,39 @@ else
     done
 fi
 
+# the GitHub release's description: CATALOG.md, or, when it is longer than GitHub takes
+# (125000 characters; 2026.12.11's was 128609), its opening and table of editions, with a
+# pointer to the whole catalogue, attached as a file either way
+notes="$dir/CATALOG.md"
+if [ "$(wc -c < "$notes")" -gt 120000 ]; then
+    notes="$dir/.release-notes.md"
+    python3 - "$dir/CATALOG.md" "$notes" <<'PY'
+import re, sys
+out, table = [], False
+for line in open(sys.argv[1], encoding="utf-8").read().split("\n"):
+    if line.startswith("| Book |"):
+        table = True
+    if table and not line.startswith("|"):
+        break
+    out.append(re.sub(r"\[([^\]]*)\]\(#[^)]*\)", r"\1", line))
+out += ["", "The full catalogue, with each edition's sources, fidelity and files, is in "
+        "CATALOG.md and catalog.json, attached to this release."]
+open(sys.argv[2], "w", encoding="utf-8").write("\n".join(out) + "\n")
+PY
+fi
+
 git push origin stable
 git tag -s "$name" stable -m "Release $name"
 git push origin "$name"
 if [ ${#rest[@]} -eq 0 ]; then
     gh_retry release create "$name" --verify-tag --title "Release $name" \
-        --notes-file "$dir/CATALOG.md" "${records[@]}"
+        --notes-file "$notes" "${records[@]}"
 else
     # a draft with the record, the rest in batches of 20 (each tried again with
     # waits: GitHub's 403 rate limit), then published; publishing starts the R2
     # files workflow. A batch tried again replaces what got up (--clobber).
     gh_retry release create "$name" --verify-tag --draft --title "Release $name" \
-        --notes-file "$dir/CATALOG.md" "${records[@]}"
+        --notes-file "$notes" "${records[@]}"
     for ((i = 0; i < ${#rest[@]}; i += 20)); do
         end=$((i + 20 < ${#rest[@]} ? i + 20 : ${#rest[@]}))
         echo "release: uploading files $((i + 1))-$end of ${#rest[@]}"

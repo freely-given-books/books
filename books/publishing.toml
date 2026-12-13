@@ -240,6 +240,14 @@ description = "Edwards's first published sermon, on 1 Corinthians 1:29–31, pre
 year = 1746
 description = "How to tell true religion from its counterfeits: true religion lies much in holy affections, but strong feelings prove nothing by themselves. Twelve signs that are no signs, and twelve that mark grace truly, the chief of them Christian practice."
 
+["thomas-gouge/the-young-mans-guide"]
+year = 1676
+description = "Thomas Gouge to the young men of London on Ecclesiastes 12:1, “Remember now thy Creator in the days of thy youth”: why to begin with God early, the six vices of youth, honest dealing in a trade, company, money and pleasure, and how to order a whole life by godliness."
+
+["thomas-gouge/the-young-mans-guide/modern"]
+# the Modern English edition's own (the Classic's quotes the verse as Gouge's Bible gives it); year as the book's
+description = "Thomas Gouge to the young men of London in modern English, on Ecclesiastes 12:1, “Remember now your Creator in the days of your youth”: why to begin with God early, the six vices of youth, honest dealing in a trade, company, money and pleasure, and how to order a whole life by godliness."
+
 ["thomas-gouge/the-surest-way-of-thriving"]
 year = 1673
 description = "Thomas Gouge on Christ's promise that a cup of cold water given in his name shall not lose its reward (Matthew 10:41–42): giving to the poor is no loss, but the surest way of thriving."

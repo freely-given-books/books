@@ -1,6 +1,6 @@
 {
-  "release": "2026.12.11",
-  "colophon": "0.80.1",
+  "release": "2026.12.12",
+  "colophon": "0.83.0",
   "books": [
     {
       "book": "1689-baptist-confession/1689-baptist-confession",
@@ -5717,6 +5717,219 @@
           "name": "the-surest-way-of-thriving-v2-cover-modern-front.webp",
           "bytes": 123192,
           "sha256": "071d0bbd35317979d115a9a7413a11c5f5838952764bdc742d2ab22a4f1ffa54"
+        }
+      ]
+    },
+    {
+      "book": "thomas-gouge/the-young-mans-guide",
+      "unit": "thomas-gouge/the-young-mans-guide",
+      "edition": "classic",
+      "folder": "the-young-mans-guide",
+      "title": "The Young Man's Guide",
+      "author": "Thomas Gouge",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Thomas Gouge's The Young Man's Guide (1676), counsel to young men on Ecclesiastes 12:1, in modern spelling from the EEBO-TCP transcription of the 1676 printing; its gaps and Greek read from that printing's page images.",
+      "signed_off": {
+        "tag": "thomas-gouge/the-young-mans-guide/v1",
+        "commit": "c5d6f6edac53b1307a8f0204785f919a45115da3",
+        "date": "2026-12-12",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [
+        {
+          "file": "source/A41668.tcp.xml",
+          "description": "EEBO-TCP A41668: The Young Man's Guide through the Wilderness of This World to the Heavenly Canaan (London: by S. and B. G. for Nevil Simmons, 1676)",
+          "url": "https://github.com/textcreationpartnership/A41668",
+          "sha256": "a5dac550643f6c904a06b4d4f763b28bae14e9ea99d7a7e0bb8856a4f6f2be48"
+        },
+        {
+          "file": "source/A41668.supplied.xml",
+          "description": "Supplement: words the TCP misread, corrected to the 1676 print as read on its page images",
+          "sha256": "d52ba16d8320711ecf7ba532c8c4e52ccb28878dad15d2d1485ca10fdf9e9f59"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The 1676 printing, archive.org scan: the gaps and the Greek the TCP left out, read on its page images",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_the-young-mans-guide-th_gouge-thomas_1676"
+        },
+        {
+          "description": "The 1680 printing (London: for Edward Thomas and others), the last in Gouge's lifetime, archive.org scan: the 1676 text unrevised; a page-image witness",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_the-young-mans-guide-th_gouge-thomas_1680"
+        },
+        {
+          "description": "The 1670 and 1672 printings (London: for P. Parker; for Robert Boulter), archive.org scans: the text before Gouge enlarged chapters 2 and 5 (and a short six-part form)",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_the-young-mans-guide-_gouge-thomas_1670"
+        }
+      ],
+      "coverage": {
+        "words": 61952,
+        "form": 2948,
+        "grammar": 16,
+        "wording": 251,
+        "added": 17,
+        "removed": 136,
+        "by_editor": 1974,
+        "by_machine": 1942,
+        "gaps": 94,
+        "restored": 94,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 94.8,
+        "form_pct": 4.8,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.4
+      },
+      "built_with": {
+        "colophon": "0.83.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-young-mans-guide-v1-cover-front.png",
+          "bytes": 109038,
+          "sha256": "cd40c5045565d573fba35aa3e5a58977da8ae6b38f296d6b451c9ae5667e86dc"
+        },
+        {
+          "name": "the-young-mans-guide-v1-cover.pdf",
+          "bytes": 146368,
+          "sha256": "f85cf5ea3c44e435737cae8cda94e662fc7a42a9f551f818dd6e7748346de59b",
+          "wrap": {
+            "spine": 0.553,
+            "color": "#f0e7d8",
+            "back": "the-young-mans-guide-v1-cover-back.webp",
+            "spine_image": "the-young-mans-guide-v1-cover-spine.webp",
+            "front": "the-young-mans-guide-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "the-young-mans-guide-v1.epub",
+          "bytes": 471566,
+          "sha256": "4e7eb73b461f91c9c8125b69bca1175470f5a7a782e89fae804ff0dad75febe3"
+        },
+        {
+          "name": "the-young-mans-guide-v1.pdf",
+          "bytes": 1373567,
+          "sha256": "1e6bfd2f0f4566afbf52e0fcb990b6fbacaf895062445e37d620c8d0ebbb9701",
+          "print": {
+            "pages": 219,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "the-young-mans-guide-v1-reader.html",
+          "bytes": 825077,
+          "sha256": "5b6743268cf4cba41c90c1b9bdb8ed90adea92773dc7be59c9d6e73ce1c68486"
+        },
+        {
+          "name": "the-young-mans-guide-v1-compare.html",
+          "bytes": 1687001,
+          "sha256": "efa2f1dedb63a0a64894ea022757fc11474fc3f240371c3b0c5a347201b6e1ad"
+        },
+        {
+          "name": "the-young-mans-guide-v1-cover-back.webp",
+          "bytes": 16738,
+          "sha256": "51ca54042bfca31380425b1bd24562c5cf077d34e5dbc842f787101e619174f8"
+        },
+        {
+          "name": "the-young-mans-guide-v1-cover-spine.webp",
+          "bytes": 4758,
+          "sha256": "11a2b5d3e74511c3b28d3d169ba56830edcbbdc204d566b6ba4aa5fa5da83961"
+        },
+        {
+          "name": "the-young-mans-guide-v1-cover-front.webp",
+          "bytes": 48550,
+          "sha256": "606f81e12bac0cb68668f7379334c2089f58e5d4bb07ff995f7b640181156be0"
+        }
+      ]
+    },
+    {
+      "book": "thomas-gouge/the-young-mans-guide",
+      "unit": "thomas-gouge/the-young-mans-guide/modern",
+      "edition": "modern",
+      "folder": "the-young-mans-guide",
+      "title": "The Young Man's Guide (Modern English)",
+      "author": "Thomas Gouge",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Thomas Gouge's The Young Man's Guide (1676), counsel to young men on Ecclesiastes 12:1, in modern spelling from the EEBO-TCP transcription of the 1676 printing; its gaps and Greek read from that printing's page images.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "thomas-gouge/the-young-mans-guide/modern/v1",
+        "commit": "c5d6f6edac53b1307a8f0204785f919a45115da3",
+        "date": "2026-12-12",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (thomas-gouge/the-young-mans-guide/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.83.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-young-mans-guide-v1-cover-modern-front.png",
+          "bytes": 113040,
+          "sha256": "91c2e250761f6bce4f273df3d796e883ec6ec8f5a41f83f7e3571ff269258dbc"
+        },
+        {
+          "name": "the-young-mans-guide-v1-cover-modern.pdf",
+          "bytes": 158319,
+          "sha256": "1df97c217527476939a7d9eb51ec6c803d99d9c9238489ff227222f0db672c8e",
+          "wrap": {
+            "spine": 0.544,
+            "color": "#efe6d8",
+            "back": "the-young-mans-guide-v1-cover-modern-back.webp",
+            "spine_image": "the-young-mans-guide-v1-cover-modern-spine.webp",
+            "front": "the-young-mans-guide-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "the-young-mans-guide-v1-modern.epub",
+          "bytes": 474058,
+          "sha256": "58fc3e6a67e30f6541a768d8c96c6676bd9243a910bffe3ef815b671abe3c5c7"
+        },
+        {
+          "name": "the-young-mans-guide-v1-modern.pdf",
+          "bytes": 1425438,
+          "sha256": "8cf930b2c839e7de11dc03480578d9e62cbb8b87e00eed1149fc8dc24a76d8c7",
+          "print": {
+            "pages": 215,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "the-young-mans-guide-v1-modern-reader.html",
+          "bytes": 830868,
+          "sha256": "057e9388ea25695234ecd3f32fc74ef90baa11e0168f1c335a3b819c1b17a159"
+        },
+        {
+          "name": "the-young-mans-guide-v1-cover-modern-back.webp",
+          "bytes": 15672,
+          "sha256": "1c06a9b5edb7f50bb1332543a310b1c9b85c8118039968a905f3541507ec2397"
+        },
+        {
+          "name": "the-young-mans-guide-v1-cover-modern-spine.webp",
+          "bytes": 5538,
+          "sha256": "62c5744d18865a51e424100b75b508e787883b0820aafc5b76f76b9c6ac265c9"
+        },
+        {
+          "name": "the-young-mans-guide-v1-cover-modern-front.webp",
+          "bytes": 50260,
+          "sha256": "34311fd76ea3a2a769fd5c8c0223739490e7cb42b998aa6985c4d791b075c8a6"
         }
       ]
     },

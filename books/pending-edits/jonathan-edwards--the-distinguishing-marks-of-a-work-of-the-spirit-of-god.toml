@@ -1,0 +1,11 @@
+# Pending edits of jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god: see README.md. Found 1 on 2026-12-12 (a scan for the colophon faults found on The Young Man's Guide).
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/sermon.typ"
+current = "more prudence, act. 5. 38, 39."
+change = "more prudence, Acts 5:38, 39."
+why = "an \"Act.\" reference left unconverted: colophon's nouns.py lowercased \"act\", so refstyle missed it"
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+

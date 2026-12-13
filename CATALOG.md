@@ -1,4 +1,4 @@
-# Freely Given Books: release 2026.12.11
+# Freely Given Books: release 2026.12.12
 
 Get it: `git clone --recursive -b stable https://github.com/freely-given-books/books.git`, then `./fgb build`.
 
@@ -22,7 +22,7 @@ git diff --stat <author>/<book>/vN stable -- books/<author>/<book>   # that edit
 sha256sum -c SHA256SUMS                                         # the downloads
 ```
 
-Built with colophon 0.80.1.
+Built with colophon 0.83.0.
 
 | Book | Author | Edition | Version | Signed off |
 | --- | --- | --- | --- | --- |
@@ -74,6 +74,8 @@ Built with colophon 0.80.1.
 | [The Secret Key of Heaven (Modern English)](#the-secret-key-of-heaven-modern-english) | Thomas Brooks | Modern English | v1 | 2026-11-22 |
 | [The Surest and Safest Way of Thriving](#the-surest-and-safest-way-of-thriving) | Thomas Gouge | Classic | v2.1 (between Lulu revisions) | 2026-12-11 |
 | [The Surest and Safest Way of Thriving (Modern English)](#the-surest-and-safest-way-of-thriving-modern-english) | Thomas Gouge | Modern English | v2 | 2026-11-22 |
+| [The Young Man's Guide](#the-young-mans-guide) | Thomas Gouge | Classic | v1 | 2026-12-12 |
+| [The Young Man's Guide (Modern English)](#the-young-mans-guide-modern-english) | Thomas Gouge | Modern English | v1 | 2026-12-12 |
 | [Theses Sabbaticae](#theses-sabbaticae) | Thomas Shepard | Classic | v1 | 2026-12-11 |
 | [Theses Sabbaticae (Modern English)](#theses-sabbaticae-modern-english) | Thomas Shepard | Modern English | v1 | 2026-12-11 |
 | [A Divine Cordial](#a-divine-cordial) | Thomas Watson | Classic | v3 | 2026-11-18 |
@@ -973,6 +975,41 @@ Thomas Gouge's The Surest and Safest Way of Thriving (1673), on giving to the po
 - its text follows the Classic v2
 - sign-off note: Based on: the Classic v2 (thomas-gouge/the-surest-way-of-thriving/v2).
 - files: `the-surest-way-of-thriving-v2-modern.pdf`, `the-surest-way-of-thriving-v2-cover-modern.pdf`, `the-surest-way-of-thriving-v2-cover-modern-front.png`, `the-surest-way-of-thriving-v2-modern.epub`, `the-surest-way-of-thriving-v2-modern-reader.html`, `the-surest-way-of-thriving-v2-cover-modern-back.webp`, `the-surest-way-of-thriving-v2-cover-modern-spine.webp`, `the-surest-way-of-thriving-v2-cover-modern-front.webp`
+
+## The Young Man's Guide
+
+Thomas Gouge's The Young Man's Guide (1676), counsel to young men on Ecclesiastes 12:1, in modern spelling from the EEBO-TCP transcription of the 1676 printing; its gaps and Greek read from that printing's page images.
+
+- folder: `books/thomas-gouge/the-young-mans-guide`
+- version v1: tag `thomas-gouge/the-young-mans-guide/v1`, signed off 2026-12-12 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- source: EEBO-TCP A41668: The Young Man's Guide through the Wilderness of This World to the Heavenly Canaan (London: by S. and B. G. for Nevil Simmons, 1676) <https://github.com/textcreationpartnership/A41668>, `source/A41668.tcp.xml` (sha256 `a5dac550643f6c90…`)
+- source: Supplement: words the TCP misread, corrected to the 1676 print as read on its page images, `source/A41668.supplied.xml` (sha256 `d52ba16d8320711e…`)
+- witness: The 1676 printing, archive.org scan: the gaps and the Greek the TCP left out, read on its page images <https://archive.org/details/bim_early-english-books-1641-1700_the-young-mans-guide-th_gouge-thomas_1676>
+- witness: The 1680 printing (London: for Edward Thomas and others), the last in Gouge's lifetime, archive.org scan: the 1676 text unrevised; a page-image witness <https://archive.org/details/bim_early-english-books-1641-1700_the-young-mans-guide-th_gouge-thomas_1680>
+- witness: The 1670 and 1672 printings (London: for P. Parker; for Robert Boulter), archive.org scans: the text before Gouge enlarged chapters 2 and 5 (and a short six-part form) <https://archive.org/details/bim_early-english-books-1641-1700_the-young-mans-guide-_gouge-thomas_1670>
+- files: `the-young-mans-guide-v1-cover-front.png`, `the-young-mans-guide-v1-cover.pdf`, `the-young-mans-guide-v1.epub`, `the-young-mans-guide-v1.pdf`, `the-young-mans-guide-v1-reader.html`, `the-young-mans-guide-v1-compare.html`, `the-young-mans-guide-v1-cover-back.webp`, `the-young-mans-guide-v1-cover-spine.webp`, `the-young-mans-guide-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 61,952 printed words; 94.8% as printed
+- changed in form only (spelling, case, punctuation): 2,948 words (4.8%)
+- grammar modernized (hath -> has, thou -> you): 16 words (0.0%)
+- changed in wording (emendations): 251 words (0.4%); 17 words added, 136 removed
+- gaps in the transcription: 94, 94 restored, 0 left open
+
+## The Young Man's Guide (Modern English)
+
+Thomas Gouge's The Young Man's Guide (1676), counsel to young men on Ecclesiastes 12:1, in modern spelling from the EEBO-TCP transcription of the 1676 printing; its gaps and Greek read from that printing's page images.
+
+- folder: `books/thomas-gouge/the-young-mans-guide`
+- version v1: tag `thomas-gouge/the-young-mans-guide/modern/v1`, signed off 2026-12-12 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (thomas-gouge/the-young-mans-guide/v1).
+- files: `the-young-mans-guide-v1-cover-modern-front.png`, `the-young-mans-guide-v1-cover-modern.pdf`, `the-young-mans-guide-v1-modern.epub`, `the-young-mans-guide-v1-modern.pdf`, `the-young-mans-guide-v1-modern-reader.html`, `the-young-mans-guide-v1-cover-modern-back.webp`, `the-young-mans-guide-v1-cover-modern-spine.webp`, `the-young-mans-guide-v1-cover-modern-front.webp`
 
 ## Theses Sabbaticae
 

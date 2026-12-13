@@ -1,0 +1,1224 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| spelling | 769 |
+| punctuation | 571 |
+| spacing | 348 |
+| level | 309 |
+| emendation | 253 |
+| italic | 119 |
+| case | 23 |
+| grammar | 14 |
+| heading | 2 |
+| gap | 1 |
+| skipped | 1 |
+| verse | 1 |
+
+## skipped
+
+- [epistle.typ] new ¶ before 'SIRS' → not a paragraph (e.g. a list heading); kept as is
+
+## gap
+
+- [chapter-13.typ] Bruit → brute
+
+## emendation
+
+- [epistle.typ] Joh . → John
+- [epistle.typ] Chron . → Chr
+- [epistle.typ] King . → Kgs
+- [epistle.typ] Ephes . → Eph
+- [epistle.typ] 12 → :1
+- [epistle.typ] Tit → 
+- [epistle.typ] Prov . → Proverbs
+- [epistle.typ] Luk . → Luke
+- [chapter-01.typ] CHAP . I . → 
+- [chapter-01.typ] vers → Eccl 11:9
+- [chapter-01.typ] 4 → 
+- [chapter-01.typ] Chron . → Chr
+- [chapter-02.typ] CHAP . II . → 
+- [chapter-02.typ] wellpleased → well pleased
+- [chapter-02.typ] Chron . → Chr
+- [chapter-02.typ] King → Kgs
+- [chapter-02.typ] bet - ter → better
+- [chapter-02.typ] Psal . → Ps
+- [chapter-02.typ] he → be
+- [chapter-02.typ] act . → Acts 9:
+- [chapter-02.typ] 9 → 
+- [chapter-02.typ] Luk . → Luke
+- [chapter-02.typ] oft - times → ofttimes
+- [chapter-02.typ] the → 
+- [chapter-02.typ] 1 → 2
+- [chapter-03.typ] CHAP . III . → 
+- [chapter-03.typ] Chap . → Chapter
+- [chapter-03.typ] first - born → firstborn
+- [chapter-04.typ] CHAP . IV . → 
+- [chapter-04.typ] Psal . → Ps
+- [chapter-04.typ] 2 → 3
+- [chapter-04.typ] mis - spent → misspent
+- [chapter-05.typ] CHAP . V . → 
+- [chapter-05.typ] Matth . → Matt
+- [chapter-05.typ] oft - times → ofttimes
+- [chapter-05.typ] Matth . → Matthew
+- [chapter-05.typ] Luk . → Luke
+- [chapter-05.typ] Matth . → Matt
+- [chapter-05.typ] 36 → 33
+- [chapter-05.typ] over - plus → overplus
+- [chapter-05.typ] Psal . → Ps
+- [chapter-05.typ] Joh . → John
+- [chapter-05.typ] Psal . → Ps
+- [chapter-05.typ] oft - times → ofttimes
+- [chapter-05.typ] . 5 . 7 → 57:20
+- [chapter-05.typ] Psal . → Ps
+- [chapter-05.typ] Death - bed → deathbed
+- [chapter-05.typ] Psal . → Ps
+- [chapter-05.typ] head - strong → headstrong
+- [chapter-05.typ] givup → give up
+- [chapter-05.typ] sea - shore → seashore
+- [chapter-05.typ] 1 → I
+- [chapter-05.typ] Ezek . → Ezekiel
+- [chapter-05.typ] death - bed → deathbed
+- [chapter-05.typ] 11 → II
+- [chapter-05.typ] Psal . → Ps
+- [chapter-05.typ] Pro . → Prov
+- [chapter-05.typ] Psal . → Ps
+- [chapter-06.typ] CHAP . VI . → 
+- [chapter-06.typ] 1 → I
+- [chapter-06.typ] Ephes . → Eph
+- [chapter-06.typ] Psal . → Ps
+- [chapter-06.typ] Joh . → John
+- [chapter-06.typ] act . → Acts
+- [chapter-06.typ] Matth . → Matt
+- [chapter-06.typ] Psal . → Ps
+- [chapter-06.typ] Psal . → Ps
+- [chapter-07.typ] CHAP . VII . → 
+- [chapter-07.typ] Matth . → Matt
+- [chapter-07.typ] 9 → 3
+- [chapter-07.typ] Matth . → Matt
+- [chapter-07.typ] Psal . → Ps
+- [chapter-07.typ] be → 
+- [chapter-08.typ] CHAP . VIII . → 
+- [chapter-08.typ] a new → anew
+- [chapter-08.typ] a new → anew
+- [chapter-08.typ] he → be
+- [chapter-08.typ] be → he
+- [chapter-08.typ] Jam . → Jas
+- [chapter-08.typ] all → 
+- [chapter-08.typ] 9 → 29
+- [chapter-09.typ] CHAP . IX . → 
+- [chapter-09.typ] Matth . → Matt
+- [chapter-09.typ] act . → Acts
+- [chapter-09.typ] act . → Acts
+- [chapter-09.typ] Jam . → Jas
+- [chapter-10.typ] CHAP . X . → 
+- [chapter-10.typ] Cor . → Corinthians
+- [chapter-10.typ] Birth - right → birthright
+- [chapter-10.typ] 27 → 2
+- [chapter-10.typ] Luk . → Luke
+- [chapter-10.typ] Chap . → Chapter
+- [chapter-10.typ] Levit . → Lev
+- [chapter-10.typ] vers → v
+- [chapter-10.typ] vers → v
+- [chapter-10.typ] Thes . → Thess
+- [chapter-10.typ] the → . The
+- [chapter-11.typ] CHAP . XI . → 
+- [chapter-11.typ] over - reach → overreach
+- [chapter-11.typ] ata → at a
+- [chapter-11.typ] Matth . → Matt
+- [chapter-11.typ] over - reached → overreached
+- [chapter-11.typ] over - reach → overreach
+- [chapter-11.typ] Eccles . → Eccl
+- [chapter-11.typ] Psal . → Ps
+- [chapter-11.typ] Psal . → Ps
+- [chapter-11.typ] vers → v
+- [chapter-11.typ] Jeremiah → Jer
+- [chapter-12.typ] CHAP . XII . → 
+- [chapter-12.typ] Gun - powder → gunpowder
+- [chapter-12.typ] Chap . → Chapter
+- [chapter-12.typ] Ephes . → Eph
+- [chapter-12.typ] . 11 . → 7:
+- [chapter-12.typ] or → at
+- [chapter-12.typ] head - strong → headstrong
+- [chapter-12.typ] Bed - fellow → bedfellow
+- [chapter-12.typ] over - much → overmuch
+- [chapter-13.typ] CHAP . XIII . → 
+- [chapter-13.typ] Psal . → Ps
+- [chapter-13.typ] Looking - → looking
+- [chapter-13.typ] mis - spend → misspend
+- [chapter-13.typ] Luk . → Luke
+- [chapter-13.typ] Luk . → Luke
+- [chapter-13.typ] 22 → 11
+- [chapter-13.typ] Luk . → Luke
+- [chapter-13.typ] Chap . → Chapter
+- [chapter-13.typ] Matth . → Matt
+- [chapter-13.typ] Gods Allseeing → God's all-seeing
+- [chapter-13.typ] mis - spent → misspent
+- [chapter-13.typ] Jam . → Jas
+- [chapter-13.typ] Eccles . → Eccl
+- [chapter-14.typ] CHAP . XIV . → 
+- [chapter-14.typ] head - long → headlong
+- [chapter-14.typ] Matth . → Matt
+- [chapter-14.typ] Whore - master → Whoremaster
+- [chapter-14.typ] 22 → 32
+- [chapter-14.typ] 23 → 33
+- [chapter-14.typ] Prov . → Proverbs
+- [chapter-14.typ] vers → v
+- [chapter-15.typ] CHAP . XV . → 
+- [chapter-15.typ] Matth . → Matt
+- [chapter-15.typ] Matth . → Matt
+- [chapter-16.typ] CHAP . XVI . → 
+- [chapter-16.typ] à → a
+- [chapter-16.typ] Robbin - hood → Robin Hood
+- [chapter-16.typ] Burnt - Offering → burnt offering
+- [chapter-16.typ] whore - mongers → whoremongers
+- [chapter-16.typ] 1 → 4
+- [chapter-16.typ] it → . It
+- [chapter-16.typ] oft - times → ofttimes
+- [chapter-16.typ] Lev . → Leviticus
+- [chapter-16.typ] Col → Col 3
+- [chapter-16.typ] 3 . → 
+- [chapter-16.typ] Joh . → John
+- [chapter-16.typ] act . → Acts
+- [chapter-16.typ] Mother - → mother
+- [chapter-17.typ] CHAP . XVII . → 
+- [chapter-17.typ] Back - biting → Backbiting
+- [chapter-17.typ] Tale - bearing → Talebearing
+- [chapter-17.typ] Back - biting → Backbiting
+- [chapter-17.typ] Tale - bearing → Talebearing
+- [chapter-17.typ] Tale - bearer → talebearer
+- [chapter-17.typ] Back - biters → Backbiters
+- [chapter-17.typ] Tale - bearers → Talebearers
+- [chapter-17.typ] Tale - bearer → Talebearer
+- [chapter-17.typ] Matth . → Matt
+- [chapter-17.typ] by - word → byword
+- [chapter-18.typ] CHAP . XVIII . → 
+- [chapter-18.typ] out - side → outside
+- [chapter-18.typ] Psal . → Ps
+- [chapter-18.typ] Matth . → Matt
+- [chapter-18.typ] up - rising → uprising
+- [chapter-18.typ] Psal . → Ps
+- [chapter-18.typ] up on → upon
+- [chapter-18.typ] where - ever → wherever
+- [chapter-18.typ] heaven - ward → heavenward
+- [chapter-19.typ] CHAP . XIX . → 
+- [chapter-19.typ] Mat . → Matt
+- [chapter-19.typ] Psal . → Ps
+- [chapter-19.typ] vers → v
+- [chapter-19.typ] Chap . → Chapter
+- [chapter-19.typ] Ephes . → Eph
+- [chapter-19.typ] Matth . 13 . → Matt 12:
+- [chapter-19.typ] ▪ babling → babbling
+- [chapter-20.typ] CHAP . XX . → 
+- [chapter-20.typ] Jam . → Jas
+- [chapter-20.typ] Psal . → Ps
+- [chapter-20.typ] Tit . → Titus
+- [chapter-21.typ] CHAP . XXI . → 
+- [chapter-21.typ] Matth . → Matt
+- [chapter-21.typ] Luk . → Luke
+- [chapter-21.typ] Mat . → Matt
+- [chapter-21.typ] Psal . 116 . 9 → Ps 119:6
+- [chapter-21.typ] Jam . → Jas
+- [chapter-21.typ] oft - times → ofttimes
+- [chapter-21.typ] over - reaching → overreaching
+- [chapter-21.typ] Ephes . → Eph
+- [chapter-21.typ] Worm - wood → wormwood
+- [chapter-22.typ] CHAP . XXII . → 
+- [chapter-22.typ] Luk . → Luke
+- [chapter-22.typ] Eccles . → Eccl
+- [chapter-23.typ] CHAP . XXIII . → 
+- [chapter-23.typ] Pass - time → Pastime
+- [chapter-23.typ] mis - spending → misspending
+- [chapter-23.typ] death - bed → deathbed
+- [chapter-23.typ] death - bed → deathbed
+- [chapter-23.typ] 1 → 3
+- [chapter-23.typ] bed - side → bedside
+- [chapter-24.typ] CHAP . XXIV . → 
+- [chapter-24.typ] where → . Where
+- [chapter-24.typ] Fore - man → Foreman
+- [chapter-24.typ] suck ▪ d → sucked
+- [chapter-24.typ] Eccles . → Eccl
+- [chapter-24.typ] Eccles . → Eccl
+- [chapter-24.typ] Matth . → Matt
+- [chapter-25.typ] CHAP . XXV . → 
+- [chapter-25.typ] 13 → 15
+- [chapter-25.typ] 14 → 16
+- [chapter-25.typ] Joh . → John
+- [chapter-26.typ] CHAP . XXVI . → 
+- [chapter-26.typ] endeavours ▪ → endeavors
+- [chapter-26.typ] Matth . → Matt
+- [chapter-26.typ] 19 → 39
+- [chapter-26.typ] Exod . → Exodus
+- [chapter-26.typ] Luk . → Luke
+- [chapter-26.typ] Matth . → Matt
+- [chapter-26.typ] Mat . → Matt
+- [chapter-27.typ] CHAP . XXVII . → 
+- [chapter-27.typ] Psal . 38 . → Ps 138:
+- [chapter-27.typ] Mat . → Matt
+- [chapter-27.typ] Mat . → Matt
+- [chapter-27.typ] Eccles . → Eccl
+- [chapter-27.typ] Joh . → John
+- [chapter-28.typ] CHAP . XXVIII . → 
+- [chapter-28.typ] Luk . → Luke
+- [chapter-28.typ] to → from
+- [chapter-28.typ] Phil . → Philippians
+- [chapter-28.typ] Jam . 1 . → :
+- [chapter-29.typ] CHAP . XXIX . → 
+- [chapter-29.typ] Luk . → Luke
+- [chapter-29.typ] Shoo - maker → shoemaker
+- [chapter-29.typ] Mat . → Matt
+- [chapter-29.typ] Luk . → Luke
+- [chapter-29.typ] forth with → forthwith
+- [chapter-30.typ] CHAP . XXX . → 
+- [chapter-30.typ] Well - spring → wellspring
+- [chapter-30.typ] Mother - → mother
+- [chapter-30.typ] 5 → 
+- [chapter-30.typ] V → 4
+- [chapter-30.typ] Chron . → Chr
+- [chapter-30.typ] Eccles . → Eccl
+- [chapter-30.typ] 2 → 1
+- [chapter-30.typ] Ephes . → Eph
+
+## grammar
+
+- whilest → whilst (×5)
+- Whilest → Whilst (×3)
+- defereth → deferreth
+- endeavoureth → endeavoreth
+- laboureth → laboreth
+- restifieth → testifieth
+- seiseth → seizeth
+- thy → they
+
+## punctuation
+
+- [epistle.typ] . → :
+- [epistle.typ] . → 
+- [epistle.typ] . → :
+- [epistle.typ] . → :
+- [epistle.typ] . → 
+- [epistle.typ] . → :
+- [epistle.typ] . → :
+- [epistle.typ] . → 
+- [epistle.typ] . → :
+- [epistle.typ] . → 
+- [epistle.typ] . → :
+- [epistle.typ] . → :
+- [epistle.typ] . → 
+- [epistle.typ] . → :
+- [epistle.typ] . → 
+- [epistle.typ] . → 
+- [epistle.typ] . → ,
+- [epistle.typ] . → 
+- [epistle.typ] . → . Titus 2:
+- [epistle.typ] . → 
+- [epistle.typ] . → :
+- [epistle.typ] . → :
+- [epistle.typ] . → 
+- [epistle.typ] . → :
+- [epistle.typ] . → :
+- [chapter-01.typ] . → 
+- [chapter-01.typ] . → :
+- [chapter-01.typ] . → 
+- [chapter-01.typ] . → :
+- [chapter-01.typ] ( → ]
+- [chapter-01.typ] . → 
+- [chapter-01.typ] . → :
+- [chapter-02.typ] . → 
+- [chapter-02.typ] . → :
+- [chapter-02.typ] . → :
+- [chapter-02.typ] . → :
+- [chapter-02.typ] . → 
+- [chapter-02.typ] . → 
+- [chapter-02.typ] . → :
+- [chapter-02.typ] ▪ → !
+- [chapter-02.typ] . → 
+- [chapter-02.typ] . → :
+- [chapter-02.typ] - → 
+- [chapter-02.typ] ▪ → 
+- [chapter-02.typ] ▪ → 
+- [chapter-02.typ] . → 
+- [chapter-02.typ] . → :
+- [chapter-02.typ] ▪ → 
+- [chapter-02.typ] - → 
+- [chapter-02.typ] ▪ → 
+- [chapter-02.typ] - → 
+- [chapter-02.typ] . → 
+- [chapter-02.typ] . → :
+- [chapter-02.typ] - → 
+- [chapter-02.typ] . → 
+- [chapter-02.typ] . → :
+- [chapter-02.typ] . → :
+- [chapter-02.typ] . → 
+- [chapter-02.typ] . → :
+- [chapter-02.typ] . → :
+- [chapter-02.typ] . → 
+- [chapter-02.typ] . → :
+- [chapter-02.typ] . → 
+- [chapter-02.typ] . → :
+- [chapter-02.typ] . → 
+- [chapter-03.typ] . → 
+- [chapter-03.typ] . → :
+- [chapter-03.typ] . → ;
+- [chapter-03.typ] . → :
+- [chapter-03.typ] . → 
+- [chapter-03.typ] . → :
+- [chapter-03.typ] . → :
+- [chapter-03.typ] . → :
+- [chapter-04.typ] . → :
+- [chapter-04.typ] . → 
+- [chapter-04.typ] . → :
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] , → :
+- [chapter-05.typ] . → :
+- [chapter-05.typ] ? → ;
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] , → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] ▪ → .
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → :
+- [chapter-05.typ] . → 
+- [chapter-05.typ] . → :
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → 
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → 
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → 
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → 
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → 
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → 
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → 
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → 
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → 
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → 
+- [chapter-06.typ] . → :
+- [chapter-06.typ] . → 
+- [chapter-06.typ] . → :
+- [chapter-06.typ] ▪ → :
+- [chapter-07.typ] . → :
+- [chapter-07.typ] . → 
+- [chapter-07.typ] . → :
+- [chapter-07.typ] . → :
+- [chapter-07.typ] . → 
+- [chapter-07.typ] . → :
+- [chapter-07.typ] . → 
+- [chapter-07.typ] . → :
+- [chapter-07.typ] ▪ → -
+- [chapter-07.typ] . → 
+- [chapter-07.typ] . → :
+- [chapter-07.typ] ? → ,
+- [chapter-07.typ] . → 
+- [chapter-07.typ] . → :
+- [chapter-07.typ] . → :
+- [chapter-07.typ] . → :
+- [chapter-07.typ] . → 
+- [chapter-07.typ] . → :
+- [chapter-08.typ] . → 
+- [chapter-08.typ] . → :
+- [chapter-08.typ] . → 
+- [chapter-08.typ] . → :
+- [chapter-08.typ] . → 
+- [chapter-08.typ] . → :
+- [chapter-08.typ] . → 
+- [chapter-08.typ] . → :
+- [chapter-08.typ] . → 
+- [chapter-08.typ] . → :
+- [chapter-08.typ] . → 
+- [chapter-08.typ] . → :
+- [chapter-08.typ] . → :
+- [chapter-08.typ] . → :
+- [chapter-08.typ] . → :
+- [chapter-08.typ] . → :
+- [chapter-08.typ] , → .
+- [chapter-08.typ] . → :
+- [chapter-08.typ] . → 
+- [chapter-08.typ] . → :
+- [chapter-08.typ] . → 
+- [chapter-08.typ] . → :
+- [chapter-08.typ] . → 
+- [chapter-08.typ] . → :
+- [chapter-08.typ] . → 
+- [chapter-08.typ] . → :
+- [chapter-09.typ] . → :
+- [chapter-09.typ] ? → :
+- [chapter-09.typ] . → :
+- [chapter-09.typ] ▪ → .
+- [chapter-09.typ] . → :
+- [chapter-09.typ] . → :
+- [chapter-09.typ] . → :
+- [chapter-09.typ] . → 
+- [chapter-09.typ] . → :
+- [chapter-09.typ] . → :
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → 5:
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] ▪ → 
+- [chapter-10.typ] ▪ → ,
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → 
+- [chapter-10.typ] . → :
+- [chapter-10.typ] . → :
+- [chapter-11.typ] . → 
+- [chapter-11.typ] . → :
+- [chapter-11.typ] . → :
+- [chapter-11.typ] . → 
+- [chapter-11.typ] . → :
+- [chapter-11.typ] . → :
+- [chapter-11.typ] . → 
+- [chapter-11.typ] . → :
+- [chapter-11.typ] . → 
+- [chapter-11.typ] . → 
+- [chapter-11.typ] . → :
+- [chapter-11.typ] . → :
+- [chapter-11.typ] ▪ → 
+- [chapter-11.typ] . → 
+- [chapter-11.typ] . → :
+- [chapter-11.typ] . → :
+- [chapter-11.typ] . → :
+- [chapter-12.typ] . → 
+- [chapter-12.typ] . → 
+- [chapter-12.typ] . → :
+- [chapter-12.typ] . → :
+- [chapter-12.typ] . → ,
+- [chapter-12.typ] . → :
+- [chapter-12.typ] . → 
+- [chapter-12.typ] . → :
+- [chapter-12.typ] . → 
+- [chapter-12.typ] . → :
+- [chapter-12.typ] . → 
+- [chapter-12.typ] . → :
+- [chapter-12.typ] . → 
+- [chapter-12.typ] . → :
+- [chapter-12.typ] . → 
+- [chapter-12.typ] . → :
+- [chapter-12.typ] . → 
+- [chapter-12.typ] . → :
+- [chapter-12.typ] . → 
+- [chapter-12.typ] . → :
+- [chapter-12.typ] . → 
+- [chapter-12.typ] . → 
+- [chapter-12.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] ? → ;
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → ,
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → 
+- [chapter-13.typ] . → :
+- [chapter-13.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] ; → ,
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-14.typ] . → 
+- [chapter-14.typ] . → :
+- [chapter-15.typ] . → :
+- [chapter-15.typ] . → :
+- [chapter-15.typ] ▪ → :
+- [chapter-15.typ] ▪ → .
+- [chapter-16.typ] . → 
+- [chapter-16.typ] . → :
+- [chapter-16.typ] ▪ → ,
+- [chapter-16.typ] . → 
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → 
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → 
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → 
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → 
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → 
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → 
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → 
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → 
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → 
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → 
+- [chapter-16.typ] . → :
+- [chapter-16.typ] . → 
+- [chapter-16.typ] . → :
+- [chapter-17.typ] ▪ → 
+- [chapter-17.typ] . → 
+- [chapter-17.typ] . → :
+- [chapter-17.typ] . → :
+- [chapter-17.typ] . → :
+- [chapter-17.typ] . → 
+- [chapter-17.typ] . → :
+- [chapter-18.typ] . → :
+- [chapter-18.typ] . → :
+- [chapter-18.typ] . → :
+- [chapter-19.typ] ▪ → -
+- [chapter-19.typ] . → s
+- [chapter-19.typ] . → :
+- [chapter-19.typ] . → 
+- [chapter-19.typ] . → :
+- [chapter-19.typ] . → :
+- [chapter-19.typ] . → :
+- [chapter-19.typ] . → 
+- [chapter-19.typ] . → :
+- [chapter-19.typ] . → 
+- [chapter-19.typ] . → :
+- [chapter-19.typ] . → :
+- [chapter-19.typ] . → ,
+- [chapter-19.typ] . → 
+- [chapter-19.typ] . → :
+- [chapter-19.typ] . → :
+- [chapter-19.typ] . → 
+- [chapter-19.typ] . → :
+- [chapter-19.typ] . → 
+- [chapter-19.typ] . → :
+- [chapter-19.typ] . → 
+- [chapter-19.typ] . → :
+- [chapter-20.typ] . → 
+- [chapter-20.typ] . → :
+- [chapter-20.typ] . → :
+- [chapter-20.typ] . → 
+- [chapter-20.typ] . → :
+- [chapter-20.typ] . → 
+- [chapter-20.typ] . → :
+- [chapter-20.typ] . → 
+- [chapter-20.typ] . → :
+- [chapter-20.typ] . → 
+- [chapter-20.typ] . → :
+- [chapter-20.typ] . → :
+- [chapter-20.typ] ▪ → ;
+- [chapter-20.typ] . → 
+- [chapter-20.typ] . → :
+- [chapter-20.typ] . → :
+- [chapter-20.typ] . → 
+- [chapter-20.typ] . → :
+- [chapter-21.typ] . → :
+- [chapter-21.typ] . → :
+- [chapter-21.typ] ▪ → 
+- [chapter-21.typ] . → :
+- [chapter-21.typ] . → :
+- [chapter-21.typ] . → 
+- [chapter-21.typ] . → :
+- [chapter-21.typ] . → 
+- [chapter-21.typ] . → :
+- [chapter-21.typ] . → 
+- [chapter-21.typ] . → :
+- [chapter-21.typ] , → :
+- [chapter-21.typ] . → :
+- [chapter-22.typ] . → :
+- [chapter-22.typ] . → :
+- [chapter-22.typ] . → :
+- [chapter-22.typ] . → 
+- [chapter-22.typ] . → :
+- [chapter-22.typ] . → :
+- [chapter-23.typ] . → 
+- [chapter-23.typ] . → :
+- [chapter-23.typ] ▪ → 
+- [chapter-24.typ] . → :
+- [chapter-24.typ] . → 
+- [chapter-24.typ] . → :
+- [chapter-24.typ] ▪ → ;
+- [chapter-24.typ] . → :
+- [chapter-24.typ] . → :
+- [chapter-24.typ] . → :
+- [chapter-24.typ] . → :
+- [chapter-24.typ] ▪ → ,
+- [chapter-24.typ] . → 
+- [chapter-24.typ] . → :
+- [chapter-25.typ] . → 
+- [chapter-25.typ] . → :
+- [chapter-25.typ] . → :
+- [chapter-25.typ] . → 
+- [chapter-25.typ] . → :
+- [chapter-26.typ] . → 
+- [chapter-26.typ] . → :
+- [chapter-26.typ] . → 
+- [chapter-26.typ] . → :
+- [chapter-26.typ] . → :
+- [chapter-26.typ] . → :
+- [chapter-26.typ] . → :
+- [chapter-26.typ] . → :
+- [chapter-26.typ] . → :
+- [chapter-26.typ] . → :
+- [chapter-27.typ] . → 
+- [chapter-27.typ] . → :
+- [chapter-27.typ] . → 
+- [chapter-27.typ] . → :
+- [chapter-27.typ] . → 
+- [chapter-27.typ] . → :
+- [chapter-27.typ] . → 
+- [chapter-27.typ] . → :
+- [chapter-27.typ] . → 
+- [chapter-27.typ] . → :
+- [chapter-27.typ] . → :
+- [chapter-27.typ] . → :
+- [chapter-27.typ] . → :
+- [chapter-27.typ] . → :
+- [chapter-28.typ] . → :
+- [chapter-28.typ] . → :
+- [chapter-28.typ] . → 
+- [chapter-28.typ] . → :
+- [chapter-28.typ] . → 
+- [chapter-28.typ] . → :
+- [chapter-28.typ] . → 
+- [chapter-28.typ] . → :
+- [chapter-28.typ] . → :
+- [chapter-28.typ] , → , Jas
+- [chapter-28.typ] . → 
+- [chapter-28.typ] . → :
+- [chapter-29.typ] . → 
+- [chapter-29.typ] . → :
+- [chapter-29.typ] . → 
+- [chapter-29.typ] . → :
+- [chapter-29.typ] . → 
+- [chapter-29.typ] . → :
+- [chapter-29.typ] . → :
+- [chapter-29.typ] . → :
+- [chapter-29.typ] . → :
+- [chapter-30.typ] . → 
+- [chapter-30.typ] . → :
+- [chapter-30.typ] . → 
+- [chapter-30.typ] . → :
+- [chapter-30.typ] . → 
+- [chapter-30.typ] . → 6:
+- [chapter-30.typ] . → :
+- [chapter-30.typ] . → :
+- [chapter-30.typ] . → 
+- [chapter-30.typ] . → :
+- [chapter-30.typ] . → 
+- [chapter-30.typ] . → :
+- [chapter-30.typ] . → 
+- [chapter-30.typ] . → 
+- [chapter-30.typ] . → :
+- [chapter-30.typ] . → :
+- [chapter-30.typ] . → 
+- [chapter-30.typ] . → :
+
+## case
+
+- BE → Be (×6)
+- holy → Holy (×3)
+- AS → As (×2)
+- Exhorteth → exhorteth (×2)
+- AT → At
+- For → for
+- IS → Is
+- Not → not
+- OF → Of
+- Or → or
+- Though → though
+- Worlds → worlds
+- Yea → yea
+- but → But
+
+## spelling
+
+- Gods → God's (×63)
+- Lye → lie (×35)
+- Saviour → savior (×29)
+- labour → labor (×17)
+- honour → honor (×16)
+- mans → man's (×16)
+- mens → men's (×16)
+- lye → lie (×15)
+- Neighbour → neighbor (×13)
+- favour → favor (×12)
+- Obi → Obj (×10)
+- imbrace → embrace (×9)
+- labours → labors (×9)
+- endeavour → endeavor (×8)
+- rejoycing → rejoicing (×8)
+- Neighbours → neighbors (×7)
+- labouring → laboring (×7)
+- meerly → merely (×7)
+- extream → extreme (×6)
+- Christs → Christ's (×5)
+- Lyes → lies (×5)
+- behaviour → behavior (×5)
+- heynous → heinous (×5)
+- lyar → liar (×5)
+- Creatour → Creator (×4)
+- Rejoyce → Rejoice (×4)
+- chear → cheer (×4)
+- dishonour → dishonor (×4)
+- heynousness → heinousness (×4)
+- honourable → honorable (×4)
+- ingaged → engaged (×4)
+- intail → entail (×4)
+- neighbour → neighbor (×4)
+- priviledge → privilege (×4)
+- stoln → stolen (×4)
+- Cloaths → clothes (×3)
+- Harbour → harbor (×3)
+- Labour → Labor (×3)
+- anothers → another's (×3)
+- chearfully → cheerfully (×3)
+- cloathing → clothing (×3)
+- falsly → falsely (×3)
+- farewel → farewell (×3)
+- inable → enable (×3)
+- indowed → endowed (×3)
+- joyn → join (×3)
+- meer → mere (×3)
+- mispending → misspending (×3)
+- rejoyce → rejoice (×3)
+- savour → savor (×3)
+- unsavoury → unsavory (×3)
+- Aegypt → Egypt (×2)
+- Brethrens → brethren's (×2)
+- Chymistry → chemistry (×2)
+- Governour → governor (×2)
+- Governours → governors (×2)
+- Honour → honor (×2)
+- I'le → I'll (×2)
+- Lyars → Liars (×2)
+- Lyars → liars (×2)
+- Lye → Lie (×2)
+- Mans → man's (×2)
+- Marriners → mariners (×2)
+- Ministery → ministry (×2)
+- Oyl → oil (×2)
+- Pedler → Peddler (×2)
+- Peny → penny (×2)
+- Poyson → poison (×2)
+- Publick → public (×2)
+- Rejoyce → rejoice (×2)
+- Villany → Villainy (×2)
+- Worlds → world's (×2)
+- Zacheus → Zacchaeus (×2)
+- bruit → brute (×2)
+- cloaths → clothes (×2)
+- cryed → cried (×2)
+- deflowring → deflowering (×2)
+- despightfully → despitefully (×2)
+- dishonouring → dishonoring (×2)
+- disswade → dissuade (×2)
+- drown'd → drowned (×2)
+- endeavouring → endeavoring (×2)
+- endeavours → endeavors (×2)
+- erronious → erroneous (×2)
+- flowre → flower (×2)
+- harbour → harbor (×2)
+- honoured → honored (×2)
+- imbraced → embraced (×2)
+- imployments → employments (×2)
+- ingage → engage (×2)
+- injoy → enjoy (×2)
+- inrich → enrich (×2)
+- intice → entice (×2)
+- inticing → enticing (×2)
+- joyned → joined (×2)
+- laboured → labored (×2)
+- least → lest (×2)
+- mony → money (×2)
+- noysom → noisome (×2)
+- of → off (×2)
+- outragious → outrageous (×2)
+- perswades → persuades (×2)
+- repentence → repentance (×2)
+- stollen → stolen (×2)
+- strengthning → strengthening (×2)
+- stroak → stroke (×2)
+- succour → succor (×2)
+- terrour → terror (×2)
+- thorow → thorough (×2)
+- truely → truly (×2)
+- vigour → vigor (×2)
+- woing → wooing (×2)
+- worlds → world's (×2)
+- 'this → this
+- 2 → 2.
+- 95 → 95:
+- Aarons → Aaron's
+- Achitophels → Achitophel's
+- Aegyptian → Egyptian
+- Aegypts → Egypt's
+- Apostraphe → Apostrophe
+- Ballance → balance
+- Ballances → balances
+- Be → Bee
+- Beggery → beggary
+- Bruit → brute
+- Bruitish → Brutish
+- Childrens → children's
+- Conquerour → conqueror
+- Curtizan → courtesan
+- Diceing → dicing
+- Enochs → Enoch's
+- Epha → Ephah
+- Epha → ephah
+- Ephes → Eph
+- Executors' → Executors,
+- Fabrick → fabric
+- Favour → favor
+- Feaver → fever
+- Ghoss → Ghost
+- Godlyness → godliness
+- Grate → Grace
+- Hereticks → heretics
+- Herods → Herod's
+- Heynousness → Heinousness
+- Heynousness → heinousness
+- Horodias → Herodias
+- Imployments → employments
+- Ingage → Engage
+- Jam → Ja
+- James → Jas
+- Joh → John
+- Labouring → laboring
+- Lordre → Lord
+- Malachy → Mal
+- Malachy → Malachi
+- Marry → Mary
+- Mens → Men's
+- Merchantadventurers → Merchant-adventurers
+- Micah → Mic
+- Michaels → Michal's
+- Mistris → mistress
+- Noahs → Noah's
+- Physick → physic
+- Plaister → plaster
+- Presidents → Precedents
+- Priviledge → privilege
+- Prophaneness → profaneness
+- Rabah → Rahab
+- Rahabs → Rahab's
+- Ribauldry → ribaldry
+- Rotteness → rottenness
+- Schollars → scholars
+- Soveraignty → sovereignty
+- Swearer → Swearers
+- Sythe → scythe
+- Thamar → Tamar
+- Thred → thread
+- Tipling → tippling
+- Tongueservice → Tongue-service
+- Unbelivers → Unbelievers
+- VI → V
+- VII → VI
+- Villany → villainy
+- Womens → women's
+- Zenophon → Xenophon
+- abhorrs → abhors
+- adjoyn → adjoin
+- appaled → appalled
+- appall'd → appalled
+- appearence → appearance
+- are → art
+- assutedly → assuredly
+- babling → babbling
+- back'd → backed
+- ballance → balance
+- bearing → hearing
+- became → become
+- befal → befall
+- befel → befell
+- beggery → beggary
+- bezel'd → bezzled
+- butthen → burthen
+- carryed → carried
+- causleslly → causelessly
+- cholerick → choleric
+- chuses → chooses
+- clamours → clamors
+- cloath → cloth
+- colour → color
+- concupiscense → concupiscence
+- connivence → connivance
+- course → coarse
+- cripled → crippled
+- darkned → darkened
+- deathproof → death-proof
+- debauch'd → debauched
+- deceit → deceit.
+- denyed → denied
+- dishonourable → dishonorable
+- disswaded → dissuaded
+- distast → distaste
+- downfal → downfall
+- dreggs → dregs
+- drench'd → drenched
+- e're → e'er
+- earnings → yearnings
+- enclining → inclining
+- encrease → increase
+- enlightned → enlightened
+- extreamly → extremely
+- falshood → falsehood
+- fathers → father's
+- fetch'd → fetched
+- flouds → floods
+- frendship → friendship
+- graee → grace
+- greace → grace
+- hail → hale
+- happyness → happiness
+- horrours → horrors
+- hoth → both
+- humours → humors
+- imbraces → embraces
+- imbracing → embracing
+- immoderatly → immoderately
+- impoyson → impoison
+- inabled → enabled
+- incouragements → encouragements
+- indeavour → endeavor
+- indefinitly → indefinitely
+- indured → endured
+- ingender → engender
+- ingendred → engendered
+- ingross → engross
+- ingrossing → engrossing
+- injoying → enjoying
+- inlightning → enlightening
+- inobled → ennobled
+- intailed → entailed
+- intollerable → intolerable
+- litterally → literally
+- loath → loathe
+- loaths → loathes
+- loathsom → loathsome
+- look'd → looked
+- loyter → loiter
+- loytered → loitered
+- loytering → loitering
+- lyed → lied
+- lyes → lies
+- melancholly → melancholy
+- member → remember
+- mispend → misspend
+- mispent → misspent
+- needlesly → needlessly
+- neighbours → neighbors
+- nor → not
+- oblatum → ablatum
+- odour → odor
+- off → of
+- oftner → oftener
+- ought → aught
+- oughts → oughtest
+- overintention → over-intention
+- pass → past
+- patience → patience,
+- pilfring → pilfering
+- poysoned → poisoned
+- price → prize
+- prophanely → profanely
+- prophaneness → profaneness
+- publick → public
+- recall'd → recalled
+- receits → receipts
+- rejoyced → rejoiced
+- rejoycedst → rejoicedst
+- revengful → revengeful
+- robb'd → robbed
+- rots → rot
+- rotteness → rottenness
+- sellow → fellow
+- sensless → senseless
+- shipwrack → shipwreck
+- snapt → snapped
+- snatch'd → snatched
+- softned → softened
+- sollicitations → solicitations
+- sollow → follow
+- solly → folly
+- stare → state
+- stomack → stomach
+- strise → strife
+- subsistance → subsistence
+- surprized → surprised
+- surseiting → surfeiting
+- suspitious → suspicious
+- swoln → swollen
+- terrours → terrors
+- themselvs → themselves
+- thereuno → thereunto
+- they → thy
+- thinks → think
+- thorow → through
+- tipling → tippling
+- tthe → the
+- tye → tie
+- unchastly → unchastely
+- unskilful → unskillful
+- unskilfulness → unskillfulness
+- unwelcom → unwelcome
+- uot → not
+- we'l → we'll
+- welcom → welcome
+- wholy → wholly
+- wordlings → worldlings
+- yeuth → youth
+- yoaked → yoked
+
