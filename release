@@ -1,7 +1,12 @@
 #!/usr/bin/env bash
 # release: sign off books and publish a release, in one command.
 #
-#   ./release [--point] [--accept-changed-bytes] [BOOK ...]
+#   ./release [--point [--tools]] [--modern] [--accept-changed-bytes] [BOOK ...]
+#
+# --modern signs each BOOK's Modern English edition instead of its Classic.
+# --tools (with --point) signs a point version of an edition unchanged since
+# its last sign-off, for its ebook as colophon now builds it (colophon 0.84.0;
+# refused if the ebook reads the same).
 #
 # --accept-changed-bytes is passed to make: a published file name may not
 # change its bytes (colophon 0.71.0), except once after `./fgb release adopt`.
@@ -70,10 +75,13 @@ git fetch -q origin
 [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ] || die "main is not origin/main: git pull (or push) first"
 
 point=()
+sign_opts=()
 make_opts=()
 while [ $# -gt 0 ]; do
     case "$1" in
         --point) point=(--point); shift ;;
+        --tools) sign_opts+=(--tools); shift ;;
+        --modern) sign_opts+=(--modern); shift ;;
         --accept-changed-bytes) make_opts+=(--accept-changed-bytes); shift ;;
         *) break ;;
     esac
@@ -82,8 +90,14 @@ done
 
 for book in "$@"; do
     # sign resolves the name (and says so if it matches several books)
-    out=$(./fgb release sign "$book" "${point[@]}" 2>&1 | tee /dev/stderr) || true
-    echo "$out" | grep -q "nothing new to sign off" && continue
+    out=$(./fgb release sign "$book" "${point[@]}" "${sign_opts[@]}" 2>&1 | tee /dev/stderr) || true
+    # an edition already signed goes on to make; but a point version asked for and not cut is
+    # an error, not a skip (2026-12-12: --point morning-and-evening signed nothing, the Classic
+    # being unchanged and the Modern not asked for, and the release went out without it)
+    if echo "$out" | grep -q "nothing new to sign off"; then
+        [ ${#point[@]} -eq 0 ] || die "$book: no point version was signed (above): nothing released"
+        continue
+    fi
     tag=$(echo "$out" | sed -n 's/^publish the sign-off: git push origin //p')
     [ -n "$tag" ] || die "$book: not signed off (above)"
     git push origin "$tag"
