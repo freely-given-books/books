@@ -1,6 +1,6 @@
 {
-  "release": "2026.12.12",
-  "colophon": "0.83.0",
+  "release": "2026.12.12.2",
+  "colophon": "0.84.0",
   "books": [
     {
       "book": "1689-baptist-confession/1689-baptist-confession",
@@ -819,16 +819,16 @@
       "folder": "morning-and-evening",
       "title": "Morning and Evening",
       "author": "Charles Spurgeon",
-      "version": "v1",
+      "version": "v1.1",
       "lulu_revision": 1,
       "summary": "Spurgeon's Morning by Morning and Evening by Evening in modern English, from the first text of 1866 and 1868: every reading whole, his voice kept, Scripture from the Berean Standard Bible and plural you marked you⁺; one ebook day by day, two paperbacks.",
       "based_on": "v1",
       "signed_off": {
-        "tag": "charles-spurgeon/morning-and-evening/modern/v1",
-        "commit": "78cdc8e52c2f452a52f847262e86bbe8e3c434fe",
-        "date": "2026-12-07",
+        "tag": "charles-spurgeon/morning-and-evening/modern/v1.1",
+        "commit": "119c6a3b0e2d89568290209586813bf56d6f2272",
+        "date": "2026-12-12",
         "signer": "Courtney",
-        "note": "Based on: the Classic v1 (charles-spurgeon/morning-and-evening/v1).",
+        "note": "Based on: the Classic v1 (charles-spurgeon/morning-and-evening/v1).\n\nTools: the folder as at v1; the ebook as colophon 0.84.0 builds it (morning-and-evening-modern.epub: 128 files changed).\n\nPrint: the same as v1, page for page (Lulu revision 1).",
         "signature_verified": true
       },
       "carried": false,
@@ -837,14 +837,23 @@
       "witnesses": [],
       "coverage": null,
       "built_with": {
-        "colophon": "0.74.1",
-        "typst": "typst 0.15.1 (9dfd3a08)"
+        "colophon": "0.84.0",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": {
+          "colophon": "0.74.1",
+          "typst": "typst 0.15.1 (9dfd3a08)"
+        }
       },
       "files": [
         {
           "name": "morning-and-evening-v1-cover-modern-front.png",
           "bytes": 2286898,
           "sha256": "edcdd6cb3e9f520802906a06011da1184e3789a1e1d5d7d1c9211e76c40f3dea"
+        },
+        {
+          "name": "morning-and-evening-v1.1-modern.epub",
+          "bytes": 3589815,
+          "sha256": "cd3090b86433cdb4b92a3c2974ee6ffa772c095c835e408e5bb0845edf0698ba"
         },
         {
           "name": "morning-and-evening-v1-cover-vol-1-modern.pdf",
@@ -871,11 +880,6 @@
           }
         },
         {
-          "name": "morning-and-evening-v1-modern.epub",
-          "bytes": 3588915,
-          "sha256": "d55bc58a0ceeccf5ed37819b6e42914162a62f55c1b7ff0313180662309f41e6"
-        },
-        {
           "name": "morning-and-evening-v1-vol-1-modern.pdf",
           "bytes": 2184614,
           "sha256": "72de6b8e33e9ae53860619af9f7e064fdc2818821b92120a697e5b878b15fc47",
@@ -896,14 +900,14 @@
           }
         },
         {
-          "name": "morning-and-evening-v1-modern-reader.html",
-          "bytes": 5085530,
-          "sha256": "5cc3e46baaf3cc47af41dfb05a80aac7fea6103803c2a523073b8797bb9235cb"
+          "name": "morning-and-evening-v1.1-modern-reader.html",
+          "bytes": 5088211,
+          "sha256": "142f0498caaed77c73fc241d194f4e4e0000df0576190c6de88e2086d45c8ca4"
         },
         {
-          "name": "morning-and-evening-v1-modern-daily.html",
-          "bytes": 1530068,
-          "sha256": "dd96352bc154e71b2d1b4ca072c1354fbd73000b14f06c63f81548ee67ce46e8"
+          "name": "morning-and-evening-v1.1-modern-daily.html",
+          "bytes": 1529102,
+          "sha256": "faafcd0a0bc45e02eb423ea4e13a7b6faed72b4f1a2ca2660ad85f4cb3898ca5"
         },
         {
           "name": "morning-and-evening-v1-cover-vol-1-modern-back.webp",

@@ -1,4 +1,4 @@
-# Freely Given Books: release 2026.12.12
+# Freely Given Books: release 2026.12.12.2
 
 Get it: `git clone --recursive -b stable https://github.com/freely-given-books/books.git`, then `./fgb build`.
 
@@ -22,7 +22,7 @@ git diff --stat <author>/<book>/vN stable -- books/<author>/<book>   # that edit
 sha256sum -c SHA256SUMS                                         # the downloads
 ```
 
-Built with colophon 0.83.0.
+Built with colophon 0.84.0.
 
 | Book | Author | Edition | Version | Signed off |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Built with colophon 0.83.0.
 | [All of Grace](#all-of-grace) | Charles Spurgeon | Classic | v17 | 2026-11-18 |
 | [All of Grace (Modern English)](#all-of-grace-modern-english) | Charles Spurgeon | Modern English | v2 | 2026-11-22 |
 | [Morning and Evening](#morning-and-evening) | Charles Spurgeon | Classic | v1 | 2026-12-07 |
-| [Morning and Evening](#morning-and-evening) | Charles Spurgeon | Modern English | v1 | 2026-12-07 |
+| [Morning and Evening](#morning-and-evening) | Charles Spurgeon | Modern English | v1.1 (between Lulu revisions) | 2026-12-12 |
 | [Grace Abounding to the Chief of Sinners](#grace-abounding-to-the-chief-of-sinners) | John Bunyan | Classic | v3.1 (between Lulu revisions) | 2026-12-11 |
 | [Grace Abounding to the Chief of Sinners (Modern English)](#grace-abounding-to-the-chief-of-sinners-modern-english) | John Bunyan | Modern English | v2 | 2026-11-22 |
 | [The Pilgrim's Progress](#the-pilgrims-progress) | John Bunyan | Classic | v17 | 2026-11-27 |
@@ -223,12 +223,17 @@ Fidelity to the source (counted from the TEI's record of every decision; ./fgb c
 Spurgeon's Morning by Morning and Evening by Evening in modern English, from the first text of 1866 and 1868: every reading whole, his voice kept, Scripture from the Berean Standard Bible and plural you marked you⁺; one ebook day by day, two paperbacks.
 
 - folder: `books/charles-spurgeon/morning-and-evening`
-- version v1: tag `charles-spurgeon/morning-and-evening/modern/v1`, signed off 2026-12-07 by Courtney
+- version v1.1: tag `charles-spurgeon/morning-and-evening/modern/v1.1`, signed off 2026-12-12 by Courtney
 - template: fgbooks 0.15.0
 - print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
 - its text follows the Classic v1
+- a point version: an improved ebook after Lulu revision 1; the print PDFs are that revision's (v1, built from its tag)
 - sign-off note: Based on: the Classic v1 (charles-spurgeon/morning-and-evening/v1).
-- files: `morning-and-evening-v1-cover-modern-front.png`, `morning-and-evening-v1-cover-vol-1-modern.pdf`, `morning-and-evening-v1-cover-vol-2-modern.pdf`, `morning-and-evening-v1-modern.epub`, `morning-and-evening-v1-vol-1-modern.pdf`, `morning-and-evening-v1-vol-2-modern.pdf`, `morning-and-evening-v1-modern-reader.html`, `morning-and-evening-v1-modern-daily.html`, `morning-and-evening-v1-cover-vol-1-modern-back.webp`, `morning-and-evening-v1-cover-vol-1-modern-spine.webp`, `morning-and-evening-v1-cover-vol-1-modern-front.webp`, `morning-and-evening-v1-cover-vol-2-modern-back.webp`, `morning-and-evening-v1-cover-vol-2-modern-spine.webp`, `morning-and-evening-v1-cover-vol-2-modern-front.webp`
+
+Tools: the folder as at v1; the ebook as colophon 0.84.0 builds it (morning-and-evening-modern.epub: 128 files changed).
+
+Print: the same as v1, page for page (Lulu revision 1).
+- files: `morning-and-evening-v1-cover-modern-front.png`, `morning-and-evening-v1.1-modern.epub`, `morning-and-evening-v1-cover-vol-1-modern.pdf`, `morning-and-evening-v1-cover-vol-2-modern.pdf`, `morning-and-evening-v1-vol-1-modern.pdf`, `morning-and-evening-v1-vol-2-modern.pdf`, `morning-and-evening-v1.1-modern-reader.html`, `morning-and-evening-v1.1-modern-daily.html`, `morning-and-evening-v1-cover-vol-1-modern-back.webp`, `morning-and-evening-v1-cover-vol-1-modern-spine.webp`, `morning-and-evening-v1-cover-vol-1-modern-front.webp`, `morning-and-evening-v1-cover-vol-2-modern-back.webp`, `morning-and-evening-v1-cover-vol-2-modern-spine.webp`, `morning-and-evening-v1-cover-vol-2-modern-front.webp`
 
 ## Grace Abounding to the Chief of Sinners
 
