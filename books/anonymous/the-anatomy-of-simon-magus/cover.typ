@@ -25,7 +25,10 @@
 // the wrap as drawn: 833 x 630pt, back + spine + front with 0.125in bleed
 #let WRAP_W = 833pt
 #let WRAP_H = 630pt
-#let wrap = image("art/cover-wrap.pdf", width: WRAP_W, height: WRAP_H)
+// flattened to one opaque 600 ppi picture (the PDF has a soft-masked picture and
+// half-transparent boxes, which Lulu prints as tiles): art/cover-wrap-flat.jpg is
+// art/cover-wrap.pdf rendered by Ghostscript at 600 ppi, the lettering kept sharp
+#let wrap = image("art/cover-wrap-flat.jpg", width: WRAP_W, height: WRAP_H)
 
 #if front-only {
   // the front panel at the trim: the wrap's right edge less the bleed
