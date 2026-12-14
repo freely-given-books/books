@@ -28,9 +28,17 @@
 
 #include "chapters/modern/chapter-1.typ"
 #include "chapters/modern/chapter-2.typ"
-#include "chapters/modern/chapter-3.typ"
+// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: 0.015em)
+  #include "chapters/modern/chapter-3.typ"
+]
 #include "chapters/modern/chapter-4.typ"
-#include "chapters/modern/chapter-5.typ"
+// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: 0.005em)
+  #include "chapters/modern/chapter-5.typ"
+]
 #include "chapters/modern/chapter-6.typ"
 #include "chapters/modern/chapter-7.typ"
 #include "chapters/modern/chapter-8.typ"
