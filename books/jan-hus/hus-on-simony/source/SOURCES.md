@@ -23,7 +23,9 @@ page N = PDF p. N+26). Novotný died 1932: public domain.
 - Novotný's section letters ([A], [B] ...) are each chapter's divisions; his square brackets (words he
   supplies) are kept. Left out: his note numbers and notes (the English gives them), running heads,
   page numbers. His page breaks are kept as `pb`, with his printed numbers.
-- Still to do: Novotný's italics are not yet all marked.
+- Italics: none to carry. Novotný sets the text in roman throughout (no Latin, no italic or spaced
+  emphasis; checked on a contact sheet of pages across the book, 2026-12-13); only his section letters are
+  italic, and they are the headings here.
 
 ## Our English (`chapters/modern`)
 
