@@ -12,6 +12,9 @@
 # preface and the table each a file of their own; whether the table and the errata stay is the
 # editor's (to ask).
 
+import runpy as _runpy
+from pathlib import Path
+
 import layout
 
 T = "{http://www.tei-c.org/ns/1.0}"
@@ -26,7 +29,9 @@ TYPST_ENUM = None
 # The title page is the print's, not the edition's (EDITION-RULES 6).
 SKIP_DIVISIONS = {"title_page"}
 
-GAP_FIXES = {}
+# Every gap read on the page images (work/lex-rex/gapread, 2026-12-14): source/gaps.py, written
+# by work/lex-rex/tools/merge_gaps.py. Six stay open (REPORT_NOTES).
+GAP_FIXES = _runpy.run_path(str(Path(__file__).parent / "gaps.py"))["GAP_FIXES"]
 
 
 def _roman(n):
@@ -64,4 +69,10 @@ def SKIP_BLOCKS(root):
     return list(root.iter(f"{T}trailer"))
 
 
-REPORT_NOTES = []
+REPORT_NOTES = [
+    "Six gaps stay open: 10 (contents, 'p. 430,43?', the digit not printed in this copy), 448 "
+    "('Gre?gor.', a blot), 508 (a margin note on p. 276, a page this copy lacks; the 1843 reprint "
+    "drops margin notes), 627-629 (a margin note on p. 324 cut off by the scan's edge).",
+    "The Google/Oxford copy lacks pp. 4, 7, 38-39, 114-117, 154-155, 166-167, 246-249, 276-279, "
+    "376-377, 420, 428-431: gaps there are read from the 1843 reprint (medium at most).",
+]
