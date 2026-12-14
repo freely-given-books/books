@@ -37,9 +37,12 @@ def LAYOUT(root):
 # ./fgb epub / pdf / build (paths from the book folder)
 EPUB = {"title": "On Simony", "author": "John Wyclif",
         "file": "on-simony.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "lang": "la",
+        "cover": "cover.typ", "lang": "la", "parallel_label": "Wyclif Society edition, 1898",
         "css": ["../../resources/css/ebook.css", "ebook-override.css"],
         "modern": {"chapters": "chapters/modern", "file": "on-simony-modern.epub",
                    "cover": "cover-modern.typ", "front": "ebook-front-modern.html",
                    "lang": "en"}}
 PRINT = ["on-simony.typ", "on-simony-modern.typ"]
+
+# what the TEI header calls the source, in place of "the CCEL text" (colophon 0.85.0)
+SOURCE_LABEL = "our transcription of the Latin text of the Wyclif Society's edition (1898)"
