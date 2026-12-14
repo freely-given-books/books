@@ -314,3 +314,13 @@ description = "Owen's treatise on the Sabbath, written for his commentary on Heb
 year = 1649
 description = "Thomas Shepard of Cambridge, New England, on the fourth commandment, in numbered theses first preached as sermons to his congregation. He argues that a seventh part of our time is owed to God by a moral and perpetual law, not a ceremony of Moses; that the Sabbath was rightly changed to the first day of the week, the Lord's day of Christ's resurrection; that the day begins at evening; and how it is to be kept holy. Along the way he takes up whether the moral law is a rule of life to the believer, against the antinomians of his day.\n\nThe 1650 London printing, with the 1649 first printing deciding its misprints."
 note = "New author on the site: Thomas Shepard (1605-1649), pastor at Cambridge, Massachusetts. The text is the 1650 octavo, the EEBO-TCP transcription checked against its page images, with the 1649 first printing as the witness for misprints."
+
+["john-wyclif/on-simony"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 1380
+description = "Wyclif's treatise against simony, the buying and selling of spiritual things, in his own Latin: the Wyclif Society's text of 1898, transcribed and checked against the printed page."
+paperback = false
+
+["john-wyclif/on-simony/modern"]
+# the English translation's own description; year as the book's (written c. 1379-80)
+description = "John Wyclif on simony, the buying and selling of spiritual things, newly translated from his Latin: why it is heresy, how it enters by the door of every church office, and how pope, bishops, lords and patrons must root it out."

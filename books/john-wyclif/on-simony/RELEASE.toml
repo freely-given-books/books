@@ -1,0 +1,32 @@
+# Release record of On Simony: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, john-wyclif/on-simony/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Wyclif's Latin treatise On Simony (c. 1379-80), with our own English translation: the Latin of the Wyclif Society's edition (1898), transcribed and checked word by word against the printed page, and a new translation into modern English with the 1898 editors' side-notes and source notes and our own explanatory notes."
+
+[[source]]
+file = "source/de-simonia-1898.thml.xml"
+description = "Our transcription of Iohannis Wyclif Tractatus de simonia, ed. Herzberg-Fränkel and Dziewicki (London: Wyclif Society, 1898), pp. 1-113 (CC0): begun from the Simony Reading Room's transcription and corrected word by word against the page images (about 1,200 corrections, with two OCR readings of the scan as witnesses), the 1898 English side-notes set as each chapter's headings. Method: source/SOURCES.md"
+url = "https://archive.org/details/iohanniswycliftr16wycl"
+sha256 = "023422e65dfbc1c014e94a2f8b515e30030f5dc1cbcc7e4049449e4a8dbaf17d"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The Simony Reading Room (Conley Owens): a Latin transcription and an English translation of De simonia, both public domain by its author's wish; the transcription was the starting text of ours, the translation a cross-check of ours, chapter by chapter"
+url = "https://simony.sellingjesus.org/readings"
+
+[[witness]]
+description = "The 1898 scan's own OCR (archive.org text layer) and our Tesseract (Latin) reading of the same pages: witnesses in the word-by-word check"
+url = "https://archive.org/details/iohanniswycliftr16wycl"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (john-wyclif/on-simony/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+summary = "Our English translation of Wyclif's On Simony (c. 1379-80) from the Latin of the Wyclif Society's edition (1898), in modern English: Scripture from the Berean Standard Bible, the 1898 editors' side-notes as headings, their identifications of Wyclif's sources and our own explanatory notes in the footnotes, every note checked against a source."
+# The Classic version whose text it follows.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []
