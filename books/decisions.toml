@@ -1122,4 +1122,18 @@ doc = ""
 check = ""
 back_apply = "none"
 pending = []
-note = "Hus On Simony follows the same choices (card #275, option 1)."
+note = "Hus On Simony follows the same choices (card #275, option 1). 2026-12-13: all 162 ‡ notes fact-checked against sources (24 fixed or trimmed; work/wyclif-de-simonia/review/fact-check-ch*.md), then approved by the editor: 'let's say the footnotes are good.'"
+
+[[decision]]
+id = "D-123"
+date = 2026-12-13
+by = "editor"
+scope = "jan-hus/on-simony"
+edition = "modern"
+rule = "Translated from Novotný's 1907 Czech under the Wyclif choices (D-122); Novotný's notes kept and credited; our 47 ‡ notes fact-checked against sources and approved."
+source = "Vikunja card #275 (id 490) option 1; the editor 2026-12-13: 'then let's say the footnotes are good'"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "Fact check: work/hus-svatokupectvi/review/fact-check.md (22 fixed or trimmed). ch6 *s tistami* = 'fathers-in-law' is our uncertain reading, said so in the note."
