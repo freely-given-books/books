@@ -130,7 +130,7 @@ Let them remember, I say, how the church is being falsified with the sacrament o
 
 First, these worshipers of signs lay it down as dogma, I say, that whoever denies that the sacrament of the altar is an accident without a subject must be judged a heretic. And in the same way, whoever denies that the temporal goods attached to the church, with which it is endowed, belong to its essential perfection is also reckoned a heretic.
 
-Second, whoever denies divine worship, even #emph[latria],#footnote[The worship due to God alone.] should be given to an accident without a subject is reckoned a heretic. And in the same way, whoever denies that the merit of bliss answers in proportion to the amount of temporal good attached to the church is judged a heretic as well.
+Second, whoever denies that divine worship, even #emph[latria],#footnote[The worship due to God alone.] should be given to an accident without a subject is reckoned a heretic. And in the same way, whoever denies that the merit of bliss answers in proportion to the amount of temporal good attached to the church is judged a heretic as well.
 
 Third, the subtle men about signs leave Scripture and the ancient doctors, and ground themselves on new and recent men, who teach their own willful dogma without proof. In the same way, those who magnify Caesar’s endowment leave the teaching of Christ and of the fathers of the early church, and lean on human authority and on a Caesarean pope.
 
