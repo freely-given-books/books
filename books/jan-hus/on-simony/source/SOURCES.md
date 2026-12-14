@@ -41,4 +41,4 @@ falls inside a paragraph, the English starts a paragraph there, as the Czech doe
 - The Simony Reading Room's English translation: a cross-check of ours, chapter by chapter, never the base.
 - Erben's edition (Sebrané spisy české, vol. 1, Prague 1865; archive.org `sebranespisyesk01husjuoft`).
 - The scan's OCR and our Tesseract reading (above).
-- Not consulted: Matthew Spinka's English translation (1953), in copyright.
+- Not consulted: Matthew Spinka's English translation (1953), whose copyright we have not cleared.
