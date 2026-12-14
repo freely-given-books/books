@@ -1,6 +1,6 @@
 # Release record of On Simony: what this
 # edition is made from. ./fgb release checks it; the editor signs a version
-# off with a signed tag, john-wyclif/on-simony/vN (./fgb release sign).
+# off with a signed tag, john-wyclif/wyclif-on-simony/vN (./fgb release sign).
 
 # One or two sentences for the release catalog: the edition, its source.
 summary = "Wyclif's Latin treatise On Simony (c. 1379-80), with our own English translation: the Latin of the Wyclif Society's edition (1898), transcribed and checked word by word against the printed page, and a new translation into modern English with the 1898 editors' side-notes and source notes and our own explanatory notes."
@@ -21,7 +21,7 @@ description = "The 1898 scan's own OCR (archive.org text layer) and our Tesserac
 url = "https://archive.org/details/iohanniswycliftr16wycl"
 
 # The Modern English edition: a paperback and ebook of its own, signed off
-# on its own (john-wyclif/on-simony/modern/vN: ./fgb release sign BOOK --modern), with
+# on its own (john-wyclif/wyclif-on-simony/modern/vN: ./fgb release sign BOOK --modern), with
 # its own Lulu revisions. A change to this table holds back only it.
 [modern]
 # The catalog uses the book's summary above; give the Modern its own only if needed:
