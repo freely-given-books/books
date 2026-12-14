@@ -9,7 +9,7 @@ summary = "Jan Hus's Czech treatise On Simony (1413), with our own English trans
 file = "source/o-svatokupectvi-1907.thml.xml"
 description = "Our transcription of Mistr Jan Hus, O svatokupectví, ed. Václav Novotný (Prague: J. Otto, 1907), pp. 3-156 (CC0): begun from the Simony Reading Room's transcription and corrected word by word against the page images (about 2,080 corrections, with two OCR readings of the scan as witnesses), Novotný's section letters as each chapter's divisions. Method: source/SOURCES.md"
 url = "https://simony.sellingjesus.org/d/hus-simony.pdf"
-sha256 = "784f81d16029ed27a69a6082574ae66626fd64fa21d25d5b2ea3a03a319966aa"
+sha256 = "afa7fa91ac383a58d7b8c147508de6ae2c659d77c44af2ca58ab356474d02c58"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
