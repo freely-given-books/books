@@ -1,6 +1,6 @@
 # Release record of On Simony: what this
 # edition is made from. ./fgb release checks it; the editor signs a version
-# off with a signed tag, jan-hus/on-simony/vN (./fgb release sign).
+# off with a signed tag, jan-hus/hus-on-simony/vN (./fgb release sign).
 
 # One or two sentences for the release catalog: the edition, its source.
 summary = "Jan Hus's Czech treatise On Simony (1413), with our own English translation: the Czech of Václav Novotný's edition (1907), transcribed and checked word by word against the printed page, and a new translation into modern English with Novotný's notes and our own, every note checked against a source."
@@ -21,7 +21,7 @@ description = "Mistra Jana Husi Sebrané spisy české, ed. K. J. Erben, vol. 1 
 url = "https://archive.org/details/sebranespisyesk01husjuoft"
 
 # The Modern English edition: a paperback and ebook of its own, signed off
-# on its own (jan-hus/on-simony/modern/vN: ./fgb release sign BOOK --modern), with
+# on its own (jan-hus/hus-on-simony/modern/vN: ./fgb release sign BOOK --modern), with
 # its own Lulu revisions. A change to this table holds back only it.
 [modern]
 # The catalog uses the book's summary above; give the Modern its own only if needed:
