@@ -66,7 +66,7 @@ The second fiction says that when the pope promotes worthy men without any barga
 
 === A compact need not be expressed: it may be tacit.
 
-The answer is that before God it makes no difference whether the condition is unspoken or spoken, given by a nod or by a hint. For God, who sees the hearts of men, cannot be deceived. The pope can cloak the condition he has in mind, that the man he promotes should pay him the first fruits. For he can exact money that is refused by excommunications, by deprivations, by grants that despoil, made with mental reservations, and by countless other tricks of the devil. So, to cloak his lordship and his hypocrisy, he does not bargain openly before the gift is made.
+The answer is that before God it makes no difference whether the condition is unspoken or spoken, given by a nod or by a hint. For God, who sees the hearts of men, cannot be deceived. The pope can cloak the condition he has in mind, that the man he promotes should pay him the first fruits. For by excommunications, by deprivations, by grants that despoil, made with mental reservations, and by countless other tricks of the devil, he can exact money that is refused him. So, to cloak his lordship and his hypocrisy, he does not bargain openly before the gift is made.
 
 === If the presentee does not pay, he will soon learn how far the payment is voluntary.
 
