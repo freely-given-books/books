@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected to the 1644 print as the source is read
+  (colophon/sources.py); the TCP file itself is untouched. Each read on the page image of the
+  archive.org scan of the 1644 printing (the Google/Oxford copy; its scan numbers are not the
+  printed page numbers), 2026-12-15 (work/lex-rex/slips-confirmed.tsv, gapread/slips-seen.txt,
+  crops in work/lex-rex/checks).
+
+  fix/@pb: the printed page as the TCP numbers it (a few numbers occur twice; the text around
+  each fix is found once).  before + tcp + after: the transcription's text there (in one text
+  node: a gap or g element ends it, so a slip beside a gap names only the text on its side; any
+  white space matches any white space), found exactly once on that page.  print: what is
+  printed in place of tcp.  evidence: kept in a comment in the TEI.  The print's own misprints
+  (holderh, Majoc, Gootius, iute, Isrdel, miraeles, revoltrd, Mait., ca ne) are not corrected here.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread, corrected to the print (archive.org scan of the 1644 printing).</desc>
+    <fix pb="13" before="himselfe amongst the" tcp="staffe" print="stuffe"
+         evidence="p. 13 (scan 56): 'amongst / the stuffe' (1 Sam 10:22), Kraken and Tesseract agree; the staffe is the TCP's"/>
+    <fix pb="67" before="" tcp="Eliah" print="Eliab"
+         evidence="p. 67 (scan 108): 'maketh David a King, not Eliab' (1 Sam 16), Kraken and Tesseract"/>
+    <fix pb="71" before="honour" tcp="property" print="properly" after="so called"
+         evidence="p. 71 (scan 112): 'honour properly so called', Kraken and Tesseract"/>
+    <fix pb="110" before="sweareth such" tcp="a" print="an" after="Oath"
+         evidence="p. 110 (scan 151): 'sweareth such an Oath', Tesseract"/>
+    <fix pb="145" before="most high" tcp="act" print="acts" after="of Royalty"
+         evidence="p. 145 (scan 182): 'most high acts of Royalty', Kraken and Tesseract"/>
+    <fix pb="233" before="I much doubt" tcp="it" print="if" after="for that"
+         evidence="p. 233 (scan 266): 'I much doubt if for that', Kraken and Tesseract"/>
+    <fix pb="236" before="without all" tcp="feire" print="feare"
+         evidence="p. 236 (scan 269): 'without all feare of Law', Kraken and Tesseract"/>
+    <fix pb="256" before="these" tcp="ear" print="eat" after="but dead men"
+         evidence="p. 256 (scan 285): 'for these eat but dead men', Tesseract"/>
+    <fix pb="375" before="such as Scotland" tcp="as" print="is" after="acknowledged"
+         evidence="p. 375 (scan 368): 'such as Scotland is acknowledged to be', Tesseract"/>
+    <fix pb="390" before="themselves, this power" tcp="to" print="no" after="inferiour Magistrate"
+         evidence="p. 390 (scan 381): 'this power no inferiour Magistrate hath', Tesseract"/>
+    <fix pb="390" before="" tcp="Pro re natâ" print="Pre re nata"
+         evidence="p. 390 (scan 381): 'Pre re nata', the print's own misprint for Pro (Kraken and Tesseract both read Pre re nata); orig follows the print, the reading text corrects it to 'Pro re nata'"/>
+    <fix pb="405" before="Lord of the" tcp="manner" print="mannor"
+         evidence="p. 405 (scan 396): 'Lord of the mannor', Tesseract"/>
+    <fix pb="442" before="of men," tcp="to" print="of" after="State, of Nations"
+         evidence="p. 442 (scan 429): 'of men, of State, of Nations', Kraken"/>
+    <fix pb="448" before="that he may" tcp="be" print="by" after="a lawlesse way"
+         evidence="p. 448 (scan 435): 'he may by a lawlesse way', Tesseract"/>
+    <fix pb="256" before="condere dicit." tcp="i." print="l." after="omnium,"
+         evidence="p. 256 (scan 285) margin: 'Imperator se leges in scrinio condere dicit. l. omnium', the abbreviation l. (lex), not i."/>
+    <fix pb="257" before="cast upon" tcp="ou" print="on"
+         evidence="p. 257 (scan 286) margin: 'one mans voice'; the TCP has ou before its gap, the print on (the gap is the e)"/>
+    <fix pb="266" before="." tcp="1.12." print="n. 12." after="for this"
+         evidence="p. 266 (scan 295) margin: 'nu. n. 12', zoomed; the TCP's '1.12.' is the print's 'n. 12.' (the gap before it is the u)"/>
+    <fix pb="6" before="" tcp="Sacro, an." print="Sacrosan." after="reg. maj."
+         evidence="p. 6 (scan 48) margin: 'Sacrosan. reg. maj.'; the TCP read the s as a comma"/>
+    <fix pb="8" before="Rivetus in" tcp="dee" print="dec"
+         evidence="p. 8 (scan 51) margin: 'Rivetus in decal. Mand. 5. pa. 194'; the TCP's e for c (gap = a)"/>
+    <fix pb="8" before="" tcp="t." print="l." after="Mand."
+         evidence="p. 8 (scan 51) margin: 'decal. Mand.'; the TCP's t. for l. (gap before it = a)"/>
+    <fix pb="366" before="he thought" tcp="felt" print="self"
+         evidence="p. 366 (scan 359) margin: 'because he thought self defence unlawfull' (long s, f without a crossbar), not felt"/>
+    <fix pb="50" before="" tcp="petius" print="potius"
+         evidence="p. 50 (scan 91) margin (a): 'Plus potius habet a natura', checked on the page (checks/p91-margin.png)"/>
+    <fix pb="50" before="" tcp="ice" print="ivè" after="rectivam"
+         evidence="p. 50 (scan 91) margin: 'vim activè rectivam' (the gap before is ct); the print is faint, ive with a grave over the e is the reading of two readers (checks/p91-margin.png)"/>
+    <fix pb="54" before="" tcp="honoros" print="honores"
+         evidence="p. 54 (scan 95) margin: 'honores a-/mant, regnum', checked on the page (checks/p95-margin.png)"/>
+    <fix pb="54" before="" tcp="nant," print="mant," after="regnum"
+         evidence="p. 54 (scan 95) margin: 'honores a-/mant, regnum' (checks/p95-margin.png)"/>
+    <fix pb="110" before="" tcp="15.116." print="15. 16."
+         evidence="p. 110 (scan 151) margin: 'c. 14; 15. 16.', the TCP's 116 for 16"/>
+    <fix pb="130" before="non" tcp="cam quae" print="eam qua" after="competit"
+         evidence="p. 130 (scan 167) margin (b): 'Potestatem intelligit non eam qua competit ex praecepto', checked on the page (checks/p167-margin.png)"/>
+    <fix pb="172" before="" tcp="sortior" print="fortior"
+         evidence="p. 172 (scan 205) margin: 'vis uni-ta fortior', long f with its crossbar (checks/p205-fortior.png)"/>
+    <fix pb="386" before="jure" tcp="Regu" print="Regn"
+         evidence="p. 386 (scan 377): 'ubi de jure Regni l.85'; the TCP keyed n as u (the gap after is the i)"/>
+    <fix pb="388" before="" tcp="Pa" print="Ba"
+         evidence="p. 388 (scan 379) margin: 'Barcl. cont. Monarch.'; the TCP's P for B (the gap after is rc)"/>
+    <fix pb="389" before="22.20, 21." tcp="Infer" print="Inter" after="by way"
+         evidence="p. 389 (scan 380): '21. Inter by way of argumentation', t with its crossbar, checked on the page (checks/p380-inter.png)"/>
+    <fix pb="404" before="qui" tcp="tura" print="iura"
+         evidence="p. 404 (scan 395) margin: 'An princeps qui iurat sub-ditis', the TCP read i as t"/>
+    <fix pb="444" before="" tcp="clinquentes" print="elinquentes"
+         evidence="p. 444 (scan 431) margin: 'ac delinquentes' (the gaps before are c and d); the print's e looks like c and the TCP keyed it c"/>
+    <fix pb="460" before="abiti" tcp="consugi" print="confugi"
+         evidence="p. 460 (scan 447) margin: 'confugi-/endi'; the TCP read f as s"/>
+  </corrections>
+</supplement>
