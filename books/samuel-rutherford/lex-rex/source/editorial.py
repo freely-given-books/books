@@ -70,8 +70,8 @@ def SKIP_BLOCKS(root):
 
 
 REPORT_NOTES = [
-    "Five gaps stay open: 10 (contents, 'p. 430,43?', the digit not printed in this copy), 448 "
-    "('Gre?gor.', a blot), 627-629 (a margin note on p. 324 cut off by the scan's edge).",
+    "Two gaps stay open: 10 (contents, 'p. 430,43?', the digit not printed in this copy) and 448 "
+    "('Gre?gor.', a blot).",
     "The archive.org upload of the Google/Oxford copy lacks pp. 4, 7, 38-39, 114-117, 166-167, "
     "246-249, 276-279, 420, 428-431: gaps there are read on the Bodleian's own PDF of the same copy "
     "(dbooks 600075115). Pp. 154-155 and 376-377, a leaf missing from that copy, have only the "
