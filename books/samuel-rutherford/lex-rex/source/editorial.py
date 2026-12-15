@@ -8,9 +8,9 @@
 # reprint of 1843 (archive.org lexrexorlawprinc00ruth).
 #
 # The print: title page, the Preface, an analytical table of contents (a summary of each
-# Question), then 44 Questions, then the errata. Stage 1 layout: one file per Question, the
-# preface and the table each a file of their own; whether the table and the errata stay is the
-# editor's (to ask).
+# Question), then 44 Questions, then the errata. The edition has the preface and one file per
+# Question; the contents page is not reproduced and the errata are applied as emendations in the
+# text (EDITION-RULES 6; work/lex-rex/errata-applied.md).
 
 import runpy as _runpy
 from pathlib import Path
@@ -26,8 +26,9 @@ EXPAND_ETC = True
 ITALIC_SENTENCE_QUIRK = False
 TYPST_ENUM = None
 
-# The title page is the print's, not the edition's (EDITION-RULES 6).
-SKIP_DIVISIONS = {"title_page"}
+# The title page, the contents table and the errata are the print's, not the edition's
+# (EDITION-RULES 6); they stay in the TEI as printed.
+SKIP_DIVISIONS = {"title_page", "table_of_contents", "errata"}
 
 # Every gap read on the page images (work/lex-rex/gapread, 2026-12-14): source/gaps.py, written
 # by work/lex-rex/tools/merge_gaps.py. Six stay open (REPORT_NOTES).
@@ -44,14 +45,12 @@ def _roman(n):
 
 
 def LAYOUT(root):
-    """The preface, the table of contents, one file per Question (its printed head set under
-    the file's title; the treatise's printed title over Question I), the errata."""
+    """The preface, one file per Question (its printed head set under
+    the file's title; the treatise's printed title over Question I)."""
     divs = layout.top_divs(root)
     by = {d.get("type"): d for d in divs}
     files = [{"file": "preface.typ", "title": "The Preface",
-              "parts": layout.sections(by["preface"])},
-             {"file": "contents.typ", "title": "The Table of the Contents",
-              "parts": layout.sections(by["table_of_contents"])}]
+              "parts": layout.sections(by["preface"])}]
     text = by["text"]
     for k, q in enumerate(d for d in text if layout.local(d) == "div"):
         sub = [q.find(f"{T}head")]
@@ -59,8 +58,6 @@ def LAYOUT(root):
             sub = [text.find(f"{T}head")] + sub
         files.append({"file": f"question-{k + 1:02d}.typ", "title": f"Question {_roman(k + 1)}",
                       "subtitle": sub, "parts": layout.sections(q)})
-    files.append({"file": "errata.typ", "title": "Errata",
-                  "parts": layout.sections(by["errata"])})
     return files
 
 
@@ -70,11 +67,22 @@ def SKIP_BLOCKS(root):
 
 
 REPORT_NOTES = [
-    "Two gaps stay open: 10 (contents, 'p. 430,43?', the digit not printed in this copy) and 448 "
-    "('Gre?gor.', a blot).",
+    "One gap stays open in the edition: 448 ('Gre?gor.', a blot). (Gap 10, in the contents table, is not "
+    "reproduced.)",
+    "The TCP's 120 unkeyed punctuation marks (char:punc, shown as a black square): 25 are read from the "
+    "OCR witnesses (two or more agree), 95 still stand as a square in the reading text until read on the page "
+    "(work/lex-rex/punct-pending.tsv).",
+    "The 1644 errata are applied in the text as editor emendations (work/lex-rex/errata-applied.md); six "
+    "could not be placed on the page and are listed there.",
     "The archive.org upload of the Google/Oxford copy lacks pp. 4, 7, 38-39, 114-117, 166-167, "
     "246-249, 276-279, 420, 428-431: gaps there are read on the Bodleian's own PDF of the same copy "
     "(dbooks 600075115). Pp. 154-155 and 376-377, a leaf missing from that copy, have only the "
     "TCP's text (keyed from the Thomason copy) and the 1843 reprint (medium at most).",
     "The Oxford copy is the variant with 18 lines of errata (the TCP's Thomason copy has 15).",
 ]
+
+# ./fgb epub / pdf / page (paths from the book folder). Classic only for now (Modern later).
+EPUB = {"title": "Lex, Rex", "author": "Samuel Rutherford",
+        "file": "lex-rex.epub", "front": "ebook-front.html", "cover": "cover.typ",
+        "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
+PRINT = ["lex-rex.typ"]

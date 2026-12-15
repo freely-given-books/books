@@ -1,0 +1,2502 @@
+# Review decisions carried into the enriched TEI
+
+## Please check
+
+- One gap stays open in the edition: 448 ('Gre?gor.', a blot). (Gap 10, in the contents table, is not reproduced.)
+- The TCP's 120 unkeyed punctuation marks (char:punc, shown as a black square): 25 are read from the OCR witnesses (two or more agree), 95 still stand as a square in the reading text until read on the page (work/lex-rex/punct-pending.tsv).
+- The 1644 errata are applied in the text as editor emendations (work/lex-rex/errata-applied.md); six could not be placed on the page and are listed there.
+- The archive.org upload of the Google/Oxford copy lacks pp. 4, 7, 38-39, 114-117, 166-167, 246-249, 276-279, 420, 428-431: gaps there are read on the Bodleian's own PDF of the same copy (dbooks 600075115). Pp. 154-155 and 376-377, a leaf missing from that copy, have only the TCP's text (keyed from the Thomason copy) and the 1843 reprint (medium at most).
+- The Oxford copy is the variant with 18 lines of errata (the TCP's Thomason copy has 15).
+
+| kind | count |
+| --- | --- |
+| punctuation | 1913 |
+| italic | 978 |
+| emendation | 496 |
+| spelling | 79 |
+| spacing | 64 |
+| gap | 9 |
+| note | 2 |
+| grammar | 1 |
+
+## gap
+
+- [question-06.typ note] Places, Esa.62. 3. Ps.21.3. spoken → Places, Isa 62:3. Ps 21:3 spoken
+- [question-19.typ] holderh → holdeth
+- [question-20.typ] Majoc → Major
+- [question-20.typ] משטת → משפט
+- [question-26.typ] Isrdel → Israel
+- [question-26.typ] miraeles → miracles
+- [question-32.typ note] Mait → Mart
+- [question-32.typ note] revoltrd → revolted
+- [question-34.typ note] cane → came
+
+## emendation
+
+- [preface.typ] Mat . → Matt
+- [preface.typ] Mat . → Matt
+- [preface.typ] Joh . → John
+- [preface.typ] who → which
+- [preface.typ] Mat . → Matt
+- [preface.typ] Act . → Acts
+- [preface.typ] Act . → Acts
+- [preface.typ] Chron . → Chr
+- [preface.typ] Esa . → Isa
+- [preface.typ] Esa . → Isa
+- [preface.typ] Esa . → Isa
+- [preface.typ] Act . → Acts
+- [preface.typ] Act . → Acts
+- [preface.typ] Act . → Acts
+- [question-02.typ] Psal . → Ps
+- [question-03.typ] Tit . → Titus
+- [question-03.typ] Esay → Isa
+- [question-03.typ] Chron . → Chr
+- [question-03.typ] Chron . → Chr
+- [question-03.typ] . v . → :
+- [question-03.typ] Chronicles → Chr
+- [question-04.typ] King . → Kgs
+- [question-04.typ] King . → Kgs
+- [question-04.typ] King . → Kgs
+- [question-04.typ] Chron . → Chr
+- [question-04.typ] King . → Kgs
+- [question-04.typ] Chron . → Chr
+- [question-04.typ] King . → Kgs
+- [question-04.typ] King . → Kgs
+- [question-05.typ note] King . → Kgs
+- [question-05.typ] Act . → Acts
+- [question-05.typ] Prov → Prov 8:15
+- [question-05.typ] 15 → 
+- [question-05.typ] Psa → 
+- [question-05.typ] 82 → 
+- [question-05.typ] 8 → 
+- [question-05.typ] Chron . → Chr
+- [question-05.typ] King . → Kgs
+- [question-05.typ] King . → Kgs
+- [question-05.typ] Psal . → Ps
+- [question-05.typ] . v . → :
+- [question-05.typ] Psal . → Ps
+- [question-05.typ] Deut . → Deuteronomy
+- [question-05.typ] Chro . → Chr
+- [question-05.typ] Chron . → Chr
+- [question-05.typ] followeth → followeth not
+- [question-05.typ] Exo . → Exod
+- [question-05.typ] King → Kgs
+- [question-05.typ] Esay → Isa
+- [question-05.typ] Esay → Isa
+- [question-05.typ] Exod . → Exodus
+- [question-05.typ] . & → ;
+- [question-05.typ] Jos . → Josh
+- [question-05.typ] Zach . → Zech
+- [question-05.typ] Judges . → Judg
+- [question-06.typ note] Luk . → Luke
+- [question-06.typ] Psal . → Ps
+- [question-06.typ] King . → Kgs
+- [question-06.typ] Psal . → Ps
+- [question-06.typ] Psal . → Ps
+- [question-06.typ] Psal . → Ps
+- [question-06.typ] Psal . → Ps
+- [question-06.typ] . v . → :
+- [question-06.typ] Luk . → Luke
+- [question-06.typ] Psalm → Ps
+- [question-06.typ] Chro . → Chr
+- [question-06.typ] Psalm → Ps
+- [question-06.typ] ver → v
+- [question-06.typ] Cant . → Song
+- [question-06.typ] vers → vv
+- [question-06.typ] Esa . → Isa
+- [question-06.typ] Psal . → Ps
+- [question-06.typ] Psal . → Ps
+- [question-06.typ] Jud . → Judg
+- [question-06.typ] Chron . → Chr
+- [question-06.typ] Psal . → Ps
+- [question-06.typ] Esa . → Isa
+- [question-06.typ] Psal . → Ps
+- [question-06.typ] Pro . → Proverbs
+- [question-07.typ] Chro . → Chr
+- [question-07.typ] Psal . → Ps
+- [question-07.typ] Esay → Isa
+- [question-07.typ] Chap . → Chapter
+- [question-07.typ] Chro . → Chr
+- [question-07.typ] Matth . → Matt
+- [question-07.typ] world → world as
+- [question-07.typ] as → 
+- [question-07.typ] Matth . → Matt
+- [question-08.typ] rest → right
+- [question-08.typ] Psal . → Ps
+- [question-08.typ] King . → Kgs
+- [question-08.typ] Psal . → Ps
+- [question-10.typ] Mat . → Matt
+- [question-10.typ] Eccles . → Eccl
+- [question-10.typ] King . → Kgs
+- [question-10.typ] Levit . → Lev
+- [question-12.typ] Act . → Acts
+- [question-12.typ] Act . → Acts
+- [question-12.typ] Zach . → Zech
+- [question-12.typ] Psal . → Ps
+- [question-13.typ] Psal . → Ps
+- [question-13.typ] Luk . → Luke
+- [question-14.typ note] Chron . → Chr
+- [question-14.typ] Chron . → Chr
+- [question-14.typ] Chron . → Chr
+- [question-14.typ] King . → Kgs
+- [question-14.typ] Eccles . → Eccl
+- [question-14.typ] King . → Kgs
+- [question-14.typ] is → in
+- [question-14.typ] Zach . → Zech
+- [question-14.typ] . v . → :
+- [question-14.typ] Esay → Isa
+- [question-14.typ] him → her
+- [question-14.typ] . v . → :
+- [question-14.typ] 2 → 3
+- [question-14.typ] 3 → 4
+- [question-14.typ] King . → Kgs
+- [question-14.typ] 4 → 5
+- [question-14.typ] King . → Kgs
+- [question-14.typ] Chron . → Chr
+- [question-14.typ] Chro . → Chr
+- [question-14.typ] Chro . → Chr
+- [question-14.typ] Eccles . → Eccl
+- [question-14.typ] Zach . → Zech
+- [question-14.typ] King . → Kgs
+- [question-14.typ] Chron . → Chr
+- [question-14.typ] Chron . → Chr
+- [question-14.typ] Chron . → Chr
+- [question-14.typ] . v . → :
+- [question-14.typ] . v . → :
+- [question-14.typ] Psal . → Ps
+- [question-14.typ] Chron . → Chr
+- [question-15.typ] Esa . → Isa
+- [question-15.typ] Jud . → Judg
+- [question-15.typ] . v . → :
+- [question-15.typ] Ezech . → Ezek
+- [question-16.typ] Esa . → Isa
+- [question-16.typ] Chron . → Chr
+- [question-16.typ] Chron . → Chr
+- [question-16.typ] Esa . → Isa
+- [question-16.typ] Esa . → Isa
+- [question-16.typ] Joh . → John
+- [question-16.typ] . v → vv
+- [question-16.typ] Act . → Acts
+- [question-16.typ] Chron . → Chr
+- [question-16.typ] King . → Kgs
+- [question-16.typ] Esa . → Isa
+- [question-16.typ] King . → Kgs
+- [question-16.typ] Esa . → Isa
+- [question-16.typ] . v . → :
+- [question-16.typ] Nehem . → Neh
+- [question-16.typ] Eccles . → Eccl
+- [question-16.typ] King . → Kgs
+- [question-16.typ] King . → Kgs
+- [question-16.typ] Eccles . → Eccl
+- [question-16.typ] Vers . → Verse
+- [question-16.typ] Vers . → Verse
+- [question-16.typ] Isai . → Isa
+- [question-16.typ] Isai . → Isa
+- [question-16.typ] Eccles . → Eccl
+- [question-16.typ] Psal . → Ps
+- [question-16.typ] Psal . → Ps
+- [question-16.typ] Psal . → Ps
+- [question-17.typ] Act . → Acts
+- [question-17.typ] . & → ;
+- [question-17.typ] . & → ;
+- [question-18.typ] Rom . → Romans
+- [question-18.typ] King . → Kgs
+- [question-18.typ] Vers . → Verse
+- [question-18.typ] Vers . → Verse
+- [question-18.typ] Vers . → Verse
+- [question-18.typ] Isai . → Isa
+- [question-18.typ] Isai . → Isa
+- [question-18.typ] Zach . → Zech
+- [question-18.typ] Psal . → Ps
+- [question-18.typ] Joh . → John
+- [question-18.typ] Esay → Isa
+- [question-18.typ] Esa . → Isa
+- [question-18.typ] King . → Kgs
+- [question-18.typ] Esa . → Isa
+- [question-18.typ] . & → ;
+- [question-18.typ] . & → ,
+- [question-19.typ] Psal . → Ps
+- [question-19.typ] Act . → Acts
+- [question-19.typ] Esa . → Isa
+- [question-19.typ] Esa . → Isa
+- [question-19.typ] . v . → :
+- [question-19.typ] Eccles . → Eccl
+- [question-19.typ] Joh . → John
+- [question-19.typ] . v . → :
+- [question-19.typ] Joh . → John
+- [question-19.typ] Joh . → John
+- [question-19.typ] . & → ;
+- [question-19.typ] Esay → Isa
+- [question-19.typ] Esay → Isa
+- [question-19.typ] Esay → Isa
+- [question-19.typ] Tit . → Titus
+- [question-19.typ] Psal . → Ps
+- [question-19.typ] Exo . → Exod
+- [question-19.typ] vers → v
+- [question-19.typ] Joh . → John
+- [question-20.typ] Chron . → Chr
+- [question-20.typ] King . → Kgs
+- [question-20.typ] Chro . → Chr
+- [question-20.typ] Jerem . → Jer
+- [question-20.typ] Isai . → Isa
+- [question-20.typ] Habak . → Hab
+- [question-20.typ] Levit . → Lev
+- [question-20.typ] Chron . → Chr
+- [question-20.typ] Jerem . → Jer
+- [question-20.typ] Eccles . → Eccl
+- [question-20.typ] Jerem . → Jer
+- [question-20.typ] Jerem . → Jer
+- [question-20.typ] Joh . → John
+- [question-20.typ] Act . → Acts
+- [question-20.typ] Chro . → Chr
+- [question-20.typ] Psal . → Ps
+- [question-20.typ] Zach . → Zech 3:
+- [question-20.typ] 3 → 
+- [question-20.typ] Chro . → Chr
+- [question-20.typ] . Chron . → Chr
+- [question-20.typ] Chro . → Chr
+- [question-20.typ] Esay → Isa
+- [question-20.typ] . Chro . → Chr
+- [question-20.typ] Esay → Isa
+- [question-20.typ] Joh . → John
+- [question-20.typ] Chro . → Chr
+- [question-20.typ] Deut . → Deuteronomy
+- [question-20.typ] Esay → Isaiah
+- [question-20.typ] re - → are
+- [question-20.typ] Exo . → Exod
+- [question-20.typ] King . → Kgs
+- [question-20.typ] King . → Kgs
+- [question-20.typ] Chro . → Chr
+- [question-20.typ] Ezech . → Ezek
+- [question-21.typ] King → Kgs
+- [question-21.typ] Ezech . → Ezek
+- [question-21.typ] Esa . → Isa
+- [question-21.typ] Chron . → Chr
+- [question-21.typ] Chron . → Chr
+- [question-21.typ] Chron . → Chr
+- [question-21.typ] Esa . → Isa
+- [question-21.typ] Chron . → Chr
+- [question-21.typ] Chron . → Chr
+- [question-21.typ] Chron . → Chr
+- [question-21.typ] King . → Kgs
+- [question-21.typ] King . → Kgs
+- [question-21.typ] Genes . → Gen
+- [question-21.typ] Jud . → Judg
+- [question-21.typ] Rom . → Romans
+- [question-22.typ] nor → were
+- [question-22.typ] Revel . → Rev
+- [question-22.typ] ver → v
+- [question-22.typ] Chro . → Chr
+- [question-22.typ] Matth . → Matt
+- [question-22.typ] Chro . → Chr
+- [question-22.typ] Psal . → Ps
+- [question-22.typ] Chron . → Chr
+- [question-22.typ] Chro . → Chr
+- [question-22.typ] Act . → Acts
+- [question-22.typ] Esay → Isa
+- [question-23.typ note] Mar . → Mark
+- [question-23.typ] Chron . → Chr
+- [question-23.typ] Ezech . → Ezek
+- [question-23.typ] . v . → :
+- [question-23.typ] . v . → :
+- [question-23.typ] . v . → :
+- [question-23.typ] Psalm → Ps
+- [question-23.typ] by → 
+- [question-23.typ] Chron . → Chr
+- [question-24.typ] Psal . → Ps
+- [question-25.typ] Chron . → Chr
+- [question-25.typ] v . → 
+- [question-25.typ] . v . → :
+- [question-25.typ] far → far as
+- [question-25.typ] Psal . → Ps
+- [question-26.typ note] Psa . → Ps
+- [question-26.typ] Matth . → Matt
+- [question-26.typ] Matth . → Matt
+- [question-26.typ] . v . → :
+- [question-26.typ] Chron . → Chr
+- [question-26.typ] King . → Kgs
+- [question-26.typ] King . → Kgs
+- [question-26.typ] King . → Kgs
+- [question-26.typ] Jud . → Judg
+- [question-26.typ] Chron . → Chr
+- [question-26.typ] Matth . → Matt
+- [question-26.typ] Esay → Isa
+- [question-26.typ] come → 
+- [question-26.typ] Rom . → Romans
+- [question-26.typ] Num . → Numbers
+- [question-26.typ] Chro . → Chr
+- [question-26.typ] Levit . → Lev
+- [question-26.typ] Psal . → Ps
+- [question-26.typ] Psal . → Psalm
+- [question-26.typ] Revel . → Rev
+- [question-26.typ] Esa . → Isa
+- [question-26.typ] King . → Kgs
+- [question-26.typ] Chron . → Chr
+- [question-26.typ] Chron . → Chr
+- [question-26.typ] Chron . → Chr
+- [question-26.typ] Jerem . → Jer
+- [question-26.typ] Ezr . → Ezra
+- [question-26.typ] Chron . → Chr
+- [question-26.typ] Esay → Isa
+- [question-27.typ] Chron . → Chr
+- [question-27.typ] Ps . → Psalm
+- [question-27.typ] Esay → Isa
+- [question-27.typ] Esay → Isa
+- [question-27.typ] Chron . → Chr
+- [question-28.typ] Num . → Numbers
+- [question-28.typ] Chron . → Chr
+- [question-28.typ] Rom . → Romans
+- [question-28.typ] Mat . → Matt
+- [question-28.typ] 2 → 
+- [question-29.typ] Rom . → Romans
+- [question-29.typ] Jud . → Judg
+- [question-29.typ] Act . → Acts
+- [question-29.typ] Jud . → Judg
+- [question-29.typ] Act . → Acts
+- [question-29.typ] . & → ;
+- [question-29.typ] Rom . → Romans
+- [question-30.typ] Psal . → Ps
+- [question-30.typ] Psal . → Ps
+- [question-30.typ] Chro . → Chr
+- [question-30.typ] Joh . → John
+- [question-30.typ] Mat . → Matt
+- [question-30.typ] Joh . → John
+- [question-30.typ] Joh . → John
+- [question-30.typ] Mat . → Matt
+- [question-30.typ] Mat . → Matt
+- [question-30.typ] Psal . → Ps
+- [question-30.typ] Joh . → John
+- [question-30.typ] Joh . → John
+- [question-30.typ] Joh . → John
+- [question-30.typ] Joh . → John
+- [question-30.typ] Mar . → Mark
+- [question-30.typ] Mat . → Matt
+- [question-30.typ] Joh . → John
+- [question-30.typ] Revel . → Rev
+- [question-30.typ] Mat . → Matt
+- [question-30.typ] Revel . → Rev
+- [question-30.typ] Mat . → Matt
+- [question-30.typ] Mat . → Matt
+- [question-30.typ] Luk . → Luke
+- [question-30.typ] Tit . → Titus
+- [question-30.typ] Ephes . → Eph
+- [question-30.typ] Rom . → Romans
+- [question-30.typ] Rom . → Romans
+- [question-30.typ] ex cito → exercito
+- [question-30.typ] Mat . → Matt
+- [question-30.typ] Mat . → Matthew
+- [question-31.typ] Psal . → Ps
+- [question-31.typ] Esa . → Isa
+- [question-31.typ] Psal . → Ps
+- [question-31.typ] Ephes . → Eph
+- [question-31.typ] Ephes . → Eph
+- [question-31.typ] King . → Kgs
+- [question-31.typ] Chron . → Chr
+- [question-31.typ] Chro . → Chr
+- [question-32.typ] Chron . → Chr
+- [question-32.typ] ver → v
+- [question-32.typ] . ver → v
+- [question-32.typ] . ver → v
+- [question-32.typ] . ver → v
+- [question-32.typ] ver → v
+- [question-32.typ] ver → v
+- [question-32.typ] ver → v
+- [question-32.typ] ver → vv
+- [question-32.typ] Chron . → Chr
+- [question-32.typ] not → 
+- [question-32.typ] Chron . → Chr
+- [question-32.typ] Chron . → Chr
+- [question-33.typ] Rom . → Romans
+- [question-33.typ] Chron . → Chr
+- [question-33.typ] Numb . → Num
+- [question-33.typ] Tit . → Titus
+- [question-33.typ] Psal . → Psalm
+- [question-33.typ] Chron . → Chr
+- [question-33.typ] ver → v
+- [question-33.typ] Psal . → Ps
+- [question-34.typ note] Luk . → Luke
+- [question-34.typ] Exod → Exod 20:12
+- [question-34.typ] 12 → 
+- [question-34.typ] Levit → 
+- [question-34.typ] 19 → 
+- [question-34.typ] 32 → 
+- [question-34.typ] Esther → 
+- [question-34.typ] 1 → 
+- [question-34.typ] 20 → 
+- [question-34.typ] Math . → Matt
+- [question-34.typ] Psal . → Ps
+- [question-34.typ] Levit . → Lev
+- [question-34.typ] Eccles . → Eccl
+- [question-34.typ] King . → Kgs
+- [question-34.typ] Ezech . → Ezek
+- [question-34.typ] Psal . → Ps
+- [question-34.typ] Psal . → Ps
+- [question-34.typ] Psal . → Ps
+- [question-34.typ] Psa . → Ps
+- [question-34.typ] Jud . → Judg
+- [question-34.typ] Act . → Acts
+- [question-34.typ] Tit . → Titus
+- [question-34.typ] King . → Kgs
+- [question-34.typ] King . → Kgs
+- [question-34.typ] Ephes . → Eph
+- [question-34.typ] Zach . → Zech
+- [question-34.typ] Math . → Matt
+- [question-34.typ] Math . → Matt
+- [question-34.typ] Luk . → Luke
+- [question-34.typ] Joh . → John
+- [question-34.typ] Act . → Acts
+- [question-34.typ] Esa . → Isa
+- [question-34.typ] Esa . → Isa
+- [question-34.typ] ver → vv
+- [question-34.typ] Esay → Isa
+- [question-35.typ] Luk . → Luke
+- [question-36.typ] Judges . → Judg
+- [question-36.typ] Numb . → Num
+- [question-36.typ] ver → v
+- [question-36.typ] Deu . → Deut
+- [question-36.typ] Deu . → Deut
+- [question-36.typ] . v → vv
+- [question-36.typ] Deu . → Deut
+- [question-36.typ] King . → Kgs
+- [question-36.typ] Esay → Isa
+- [question-36.typ] Psal . → Ps
+- [question-36.typ] re - man → remain
+- [question-36.typ] Chron . → Chr
+- [question-36.typ] Chron . → Chr
+- [question-36.typ] King . → Kgs
+- [question-36.typ] King . → Kgs
+- [question-36.typ] Chron . → Chr
+- [question-36.typ] Luk . → Luke
+- [question-36.typ] Chron . → Chr
+- [question-37.typ] Levit . → Lev
+- [question-37.typ] Thes . → Thess
+- [question-37.typ] Math . → Matt
+- [question-37.typ] King . → Kgs
+- [question-37.typ] Eccles . → Eccl
+- [question-37.typ] Chron . → Chr
+- [question-37.typ] Numb . → Num
+- [question-37.typ] Joh . → John
+- [question-39.typ] Chro . → Chr
+- [question-39.typ] Psal . → Ps
+- [question-39.typ] Ezech . → Ezek
+- [question-39.typ] Esa . → Isa
+- [question-39.typ] Ephes . → Eph
+- [question-40.typ] King . → Kgs
+- [question-40.typ] Gal . → Galatians
+- [question-40.typ] Psa . → Ps
+- [question-40.typ] Chro . → Chr
+- [question-40.typ] Eccles . → Eccl
+- [question-40.typ] Numb . → Num
+- [question-40.typ] Deut . → Deuteronomy
+- [question-41.typ] Revel . → Rev
+- [question-41.typ] Rom . → Romans
+- [question-42.typ] Joh . → John
+- [question-42.typ] Math . → Matt
+- [question-42.typ] Joh . → John
+- [question-42.typ] Revel . → Rev
+- [question-42.typ] Thes . → Thess
+- [question-42.typ] Isai . → Isa
+- [question-42.typ] Revel . → Rev
+- [question-42.typ] Matth . → Matt
+- [question-42.typ] Thes . → Thess
+- [question-42.typ] Isai . → Isa
+- [question-42.typ] Chron . → Chr
+- [question-42.typ] Sam . → Samuel
+- [question-42.typ] . v . → :
+- [question-42.typ] Act . → Acts
+- [question-42.typ] Prov . → Proverbs
+- [question-43.typ note] sive → suae
+- [question-43.typ] from → or
+- [question-43.typ] Act . → Acts
+- [question-43.typ] Act . → Acts
+- [question-43.typ] Act . → Acts
+- [question-43.typ] Deut . → Deuteronomy
+- [question-43.typ] Act . → Acts
+- [question-43.typ] Act . → Acts
+- [question-43.typ] Act . → Acts
+- [question-43.typ] Most lawful → fully
+- [question-43.typ] 15 → 1
+- [question-43.typ] Ephes . → Eph
+- [question-43.typ] Chro . → Chr
+- [question-43.typ] Psal . → Ps
+- [question-43.typ] Psal . → Ps
+- [question-43.typ] . v . → :
+- [question-43.typ] Act . → Acts
+- [question-43.typ] being → was
+- [question-43.typ] Act . → Acts
+- [question-43.typ] Act . → Acts
+- [question-44.typ] Tit . → Titus
+- [question-44.typ] Chro . → Chr
+- [question-44.typ] Vers . → Verse
+- [question-44.typ] Luk . → Luke
+
+## grammar
+
+- aimeth → owneth
+
+## punctuation
+
+- [preface.typ] . → :
+- [preface.typ] . → :
+- [preface.typ] . → 
+- [preface.typ] . → :
+- [preface.typ] . → 
+- [preface.typ] . → :
+- [preface.typ] . → :
+- [preface.typ] . → 
+- [preface.typ] . → :
+- [preface.typ] . → :
+- [preface.typ] . → 
+- [preface.typ] . → 
+- [preface.typ] . → :
+- [preface.typ] . → 
+- [preface.typ] . → :
+- [preface.typ] . → 
+- [preface.typ] . → :
+- [preface.typ] . → 
+- [preface.typ] . → :
+- [preface.typ] . → 
+- [preface.typ] . → :
+- [preface.typ] . → :
+- [preface.typ] . → :
+- [preface.typ] . → :
+- [question-01.typ] . → 
+- [question-01.typ] . → 
+- [question-01.typ] . → :
+- [question-01.typ] . → 
+- [question-01.typ] . → :
+- [question-01.typ] ▪ → ,
+- [question-02.typ note] . → 
+- [question-02.typ] . → 
+- [question-02.typ] . → :
+- [question-02.typ] . → 
+- [question-02.typ] . → :
+- [question-02.typ] . → :
+- [question-02.typ] . → 
+- [question-02.typ] . → :
+- [question-02.typ] . → 
+- [question-02.typ] . → :
+- [question-02.typ] . → 
+- [question-02.typ] . → :
+- [question-03.typ note] . → 
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → :
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] . → :
+- [question-03.typ] . → 
+- [question-03.typ] ▪ → ,
+- [question-04.typ note] . → 
+- [question-04.typ note] . → 
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-04.typ] . → :
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-04.typ] . → :
+- [question-04.typ] . → 
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-04.typ] . → :
+- [question-04.typ] . → :
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-04.typ] . → 
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-04.typ] . → 
+- [question-04.typ] . → 
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-04.typ] . → 
+- [question-04.typ] . → :
+- [question-05.typ note] . → 
+- [question-05.typ note] . → :
+- [question-05.typ note] . → 
+- [question-05.typ note] . → :
+- [question-05.typ note] . → 
+- [question-05.typ note] . → :
+- [question-05.typ note] . → 
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → . Ps 82:
+- [question-05.typ] . → 
+- [question-05.typ] . → 
+- [question-05.typ] . → 
+- [question-05.typ] . → 
+- [question-05.typ] . → n
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → :
+- [question-05.typ] ▪ → ,
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → 
+- [question-05.typ] . → 
+- [question-05.typ] . → 
+- [question-05.typ] . → 
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → :
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → :
+- [question-05.typ] . → :
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → :
+- [question-05.typ] , → :
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-05.typ] . → 
+- [question-05.typ] . → :
+- [question-06.typ note] . → 
+- [question-06.typ note] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → 
+- [question-06.typ] . → 
+- [question-06.typ] ▪ → ,
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → 
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → 
+- [question-06.typ] . → 
+- [question-06.typ] . → :
+- [question-06.typ] . → :
+- [question-07.typ note] . → 
+- [question-07.typ note] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → :
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → 
+- [question-07.typ] . → 
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → :
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → 
+- [question-07.typ] . → :
+- [question-07.typ] . → :
+- [question-08.typ] . → 
+- [question-08.typ] . → :
+- [question-08.typ] . → 
+- [question-08.typ] . → :
+- [question-08.typ] . → 
+- [question-08.typ] . → :
+- [question-08.typ] . → 
+- [question-08.typ] . → :
+- [question-08.typ] . → :
+- [question-08.typ] . → 
+- [question-08.typ] . → :
+- [question-08.typ] . → :
+- [question-08.typ] . → 
+- [question-08.typ] . → :
+- [question-08.typ] . → :
+- [question-09.typ] . → 
+- [question-09.typ] . → :
+- [question-09.typ] . → 
+- [question-09.typ] . → :
+- [question-09.typ] . → 
+- [question-09.typ] . → :
+- [question-10.typ note] . → 
+- [question-10.typ note] . → 
+- [question-10.typ] . → 
+- [question-10.typ] . → :
+- [question-10.typ] . → 
+- [question-10.typ] . → :
+- [question-10.typ] . → 
+- [question-10.typ] . → :
+- [question-10.typ] . → 
+- [question-10.typ] . → :
+- [question-10.typ] . → 
+- [question-10.typ] . → :
+- [question-10.typ] . → 
+- [question-10.typ] . → :
+- [question-10.typ] . → :
+- [question-10.typ] . → 
+- [question-10.typ] . → :
+- [question-10.typ] . → 
+- [question-10.typ] . → 
+- [question-11.typ] . → 
+- [question-11.typ] . → :
+- [question-12.typ note] . → 
+- [question-12.typ note] . → :
+- [question-12.typ] . → :
+- [question-12.typ] . → :
+- [question-12.typ] . → 
+- [question-12.typ] . → :
+- [question-12.typ] . → :
+- [question-12.typ] . → 
+- [question-12.typ] . → :
+- [question-12.typ] . → 
+- [question-12.typ] . → :
+- [question-12.typ] . → 
+- [question-12.typ] . → :
+- [question-12.typ] . → 
+- [question-12.typ] . → :
+- [question-12.typ] ▪ → ?
+- [question-13.typ] . → 
+- [question-13.typ] . → :
+- [question-13.typ] . → :
+- [question-13.typ] . → 
+- [question-13.typ] . → :
+- [question-13.typ] . → 
+- [question-13.typ] . → :
+- [question-13.typ] . → 
+- [question-13.typ] ▪ → :
+- [question-13.typ] . → :
+- [question-13.typ] . → 
+- [question-13.typ] . → 
+- [question-14.typ note] . → 
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → 
+- [question-14.typ] . → 
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → 
+- [question-14.typ] . → 
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → :
+- [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-15.typ] . → :
+- [question-15.typ] . → :
+- [question-15.typ] . → 
+- [question-15.typ] . → :
+- [question-15.typ] . → 
+- [question-15.typ] . → :
+- [question-15.typ] . → 
+- [question-15.typ] . → :
+- [question-15.typ] . → 
+- [question-15.typ] . → 
+- [question-15.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → 
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-17.typ] ▪ → ;
+- [question-17.typ] . → 
+- [question-17.typ] . → 
+- [question-17.typ] . → :
+- [question-17.typ] . → 
+- [question-17.typ] . → :
+- [question-17.typ] . → 
+- [question-17.typ] . → 
+- [question-17.typ] . → :
+- [question-17.typ] . → :
+- [question-17.typ] . → :
+- [question-18.typ note] . → 
+- [question-18.typ note] , → :
+- [question-18.typ note] . → 
+- [question-18.typ note] . → 
+- [question-18.typ note] . → 
+- [question-18.typ note] . → 
+- [question-18.typ note] . → :
+- [question-18.typ note] . → 
+- [question-18.typ note] . → :
+- [question-18.typ note] . → 
+- [question-18.typ note] . → 
+- [question-18.typ note] . → 
+- [question-18.typ note] . → 
+- [question-18.typ note] . → 
+- [question-18.typ note] , → :
+- [question-18.typ note] . → 
+- [question-18.typ note] . → 
+- [question-18.typ note] . → 
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] , → :
+- [question-18.typ] . → 
+- [question-18.typ] . → 
+- [question-18.typ] . → 
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → ,
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → 
+- [question-18.typ] . → 
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → 
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → :
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → :
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → :
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] ▪ → ,
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-19.typ] . → :
+- [question-19.typ] . → :
+- [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → 
+- [question-19.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] , → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] , → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
+- [question-20.typ] ▪ → ,
+- [question-21.typ note] . → 
+- [question-21.typ note] . → :
+- [question-21.typ note] . → 
+- [question-21.typ note] . → 
+- [question-21.typ note] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] , → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → :
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → :
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → :
+- [question-21.typ] . → :
+- [question-21.typ] . → :
+- [question-21.typ] . → :
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → :
+- [question-21.typ] . → 
+- [question-21.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → :
+- [question-22.typ] . → :
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] ▪ → ,
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → :
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] , → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → :
+- [question-22.typ] . → 
+- [question-22.typ] . → :
+- [question-22.typ] . → :
+- [question-22.typ] . → :
+- [question-23.typ note] . → 
+- [question-23.typ note] . → :
+- [question-23.typ note] . → 
+- [question-23.typ note] . → :
+- [question-23.typ note] . → 
+- [question-23.typ note] . → :
+- [question-23.typ note] . → 
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → 
+- [question-23.typ] ▪ → ,
+- [question-23.typ] . → 
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → 
+- [question-23.typ] . → :
+- [question-23.typ] . → :
+- [question-24.typ] . → 
+- [question-24.typ] . → 
+- [question-24.typ] . → :
+- [question-24.typ] . → 
+- [question-24.typ] . → :
+- [question-24.typ] . → :
+- [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → :
+- [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → 
+- [question-25.typ] . → 
+- [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → 
+- [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → 
+- [question-25.typ] . → 
+- [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → :
+- [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] ▪ → ,
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] ▪ → ;
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] ▪ → ,
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] ▪ → ,
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → 
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] ▪ → ,
+- [question-26.typ] ▪ → ,
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-27.typ] . → 
+- [question-27.typ] . → :
+- [question-27.typ] . → :
+- [question-27.typ] . → 
+- [question-27.typ] . → :
+- [question-27.typ] . → 
+- [question-27.typ] . → :
+- [question-27.typ] . → :
+- [question-27.typ] . → 
+- [question-27.typ] . → :
+- [question-27.typ] . → 
+- [question-27.typ] . → :
+- [question-27.typ] . → :
+- [question-27.typ] . → :
+- [question-27.typ] . → 
+- [question-27.typ] . → :
+- [question-27.typ] . → 
+- [question-27.typ] . → :
+- [question-27.typ] . → 
+- [question-27.typ] . → :
+- [question-27.typ] . → 
+- [question-27.typ] . → :
+- [question-27.typ] . → 
+- [question-27.typ] . → 
+- [question-27.typ] . → :
+- [question-27.typ] . → :
+- [question-27.typ] . → 
+- [question-27.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-28.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-28.typ] . → :
+- [question-28.typ] . → 2:
+- [question-28.typ] . → 
+- [question-28.typ] . → 
+- [question-28.typ] . → :
+- [question-29.typ] . → 
+- [question-29.typ] . → 
+- [question-29.typ] . → 
+- [question-29.typ] . → :
+- [question-29.typ] ▪ → ,
+- [question-29.typ] . → 
+- [question-29.typ] . → 
+- [question-29.typ] . → :
+- [question-29.typ] . → 
+- [question-29.typ] . → :
+- [question-29.typ] . → 
+- [question-29.typ] . → :
+- [question-29.typ] . → :
+- [question-29.typ] . → 
+- [question-29.typ] . → 
+- [question-29.typ] . → 
+- [question-29.typ] . → :
+- [question-29.typ] . → 
+- [question-29.typ] . → :
+- [question-29.typ] . → 
+- [question-29.typ] . → :
+- [question-29.typ] . → 
+- [question-29.typ] . → :
+- [question-29.typ] . → 
+- [question-29.typ] . → 
+- [question-29.typ] . → 
+- [question-29.typ] . → 
+- [question-29.typ] . → 
+- [question-29.typ] . → :
+- [question-29.typ] . → :
+- [question-29.typ] . → 
+- [question-29.typ] . → :
+- [question-29.typ] . → 
+- [question-29.typ] . → 
+- [question-29.typ] . → :
+- [question-29.typ] . → 
+- [question-29.typ] . → :
+- [question-30.typ note] . → 
+- [question-30.typ note] . → :
+- [question-30.typ note] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-30.typ] . → :
+- [question-30.typ] . → 
+- [question-31.typ] . → 
+- [question-31.typ] . → :
+- [question-31.typ] . → :
+- [question-31.typ] . → :
+- [question-31.typ] . → :
+- [question-31.typ] . → :
+- [question-31.typ] . → 
+- [question-31.typ] . → :
+- [question-31.typ] . → 
+- [question-31.typ] . → :
+- [question-31.typ] . → :
+- [question-31.typ] . → :
+- [question-31.typ] . → 
+- [question-31.typ] . → :
+- [question-31.typ] . → 
+- [question-31.typ] . → 
+- [question-31.typ] . → :
+- [question-31.typ] . → 
+- [question-31.typ] . → :
+- [question-31.typ] . → 
+- [question-31.typ] . → :
+- [question-31.typ] . → 
+- [question-31.typ] . → :
+- [question-31.typ] . → 
+- [question-31.typ] . → :
+- [question-31.typ] . → :
+- [question-31.typ] . → :
+- [question-31.typ] . → :
+- [question-31.typ] . → 
+- [question-31.typ] . → :
+- [question-31.typ] . → 
+- [question-31.typ] . → :
+- [question-32.typ note] . → 
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → :
+- [question-32.typ] ▪ → ,
+- [question-32.typ] . → 
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → 
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → :
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → :
+- [question-32.typ] . → 
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-32.typ] . → 
+- [question-32.typ] . → 
+- [question-32.typ] . → :
+- [question-33.typ note] . → 
+- [question-33.typ note] . → 
+- [question-33.typ note] . → 
+- [question-33.typ note] . → 
+- [question-33.typ note] . → 
+- [question-33.typ note] . → :
+- [question-33.typ] . → 
+- [question-33.typ] . → :
+- [question-33.typ] . → 
+- [question-33.typ] . → 
+- [question-33.typ] . → 
+- [question-33.typ] . → :
+- [question-33.typ] . → 
+- [question-33.typ] . → :
+- [question-33.typ] . → :
+- [question-33.typ] . → 
+- [question-33.typ] . → :
+- [question-33.typ] . → 
+- [question-33.typ] . → :
+- [question-33.typ] . → :
+- [question-33.typ] . → 
+- [question-33.typ] . → 
+- [question-33.typ] . → :
+- [question-33.typ] . → 
+- [question-33.typ] . → 
+- [question-33.typ] . → 
+- [question-33.typ] . → :
+- [question-33.typ] . → 
+- [question-33.typ] . → 
+- [question-33.typ] . → :
+- [question-33.typ] . → :
+- [question-33.typ] . → 
+- [question-33.typ] . → :
+- [question-33.typ] . → 
+- [question-33.typ] . → :
+- [question-33.typ] . → 
+- [question-33.typ] . → :
+- [question-33.typ] . → 
+- [question-33.typ] . → 
+- [question-34.typ note] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → . Lev 19:32. Esth 1:
+- [question-34.typ] . → 
+- [question-34.typ] . → 
+- [question-34.typ] . → 
+- [question-34.typ] . → 
+- [question-34.typ] . → 
+- [question-34.typ] . → 
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-35.typ] . → 
+- [question-35.typ] . → 
+- [question-35.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → :
+- [question-37.typ] . → :
+- [question-37.typ] . → :
+- [question-37.typ] . → 
+- [question-37.typ] . → :
+- [question-37.typ] . → 
+- [question-37.typ] . → :
+- [question-37.typ] . → 
+- [question-37.typ] . → :
+- [question-37.typ] . → 
+- [question-37.typ] . → 
+- [question-37.typ] . → :
+- [question-37.typ] . → :
+- [question-37.typ] . → 
+- [question-37.typ] . → :
+- [question-37.typ] . → :
+- [question-37.typ] . → 
+- [question-37.typ] . → 
+- [question-37.typ] . → :
+- [question-37.typ] . → :
+- [question-37.typ] . → :
+- [question-37.typ] . → 
+- [question-37.typ] . → :
+- [question-37.typ] . → 
+- [question-37.typ] . → 
+- [question-37.typ] . → :
+- [question-37.typ] . → :
+- [question-38.typ] . → 
+- [question-38.typ] . → :
+- [question-38.typ] . → 
+- [question-38.typ] . → :
+- [question-38.typ] ▪ → ,
+- [question-38.typ] ▪ → ,
+- [question-39.typ note] . → :
+- [question-39.typ note] . → 
+- [question-39.typ note] . → :
+- [question-39.typ note] . → 
+- [question-39.typ note] . → :
+- [question-39.typ note] . → 
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] ▪ → ,
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] . → :
+- [question-39.typ] . → :
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] ▪ → ,
+- [question-39.typ] . → 
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] . → :
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] . → :
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] . → :
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-39.typ] . → 
+- [question-39.typ] . → 
+- [question-39.typ] . → 
+- [question-39.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → :
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-40.typ] . → 
+- [question-40.typ] . → :
+- [question-41.typ] . → 
+- [question-41.typ] . → :
+- [question-41.typ] . → :
+- [question-41.typ] . → 
+- [question-41.typ] . → 
+- [question-41.typ] . → 
+- [question-41.typ] . → :
+- [question-41.typ] . → 
+- [question-41.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] ▪ → .
+- [question-43.typ] . → :
+- [question-43.typ] ▪ → ,
+- [question-43.typ] . → :
+- [question-43.typ] . → 
+- [question-43.typ] . → :
+- [question-43.typ] . → 
+- [question-43.typ] . → :
+- [question-43.typ] . → :
+- [question-43.typ] . → 
+- [question-43.typ] . → :
+- [question-43.typ] . → 
+- [question-43.typ] . → :
+- [question-43.typ] . → :
+- [question-43.typ] . → :
+- [question-43.typ] . → 
+- [question-43.typ] . → :
+- [question-43.typ] . → 
+- [question-43.typ] . → :
+- [question-43.typ] . → 
+- [question-43.typ] . → , because he had not the consent of the States:
+- [question-44.typ] . → 
+- [question-44.typ] . → :
+- [question-44.typ] . → :
+- [question-44.typ] . → 
+- [question-44.typ] . → :
+- [question-44.typ] . → 
+- [question-44.typ] . → 
+- [question-44.typ] . → :
+- [question-44.typ] . → :
+- [question-44.typ] . → 
+- [question-44.typ] . → :
+- [question-44.typ] . → 
+- [question-44.typ] . → :
+- [question-44.typ] . → 
+- [question-44.typ] . → :
+- [question-44.typ] . → 
+- [question-44.typ] . → :
+- [question-44.typ] . → 
+- [question-44.typ] . → :
+- [question-44.typ] . → 
+- [question-44.typ] . → :
+
+## spelling
+
+- v → vv (×8)
+- Daniel → Dan (×5)
+- Kings → Kgs (×5)
+- Micah → Mic (×4)
+- Chron → Chr (×3)
+- Esa → Isa (×3)
+- James → Jas (×3)
+- 13 → 13: (×2)
+- 2 → 2: (×2)
+- 3 → 3: (×2)
+- Chro → Chr (×2)
+- Esther → Esth (×2)
+- Hosea → Hos (×2)
+- Romans → Rom (×2)
+- first → fifth (×2)
+- 14 → 14:
+- 16 → 16:
+- 18 → 18:
+- 19 → 19:
+- 5 → 5:
+- 9 → 9:
+- Exodus → Exod
+- Gootius → Grotius
+- Joshua → Josh
+- Judges → Judg
+- Maldorus → Malderus
+- Numb → Num
+- Pre → Pro
+- Psal → Ps
+- Them → Then
+- accidere → occidere
+- breachcs → breaches
+- devide → denude
+- dispute → dispense
+- far → for
+- he → they
+- is → its
+- it → it's
+- iute → iure
+- needless → needful
+- neither → either
+- pawn'd → pawned
+- right → rite
+- sixe → sive
+- traddit → tradidit
+- travel'd → traveled
+- works → worker
+
