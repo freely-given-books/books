@@ -70,8 +70,9 @@ REPORT_NOTES = [
     "One gap stays open in the edition: 448 ('Gre?gor.', a blot). (Gap 10, in the contents table, is not "
     "reproduced.)",
     "The TCP's 120 unkeyed punctuation marks (char:punc, shown as a black square): 25 are read from the "
-    "OCR witnesses (two or more agree), 95 still stand as a square in the reading text until read on the page "
-    "(work/lex-rex/punct-pending.tsv).",
+    "OCR witnesses (two or more agree), the other 95 read on the page images (85 high or medium; 10 by sense, "
+    "low: three on the leaf pp. 376-377 missing from the Oxford copy, the rest in margins cut at the image "
+    "edge), in the reading text only (work/lex-rex/gapread/punct-final.tsv).",
     "The 1644 errata are applied in the text as editor emendations (work/lex-rex/errata-applied.md); six "
     "could not be placed on the page and are listed there.",
     "The archive.org upload of the Google/Oxford copy lacks pp. 4, 7, 38-39, 114-117, 166-167, "

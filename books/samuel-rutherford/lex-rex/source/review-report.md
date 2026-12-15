@@ -3,18 +3,18 @@
 ## Please check
 
 - One gap stays open in the edition: 448 ('Gre?gor.', a blot). (Gap 10, in the contents table, is not reproduced.)
-- The TCP's 120 unkeyed punctuation marks (char:punc, shown as a black square): 25 are read from the OCR witnesses (two or more agree), 95 still stand as a square in the reading text until read on the page (work/lex-rex/punct-pending.tsv).
+- The TCP's 120 unkeyed punctuation marks (char:punc, shown as a black square): 25 are read from the OCR witnesses (two or more agree), the other 95 read on the page images (85 high or medium; 10 by sense, low: three on the leaf pp. 376-377 missing from the Oxford copy, the rest in margins cut at the image edge), in the reading text only (work/lex-rex/gapread/punct-final.tsv).
 - The 1644 errata are applied in the text as editor emendations (work/lex-rex/errata-applied.md); six could not be placed on the page and are listed there.
 - The archive.org upload of the Google/Oxford copy lacks pp. 4, 7, 38-39, 114-117, 166-167, 246-249, 276-279, 420, 428-431: gaps there are read on the Bodleian's own PDF of the same copy (dbooks 600075115). Pp. 154-155 and 376-377, a leaf missing from that copy, have only the TCP's text (keyed from the Thomason copy) and the 1843 reprint (medium at most).
 - The Oxford copy is the variant with 18 lines of errata (the TCP's Thomason copy has 15).
 
 | kind | count |
 | --- | --- |
-| punctuation | 1913 |
+| punctuation | 2000 |
 | italic | 978 |
-| emendation | 496 |
+| emendation | 504 |
 | spelling | 79 |
-| spacing | 64 |
+| spacing | 75 |
 | gap | 9 |
 | note | 2 |
 | grammar | 1 |
@@ -84,6 +84,8 @@
 - [question-05.typ] Esay → Isa
 - [question-05.typ] Esay → Isa
 - [question-05.typ] Exod . → Exodus
+- [question-05.typ] Rom → Rom 9
+- [question-05.typ] 9 ▪ → 
 - [question-05.typ] . & → ;
 - [question-05.typ] Jos . → Josh
 - [question-05.typ] Zach . → Zech
@@ -133,7 +135,7 @@
 - [question-12.typ] Act . → Acts
 - [question-12.typ] Zach . → Zech
 - [question-12.typ] Psal . → Ps
-- [question-13.typ] Psal . → Ps
+- [question-13.typ] Psal → 
 - [question-13.typ] Luk . → Luke
 - [question-14.typ note] Chron . → Chr
 - [question-14.typ] Chron . → Chr
@@ -230,6 +232,7 @@
 - [question-19.typ] Esay → Isa
 - [question-19.typ] Esay → Isa
 - [question-19.typ] Tit . → Titus
+- [question-19.typ] Ferdinan ▪ → Ferdinand
 - [question-19.typ] Psal . → Ps
 - [question-19.typ] Exo . → Exod
 - [question-19.typ] vers → v
@@ -382,6 +385,8 @@
 - [question-30.typ] Ephes . → Eph
 - [question-30.typ] Rom . → Romans
 - [question-30.typ] Rom . → Romans
+- [question-30.typ] Sam → Sam 8
+- [question-30.typ] 8 ▪ → 
 - [question-30.typ] ex cito → exercito
 - [question-30.typ] Mat . → Matt
 - [question-30.typ] Mat . → Matthew
@@ -406,6 +411,7 @@
 - [question-32.typ] not → 
 - [question-32.typ] Chron . → Chr
 - [question-32.typ] Chron . → Chr
+- [question-33.typ note] reason ▪ → reasons
 - [question-33.typ] Rom . → Romans
 - [question-33.typ] Chron . → Chr
 - [question-33.typ] Numb . → Num
@@ -449,7 +455,7 @@
 - [question-34.typ] Esa . → Isa
 - [question-34.typ] ver → vv
 - [question-34.typ] Esay → Isa
-- [question-35.typ] Luk . → Luke
+- [question-35.typ] ▪ Luk . → , Luke
 - [question-36.typ] Judges . → Judg
 - [question-36.typ] Numb . → Num
 - [question-36.typ] ver → v
@@ -466,6 +472,8 @@
 - [question-36.typ] King . → Kgs
 - [question-36.typ] King . → Kgs
 - [question-36.typ] Chron . → Chr
+- [question-36.typ] Sam → Sam 10
+- [question-36.typ] 10 ▪ → 
 - [question-36.typ] Luk . → Luke
 - [question-36.typ] Chron . → Chr
 - [question-37.typ] Levit . → Lev
@@ -566,6 +574,7 @@
 - [question-01.typ] . → 
 - [question-01.typ] . → :
 - [question-01.typ] ▪ → ,
+- [question-01.typ] ▪ → ,
 - [question-02.typ note] . → 
 - [question-02.typ] . → 
 - [question-02.typ] . → :
@@ -579,10 +588,12 @@
 - [question-02.typ] . → 
 - [question-02.typ] . → :
 - [question-03.typ note] . → 
+- [question-03.typ note] ▪ → .
 - [question-03.typ] . → 
 - [question-03.typ] . → :
 - [question-03.typ] . → 
 - [question-03.typ] . → :
+- [question-03.typ] ▪ → ,
 - [question-03.typ] . → 
 - [question-03.typ] . → :
 - [question-03.typ] . → 
@@ -614,6 +625,7 @@
 - [question-03.typ] ▪ → ,
 - [question-04.typ note] . → 
 - [question-04.typ note] . → 
+- [question-04.typ note] ▪ → 
 - [question-04.typ] . → 
 - [question-04.typ] . → :
 - [question-04.typ] . → 
@@ -646,6 +658,8 @@
 - [question-04.typ] . → :
 - [question-04.typ] . → 
 - [question-04.typ] . → 
+- [question-04.typ] ▪ → 
+- [question-04.typ] ▪ → ,
 - [question-04.typ] . → 
 - [question-04.typ] . → :
 - [question-04.typ] . → 
@@ -719,7 +733,6 @@
 - [question-05.typ] . → :
 - [question-05.typ] . → :
 - [question-05.typ] . → 
-- [question-05.typ] . → 
 - [question-05.typ] . → :
 - [question-05.typ] . → :
 - [question-05.typ] , → :
@@ -730,8 +743,10 @@
 - [question-05.typ] . → :
 - [question-05.typ] . → 
 - [question-05.typ] . → :
+- [question-06.typ note] ▪ → ,
 - [question-06.typ note] . → 
 - [question-06.typ note] . → :
+- [question-06.typ note] ▪ → .
 - [question-06.typ] . → 
 - [question-06.typ] . → :
 - [question-06.typ] . → 
@@ -818,6 +833,8 @@
 - [question-06.typ] . → 
 - [question-06.typ] . → :
 - [question-06.typ] . → :
+- [question-06.typ] ▪ → 
+- [question-06.typ] ▪ → .
 - [question-06.typ] . → :
 - [question-06.typ] . → 
 - [question-06.typ] . → 
@@ -874,7 +891,11 @@
 - [question-07.typ] . → :
 - [question-07.typ] . → 
 - [question-07.typ] . → :
+- [question-07.typ] ▪ → 
 - [question-07.typ] . → :
+- [question-08.typ note] ▪ → .
+- [question-08.typ note] ▪ → ,
+- [question-08.typ] ▪ → 
 - [question-08.typ] . → 
 - [question-08.typ] . → :
 - [question-08.typ] . → 
@@ -886,16 +907,20 @@
 - [question-08.typ] . → :
 - [question-08.typ] . → 
 - [question-08.typ] . → :
+- [question-08.typ] ▪ → ,
 - [question-08.typ] . → :
 - [question-08.typ] . → 
 - [question-08.typ] . → :
 - [question-08.typ] . → :
+- [question-09.typ note] ▪ → ,
 - [question-09.typ] . → 
 - [question-09.typ] . → :
 - [question-09.typ] . → 
 - [question-09.typ] . → :
+- [question-09.typ] ▪ → ;
 - [question-09.typ] . → 
 - [question-09.typ] . → :
+- [question-09.typ] ▪ → ,
 - [question-10.typ note] . → 
 - [question-10.typ note] . → 
 - [question-10.typ] . → 
@@ -907,6 +932,7 @@
 - [question-10.typ] . → 
 - [question-10.typ] . → :
 - [question-10.typ] . → 
+- [question-10.typ] ▪ → 
 - [question-10.typ] . → :
 - [question-10.typ] . → 
 - [question-10.typ] . → :
@@ -926,6 +952,7 @@
 - [question-12.typ] . → :
 - [question-12.typ] . → 
 - [question-12.typ] . → :
+- [question-12.typ] ▪ → ,
 - [question-12.typ] . → 
 - [question-12.typ] . → :
 - [question-12.typ] . → 
@@ -935,6 +962,8 @@
 - [question-12.typ] ▪ → ?
 - [question-13.typ] . → 
 - [question-13.typ] . → :
+- [question-13.typ] ▪ → 
+- [question-13.typ] . → . Ps
 - [question-13.typ] . → :
 - [question-13.typ] . → 
 - [question-13.typ] . → :
@@ -985,6 +1014,7 @@
 - [question-14.typ] . → :
 - [question-14.typ] . → 
 - [question-14.typ] . → :
+- [question-14.typ] ▪ → ,
 - [question-14.typ] . → :
 - [question-14.typ] . → 
 - [question-14.typ] . → :
@@ -999,6 +1029,7 @@
 - [question-14.typ] . → 
 - [question-14.typ] . → :
 - [question-14.typ] . → :
+- [question-14.typ] ▪ → .
 - [question-14.typ] . → 
 - [question-14.typ] . → 
 - [question-14.typ] . → 
@@ -1128,7 +1159,9 @@
 - [question-17.typ] . → 
 - [question-17.typ] . → :
 - [question-17.typ] . → 
+- [question-17.typ] ▪ → ,
 - [question-17.typ] . → :
+- [question-17.typ] ▪ → .
 - [question-17.typ] . → 
 - [question-17.typ] . → 
 - [question-17.typ] . → :
@@ -1137,6 +1170,8 @@
 - [question-18.typ note] . → 
 - [question-18.typ note] , → :
 - [question-18.typ note] . → 
+- [question-18.typ note] ▪ → .
+- [question-18.typ note] ▪ → .
 - [question-18.typ note] . → 
 - [question-18.typ note] . → 
 - [question-18.typ note] . → 
@@ -1200,6 +1235,7 @@
 - [question-18.typ] . → :
 - [question-18.typ] . → 
 - [question-18.typ] . → :
+- [question-18.typ] ▪ → ,
 - [question-18.typ] . → :
 - [question-18.typ] . → 
 - [question-18.typ] . → :
@@ -1220,6 +1256,8 @@
 - [question-18.typ] . → :
 - [question-18.typ] . → 
 - [question-18.typ] . → 
+- [question-19.typ note] ▪ → .
+- [question-19.typ note] ▪ → .
 - [question-19.typ] . → 
 - [question-19.typ] . → :
 - [question-19.typ] . → :
@@ -1262,6 +1300,7 @@
 - [question-19.typ] . → :
 - [question-19.typ] . → 
 - [question-19.typ] . → :
+- [question-19.typ] ▪ → ,
 - [question-19.typ] . → 
 - [question-19.typ] . → :
 - [question-19.typ] . → :
@@ -1372,6 +1411,7 @@
 - [question-20.typ] . → :
 - [question-20.typ] . → 
 - [question-20.typ] . → :
+- [question-20.typ] ▪ → ,
 - [question-20.typ] . → 
 - [question-20.typ] . → :
 - [question-20.typ] . → :
@@ -1405,8 +1445,10 @@
 - [question-20.typ] . → :
 - [question-20.typ] . → 
 - [question-20.typ] . → :
+- [question-20.typ] ▪ → ,
 - [question-20.typ] . → 
 - [question-20.typ] . → :
+- [question-20.typ] ▪ → ,
 - [question-20.typ] . → 
 - [question-20.typ] . → :
 - [question-20.typ] . → 
@@ -1582,10 +1624,12 @@
 - [question-22.typ] . → :
 - [question-22.typ] . → :
 - [question-22.typ] . → :
+- [question-23.typ note] ▪ → 
 - [question-23.typ note] . → 
 - [question-23.typ note] . → :
 - [question-23.typ note] . → 
 - [question-23.typ note] . → :
+- [question-23.typ note] ▪ → ?
 - [question-23.typ note] . → 
 - [question-23.typ note] . → :
 - [question-23.typ note] . → 
@@ -1638,12 +1682,15 @@
 - [question-23.typ] . → 
 - [question-23.typ] . → :
 - [question-23.typ] . → :
+- [question-24.typ note] ▪ → .
+- [question-24.typ] ▪ → ;
 - [question-24.typ] . → 
 - [question-24.typ] . → 
 - [question-24.typ] . → :
 - [question-24.typ] . → 
 - [question-24.typ] . → :
 - [question-24.typ] . → :
+- [question-25.typ note] ▪ → .
 - [question-25.typ] . → 
 - [question-25.typ] . → :
 - [question-25.typ] . → :
@@ -1678,6 +1725,8 @@
 - [question-25.typ] . → 
 - [question-25.typ] . → :
 - [question-25.typ] . → :
+- [question-26.typ note] ▪ → ,
+- [question-26.typ note] ▪ → .
 - [question-26.typ] . → 
 - [question-26.typ] . → :
 - [question-26.typ] . → 
@@ -1704,9 +1753,14 @@
 - [question-26.typ] . → :
 - [question-26.typ] . → 
 - [question-26.typ] . → :
+- [question-26.typ] ▪ → .
 - [question-26.typ] . → :
+- [question-26.typ] ▪ → ;
+- [question-26.typ] ▪ → ,
 - [question-26.typ] . → 
 - [question-26.typ] . → :
+- [question-26.typ] ▪ → ;
+- [question-26.typ] ▪ → .
 - [question-26.typ] . → 
 - [question-26.typ] . → 
 - [question-26.typ] . → :
@@ -1723,23 +1777,15 @@
 - [question-26.typ] . → :
 - [question-26.typ] . → 
 - [question-26.typ] . → :
+- [question-26.typ] ▪ → .
 - [question-26.typ] . → 
-- [question-26.typ] . → 
-- [question-26.typ] . → :
-- [question-26.typ] . → 
-- [question-26.typ] . → :
-- [question-26.typ] . → 
+- [question-26.typ] ▪ → :
 - [question-26.typ] . → 
 - [question-26.typ] . → :
 - [question-26.typ] . → 
 - [question-26.typ] . → :
 - [question-26.typ] . → 
-- [question-26.typ] . → :
 - [question-26.typ] . → 
-- [question-26.typ] . → :
-- [question-26.typ] . → 
-- [question-26.typ] . → :
-- [question-26.typ] . → :
 - [question-26.typ] . → :
 - [question-26.typ] . → 
 - [question-26.typ] . → :
@@ -1750,12 +1796,24 @@
 - [question-26.typ] . → 
 - [question-26.typ] . → :
 - [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → 
+- [question-26.typ] . → :
+- [question-26.typ] . → :
+- [question-26.typ] ▪ → ,
 - [question-26.typ] . → 
 - [question-26.typ] . → :
 - [question-26.typ] . → 
 - [question-26.typ] . → :
 - [question-26.typ] . → 
 - [question-26.typ] . → :
+- [question-26.typ] ▪ → ,
 - [question-26.typ] . → 
 - [question-26.typ] . → 
 - [question-26.typ] . → 
@@ -1767,6 +1825,9 @@
 - [question-26.typ] ▪ → ,
 - [question-26.typ] . → :
 - [question-26.typ] . → 
+- [question-27.typ note] ▪ → .
+- [question-27.typ] ▪ → 
+- [question-27.typ] ▪ → .
 - [question-27.typ] . → 
 - [question-27.typ] . → :
 - [question-27.typ] . → :
@@ -1780,11 +1841,14 @@
 - [question-27.typ] . → 
 - [question-27.typ] . → :
 - [question-27.typ] . → :
+- [question-27.typ] ▪ → ,
 - [question-27.typ] . → :
 - [question-27.typ] . → 
 - [question-27.typ] . → :
+- [question-27.typ] ▪ → ,
 - [question-27.typ] . → 
 - [question-27.typ] . → :
+- [question-27.typ] ▪ → .
 - [question-27.typ] . → 
 - [question-27.typ] . → :
 - [question-27.typ] . → 
@@ -1808,6 +1872,8 @@
 - [question-28.typ] . → :
 - [question-28.typ] . → 
 - [question-28.typ] . → :
+- [question-28.typ] ▪ → ,
+- [question-28.typ] ▪ → .
 - [question-28.typ] . → 
 - [question-28.typ] . → :
 - [question-28.typ] . → 
@@ -1820,6 +1886,7 @@
 - [question-28.typ] . → :
 - [question-28.typ] . → 
 - [question-28.typ] . → :
+- [question-28.typ] ▪ → ;
 - [question-28.typ] . → :
 - [question-28.typ] . → 
 - [question-28.typ] . → :
@@ -1854,13 +1921,18 @@
 - [question-29.typ] . → 
 - [question-29.typ] . → 
 - [question-29.typ] . → 
+- [question-29.typ] ▪ → ;
 - [question-29.typ] . → 
 - [question-29.typ] . → 
+- [question-29.typ] ▪ → ,
 - [question-29.typ] . → :
 - [question-29.typ] . → :
+- [question-29.typ] ▪ → :
 - [question-29.typ] . → 
 - [question-29.typ] . → :
+- [question-29.typ] ▪ → ,
 - [question-29.typ] . → 
+- [question-29.typ] ▪ → ,
 - [question-29.typ] . → 
 - [question-29.typ] . → :
 - [question-29.typ] . → 
@@ -1868,6 +1940,7 @@
 - [question-30.typ note] . → 
 - [question-30.typ note] . → :
 - [question-30.typ note] . → 
+- [question-30.typ note] ▪ → ,
 - [question-30.typ] . → 
 - [question-30.typ] . → :
 - [question-30.typ] . → :
@@ -1893,6 +1966,7 @@
 - [question-30.typ] . → :
 - [question-30.typ] . → :
 - [question-30.typ] . → :
+- [question-30.typ] ▪ → ,
 - [question-30.typ] . → :
 - [question-30.typ] . → :
 - [question-30.typ] . → 
@@ -1904,6 +1978,7 @@
 - [question-30.typ] . → :
 - [question-30.typ] . → :
 - [question-30.typ] . → :
+- [question-30.typ] ▪ → ,
 - [question-30.typ] . → :
 - [question-30.typ] . → :
 - [question-30.typ] . → :
@@ -1942,7 +2017,6 @@
 - [question-30.typ] . → 
 - [question-30.typ] . → 
 - [question-30.typ] . → :
-- [question-30.typ] . → 
 - [question-30.typ] . → 
 - [question-30.typ] . → 
 - [question-30.typ] . → :
@@ -1967,6 +2041,7 @@
 - [question-31.typ] . → 
 - [question-31.typ] . → :
 - [question-31.typ] . → 
+- [question-31.typ] ▪ → ,
 - [question-31.typ] . → 
 - [question-31.typ] . → :
 - [question-31.typ] . → 
@@ -1980,11 +2055,13 @@
 - [question-31.typ] . → :
 - [question-31.typ] . → :
 - [question-31.typ] . → :
+- [question-31.typ] ▪ → ,
 - [question-31.typ] . → 
 - [question-31.typ] . → :
 - [question-31.typ] . → 
 - [question-31.typ] . → :
 - [question-32.typ note] . → 
+- [question-32.typ note] ▪ → :
 - [question-32.typ] . → 
 - [question-32.typ] . → :
 - [question-32.typ] . → 
@@ -2063,7 +2140,9 @@
 - [question-33.typ] . → 
 - [question-33.typ] . → 
 - [question-34.typ note] . → :
+- [question-34.typ note] ▪ → 
 - [question-34.typ] . → 
+- [question-34.typ] ▪ → ,
 - [question-34.typ] . → . Lev 19:32. Esth 1:
 - [question-34.typ] . → 
 - [question-34.typ] . → 
@@ -2152,21 +2231,24 @@
 - [question-34.typ] . → :
 - [question-34.typ] . → :
 - [question-34.typ] . → :
+- [question-34.typ] ▪ → ,
 - [question-34.typ] . → :
-- [question-34.typ] . → :
-- [question-34.typ] . → 
-- [question-34.typ] . → :
-- [question-34.typ] . → 
-- [question-34.typ] . → 
+- [question-34.typ] ▪ → ,
 - [question-34.typ] . → :
 - [question-34.typ] . → 
 - [question-34.typ] . → :
 - [question-34.typ] . → 
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
 - [question-34.typ] . → :
 - [question-34.typ] . → :
 - [question-34.typ] . → :
 - [question-34.typ] . → 
 - [question-34.typ] . → :
+- [question-34.typ] ▪ → 
 - [question-34.typ] . → 
 - [question-34.typ] . → :
 - [question-34.typ] . → 
@@ -2190,6 +2272,7 @@
 - [question-35.typ] . → 
 - [question-35.typ] . → 
 - [question-35.typ] . → :
+- [question-35.typ] ▪ → .
 - [question-36.typ] . → 
 - [question-36.typ] . → :
 - [question-36.typ] . → 
@@ -2227,12 +2310,14 @@
 - [question-36.typ] . → 
 - [question-36.typ] . → :
 - [question-36.typ] . → 
-- [question-36.typ] . → 
 - [question-36.typ] . → :
 - [question-36.typ] . → 
 - [question-36.typ] . → 
 - [question-36.typ] . → :
 - [question-36.typ] . → :
+- [question-36.typ] ▪ → .
+- [question-36.typ] ▪ → ,
+- [question-36.typ] ▪ → ,
 - [question-36.typ] . → 
 - [question-36.typ] . → :
 - [question-36.typ] . → 
@@ -2271,6 +2356,7 @@
 - [question-38.typ] . → :
 - [question-38.typ] ▪ → ,
 - [question-38.typ] ▪ → ,
+- [question-39.typ note] ▪ → .
 - [question-39.typ note] . → :
 - [question-39.typ note] . → 
 - [question-39.typ note] . → :
@@ -2279,6 +2365,7 @@
 - [question-39.typ note] . → 
 - [question-39.typ] . → 
 - [question-39.typ] . → :
+- [question-39.typ] ▪ → .
 - [question-39.typ] ▪ → ,
 - [question-39.typ] . → 
 - [question-39.typ] . → :
@@ -2310,10 +2397,12 @@
 - [question-39.typ] . → :
 - [question-39.typ] . → 
 - [question-39.typ] . → :
+- [question-39.typ] ▪ → .
+- [question-39.typ] . → :
+- [question-39.typ] ▪ → ;
+- [question-39.typ] . → 
 - [question-39.typ] . → :
 - [question-39.typ] . → 
-- [question-39.typ] . → :
-- [question-39.typ] . → 
 - [question-39.typ] . → 
 - [question-39.typ] . → 
 - [question-39.typ] . → :
@@ -2330,6 +2419,7 @@
 - [question-40.typ] . → :
 - [question-40.typ] . → 
 - [question-40.typ] . → :
+- [question-40.typ] ▪ → .
 - [question-40.typ] . → 
 - [question-40.typ] . → :
 - [question-40.typ] . → 
@@ -2348,6 +2438,7 @@
 - [question-40.typ] . → :
 - [question-40.typ] . → 
 - [question-40.typ] . → :
+- [question-40.typ] ▪ → .
 - [question-40.typ] . → 
 - [question-40.typ] . → :
 - [question-40.typ] . → 
@@ -2363,8 +2454,11 @@
 - [question-41.typ] . → 
 - [question-41.typ] . → 
 - [question-41.typ] . → :
+- [question-41.typ] ▪ → ,
+- [question-41.typ] ▪ → .
 - [question-41.typ] . → 
 - [question-41.typ] . → :
+- [question-42.typ note] ▪ → .
 - [question-42.typ] . → 
 - [question-42.typ] . → :
 - [question-42.typ] . → 
@@ -2428,6 +2522,7 @@
 - [question-43.typ] . → :
 - [question-43.typ] . → 
 - [question-43.typ] . → , because he had not the consent of the States:
+- [question-44.typ] ▪ → :
 - [question-44.typ] . → 
 - [question-44.typ] . → :
 - [question-44.typ] . → :

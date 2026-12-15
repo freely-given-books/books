@@ -8,7 +8,7 @@ Mr. #emph[Symmons] saith, #emph[That Authority is rooted rather in the Prince,] 
 
 2\. If the King be he who maketh the Law good and just, because he is more such himself, then as the Law cannot crook, and err, nor sin; neither can the King sin, nor break a Law. This is blasphemy, Every man is a lyer; a Law which deserveth the name of a Law, cannot lie.
 
-3\. His ground is, #emph[That there is such majesty in Kings,] #footnote[No necessitie that an unjust will of a King be either done by us, or on us.] #emph[that their will must be done either in us, or on us:] A great untruth. #emph[Achabs] will must neither be #emph[done of Elias,] for he commandeth things unjust; nor yet #emph[on Elias,] for #emph[Elias] fled, and lawfully we may fly Tyrants: and so #emph[Achabs] will in killing #emph[Elias] was not done on him▪
+3\. His ground is, #emph[That there is such majesty in Kings,] #footnote[No necessitie that an unjust will of a King be either done by us, or on us.] #emph[that their will must be done either in us, or on us:] A great untruth. #emph[Achabs] will must neither be #emph[done of Elias,] for he commandeth things unjust; nor yet #emph[on Elias,] for #emph[Elias] fled, and lawfully we may fly Tyrants: and so #emph[Achabs] will in killing #emph[Elias] was not done on him;
 
 #footnote[The King hath no Nomothetick power, his alone.] #emph[Assert.] 2. Nor can it be made good, that the #emph[King] only hath power of making Laws; because his power were then absolute, to inflict penalties on Subjects, without any consent of theirs; and that were a dominion of Masters, who command what they please, and under what paine they please. And the people consenting to be ruled by such a man, they tacitely consent to penalty of laws, because natural reason saith, #emph[An ill-doer should be punished. Florianus in l. Inde. Vasquez, l.] 2. #emph[C.] 55. #emph[N.] 3. Therefore they must have some power in making these laws.
 
@@ -28,7 +28,7 @@ Obi. #emph[Williams] B. Of #emph[Ossory, Vindic. Reg.] \[A Looking-glass for Reb
 
 #emph[Ans.] The reason is not alike:#footnote[The King inferiour to the People.] for all the Knights united cannot make one Lord; and all the Esquires united, cannot make one Knight; but all the People united, made #emph[David] King at #emph[Hebron.] 2. The #emph[King] is above the people, by eminency of derived authority, as a Watchman; and in actual supremacy; and he is inferior to them in fountain-power, as the effect to the cause.
 
-#footnote[Parliaments supplicate not the King, #emph[ex debito] ▪] Object. 2. #emph[The Parliament] (saith #emph[Williams) may not command the King: Why then make they supplications to him, if their Vote be a Law?]
+#footnote[Parliaments supplicate not the King, #emph[ex debito] .] Object. 2. #emph[The Parliament] (saith #emph[Williams) may not command the King: Why then make they supplications to him, if their Vote be a Law?]
 
 #emph[Ans.] They supplicate, #emph[ex decentia,] of decency and connveniency for his place; as a City doth supplicate a Lord Major: but they supplicate not #emph[ex debito,] of obligation, as beggars seek alms: then should they be cyphers. 2. When a Subject oppressed, supplicateth his Soveraigne for justice; the King is obliged by office to give justice: And to hear the oppressed, is not an act of grace and mercy, as to give alms, though it should proceed from mercy in the Prince, Ps 72:13. But an act of Royal debt.
 
