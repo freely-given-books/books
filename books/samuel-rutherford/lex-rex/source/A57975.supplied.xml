@@ -84,5 +84,24 @@
          evidence="p. 444 (scan 431) margin: 'ac delinquentes' (the gaps before are c and d); the print's e looks like c and the TCP keyed it c"/>
     <fix pb="460" before="abiti" tcp="consugi" print="confugi"
          evidence="p. 460 (scan 447) margin: 'confugi-/endi'; the TCP read f as s"/>
+    <!-- 2026-12-15: from the collation against the Bodleian PDF of the Oxford copy (Kraken + Tesseract + the 1843; work/lex-rex/tcp-collate-bod), each read on the PDF page (crops in work/lex-rex/checks/bod2) -->
+    <fix pb="123" before="F. de" tcp="conà." print="cond." after="indebit."
+         evidence="p. 123 (bod 170): 'F. de cond. indebit. cum aliis.'"/>
+    <fix pb="198" before="" tcp="but not" print="validly, but not" after=""
+         evidence="p. 198 (bod 243): 'he doth it validè, validly, but not jure by Law'; the TCP drops 'validly,'"/>
+    <fix pb="200" before="being under" tcp="the" print="that" after="Law of God"
+         evidence="p. 200 (bod 245): 'being under that Law of God, defend themselves'"/>
+    <fix pb="330" before="Protestant Churches of" tcp="the" print="the three Kingdoms, to actuall killing, rather then we be killed, and" after="suff"
+         evidence="p. 330 (bod 343): a whole line the TCP drops: 'of the / three Kingdoms, to actuall killing, rather then we be killed, and / suff[e]r Lawes'; the 1843 has it too"/>
+    <fix pb="334" before="si debitorem" tcp="nicum" print="meum" after=""
+         evidence="p. 334 (bod 347): 'si debitorem meum. ff. de hisque in fraud. credito.'"/>
+    <fix pb="420" before="Authority and power" tcp="of" print="to" after="disarme"
+         evidence="p. 420 (bod 431): 'Authority and power to disarme Papists, to / roote out'"/>
+    <fix pb="429" before="things arbitrary" tcp="ând" print="and" after="indifferent"
+         evidence="p. 429 (bod 440): 'appointing things arbitrary and indifferent'"/>
+    <fix pb="429" before="" tcp="Abiather," print="Abiathar," after="David"
+         evidence="p. 429 (bod 440): 'deposed Abiathar, David' (1 Kings 2:27)"/>
+    <fix pb="450" before="" tcp="So" print="Se" after="majorum consi"
+         evidence="p. 450 (bod 461): 'did sweare, Se majorum consiliis acquieturum'"/>
   </corrections>
 </supplement>
