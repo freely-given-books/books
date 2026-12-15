@@ -25,6 +25,7 @@ DROP_CAP_CASE = True
 EXPAND_ETC = True
 ITALIC_SENTENCE_QUIRK = False
 TYPST_ENUM = None
+OUTLINE_MARKS = True     # the outline marks layout (EDITION-RULES 4)
 
 # The title page, the contents table and the errata are the print's, not the edition's
 # (EDITION-RULES 6); they stay in the TEI as printed.

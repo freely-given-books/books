@@ -13,6 +13,7 @@
 | punctuation | 2000 |
 | italic | 978 |
 | emendation | 504 |
+| level | 447 |
 | spelling | 79 |
 | spacing | 75 |
 | gap | 9 |

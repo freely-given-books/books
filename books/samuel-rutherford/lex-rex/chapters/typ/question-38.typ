@@ -14,38 +14,38 @@ Nothing more unwillingly do I write then one word of this question. It is a dark
 
 #emph[Assert.] 4. A limited and mixed Monarchy,#footnote[A mixed Monarchy, best.] such as is in #emph[Scotland and England,] seem to me the best government, when Parliaments with the King, have the good of all the three. This government hath, 1. Glory, order, unity from a #emph[Monarch,] from the government of the most and wisest it hath safety of counsel, stability, strength; from the influence of the Commons, it hath liberty, priviledges, promptitude of obedience.
 
-#emph[Object.] 1. #emph[There is more power, terrour, and love in one, then in many.]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Object.] 1. #emph[There is more power, terrour, and love in one, then in many.]]]
 
-#emph[Answ.] Not more power, 2. Terrour cometh from sin, and so to nature fallen in sin, in circumstances a Monarchy is best.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answ.] Not more power, 2. Terrour cometh from sin, and so to nature fallen in sin, in circumstances a Monarchy is best.]]
 
-#emph[Object.] 2. #emph[It is more convenient to nature, that one should be Lord then many.]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Object.] 2. #emph[It is more convenient to nature, that one should be Lord then many.]]]
 
-#emph[Answ.] To sinless nature, true, as in a father to many children.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answ.] To sinless nature, true, as in a father to many children.]]
 
-#footnote[#emph[Tolossan. de Rep. l.] 13. #emph[c.] 12.] #emph[Object.] 3 #emph[Monarchies for invention of counsels, execution, concealing of secrets, is above any other government.]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#footnote[#emph[Tolossan. de Rep. l.] 13. #emph[c.] 12.] #emph[Object.] 3 #emph[Monarchies for invention of counsels, execution, concealing of secrets, is above any other government.]]]
 
-#emph[Answ.] That is in some particulars, because sin hath brought darkness on us; so are we all dull of invention, slow in execution, and by reason of the falsness of men, silence is needful, but this is the accidentary state of nature, & otherways there is safety in a multitude of counsellers: one commanding all without following counsel trusteth in his own heart, and is a fool.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answ.] That is in some particulars, because sin hath brought darkness on us; so are we all dull of invention, slow in execution, and by reason of the falsness of men, silence is needful, but this is the accidentary state of nature, & otherways there is safety in a multitude of counsellers: one commanding all without following counsel trusteth in his own heart, and is a fool.]]
 
-#emph[Object.] 4. #emph[A Monarch is above envy, because he hath no equal.]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Object.] 4. #emph[A Monarch is above envy, because he hath no equal.]]]
 
-#emph[Answ.] Grant all; in many things a Monarchy is more excellent, but that is nothing to an #emph[absolute Monarchy,] for whom Royalists contend.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answ.] Grant all; in many things a Monarchy is more excellent, but that is nothing to an #emph[absolute Monarchy,] for whom Royalists contend.]]
 
-#emph[Object.] 5. #emph[In a multitude there be more fools then wise men, and a multitude of vices,] #footnote[#emph[Barcl cont. Monarch. l.] 1. c.39..] #emph[and little virtue is in many.]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Object.] 5. #emph[In a multitude there be more fools then wise men, and a multitude of vices,] #footnote[#emph[Barcl cont. Monarch. l.] 1. c.39..] #emph[and little virtue is in many.]]]
 
-#emph[Answ.] Mere multitude cannot govern in either #emph[Democracy or Aristocracy,] for then all should be rulers, and none ruled, #emph[but many eyes see more then one,] by accident one may see more then hundreds, #emph[but accidents are not rules.]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answ.] Mere multitude cannot govern in either #emph[Democracy or Aristocracy,] for then all should be rulers, and none ruled, #emph[but many eyes see more then one,] by accident one may see more then hundreds, #emph[but accidents are not rules.]]]
 
-#footnote[#emph[Symmons] Loyall Subj. unbeliefe. § 4. pag 7.] #emph[Object.] 6. #emph[Monarchy is most perfect, because most opposite to Anarchy, and most agreeable to nature, as is evident in Plants, Birds, Bees.]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#footnote[#emph[Symmons] Loyall Subj. unbeliefe. § 4. pag 7.] #emph[Object.] 6. #emph[Monarchy is most perfect, because most opposite to Anarchy, and most agreeable to nature, as is evident in Plants, Birds, Bees.]]]
 
-#emph[Answ.] Government of sinless nature void of reason, as in birds, bees, is weak to conclude politic civil government amongst men in sin, and especially #emph[absolute government,] a King-Be is not absolute, nor a King-Eagle, if either destroy its fellows, by nature all rise and destroy their King. 2. A King-Be doth not act by counsel borrowed from fellow Bees as a King must do, and communication of counsels lesseneth absoluteness of a man. 2. I see not how a Monarchy is more opposite to Anarchy and confusion, then other governments, a Monarch as one, is more opposite to a multitude, as many; but there is no less order in Aristocracy then in Monarchy: for a government essentially includeth order of commanding and subjection. Now one is not, for absoluteness, more contrary to Anarchy then many, for that one now who can easily slip from a King to a Tyrant, cannot have a negative voice in acts of justice, for then should he have a legal power to oppose justice, and so for his absoluteness he should be most contrary to order of justice, and a Monarch because absolute, should be a door-neighbour to disorder and confusion.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answ.] Government of sinless nature void of reason, as in birds, bees, is weak to conclude politic civil government amongst men in sin, and especially #emph[absolute government,] a King-Be is not absolute, nor a King-Eagle, if either destroy its fellows, by nature all rise and destroy their King. 2. A King-Be doth not act by counsel borrowed from fellow Bees as a King must do, and communication of counsels lesseneth absoluteness of a man. 2. I see not how a Monarchy is more opposite to Anarchy and confusion, then other governments, a Monarch as one, is more opposite to a multitude, as many; but there is no less order in Aristocracy then in Monarchy: for a government essentially includeth order of commanding and subjection. Now one is not, for absoluteness, more contrary to Anarchy then many, for that one now who can easily slip from a King to a Tyrant, cannot have a negative voice in acts of justice, for then should he have a legal power to oppose justice, and so for his absoluteness he should be most contrary to order of justice, and a Monarch because absolute, should be a door-neighbour to disorder and confusion.]]
 
-#emph[Object. But the Parliament hath no power to deny their voices to things just, or to cross the law of God, more then the King.]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Object. But the Parliament hath no power to deny their voices to things just, or to cross the law of God, more then the King.]]]
 
-#emph[Answ.] It is true, neither of them hath a negative voice against law and reason, but if the Monarch by his exorbitant power may deny justice, he may by that same legal power do all injustice; and so there is no absoluteness in either.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answ.] It is true, neither of them hath a negative voice against law and reason, but if the Monarch by his exorbitant power may deny justice, he may by that same legal power do all injustice; and so there is no absoluteness in either.]]
 
-#emph[Object. Who should then punish and coerce the Parliament in the case of exorbitance?]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Object. Who should then punish and coerce the Parliament in the case of exorbitance?]]]
 
-#emph[Answ.] Posterior Parliaments.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answ.] Posterior Parliaments.]]
 
-#emph[Object. Posterior Parliaments and people both may err.]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Object. Posterior Parliaments and people both may err.]]]
 
-#emph[Answ.] All is true, God must remedy that only.
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answ.] All is true, God must remedy that only.]]

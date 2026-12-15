@@ -1,4 +1,5 @@
 #import "@local/fgbooks:0.15.0": *
+#import "../../../scripts/outline_marks.typ": outline-marks
 
 #show: book.with(
   title: [Lex, Rex],
@@ -15,6 +16,9 @@
   font-size: 10.5pt,
   page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1.125in),   // Lulu: 401-600 pages
 )
+
+// the outline: every level full width, each numbered point marked by its level
+#show: outline-marks
 
 // a note kept whole on its page (as Gouge and Religious Affections)
 #show footnote.entry: it => block(breakable: false, it)
