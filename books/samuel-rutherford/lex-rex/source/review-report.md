@@ -10,15 +10,15 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 2190 |
-| punctuation | 2081 |
-| italic | 974 |
-| emendation | 719 |
-| case | 537 |
+| spelling | 2300 |
+| punctuation | 2116 |
+| italic | 995 |
+| emendation | 845 |
+| case | 561 |
 | level | 493 |
-| spacing | 157 |
-| gap | 45 |
-| grammar | 14 |
+| spacing | 195 |
+| gap | 63 |
+| grammar | 17 |
 | note | 2 |
 | expansion | 2 |
 | note moved | 1 |
@@ -28,28 +28,34 @@
 - [question-03.typ note] The → the
 - [question-04.typ] then → than
 - [question-06.typ note] Places, Esa.62. 3. Ps.21.3. spoken → Places, Isa 62:3. Ps 21:3 spoken
-- [question-06.typ note] Expounded → expounded
 - [question-06.typ note] In → in
 - [question-07.typ note] C → c
+- [question-07.typ] על-בדינים → על-נדיבים
 - [question-09.typ note] Quest → quest
 - [question-09.typ note] N → n
 - [question-11.typ note] then → than
 - [question-12.typ] Gods → God's
 - [question-18.typ note] C → c
+- [question-18.typ] חעיקו → יזעיקו
 - [question-19.typ note] Cont → cont
 - [question-19.typ] holderh → holdeth
+- [question-20.typ note] & pac. → pac.
 - [question-20.typ] Majoc → Major
 - [question-20.typ] משטת → משפט
 - [question-22.typ note] removed, Tyrannicall power is not from God, but a power to do ill, so as no → removed, Tyrannical power is not from God, but a power to do ill, so as no
 - [question-22.typ note] conditions tacite or → conditions tacit or
+- [question-23.typ note] tu → 
 - [question-24.typ note] C → c
 - [question-25.typ note] P → p
 - [question-25.typ note] Unbelief → unbelief
 - [question-25.typ] Kings → King's
+- [question-26.typ note] Si → si
+- [question-26.typ note] Hoc → hoc
 - [question-26.typ] Isrdel → Israel
 - [question-26.typ] miraeles → miracles
 - [question-29.typ note] af → of
 - [question-29.typ] then → than
+- [question-30.typ note] 1c → 10
 - [question-30.typ note] then → than
 - [question-31.typ note] Simmons Loyall Subjects beleef. → Simmons Loyal Subjects belief.
 - [question-31.typ note] Re-offending comparatively that I kill ere I be killed, in the court of necessity lawfull. → Re-offending comparatively that I kill ere I be killed, in the court of necessity lawful.
@@ -57,10 +63,21 @@
 - [question-32.typ note] Davids → David's
 - [question-32.typ note] Mait → Mart
 - [question-32.typ note] revoltrd → revolted
+- [question-32.typ note] nor → not
+- [question-32.typ] סגרוּ הרלת ולחצתם אתו כרלת → סגרוּ הדלת ולחצתם אתו בדלת
+- [question-32.typ] בני-היל → בני-חיל
+- [question-32.typ] גבור הול → גבור חיל
+- [question-32.typ] אוש-הול → איש-חיל
+- [question-32.typ] ויעמדו על-עזוהו → ויעמדו על-עזיהו
+- [question-33.typ note] praeeditus → praeditus
 - [question-33.typ note] Maj → maj
+- [question-34.typ note] כו כל אשר וחפצ יעשה → כי כל אשר יחפץ יעשה
 - [question-34.typ note] Gods → God's
 - [question-34.typ note] For → for
 - [question-34.typ note] cane → came
+- [question-34.typ] אל-תעמר כרכר רע → אל-תעמד בדבר רע
+- [question-34.typ] נריבים → נדיבים
+- [question-35.typ] surorem → furorem
 - [question-36.typ note] Loyall Subj. → Loyal Subj.
 - [question-36.typ] Kings → King's
 - [question-38.typ note] Pag → pag
@@ -69,6 +86,7 @@
 - [question-39.typ note] ildoers → evildoers
 - [question-40.typ note] Infam → infam
 - [question-41.typ] Parliavents → Parliaments
+- [question-41.typ] ἐνδοκιαν → εὐδοκίαν
 - [question-44.typ note] C → c
 
 ## expansion
@@ -83,6 +101,7 @@
 - [preface.typ] Mat . → Matt
 - [preface.typ] Joh . → John
 - [preface.typ] who → which
+- [preface.typ] 7 → 17
 - [preface.typ] Mat . → Matt
 - [preface.typ] who ever → whoever
 - [preface.typ] Chron . → Chr
@@ -95,9 +114,14 @@
 - [question-02.typ] our selves → ourselves
 - [question-02.typ] our selves → ourselves
 - [question-02.typ] Psal . → Ps
+- [question-02.typ] 1 → 2
+- [question-03.typ note] Pet → Pet 2:13
+- [question-03.typ note] 2 3 . → 
+- [question-03.typ] . 2 → 
 - [question-03.typ] your selves → yourselves
 - [question-03.typ] Tit . → Titus
 - [question-03.typ] Ps . → Isa
+- [question-03.typ] 19 → 16
 - [question-03.typ] Esay → Isa
 - [question-03.typ] Chron . → Chr
 - [question-03.typ] Chron . 19 . 21 → Chr 29:23
@@ -115,15 +139,16 @@
 - [question-04.typ] King . → Kgs
 - [question-04.typ] Chron . → Chr
 - [question-04.typ] King . → Kgs
+- [question-04.typ] 3 → 4
 - [question-04.typ] King . → Kgs
+- [question-04.typ] this → that
 - [question-05.typ note] . Is → is
 - [question-05.typ note] King . → Kgs
 - [question-05.typ note] . Proveth → proveth
-- [question-05.typ] Prov → Prov 8:15
-- [question-05.typ] 15 → 
-- [question-05.typ] Psa → 
+- [question-05.typ] Psa → Ps 82:6
 - [question-05.typ] 82 → 
 - [question-05.typ] 8 → 
+- [question-05.typ] . 10 . → 11:
 - [question-05.typ] Chron . → Chr
 - [question-05.typ] King . → Kgs
 - [question-05.typ] King . → Kgs
@@ -134,18 +159,22 @@
 - [question-05.typ] Deut . → Deuteronomy
 - [question-05.typ] Chro . → Chr
 - [question-05.typ] Chron . → Chr
+- [question-05.typ] . 3 → 2:2
 - [question-05.typ] to → 
 - [question-05.typ] 12 → 21
 - [question-05.typ] Exo . → Exod
+- [question-05.typ] 7 → 16
 - [question-05.typ] King → Kgs
 - [question-05.typ] Esay → Isa
 - [question-05.typ] Esay → Isa
 - [question-05.typ] Exod . → Exodus
+- [question-05.typ] 7 → 16
 - [question-05.typ] Rom → Rom 9
 - [question-05.typ] 9 ▪ → 
 - [question-05.typ] . & → ;
 - [question-05.typ] Jos . → Josh
 - [question-05.typ] Zach . → Zech
+- [question-05.typ] judges . → Judg
 - [question-06.typ note] Luk . → Luke
 - [question-06.typ] it self → itself
 - [question-06.typ] your selves → yourselves
@@ -154,6 +183,7 @@
 - [question-06.typ] Psal . → Ps
 - [question-06.typ] Psal . → Ps
 - [question-06.typ] Psal . → Ps
+- [question-06.typ] he → 
 - [question-06.typ] Psal . → Ps
 - [question-06.typ] . v . → :
 - [question-06.typ] Luk . → Luke
@@ -176,42 +206,61 @@
 - [question-06.typ] King . → Chr
 - [question-06.typ] husbahd - man → husbandman
 - [question-06.typ] Pro . → Proverbs
-- [question-07.typ] Chro . → Chr
+- [question-06.typ] ps . → Ps
+- [question-07.typ note] 5 → 6
+- [question-07.typ note] enim → eum
+- [question-07.typ] 1 → 2
+- [question-07.typ] 1 → 2
+- [question-07.typ] to → by
 - [question-07.typ] Psal . → Ps
 - [question-07.typ] Esay → Isa
+- [question-07.typ] Josh → Judg
 - [question-07.typ] and → 
+- [question-07.typ] 26 → 27
 - [question-07.typ] Chap . → Chapter
 - [question-07.typ] 17 → 7
+- [question-07.typ] 11 → 12
 - [question-07.typ] it self → itself
 - [question-07.typ] Chro . → Chr
 - [question-07.typ] Matth . → Matt
 - [question-07.typ] common - wealth → commonwealth
 - [question-07.typ] indignity → in dignity
+- [question-07.typ] 10 → 11
+- [question-07.typ] 11 → 12
+- [question-07.typ] 12 → 13
+- [question-07.typ] 13 → 14
 - [question-07.typ] world → world as
 - [question-07.typ] as → 
 - [question-07.typ] Matth . → Matt
+- [question-07.typ] ( w ) → 
 - [question-07.typ] it self → itself
+- [question-08.typ note] re gibilem → regibilem
 - [question-08.typ] it self → itself
 - [question-08.typ] a → 
+- [question-08.typ] sothe → so the
 - [question-08.typ] rest → right
 - [question-08.typ] common - wealth → commonwealth
 - [question-08.typ] it self → itself
 - [question-08.typ] common - wealth → commonwealth
 - [question-08.typ] Psal . → Ps
 - [question-08.typ] common - wealth → commonwealth
+- [question-08.typ] Jere . → Jer
 - [question-08.typ] King . → Kgs
 - [question-08.typ] Psal . → Ps
+- [question-09.typ note] . C → c
 - [question-09.typ] a → 
 - [question-09.typ] common - wealths → commonwealths
 - [question-09.typ] it self → itself
 - [question-09.typ] the → 
 - [question-09.typ] what ever → whatever
 - [question-09.typ] common - wealth → commonwealth
+- [question-09.typ] 7 → 5
 - [question-09.typ] common - wealth → commonwealth
 - [question-09.typ] it self → itself
 - [question-09.typ] it self → itself
 - [question-10.typ note] . No → no
 - [question-10.typ] Mat . → Matt
+- [question-10.typ] 1 → 15
 - [question-10.typ] Eccles . → Eccl
 - [question-10.typ] King . → Kgs
 - [question-10.typ] Levit . → Lev
@@ -220,13 +269,18 @@
 - [question-12.typ] act . → Acts
 - [question-12.typ] Act . → Acts
 - [question-12.typ] Zach . → Zech
+- [question-12.typ] C . → Jer
 - [question-12.typ] Psal . → Ps
 - [question-12.typ] ar → as
 - [question-13.typ] Psal → 
 - [question-13.typ] it self → itself
-- [question-13.typ] Luk . → Luke
+- [question-13.typ] 11 → 2
+- [question-13.typ] 5 → 51
+- [question-13.typ] 11 → 
 - [question-14.typ note] Chron . → Chr
 - [question-14.typ note] . Obligeth → obligeth
+- [question-14.typ note] L . → l
+- [question-14.typ note] do → de
 - [question-14.typ] Chron . → Chr
 - [question-14.typ] Chron . → Chr
 - [question-14.typ] King . → Kgs
@@ -236,12 +290,15 @@
 - [question-14.typ] Zach . → Zech
 - [question-14.typ] . v . → :
 - [question-14.typ] Esay → Isa
+- [question-14.typ] Es . → Isa
 - [question-14.typ] him → her
 - [question-14.typ] . v . → :
 - [question-14.typ] 2 → 3
 - [question-14.typ] 3 → 4
 - [question-14.typ] King . → Kgs
 - [question-14.typ] 4 → 5
+- [question-14.typ] but with this difference , and → 
+- [question-14.typ] Chro . → Chr
 - [question-14.typ] King . → Kgs
 - [question-14.typ] Chron . → Chr
 - [question-14.typ] Chro . → Chr
@@ -256,6 +313,8 @@
 - [question-14.typ] Chron . → Chr
 - [question-14.typ] common - wealth → commonwealth
 - [question-14.typ] . v . → :
+- [question-14.typ] 17 → 15
+- [question-14.typ] it → 
 - [question-14.typ] . v . → :
 - [question-14.typ] Psal . → Ps
 - [question-14.typ] Chron . → Chr
@@ -263,6 +322,7 @@
 - [question-15.typ] Jud . → Judg
 - [question-15.typ] . v . → :
 - [question-15.typ] Ezech . → Ezek
+- [question-15.typ] 5 → 12
 - [question-15.typ] my self → myself
 - [question-15.typ] where as → whereas
 - [question-16.typ] Esa . → Isa
@@ -304,6 +364,7 @@
 - [question-17.typ] it self → itself
 - [question-17.typ] common - wealth → commonwealth
 - [question-17.typ] common - wealths → commonwealth's
+- [question-17.typ] 3 → 4
 - [question-17.typ] it self → itself
 - [question-17.typ] common - wealth → commonwealth
 - [question-17.typ] common - wealth → commonwealth
@@ -311,21 +372,30 @@
 - [question-17.typ] . & → ;
 - [question-18.typ note] 11 → 11 discussed
 - [question-18.typ note] Discussed . → 
+- [question-18.typ note] Sam → Sam 8:9
+- [question-18.typ note] 8 . 3 . → 
 - [question-18.typ note] . And → and
-- [question-18.typ note] . Not → not
+- [question-18.typ note] 11 → :
 - [question-18.typ] it self → itself
 - [question-18.typ] Rom . → Romans
+- [question-18.typ] 14 → 15
 - [question-18.typ] King . → Kgs
 - [question-18.typ] Vers . → Verse
 - [question-18.typ] Vers . → Verse
+- [question-18.typ] 19 → 9
 - [question-18.typ] Vers . → Verse
 - [question-18.typ] your selves → yourselves
 - [question-18.typ] Isai . → Isa
-- [question-18.typ] Isai . → Isa
+- [question-18.typ] 17 → 1
+- [question-18.typ] Ps → Ps 18:41
+- [question-18.typ] 18 → 
+- [question-18.typ] 4 → 
 - [question-18.typ] Zach . → Zech
 - [question-18.typ] Psal . → Ps
 - [question-18.typ] Joh . → John
 - [question-18.typ] Esay → Isa
+- [question-18.typ] 17 → 16
+- [question-18.typ] 19 → 20
 - [question-18.typ] Esa . → Isa
 - [question-18.typ] common - wealth → commonwealth
 - [question-18.typ] 5 → 35
@@ -334,8 +404,13 @@
 - [question-18.typ] . & → ;
 - [question-18.typ] . & → ;
 - [question-19.typ note] it self → itself
+- [question-19.typ] 13 → 14
 - [question-19.typ] Psal . → Ps
 - [question-19.typ] , 73 → 
+- [question-19.typ] act . → Acts
+- [question-19.typ] should → should be
+- [question-19.typ] be → 
+- [question-19.typ] or → are
 - [question-19.typ] Esa . → Isa
 - [question-19.typ] Esa . → Isa
 - [question-19.typ] . v . → :
@@ -354,11 +429,13 @@
 - [question-19.typ] it self → itself
 - [question-19.typ] it self → itself
 - [question-19.typ] Ferdinan ▪ → Ferdinand
+- [question-19.typ] in → 
 - [question-19.typ] Psal . → Ps
 - [question-19.typ] Exo . → Exod
 - [question-19.typ] vers → v
 - [question-19.typ] Joh . → John
 - [question-19.typ] it self → itself
+- [question-20.typ note] supper ores → superiores
 - [question-20.typ] Chron . → Chr
 - [question-20.typ] King . → Kgs
 - [question-20.typ] Chro . → Chr
@@ -367,6 +444,9 @@
 - [question-20.typ] Habak . → Hab
 - [question-20.typ] Levit . → Lev
 - [question-20.typ] Chron . → Chr
+- [question-20.typ] And → 2 Chr
+- [question-20.typ] 7 → 8
+- [question-20.typ] . 12 → :13, 14
 - [question-20.typ] Jerem . → Jer
 - [question-20.typ] Eccles . → Eccl
 - [question-20.typ] Jerem . → Jer
@@ -374,7 +454,7 @@
 - [question-20.typ] Joh . → John
 - [question-20.typ] Chro . → Chr
 - [question-20.typ] Psal . → Ps
-- [question-20.typ] Zach . → Zech 3:
+- [question-20.typ] Zach . → Zeph 3:
 - [question-20.typ] 3 → 
 - [question-20.typ] Chro . → Chr
 - [question-20.typ] . Chron . → Chr
@@ -395,6 +475,9 @@
 - [question-20.typ] Ezech . → Ezek
 - [question-20.typ] Lament . → Lam
 - [question-21.typ note] . They → they
+- [question-21.typ note] 2 → 4
+- [question-21.typ note] 3 → 5
+- [question-21.typ] . 2 → :4, 5
 - [question-21.typ] King → Kgs
 - [question-21.typ] Ezech . → Ezek
 - [question-21.typ] Zaca . → Zeph 3:
@@ -412,6 +495,7 @@
 - [question-21.typ] Genes . → Gen
 - [question-21.typ] Jud . → Judg
 - [question-21.typ] Rom . → Romans
+- [question-22.typ note] Pag . → 
 - [question-22.typ] nor → were
 - [question-22.typ] Revel . → Rev
 - [question-22.typ] of → 
@@ -430,6 +514,7 @@
 - [question-22.typ] Chro . → Chr
 - [question-22.typ] Act . → Acts
 - [question-22.typ] Esay → Isa
+- [question-22.typ] fidensevare → fidem servare
 - [question-23.typ note] . Interdited → interdited
 - [question-23.typ] Chron . → Chr
 - [question-23.typ] it self → itself
@@ -446,6 +531,7 @@
 - [question-24.typ] it self → itself
 - [question-24.typ] inway → in way
 - [question-24.typ] common - wealth → commonwealth
+- [question-24.typ] iu → in
 - [question-24.typ] Psal . → Ps
 - [question-24.typ] usurpeto → usurp to
 - [question-24.typ] it self → itself
@@ -457,9 +543,11 @@
 - [question-25.typ] Lament . → Lam
 - [question-25.typ] far → far as
 - [question-25.typ] it self → itself
+- [question-25.typ] Samuel , → Sam
 - [question-25.typ] it → it is
 - [question-25.typ] Psal . → Ps
 - [question-26.typ note] he → be
+- [question-26.typ note] the → 
 - [question-26.typ note] theconfession of our adversaries, Winzetus, Barclai. Hug. Grotius. → the confession of our adversaries, Winzetus, Barclai. Hug. Grotius.
 - [question-26.typ note] Psa . → Ps
 - [question-26.typ] 5 → 4
@@ -482,6 +570,7 @@
 - [question-26.typ] it self → itself
 - [question-26.typ] it self → itself
 - [question-26.typ] it self → itself
+- [question-26.typ] Gre•gor , → Gregor.
 - [question-26.typ] Num . → Numbers
 - [question-26.typ] Chro . → Chr
 - [question-26.typ] Levit . → Lev
@@ -490,11 +579,15 @@
 - [question-26.typ] Psal . → Psalm
 - [question-26.typ] thy self → thyself
 - [question-26.typ] Revel . → Rev
+- [question-26.typ] 3 → 13
+- [question-26.typ] 14 → :4
 - [question-26.typ] Esa . → Isa
 - [question-26.typ] King . → Kgs
+- [question-26.typ] 5 → 8
 - [question-26.typ] Chron . → Chr
 - [question-26.typ] Chron . → Chr
 - [question-26.typ] Chron . → Chr
+- [question-26.typ] it → not
 - [question-26.typ] Jerem . → Jer
 - [question-26.typ] Ezr . → Ezra
 - [question-26.typ] Chron . → Chr
@@ -510,8 +603,10 @@
 - [question-27.typ] what ever → whatever
 - [question-27.typ] it self → itself
 - [question-27.typ] Chron . → Chr
+- [question-28.typ] A → 
 - [question-28.typ] mis - information → misinformation
-- [question-28.typ] Num . → Numbers
+- [question-28.typ] 14 → 1
+- [question-28.typ] 14 → 1
 - [question-28.typ] Chron . → Chr
 - [question-28.typ] it self → itself
 - [question-28.typ] Rom . → Romans
@@ -521,9 +616,9 @@
 - [question-28.typ] it → is
 - [question-29.typ note] can not → cannot
 - [question-29.typ] Rom . → Romans
-- [question-29.typ] Jud . → Judg
+- [question-29.typ] Jud . → Jude
 - [question-29.typ] mis - informed → misinformed
-- [question-29.typ] Jud . → Judg
+- [question-29.typ] Jud . → Jude
 - [question-29.typ] common - wealth → commonwealth
 - [question-29.typ] it self → itself
 - [question-29.typ] our selves → ourselves
@@ -531,11 +626,15 @@
 - [question-30.typ note] . But → but
 - [question-30.typ note] it self → itself
 - [question-30.typ note] in ended → intended
+- [question-30.typ note] resislendi actuendi → resistendi ac tuendi
+- [question-30.typ note] tuendise → tuendi se
+- [question-30.typ note] in vadendi → invadendi
 - [question-30.typ] Psal . → Ps
 - [question-30.typ] Psal . → Ps
 - [question-30.typ] Chro . → Chr
 - [question-30.typ] Joh . → John
-- [question-30.typ] Mat . → Matt
+- [question-30.typ] Mat . → Matt 20:
+- [question-30.typ] 20 . → 
 - [question-30.typ] Joh . → John
 - [question-30.typ] Joh . → John
 - [question-30.typ] Mat . → Matt
@@ -544,9 +643,13 @@
 - [question-30.typ] Joh . → John
 - [question-30.typ] Joh . → John
 - [question-30.typ] Joh . → John
-- [question-30.typ] Joh . → John
-- [question-30.typ] Mar . → Mark
+- [question-30.typ] Joh → John 14:31
+- [question-30.typ] 3 → 
+- [question-30.typ] Mar → 
+- [question-30.typ] 14 → 
 - [question-30.typ] Mat . → Matt
+- [question-30.typ] 22 → 23
+- [question-30.typ] 23 → 22
 - [question-30.typ] Joh . → John
 - [question-30.typ] what ever → whatever
 - [question-30.typ] Revel . → Rev
@@ -554,7 +657,10 @@
 - [question-30.typ] Revel . → Rev
 - [question-30.typ] Mat . → Matt
 - [question-30.typ] Mat . → Matt
+- [question-30.typ] 17 → 7
 - [question-30.typ] Luk . → Luke
+- [question-30.typ] 29 → 19
+- [question-30.typ] 7 → 4
 - [question-30.typ] Tit . → Titus
 - [question-30.typ] no where → nowhere
 - [question-30.typ] our selves → ourselves
@@ -573,17 +679,19 @@
 - [question-30.typ] ex cito → exercito
 - [question-30.typ] Mat . → Matt
 - [question-30.typ] Mat . → Matthew
+- [question-30.typ] un - → 
+- [question-30.typ] 3 → 13
 - [question-31.typ note] our self → ourself
 - [question-31.typ] it self → itself
 - [question-31.typ] it self → itself
 - [question-31.typ] it self → itself
 - [question-31.typ] my self → myself
 - [question-31.typ] common - wealth → commonwealth
-- [question-31.typ] him self → himself
 - [question-31.typ] Psal . → Ps
 - [question-31.typ] Esa . → Isa
 - [question-31.typ] our selves → ourselves
 - [question-31.typ] Psal . → Ps
+- [question-31.typ] . 9 → 
 - [question-31.typ] common - wealth → commonwealth
 - [question-31.typ] common - wealth → commonwealth
 - [question-31.typ] common - wealth → commonwealth
@@ -602,16 +710,20 @@
 - [question-31.typ] Ephes . → Eph
 - [question-31.typ] your self → yourself
 - [question-31.typ] common - wealth → commonwealth
+- [question-31.typ] ver → 
 - [question-31.typ] King . → Kgs
 - [question-31.typ] Chron . → Chr
+- [question-31.typ] 25 → 24
 - [question-31.typ] Chro . → Chr
 - [question-31.typ] it self → itself
 - [question-31.typ] common - wealth → commonwealth
 - [question-31.typ] our selves → ourselves
 - [question-31.typ] nece aria → necessaria
+- [question-31.typ] quifacit → qui facit
 - [question-31.typ] my self → myself
 - [question-31.typ] my self → myself
 - [question-31.typ] theflying → the flying
+- [question-32.typ note] perignorantiam → per ignorantiam
 - [question-32.typ] Chron . → Chr
 - [question-32.typ] ver → v
 - [question-32.typ] . ver → v
@@ -621,13 +733,18 @@
 - [question-32.typ] ver → v
 - [question-32.typ] ver → v
 - [question-32.typ] ver → vv
+- [question-32.typ] 26 → 2
 - [question-32.typ] Chron . → Chr
 - [question-32.typ] mis - informed → misinformed
 - [question-32.typ] what ever → whatever
 - [question-32.typ] who ever → whoever
 - [question-32.typ] Gods mis - led → God's misled
 - [question-32.typ] not → 
+- [question-32.typ] 25 → 52
 - [question-32.typ] Chron . → Chr
+- [question-32.typ] 17 → 15
+- [question-32.typ] in justice → injustice
+- [question-32.typ] 9 . → 
 - [question-32.typ] my self → myself
 - [question-32.typ] Chron . → Chr
 - [question-32.typ] thetext → the text
@@ -639,12 +756,13 @@
 - [question-33.typ] Rom . → Romans
 - [question-33.typ] Chron . → Chr
 - [question-33.typ] Numb . → Num
+- [question-33.typ] 5 → 4
 - [question-33.typ] Tit . → Titus
 - [question-33.typ] Psal . → Psalm
 - [question-33.typ] Chron . → Chr
 - [question-33.typ] ver → v
 - [question-33.typ] Psal . → Ps
-- [question-34.typ note] Luk . → Luke
+- [question-34.typ note] Luk . 15 . → Luke 13:
 - [question-34.typ] Exod → Exod 20:12
 - [question-34.typ] 12 → 
 - [question-34.typ] Levit → 
@@ -655,7 +773,8 @@
 - [question-34.typ] 20 → 
 - [question-34.typ] Math . → Matt
 - [question-34.typ] Psal . → Ps
-- [question-34.typ] Levit . → Lev
+- [question-34.typ] 9 → 
+- [question-34.typ] Exod . → Eccl
 - [question-34.typ] Eccles . → Eccl
 - [question-34.typ] thesence → the sense
 - [question-34.typ] King . → Kgs
@@ -671,22 +790,28 @@
 - [question-34.typ] Act . → Acts
 - [question-34.typ] common - wealth → commonwealth
 - [question-34.typ] no where → nowhere
+- [question-34.typ] . 14 → 13:6
 - [question-34.typ] King . → Kgs
 - [question-34.typ] King . → Kgs
 - [question-34.typ] our selves → ourselves
+- [question-34.typ] 15 → 15:4
+- [question-34.typ] 4 → 
 - [question-34.typ] Ephes . → Eph
 - [question-34.typ] Zach . → Zech
 - [question-34.typ] Math . → Matt
 - [question-34.typ] Math . → Matt
+- [question-34.typ] 24 → 18
 - [question-34.typ] Luk . → Luke
 - [question-34.typ] Joh . → John
 - [question-34.typ] Esa . → Isa
 - [question-34.typ] Esa . → Isa
 - [question-34.typ] ver → vv
+- [question-34.typ] 23 → 3
 - [question-34.typ] Esay → Isa
 - [question-34.typ] it self → itself
 - [question-35.typ] ▪ Luk . → , Luke
 - [question-35.typ] our self → ourself
+- [question-35.typ] po et → posset
 - [question-36.typ] common - wealth → commonwealth
 - [question-36.typ] Numb . → Num
 - [question-36.typ] ver → v
@@ -697,16 +822,20 @@
 - [question-36.typ] King . → Kgs
 - [question-36.typ] Esay → Isa
 - [question-36.typ] Psal . → Ps
+- [question-36.typ] Zephan . → Zeph
 - [question-36.typ] re - man → remain
 - [question-36.typ] Chron . → Chr
 - [question-36.typ] Chron . → Chr
+- [question-36.typ] cap → 
 - [question-36.typ] King . → Kgs
 - [question-36.typ] King . → Kgs
-- [question-36.typ] Chron . → Chr
+- [question-36.typ] Chron . → Sam
 - [question-36.typ] it self → itself
 - [question-36.typ] it self → itself
 - [question-36.typ] Luk . → Luke
 - [question-36.typ] Chron . → Chr
+- [question-37.typ note] הצלהצל Erue captos → הצל Erue captos
+- [question-37.typ note] of lige → oblige
 - [question-37.typ] it self → itself
 - [question-37.typ] Levit . → Lev
 - [question-37.typ] Thes . → Thess
@@ -717,6 +846,7 @@
 - [question-37.typ] Numb . → Num
 - [question-37.typ] our self → ourself
 - [question-37.typ] Joh . → John
+- [question-37.typ] cap → 1
 - [question-38.typ note] subjects beliefe → subjects belief
 - [question-38.typ note] it self → itself
 - [question-38.typ] it self → itself
@@ -731,6 +861,7 @@
 - [question-39.typ] common - wealth → commonwealth
 - [question-39.typ] Chro . → Chr
 - [question-39.typ] Psal . → Ps
+- [question-39.typ] royalists , → royalists'
 - [question-39.typ] Ezech . → Ezek
 - [question-39.typ] Esa . → Isa
 - [question-39.typ] common - wealth → commonwealth
@@ -738,6 +869,7 @@
 - [question-39.typ] common - wealth → commonwealth
 - [question-39.typ] my self → myself
 - [question-40.typ] King . → Kgs
+- [question-40.typ] on → an
 - [question-40.typ] Gal . → Galatians
 - [question-40.typ] Psa . → Ps
 - [question-40.typ] Chro . → Chr
@@ -746,16 +878,23 @@
 - [question-40.typ] divide → denude
 - [question-40.typ] heever → he ever
 - [question-40.typ] Deut . → Deuteronomy
+- [question-40.typ] thought , → though
 - [question-41.typ] it self → itself
 - [question-41.typ] common - wealth → commonwealth
+- [question-41.typ] 4 → 
 - [question-41.typ] Revel . → Rev
 - [question-41.typ] who ever → whoever
 - [question-41.typ] Rom . → Romans
+- [question-41.typ] iu → in
 - [question-41.typ] common - wealth → commonwealth
+- [question-41.typ] 3 . → 
+- [question-42.typ note] of → of Pastors what.
 - [question-42.typ] Joh . → John
-- [question-42.typ] Math . → Matt
+- [question-42.typ] 21 → 2
 - [question-42.typ] Joh . → John
 - [question-42.typ] Revel . → Rev
+- [question-42.typ] . v . → :
+- [question-42.typ] prescribed → prescribed the
 - [question-42.typ] Thes . → Thess
 - [question-42.typ] Isai . → Isa
 - [question-42.typ] Revel . → Rev
@@ -779,16 +918,21 @@
 - [question-43.typ] Most lawful → fully
 - [question-43.typ] 15 → 1
 - [question-43.typ] Ephes . → Eph
+- [question-43.typ] or → are
 - [question-43.typ] our selves → ourselves
 - [question-43.typ] Chro . → Chr
 - [question-43.typ] Psal . → Ps
 - [question-43.typ] Psal . → Ps
+- [question-43.typ] parendumesse → parendum esse
 - [question-43.typ] quemcunquegradun → quemcunque gradum
 - [question-43.typ] what ever → whatever
 - [question-43.typ] . v . → :
+- [question-43.typ] 70 → 80
+- [question-43.typ] de creto → decreto
 - [question-43.typ] adunius → ad unius
 - [question-43.typ] being → was
 - [question-44.typ] Tit . → Titus
+- [question-44.typ] 6 → 5
 - [question-44.typ] common - wealth → commonwealth
 - [question-44.typ] common - wealth → commonwealth
 - [question-44.typ] common - wealth → commonwealth
@@ -800,9 +944,11 @@
 
 ## grammar
 
-- an → a (×7)
+- an → a (×8)
 - wast → waste (×6)
 - aimeth → owneth
+- oadest → oddest
+- sesmeth → seemeth
 
 ## punctuation
 
@@ -831,6 +977,7 @@
 - [preface.typ] . → :
 - [preface.typ] . → :
 - [preface.typ] . → :
+- [question-01.typ note] . → 
 - [question-01.typ] . → 
 - [question-01.typ] . → 
 - [question-01.typ] . → :
@@ -843,6 +990,7 @@
 - [question-02.typ] . → :
 - [question-02.typ] . → 
 - [question-02.typ] . → :
+- [question-02.typ] , → .
 - [question-02.typ] . → :
 - [question-02.typ] . → 
 - [question-02.typ] . → :
@@ -850,7 +998,6 @@
 - [question-02.typ] . → :
 - [question-02.typ] . → 
 - [question-02.typ] . → :
-- [question-03.typ note] . → 
 - [question-03.typ note] ▪ → .
 - [question-03.typ] . → 
 - [question-03.typ] . → :
@@ -861,9 +1008,8 @@
 - [question-03.typ] . → :
 - [question-03.typ] . → 
 - [question-03.typ] . → :
+- [question-03.typ] . → . 2.
 - [question-03.typ] . → 
-- [question-03.typ] . → 
-- [question-03.typ] . → :
 - [question-03.typ] . → 
 - [question-03.typ] . → :
 - [question-03.typ] . → 
@@ -882,6 +1028,8 @@
 - [question-03.typ] . → :
 - [question-03.typ] . → 
 - [question-03.typ] . → :
+- [question-03.typ] . → ,
+- [question-03.typ] . → ,
 - [question-03.typ] . → :
 - [question-03.typ] . → :
 - [question-03.typ] . → 
@@ -925,6 +1073,7 @@
 - [question-04.typ] . → :
 - [question-04.typ] . → 
 - [question-04.typ] . → 
+- [question-04.typ] , → 
 - [question-04.typ] ▪ → 
 - [question-04.typ] ▪ → ,
 - [question-04.typ] . → 
@@ -938,9 +1087,8 @@
 - [question-05.typ note] . → :
 - [question-05.typ] . → 
 - [question-05.typ] . → :
-- [question-05.typ] . → . Ps 82:
 - [question-05.typ] . → 
-- [question-05.typ] . → 
+- [question-05.typ] . → :
 - [question-05.typ] . → 
 - [question-05.typ] . → 
 - [question-05.typ] . → n
@@ -949,8 +1097,6 @@
 - [question-05.typ] . → 
 - [question-05.typ] . → :
 - [question-05.typ] . → ,
-- [question-05.typ] . → 
-- [question-05.typ] . → :
 - [question-05.typ] . → 
 - [question-05.typ] . → :
 - [question-05.typ] . → :
@@ -977,7 +1123,7 @@
 - [question-05.typ] . → 
 - [question-05.typ] . → :
 - [question-05.typ] . → :
-- [question-05.typ] . → 
+- [question-05.typ] , → not.
 - [question-05.typ] . → 
 - [question-05.typ] . → 
 - [question-05.typ] . → 
@@ -1015,6 +1161,9 @@
 - [question-05.typ] . → ,
 - [question-05.typ] . → 
 - [question-05.typ] . → :
+- [question-05.typ] . → ,
+- [question-05.typ] . → ,
+- [question-05.typ] . → ,
 - [question-05.typ] . → 
 - [question-05.typ] . → :
 - [question-06.typ note] ▪ → ,
@@ -1031,8 +1180,8 @@
 - [question-06.typ] . → :
 - [question-06.typ] . → 
 - [question-06.typ] . → :
-- [question-06.typ] . → 
-- [question-06.typ] . → :
+- [question-06.typ] . → 8:
+- [question-06.typ] . → ,
 - [question-06.typ] . → 
 - [question-06.typ] . → 
 - [question-06.typ] . → 
@@ -1068,6 +1217,7 @@
 - [question-06.typ] . → 
 - [question-06.typ] . → :
 - [question-06.typ] . → 
+- [question-06.typ] , → 
 - [question-06.typ] . → 
 - [question-06.typ] . → :
 - [question-06.typ] . → 
@@ -1111,16 +1261,17 @@
 - [question-06.typ] . → :
 - [question-06.typ] . → :
 - [question-06.typ] . → :
-- [question-06.typ] . → :
 - [question-06.typ] . → 
 - [question-06.typ] . → :
 - [question-06.typ] . → :
 - [question-06.typ] ▪ → .
+- [question-06.typ] . → ,
 - [question-06.typ] . → :
 - [question-06.typ] . → 
 - [question-06.typ] . → :
 - [question-06.typ] . → 
 - [question-06.typ] . → 
+- [question-06.typ] . → :
 - [question-06.typ] . → :
 - [question-06.typ] . → :
 - [question-07.typ note] . → 
@@ -1135,9 +1286,11 @@
 - [question-07.typ] . → :
 - [question-07.typ] . → 
 - [question-07.typ] . → 
+- [question-07.typ] . → 
 - [question-07.typ] . → :
 - [question-07.typ] . → 
 - [question-07.typ] . → :
+- [question-07.typ] . → 
 - [question-07.typ] . → :
 - [question-07.typ] . → 
 - [question-07.typ] . → :
@@ -1179,6 +1332,7 @@
 - [question-07.typ] . → :
 - [question-08.typ note] ▪ → .
 - [question-08.typ note] ▪ → ,
+- [question-08.typ] , → .
 - [question-08.typ] ▪ → 
 - [question-08.typ] . → 
 - [question-08.typ] . → :
@@ -1192,6 +1346,7 @@
 - [question-08.typ] . → 
 - [question-08.typ] . → :
 - [question-08.typ] ▪ → ,
+- [question-08.typ] . → :
 - [question-08.typ] . → :
 - [question-08.typ] . → 
 - [question-08.typ] . → :
@@ -1237,6 +1392,7 @@
 - [question-12.typ] . → 
 - [question-12.typ] . → :
 - [question-12.typ] ▪ → ,
+- [question-12.typ] . → :
 - [question-12.typ] . → 
 - [question-12.typ] . → :
 - [question-12.typ] . → 
@@ -1257,6 +1413,7 @@
 - [question-13.typ] ▪ → :
 - [question-13.typ] . → :
 - [question-13.typ] . → 
+- [question-13.typ] . → e 2:51
 - [question-13.typ] . → 
 - [question-14.typ] . → 
 - [question-14.typ] . → :
@@ -1267,13 +1424,13 @@
 - [question-14.typ] . → :
 - [question-14.typ] . → :
 - [question-14.typ] . → :
-- [question-14.typ] . → 
 - [question-14.typ] . → :
 - [question-14.typ] . → 
 - [question-14.typ] . → :
 - [question-14.typ] . → 
-- [question-14.typ] . → 
 - [question-14.typ] . → :
+- [question-14.typ] . → 
+- [question-14.typ] . → 
 - [question-14.typ] . → 
 - [question-14.typ] . → :
 - [question-14.typ] . → :
@@ -1365,6 +1522,8 @@
 - [question-16.typ] . → :
 - [question-16.typ] . → :
 - [question-16.typ] . → :
+- [question-16.typ] . → :
+- [question-16.typ] , → 
 - [question-16.typ] . → :
 - [question-16.typ] . → 
 - [question-16.typ] . → :
@@ -1464,14 +1623,13 @@
 - [question-18.typ note] . → 
 - [question-18.typ note] . → :
 - [question-18.typ note] . → 
-- [question-18.typ note] . → :
-- [question-18.typ note] . → 
 - [question-18.typ note] . → 
 - [question-18.typ note] . → 
 - [question-18.typ note] . → 
 - [question-18.typ note] , → :
 - [question-18.typ note] . → 
-- [question-18.typ note] . → 
+- [question-18.typ note] . → 10
+- [question-18.typ note] . → 25
 - [question-18.typ] . → 
 - [question-18.typ] . → :
 - [question-18.typ] . → 
@@ -1484,23 +1642,8 @@
 - [question-18.typ] . → :
 - [question-18.typ] . → 
 - [question-18.typ] . → :
-- [question-18.typ] . → 
-- [question-18.typ] . → :
-- [question-18.typ] . → :
 - [question-18.typ] . → :
 - [question-18.typ] . → 
-- [question-18.typ] . → :
-- [question-18.typ] . → 
-- [question-18.typ] . → :
-- [question-18.typ] . → 
-- [question-18.typ] . → :
-- [question-18.typ] . → 
-- [question-18.typ] . → :
-- [question-18.typ] . → 
-- [question-18.typ] . → 
-- [question-18.typ] . → :
-- [question-18.typ] . → 
-- [question-18.typ] . → :
 - [question-18.typ] . → :
 - [question-18.typ] . → :
 - [question-18.typ] . → :
@@ -1508,6 +1651,23 @@
 - [question-18.typ] . → :
 - [question-18.typ] . → 
 - [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → 6:
+- [question-18.typ] . → 
+- [question-18.typ] . → :
+- [question-18.typ] . → 
+- [question-18.typ] . → 
 - [question-18.typ] . → :
 - [question-18.typ] . → :
 - [question-18.typ] . → :
@@ -1547,6 +1707,8 @@
 - [question-18.typ] . → ,
 - [question-18.typ] . → 
 - [question-18.typ] . → 
+- [question-19.typ note] . → . 1
+- [question-19.typ note] . → 
 - [question-19.typ note] ▪ → .
 - [question-19.typ note] ▪ → .
 - [question-19.typ] . → 
@@ -1566,6 +1728,7 @@
 - [question-19.typ] . → 
 - [question-19.typ] . → :
 - [question-19.typ] . → 
+- [question-19.typ] . → :
 - [question-19.typ] . → :
 - [question-19.typ] . → 
 - [question-19.typ] . → :
@@ -1609,6 +1772,7 @@
 - [question-19.typ] ▪ → ,
 - [question-19.typ] . → 
 - [question-19.typ] . → :
+- [question-19.typ] . → ,
 - [question-19.typ] . → :
 - [question-19.typ] . → :
 - [question-19.typ] . → 
@@ -1636,11 +1800,11 @@
 - [question-20.typ] . → :
 - [question-20.typ] . → 
 - [question-20.typ] . → :
-- [question-20.typ] . → 
-- [question-20.typ] . → :
 - [question-20.typ] . → :
 - [question-20.typ] . → 
 - [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
 - [question-20.typ] . → 
 - [question-20.typ] . → :
 - [question-20.typ] . → 
@@ -1712,6 +1876,8 @@
 - [question-20.typ] . → :
 - [question-20.typ] . → 
 - [question-20.typ] . → :
+- [question-20.typ] . → 
+- [question-20.typ] . → :
 - [question-20.typ] ▪ → ,
 - [question-20.typ] . → 
 - [question-20.typ] . → :
@@ -1780,6 +1946,7 @@
 - [question-20.typ] . → 
 - [question-20.typ] . → :
 - [question-20.typ] ▪ → ,
+- [question-20.typ] , → 
 - [question-21.typ note] . → 
 - [question-21.typ note] . → :
 - [question-21.typ note] . → 
@@ -1811,7 +1978,6 @@
 - [question-21.typ] . → 
 - [question-21.typ] . → :
 - [question-21.typ] . → 
-- [question-21.typ] . → :
 - [question-21.typ] . → 
 - [question-21.typ] , → :
 - [question-21.typ] . → 
@@ -1851,9 +2017,11 @@
 - [question-21.typ] . → :
 - [question-21.typ] . → 
 - [question-21.typ] . → 
+- [question-22.typ note] . → 
 - [question-22.typ] . → :
 - [question-22.typ] . → 
 - [question-22.typ] . → :
+- [question-22.typ] ; → 
 - [question-22.typ] . → 
 - [question-22.typ] . → :
 - [question-22.typ] . → 
@@ -2025,12 +2193,14 @@
 - [question-25.typ] . → 
 - [question-25.typ] . → :
 - [question-25.typ] . → :
+- [question-25.typ] . → :
 - [question-25.typ] . → 
 - [question-25.typ] . → :
 - [question-25.typ] . → 
 - [question-25.typ] . → :
 - [question-25.typ] . → :
 - [question-26.typ note] ▪ → ,
+- [question-26.typ note] . → 
 - [question-26.typ note] ▪ → .
 - [question-26.typ] . → 
 - [question-26.typ] . → :
@@ -2059,7 +2229,6 @@
 - [question-26.typ] . → 
 - [question-26.typ] . → :
 - [question-26.typ] ▪ → .
-- [question-26.typ] . → :
 - [question-26.typ] ▪ → ;
 - [question-26.typ] ▪ → ,
 - [question-26.typ] . → 
@@ -2082,7 +2251,7 @@
 - [question-26.typ] . → 
 - [question-26.typ] . → :
 - [question-26.typ] . → 
-- [question-26.typ] . → :
+- [question-26.typ] . → 
 - [question-26.typ] ▪ → .
 - [question-26.typ] . → 
 - [question-26.typ] ▪ → :
@@ -2168,7 +2337,7 @@
 - [question-27.typ] . → :
 - [question-28.typ] . → 
 - [question-28.typ] . → 
-- [question-28.typ] . → :
+- [question-28.typ] . → 1:
 - [question-28.typ] . → 
 - [question-28.typ] . → :
 - [question-28.typ] . → 
@@ -2176,7 +2345,8 @@
 - [question-28.typ] . → 
 - [question-28.typ] . → :
 - [question-28.typ] . → 
-- [question-28.typ] . → :
+- [question-28.typ] . → bers
+- [question-28.typ] . → 1:
 - [question-28.typ] . → 
 - [question-28.typ] . → :
 - [question-28.typ] ▪ → ,
@@ -2214,10 +2384,12 @@
 - [question-29.typ] . → :
 - [question-29.typ] . → 
 - [question-29.typ] . → :
+- [question-29.typ] . → .)
 - [question-29.typ] . → 
 - [question-29.typ] . → :
 - [question-29.typ] . → 
 - [question-29.typ] . → 
+- [question-29.typ] ) → ))
 - [question-29.typ] . → 
 - [question-29.typ] . → :
 - [question-29.typ] . → 
@@ -2238,7 +2410,7 @@
 - [question-29.typ] . → :
 - [question-29.typ] ▪ → ,
 - [question-29.typ] . → 
-- [question-29.typ] ▪ → ,
+- [question-29.typ] ▪ → :
 - [question-29.typ] . → 
 - [question-29.typ] . → :
 - [question-29.typ] . → 
@@ -2270,7 +2442,6 @@
 - [question-30.typ] . → :
 - [question-30.typ] . → :
 - [question-30.typ] . → :
-- [question-30.typ] . → :
 - [question-30.typ] ▪ → ,
 - [question-30.typ] . → :
 - [question-30.typ] . → :
@@ -2280,7 +2451,10 @@
 - [question-30.typ] . → :
 - [question-30.typ] . → :
 - [question-30.typ] . → :
-- [question-30.typ] . → :
+- [question-30.typ] . → . Mark
+- [question-30.typ] . → 
+- [question-30.typ] . → 
+- [question-30.typ] . → 
 - [question-30.typ] . → :
 - [question-30.typ] . → :
 - [question-30.typ] . → :
@@ -2343,7 +2517,7 @@
 - [question-31.typ] . → 
 - [question-31.typ] . → :
 - [question-31.typ] . → 
-- [question-31.typ] . → :
+- [question-31.typ] . → 9:
 - [question-31.typ] . → :
 - [question-31.typ] . → :
 - [question-31.typ] . → 
@@ -2361,6 +2535,9 @@
 - [question-31.typ] . → :
 - [question-31.typ] . → 
 - [question-31.typ] . → :
+- [question-31.typ] . → 
+- [question-31.typ] . → ,
+- [question-31.typ] . → ,
 - [question-31.typ] . → :
 - [question-31.typ] . → :
 - [question-31.typ] . → :
@@ -2374,7 +2551,7 @@
 - [question-32.typ] . → 
 - [question-32.typ] . → :
 - [question-32.typ] . → 
-- [question-32.typ] . → :
+- [question-32.typ] . → 2:
 - [question-32.typ] . → :
 - [question-32.typ] ▪ → ,
 - [question-32.typ] . → 
@@ -2396,8 +2573,7 @@
 - [question-32.typ] . → :
 - [question-32.typ] . → 
 - [question-32.typ] . → :
-- [question-32.typ] . → 
-- [question-32.typ] . → :
+- [question-32.typ] . → 9:
 - [question-32.typ] . → 
 - [question-32.typ] . → :
 - [question-32.typ] . → :
@@ -2444,8 +2620,9 @@
 - [question-33.typ] . → :
 - [question-33.typ] . → 
 - [question-33.typ] . → 
-- [question-34.typ note] . → :
+- [question-34.typ note] . → 
 - [question-34.typ note] ▪ → 
+- [question-34.typ note] , → 
 - [question-34.typ] ▪ → ,
 - [question-34.typ] . → . Lev 19:32. Esth 1:
 - [question-34.typ] . → 
@@ -2467,14 +2644,14 @@
 - [question-34.typ] . → 
 - [question-34.typ] . → :
 - [question-34.typ] . → :
+- [question-34.typ] . → 9:
 - [question-34.typ] . → 
-- [question-34.typ] . → :
-- [question-34.typ] . → :
-- [question-34.typ] . → 
-- [question-34.typ] . → :
 - [question-34.typ] . → 
 - [question-34.typ] . → :
 - [question-34.typ] . → 
+- [question-34.typ] . → :
+- [question-34.typ] . → 
+- [question-34.typ] . → :
 - [question-34.typ] . → :
 - [question-34.typ] . → 
 - [question-34.typ] . → :
@@ -2494,7 +2671,6 @@
 - [question-34.typ] . → :
 - [question-34.typ] . → 
 - [question-34.typ] . → :
-- [question-34.typ] . → :
 - [question-34.typ] . → 
 - [question-34.typ] . → :
 - [question-34.typ] . → 
@@ -2513,7 +2689,6 @@
 - [question-34.typ] . → :
 - [question-34.typ] . → :
 - [question-34.typ] . → 
-- [question-34.typ] . → 
 - [question-34.typ] . → :
 - [question-34.typ] . → 
 - [question-34.typ] . → :
@@ -2528,7 +2703,6 @@
 - [question-34.typ] . → 
 - [question-34.typ] . → :
 - [question-34.typ] . → 
-- [question-34.typ] . → :
 - [question-34.typ] . → 
 - [question-34.typ] . → :
 - [question-34.typ] . → 
@@ -2559,7 +2733,7 @@
 - [question-34.typ] . → 
 - [question-34.typ] . → :
 - [question-34.typ] . → 
-- [question-34.typ] . → :
+- [question-34.typ] . → 4:
 - [question-34.typ] . → 
 - [question-34.typ] . → :
 - [question-34.typ] . → :
@@ -2580,6 +2754,7 @@
 - [question-35.typ] . → 
 - [question-35.typ] . → :
 - [question-35.typ] ▪ → .
+- [question-36.typ note] . → 
 - [question-36.typ] . → 
 - [question-36.typ] . → :
 - [question-36.typ] . → 
@@ -2599,22 +2774,24 @@
 - [question-36.typ] . → 
 - [question-36.typ] . → :
 - [question-36.typ] . → :
-- [question-36.typ] . → 
-- [question-36.typ] . → :
-- [question-36.typ] . → :
-- [question-36.typ] . → 
-- [question-36.typ] . → :
-- [question-36.typ] . → 
 - [question-36.typ] . → :
 - [question-36.typ] . → 
 - [question-36.typ] . → :
 - [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → 
+- [question-36.typ] . → :
+- [question-36.typ] . → :
 - [question-36.typ] . → ,
 - [question-36.typ] . → ,
 - [question-36.typ] . → ,
 - [question-36.typ] . → ,
 - [question-36.typ] . → ,
 - [question-36.typ] . → ,
+- [question-36.typ] . → 
 - [question-36.typ] . → :
 - [question-36.typ] . → 
 - [question-36.typ] . → :
@@ -2642,6 +2819,7 @@
 - [question-36.typ] . → 
 - [question-36.typ] . → :
 - [question-36.typ] . → :
+- [question-37.typ] . → 
 - [question-37.typ] . → :
 - [question-37.typ] . → :
 - [question-37.typ] . → 
@@ -2676,6 +2854,9 @@
 - [question-37.typ] . → 
 - [question-37.typ] . → :
 - [question-37.typ] . → :
+- [question-37.typ] . → John
+- [question-37.typ] . → :
+- [question-38.typ note] . → 
 - [question-38.typ] . → 
 - [question-38.typ] . → :
 - [question-38.typ] . → 
@@ -2784,7 +2965,7 @@
 - [question-40.typ] . → 
 - [question-40.typ] . → :
 - [question-41.typ] . → 
-- [question-41.typ] . → :
+- [question-41.typ] . → 3:
 - [question-41.typ] . → :
 - [question-41.typ] . → 
 - [question-41.typ] . → 
@@ -2793,7 +2974,6 @@
 - [question-41.typ] ▪ → ,
 - [question-41.typ] ▪ → .
 - [question-41.typ] . → 
-- [question-41.typ] . → :
 - [question-42.typ note] ▪ → .
 - [question-42.typ] . → 
 - [question-42.typ] . → :
@@ -2810,40 +2990,42 @@
 - [question-42.typ] . → 
 - [question-42.typ] . → :
 - [question-42.typ] . → ,
-- [question-42.typ] . → :
-- [question-42.typ] . → :
-- [question-42.typ] . → ,
-- [question-42.typ] . → 
+- [question-42.typ] . → t
+- [question-42.typ] . → 8:
 - [question-42.typ] . → :
 - [question-42.typ] . → ,
 - [question-42.typ] . → 
 - [question-42.typ] . → :
-- [question-42.typ] . → 
-- [question-42.typ] . → :
-- [question-42.typ] . → :
 - [question-42.typ] . → ,
 - [question-42.typ] . → 
 - [question-42.typ] . → :
-- [question-42.typ] . → :
-- [question-42.typ] . → 
-- [question-42.typ] . → :
-- [question-42.typ] . → 
-- [question-42.typ] . → :
 - [question-42.typ] . → 
 - [question-42.typ] . → :
 - [question-42.typ] . → :
-- [question-42.typ] . → :
-- [question-42.typ] . → :
+- [question-42.typ] . → . Rev
 - [question-42.typ] . → 
 - [question-42.typ] . → :
 - [question-42.typ] . → :
 - [question-42.typ] . → 
 - [question-42.typ] . → :
+- [question-42.typ] . → 
 - [question-42.typ] . → :
 - [question-42.typ] . → 
 - [question-42.typ] . → :
-- [question-42.typ] ▪ → .
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] . → :
+- [question-42.typ] . → 
+- [question-42.typ] . → :
+- [question-42.typ] ▪ → 
 - [question-42.typ] . → ,
+- [question-42.typ] , → .
 - [question-43.typ] . → :
 - [question-43.typ] ▪ → ,
 - [question-43.typ] . → :
@@ -2856,7 +3038,6 @@
 - [question-43.typ] . → 
 - [question-43.typ] . → :
 - [question-43.typ] . → 
-- [question-43.typ] . → :
 - [question-43.typ] . → :
 - [question-43.typ] . → :
 - [question-43.typ] . → 
@@ -2891,20 +3072,20 @@
 ## case
 
 - C → c (×82)
-- Pag → pag (×50)
-- L → l (×45)
+- Pag → pag (×48)
+- N → n (×45)
+- L → l (×44)
 - P → p (×44)
-- N → n (×43)
-- De → de (×34)
-- In → in (×26)
-- Gods → gods (×19)
+- De → de (×39)
+- Gods → gods (×34)
+- In → in (×27)
 - Maj → maj (×12)
 - Sanc → sanc (×11)
 - Q → q (×7)
 - Sanct → sanct (×7)
 - Sect → sect (×7)
 - Disp → disp (×6)
-- Not → not (×4)
+- Not → not (×5)
 - Reg → reg (×4)
 - Art → art (×3)
 - Bel → bel (×3)
@@ -2948,7 +3129,6 @@
 - Contr → contr
 - Contra → contra
 - Deq → deq
-- Desens → desens
 - Dis → dis
 - Don → don
 - Dreameth → dreameth
@@ -2957,14 +3137,17 @@
 - Ex → ex
 - Expo → expo
 - F → f
+- Ff → ff
 - Fin → fin
 - Glo → glo
 - He → he
 - Holdeth → holdeth
 - Ibid → ibid
+- Inferior → inferior
 - Initium → initium
 - It → it
 - Jus → jus
+- Just → just
 - Lat → lat
 - Leg → leg
 - Lit → lit
@@ -2974,6 +3157,7 @@
 - Mat → mat
 - Mundat → mundat
 - Mundi → mundi
+- Obs → obs
 - Off → off
 - Omnium → omnium
 - Ordin → ordin
@@ -2987,6 +3171,7 @@
 - Potest → potest
 - Prator → prator
 - Prest → prest
+- Prin → prin
 - Princ → princ
 - Prolog → prolog
 - Quae → quae
@@ -2995,11 +3180,9 @@
 - Sac → sac
 - Sacr → sacr
 - Sance → sance
-- Sane → sane
-- Sarc → sarc
 - Sec → sec
 - Seq → seq
-- Sid → sid
+- Si → si
 - Sorts → sorts
 - Supra → supra
 - Temp → temp
@@ -3010,28 +3193,30 @@
 - Tract → tract
 - Ult → ult
 - Unbelief → unbelief
+- Ut → ut
 - Yieldeth → yieldeth
 - prince → Prince
 
 ## spelling
 
-- then → than (×537)
-- Gods → God's (×473)
-- Kings → King's (×235)
+- then → than (×536)
+- Gods → God's (×458)
+- Kings → King's (×225)
 - peoples → people's (×115)
 - Lords → Lord's (×96)
 - mans → man's (×63)
 - Christs → Christ's (×55)
 - Davids → David's (×39)
-- prelates → prelate's (×36)
+- prelates → prelate's (×37)
 - natures → nature's (×31)
 - Soveraignty → Sovereignty (×29)
 - mens → men's (×23)
 - Sauls → Saul's (×21)
 - judgement → judgment (×20)
-- fathers → father's (×14)
-- Samuels → Samuel's (×13)
+- Uzzah → Uzziah (×14)
 - princes → prince's (×13)
+- Samuels → Samuel's (×12)
+- fathers → father's (×12)
 - Goliahs → Goliah's (×9)
 - Popes → Pope's (×9)
 - Just → Iust (×8)
@@ -3057,42 +3242,48 @@
 - masters → master's (×4)
 - worlds → world's (×4)
 - Achabs → Achab's (×3)
+- Chro → Chr (×3)
 - Chron → Chr (×3)
 - Esa → Isa (×3)
 - Turks → Turk's (×3)
+- first → fifth (×3)
 - judges → judges' (×3)
 - 13 → 13: (×2)
-- 2 → 2: (×2)
 - 3 → 3. (×2)
 - 3 → 3: (×2)
 - 4 → 4. (×2)
 - 5 → 5. (×2)
+- 9 → 9: (×2)
 - Ahabs → Ahab's (×2)
 - Babels → Babel's (×2)
-- Chro → Chr (×2)
 - Emperors → Emperor's (×2)
 - Englands → England's (×2)
 - Esther → Esth (×2)
 - Hosea → Hos (×2)
+- Pilate → pilot (×2)
 - Psal → Ps (×2)
 - Pursuivants → Pursuivant's (×2)
 - Queens → Queen's (×2)
 - Romans → Rom (×2)
 - apostles → apostle's (×2)
 - dictators → dictator's (×2)
-- first → fifth (×2)
+- fathers → fathers' (×2)
 - husbands → husband's (×2)
 - judgements → judgments (×2)
+- judges → Judg (×2)
 - judges → judge's (×2)
 - kingdoms → kingdom's (×2)
 - least → lest (×2)
 - mothers → mother's (×2)
+- on → one (×2)
 - onely → only (×2)
 - priests → priest's (×2)
 - princes → princes' (×2)
 - stile → style (×2)
 - stiles → styles (×2)
 - subjects → subjects' (×2)
+- their → there (×2)
+- thought → though (×2)
 - 1 → 1.
 - 14 → 14:
 - 16 → 16:
@@ -3102,61 +3293,99 @@
 - 40 → 40.
 - 5 → 5:
 - 6 → 6.
-- 9 → 9:
 - Abels → Abel's
 - Absoloms → Absolom's
+- Absolutentslo → Absoluteness
 - Adams → Adam's
 - Andrewes → Andrewes's
+- Anrisaeus → Arnisaeus
 - Barclays → Barclay's
+- Batcanus → Becanus
 - Bathshba → Bathsheba
 - Bathshebaes → Bathsheba's
+- Beanch → Bench
+- Bugenliagius → Bugenhagius
 - Calvines → Calvin's
 - Cardinals → Cardinal's
 - Cesars → Cesar's
+- Charca → Charta
 - Charls → Charls's
+- Commadement → Commandment
 - Commnity → Community
+- Cyrus → Tyrus
 - Doctors → Doctor's
 - Doegs → Doeg's
+- Euthysiast → Enthusiast
 - Evahs → Evah's
 - Exodus → Exod
 - Goliahes → Goliah's
 - Gootius → Grotius
+- Heliogabolus → Heliogabalus
+- Here → Hear
+- Humne → Hume
+- Idololorum → Idolorum
+- Isai → Isa
 - Jacobs → Jacob's
 - Jeferiour → Inferior
 - Jelousies → Jealousies
+- Jereboam → Jeroboam
 - Jesuits → Jesuit's
 - Joshua → Josh
+- King → King's
+- Kings → Kings'
 - Kngs → Kings
+- Levit → Lev
 - Loyall → Loyal
+- Ludensium → Ladensium
 - Lyons → Lyon's
 - Maldorus → Malderus
+- Math → Mat
 - Mens → men's
 - Messiahs → Messiah's
+- Monarcbo → Monarcho
+- Nabad → Nadab
 - Nebuchadnezers → Nebuchadnezer's
 - Nebuchadnezzars → Nebuchadnezzar's
 - Numb → Num
 - Observators → Observator's
 - Onely → Only
+- P → P.
+- Paliament → Parliament
 - Papists → Papists'
+- Pelates → Prelates
 - Peoples → People's
+- Plagarius → Plagiarius
+- Polanus → Polanus,
 - Pre → Pro
 - Prelates → Prelate's
 - Preltes → prelates
 - Presbitery → Presbytery
+- Robuffus → Rebuffus
+- Rollocu → Rollocus
+- Ruisaeus → Arnisaus
 - Satans → Satan's
 - Satutes → Statutes
+- Severaign → Sovereign
+- Sinath → Ginath
 - Sovereigns → Sovereign's
 - Spalatoes → Spalato's
 - Tertullians → Tertullian's
+- The → He
+- The → Th.
 - Them → Then
 - Timothies → Timothy's
+- Tranny → Tyranny
+- Tyran → Tyrant
 - Ulpians → Ulpian's
 - Unavoydably → Unavoidably
 - Unpossible → Impossible
-- Uzzahs → Uzzah's
+- Uzzahs → Uzziah's
 - Zions → Zion's
 - absolutness → absoluteness
 - accidere → occidere
+- acd → ac
+- actos → actus
+- alia → alii
 - ambassadors → ambassador's
 - apothecaries → apothecary's
 - armies → army's
@@ -3167,43 +3396,85 @@
 - breachcs → breaches
 - brethrens → brethren's
 - canno → cannot
+- catenus → eatenus
 - childrens → children's
+- clear → clear.
 - cloaths → clothes
+- coerccant → coerceant
 - communities → community's
 - connveniency → conveniency
+- consorts → consortes
+- constistuent → constituent
+- consuctudine → consuetudine
+- contemning → containing
 - corolary → corollary
 - corps → corpse
+- covecant → covenant
 - creatures → creature's
 - custome → custom
 - dayly → daily
 - days → day's
 - devils → devil's
 - dispute → dispense
+- docitur → dicitur
 - domion → dominion
+- done → down
 - dow → down
+- elinquentes → delinquentes
 - eminency → eminence
 - enemies → enemy's
+- enferiour → inferior
 - ever → over
+- excercito → exercitio
 - expresly → expressly
+- fafour → favor
 - far → for
+- fewdo → feudo
 - fre → free
+- futuras → futurus
 - ghosts → ghost's
+- grand → grande
+- grett → great
 - gtace → grace
 - guiltyness → guiltiness
 - happyness → happiness
+- havt → have
 - he → they
 - heavens → heaven's
+- heir's → here's
+- him → him;
+- hoe → hoc
 - husbandmans → husbandman's
+- ideus → idem
 - inature → nature
+- inriour → inferior
 - intenton → intention
+- invention → intention
+- inviduall → individual
+- irreovocable → irrevocable
+- juduicandi → judicandi
 - just → iust
+- kissd → kissed
+- laetitia → laetitiae
+- law → law.
 - laws → law's
 - lawyers → lawyer's
+- legittimated → legitimated
+- liac → laic
+- limita → limitatu
 - lions → lion's
+- lions → lioness
 - liveless → lifeless
+- lives → wives
+- loynes → loins
 - lrw → law
 - majesties → Majesty's
 - majesties → majesty's
+- man → mean
+- martial → marital
+- maxim → maxime
+- mediant → mediante
+- men → man
 - menbers → members
 - mettall → metal
 - monarchs → monarch's
@@ -3211,37 +3482,67 @@
 - needless → needful
 - neither → either
 - neithr → neither
+- not → no
 - ocedique → occidique
 - oft → off
 - oover → over
 - orders → order's
 - owners → owner's
+- paction → action
+- parce → parte
 - pawn'd → pawned
+- pcecato → peccato
+- perfect → imperfect
+- poc → pac
+- poere → poor
+- pour → pure
+- praeminum → praemium
 - prelates → prelates'
 - prophets → prophet's
+- purposed → proposed
+- queritu → queritur
+- radidically → radically
+- rall → ral
+- rational → irrational
 - rhroat → throat
 - right → rite
+- ruliiusque → nulliusque
+- saevetiam → saevitiam
 - servanes → servants
 - servants → servant's
+- simpliter → simpliciter
 - sixe → sive
+- smatters → smatterers
+- society → society.
+- solù → solum
 - sons → son's
 - subjects → subject's
 - subtilty → subtlety
 - suite → suit
+- summa → summae
+- sun → Son
+- suod → synod
 - susceptability → susceptibility
+- sussragiis → suffragiis
+- the → thee
 - themselvos → themselves
+- there → their
 - therr → there
 - tinkers → tinker's
+- to → too,
 - too → to
 - traddit → tradidit
 - traitors → traitor's
 - travel'd → traveled
+- truth → birth
 - unlawfull → unlawful
 - vengeances → vengeance's
 - verfus → versus
 - vessells → vessels
 - violet → violent
+- volutate → voluntate
 - welldoing → well-doing
+- whitens → whiteness
 - wives → wife's
 - womans → woman's
 - works → worker
