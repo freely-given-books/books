@@ -10,61 +10,82 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 2000 |
-| italic | 978 |
-| emendation | 504 |
+| case | 4060 |
+| punctuation | 1992 |
+| spelling | 1852 |
+| italic | 965 |
+| emendation | 668 |
 | level | 447 |
-| spelling | 79 |
 | spacing | 75 |
-| gap | 9 |
+| gap | 22 |
 | note | 2 |
+| note moved | 1 |
 | grammar | 1 |
 
 ## gap
 
+- [question-04.typ] then → than
 - [question-06.typ note] Places, Esa.62. 3. Ps.21.3. spoken → Places, Isa 62:3. Ps 21:3 spoken
+- [question-11.typ note] then → than
+- [question-12.typ] Gods → God's
 - [question-19.typ] holderh → holdeth
 - [question-20.typ] Majoc → Major
 - [question-20.typ] משטת → משפט
+- [question-22.typ note] removed, Tyrannicall power is not from God, but a power to do ill, so as no → removed, Tyrannical power is not from God, but a power to do ill, so as no
+- [question-22.typ note] conditions tacite or → conditions tacit or
 - [question-26.typ] Isrdel → Israel
 - [question-26.typ] miraeles → miracles
+- [question-29.typ] then → than
+- [question-31.typ note] Simmons Loyall Subjects beleef. → Simmons Loyal Subjects belief.
+- [question-31.typ note] Re-offending comparatively that I kill ere I be killed, in the court of necessity lawfull. → Re-offending comparatively that I kill ere I be killed, in the court of necessity lawful.
+- [question-31.typ note] Self defence → Self defense
+- [question-32.typ note] Davids → David's
 - [question-32.typ note] Mait → Mart
 - [question-32.typ note] revoltrd → revolted
+- [question-34.typ note] Gods → God's
 - [question-34.typ note] cane → came
+- [question-36.typ note] Loyall Subj. → Loyal Subj.
+- [question-36.typ] King → king
 
 ## emendation
 
+- [preface.typ] what ever → whatever
 - [preface.typ] Mat . → Matt
 - [preface.typ] Mat . → Matt
 - [preface.typ] Joh . → John
 - [preface.typ] who → which
 - [preface.typ] Mat . → Matt
-- [preface.typ] Act . → Acts
-- [preface.typ] Act . → Acts
+- [preface.typ] who ever → whoever
 - [preface.typ] Chron . → Chr
+- [preface.typ] my self → myself
 - [preface.typ] Esa . → Isa
 - [preface.typ] Esa . → Isa
 - [preface.typ] Esa . → Isa
-- [preface.typ] Act . → Acts
-- [preface.typ] Act . → Acts
-- [preface.typ] Act . → Acts
+- [preface.typ] common - wealth → commonwealth
+- [question-01.typ] your selves → yourselves
+- [question-02.typ] our selves → ourselves
+- [question-02.typ] our selves → ourselves
 - [question-02.typ] Psal . → Ps
+- [question-03.typ] your selves → yourselves
 - [question-03.typ] Tit . → Titus
 - [question-03.typ] Esay → Isa
 - [question-03.typ] Chron . → Chr
 - [question-03.typ] Chron . → Chr
 - [question-03.typ] . v . → :
 - [question-03.typ] Chronicles → Chr
+- [question-03.typ] common - wealth → commonwealth
+- [question-04.typ note] peoples ▪ → people's
+- [question-04.typ] it self → itself
 - [question-04.typ] King . → Kgs
 - [question-04.typ] King . → Kgs
 - [question-04.typ] King . → Kgs
 - [question-04.typ] Chron . → Chr
+- [question-04.typ] our selves → ourselves
 - [question-04.typ] King . → Kgs
 - [question-04.typ] Chron . → Chr
 - [question-04.typ] King . → Kgs
 - [question-04.typ] King . → Kgs
 - [question-05.typ note] King . → Kgs
-- [question-05.typ] Act . → Acts
 - [question-05.typ] Prov → Prov 8:15
 - [question-05.typ] 15 → 
 - [question-05.typ] Psa → 
@@ -75,6 +96,7 @@
 - [question-05.typ] King . → Kgs
 - [question-05.typ] Psal . → Ps
 - [question-05.typ] . v . → :
+- [question-05.typ] there of → thereof
 - [question-05.typ] Psal . → Ps
 - [question-05.typ] Deut . → Deuteronomy
 - [question-05.typ] Chro . → Chr
@@ -90,8 +112,9 @@
 - [question-05.typ] . & → ;
 - [question-05.typ] Jos . → Josh
 - [question-05.typ] Zach . → Zech
-- [question-05.typ] Judges . → Judg
 - [question-06.typ note] Luk . → Luke
+- [question-06.typ] it self → itself
+- [question-06.typ] your selves → yourselves
 - [question-06.typ] Psal . → Ps
 - [question-06.typ] King . → Kgs
 - [question-06.typ] Psal . → Ps
@@ -119,24 +142,40 @@
 - [question-07.typ] Psal . → Ps
 - [question-07.typ] Esay → Isa
 - [question-07.typ] Chap . → Chapter
+- [question-07.typ] it self → itself
 - [question-07.typ] Chro . → Chr
 - [question-07.typ] Matth . → Matt
+- [question-07.typ] common - wealth → commonwealth
 - [question-07.typ] world → world as
 - [question-07.typ] as → 
 - [question-07.typ] Matth . → Matt
+- [question-07.typ] it self → itself
+- [question-08.typ] it self → itself
 - [question-08.typ] rest → right
+- [question-08.typ] common - wealth → commonwealth
+- [question-08.typ] it self → itself
+- [question-08.typ] common - wealth → commonwealth
 - [question-08.typ] Psal . → Ps
+- [question-08.typ] common - wealth → commonwealth
 - [question-08.typ] King . → Kgs
 - [question-08.typ] Psal . → Ps
+- [question-09.typ] common - wealths → commonwealths
+- [question-09.typ] it self → itself
+- [question-09.typ] what ever → whatever
+- [question-09.typ] common - wealth → commonwealth
+- [question-09.typ] common - wealth → commonwealth
+- [question-09.typ] it self → itself
+- [question-09.typ] it self → itself
 - [question-10.typ] Mat . → Matt
 - [question-10.typ] Eccles . → Eccl
 - [question-10.typ] King . → Kgs
 - [question-10.typ] Levit . → Lev
-- [question-12.typ] Act . → Acts
+- [question-12.typ note] jute → iure
 - [question-12.typ] Act . → Acts
 - [question-12.typ] Zach . → Zech
 - [question-12.typ] Psal . → Ps
 - [question-13.typ] Psal → 
+- [question-13.typ] it self → itself
 - [question-13.typ] Luk . → Luke
 - [question-14.typ note] Chron . → Chr
 - [question-14.typ] Chron . → Chr
@@ -160,10 +199,13 @@
 - [question-14.typ] Chro . → Chr
 - [question-14.typ] Eccles . → Eccl
 - [question-14.typ] Zach . → Zech
+- [question-14.typ] it self → itself
+- [question-14.typ] who ever → whoever
 - [question-14.typ] King . → Kgs
 - [question-14.typ] Chron . → Chr
 - [question-14.typ] Chron . → Chr
 - [question-14.typ] Chron . → Chr
+- [question-14.typ] common - wealth → commonwealth
 - [question-14.typ] . v . → :
 - [question-14.typ] . v . → :
 - [question-14.typ] Psal . → Ps
@@ -172,6 +214,8 @@
 - [question-15.typ] Jud . → Judg
 - [question-15.typ] . v . → :
 - [question-15.typ] Ezech . → Ezek
+- [question-15.typ] my self → myself
+- [question-15.typ] where as → whereas
 - [question-16.typ] Esa . → Isa
 - [question-16.typ] Chron . → Chr
 - [question-16.typ] Chron . → Chr
@@ -191,6 +235,10 @@
 - [question-16.typ] King . → Kgs
 - [question-16.typ] King . → Kgs
 - [question-16.typ] Eccles . → Eccl
+- [question-16.typ] common - wealth → commonwealth
+- [question-16.typ] common - wealth → commonwealth
+- [question-16.typ] common - wealth → commonwealth
+- [question-16.typ] common - wealth → commonwealth
 - [question-16.typ] Vers . → Verse
 - [question-16.typ] Vers . → Verse
 - [question-16.typ] Isai . → Isa
@@ -199,14 +247,25 @@
 - [question-16.typ] Psal . → Ps
 - [question-16.typ] Psal . → Ps
 - [question-16.typ] Psal . → Ps
-- [question-17.typ] Act . → Acts
+- [question-17.typ] it self → itself
+- [question-17.typ] it self → itself
+- [question-17.typ] common - wealth → commonwealth
+- [question-17.typ] common - wealth → commonwealth
+- [question-17.typ] it self → itself
+- [question-17.typ] common - wealth → commonwealth
+- [question-17.typ] common - wealths → commonwealths
+- [question-17.typ] it self → itself
+- [question-17.typ] common - wealth → commonwealth
+- [question-17.typ] common - wealth → commonwealth
 - [question-17.typ] . & → ;
 - [question-17.typ] . & → ;
+- [question-18.typ] it self → itself
 - [question-18.typ] Rom . → Romans
 - [question-18.typ] King . → Kgs
 - [question-18.typ] Vers . → Verse
 - [question-18.typ] Vers . → Verse
 - [question-18.typ] Vers . → Verse
+- [question-18.typ] your selves → yourselves
 - [question-18.typ] Isai . → Isa
 - [question-18.typ] Isai . → Isa
 - [question-18.typ] Zach . → Zech
@@ -214,12 +273,13 @@
 - [question-18.typ] Joh . → John
 - [question-18.typ] Esay → Isa
 - [question-18.typ] Esa . → Isa
+- [question-18.typ] common - wealth → commonwealth
 - [question-18.typ] King . → Kgs
 - [question-18.typ] Esa . → Isa
 - [question-18.typ] . & → ;
 - [question-18.typ] . & → ,
+- [question-19.typ note] it self → itself
 - [question-19.typ] Psal . → Ps
-- [question-19.typ] Act . → Acts
 - [question-19.typ] Esa . → Isa
 - [question-19.typ] Esa . → Isa
 - [question-19.typ] . v . → :
@@ -232,12 +292,17 @@
 - [question-19.typ] Esay → Isa
 - [question-19.typ] Esay → Isa
 - [question-19.typ] Esay → Isa
+- [question-19.typ] it self → itself
+- [question-19.typ] it self → itself
+- [question-19.typ] it self → itself
+- [question-19.typ] it self → itself
 - [question-19.typ] Tit . → Titus
 - [question-19.typ] Ferdinan ▪ → Ferdinand
 - [question-19.typ] Psal . → Ps
 - [question-19.typ] Exo . → Exod
 - [question-19.typ] vers → v
 - [question-19.typ] Joh . → John
+- [question-19.typ] it self → itself
 - [question-20.typ] Chron . → Chr
 - [question-20.typ] King . → Kgs
 - [question-20.typ] Chro . → Chr
@@ -251,7 +316,6 @@
 - [question-20.typ] Jerem . → Jer
 - [question-20.typ] Jerem . → Jer
 - [question-20.typ] Joh . → John
-- [question-20.typ] Act . → Acts
 - [question-20.typ] Chro . → Chr
 - [question-20.typ] Psal . → Ps
 - [question-20.typ] Zach . → Zech 3:
@@ -262,6 +326,7 @@
 - [question-20.typ] Esay → Isa
 - [question-20.typ] . Chro . → Chr
 - [question-20.typ] Esay → Isa
+- [question-20.typ] common - wealth → commonwealth
 - [question-20.typ] Joh . → John
 - [question-20.typ] Chro . → Chr
 - [question-20.typ] Deut . → Deuteronomy
@@ -292,7 +357,12 @@
 - [question-22.typ] ver → v
 - [question-22.typ] Chro . → Chr
 - [question-22.typ] Matth . → Matt
+- [question-22.typ] it self → itself
+- [question-22.typ] it self → itself
+- [question-22.typ] it self → itself
 - [question-22.typ] Chro . → Chr
+- [question-22.typ] it self → itself
+- [question-22.typ] it self → itself
 - [question-22.typ] Psal . → Ps
 - [question-22.typ] Chron . → Chr
 - [question-22.typ] Chro . → Chr
@@ -300,23 +370,32 @@
 - [question-22.typ] Esay → Isa
 - [question-23.typ note] Mar . → Mark
 - [question-23.typ] Chron . → Chr
+- [question-23.typ] it self → itself
 - [question-23.typ] Ezech . → Ezek
 - [question-23.typ] . v . → :
 - [question-23.typ] . v . → :
 - [question-23.typ] . v . → :
 - [question-23.typ] Psalm → Ps
 - [question-23.typ] by → 
+- [question-23.typ] my self → myself
 - [question-23.typ] Chron . → Chr
+- [question-24.typ] it self → itself
+- [question-24.typ] it self → itself
+- [question-24.typ] common - wealth → commonwealth
 - [question-24.typ] Psal . → Ps
+- [question-24.typ] it self → itself
 - [question-25.typ] Chron . → Chr
+- [question-25.typ] it self → itself
 - [question-25.typ] v . → 
 - [question-25.typ] . v . → :
 - [question-25.typ] far → far as
+- [question-25.typ] it self → itself
 - [question-25.typ] Psal . → Ps
 - [question-26.typ note] Psa . → Ps
 - [question-26.typ] Matth . → Matt
 - [question-26.typ] Matth . → Matt
 - [question-26.typ] . v . → :
+- [question-26.typ] common - wealth → commonwealth
 - [question-26.typ] Chron . → Chr
 - [question-26.typ] King . → Kgs
 - [question-26.typ] King . → Kgs
@@ -325,13 +404,20 @@
 - [question-26.typ] Chron . → Chr
 - [question-26.typ] Matth . → Matt
 - [question-26.typ] Esay → Isa
+- [question-26.typ] common - wealth → commonwealth
+- [question-26.typ] no where → nowhere
 - [question-26.typ] come → 
 - [question-26.typ] Rom . → Romans
+- [question-26.typ] it self → itself
+- [question-26.typ] it self → itself
+- [question-26.typ] it self → itself
 - [question-26.typ] Num . → Numbers
 - [question-26.typ] Chro . → Chr
 - [question-26.typ] Levit . → Lev
+- [question-26.typ] common - wealth → commonwealth
 - [question-26.typ] Psal . → Ps
 - [question-26.typ] Psal . → Psalm
+- [question-26.typ] thy self → thyself
 - [question-26.typ] Revel . → Rev
 - [question-26.typ] Esa . → Isa
 - [question-26.typ] King . → Kgs
@@ -341,24 +427,33 @@
 - [question-26.typ] Jerem . → Jer
 - [question-26.typ] Ezr . → Ezra
 - [question-26.typ] Chron . → Chr
+- [question-26.typ] vice - Royes → viceroys
 - [question-26.typ] Esay → Isa
+- [question-27.typ] it self → itself
 - [question-27.typ] Chron . → Chr
 - [question-27.typ] Ps . → Psalm
 - [question-27.typ] Esay → Isa
 - [question-27.typ] Esay → Isa
+- [question-27.typ] it self → itself
+- [question-27.typ] it self → itself
+- [question-27.typ] what ever → whatever
+- [question-27.typ] it self → itself
 - [question-27.typ] Chron . → Chr
 - [question-28.typ] Num . → Numbers
 - [question-28.typ] Chron . → Chr
+- [question-28.typ] it self → itself
 - [question-28.typ] Rom . → Romans
 - [question-28.typ] Mat . → Matt
 - [question-28.typ] 2 → 
+- [question-29.typ note] can not → cannot
 - [question-29.typ] Rom . → Romans
 - [question-29.typ] Jud . → Judg
-- [question-29.typ] Act . → Acts
 - [question-29.typ] Jud . → Judg
-- [question-29.typ] Act . → Acts
-- [question-29.typ] . & → ;
+- [question-29.typ] common - wealth → commonwealth
+- [question-29.typ] it self → itself
+- [question-29.typ] our selves → ourselves
 - [question-29.typ] Rom . → Romans
+- [question-30.typ note] it self → itself
 - [question-30.typ] Psal . → Ps
 - [question-30.typ] Psal . → Ps
 - [question-30.typ] Chro . → Chr
@@ -376,6 +471,7 @@
 - [question-30.typ] Mar . → Mark
 - [question-30.typ] Mat . → Matt
 - [question-30.typ] Joh . → John
+- [question-30.typ] what ever → whatever
 - [question-30.typ] Revel . → Rev
 - [question-30.typ] Mat . → Matt
 - [question-30.typ] Revel . → Rev
@@ -383,22 +479,62 @@
 - [question-30.typ] Mat . → Matt
 - [question-30.typ] Luk . → Luke
 - [question-30.typ] Tit . → Titus
+- [question-30.typ] no where → nowhere
+- [question-30.typ] our selves → ourselves
 - [question-30.typ] Ephes . → Eph
+- [question-30.typ] my self → myself
+- [question-30.typ] my self → myself
+- [question-30.typ] my self → myself
+- [question-30.typ] our selves → ourselves
+- [question-30.typ] common - wealth → commonwealth
+- [question-30.typ] common - wealth → commonwealth
 - [question-30.typ] Rom . → Romans
 - [question-30.typ] Rom . → Romans
 - [question-30.typ] Sam → Sam 8
 - [question-30.typ] 8 ▪ → 
+- [question-30.typ] it self → itself
+- [question-30.typ] common - wealth → commonwealth
+- [question-30.typ] common - wealth → commonwealth
 - [question-30.typ] ex cito → exercito
 - [question-30.typ] Mat . → Matt
 - [question-30.typ] Mat . → Matthew
+- [question-31.typ note] our self → ourself
+- [question-31.typ] it self → itself
+- [question-31.typ] it self → itself
+- [question-31.typ] it self → itself
+- [question-31.typ] my self → myself
+- [question-31.typ] common - wealth → commonwealth
+- [question-31.typ] him self → himself
 - [question-31.typ] Psal . → Ps
 - [question-31.typ] Esa . → Isa
+- [question-31.typ] our selves → ourselves
 - [question-31.typ] Psal . → Ps
+- [question-31.typ] common - wealth → commonwealth
+- [question-31.typ] common - wealth → commonwealth
+- [question-31.typ] common - wealth → commonwealth
+- [question-31.typ] common - wealth → commonwealth
+- [question-31.typ] common - wealth → commonwealth
+- [question-31.typ] common - wealth → commonwealth
+- [question-31.typ] common - wealth → commonwealth
+- [question-31.typ] it self → itself
+- [question-31.typ] our self → ourself
+- [question-31.typ] our selves → ourselves
+- [question-31.typ] our selves → ourselves
+- [question-31.typ] thy self → thyself
+- [question-31.typ] our self → ourself
 - [question-31.typ] Ephes . → Eph
+- [question-31.typ] thy self → thyself
 - [question-31.typ] Ephes . → Eph
+- [question-31.typ] your self → yourself
+- [question-31.typ] common - wealth → commonwealth
 - [question-31.typ] King . → Kgs
 - [question-31.typ] Chron . → Chr
 - [question-31.typ] Chro . → Chr
+- [question-31.typ] it self → itself
+- [question-31.typ] common - wealth → commonwealth
+- [question-31.typ] our selves → ourselves
+- [question-31.typ] my self → myself
+- [question-31.typ] my self → myself
 - [question-32.typ] Chron . → Chr
 - [question-32.typ] ver → v
 - [question-32.typ] . ver → v
@@ -409,9 +545,13 @@
 - [question-32.typ] ver → v
 - [question-32.typ] ver → vv
 - [question-32.typ] Chron . → Chr
+- [question-32.typ] what ever → whatever
+- [question-32.typ] who ever → whoever
 - [question-32.typ] not → 
 - [question-32.typ] Chron . → Chr
+- [question-32.typ] my self → myself
 - [question-32.typ] Chron . → Chr
+- [question-32.typ] it self → itself
 - [question-33.typ note] reason ▪ → reasons
 - [question-33.typ] Rom . → Romans
 - [question-33.typ] Chron . → Chr
@@ -436,6 +576,7 @@
 - [question-34.typ] Eccles . → Eccl
 - [question-34.typ] King . → Kgs
 - [question-34.typ] Ezech . → Ezek
+- [question-34.typ] my self → myself
 - [question-34.typ] Psal . → Ps
 - [question-34.typ] Psal . → Ps
 - [question-34.typ] Psal . → Ps
@@ -443,21 +584,25 @@
 - [question-34.typ] Jud . → Judg
 - [question-34.typ] Act . → Acts
 - [question-34.typ] Tit . → Titus
+- [question-34.typ] common - wealth → commonwealth
+- [question-34.typ] no where → nowhere
 - [question-34.typ] King . → Kgs
 - [question-34.typ] King . → Kgs
+- [question-34.typ] our selves → ourselves
 - [question-34.typ] Ephes . → Eph
 - [question-34.typ] Zach . → Zech
 - [question-34.typ] Math . → Matt
 - [question-34.typ] Math . → Matt
 - [question-34.typ] Luk . → Luke
 - [question-34.typ] Joh . → John
-- [question-34.typ] Act . → Acts
 - [question-34.typ] Esa . → Isa
 - [question-34.typ] Esa . → Isa
 - [question-34.typ] ver → vv
 - [question-34.typ] Esay → Isa
+- [question-34.typ] it self → itself
 - [question-35.typ] ▪ Luk . → , Luke
-- [question-36.typ] Judges . → Judg
+- [question-35.typ] our self → ourself
+- [question-36.typ] common - wealth → commonwealth
 - [question-36.typ] Numb . → Num
 - [question-36.typ] ver → v
 - [question-36.typ] Deu . → Deut
@@ -473,10 +618,13 @@
 - [question-36.typ] King . → Kgs
 - [question-36.typ] King . → Kgs
 - [question-36.typ] Chron . → Chr
+- [question-36.typ] it self → itself
+- [question-36.typ] it self → itself
 - [question-36.typ] Sam → Sam 10
 - [question-36.typ] 10 ▪ → 
 - [question-36.typ] Luk . → Luke
 - [question-36.typ] Chron . → Chr
+- [question-37.typ] it self → itself
 - [question-37.typ] Levit . → Lev
 - [question-37.typ] Thes . → Thess
 - [question-37.typ] Math . → Matt
@@ -484,21 +632,41 @@
 - [question-37.typ] Eccles . → Eccl
 - [question-37.typ] Chron . → Chr
 - [question-37.typ] Numb . → Num
+- [question-37.typ] our self → ourself
 - [question-37.typ] Joh . → John
+- [question-38.typ note] subjects beliefe → subjects belief
+- [question-38.typ note] it self → itself
+- [question-38.typ] it self → itself
+- [question-38.typ] my self → myself
+- [question-38.typ] it self → itself
+- [question-38.typ] it self → itself
+- [question-38.typ] common - wealth → commonwealth
+- [question-38.typ] common - wealths → commonwealths
+- [question-38.typ] common - wealth → commonwealth
+- [question-39.typ] common - wealth → commonwealth
+- [question-39.typ] common - wealth → commonwealth
 - [question-39.typ] Chro . → Chr
 - [question-39.typ] Psal . → Ps
 - [question-39.typ] Ezech . → Ezek
 - [question-39.typ] Esa . → Isa
+- [question-39.typ] common - wealth → commonwealth
 - [question-39.typ] Ephes . → Eph
+- [question-39.typ] common - wealth → commonwealth
+- [question-39.typ] my self → myself
 - [question-40.typ] King . → Kgs
 - [question-40.typ] Gal . → Galatians
 - [question-40.typ] Psa . → Ps
 - [question-40.typ] Chro . → Chr
 - [question-40.typ] Eccles . → Eccl
 - [question-40.typ] Numb . → Num
+- [question-40.typ] divide → denude
 - [question-40.typ] Deut . → Deuteronomy
+- [question-41.typ] it self → itself
+- [question-41.typ] common - wealth → commonwealth
 - [question-41.typ] Revel . → Rev
+- [question-41.typ] who ever → whoever
 - [question-41.typ] Rom . → Romans
+- [question-41.typ] common - wealth → commonwealth
 - [question-42.typ] Joh . → John
 - [question-42.typ] Math . → Matt
 - [question-42.typ] Joh . → John
@@ -509,6 +677,7 @@
 - [question-42.typ] Matth . → Matt
 - [question-42.typ] Thes . → Thess
 - [question-42.typ] Isai . → Isa
+- [question-42.typ] our selves → ourselves
 - [question-42.typ] Chron . → Chr
 - [question-42.typ] Sam . → Samuel
 - [question-42.typ] . v . → :
@@ -516,26 +685,36 @@
 - [question-42.typ] Prov . → Proverbs
 - [question-43.typ note] sive → suae
 - [question-43.typ] from → or
+- [question-43.typ] what ever → whatever
 - [question-43.typ] Act . → Acts
 - [question-43.typ] Act . → Acts
 - [question-43.typ] Act . → Acts
 - [question-43.typ] Deut . → Deuteronomy
 - [question-43.typ] Act . → Acts
-- [question-43.typ] Act . → Acts
-- [question-43.typ] Act . → Acts
+- [question-43.typ] common - wealth → commonwealth
+- [question-43.typ] common - wealth → commonwealth
+- [question-43.typ] it self → itself
+- [question-43.typ] common - wealth → commonwealth
 - [question-43.typ] Most lawful → fully
 - [question-43.typ] 15 → 1
 - [question-43.typ] Ephes . → Eph
+- [question-43.typ] our selves → ourselves
 - [question-43.typ] Chro . → Chr
 - [question-43.typ] Psal . → Ps
 - [question-43.typ] Psal . → Ps
+- [question-43.typ] what ever → whatever
 - [question-43.typ] . v . → :
 - [question-43.typ] Act . → Acts
 - [question-43.typ] being → was
 - [question-43.typ] Act . → Acts
 - [question-43.typ] Act . → Acts
 - [question-44.typ] Tit . → Titus
+- [question-44.typ] common - wealth → commonwealth
+- [question-44.typ] common - wealth → commonwealth
+- [question-44.typ] common - wealth → commonwealth
+- [question-44.typ] common - wealth → commonwealth
 - [question-44.typ] Chro . → Chr
+- [question-44.typ] it self → itself
 - [question-44.typ] Vers . → Verse
 - [question-44.typ] Luk . → Luke
 
@@ -626,7 +805,6 @@
 - [question-03.typ] ▪ → ,
 - [question-04.typ note] . → 
 - [question-04.typ note] . → 
-- [question-04.typ note] ▪ → 
 - [question-04.typ] . → 
 - [question-04.typ] . → :
 - [question-04.typ] . → 
@@ -946,7 +1124,6 @@
 - [question-11.typ] . → :
 - [question-12.typ note] . → 
 - [question-12.typ note] . → :
-- [question-12.typ] . → :
 - [question-12.typ] . → :
 - [question-12.typ] . → 
 - [question-12.typ] . → :
@@ -1275,7 +1452,6 @@
 - [question-19.typ] . → :
 - [question-19.typ] . → 
 - [question-19.typ] . → :
-- [question-19.typ] . → :
 - [question-19.typ] . → 
 - [question-19.typ] . → :
 - [question-19.typ] . → :
@@ -1374,7 +1550,6 @@
 - [question-20.typ] . → 
 - [question-20.typ] . → :
 - [question-20.typ] . → 
-- [question-20.typ] . → :
 - [question-20.typ] . → :
 - [question-20.typ] . → 
 - [question-20.typ] . → :
@@ -1908,7 +2083,6 @@
 - [question-29.typ] . → :
 - [question-29.typ] . → 
 - [question-29.typ] . → :
-- [question-29.typ] . → :
 - [question-29.typ] . → 
 - [question-29.typ] . → 
 - [question-29.typ] . → 
@@ -1926,8 +2100,6 @@
 - [question-29.typ] . → 
 - [question-29.typ] . → 
 - [question-29.typ] ▪ → ,
-- [question-29.typ] . → :
-- [question-29.typ] . → :
 - [question-29.typ] ▪ → :
 - [question-29.typ] . → 
 - [question-29.typ] . → :
@@ -2235,7 +2407,6 @@
 - [question-34.typ] ▪ → ,
 - [question-34.typ] . → :
 - [question-34.typ] ▪ → ,
-- [question-34.typ] . → :
 - [question-34.typ] . → 
 - [question-34.typ] . → :
 - [question-34.typ] . → 
@@ -2546,53 +2717,150 @@
 - [question-44.typ] . → 
 - [question-44.typ] . → :
 
+## case
+
+- King → king (×3263)
+- Kings → kings (×693)
+- Emperor → emperor (×30)
+- Emperors → emperors (×28)
+- Prince → prince (×20)
+- Gods → gods (×19)
+- Princes → princes (×5)
+- King. → king.
+- prince → Prince
+
 ## spelling
 
+- Gods → God's (×474)
+- then → than (×378)
+- Kings → king's (×232)
+- peoples → people's (×114)
+- Lords → Lord's (×93)
+- mans → man's (×63)
+- Christs → Christ's (×55)
+- Davids → David's (×39)
+- natures → nature's (×30)
+- Soveraignty → Sovereignty (×29)
+- prelates → prelate's (×29)
+- mens → men's (×23)
+- Sauls → Saul's (×21)
+- judgement → judgment (×20)
+- Samuels → Samuel's (×13)
+- princes → prince's (×12)
+- fathers → father's (×10)
 - v → vv (×8)
+- Pauls → Paul's (×7)
+- magistrates → magistrate's (×7)
+- Aarons → Aaron's (×6)
+- Israels → Israel's (×6)
+- Solomons → Solomon's (×6)
 - Daniel → Dan (×5)
 - Kings → Kgs (×5)
+- Parliaments → Parliament's (×5)
+- Pilates → Pilate's (×5)
+- brothers → brother's (×5)
+- soveraignty → sovereignty (×5)
+- Joabs → Joab's (×4)
 - Micah → Mic (×4)
+- Popes → Pope's (×4)
+- neighbors → neighbor's (×4)
+- Achabs → Achab's (×3)
 - Chron → Chr (×3)
 - Esa → Isa (×3)
 - James → Jas (×3)
+- Royalists → Royalists' (×3)
+- worlds → world's (×3)
 - 13 → 13: (×2)
 - 2 → 2: (×2)
 - 3 → 3: (×2)
+- Ahabs → Ahab's (×2)
+- Babels → Babel's (×2)
 - Chro → Chr (×2)
+- Englands → England's (×2)
 - Esther → Esth (×2)
 - Hosea → Hos (×2)
+- Jesuits → Jesuits' (×2)
+- Peoples → People's (×2)
+- Pursuivants → Pursuivant's (×2)
 - Romans → Rom (×2)
+- apostles → apostle's (×2)
 - first → fifth (×2)
+- husbands → husband's (×2)
+- judgements → judgments (×2)
+- judges → judge's (×2)
+- masters → master's (×2)
+- subjects → subjects' (×2)
 - 14 → 14:
 - 16 → 16:
 - 18 → 18:
 - 19 → 19:
 - 5 → 5:
 - 9 → 9:
+- Abels → Abel's
+- Absoloms → Absolom's
+- Adams → Adam's
+- Barclays → Barclay's
+- Cesars → Cesar's
+- Doctors → Doctor's
+- Doegs → Doeg's
+- Evahs → Evah's
 - Exodus → Exod
 - Gootius → Grotius
+- Jacobs → Jacob's
+- Jesuits → Jesuit's
 - Joshua → Josh
-- Judges → Judg
+- Kings → King's
+- Loyall → Loyal
+- Lyons → Lyon's
 - Maldorus → Malderus
+- Messiahs → Messiah's
+- Nebuchadnezzars → Nebuchadnezzar's
 - Numb → Num
+- Papists → Papists'
 - Pre → Pro
 - Psal → Ps
+- Queens → Queen's
+- Satans → Satan's
 - Them → Then
+- Turks → Turk's
+- Ulpians → Ulpian's
+- Unpossible → Impossible
+- Zions → Zion's
 - accidere → occidere
 - breachcs → breaches
-- devide → denude
+- creatures → creature's
+- dayly → daily
+- dictators → dictator's
 - dispute → dispense
+- eminency → eminence
+- expresly → expressly
 - far → for
+- guiltyness → guiltiness
+- happyness → happiness
 - he → they
+- heavens → heaven's
 - is → its
 - it → it's
-- iute → iure
+- judges → judges'
+- least → lest
+- monarchs → monarch's
+- mothers → mother's
 - needless → needful
 - neither → either
 - pawn'd → pawned
+- prelates → prelates'
+- priests → priest's
+- prophets → prophet's
 - right → rite
+- royalists → royalists'
 - sixe → sive
+- subjects → subject's
+- subtilty → subtlety
 - traddit → tradidit
+- traitors → traitor's
 - travel'd → traveled
+- vengeances → vengeance's
+- wives → wife's
+- womans → woman's
 - works → worker
 

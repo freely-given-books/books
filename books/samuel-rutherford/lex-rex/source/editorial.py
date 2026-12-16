@@ -26,6 +26,16 @@ EXPAND_ETC = True
 ITALIC_SENTENCE_QUIRK = False
 TYPST_ENUM = None
 OUTLINE_MARKS = True     # the outline marks layout (EDITION-RULES 4)
+# The margin notes are mostly Latin (the fathers, the schoolmen, the lawyers) with English
+# citations and comments: Latin runs are left as printed (LATIN_RUNS); the English notes are
+# modernized as the text is.
+MODERNIZE_NOTES = True
+LATIN_RUNS = True
+# Old spellings the shared table leaves (spelling_book.py), and the common nouns the print
+# capitalizes mid-sentence (nouns.py, made by work/lex-rex/case/nouns.py). King/Kings/Emperor are
+# cased by sense in work/lex-rex/stage2/edits.py (King David, the king).
+SPELLING = _runpy.run_path(str(Path(__file__).parent / "spelling_book.py"))["SPELLING"]
+LOWERCASE_COMMON_NOUNS = _runpy.run_path(str(Path(__file__).parent / "nouns.py"))["LOWERCASE_COMMON_NOUNS"]
 
 # The title page, the contents table and the errata are the print's, not the edition's
 # (EDITION-RULES 6); they stay in the TEI as printed.
