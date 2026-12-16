@@ -433,3 +433,19 @@ same light colouring (soft greens, purple grapes, pale straw ground). No people,
 new buildings, no text.
 ```
 It came back 1448x1086 (about 124 ppi across the wrap; upscaled 2x): ask for the largest size.
+
+## Lex, Rex (Rutherford, 2026-12-16): the law above the crown
+
+First draw (pages came out blank ruled lines, "an empty journal"):
+
+> A large open book, the written law, propped upright on a plain wooden stand on a table draped with a plain cloth. On the table below the book, at its foot, lie a simple crown and a sceptre, set down. The book's pages show only fine grey ruled lines, no letters. Nothing else on the table. Composition: tall portrait, 2:3. The book and the crown sit in the middle of the image, slightly below centre, with the book clearly higher than the crown. The top third is plain background drawn with only a few fine lines, because a title will go there. The bottom sixth is plain with little detail, because a small emblem will go there. No windows, no beams of light, no halo, no glow, no candles, no curtains. Style: 19th-century steel engraving, light and open: fine black ink linework with sparing cross-hatching, mostly white paper, shading only where needed to show form, in the manner of Victorian book illustration, black ink on plain white paper, crisp lines. No colour, no grey wash, no paper texture, no vignette shading, no border, no text, no signature.
+
+Edit 1 (gave printed pages, but drew a spine with raised bands on the open book's left edge and readable invented headings):
+
+> Edit this image: fill both open pages edge to edge with dense printed text, like a folio statute book of the 1640s. Each page has two columns of small black-letter type, too small to read. Each page has a short heading line at the top, and the left page opens with one large ornamented initial letter. There are a few narrow margin notes beside the columns and numbered paragraphs. Make the book thicker, bound in plain worn calf leather with a heavy page block, so it reads as a great law book, not a notebook. Remove the long horizontal line across the empty sky; the top third stays plain white. Keep everything else as it is: the stand, the table and cloth, the crown and sceptre, the composition and the engraving style. No colour, no grey wash, no border, no signature.
+
+Edit 2 (used):
+
+> Edit this image. The book lies open, so its spine is hidden under the centre fold: remove the leather spine with raised bands from the left side, and draw the left edge like the right edge, the board's edge and the thick page block, both sides matching. Make every bit of writing on the pages unreadable, the headings and margin notes included: keep the layout (two columns, the large initial, the paragraph numbers, the short heading lines and the narrow margin notes), but draw the words as fine grey lines of type texture, with no letters or words that can be read. Keep everything else as it is: the stand, the table and cloth, the crown and sceptre, the empty white top third, the composition and the engraving style. No colour, no grey wash, no border, no signature.
+
+Lesson: ask for printed pages from the start ("dense unreadable type texture in two columns"); "no letters" alone gives blank ruled pages, and "small type" alone gives readable invented words.
