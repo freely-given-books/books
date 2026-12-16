@@ -13,7 +13,7 @@
 | spelling | 2300 |
 | punctuation | 2116 |
 | italic | 995 |
-| emendation | 845 |
+| emendation | 846 |
 | case | 561 |
 | level | 493 |
 | spacing | 195 |
@@ -832,6 +832,7 @@
 - [question-36.typ] Chron . → Sam
 - [question-36.typ] it self → itself
 - [question-36.typ] it self → itself
+- [question-36.typ] 9 → 
 - [question-36.typ] Luk . → Luke
 - [question-36.typ] Chron . → Chr
 - [question-37.typ note] הצלהצל Erue captos → הצל Erue captos
@@ -2808,7 +2809,7 @@
 - [question-36.typ] . → :
 - [question-36.typ] . → 
 - [question-36.typ] . → 
-- [question-36.typ] . → :
+- [question-36.typ] . → 11:
 - [question-36.typ] . → :
 - [question-36.typ] ▪ → .
 - [question-36.typ] ▪ → ,
