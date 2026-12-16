@@ -10,7 +10,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 2193 |
+| spelling | 2190 |
 | punctuation | 2081 |
 | italic | 974 |
 | emendation | 719 |
@@ -3059,7 +3059,6 @@
 - Achabs → Achab's (×3)
 - Chron → Chr (×3)
 - Esa → Isa (×3)
-- James → Jas (×3)
 - Turks → Turk's (×3)
 - judges → judges' (×3)
 - 13 → 13: (×2)
