@@ -10,7 +10,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 2073 |
+| spelling | 2081 |
 | punctuation | 2012 |
 | italic | 970 |
 | emendation | 711 |
@@ -2843,7 +2843,10 @@
 - worlds → world's (×3)
 - 13 → 13: (×2)
 - 2 → 2: (×2)
+- 3 → 3. (×2)
 - 3 → 3: (×2)
+- 4 → 4. (×2)
+- 5 → 5. (×2)
 - Ahabs → Ahab's (×2)
 - Babels → Babel's (×2)
 - Chro → Chr (×2)
@@ -2863,13 +2866,15 @@
 - masters → master's (×2)
 - onely → only (×2)
 - subjects → subjects' (×2)
+- 1 → 1.
 - 14 → 14:
 - 16 → 16:
 - 18 → 18:
 - 19 → 19:
-- 3 → 3.
-- 4 → 4.
+- 2 → 2.
+- 40 → 40.
 - 5 → 5:
+- 6 → 6.
 - 9 → 9:
 - Abels → Abel's
 - Absoloms → Absolom's
