@@ -22,7 +22,7 @@ Nothing more unwillingly do I write than one word of this question. It is a dark
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answ.] To sinless nature, true, as in a father to many children.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#footnote[#emph[Tolossan. de Rep. l.] 13. #emph[c.] 12.] #emph[Object.] 3 #emph[Monarchies for invention of counsels, execution, concealing of secrets, is above any other government.]]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#footnote[#emph[Tolossan. de Rep. l.] 13. #emph[c.] 12.] #emph[Object.] 3. #emph[Monarchies for invention of counsels, execution, concealing of secrets, is above any other government.]]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answ.] That is in some particulars, because sin hath brought darkness on us; so are we all dull of invention, slow in execution, and by reason of the falsness of men, silence is needful, but this is the accidentary state of nature, & otherwise there is safety in a multitude of counselors: one commanding all without following counsel trusteth in his own heart, and is a fool.]]
 

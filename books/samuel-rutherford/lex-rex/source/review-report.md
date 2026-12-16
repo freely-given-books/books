@@ -10,11 +10,11 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 2071 |
-| punctuation | 2011 |
+| spelling | 2073 |
+| punctuation | 2012 |
 | italic | 970 |
-| emendation | 710 |
-| level | 554 |
+| emendation | 711 |
+| level | 493 |
 | spacing | 75 |
 | case | 45 |
 | gap | 27 |
@@ -428,6 +428,7 @@
 - [question-26.typ note] he → be
 - [question-26.typ note] theconfession of our adversaries, Winzetus, Barclai. Hug. Grotius. → the confession of our adversaries, Winzetus, Barclai. Hug. Grotius.
 - [question-26.typ note] Psa . → Ps
+- [question-26.typ] 5 → 4
 - [question-26.typ] Matth . → Matt
 - [question-26.typ] Matth . → Matt
 - [question-26.typ] . v . → :
@@ -2089,6 +2090,7 @@
 - [question-27.typ] . → :
 - [question-27.typ] . → 
 - [question-27.typ] . → :
+- [question-27.typ] , → .
 - [question-27.typ] ▪ → ,
 - [question-27.typ] . → 
 - [question-27.typ] . → :
@@ -2865,6 +2867,8 @@
 - 16 → 16:
 - 18 → 18:
 - 19 → 19:
+- 3 → 3.
+- 4 → 4.
 - 5 → 5:
 - 9 → 9:
 - Abels → Abel's
