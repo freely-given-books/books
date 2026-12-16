@@ -98,7 +98,7 @@ The first lie is that we have lay elders, whereas they are such as rule “but d
 
 35\. They deposed the Queen for her tyranny, but crowned her Son; all this is vindicated in the following treatise.
 
-36\. The killing of the monstrous and prodigiously wicked #emph[Cardinal] in the #emph[Castle of St. Andrews,] and the violence done to the prelates who, against all law of #emph[God] and man, imposed a Mass service by their own private motion in #emph[Edinburgh An.] 1637, can conclude nothing against presbyterial government, unless our doctrine commends these acts as lawful.
+36\. The killing of the monstrous and prodigiously wicked #emph[Cardinal] in the #emph[Castle of St. Andrews,] and the violence done to the prelates who, against all law of #emph[God] and man, imposed a Mass service on their own private initiative in #emph[Edinburgh An.] 1637, can conclude nothing against presbyterial government, unless our doctrine commends these acts as lawful.
 
 37\. What was preached by the servant of #emph[Christ] whom he calls the #emph[Scottish Pope,] #emph[p.] 46., is printed, and the P. P. dared not, could not, cite anything in it as popish or unsound. He knows that the man whom he so slanders knocked down the Pope and the prelates.
 

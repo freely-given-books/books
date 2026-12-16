@@ -480,6 +480,36 @@ Margin-only point numbers (rules §9.2) are set in the body: Q7 ¶10 *Argument* 
 *Argument* 6, Q42 ¶15 *Reason* 2; the margin notes stay. Q14 ¶10 already names it in the body ("our second
 argument").
 
+## Stage 5 false-friend settlements (2026-12-16)
+
+From the stage 5 false-friend check (`work/lex-rex-modern/stage5/ff/`: 919 hits classified, 99 decided, 64 changed by
+`work/lex-rex-modern/stage5-edits.py`). New renderings, or senses the tables above did not name:
+
+| Word | Rendering |
+|---|---|
+| divinity (of an office, a judge) | **divine authority** (Q7); = theology stays as above |
+| corporation(s) (a body of people) | **incorporated body**, **body** (Q2, Q14, Q15); Scots burghs beside shires and counties → **chartered towns** (Q19) |
+| mischief(s) | **evils** |
+| indefinitely (of Kings, unnamed) | **in general**, **in general terms** |
+| positively (by human enactment) | **by positive law**, **by positive command**, **by positive enactment** |
+| resolve into, resolved into | **be reduced to**, **be traced back to** |
+| motion (one's own motion) | **initiative** |
+| closet (of the heart) | **private chamber** |
+| by consequence | **by inference** |
+| communicate (by birth) | **impart** (as the lexicon) |
+| virtue (royal virtue) | **power** (as above; moral virtue stays) |
+| capable of law / of injury | **subjects of law**, **suffer injury** (Q12); capable of royalty → **able to receive** |
+| appropriated to | **belonging to … alone** |
+| approved authors | **recognized authors** |
+| efficiency (a cause's) | **causal power** |
+| in his kind | **in his own sphere** |
+| wit (the Prelate's) | **intelligence** |
+| give in (defenses) | **present** |
+| may not (= cannot; = need not) | **cannot**, **need not** where "may not" would read as forbidding; "may not" = must not stays |
+| suffering (= tolerating) | **tolerating** (Q4 ¶9) |
+| Catholic (= universal) | **universal** (Q18, Q42), as the stage 3 settlement |
+| self-conviction | **kept** in "the Canterburian Self-Conviction" (Baillie's book title) |
+
 ## you and you⁺
 
 Every plural you / your / yours / yourselves is marked `you#super[+]` (rules §4.2), inside quotations too (§4.5).
