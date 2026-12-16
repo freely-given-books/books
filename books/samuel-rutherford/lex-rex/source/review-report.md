@@ -10,14 +10,14 @@
 
 | kind | count |
 | --- | --- |
+| spelling | 2071 |
 | punctuation | 2011 |
-| spelling | 1897 |
 | italic | 970 |
-| emendation | 704 |
-| level | 447 |
+| emendation | 710 |
+| level | 554 |
 | spacing | 75 |
 | case | 45 |
-| gap | 26 |
+| gap | 27 |
 | note | 2 |
 | expansion | 2 |
 | note moved | 1 |
@@ -39,6 +39,7 @@
 - [question-26.typ] miraeles → miracles
 - [question-29.typ note] af → of
 - [question-29.typ] then → than
+- [question-30.typ note] then → than
 - [question-31.typ note] Simmons Loyall Subjects beleef. → Simmons Loyal Subjects belief.
 - [question-31.typ note] Re-offending comparatively that I kill ere I be killed, in the court of necessity lawfull. → Re-offending comparatively that I kill ere I be killed, in the court of necessity lawful.
 - [question-31.typ note] Self defence → Self defense
@@ -152,6 +153,7 @@
 - [question-06.typ] Esa . → Isa
 - [question-06.typ] Psal . → Ps
 - [question-06.typ] King . → Chr
+- [question-06.typ] husbahd - man → husbandman
 - [question-06.typ] Pro . → Proverbs
 - [question-07.typ] Chro . → Chr
 - [question-07.typ] Psal . → Ps
@@ -258,6 +260,7 @@
 - [question-16.typ] King . → Kgs
 - [question-16.typ] King . → Kgs
 - [question-16.typ] Eccles . → Eccl
+- [question-16.typ] 20 → 2
 - [question-16.typ] common - wealth → commonwealth
 - [question-16.typ] common - wealth → commonwealth
 - [question-16.typ] common - wealth → commonwealth
@@ -472,6 +475,7 @@
 - [question-27.typ] what ever → whatever
 - [question-27.typ] it self → itself
 - [question-27.typ] Chron . → Chr
+- [question-28.typ] mis - information → misinformation
 - [question-28.typ] Num . → Numbers
 - [question-28.typ] Chron . → Chr
 - [question-28.typ] it self → itself
@@ -483,6 +487,7 @@
 - [question-29.typ note] can not → cannot
 - [question-29.typ] Rom . → Romans
 - [question-29.typ] Jud . → Judg
+- [question-29.typ] mis - informed → misinformed
 - [question-29.typ] Jud . → Judg
 - [question-29.typ] common - wealth → commonwealth
 - [question-29.typ] it self → itself
@@ -583,8 +588,10 @@
 - [question-32.typ] ver → v
 - [question-32.typ] ver → vv
 - [question-32.typ] Chron . → Chr
+- [question-32.typ] mis - informed → misinformed
 - [question-32.typ] what ever → whatever
 - [question-32.typ] who ever → whoever
+- [question-32.typ] Gods mis - led → God's misled
 - [question-32.typ] not → 
 - [question-32.typ] Chron . → Chr
 - [question-32.typ] my self → myself
@@ -2791,9 +2798,9 @@
 
 ## spelling
 
-- Gods → God's (×474)
-- then → than (×378)
-- Kings → King's (×231)
+- then → than (×537)
+- Gods → God's (×473)
+- Kings → King's (×232)
 - peoples → people's (×114)
 - Lords → Lord's (×93)
 - mans → man's (×63)
@@ -2852,6 +2859,7 @@
 - judgements → judgments (×2)
 - judges → judge's (×2)
 - masters → master's (×2)
+- onely → only (×2)
 - subjects → subjects' (×2)
 - 14 → 14:
 - 16 → 16:
@@ -2865,6 +2873,7 @@
 - Barclays → Barclay's
 - Bathshba → Bathsheba
 - Cesars → Cesar's
+- Commnity → Community
 - Doctors → Doctor's
 - Doegs → Doeg's
 - Evahs → Evah's
@@ -2872,6 +2881,7 @@
 - Gootius → Grotius
 - Jacobs → Jacob's
 - Jeferiour → Inferior
+- Jelousies → Jealousies
 - Jesuits → Jesuit's
 - Joshua → Josh
 - Kngs → Kings
@@ -2881,14 +2891,18 @@
 - Messiahs → Messiah's
 - Nebuchadnezzars → Nebuchadnezzar's
 - Numb → Num
+- Onely → Only
 - Papists → Papists'
 - Pre → Pro
+- Preltes → prelates
+- Presbitery → Presbytery
 - Queens → Queen's
 - Satans → Satan's
 - Satutes → Statutes
 - Them → Then
 - Turks → Turk's
 - Ulpians → Ulpian's
+- Unavoydably → Unavoidably
 - Unpossible → Impossible
 - Zions → Zion's
 - absolutness → absoluteness
@@ -2901,6 +2915,7 @@
 - connveniency → conveniency
 - corolary → corollary
 - creatures → creature's
+- custome → custom
 - dayly → daily
 - dictators → dictator's
 - dispute → dispense
@@ -2923,8 +2938,10 @@
 - judges → judges'
 - just → iust
 - least → lest
+- liveless → lifeless
 - lrw → law
 - menbers → members
+- mettall → metal
 - monarchs → monarch's
 - mothers → mother's
 - needless → needful
@@ -2937,19 +2954,23 @@
 - prelates → prelates'
 - priests → priest's
 - prophets → prophet's
+- rhroat → throat
 - right → rite
 - royalists → royalists'
 - servanes → servants
 - sixe → sive
 - subjects → subject's
 - subtilty → subtlety
+- susceptability → susceptibility
 - themselvos → themselves
 - therr → there
 - traddit → tradidit
 - traitors → traitor's
 - travel'd → traveled
+- unlawfull → unlawful
 - vengeances → vengeance's
 - verfus → versus
+- vessells → vessels
 - violet → violent
 - welldoing → well-doing
 - wives → wife's
