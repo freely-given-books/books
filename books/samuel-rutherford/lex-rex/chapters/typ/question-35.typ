@@ -6,21 +6,21 @@ Royalists think they burden our cause much with hatred, when they bring the fath
 
 #emph[Answ.] 1. Except he prove from these fathers that the King is from God only and immediately, he proveth nothing.
 
-#emph[Obi.] 2. #emph[Iren. L.] 5. #emph[Adv. Haer. C.] 20. Proveth that #emph[God giveth kingdoms, and that the devil lied], Luke 4. #emph[And we make the people to make Kings,] and so to be the children of the devil.
+#emph[Obj.] 2. #emph[Iren. L.] 5. #emph[Adv. Haer. C.] 20. Proveth that #emph[God giveth kingdoms, and that the devil lied], Luke 4. #emph[And we make the people to make Kings,] and so to be the children of the devil.
 
 #emph[Answ.] If we denied God to dispose of kingdoms, this man might allege the #emph[Church of God in England and Scotland, to be the sons of Satan.] But God's Word, Deut 17:18. And many other places make the people to make Kings, and yet not devils. But to say that prelates should crown Kings, and with their foul fingers anoint him; and that as the Popes substitutes, is to make him that is the son of perdition, a donor of kingdoms, also to make a man with his bloody sword to ascend to a throne, is to deny God to be the disposer of kingdoms, and Prelats teach both these.
 
-#emph[Obi.] 3. #emph[Tertul. Apol. C.] 30. #emph[Inde est Imperator, unde & homo, antequam imperator, inde potestas illi, unde & spiritus: God is no less the Creator of Sovereignty, then of the soul of man.]
+#emph[Obj.] 3. #emph[Tertul. Apol. C.] 30. #emph[Inde est Imperator, unde & homo, antequam imperator, inde potestas illi, unde & spiritus: God is no less the Creator of Sovereignty, then of the soul of man.]
 
 #emph[Answ.] God only maketh Kings, by his absolute sovereignty, as he only maketh high and low, and so only he maketh mayors, Provosts, bailiffs, for #emph[there is no power but of him, Rom.] 13. #emph[Ergo, Provosts] and #emph[bailiffs] are not from men. The reader shall not be troubled with the rest of the testimonies of this poor plagiary, for they prove what never man denied, but Prelats and royalists, to wit, that Kings are not from God's approving and regulating will; which they oppose, when they say, sole conquest is a just title to the crown.
 
 But they deserve rather an answer which #emph[Grotius, Barclay, Arnisaeus,] and #emph[Spalato] allege, as
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Obi.] 1. #emph[Cyprian Epist.] 1. #emph[Non est fas Christianis, armis, ac vi tueri se adversus impetum persecutorum, Christians cannot by violence defend themselves against persecutors.]]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Obj.] 1. #emph[Cyprian Epist.] 1. #emph[Non est fas Christianis, armis, ac vi tueri se adversus impetum persecutorum, Christians cannot by violence defend themselves against persecutors.]]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answ.] If these words be pressed literally, it were not lawful to defend ourself against murderers; but #emph[Cyprian] is expressly condemning in that place, the seditious tumults of people against the lawful magistrate.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Obi.] 2. #emph[The ancients say he was justly punished who did rend and tear the edict of Dioclesian and Maximinus, Euseb. L.] 7. #emph[Hist. Eccles. C.] 5.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Obj.] 2. #emph[The ancients say he was justly punished who did rend and tear the edict of Dioclesian and Maximinus, Euseb. L.] 7. #emph[Hist. Eccles. C.] 5.]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answ.] To rend an edict is no act of natural self-defense, but a breach of a positive commandment of the Emperors, and could not be lawfully done, especially by a private man.]]
 

@@ -55,7 +55,7 @@ SPELLING = {
     'falacy': 'fallacy', 'falne': 'fallen', 'falsly': 'falsely', 'fanaticks': 'fanatics',
     'fantasticks': 'fantastics', 'favour': 'favor', 'favoured': 'favored', 'favourers': 'favorers',
     'favouring': 'favoring', 'favourite': 'favorite', 'favours': 'favors', 'fervour': 'fervor',
-    'fewel': 'fuel', 'fil': 'fill', 'forceably': 'forcibly', 'forraign': 'foreign',
+    'fewel': 'fuel', 'fil': 'fil', 'forceably': 'forcibly', 'forraign': 'foreign',
     'forraigne': 'foreign', 'forraigners': 'foreigners', 'forraine': 'foreign',
     'forreigne': 'foreign', 'fourescore': 'fourscore', 'foureteen': 'fourteen',
     'foureteene': 'fourteen', 'fourty': 'forty', 'goverment': 'government', 'governour': 'governor',
@@ -139,4 +139,30 @@ SPELLING = {
     'voyces': 'voices', 'voyd': 'void', 'wals': 'walls', 'warr': 'war', 'warriour': 'warrior',
     'weldoing': 'welldoing', 'wils': 'wills', 'wisedom': 'wisdom', 'yearely': 'yearly',
     'yeer': 'year', 'yeers': 'years', 'yeild': 'yield', 'yeilded': 'yielded', 'yoak': 'yoke',
+    # Stage 3b (the machine-fault sweep, work/lex-rex/proof/sweep-classes.md): words the shared rules
+    # mangle, kept as printed (identity entries: the book table wins over the rules).
+    # Obj. (Objection) and Mand. (a citation) and Mary (the queen) as printed; the oracle read them as Obi, Manned, Marry.
+    'obj': 'obj', 'mand': 'mand', 'mary': 'mary',
+    # Latin as printed (EDITION-RULES: Latin as printed): the silent-e and suffix rules gave these English endings,
+    # and i -> j broke iura, Iudaeor., Iudic., iustit. (Iust./iust. are settled word by word in stage2/proof_step.py).
+    'fortunae': 'fortunae', 'negatione': 'negatione', 'patientes': 'patientes',
+    'consules': 'consules', 'superiores': 'superiores', 'inferiores': 'inferiores',
+    'justitiae': 'justitiae', 'fide': 'fide', 'honores': 'honores', 'papae': 'papae',
+    'rebelles': 'rebelles', 'pape': 'pape', 'fil': 'fil', 'specie': 'specie', 'danae': 'danae',
+    'affirmante': 'affirmante', 'formale': 'formale', 'materiale': 'materiale',
+    'molinae': 'molinae', 'exceptione': 'exceptione', 'rege': 'rege', 'ratione': 'ratione',
+    'favore': 'favore', 'legale': 'legale', 'terrae': 'terrae', 'actione': 'actione',
+    'obligatione': 'obligatione', 'gloriae': 'gloriae', 'minime': 'minime',
+    'redemptione': 'redemptione', 'intentione': 'intentione', 'rapere': 'rapere',
+    'doctores': 'doctores', 'provocatione': 'provocatione', 'conditione': 'conditione',
+    'angliae': 'angliae', 'minores': 'minores', 'parte': 'parte', 'iura': 'iura',
+    'iudaeor': 'iudaeor', 'iudic': 'iudic', 'iu': 'iu', 'iustit': 'iustit',
+    # -eth verbs: the rule _fix_archaic_verb_root dropped the doubled consonant (committeth -> commiteth); disanulleth and
+    # interveeneth get the modern root with the period ending.
+    'committeth': 'committeth', 'submitteth': 'submitteth', 'permitteth': 'permitteth',
+    'referreth': 'referreth', 'preferreth': 'preferreth', 'recurreth': 'recurreth',
+    'beggeth': 'beggeth', 'cutteth': 'cutteth', 'stirreth': 'stirreth', 'excelleth': 'excelleth',
+    'tasteth': 'tasteth', 'disanulleth': 'disannulleth', 'interveeneth': 'interveneth',
+    # spece (Rutherford's "species, kind"): the reading text has species; the as-printed layer keeps spece.
+    'spece': 'species',
 }

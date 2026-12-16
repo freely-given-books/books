@@ -11,9 +11,9 @@
 | kind | count |
 | --- | --- |
 | punctuation | 1992 |
-| spelling | 1881 |
+| spelling | 1896 |
 | italic | 965 |
-| emendation | 690 |
+| emendation | 693 |
 | level | 447 |
 | spacing | 75 |
 | case | 45 |
@@ -398,6 +398,7 @@
 - [question-23.typ] by → 
 - [question-23.typ] my self → myself
 - [question-23.typ] Chron . → Chr
+- [question-23.typ] farless → far less
 - [question-24.typ] it self → itself
 - [question-24.typ] it self → itself
 - [question-24.typ] inway → in way
@@ -602,6 +603,7 @@
 - [question-34.typ] Psal . → Ps
 - [question-34.typ] Levit . → Lev
 - [question-34.typ] Eccles . → Eccl
+- [question-34.typ] thesence → the sense
 - [question-34.typ] King . → Kgs
 - [question-34.typ] Ezech . → Ezek
 - [question-34.typ] my self → myself
@@ -733,6 +735,7 @@
 - [question-43.typ] Chro . → Chr
 - [question-43.typ] Psal . → Ps
 - [question-43.typ] Psal . → Ps
+- [question-43.typ] quemcunquegradun → quemcunque gradum
 - [question-43.typ] what ever → whatever
 - [question-43.typ] . v . → :
 - [question-43.typ] adunius → ad unius
@@ -2775,6 +2778,7 @@
 - Samuels → Samuel's (×13)
 - princes → prince's (×12)
 - fathers → father's (×10)
+- Just → Iust (×8)
 - v → vv (×8)
 - Jess → Jesse (×7)
 - Pauls → Paul's (×7)
@@ -2836,6 +2840,7 @@
 - Exodus → Exod
 - Gootius → Grotius
 - Jacobs → Jacob's
+- Jeferiour → Inferior
 - Jesuits → Jesuit's
 - Joshua → Josh
 - Kngs → Kings
@@ -2856,11 +2861,15 @@
 - Ulpians → Ulpian's
 - Unpossible → Impossible
 - Zions → Zion's
+- absolutness → absoluteness
 - accidere → occidere
+- authoriry → authority
 - bat → but
 - because → became
 - breachcs → breaches
 - canno → cannot
+- connveniency → conveniency
+- corolary → corollary
 - creatures → creature's
 - dayly → daily
 - dictators → dictator's
@@ -2882,6 +2891,7 @@
 - is → its
 - it → it's
 - judges → judges'
+- just → iust
 - least → lest
 - lrw → law
 - menbers → members
@@ -2890,6 +2900,7 @@
 - needless → needful
 - neither → either
 - neithr → neither
+- ocedique → occidique
 - oft → off
 - oover → over
 - pawn'd → pawned
@@ -2900,7 +2911,6 @@
 - royalists → royalists'
 - servanes → servants
 - sixe → sive
-- spec → species
 - subjects → subject's
 - subtilty → subtlety
 - themselvos → themselves
@@ -2911,6 +2921,7 @@
 - vengeances → vengeance's
 - verfus → versus
 - violet → violent
+- welldoing → well-doing
 - wives → wife's
 - womans → woman's
 - works → worker
