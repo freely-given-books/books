@@ -30,9 +30,18 @@
 #metadata[Question I] <short>
 #include "chapters/typ/question-01.typ"
 #metadata[Question II] <short>
-#include "chapters/typ/question-02.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(tracking: 0.02em)
+  #include "chapters/typ/question-02.typ"
+]
 #metadata[Question III] <short>
-#include "chapters/typ/question-03.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(spacing: 105%)
+  #set text(tracking: 0.01em)
+  #include "chapters/typ/question-03.typ"
+]
 #metadata[Question IV] <short>
 #include "chapters/typ/question-04.typ"
 #metadata[Question V] <short>
@@ -44,11 +53,26 @@
 #metadata[Question VIII] <short>
 #include "chapters/typ/question-08.typ"
 #metadata[Question IX] <short>
-#include "chapters/typ/question-09.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(spacing: 105%)
+  #set text(tracking: 0.005em)
+  #include "chapters/typ/question-09.typ"
+]
 #metadata[Question X] <short>
-#include "chapters/typ/question-10.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(spacing: 105%)
+  #set text(tracking: 0.01em)
+  #include "chapters/typ/question-10.typ"
+]
 #metadata[Question XI] <short>
-#include "chapters/typ/question-11.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(spacing: 110%)
+  #set text(tracking: 0.01em)
+  #include "chapters/typ/question-11.typ"
+]
 #metadata[Question XII] <short>
 #include "chapters/typ/question-12.typ"
 #metadata[Question XIII] <short>
@@ -62,9 +86,19 @@
 #metadata[Question XVII] <short>
 #include "chapters/typ/question-17.typ"
 #metadata[Question XVIII] <short>
-#include "chapters/typ/question-18.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(spacing: 100%)
+  #set text(tracking: 0.005em)
+  #include "chapters/typ/question-18.typ"
+]
 #metadata[Question XIX] <short>
-#include "chapters/typ/question-19.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(spacing: 105%)
+  #set text(tracking: 0.005em)
+  #include "chapters/typ/question-19.typ"
+]
 #metadata[Question XX] <short>
 #include "chapters/typ/question-20.typ"
 #metadata[Question XXI] <short>
@@ -72,9 +106,19 @@
 #metadata[Question XXII] <short>
 #include "chapters/typ/question-22.typ"
 #metadata[Question XXIII] <short>
-#include "chapters/typ/question-23.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(spacing: 105%)
+  #set text(tracking: 0.01em)
+  #include "chapters/typ/question-23.typ"
+]
 #metadata[Question XXIV] <short>
-#include "chapters/typ/question-24.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(spacing: 105%)
+  #set text(tracking: 0.005em)
+  #include "chapters/typ/question-24.typ"
+]
 #metadata[Question XXV] <short>
 #include "chapters/typ/question-25.typ"
 #metadata[Question XXVI] <short>
@@ -90,13 +134,23 @@
 #metadata[Question XXXI] <short>
 #include "chapters/typ/question-31.typ"
 #metadata[Question XXXII] <short>
-#include "chapters/typ/question-32.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(spacing: 100%)
+  #set text(tracking: 0.005em)
+  #include "chapters/typ/question-32.typ"
+]
 #metadata[Question XXXIII] <short>
 #include "chapters/typ/question-33.typ"
 #metadata[Question XXXIV] <short>
 #include "chapters/typ/question-34.typ"
 #metadata[Question XXXV] <short>
-#include "chapters/typ/question-35.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(spacing: 105%)
+  #set text(tracking: 0.005em)
+  #include "chapters/typ/question-35.typ"
+]
 #metadata[Question XXXVI] <short>
 #include "chapters/typ/question-36.typ"
 #metadata[Question XXXVII] <short>
@@ -106,12 +160,27 @@
 #metadata[Question XXXIX] <short>
 #include "chapters/typ/question-39.typ"
 #metadata[Question XL] <short>
-#include "chapters/typ/question-40.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(spacing: 100%)
+  #set text(tracking: 0.005em)
+  #include "chapters/typ/question-40.typ"
+]
 #metadata[Question XLI] <short>
-#include "chapters/typ/question-41.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(spacing: 105%)
+  #set text(tracking: 0.005em)
+  #include "chapters/typ/question-41.typ"
+]
 #metadata[Question XLII] <short>
 #include "chapters/typ/question-42.typ"
 #metadata[Question XLIII] <short>
-#include "chapters/typ/question-43.typ"
+// page fit: chapter would end on a few lines alone; loosened so the last page is fuller
+#[
+  #set text(spacing: 105%)
+  #set text(tracking: 0.01em)
+  #include "chapters/typ/question-43.typ"
+]
 #metadata[Question XLIV] <short>
 #include "chapters/typ/question-44.typ"
