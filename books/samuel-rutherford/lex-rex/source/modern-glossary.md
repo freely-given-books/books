@@ -254,8 +254,7 @@ and ~100 places (~950 words) in the notes, besides citation abbreviations and bo
 about a quarter himself. Greek (Rom 13's ἐξουσίαι ὑπερεχούσαι, the Septuagint, a few Fathers) and some Hebrew
 (משפט, וימליכו …) in the text.
 
-**Card #282** (Editor decisions) asks whether to translate all of it. **Drafters follow its recommendation, option 1,
-until the editor answers:**
+**Card #282: the editor chose option 1 (2026-12-16).** Translate all of it, as follows:
 
 - **Every Greek, Hebrew and Latin word is copied exactly as in `chapters/typ`**, accents, points and punctuation
   included (a suspected misprint is listed, not corrected).
