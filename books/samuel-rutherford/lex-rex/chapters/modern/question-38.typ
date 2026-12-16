@@ -30,7 +30,7 @@ But observe, I ask you, 1. That Master #emph[Symmons] and this poor #emph[Prelat
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answer.] Grant it all; in many things a monarchy is more excellent. But that is nothing to an #emph[absolute monarchy,] for which royalists contend.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Objection] 5. #emph[In a multitude there are more fools than wise men, and a multitude of vices, and little virtue is in many.]#footnote[#emph[Barcl cont. Monarch. l.] 1. c.39..]]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Objection] 5. #emph[In a multitude there are more fools than wise men, and a multitude of vices, and little virtue is in many.]#footnote[#emph[Barcl cont. Monarch. l.] 1. c.39.]]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answer.] A mere multitude cannot govern in either #emph[democracy or aristocracy,] for then all would be rulers and none ruled; #emph[but many eyes see more than one.] Incidentally one may see more than hundreds, #emph[but accidents are not rules.]]]
 
