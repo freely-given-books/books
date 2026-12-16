@@ -5,6 +5,15 @@
 # One or two sentences for the release catalog: the edition, its source.
 summary = "Samuel Rutherford's Lex, Rex (London, 1644), forty-four Questions on the power of kings and the rights of the people; in modern spelling from the EEBO-TCP transcription of the 1644 printing (Thomason copy), checked against page images of the Oxford copy and the 1843 Edinburgh reprint, with the Oxford copy's fuller errata list applied."
 
+# Stray footnotes in the print PDF the editor accepts, each by its message
+# (card #280, 2026-12-16): Question XXIII's margin note at "(3.)" sits at the
+# foot of p. 253, its marker in the first line of p. 254, on the same open
+# spread; about 25 spacing settings within the house limit all broke the page
+# at the same line.
+accepted_print = [
+  "lex-rex.pdf: footnote 476 is set on page 253, its marker on page 254",
+]
+
 [[source]]
 file = "source/A57975.tcp.xml"
 description = "EEBO-TCP A57975: Lex, Rex (London, John Field, 7 October 1644; Wing R2386; Thomason copy)"

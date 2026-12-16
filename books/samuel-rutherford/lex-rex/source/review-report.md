@@ -10,7 +10,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 2195 |
+| spelling | 2193 |
 | punctuation | 2084 |
 | italic | 974 |
 | emendation | 727 |
@@ -18,7 +18,7 @@
 | level | 493 |
 | spacing | 157 |
 | gap | 45 |
-| grammar | 13 |
+| grammar | 14 |
 | note | 2 |
 | expansion | 2 |
 | note moved | 1 |
@@ -457,6 +457,7 @@
 - [question-25.typ] Lament . → Lam
 - [question-25.typ] far → far as
 - [question-25.typ] it self → itself
+- [question-25.typ] it → it is
 - [question-25.typ] Psal . → Ps
 - [question-26.typ note] he → be
 - [question-26.typ note] theconfession of our adversaries, Winzetus, Barclai. Hug. Grotius. → the confession of our adversaries, Winzetus, Barclai. Hug. Grotius.
@@ -770,7 +771,6 @@
 - [question-42.typ] Act . → Acts
 - [question-42.typ] Prov . → Proverbs
 - [question-43.typ note] sive → suae
-- [question-43.typ] from → or
 - [question-43.typ] what ever → whatever
 - [question-43.typ] Act . → Acts
 - [question-43.typ] Act . → Acts
@@ -808,7 +808,7 @@
 
 ## grammar
 
-- an → a (×6)
+- an → a (×7)
 - wast → waste (×6)
 - aimeth → owneth
 
@@ -3208,8 +3208,6 @@
 - husbandmans → husbandman's
 - inature → nature
 - intenton → intention
-- is → its
-- it → it's
 - just → iust
 - laws → law's
 - lawyers → lawyer's
