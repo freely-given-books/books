@@ -418,6 +418,68 @@ place):
 Recurring words a drafter renders that are not here: list them in the reply with the rendering used; stage 3
 settles one form.
 
+## Stage 3 settlements (glossary gaps from the drafters, settled once, 2026-12-16)
+
+The drafters' 404 gap rows (`work/lex-rex-modern/glossary-gaps.tsv`) were read term by term. Where the slices agreed
+their rendering stands and is listed here; where they differed one rendering was chosen and applied by
+`work/lex-rex-modern/lex-rex-coordinator-edits.py`.
+
+| Classic | Modern | Note |
+|---|---|---|
+| while (Scots, = until) | **until** | Q31 ¶16 made "until" at stage 3; "while" = during stays |
+| design, designed, designment | **designate**, **designated**, **designation** | all slices agree |
+| nomothetic | **lawmaking** | Q14 ¶13 "legislative" made "lawmaking" |
+| expone, exponeth, exponing | **expound** (Scripture, a law, a text); **interpret** where he means construing a deed or a mind (Q14) | |
+| statist(s) | **statesman, statesmen**; New-Statists → **new political writers** | |
+| compear, compeir; non-compearance | **appear**; **non-appearance** | |
+| offend, offending (= strike) | **attack**, **attacking**; re-offend → **strike back**, **counterattack** | "offensive war" kept; offend = displease, sin against kept |
+| buffet (noun / verb) | **blow** / **strike** | Q23 ¶24 made "struck" |
+| improperly, impropriè | **loosely**, **in a loose sense** | Q21 ¶12, Q22 ¶6, Q23 ¶14 brought into line; "improper way of speaking" (Q26 ¶3) kept |
+| Secret Council (Scotland's privy council), secret counsel | **the Secret Council** (a proper name, capital) | Q19 ¶22, Q21 ¶5 brought into line |
+| nothing less than (= anything rather than) | **anything rather than** | |
+| prelate's / the Prelate's | **the Modern follows the Classic's case** ("the prelate's logic" lowercase where he prints it so) | seven places put back to lowercase |
+| Uzzah / Uzziah | **as the Classic prints it, place by place**, until stage 4 settles the name on the page | Q29, Q44 put back |
+| Jehoash, Joash (the boy King, 2 Kgs 11) | **Joash** throughout | Q36, Q40 brought into line |
+| Catholic (= universal, general) | **universal** ("universal King", "universal judges"); Catholic of Rome and "catholic church" kept (rules §3.7) | Q21 ¶5 brought into line |
+| Major (mayor), L. Major | **mayor**, **Lord Mayor**; Major (of age) → **of full age**; the major (premise) kept | |
+| Doct., D. | **Doctor**, **Dr.**; Doctor (the church office) → **teacher** | |
+| divine(s) (= theologian) | **divines** kept (20 places); "court divines"; trencher-divines → **sponging divines** | three "theologians" made "divines" |
+| distracted (= mad) | **out of his mind**, **mad**, **goes mad** | "deranged" (Q28, Q31) made "mad" |
+| furious (= mad) | **mad**, **raving**; furious man → **madman** | |
+| jealousy, jealous (= suspicion) | **suspicion(s)**, **suspicious** (mistrust where he pairs it) | |
+| paction, pactional | **pact** or **agreement** (both plain, same sense; never "paction") | |
+| impawn, oppignorate | **pledge** (entrust where he means a trust) | |
+| cognosce | **examine**, **take cognizance of** | |
+| decern | **decree**; "discerning" (Scots decern) → **sentencing** | |
+| indict (a Parliament) / (war) | **call** / **declare** | |
+| discharge (Scots, = forbid) | **forbid** (prohibit, bar from by sense); discharge a duty kept | |
+| exigent, exigence | **emergency**; extreme need in self-defense → **extremity** | |
+| magazine | **arsenal** | |
+| feed, feeder (of the people) | **shepherd** | |
+| politic (body, head) | **political**; "body politic" kept | |
+| herile, despotical and herile | **a master's** | |
+| rents (of the crown); dilapidate | **revenues**; **squander** | |
+| denude | **strip** | |
+| convent, convene (before a court) | **summon** | |
+| calumny, calumniator | **slander**, **slanderer** | |
+| consequence, consequent (logic) | **inference**; inconsequent → **a non sequitur** | |
+| coaction | **coercion** | |
+| cumulative / privative (power) | **shared / exclusive**; of prerogative (Q25 ¶52) **additive / depriving** | Q25 explained: there the point is adding to or taking from |
+| negative voice | kept (the veto) | |
+| the Tables | kept (the Covenanter committees) | |
+| fancies | kept in Q42 as his refrain; elsewhere **notion** | |
+| inconveniences | kept in Q41, where he mocks the word | |
+| Except. / Obj. / Answ. / Arg., Argum. / Reas. | **Exception** / **Objection** / **Answer** / **Argument** / **Reason** | |
+
+Rutherford's own square brackets (nine in the Classic: Q14, Q24, Q26 ×4, Q29, Q39, Q44) are not kept as square
+brackets in the Modern, where square brackets are ours alone (rules §8.6, §8.7). He uses them to mark words quoted
+or mentioned, so they become quotation marks (rules §1.4); a book title becomes an italic title (Q44 *Loyal
+Convert*) and his English gloss on a Latin title goes in parentheses (Q24). The Classic keeps them.
+
+Margin-only point numbers (rules §9.2) are set in the body: Q7 ¶10 *Argument* 7, Q19 ¶14 *Argument* 10, Q26 ¶51
+*Argument* 6, Q42 ¶15 *Reason* 2; the margin notes stay. Q14 ¶10 already names it in the body ("our second
+argument").
+
 ## you and you⁺
 
 Every plural you / your / yours / yourselves is marked `you#super[+]` (rules §4.2), inside quotations too (§4.5).
