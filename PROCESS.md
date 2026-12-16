@@ -87,8 +87,13 @@ checklist by hand and pastes it into the PR.)
 - **Entry:** stage 1 done.
 - **Steps:** (`eebo-tcp-book` runbook steps 4–6)
   1. `editorial.py` layout (`LAYOUT`, house typesetting); machine pass; `chapters/typ`.
-  2. Reading edition by `EDITION-RULES.md` §3: spelling defaults, elided forms filled,
-     `$PY colophon/refstyle.py books/<author>/<book> --write`, then `./fgb sync BOOK`.
+  2. Reading edition by `EDITION-RULES.md` §3. All of these, every book (Lex, Rex 12-15 missed them):
+     the `editorial.py` switches `SPELLING` (a book `spelling_book.py` from a sweep of the old
+     spellings left), `MODERNIZE_NOTES`, `LATIN_RUNS`, `LOWERCASE_COMMON_NOUNS` (a book `nouns.py`);
+     the word pass (possessives, compounds, "least" for "lest", "then" → "than" where it compares;
+     Shepard's `work/theses-sabbaticae/stage2/words_than.py` is the model); elided forms filled;
+     `$PY colophon/refstyle.py books/<author>/<book> --write`, then `./fgb sync BOOK`. Edits made by
+     script live in a `work/<book>/stage2/rebuild.sh` so a machine rebuild can make them again.
   3. `./fgb outline BOOK`; settle every "?" in `source/outline.json`; `./fgb outline BOOK --write`;
      `./fgb sync BOOK`. Deep outlines use the outline-marks layout.
   4. Wording candidates (`EDITION-RULES.md` §3) gathered into **one** batch card; the early print
@@ -100,6 +105,8 @@ checklist by hand and pastes it into the PR.)
 - **Decides:** A by rule; E for the wording batch and for grammar modernization (cards).
 - **Exit checklist:**
   - [ ] [auto] `./fgb check BOOK` passes (all six steps, including `rules.py`).
+  - [ ] [manual] the reading text has the spelling layer: `grep -c "Gods\b\|more then\|it self"` over
+        `chapters/typ` finds none (or only places read and kept), and capitals mid-sentence are lowered.
   - [ ] [auto] `./fgb outline BOOK` shows no "?".
   - [ ] [manual] each numbered sequence unbroken at its level: no gaps, no doubles, no lone (1.).
   - [ ] [auto] `$PY colophon/refs.py books/<author>/<book> --quotes`: no missing verse; [manual]
