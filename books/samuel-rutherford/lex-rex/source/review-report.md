@@ -10,14 +10,14 @@
 
 | kind | count |
 | --- | --- |
-| case | 4060 |
 | punctuation | 1992 |
-| spelling | 1852 |
+| spelling | 1850 |
 | italic | 965 |
 | emendation | 668 |
 | level | 447 |
 | spacing | 75 |
-| gap | 22 |
+| case | 45 |
+| gap | 23 |
 | note | 2 |
 | note moved | 1 |
 | grammar | 1 |
@@ -33,6 +33,7 @@
 - [question-20.typ] משטת → משפט
 - [question-22.typ note] removed, Tyrannicall power is not from God, but a power to do ill, so as no → removed, Tyrannical power is not from God, but a power to do ill, so as no
 - [question-22.typ note] conditions tacite or → conditions tacit or
+- [question-25.typ] Kings → King's
 - [question-26.typ] Isrdel → Israel
 - [question-26.typ] miraeles → miracles
 - [question-29.typ] then → than
@@ -45,7 +46,7 @@
 - [question-34.typ note] Gods → God's
 - [question-34.typ note] cane → came
 - [question-36.typ note] Loyall Subj. → Loyal Subj.
-- [question-36.typ] King → king
+- [question-36.typ] Kings → King's
 
 ## emendation
 
@@ -2719,21 +2720,16 @@
 
 ## case
 
-- King → king (×3263)
-- Kings → kings (×693)
-- Emperor → emperor (×30)
-- Emperors → emperors (×28)
 - Prince → prince (×20)
 - Gods → gods (×19)
 - Princes → princes (×5)
-- King. → king.
 - prince → Prince
 
 ## spelling
 
 - Gods → God's (×474)
 - then → than (×378)
-- Kings → king's (×232)
+- Kings → King's (×231)
 - peoples → people's (×114)
 - Lords → Lord's (×93)
 - mans → man's (×63)
@@ -2809,7 +2805,6 @@
 - Jacobs → Jacob's
 - Jesuits → Jesuit's
 - Joshua → Josh
-- Kings → King's
 - Loyall → Loyal
 - Lyons → Lyon's
 - Maldorus → Malderus
