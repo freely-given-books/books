@@ -10,10 +10,10 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 1992 |
-| spelling | 1896 |
-| italic | 965 |
-| emendation | 693 |
+| punctuation | 2011 |
+| spelling | 1897 |
+| italic | 970 |
+| emendation | 704 |
 | level | 447 |
 | spacing | 75 |
 | case | 45 |
@@ -78,8 +78,10 @@
 - [question-02.typ] Psal . → Ps
 - [question-03.typ] your selves → yourselves
 - [question-03.typ] Tit . → Titus
+- [question-03.typ] Ps . → Isa
 - [question-03.typ] Esay → Isa
 - [question-03.typ] Chron . → Chr
+- [question-03.typ] Chron . 19 . 21 → Chr 29:23
 - [question-03.typ] Chron . → Chr
 - [question-03.typ] . v . → :
 - [question-03.typ] Chronicles → Chr
@@ -135,6 +137,7 @@
 - [question-06.typ] Luk . → Luke
 - [question-06.typ] Psalm → Ps
 - [question-06.typ] Chro . → Chr
+- [question-06.typ] 91 → 20
 - [question-06.typ] Psalm → Ps
 - [question-06.typ] ver → v
 - [question-06.typ] Cant . → Song
@@ -144,15 +147,18 @@
 - [question-06.typ] Psal . → Ps
 - [question-06.typ] Jud . → Judg
 - [question-06.typ] Chron . → Chr
+- [question-06.typ] ▪ Chron . 19 . 21 → Chr 29:23
 - [question-06.typ] Psal . → Ps
 - [question-06.typ] Esa . → Isa
 - [question-06.typ] Psal . → Ps
+- [question-06.typ] King . → Chr
 - [question-06.typ] Pro . → Proverbs
 - [question-07.typ] Chro . → Chr
 - [question-07.typ] Psal . → Ps
 - [question-07.typ] Esay → Isa
 - [question-07.typ] and → 
 - [question-07.typ] Chap . → Chapter
+- [question-07.typ] 17 → 7
 - [question-07.typ] it self → itself
 - [question-07.typ] Chro . → Chr
 - [question-07.typ] Matth . → Matt
@@ -291,12 +297,14 @@
 - [question-18.typ] Esay → Isa
 - [question-18.typ] Esa . → Isa
 - [question-18.typ] common - wealth → commonwealth
+- [question-18.typ] 5 → 35
 - [question-18.typ] King . → Kgs
 - [question-18.typ] Esa . → Isa
 - [question-18.typ] . & → ;
-- [question-18.typ] . & → ,
+- [question-18.typ] . & → ;
 - [question-19.typ note] it self → itself
 - [question-19.typ] Psal . → Ps
+- [question-19.typ] , 73 → 
 - [question-19.typ] Esa . → Isa
 - [question-19.typ] Esa . → Isa
 - [question-19.typ] . v . → :
@@ -309,6 +317,7 @@
 - [question-19.typ] Esay → Isa
 - [question-19.typ] Esay → Isa
 - [question-19.typ] Esay → Isa
+- [question-19.typ] 79 → 7
 - [question-19.typ] it self → itself
 - [question-19.typ] it self → itself
 - [question-19.typ] it self → itself
@@ -387,7 +396,6 @@
 - [question-22.typ] Chro . → Chr
 - [question-22.typ] Act . → Acts
 - [question-22.typ] Esay → Isa
-- [question-23.typ note] Mar . → Mark
 - [question-23.typ] Chron . → Chr
 - [question-23.typ] it self → itself
 - [question-23.typ] Ezech . → Ezek
@@ -408,6 +416,7 @@
 - [question-24.typ] it self → itself
 - [question-25.typ] Chron . → Chr
 - [question-25.typ] it self → itself
+- [question-25.typ] 26 → 20
 - [question-25.typ] v . → 
 - [question-25.typ] . v . → :
 - [question-25.typ] far → far as
@@ -469,6 +478,7 @@
 - [question-28.typ] Rom . → Romans
 - [question-28.typ] Mat . → Matt
 - [question-28.typ] 2 → 
+- [question-28.typ] 79 → 7
 - [question-28.typ] it → is
 - [question-29.typ note] can not → cannot
 - [question-29.typ] Rom . → Romans
@@ -605,6 +615,7 @@
 - [question-34.typ] Eccles . → Eccl
 - [question-34.typ] thesence → the sense
 - [question-34.typ] King . → Kgs
+- [question-34.typ] 28 → 18
 - [question-34.typ] Ezech . → Ezek
 - [question-34.typ] my self → myself
 - [question-34.typ] and → 
@@ -828,6 +839,7 @@
 - [question-03.typ] . → :
 - [question-03.typ] . → 
 - [question-03.typ] . → :
+- [question-03.typ] . → :
 - [question-03.typ] . → 
 - [question-03.typ] . → :
 - [question-03.typ] . → :
@@ -1036,6 +1048,8 @@
 - [question-06.typ] . → :
 - [question-06.typ] . → 
 - [question-06.typ] . → :
+- [question-06.typ] . → 
+- [question-06.typ] . → :
 - [question-06.typ] . → :
 - [question-06.typ] . → 
 - [question-06.typ] . → :
@@ -1047,10 +1061,10 @@
 - [question-06.typ] . → 
 - [question-06.typ] . → :
 - [question-06.typ] . → :
-- [question-06.typ] ▪ → 
 - [question-06.typ] ▪ → .
 - [question-06.typ] . → :
 - [question-06.typ] . → 
+- [question-06.typ] . → :
 - [question-06.typ] . → 
 - [question-06.typ] . → 
 - [question-06.typ] . → :
@@ -1081,6 +1095,8 @@
 - [question-07.typ] . → :
 - [question-07.typ] . → 
 - [question-07.typ] . → :
+- [question-07.typ] . → :
+- [question-07.typ] . → 
 - [question-07.typ] . → :
 - [question-07.typ] . → 
 - [question-07.typ] . → :
@@ -1454,10 +1470,12 @@
 - [question-18.typ] . → :
 - [question-18.typ] . → 
 - [question-18.typ] . → :
+- [question-18.typ] . → 
 - [question-18.typ] . → :
 - [question-18.typ] . → :
 - [question-18.typ] . → :
-- [question-18.typ] . → ,
+- [question-18.typ] . → :
+- [question-18.typ] . → :
 - [question-18.typ] . → 
 - [question-18.typ] . → :
 - [question-18.typ] . → 
@@ -1479,6 +1497,8 @@
 - [question-19.typ] . → 
 - [question-19.typ] . → :
 - [question-19.typ] . → 
+- [question-19.typ] . → 
+- [question-19.typ] . → :
 - [question-19.typ] . → 
 - [question-19.typ] . → :
 - [question-19.typ] . → 
@@ -1517,6 +1537,8 @@
 - [question-19.typ] . → :
 - [question-19.typ] . → :
 - [question-19.typ] . → :
+- [question-19.typ] . → 
+- [question-19.typ] . → 8:
 - [question-19.typ] . → 
 - [question-19.typ] . → :
 - [question-19.typ] . → 
@@ -1617,6 +1639,8 @@
 - [question-20.typ] . → :
 - [question-20.typ] . → 
 - [question-20.typ] . → :
+- [question-20.typ] . → :
+- [question-20.typ] . → 
 - [question-20.typ] . → :
 - [question-20.typ] . → 
 - [question-20.typ] . → :
@@ -1920,6 +1944,8 @@
 - [question-25.typ] . → 
 - [question-25.typ] . → :
 - [question-25.typ] . → 
+- [question-25.typ] . → :
+- [question-25.typ] . → 
 - [question-25.typ] . → 
 - [question-25.typ] . → 
 - [question-25.typ] . → :
@@ -2106,6 +2132,8 @@
 - [question-28.typ] . → 
 - [question-28.typ] . → 
 - [question-28.typ] . → :
+- [question-28.typ] . → 
+- [question-28.typ] . → 8:
 - [question-29.typ] . → 
 - [question-29.typ] . → 
 - [question-29.typ] . → 
@@ -2385,6 +2413,8 @@
 - [question-34.typ] . → :
 - [question-34.typ] . → 
 - [question-34.typ] . → :
+- [question-34.typ] . → :
+- [question-34.typ] . → 
 - [question-34.typ] . → :
 - [question-34.typ] . → 
 - [question-34.typ] . → :
@@ -2813,6 +2843,7 @@
 - Hosea → Hos (×2)
 - Jesuits → Jesuits' (×2)
 - Peoples → People's (×2)
+- Psal → Ps (×2)
 - Pursuivants → Pursuivant's (×2)
 - Romans → Rom (×2)
 - apostles → apostle's (×2)
@@ -2852,7 +2883,6 @@
 - Numb → Num
 - Papists → Papists'
 - Pre → Pro
-- Psal → Ps
 - Queens → Queen's
 - Satans → Satan's
 - Satutes → Statutes

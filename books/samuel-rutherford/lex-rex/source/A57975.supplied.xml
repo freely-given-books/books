@@ -135,5 +135,7 @@
          evidence="p. 70: r62: print 'a contradictory Will of God' (scan 111); stage 3a, 2026-12-15"/>
     <fix pb="276" before="obey, " tcp="J" print="I" after=" doe"
          evidence="p. 276: r214: print 'obey, I doe not so much as resist' (italic I), Bodleian scan 321; stage 3a, 2026-12-15"/>
+    <fix pb="164" before="Rom. " tcp="23.2," print="13.2," after="3, 4."
+         evidence="p. 164 (scan 199): print 'Rom. 13. 2,3,4.' (Romans 13:2-4, the sword given to the magistrate); the TCP reads 13 as 23; stage 3c, 2026-12-15"/>
   </corrections>
 </supplement>
