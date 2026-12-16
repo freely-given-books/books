@@ -55,6 +55,56 @@ def _roman(n):
     return out
 
 
+# The edition's short title for each Question, for the contents and running heads (the editor,
+# 2026-12-16: "add chapter titles"), made from the printed question in Rutherford's words.
+TITLES = [
+    'In What Sense Is Government from God?',
+    'Is Government from the Law of Nature?',
+    'Are Royal Power and Its Forms from God?',
+    'Is the King from God Alone?',
+    'Is God the Immediate Author of Sovereignty?',
+    'Is the King Designated by God Alone?',
+    'Is the King of the People’s Making?',
+    'Can the People Hold Power of Government?',
+    'Does Sovereignty Remain in the People?',
+    'Is Royal Birth Equal to Divine Anointing?',
+    'King by Birth or King by Election?',
+    'May a Kingdom Be Won by Conquest Alone?',
+    'Is Royal Dignity from Nature?',
+    'The King Made Conditionally, by Covenant',
+    'Is the King a Father?',
+    'Is the King Lord of Men and Things?',
+    'Is the King’s Power a Trust?',
+    'The Manner of the King (1 Sam 8:11)',
+    'Is the King above the People?',
+    'Inferior Judges: God’s or the King’s?',
+    'The Power of the People and Parliament',
+    'Is the King’s Power Absolute or Limited?',
+    'May the King Dispense with Laws?',
+    'A King and a Tyrant',
+    'The People’s Safety, the Supreme Law',
+    'Is the King above the Law?',
+    'The King as Interpreter of the Law',
+    'Are Defensive Wars Lawful?',
+    'The King’s Person and the King’s Office',
+    'Passive Obedience, Resistance and Flight',
+    'Is Self-Defense Lawful?',
+    'Defensive Wars in Scripture',
+    'Does Romans 13 Forbid All Resistance?',
+    'The Royalists against Defensive Wars',
+    'The Early Martyrs and Defensive Wars',
+    'Is the Power of War in the King Alone?',
+    'May Scotland Help England?',
+    'Is Monarchy the Best Government?',
+    'A Prerogative above the Law?',
+    'Have the People Any Power over the King?',
+    'Do We Teach the Doctrine of the Jesuits?',
+    'Are Christian Kings Christ’s Vicegerents?',
+    'Is Scotland’s King an Absolute Prince?',
+    'General Results, in Some Few Corollaries',
+]
+
+
 def LAYOUT(root):
     """The preface, one file per Question (its printed head set under
     the file's title; the treatise's printed title over Question I)."""
@@ -68,6 +118,7 @@ def LAYOUT(root):
         if k == 0:
             sub = [text.find(f"{T}head")] + sub
         files.append({"file": f"question-{k + 1:02d}.typ", "title": f"Question {_roman(k + 1)}",
+                      "short": f"Question {_roman(k + 1)}: {TITLES[k]}",
                       "subtitle": sub, "parts": layout.sections(q)})
     return files
 
@@ -96,5 +147,5 @@ REPORT_NOTES = [
 # ./fgb epub / pdf / page (paths from the book folder). Classic only for now (Modern later).
 EPUB = {"title": "Lex, Rex", "author": "Samuel Rutherford",
         "file": "lex-rex.epub", "front": "ebook-front.html", "cover": "cover.typ",
-        "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
+        "css": ["../../resources/css/ebook.css", "ebook-override.css"], "toc_short": True}
 PRINT = ["lex-rex.typ"]

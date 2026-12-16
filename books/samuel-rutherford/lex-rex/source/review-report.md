@@ -10,11 +10,11 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 2193 |
-| punctuation | 2084 |
+| spelling | 2190 |
+| punctuation | 2081 |
 | italic | 974 |
-| emendation | 727 |
-| case | 536 |
+| emendation | 719 |
+| case | 537 |
 | level | 493 |
 | spacing | 157 |
 | gap | 45 |
@@ -217,6 +217,7 @@
 - [question-10.typ] Levit . → Lev
 - [question-11.typ] be → he
 - [question-12.typ note] jute → iure
+- [question-12.typ] act . → Acts
 - [question-12.typ] Act . → Acts
 - [question-12.typ] Zach . → Zech
 - [question-12.typ] Psal . → Ps
@@ -352,7 +353,6 @@
 - [question-19.typ] it self → itself
 - [question-19.typ] it self → itself
 - [question-19.typ] it self → itself
-- [question-19.typ] Tit . → Titus
 - [question-19.typ] Ferdinan ▪ → Ferdinand
 - [question-19.typ] Psal . → Ps
 - [question-19.typ] Exo . → Exod
@@ -669,7 +669,6 @@
 - [question-34.typ] Psa . → Ps
 - [question-34.typ] Jud . → Judg
 - [question-34.typ] Act . → Acts
-- [question-34.typ] Tit . → Titus
 - [question-34.typ] common - wealth → commonwealth
 - [question-34.typ] no where → nowhere
 - [question-34.typ] King . → Kgs
@@ -772,11 +771,7 @@
 - [question-42.typ] Prov . → Proverbs
 - [question-43.typ note] sive → suae
 - [question-43.typ] what ever → whatever
-- [question-43.typ] Act . → Acts
-- [question-43.typ] Act . → Acts
-- [question-43.typ] Act . → Acts
 - [question-43.typ] Deut . → Deuteronomy
-- [question-43.typ] Act . → Acts
 - [question-43.typ] common - wealth → commonwealth
 - [question-43.typ] common - wealth → commonwealth
 - [question-43.typ] it self → itself
@@ -792,10 +787,7 @@
 - [question-43.typ] what ever → whatever
 - [question-43.typ] . v . → :
 - [question-43.typ] adunius → ad unius
-- [question-43.typ] Act . → Acts
 - [question-43.typ] being → was
-- [question-43.typ] Act . → Acts
-- [question-43.typ] Act . → Acts
 - [question-44.typ] Tit . → Titus
 - [question-44.typ] common - wealth → commonwealth
 - [question-44.typ] common - wealth → commonwealth
@@ -1238,6 +1230,7 @@
 - [question-12.typ note] . → :
 - [question-12.typ note] . → ,
 - [question-12.typ] . → :
+- [question-12.typ] . → :
 - [question-12.typ] . → 
 - [question-12.typ] . → :
 - [question-12.typ] . → :
@@ -1618,7 +1611,6 @@
 - [question-19.typ] . → :
 - [question-19.typ] . → :
 - [question-19.typ] . → :
-- [question-19.typ] . → :
 - [question-19.typ] . → 
 - [question-19.typ] . → 
 - [question-19.typ] . → :
@@ -1882,7 +1874,6 @@
 - [question-22.typ] . → :
 - [question-22.typ] . → 
 - [question-22.typ] . → :
-- [question-22.typ] . → 
 - [question-22.typ] ▪ → ,
 - [question-22.typ] . → 
 - [question-22.typ] . → :
@@ -2425,7 +2416,6 @@
 - [question-33.typ] . → :
 - [question-33.typ] . → 
 - [question-33.typ] . → 
-- [question-33.typ] . → 
 - [question-33.typ] . → :
 - [question-33.typ] . → 
 - [question-33.typ] . → :
@@ -2456,7 +2446,6 @@
 - [question-33.typ] . → 
 - [question-34.typ note] . → :
 - [question-34.typ note] ▪ → 
-- [question-34.typ] . → 
 - [question-34.typ] ▪ → ,
 - [question-34.typ] . → . Lev 19:32. Esth 1:
 - [question-34.typ] . → 
@@ -2924,6 +2913,7 @@
 - Of → of (×3)
 - Quest → quest (×3)
 - San → san (×3)
+- Tit → tit (×3)
 - Tom → tom (×3)
 - Ad → ad (×2)
 - An → an (×2)
@@ -2937,7 +2927,6 @@
 - Saith → saith (×2)
 - Stolen → stolen (×2)
 - That → that (×2)
-- Tit → tit (×2)
 - Adu → adu
 - Against → against
 - All → all
@@ -3070,7 +3059,6 @@
 - Achabs → Achab's (×3)
 - Chron → Chr (×3)
 - Esa → Isa (×3)
-- James → Jas (×3)
 - Turks → Turk's (×3)
 - judges → judges' (×3)
 - 13 → 13: (×2)
