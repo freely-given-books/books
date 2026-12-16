@@ -103,5 +103,37 @@
          evidence="p. 429 (bod 440): 'deposed Abiathar, David' (1 Kings 2:27)"/>
     <fix pb="450" before="" tcp="So" print="Se" after="majorum consi"
          evidence="p. 450 (bod 461): 'did sweare, Se majorum consiliis acquieturum'"/>
+    <fix pb="6" before="and " tcp="sloweth" print="floweth" after=" immediately"
+         evidence="p. 6: q15: print 'floweth immediately from humane election' (scan 49), Kraken both copies; stage 3a, 2026-12-15"/>
+    <fix pb="11" before="comparative " tcp="act on" print="action" after=" doth"
+         evidence="p. 11: q18: print 'a comparative / action doth positively infer an action' (scan 54); stage 3a, 2026-12-15"/>
+    <fix pb="120" before="rily " tcp="slow" print="flow" after=" from the law"
+         evidence="p. 120: q71/r103: print 'necessarily flow from the law of nature' (scan 157); stage 3a, 2026-12-15"/>
+    <fix pb="280" before="good Acts " tcp="slow" print="flow" after=" not"
+         evidence="p. 280: q194: print 'good Acts flow not from bad powers' (scan 325); stage 3a, 2026-12-15"/>
+    <fix pb="173" before="" tcp="iu" print="in" after=" foro Dei"
+         evidence="p. 173: q105: print 'in foro Dei' (scan 206); stage 3a, 2026-12-15"/>
+    <fix pb="184" before="ratio " tcp="five" print="sive" after=" mens"
+         evidence="p. 184: q113: print 'ratio sive mens' (long s), Bodleian scan 229; stage 3a, 2026-12-15"/>
+    <fix pb="232" before="The King cannot but " tcp="he" print="be" after=" subject"
+         evidence="p. 232: q163: print 'The King cannot but be subject' (scan 277); stage 3a, 2026-12-15"/>
+    <fix pb="241" before="Against " tcp="hee" print="thee" after=" only"
+         evidence="p. 241: q174: print 'Against thee only have I sinned' (scan 275); stage 3a, 2026-12-15"/>
+    <fix pb="248" before="ordinarily " tcp="unlawfulh" print="unlawfull" after=" 2"
+         evidence="p. 248: q179: print 'ordinarily unlawfull' (scan 293); stage 3a, 2026-12-15"/>
+    <fix pb="363" before="the King, " tcp="he" print="be" after=" an"
+         evidence="p. 363: q215: print 'be an unlawfull duty' (scan 356); stage 3a, 2026-12-15"/>
+    <fix pb="410" before="falleth " tcp="fron" print="from" after=" his"
+         evidence="p. 410: q250: print 'he falleth from his Cause' (scan 401); stage 3a, 2026-12-15"/>
+    <fix pb="418" before="grounds " tcp="a nent" print="anent" after=" the"
+         evidence="p. 418: q256: print 'grounds anent the peoples power' (scan 429); stage 3a, 2026-12-15"/>
+    <fix pb="426" before="underived " tcp="Majstie" print="Majestie"
+         evidence="p. 426: q264/r321: print 'underived Majestie' (scan 417); stage 3a, 2026-12-15"/>
+    <fix pb="427" before="They " tcp="did " print="" after="never"
+         evidence="p. 427: q266: print 'They never sought the help of the people' (scan 418); stage 3a, 2026-12-15"/>
+    <fix pb="70" before="a " tcp="contrardictory" print="contradictory"
+         evidence="p. 70: r62: print 'a contradictory Will of God' (scan 111); stage 3a, 2026-12-15"/>
+    <fix pb="276" before="obey, " tcp="J" print="I" after=" doe"
+         evidence="p. 276: r214: print 'obey, I doe not so much as resist' (italic I), Bodleian scan 321; stage 3a, 2026-12-15"/>
   </corrections>
 </supplement>

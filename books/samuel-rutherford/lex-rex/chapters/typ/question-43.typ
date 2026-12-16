@@ -154,7 +154,7 @@ In #emph[Robert] the #emph[Bruce] his reign,#footnote[Parliaments of Scotland by
 
 To come to our first Reformation, Queen regent breaking her promise to the States, said, #emph[faith of promise should not be sought from princes]\; the States answered, #emph[That they then were not obliged to obey, and suspended her government as inconsistent with the duty of princes, by the articles of] pacification at #emph[Leith,] Anno 1560. #emph[Junii] 16. #emph[No peace or war can be without the States.]
 
-In the Parliament thereafter, Anno 1560. The nobility say frequently to the Queen, #emph[Regum Scotorum limitatum esse imperium, nec unquam adunius libidinem, sed ad legum praescriptum & nobilitatis consensum regi solitum.]
+In the Parliament thereafter, Anno 1560. The nobility say frequently to the Queen, #emph[Regum Scotorum limitatum esse imperium, nec unquam ad unius libidinem, sed ad legum praescriptum & nobilitatis consensum regi solitum.]
 
 So it is declared, #emph[Parliament at Stirling,] 1578. And Parl. 1567, concerning Queen #emph[Mary,] I need not insist here. K. #emph[James] the 6. Anno 1567. Jul. 21. Was crowned, the #emph[Earle of Morton and Humne, jurarunt pro eo, & ejus nomine, in leges, eum doctrinam & ritus religionis, quae tum docebantur, publicè quoad posset, servaturum, & contrarios oppugnaturum.] Buch. Rer. Scot. Hist. l. 18. #emph[The three Estates revoke all alienations made by the King without consent of the Parliament. Parliam. K.] James, 2. #emph[cap.] 2. #emph[K.] James, 4, 5, 6.
 
