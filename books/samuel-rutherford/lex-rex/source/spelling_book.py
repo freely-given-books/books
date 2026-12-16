@@ -196,4 +196,7 @@ SPELLING = {
     'brougbt': 'brought', 'cannnot': 'cannot', 'srcred': 'sacred', 'hmselfe': 'himself',
     'custome': 'custom', 'liveles': 'lifeless', 'liveless': 'lifeless', 'inacted': 'enacted',
     'presecuted': 'persecuted', 'apostat': 'apostate', 'apostats': 'apostates', 'hearb': 'herb',
+    # stage 4b: old spellings that are modern words ("lye" the alkali, "dye" the colour), read by sense: all noun/verb of the print
+    'lye': 'lie', 'lyeth': 'lieth', 'suffring': 'suffering', 'dye': 'die', 'dyeth': 'dieth', 'dyed': 'died',
+    'humane': 'human',
 }

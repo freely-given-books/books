@@ -29,7 +29,7 @@ OUTLINE_MARKS = True     # the outline marks layout (EDITION-RULES 4)
 # The margin notes are mostly Latin (the fathers, the schoolmen, the lawyers) with English
 # citations and comments: Latin runs are left as printed (LATIN_RUNS); the English notes are
 # modernized as the text is.
-MODERNIZE_NOTES = True
+MODERNIZE_NOTES = "case"
 LATIN_RUNS = True
 # Old spellings the shared table leaves (spelling_book.py), and the common nouns the print
 # capitalizes mid-sentence (nouns.py, made by work/lex-rex/case/nouns.py). King/Kings/Emperor are
