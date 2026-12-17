@@ -22,9 +22,9 @@ sha256 = "9958a32bcd6f062814144fe6d8c4ecb34334dd40d2fac2f3ff3a7ca03f74f440"
 
 [[source]]
 file = "source/A57975.supplied.xml"
-description = "The transcription's keying slips corrected to the 1644 page (43 places), each read on the page images (the TCP file untouched; the illegible places are read in source/gaps.py)"
+description = "The transcription's keying slips corrected to the 1644 page (135 places), each read on the page images (the TCP file untouched; the illegible places are read in source/gaps.py)"
 url = "https://archive.org/details/lexrexlawandpri00maxwgoog"
-sha256 = "007cf6de120de095b305886d971e9c7b958bf2b30a3cec9bf72cddc4bc17ff9d"
+sha256 = "a245f80a1488f9ba99144f115232db7c5b97b79390360adbce7a960f2c5cec86"
 
 # Copies the edition was checked against, kept or not (one per witness):
 # [[witness]]
