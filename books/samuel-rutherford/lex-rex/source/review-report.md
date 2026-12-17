@@ -10,10 +10,10 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 2300 |
+| spelling | 2303 |
 | punctuation | 2116 |
 | italic | 995 |
-| emendation | 846 |
+| emendation | 848 |
 | case | 561 |
 | level | 493 |
 | spacing | 195 |
@@ -499,6 +499,7 @@
 - [question-22.typ] nor → were
 - [question-22.typ] Revel . → Rev
 - [question-22.typ] of → 
+- [question-22.typ] of → or
 - [question-22.typ] ver → v
 - [question-22.typ] Chro . → Chr
 - [question-22.typ] Matth . → Matt
@@ -740,6 +741,7 @@
 - [question-32.typ] who ever → whoever
 - [question-32.typ] Gods mis - led → God's misled
 - [question-32.typ] not → 
+- [question-32.typ] toward → to ward
 - [question-32.typ] 25 → 52
 - [question-32.typ] Chron . → Chr
 - [question-32.typ] 17 → 15
@@ -3260,6 +3262,7 @@
 - Emperors → Emperor's (×2)
 - Englands → England's (×2)
 - Esther → Esth (×2)
+- Govarruvias → Covarruvias (×2)
 - Hosea → Hos (×2)
 - Pilate → pilot (×2)
 - Psal → Ps (×2)
@@ -3325,6 +3328,7 @@
 - Here → Hear
 - Humne → Hume
 - Idololorum → Idolorum
+- Inter → Infer
 - Isai → Isa
 - Jacobs → Jacob's
 - Jeferiour → Inferior
