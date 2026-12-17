@@ -2,7 +2,7 @@
 
 === Sophistical defenses of simony.
 
-But to show how harmful this plague is, objections are raised against what has been said. The first is this. It seems that the definition of simony that the laws of the church give is: #emph[an eager will to buy or sell something spiritual, or something joined to the spiritual.]
+But so that this plague may be better known, objections are raised against what has been said. The first is this. It seems that the definition of simony that the laws of the church give is: #emph[an eager will to buy or sell something spiritual, or something joined to the spiritual.]
 
 === Definition of simony in the decretals.
 
@@ -74,7 +74,7 @@ It seems that he is. Such a man unjustly takes away the goods of the poor. And a
 
 And it is plain that, for a simoniac cleric who feels himself unfit to hold the office to make satisfaction, he must resign the benefice. Otherwise he goes on being a simoniac, and so an obstinate heretic. For he commits simony without a break, by exchanging the temporal goods for the prelate’s dignity. Since he goes on with that exchange of his own free will, he does not make satisfaction by shaking off the heresy, but stubbornly holds on in his first unfitness.
 
-But if a man who was fit at first becomes unfit by some mischance, then by right the church alone is bound to provide him with the necessities of life. It must always be provided, however, that the church is not deprived of a man who carries out the office of one who has the cure of souls in full. Such fitness is not to be weighed by human judgment, but by the law that the Holy Spirit gave out through his apostle, as is set out at length elsewhere, in #emph[On the Office of Bishop and Curate].#footnote[Wyclif’s #emph[On the Pastoral Office] (#emph[De officio pastorali]), as the 1898 editors note.] Without this, simony cannot be recognized.
+But if a man who was fit at first becomes unfit by some mischance, then by right the church is bound to provide him with the necessities of life. It must always be provided, however, that the church is not deprived of a man who carries out the office of one who has the cure of souls in full. Such fitness is not to be weighed by human judgment, but by the law that the Holy Spirit gave out through his apostle, as is set out at length elsewhere, in #emph[On the Office of Bishop and Curate].#footnote[Wyclif’s #emph[On the Pastoral Office] (#emph[De officio pastorali]), as the 1898 editors note.] Without this, simony cannot be recognized.
 
 === We may desire the work of a bishop, but not the dignity; still less may we desire sinecures or pluralities.
 
