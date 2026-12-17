@@ -16,10 +16,13 @@
 // `pages` here is only for compiling the cover by itself.
 #let parchment = ((rgb("#E8DAC2"), 0%), (rgb("#F2E9D9"), 38%), (rgb("#EEE3D0"), 70%), (rgb("#E4D4B9"), 100%))
 
-#let cover(edition: none) = plate-cover(
+// edition, epigraph-text, epigraph-source: the Modern English edition's label and its back text
+// in the Modern's own wording (cover-modern.typ)
+#let cover(edition: none, epigraph-text: none, epigraph-source: none) = plate-cover(
   edition: edition,
   plate: read("art/plate.png", encoding: none),
-  plate-at: (dx: -0.125in, dy: -0.95in, width: 6.25in, height: 9.375in),
+  // the Modern's MODERN ENGLISH label under the subtitle: the plate set 0.3in lower to keep the open book clear of it
+  plate-at: (dx: -0.125in, dy: if edition != none { -0.65in } else { -0.95in }, width: 6.25in, height: 9.375in),
   ground: parchment,
   trim-width: 6in,
   trim-height: 9in,
@@ -34,13 +37,13 @@
   accent: rgb("#7A4E2D"),
   label: rgb("#F2E8D8"),
   paper: rgb("#4A2E1C"),
-  epigraph: [
+  epigraph: if epigraph-text != none { epigraph-text } else [
     God moulded the first King, Deut 17:18. When he sitteth judging on his
     throne, to look to a written Copy of the law of God, as his rule. Now a
     power to follow God's law is better than a power to follow man's sinful
     will…
   ],
-  epigraph-source: [Lex, Rex, Question IX],
+  epigraph-source: if epigraph-source != none { epigraph-source } else [Lex, Rex, Question IX],
 )
 
 #cover()
