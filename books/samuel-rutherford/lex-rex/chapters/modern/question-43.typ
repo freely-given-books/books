@@ -16,7 +16,7 @@ I hold the negative side of this in these assertions.
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[For my part, I acknowledge that these two Acts are spoken rather in #emph[courtly expressions] than in #emph[legal terms.]]]
 
-#pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. Because personal virtues cannot advance a limited prince (such as the Kings of #emph[Scotland, Post hominum memoriam,] \[beyond the memory of man\] always were) to be an absolute prince. Personal graces do not make #emph[David] absolutely #emph[supreme judge over all persons and causes]\; nor can King #emph[James,] advanced to be King of #emph[England,] be made by that more King of #emph[Scotland,] and more supreme judge, than he was while he was only King of #emph[Scotland.] A wicked prince is as essentially supreme judge as a godly King.]]
+#pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. Because personal virtues cannot advance a limited prince (such as the Kings of #emph[Scotland, Post hominum memoriam,] \[within the memory of man\] always were) to be an absolute prince. Personal graces do not make #emph[David] absolutely #emph[supreme judge over all persons and causes]\; nor can King #emph[James,] advanced to be King of #emph[England,] be made by that more King of #emph[Scotland,] and more supreme judge, than he was while he was only King of #emph[Scotland.] A wicked prince is as essentially supreme judge as a godly King.]]
 
 #pad(left: 4.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. If this parliamentary figure of speech, which is to be put down to the times, exalted King #emph[James] to be absolute in #emph[Scotland] for his personal gifts, there was no ground to put the same on King #emph[Charles.] Personal virtues are not always hereditary, though to me the present King is the best.]]
 
@@ -138,7 +138,7 @@ The Estates complain of #emph[Duffus,] the 78th King, because, despising the cou
 
 #emph[Culenus,] the 79th King, was summoned before the Estates; so before him #emph[Constantine] III, the 75th King, by oath resigned the kingdom to the Estates, and entered a monastery at Saint #emph[Andrews.]
 
-#emph[Kenethus,] the 80th King, almost brought it about, #emph[per vim] \[by force\], as #emph[Buchanan] says, that the Parliament should change the elective Kings into hereditary ones.#footnote[Buchan Res. Scot. l. 7.] Observe the #emph[power of Parliaments.]
+#emph[Kenethus,] the 80th King, brought it about, almost #emph[per vim] \[by force\], as #emph[Buchanan] says, that the Parliament should change the elective Kings into hereditary ones.#footnote[Buchan Res. Scot. l. 7.] Observe the #emph[power of Parliaments.]
 
 After this came #emph[Grimus,] and then #emph[Macbethus,] R. 85., who is rebuked for governing by private counsel. In his time the King is ordained by the Estates #emph[to swear to maintain the community of the kingdom.]#footnote[Coronation oath.]
 

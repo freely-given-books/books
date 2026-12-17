@@ -28,7 +28,7 @@ I do not have time to examine the P. Prelate’s preface. I only give a taste of
 
 This cursed P. has lately written a treatise against the presbyterial government of #emph[Scotland,] in which there is a bundle of lies, hellish slanders and gross errors.#footnote[A refutation of the P. P.’s pamphlet concerning the inconsistency of the presbytery with monarchy. The alleged prelate’s lies and slanders against the presbyteries of #emph[Scotland.]]
 
-The first lie is that we have lay elders, whereas they are such as rule “but do not labor in the word and doctrine,” 1 Tim 5:17. #emph[Pag.] 3.
+The first lie is that we have lay elders, whereas they are such as rule “but do not labor in the word and doctrine,” 1 Tim 5:17. #emph[Pag.] 3.#footnote[‡ The page numbers given in this list are pages of the Prelate’s treatise that Rutherford is answering, not of this book.]
 
 2\. The second lie: that #emph[deacons,] who only attend to tables, are joint rulers with pastors, #emph[pag.] 3.
 

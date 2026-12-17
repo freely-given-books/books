@@ -52,7 +52,7 @@ P. Prelate. “To reason from the one part and end of monarchical government, th
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answer] 1. The question is not of the wisdom but of the power of the King, whether it should be bounded by no law.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. The flatterer may know that there are more foolish Kings in the world than wise, and that Kings have been misled by idolatrous #emph[Queens,] and that #emph[Ahab] by name ruined himself, his posterity and his kingdom.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. The flatterer may know that there are more foolish Kings in the world than wise, and that Kings misled by idolatrous #emph[Queens,] and #emph[Ahab] by name, ruined themselves, their posterity and their kingdoms.]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[3\. The salvation and happiness of men consists in exalting Christ’s throne and the gospel; #emph[ergo] every King and every man will exalt the throne, and so let them have an uncontrollable power, without constraint of law, to do what they please, and let no bounds be set to Kings over subjects. By this argument their own wisdom is a law to lead them to heaven.]]
 
