@@ -18,7 +18,10 @@ page N = PDF p. N+26). Novotný died 1932: public domain.
 - Checked word by word against the 1907 page images: a three-way vote with the scan's own OCR and our
   Tesseract (Czech, tessdata_best) reading; 1,029 fixes where both OCRs agreed, then every other
   disagreement and every page read on the image (1,047 more: accents, Old Czech forms the transcription
-  had modernized, dropped words, a few jumbled passages). Logs: `work/hus-svatokupectvi/czech-check/`.
+  had modernized, dropped words, a few jumbled passages). Then a second, independent full read of every
+  page at 400 dpi (2026-12-17), every first-pass change rechecked on the image: about 45 more fixes, 5 of
+  them first-pass changes undone; the print's italics marked; where the scan cuts a letter off, Erben's
+  1865 edition consulted. Logs: `work/hus-svatokupectvi/czech-check/` (logs/pass2-*.tsv, suspect-*.tsv).
   Committed on branch `hus-czech-fixes` of our copy of the Reading Room, to offer back.
 - Novotný's section letters ([A], [B] ...) are each chapter's divisions; his square brackets (words he
   supplies) are kept. Left out: his note numbers and notes (the English gives them), running heads,
