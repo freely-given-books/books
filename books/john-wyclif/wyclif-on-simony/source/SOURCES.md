@@ -17,7 +17,11 @@ p. N+44). Public domain.
 - Checked word by word against the 1898 page images: a three-way vote with the scan's own OCR and our
   Tesseract (Latin) reading; 227 fixes where both OCRs agreed, then every other disagreement and every
   page read on the image (about 975 more). Logs: `work/wyclif-de-simonia/latin-check/` (corrections.tsv,
-  logs/all-corrections.tsv). The corrected pages were also handed back to the Reading Room.
+  logs/all-corrections.tsv). Then a second, independent full read of every page (2026-12-17), every
+  first-pass change rechecked on the image: 19 more fixes, 3 of them first-pass changes undone, and the
+  side-notes read again (all as printed, but the four above); the print's italics marked (51 canon and
+  decretal titles). Logs: latin-check/logs/pass2-*.tsv, sidenotes-*.tsv, suspect-*.tsv, italics.tsv.
+  The corrected pages were also handed back to the Reading Room.
 - The 1898 editors' English side-notes are each chapter's headings, one division per note, read from the
   page image with their spelling; four plain misprints in them corrected (involve -> involved, must ->
   most, infectad -> infected, he -> be). Where a note stands beside the middle of a paragraph, the

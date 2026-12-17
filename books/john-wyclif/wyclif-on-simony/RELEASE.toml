@@ -7,9 +7,9 @@ summary = "Wyclif's Latin treatise On Simony (c. 1379-80), with our own English 
 
 [[source]]
 file = "source/de-simonia-1898.thml.xml"
-description = "Our transcription of Iohannis Wyclif Tractatus de simonia, ed. Herzberg-Fränkel and Dziewicki (London: Wyclif Society, 1898), pp. 1-113 (CC0): begun from the Simony Reading Room's transcription and corrected word by word against the page images (about 1,200 corrections, with two OCR readings of the scan as witnesses), the 1898 English side-notes set as each chapter's headings. Method: source/SOURCES.md"
+description = "Our transcription of Iohannis Wyclif Tractatus de simonia, ed. Herzberg-Fränkel and Dziewicki (London: Wyclif Society, 1898), pp. 1-113 (CC0): begun from the Simony Reading Room's transcription and corrected word by word against the page images and then read a second time in full (about 1,220 corrections and the print's italics, with two OCR readings of the scan as witnesses), the 1898 English side-notes set as each chapter's headings. Method: source/SOURCES.md"
 url = "https://archive.org/details/iohanniswycliftr16wycl"
-sha256 = "023422e65dfbc1c014e94a2f8b515e30030f5dc1cbcc7e4049449e4a8dbaf17d"
+sha256 = "511e8590889cd2c823eb552e85abc1de6b9bfc222e229a3919d6100b10899a1e"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
