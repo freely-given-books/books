@@ -84,7 +84,7 @@ We may consider the question of the law’s supremacy over the King either in th
 
 #par(first-line-indent: (amount: 12pt, all: true))[P. Prelate. “The subject of this superintending power must be secure from error in judgment and practice; and then the community and Estates would have to be infallible.”#footnote[#emph[Sac. Mai. p.] 147, 148.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answer.] The consequence is worthless; the Estates need be infallible no more than the King, the absolute and independent one, is infallible. 2. It is certain that the people are in less danger of #emph[tyranny] and self-destruction than the King is of subverting laws and making himself absolute; and for that reason there must be a superintending power above the King; and God Almighty also must be above all.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#emph[Answer.] The consequence is worthless; the Estates need be no more infallible than the King, the absolute and independent one, is. 2. It is certain that the people are in less danger of #emph[tyranny] and self-destruction than the King is of subverting laws and making himself absolute; and for that reason there must be a superintending power above the King; and God Almighty also must be above all.]]
 
 #par(first-line-indent: (amount: 12pt, all: true))[P. Prelate. “The Parliament may err; then God has left the state without remedy, unless the King remedies it.”]
 
