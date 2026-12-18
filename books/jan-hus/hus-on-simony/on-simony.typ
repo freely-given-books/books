@@ -8,7 +8,7 @@
   subtitle: [On Simony \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[CZECH ORIGINAL]],
   author: "Jan Hus",
   publishing-info: publisher-page(note: [
-    The Czech text is that of Václav Novotný’s edition, _Mistr Jan Hus, O svatokupectví_ (Prague, 1907), pp. 3–156, transcribed from the printed page; the letters in each chapter are his sections, and the words in square brackets his. His notes are given in the English translation, published as a companion volume.
+    Czech text from Václav Novotný’s edition, _O svatokupectví_ (Prague, 1907), as transcribed by the Simony Reading Room (simony.sellingjesus.org).
   ]),
   page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 0.625in),
 )

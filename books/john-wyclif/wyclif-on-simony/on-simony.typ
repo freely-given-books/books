@@ -8,7 +8,7 @@
   subtitle: [On Simony \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
   author: "John Wyclif",
   publishing-info: publisher-page(note: [
-    The Latin text is that of the Wyclif Society’s edition, _Iohannis Wyclif Tractatus de simonia_, ed. Herzberg-Fränkel and Dziewicki (London, 1898), pp. 1–113, transcribed from the printed page; the headings in each chapter are that edition’s English side-notes. The English translation is published as a companion volume.
+    Latin text from the Wyclif Society edition, _Tractatus de simonia_ (London, 1898), as transcribed by the Simony Reading Room (simony.sellingjesus.org).
   ]),
   page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 0.625in),
 )
