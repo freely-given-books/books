@@ -28,5 +28,11 @@ url = "https://archive.org/details/sebranespisyesk01husjuoft"
 summary = "Our English translation of Jan Hus's On Simony (1413) from the Old Czech of Václav Novotný's edition (1907), in modern English: Scripture from the Berean Standard Bible, Novotný's section letters, his notes and our own explanatory notes in the footnotes, every note checked against a source."
 # The Classic version whose text it follows.
 based_on = "v1"
-# Stray footnotes in its print PDF the editor accepts, each by its message:
-# accepted_print = []
+# Stray footnotes in its print PDF the editor accepts, each by its message.
+# Two long notes (89, Puchník and the Prague archbishopric, 165 words; 170, the
+# history of patronage, 99 words) break over a page at every spacing: accepted
+# by the editor 2026-12-17 (card #277).
+accepted_print = [
+  "on-simony-modern.pdf: a footnote is broken over to page 46: “Kbel and Malešice were his proctors; but Puchník d”",
+  "on-simony-modern.pdf: a footnote is broken over to page 82: “the churches too, turning owners into mere patrons”",
+]
