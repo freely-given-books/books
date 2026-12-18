@@ -471,3 +471,23 @@ Style: (as the first prompt)
 Coloured with the colouring prompt above, "the horse ... its harness and the pole". The
 drawing showed the horse's anatomy; the colourist smoothed it away, so art/line.py takes the
 belly from the coloured copy.
+
+## Hus, On Simony (2026-12-18)
+
+Two temple-court scenes (an overturned table with doves rising; traders leaving with doves
+flying) were rejected for their composition: busy scenes, objects spread evenly, nothing to
+lead the eye. A single object drawn large worked first time. Hus ch. 2 (quoting Gregory): "So
+the dove is sold when the gift of the Holy Spirit is given for money."
+
+```
+A single object, drawn large and centred: an old merchant's hand balance, a simple beam on a short upright stand, with two shallow round pans hanging from it on cords. In the left pan, a small heap of silver coins; in the right pan, a white dove sitting quietly, its wings folded. The beam tips down on the side of the coins. The balance stands on the plain top of a wooden table, of which only a narrow strip is shown. Nothing else: no people, no hands, no other birds, no background scene, no halos, no light rays, no glow.
+
+Composition: tall portrait, 2:3. The balance sits in the middle third and lower middle of the picture, with clear space on both sides. The top third is open, empty paper, because a title will go there. The bottom sixth is plain, because a small emblem will go there.
+
+Style: a plain 17th-century Protestant emblem-book engraving, in the manner of an emblem plate by Wither or Quarles: fine black ink linework with sparing hatching, mostly white paper, shading only where needed to show form, black ink on plain white paper, crisp lines. No colour, no grey wash, no paper texture, no vignette shading, no border, no text, no motto, no signature.
+```
+
+Colouring (whole image selected; then art/transfer.py, shift 0,0):
+```
+Hand-colour this engraving as a Victorian colourist would, with soft transparent watercolour washes laid under the black lines; keep every line exactly as it is and change nothing in the drawing. The balance warm old brass, a little dulled, with darker shadows in the turned stand; the cords natural hemp. The coins pale silver with a slight grey cool. The dove pure soft white with the faintest grey in the wing feathers, its eye dark, its beak and feet a muted pink. The table plain warm brown oak. The background left as plain warm cream paper, with no sky or wall. Colours clear but gentle, the white of the paper still showing through; no new lines, no texture, no border, no text.
+```
