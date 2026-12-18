@@ -1,4 +1,4 @@
-== Chapter 3
+== 3. The Pope and His Court
 
 === What parts of the Church are infected with simony. 1. The pope and his court.
 

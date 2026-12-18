@@ -1,4 +1,4 @@
-== Chapter 1
+== 1. What Heresy Is
 
 === [A]
 

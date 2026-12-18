@@ -1,4 +1,4 @@
-== Chapter 1
+== 1. What Simony Is
 
 === Three chief kinds of heresy, simony, apostasy and blasphemy, connected but distinct.
 

@@ -1,4 +1,4 @@
-== Chapter 5
+== 5. The Simony of Bishops
 
 === [A]
 

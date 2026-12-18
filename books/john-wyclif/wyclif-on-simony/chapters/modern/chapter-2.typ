@@ -1,4 +1,4 @@
-== Chapter 2
+== 2. Simony Defended and Answered
 
 === Sophistical defenses of simony.
 
