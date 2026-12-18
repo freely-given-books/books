@@ -144,8 +144,11 @@ REPORT_NOTES = [
     "The Oxford copy is the variant with 18 lines of errata (the TCP's Thomason copy has 15).",
 ]
 
-# ./fgb epub / pdf / page (paths from the book folder). Classic only for now (Modern later).
+# ./fgb epub / pdf / page (paths from the book folder): the Classic and the Modern English.
 EPUB = {"title": "Lex, Rex", "author": "Samuel Rutherford",
         "file": "lex-rex.epub", "front": "ebook-front.html", "cover": "cover.typ",
-        "css": ["../../resources/css/ebook.css", "ebook-override.css"], "toc_short": True}
-PRINT = ["lex-rex.typ"]
+        "css": ["../../resources/css/ebook.css", "ebook-override.css"], "toc_short": True,
+        # the Modern English edition: the same Question titles in its contents (the layout's "short")
+        "modern": {"chapters": "chapters/modern", "file": "lex-rex-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["lex-rex.typ", "lex-rex-modern.typ"]
