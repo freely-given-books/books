@@ -451,3 +451,8 @@ Edit (headband and the gap between chariot and horses selected):
 Make Naaman's headband a plain cloth band with no letters or markings on it. Add a single wooden chariot pole running forward from the front of the chariot between the two horses to a yoke across their necks. Change nothing else.
 ```
 The edit changed nothing else (region compare). Plate: plain resample 2x, one ink.
+
+Colouring (whole image selected; then art/transfer.py, shift 0,0):
+```
+Hand-colour this engraving as a Victorian colourist would, with soft transparent watercolour washes laid under the black lines; keep every line exactly as it is and change nothing in the drawing. A clear, dry afternoon in the hills of Samaria. The sky pale clear blue low over the hills, fading to warm cream toward the top. The hills soft sandy ochre with olive-green scrub, the distant town warm stone. The olive trees silvery grey-green, their trunks warm grey-brown. The road pale dusty earth, the stones warm grey. Gehazi's tunic undyed linen, oatmeal, his sash and head-cloth faded indigo blue; Naaman's cloak a deep madder red, his robe cream with a faded red border, his headband plain cream; faces and hands a natural warm skin tone. The chariot warm brown wood with dull bronze fittings; the two horses pale dappled grey, their harness and the yoke dark leather. Colours clear but gentle, the white of the paper still showing through; no new lines, no texture, no border, no text.
+```

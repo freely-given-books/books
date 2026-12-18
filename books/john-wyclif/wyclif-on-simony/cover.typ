@@ -4,12 +4,13 @@
 // Full-wrap paperback cover in the Common Weal Press plate design (scripts/plate_cover.typ).
 // The plate is Wyclif's own figure for the selling side of simony: Gehazi running after
 // Naaman's chariot (2 Kgs 5:20-21), "from Gehazi ... the sin of selling is called gehazism"
-// (chapter 1). An engraving made for this edition (card #276), printed in one ink, a deep
-// red-brown, on parchment (art/plate.png, the paper cut away so the ground shows through).
+// (chapter 1). An engraving made for this edition (card #276), hand-coloured by ChatGPT and
+// that colour laid under the approved engraving's own lines (art/transfer.py, from Keach's),
+// art/plate.jpg.
 // The Latin original and the English translation share the cover; each back quotes the
 // passage in its own language, and the English carries "Translated from the Latin"
 // (cover-modern.typ).
-#let ground = ((rgb("#E9E1CF"), 0%), (rgb("#EFE7D6"), 50%), (rgb("#E6DCC6"), 100%))
+#let ground = ((rgb("#FBF2DF"), 0%), (rgb("#F7EBD5"), 50%), (rgb("#F3E1C6"), 100%))
 
 #let cover(
   edition: none,
@@ -20,10 +21,10 @@
   epigraph-source: [De simonia, cap. 1],
 ) = plate-cover(
   edition: edition,
-  plate: read("art/plate.png", encoding: none),
+  plate: read("art/plate.jpg", encoding: none),
   plate-at: (dx: -0.165in, dy: -0.125in, width: 5.83in, height: 8.75in),
   ground: ground,
-  front-ground: rgb("#EFE7D6"),
+  front-ground: rgb("#FBF2DF"),
   seal: press-seal,
   title: [On Simony],
   subtitle: [Tractatus de Simonia],
