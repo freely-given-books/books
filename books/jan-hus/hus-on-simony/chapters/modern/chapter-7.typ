@@ -1,4 +1,4 @@
-== Chapter 7
+== 7. The Simony of Parish Priests
 
 === [A]
 

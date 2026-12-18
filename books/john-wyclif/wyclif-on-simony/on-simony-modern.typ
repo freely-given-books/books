@@ -7,7 +7,7 @@
   subtitle: [#text(size: 0.85em, tracking: 0.12em)[TRANSLATED FROM THE LATIN]],
   author: "John Wyclif",
   publishing-info: publisher-page(note: [
-    Translated for this edition from the Latin of the Wyclif Society’s edition, _Iohannis Wyclif Tractatus de simonia_, ed. Herzberg-Fränkel and Dziewicki (London, 1898). The headings in each chapter are that edition’s English side-notes; its editors’ identifications of Wyclif’s sources are given in the footnotes, with our own notes. Our Latin text began from the transcription of the Simony Reading Room (simony.sellingjesus.org), whose English translation was also consulted.
+    Translated from the Latin of the Wyclif Society edition, _Tractatus de simonia_ (London, 1898), as transcribed by the Simony Reading Room (simony.sellingjesus.org).
   ]),
   preface: [
     #align(center + horizon)[
@@ -27,16 +27,20 @@
   text(size: 8.5pt, style: "italic", weight: "regular", it.body))
 
 #include "chapters/modern/chapter-1.typ"
-#include "chapters/modern/chapter-2.typ"
-// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
+// page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
 #[
-  #set text(tracking: 0.015em)
+  #set text(spacing: 115%, tracking: 0em)
+  #include "chapters/modern/chapter-2.typ"
+]
+// page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 100%, tracking: 0.015em)
   #include "chapters/modern/chapter-3.typ"
 ]
 #include "chapters/modern/chapter-4.typ"
-// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
+// page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
 #[
-  #set text(tracking: 0.005em)
+  #set text(spacing: 100%, tracking: 0.005em)
   #include "chapters/modern/chapter-5.typ"
 ]
 #include "chapters/modern/chapter-6.typ"

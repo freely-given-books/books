@@ -1,4 +1,4 @@
-== Chapter 8
+== 8. Those Who Consent to Simony
 
 === The leprosy of Simony is widely spread.
 

@@ -1,4 +1,4 @@
-== Chapter 6
+== 6. The Simony of Bishops
 
 === How a bishop may incur simony.
 

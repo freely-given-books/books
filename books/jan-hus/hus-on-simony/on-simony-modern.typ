@@ -7,7 +7,7 @@
   subtitle: [#text(size: 0.85em, tracking: 0.12em)[TRANSLATED FROM THE CZECH]],
   author: "Jan Hus",
   publishing-info: publisher-page(note: [
-    Translated for this edition from the Old Czech of Václav Novotný’s edition, _Mistr Jan Hus, O svatokupectví_ (Prague, 1907). The letters in each chapter are his sections; notes ending “(Novotný)” give his, the others are ours. Our Czech text began from the transcription of the Simony Reading Room (simony.sellingjesus.org), whose English translation was also consulted.
+    Translated from the Old Czech of Václav Novotný’s edition, _O svatokupectví_ (Prague, 1907), as transcribed by the Simony Reading Room (simony.sellingjesus.org).
   ]),
   preface: [
     #align(center + horizon)[
@@ -27,28 +27,24 @@
   text(size: 8.5pt, weight: "regular", it.body))
 
 #include "chapters/modern/chapter-1.typ"
-#include "chapters/modern/chapter-2.typ"
+// page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 110%, tracking: 0em)
+  #include "chapters/modern/chapter-2.typ"
+]
 // page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
 #[
   #set text(spacing: 100%, tracking: 0.005em)
   #include "chapters/modern/chapter-3.typ"
 ]
-// page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
-#[
-  #set text(spacing: 105%, tracking: 0em)
-  #include "chapters/modern/chapter-4.typ"
-]
+#include "chapters/modern/chapter-4.typ"
 #include "chapters/modern/chapter-5.typ"
 // page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
 #[
   #set text(spacing: 105%, tracking: 0em)
   #include "chapters/modern/chapter-6.typ"
 ]
-// page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
-#[
-  #set text(spacing: 105%, tracking: 0em)
-  #include "chapters/modern/chapter-7.typ"
-]
+#include "chapters/modern/chapter-7.typ"
 // page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
 #[
   #set text(spacing: 105%, tracking: 0em)
@@ -56,11 +52,11 @@
 ]
 // page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
 #[
-  #set text(spacing: 100%, tracking: 0.005em)
+  #set text(spacing: 105%, tracking: 0em)
   #include "chapters/modern/chapter-9.typ"
 ]
 // page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
 #[
-  #set text(spacing: 105%, tracking: 0em)
+  #set text(spacing: 100%, tracking: -0.005em)
   #include "chapters/modern/chapter-10.typ"
 ]

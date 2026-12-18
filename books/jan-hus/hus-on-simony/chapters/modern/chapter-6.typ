@@ -1,4 +1,4 @@
-== Chapter 6
+== 6. Simony in the Religious Orders
 
 === [A]
 

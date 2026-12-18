@@ -1,4 +1,4 @@
-== Chapter 8
+== 8. The Simony of Lay People
 
 === [A]
 
