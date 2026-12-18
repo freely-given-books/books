@@ -7,7 +7,7 @@
   subtitle: [#text(size: 0.85em, tracking: 0.12em)[TRANSLATED FROM THE LATIN]],
   author: "John Wyclif",
   publishing-info: publisher-page(note: [
-    Translated from the Latin of the Wyclif Society edition, _Tractatus de simonia_ (London, 1898).
+    Translated from the Latin of the Wyclif Society edition, _Tractatus de simonia_ (London, 1898), as transcribed by the Simony Reading Room (simony.sellingjesus.org).
   ]),
   preface: [
     #align(center + horizon)[

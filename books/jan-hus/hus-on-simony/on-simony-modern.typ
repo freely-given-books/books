@@ -7,7 +7,7 @@
   subtitle: [#text(size: 0.85em, tracking: 0.12em)[TRANSLATED FROM THE CZECH]],
   author: "Jan Hus",
   publishing-info: publisher-page(note: [
-    Translated from the Old Czech of Václav Novotný’s edition, _O svatokupectví_ (Prague, 1907).
+    Translated from the Old Czech of Václav Novotný’s edition, _O svatokupectví_ (Prague, 1907), as transcribed by the Simony Reading Room (simony.sellingjesus.org).
   ]),
   preface: [
     #align(center + horizon)[
