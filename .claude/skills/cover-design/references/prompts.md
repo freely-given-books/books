@@ -449,3 +449,61 @@ Edit 2 (used):
 > Edit this image. The book lies open, so its spine is hidden under the centre fold: remove the leather spine with raised bands from the left side, and draw the left edge like the right edge, the board's edge and the thick page block, both sides matching. Make every bit of writing on the pages unreadable, the headings and margin notes included: keep the layout (two columns, the large initial, the paragraph numbers, the short heading lines and the narrow margin notes), but draw the words as fine grey lines of type texture, with no letters or words that can be read. Keep everything else as it is: the stand, the table and cloth, the crown and sceptre, the empty white top third, the composition and the engraving style. No colour, no grey wash, no border, no signature.
 
 Lesson: ask for printed pages from the start ("dense unreadable type texture in two columns"); "no letters" alone gives blank ruled pages, and "small type" alone gives readable invented words.
+
+## Wyclif, On Simony (2026-12-18)
+
+Gehazi running after Naaman's chariot (2 Kgs 5:20-21; Wyclif's "gehazism", the selling side of simony).
+
+```
+Gehazi, the servant of the prophet Elisha, running along a dusty road after the chariot of Naaman the Syrian commander (2 Kings 5:20-21). Gehazi is a lean man in a plain, belted ancient Near Eastern tunic and head-cloth, running hard, one arm stretched out toward the chariot. Ahead of him, a little further along the road, a two-wheeled chariot drawn by two horses has just stopped; Naaman, a bearded soldier in a simple cloak and military dress (no crown, no armour plates), has stepped down from it and turns back toward the running servant. Low hills of Samaria behind, a few olive trees. No halos, no light rays, no angels, no one looking up to heaven.
+
+Composition: tall portrait, 2:3. The road runs from the lower left toward the middle distance; the chariot and Naaman sit right of centre, slightly below the middle; Gehazi is in the left foreground, slightly larger. The top third is open, empty sky with almost nothing in it, because a title will go there. The bottom sixth is plain road and ground with little detail, because a small emblem will go there. No other people, no extra animals beyond the two horses.
+
+Style: a plain 17th-century Protestant Bible engraving in the manner of Matthäus Merian's or Visscher's Bible plates, not 19th-century: fine black ink linework with sparing hatching, mostly white paper, shading only where needed to show form, black ink on plain white paper, crisp lines. No colour, no grey wash, no glow, no paper texture, no vignette shading, no border, no text, no signature.
+```
+
+Edit (headband and the gap between chariot and horses selected):
+```
+Make Naaman's headband a plain cloth band with no letters or markings on it. Add a single wooden chariot pole running forward from the front of the chariot between the two horses to a yoke across their necks. Change nothing else.
+```
+The edit changed nothing else (region compare). Plate: plain resample 2x, one ink.
+
+Colouring (whole image selected; then art/transfer.py, shift 0,0):
+```
+Hand-colour this engraving as a Victorian colourist would, with soft transparent watercolour washes laid under the black lines; keep every line exactly as it is and change nothing in the drawing. A clear, dry afternoon in the hills of Samaria. The sky pale clear blue low over the hills, fading to warm cream toward the top. The hills soft sandy ochre with olive-green scrub, the distant town warm stone. The olive trees silvery grey-green, their trunks warm grey-brown. The road pale dusty earth, the stones warm grey. Gehazi's tunic undyed linen, oatmeal, his sash and head-cloth faded indigo blue; Naaman's cloak a deep madder red, his robe cream with a faded red border, his headband plain cream; faces and hands a natural warm skin tone. The chariot warm brown wood with dull bronze fittings; the two horses pale dappled grey, their harness and the yoke dark leather. Colours clear but gentle, the white of the paper still showing through; no new lines, no texture, no border, no text.
+```
+
+Redraw (2026-12-18): the two horses came out as one body with two heads, and an edit made it
+worse, so the scene was drawn again with one horse side-on, room left at both edges (ChatGPT
+still put the heel and the nose at the edges; art/extend.py widens), the plain headband and
+the pole written in:
+```
+Gehazi, the servant of the prophet Elisha, running along a dusty road after the chariot of Naaman the Syrian commander (2 Kings 5:20-21). Gehazi is a lean man in a plain, belted ancient Near Eastern tunic and head-cloth, running hard, one arm stretched out toward the chariot. Ahead of him, a little further along the road, stands a light two-wheeled chariot drawn by a single horse, seen side-on in clear profile, facing right: one head, one neck, four legs, standing still, with a simple collar and harness and one straight wooden pole from the chariot to the horse. Naaman, a bearded soldier in a simple cloak and military dress (no crown, no armour plates), wearing a plain cloth headband with no markings, has stepped down beside the chariot and turns back toward the running servant. Low hills of Samaria behind, a few olive trees. No halos, no light rays, no angels, no one looking up to heaven.
+
+Composition: tall portrait, 2:3. The road runs from the lower left toward the middle distance. Gehazi is in the left foreground, slightly larger, his whole body, both feet and his trailing heel well inside the picture, with a clear strip of open ground between him and the left edge. Naaman and the chariot sit right of centre, slightly below the middle; the horse's nose stops well short of the right edge, with open ground beyond it. The top third is open, empty sky with almost nothing in it, because a title will go there. The bottom sixth is plain road and ground with little detail, because a small emblem will go there. No other people, no other animals.
+
+Style: (as the first prompt)
+```
+Coloured with the colouring prompt above, "the horse ... its harness and the pole". The
+drawing showed the horse's anatomy; the colourist smoothed it away, so art/line.py takes the
+belly from the coloured copy.
+
+## Hus, On Simony (2026-12-18)
+
+Two temple-court scenes (an overturned table with doves rising; traders leaving with doves
+flying) were rejected for their composition: busy scenes, objects spread evenly, nothing to
+lead the eye. A single object drawn large worked first time. Hus ch. 2 (quoting Gregory): "So
+the dove is sold when the gift of the Holy Spirit is given for money."
+
+```
+A single object, drawn large and centred: an old merchant's hand balance, a simple beam on a short upright stand, with two shallow round pans hanging from it on cords. In the left pan, a small heap of silver coins; in the right pan, a white dove sitting quietly, its wings folded. The beam tips down on the side of the coins. The balance stands on the plain top of a wooden table, of which only a narrow strip is shown. Nothing else: no people, no hands, no other birds, no background scene, no halos, no light rays, no glow.
+
+Composition: tall portrait, 2:3. The balance sits in the middle third and lower middle of the picture, with clear space on both sides. The top third is open, empty paper, because a title will go there. The bottom sixth is plain, because a small emblem will go there.
+
+Style: a plain 17th-century Protestant emblem-book engraving, in the manner of an emblem plate by Wither or Quarles: fine black ink linework with sparing hatching, mostly white paper, shading only where needed to show form, black ink on plain white paper, crisp lines. No colour, no grey wash, no paper texture, no vignette shading, no border, no text, no motto, no signature.
+```
+
+Colouring (whole image selected; then art/transfer.py, shift 0,0):
+```
+Hand-colour this engraving as a Victorian colourist would, with soft transparent watercolour washes laid under the black lines; keep every line exactly as it is and change nothing in the drawing. The balance warm old brass, a little dulled, with darker shadows in the turned stand; the cords natural hemp. The coins pale silver with a slight grey cool. The dove pure soft white with the faintest grey in the wing feathers, its eye dark, its beak and feet a muted pink. The table plain warm brown oak. The background left as plain warm cream paper, with no sky or wall. Colours clear but gentle, the white of the paper still showing through; no new lines, no texture, no border, no text.
+```

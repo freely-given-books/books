@@ -30,7 +30,12 @@ volume for those couldn't be had).
 ## Per volume
 
 1. **Page images** (300 dpi) of the base, and of the second original, in `vol<N>/pages-la|fr/`;
-   **Kraken** (with ALTO coordinates) and **Tesseract** of every page beside them.
+   OCR of every page beside them, by language (PROCESS.md stage 1, 2026-12-17): Latin and
+   French, **Kraken** (with ALTO coordinates), **PaddleOCR PP-OCRv6** (`paddle --lang la|fr`) and
+   **PaddleOCR-VL** (`paddlevl`); Czech, **PP-OCRv6** and **Tesseract** (PaddleOCR drops the
+   háček on ď and ť: buďte read as budte), VL as a third, never Kraken. The Institutes briefs in
+   `references/` name Kraken and Tesseract, as that work was done; read "the OCRs" for them.
+   Fallback when PaddleOCR cannot run: Kraken + Tesseract, the old way.
 2. **Transcription agents**, one per stretch of about 10–15 pages, launched together. The brief
    (`references/transcribe-latin-vol.md`, `references/transcribe-french-vol.md` plus the 1859
    addendum `transcribe-french-1859.md`) and a short per-volume prompt

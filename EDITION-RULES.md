@@ -289,3 +289,27 @@ Only these stop a book:
 
 Everything else follows these rules. Latin readings are Claude's (rule 2), never the editor's. A
 new question, once answered, becomes a rule here and an entry in `books/decisions.toml`.
+
+## 8. Translated books
+
+A book the author wrote in another language (Latin, Old Czech) and the press translates (the
+editor, 2026-12-13, card #273, Wyclif *On Simony*; Hus *On Simony* follows the same pattern):
+
+1. **The original-language text is the Classic**: our transcription of the base printing, checked
+   against the scan under rules 1–2 (Latin readings are Claude's). It goes on the site, with a PDF
+   download; it is not printed or listed on Lulu. It is signed like a Classic.
+2. **Our English translation is the Modern**, under `MODERN-ENGLISH-RULES.md` (BSB quotations, house
+   reference style), with `based_on` = the original-language version. Print, EPUB, reader and audio.
+   Where the author's argument rests on the wording of his own Bible, his reading stays and the BSB
+   goes in a note. Where a passage is obscure, the translation stays close and a note explains it.
+3. **The editors' notes of the base edition are kept** (the 1898 Wyclif side-notes, Novotný's notes
+   to Hus), credited to them. **Our own notes start with `‡`** so the editor can review them apart.
+4. **The site shows the original beside the English**, paragraph by paragraph, in place of Then &
+   Now. The translation is made paragraph by paragraph, so the two line up. Until the colophon
+   view exists, the two editions link to each other.
+5. **Labels:** "Latin original" (or "Czech original") and "English translation", in place of
+   "Classic" and "Modern English". The cover says "Translated from the Latin" (or Czech) in place
+   of the Modern English mark.
+6. **Witnesses:** an earlier translation or transcription is a cross-check, never the base. One in
+   copyright is not consulted (McVeigh 1992 for Wyclif). The Simony Reading Room (Conley Owens) is
+   used freely and credited in RELEASE.toml and the front matter (the editor, 2026-12-13).
