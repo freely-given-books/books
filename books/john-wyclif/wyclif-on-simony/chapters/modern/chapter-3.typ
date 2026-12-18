@@ -96,7 +96,7 @@ So patronage is the form by which someone is formally called a patron. In its na
 
 === Abuses of patronage.
 
-But since the worshipers of signs#footnote[Wyclif’s name for those who teach that in the Eucharist the signs, the bread’s appearances, remain without the bread (see note 29).] grew strong, both kinds of patronage have been perverted. For laymen buy and sell patronages like oxen, against the rules, for gain. Yet by the law of nature the people ought to choose the worthier man. And perverse bishops, instead of protecting those under them, plunder them for worldly ends. This is a far too harsh kind of “patronizing.” It is like the false pretense that Christ, by blessing the bread in the sacrament of the altar, destroys the bread altogether.#footnote[Another jibe at the same teaching: Wyclif held that the bread remains after consecration.]
+But since the worshipers of signs#footnote[Wyclif’s name for those who teach that in the Eucharist the signs, the bread’s appearances, remain without the bread (see note 131 above).] grew strong, both kinds of patronage have been perverted. For laymen buy and sell patronages like oxen, against the rules, for gain. Yet by the law of nature the people ought to choose the worthier man. And perverse bishops, instead of protecting those under them, plunder them for worldly ends. This is a far too harsh kind of “patronizing.” It is like the false pretense that Christ, by blessing the bread in the sacrament of the altar, destroys the bread altogether.#footnote[Another jibe at the same teaching: Wyclif held that the bread remains after consecration.]
 
 === Clergy appointed by popular election in the primitive church.
 
