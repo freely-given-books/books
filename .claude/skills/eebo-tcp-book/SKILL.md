@@ -51,8 +51,10 @@ stage, briefed from `.claude/skills/BRIEF-TEMPLATE.md`; each stage's exit checkl
    base printing and of the author's other lifetime editions (archive.org
    `bim_early-english-books-*`), each cached under `work/<book>/scan-<year>/` with a README.
    Choose the base by the rules' section 1; stop only if it leaves a real choice.
-2. **OCR.** Kraken + Tesseract on each scan (`./fgb ocr run`, one GPU job at a time; a
-   `run_ocr.sh` in the work folder runs them in sequence).
+2. **OCR.** Kraken + PaddleOCR PP-OCRv6 + PaddleOCR-VL on each scan (`./fgb ocr run BUNDLE
+   kraken --alto`, `paddle --lang en`, `paddlevl`; one GPU job at a time; a `run_ocr.sh` in the
+   work folder runs them in sequence). PROCESS.md stage 1 has the choice by print (Czech: PP-OCRv6
+   + Tesseract) and the fallback, Kraken + Tesseract, when PaddleOCR cannot run.
 3. **The as-printed layer.** `./fgb collate` the TCP against the base printing's OCR, read the
    candidates on the page (`./fgb crops`), slips into the supplement's `<corrections>`. Every
    gap and every Greek/Hebrew passage read from the page images into `GAP_FIXES`.
@@ -372,16 +374,19 @@ The TCP is not letter-perfect: in Perkins it left out "Lombard," and
 "though" and misread six words ("of" for "or", "contimencie", "this wife",
 "better them wine", "them master", "bough"), all found after review and an
 outside proofread. Before a TCP book is called ready, collate its orig layer
-with OCR of the scan it was keyed from: Kraken and Tesseract through
+with OCR of the scan it was keyed from: Kraken, PP-OCRv6 and PaddleOCR-VL through
 colophon's `ocr/` (a bundle per scan under `work/<book>/`, one engine at a
 time), or an earlier witness export's
 `source/ocr/<scan>.{glm,tesseract}.witness.txt`:
 
 ```sh
 S=~/Projects/fgbooks/work/<book>/<scan>      # source/<scan>.pdf inside
-./fgb ocr run $S tesseract && ./fgb ocr run $S kraken      # Kraken: $FGB_KRAKEN, $FGB_KRAKEN_MODEL
-./fgb ocr export $S tesseract && ./fgb ocr export $S kraken
-./fgb collate <book> ~/Projects/fgbooks/work/<book>/tcp-collate $S.kraken.witness.txt $S.tesseract.witness.txt
+./fgb ocr run $S kraken && ./fgb ocr run $S paddle && ./fgb ocr run $S paddlevl
+#   Kraken: $FGB_KRAKEN, $FGB_KRAKEN_MODEL; PaddleOCR: $FGB_PADDLE_PYTHON
+for e in kraken paddle paddlevl; do ./fgb ocr export $S $e; done
+./fgb collate <book> ~/Projects/fgbooks/work/<book>/tcp-collate \
+    $S.kraken.witness.txt $S.paddle.witness.txt $S.paddlevl.witness.txt --agree 2
+# fallback, the old way (no GPU, PaddleOCR broken): tesseract + kraken, both witnesses, no --agree
 ./fgb crops ~/Projects/fgbooks/work/<book>/tcp-collate/candidates.json $S ~/Projects/fgbooks/work/<book>/tcp-collate/crops
 ```
 
