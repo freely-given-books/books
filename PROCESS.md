@@ -63,9 +63,17 @@ checklist by hand and pastes it into the PR.)
 
 - **Entry:** stage 0 done.
 - **Steps:** (the `eebo-tcp-book` skill, runbook steps 2–3)
-  1. Kraken + Tesseract on each scan: `./fgb ocr run BUNDLE kraken --alto`, `./fgb ocr run BUNDLE
-     tesseract`, `./fgb ocr export BUNDLE kraken`. One GPU job at a time.
-  2. `./fgb collate BOOK work/<book>/collate W1.witness.txt W2.witness.txt`; `./fgb crops ...`; read
+  1. OCR each scan with the engines for its print (2026-12-17, measured on `work/ocr-bench`; one GPU
+     job at a time, `./fgb ocr export BUNDLE ENGINE` for each):
+     - English, Latin and other roman print, old or new: Kraken (`kraken --alto`), PaddleOCR
+       PP-OCRv6 (`paddle --lang en|la|fr`) and PaddleOCR-VL (`paddlevl`).
+     - Czech (and any print with ď/ť or other accents Paddle drops): PP-OCRv6 (`paddle --lang cs`)
+       and Tesseract (`tesseract`), PaddleOCR-VL as a third. Never Kraken.
+     - Never PaddleOCR-VL alone: it can write fluent words that are not on the page.
+     - Fallback, the old way, when PaddleOCR cannot run (no GPU, its environment broken):
+       Kraken + Tesseract as before. Say so in `STATE.md`.
+  2. `./fgb collate BOOK work/<book>/collate W1.witness.txt W2.witness.txt W3.witness.txt --agree 2`;
+     `./fgb crops ...` (PaddleOCR's line boxes when the bundle has them, else Tesseract's); read
      each candidate on the page; confirmed slips into the supplement's `<corrections>`.
   3. Every gap and every Greek or Hebrew passage read from the page image into `GAP_FIXES`.
   4. A suspected slip follows the early print (`EDITION-RULES.md` §2); the page image decides, never
