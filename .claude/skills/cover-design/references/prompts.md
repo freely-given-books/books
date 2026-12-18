@@ -433,3 +433,21 @@ same light colouring (soft greens, purple grapes, pale straw ground). No people,
 new buildings, no text.
 ```
 It came back 1448x1086 (about 124 ppi across the wrap; upscaled 2x): ask for the largest size.
+
+## Wyclif, On Simony (2026-12-18)
+
+Gehazi running after Naaman's chariot (2 Kgs 5:20-21; Wyclif's "gehazism", the selling side of simony).
+
+```
+Gehazi, the servant of the prophet Elisha, running along a dusty road after the chariot of Naaman the Syrian commander (2 Kings 5:20-21). Gehazi is a lean man in a plain, belted ancient Near Eastern tunic and head-cloth, running hard, one arm stretched out toward the chariot. Ahead of him, a little further along the road, a two-wheeled chariot drawn by two horses has just stopped; Naaman, a bearded soldier in a simple cloak and military dress (no crown, no armour plates), has stepped down from it and turns back toward the running servant. Low hills of Samaria behind, a few olive trees. No halos, no light rays, no angels, no one looking up to heaven.
+
+Composition: tall portrait, 2:3. The road runs from the lower left toward the middle distance; the chariot and Naaman sit right of centre, slightly below the middle; Gehazi is in the left foreground, slightly larger. The top third is open, empty sky with almost nothing in it, because a title will go there. The bottom sixth is plain road and ground with little detail, because a small emblem will go there. No other people, no extra animals beyond the two horses.
+
+Style: a plain 17th-century Protestant Bible engraving in the manner of Matthäus Merian's or Visscher's Bible plates, not 19th-century: fine black ink linework with sparing hatching, mostly white paper, shading only where needed to show form, black ink on plain white paper, crisp lines. No colour, no grey wash, no glow, no paper texture, no vignette shading, no border, no text, no signature.
+```
+
+Edit (headband and the gap between chariot and horses selected):
+```
+Make Naaman's headband a plain cloth band with no letters or markings on it. Add a single wooden chariot pole running forward from the front of the chariot between the two horses to a yoke across their necks. Change nothing else.
+```
+The edit changed nothing else (region compare). Plate: plain resample 2x, one ink.
