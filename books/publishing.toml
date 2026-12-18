@@ -318,3 +318,23 @@ note = "New author on the site: Thomas Shepard (1605-1649), pastor at Cambridge,
 ["samuel-rutherford/lex-rex"]
 year = 1644
 description = "Samuel Rutherford's argument, in forty-four Questions, against the royalist claim that a king is above the law. He holds that government is from God and the law of nature, but that the king is made by the people and is bound to them by oath and covenant. His power is therefore limited, and subjects and the Estates may lawfully defend themselves by arms against the king's violence. Much of it answers a prelate who wrote for the king's absolute power.\n\nThe 1644 London printing."
+
+["john-wyclif/wyclif-on-simony"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 1380
+description = "Wyclif's treatise against simony, the buying and selling of spiritual things, in his own Latin: the Wyclif Society's text of 1898, transcribed and checked against the printed page."
+paperback = false
+
+["john-wyclif/wyclif-on-simony/modern"]
+# the English translation's own description; year as the book's (written c. 1379-80)
+description = "John Wyclif on simony, the buying and selling of spiritual things, newly translated from his Latin: why it is heresy, how it enters by the door of every church office, and how pope, bishops, lords and patrons must root it out."
+
+["jan-hus/hus-on-simony"]
+# a translated book (EDITION-RULES.md section 8): this is the Czech original, on the site and as a PDF, not printed
+year = 1413
+description = "Jan Hus's treatise against simony, the buying and selling of spiritual things, in his own Czech: Václav Novotný's text of 1907, transcribed and checked against the printed page."
+paperback = false
+
+["jan-hus/hus-on-simony/modern"]
+# the English translation's own description; year as the book's
+description = "Jan Hus on simony, the buying and selling of spiritual things, newly translated from his Czech: what heresy is, how pope, bishops, priests, monks and lords trade in holy things, and why what was freely received must be freely given."
