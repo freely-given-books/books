@@ -1,35 +1,46 @@
 # How art/plate-wide.jpg is made from art/plate.jpg: the scene runs edge to edge (Gehazi's
-# heel at the left, the horses' noses at the right), so on the front it could not sit clear of
-# the spine fold. The plate is set a little smaller and the canvas widened: on the left a strip
-# of the spine's ground (cover.typ's `ground`, head to foot), the plate's own edge softened into
-# it over its first 25 px (Gehazi's heel is ~30 px in), so the picture ends softly near the fold;
-# the sky carried up at the top; a few columns mirrored at the right for the bleed.
+# heel at the left, the horse's nose at the right), so the canvas is widened on both sides and
+# the plate set smaller (~400 px/in). Each new strip starts in the plate's own paper colour at
+# that row (the light of its edge columns, so a line or the tree is not smeared out) and fades
+# into the plate's own paper colour, so the picture ends softly, unframed; the sky is carried
+# up at the top as one colour. The plate itself is untouched but for a few px at each join.
 # Usage: uv run --with numpy,pillow python -I extend.py plate.jpg plate-wide.jpg
 import sys
 import numpy as np
 from PIL import Image
 
 src, out = sys.argv[1:3]
-img = Image.open(src).convert("RGB")
-p = np.asarray(img, dtype=float)
+p = np.asarray(Image.open(src).convert("RGB"), dtype=float)
 H, W, _ = p.shape
-L, R, T = 130, 16, 240          # px added left, right, top (the plate at ~378 px/in)
-EDGE = 25                       # px of the plate's edge softened into the ground
+L, R, T = 76, 126, 428          # px added left, right, top
+BAND, RUN, JOIN = 30, 151, 8    # edge columns sampled, rows smoothed, px blended at each join
 
-strip = np.zeros((H, L, 3))            # filled with the ground below
-wide = np.concatenate([strip, p, p[:, W - R:][:, ::-1]], axis=1)
-top = np.repeat(wide[:8].mean(axis=0, keepdims=True), T, axis=0)
+k = np.ones(RUN) / RUN
+def smooth(c):                   # a running mean down the rows
+    return np.stack([np.convolve(np.pad(c[:, i], RUN // 2, mode="edge"), k, "valid")
+                     for i in range(3)], axis=1)
+
+# the plate's own paper, row by row (the light of the whole row), so the strips end in the
+# picture's paper colour and no box shows round it
+ground = smooth(np.percentile(p[:, 100:W - 100], 80, axis=1))
+
+def strip(cols, width, outward):
+    c = smooth(np.percentile(cols, 97, axis=1))          # paper, not line
+    s = np.linspace(0, 1, width); s = s * s * (3 - 2 * s)
+    s = s if outward else s[::-1]                        # 0 at the plate, 1 at the outer edge
+    return c[:, None, :] * (1 - s[None, :, None]) + ground[:, None, :] * s[None, :, None]
+
+left = strip(p[:, :BAND], L, outward=False)
+right = strip(p[:, W - BAND:], R, outward=True)
+wide = np.concatenate([left, p, right], axis=1)
+j = np.linspace(0, 1, JOIN)[None, :, None]
+wide[:, L:L + JOIN] = p[:, :JOIN] * j + left[:, -1:] * (1 - j)
+wide[:, L + W - JOIN:L + W] = p[:, W - JOIN:] * j[:, ::-1] + right[:, :1] * (1 - j[:, ::-1])
+# the sky carried up as one colour (the plate's top rows, averaged), the plate's head blended in
+sky = wide[:40].reshape(-1, 3).mean(axis=0)
+top = np.broadcast_to(sky, (T,) + wide.shape[1:]).copy()
+b = np.linspace(0, 1, 120)[:, None, None]
+wide[:120] = sky * (1 - b) + wide[:120] * b
 wide = np.concatenate([top, wide], axis=0)
-HH = wide.shape[0]
-
-# the ground, head to foot (cover.typ): #FBF2DF 0%, #F7EBD5 50%, #F3E1C6 100%
-stops = np.array([[0xFB, 0xF2, 0xDF], [0xF7, 0xEB, 0xD5], [0xF3, 0xE1, 0xC6]], dtype=float)
-t = np.linspace(0, 1, HH)[:, None]
-ground = np.where(t < 0.5, stops[0] + (stops[1] - stops[0]) * (t / 0.5),
-                  stops[1] + (stops[2] - stops[1]) * ((t - 0.5) / 0.5))
-n = L + EDGE
-a = np.clip((np.arange(n) - (L - 4)) / (EDGE + 4), 0, 1)
-a = a * a * (3 - 2 * a)          # smoothstep: plate weight
-wide[:, :n] = wide[:, :n] * a[None, :, None] + ground[:, None, :] * (1 - a[None, :, None])
 Image.fromarray(wide.clip(0, 255).astype(np.uint8)).save(out, quality=93, subsampling=0)
 print(wide.shape)
