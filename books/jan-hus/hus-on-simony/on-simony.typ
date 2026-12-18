@@ -17,7 +17,11 @@
 #show heading.where(level: 3): it => block(above: 1.1em, below: 0.5em, sticky: true,
   text(size: 8.5pt, weight: "regular", it.body))
 
-#include "chapters/typ/chapter-1.typ"
+// page fit: the chapter would end on 2 lines alone; loosening (word spacing to 115%) could not fill the page, so its letter spacing is set a hair tighter (page-fit skill)
+#[
+  #set text(tracking: -0.005em)
+  #include "chapters/typ/chapter-1.typ"
+]
 #include "chapters/typ/chapter-2.typ"
 #include "chapters/typ/chapter-3.typ"
 #include "chapters/typ/chapter-4.typ"
