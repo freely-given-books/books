@@ -27,16 +27,20 @@
   text(size: 8.5pt, style: "italic", weight: "regular", it.body))
 
 #include "chapters/modern/chapter-1.typ"
-#include "chapters/modern/chapter-2.typ"
-// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
+// page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
 #[
-  #set text(tracking: 0.015em)
+  #set text(spacing: 115%, tracking: 0em)
+  #include "chapters/modern/chapter-2.typ"
+]
+// page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 100%, tracking: 0.015em)
   #include "chapters/modern/chapter-3.typ"
 ]
 #include "chapters/modern/chapter-4.typ"
-// page fit: a footnote broke over a page; its letter spacing set so it falls well (page-fit skill)
+// page fit: a footnote broke over a page or a chapter ended short; its spacing set so it falls well (page-fit skill)
 #[
-  #set text(tracking: 0.005em)
+  #set text(spacing: 100%, tracking: 0.005em)
   #include "chapters/modern/chapter-5.typ"
 ]
 #include "chapters/modern/chapter-6.typ"

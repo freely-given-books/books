@@ -1,4 +1,4 @@
-== Chapter 10
+== 10. How to Guard against Simony
 
 === [A]
 

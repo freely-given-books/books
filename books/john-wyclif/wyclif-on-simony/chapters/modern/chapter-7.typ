@@ -1,4 +1,4 @@
-== Chapter 7
+== 7. Simony in the Endowed Orders
 
 === Simony among the endowed orders.
 
