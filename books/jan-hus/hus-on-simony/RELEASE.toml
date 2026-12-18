@@ -1,0 +1,38 @@
+# Release record of On Simony: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, jan-hus/hus-on-simony/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Jan Hus's Czech treatise On Simony (1413), with our own English translation: the Czech of Václav Novotný's edition (1907), transcribed and checked word by word against the printed page, and a new translation into modern English with Novotný's notes and our own, every note checked against a source."
+
+[[source]]
+file = "source/o-svatokupectvi-1907.thml.xml"
+description = "Our transcription of Mistr Jan Hus, O svatokupectví, ed. Václav Novotný (Prague: J. Otto, 1907), pp. 3-156 (CC0): begun from the Simony Reading Room's transcription and corrected word by word against the page images and then read a second time in full (about 2,130 corrections, with two OCR readings of the scan as witnesses), Novotný's section letters as each chapter's divisions. Method: source/SOURCES.md"
+url = "https://simony.sellingjesus.org/d/hus-simony.pdf"
+sha256 = "a1042bc4d541bbdc9d1777879f741dbc5b5db758be79516e9a17c87049aa8791"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The Simony Reading Room (Conley Owens): a Czech transcription and an English translation of O svatokupectví, both public domain by its author's wish; the transcription was the starting text of ours, the translation a cross-check of ours, chapter by chapter"
+url = "https://simony.sellingjesus.org/readings"
+
+[[witness]]
+description = "Mistra Jana Husi Sebrané spisy české, ed. K. J. Erben, vol. 1 (Prague, 1865): an earlier edition, consulted at hard places"
+url = "https://archive.org/details/sebranespisyesk01husjuoft"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (jan-hus/hus-on-simony/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+summary = "Our English translation of Jan Hus's On Simony (1413) from the Old Czech of Václav Novotný's edition (1907), in modern English: Scripture from the Berean Standard Bible, Novotný's section letters, his notes and our own explanatory notes in the footnotes, every note checked against a source."
+# The Classic version whose text it follows.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message.
+# Two long notes (89, Puchník and the Prague archbishopric, 165 words; 170, the
+# history of patronage, 99 words) break over a page at every spacing: accepted
+# by the editor 2026-12-17 (card #277).
+accepted_print = [
+  "on-simony-modern.pdf: a footnote is broken over to page 46: “Kbel and Malešice were his proctors; but Puchník d”",
+  "on-simony-modern.pdf: a footnote is broken over to page 82: “the churches too, turning owners into mere patrons”",
+]
