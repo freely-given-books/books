@@ -6,7 +6,8 @@
 // Naaman's chariot (2 Kgs 5:20-21), "from Gehazi ... the sin of selling is called gehazism"
 // (chapter 1). An engraving made for this edition (card #276), hand-coloured by ChatGPT and
 // that colour laid under the approved engraving's own lines (art/transfer.py, from Keach's),
-// art/plate.jpg.
+// art/plate.jpg, widened by art/extend.py (art/plate-wide.jpg) so the scene sits clear of the
+// spine fold: set a little smaller, the picture ends softly in the ground just short of the fold.
 // The Latin original and the English translation share the cover; each back quotes the
 // passage in its own language, and the English carries "Translated from the Latin"
 // (cover-modern.typ).
@@ -21,8 +22,8 @@
   epigraph-source: [De simonia, cap. 1],
 ) = plate-cover(
   edition: edition,
-  plate: read("art/plate.jpg", encoding: none),
-  plate-at: (dx: -0.165in, dy: -0.125in, width: 5.83in, height: 8.75in),
+  plate: read("art/plate-wide.jpg", encoding: none),
+  plate-at: (dx: -0.173in, dy: -0.125in, width: 5.806in, height: 8.764in),
   ground: ground,
   front-ground: rgb("#FBF2DF"),
   seal: press-seal,
