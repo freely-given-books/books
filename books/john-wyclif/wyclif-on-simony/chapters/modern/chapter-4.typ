@@ -1,4 +1,4 @@
-== Chapter 4
+== 4. How Pastors Should Be Chosen
 
 === The Pope may commit simony.
 

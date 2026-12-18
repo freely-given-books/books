@@ -1,4 +1,4 @@
-== Chapter 3
+== 3. Gehazi, Simon, and Their Heirs
 
 === [A]
 

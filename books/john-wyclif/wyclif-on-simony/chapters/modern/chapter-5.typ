@@ -1,4 +1,4 @@
-== Chapter 5
+== 5. Papal Patronage and First Fruits
 
 === The pope should not have general rights of patronage and of reserving first fruits.
 

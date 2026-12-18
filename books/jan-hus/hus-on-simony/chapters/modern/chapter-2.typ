@@ -1,4 +1,4 @@
-== Chapter 2
+== 2. The Three Heresies, and What Simony Is
 
 === [A]
 

@@ -1,4 +1,4 @@
-== Chapter 9
+== 9. Those Who Consent to Simony
 
 === [A]
 

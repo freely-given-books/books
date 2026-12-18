@@ -1,4 +1,4 @@
-== Chapter 4
+== 4. Whether the Pope Can Be a Simoniac
 
 === [A]
 

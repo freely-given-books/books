@@ -34,5 +34,6 @@ based_on = "v1"
 # by the editor 2026-12-17 (card #277).
 accepted_print = [
   "on-simony-modern.pdf: a footnote is broken over to page 46: “Kbel and Malešice were his proctors; but Puchník d”",
-  "on-simony-modern.pdf: a footnote is broken over to page 82: “the churches too, turning owners into mere patrons”",
+  "on-simony-modern.pdf: a footnote is broken over to page 82: “from this grew the lay power’s control over the ch”",
+  "on-simony-modern.pdf: a footnote is broken over to page 146: “woolen band an archbishop receives from the pope a”",
 ]
