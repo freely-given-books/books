@@ -1,0 +1,43 @@
+# Release record of Lex, Rex: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, samuel-rutherford/lex-rex/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Samuel Rutherford's Lex, Rex (London, 1644), forty-four Questions on the power of kings and the rights of the people; in modern spelling from the EEBO-TCP transcription of the 1644 printing (Thomason copy), checked against page images of the Oxford copy and the 1843 Edinburgh reprint, with the Oxford copy's fuller errata list applied."
+
+# Stray footnotes in the print PDF the editor accepts, each by its message
+# (card #280, 2026-12-16): Question XXIII's margin note at "(3.)" sits at the
+# foot of p. 253, its marker in the first line of p. 254, on the same open
+# spread; about 25 spacing settings within the house limit all broke the page
+# at the same line.
+accepted_print = [
+  "lex-rex.pdf: footnote 476 is set on page 253, its marker on page 254",
+]
+
+[[source]]
+file = "source/A57975.tcp.xml"
+description = "EEBO-TCP A57975: Lex, Rex (London, John Field, 7 October 1644; Wing R2386; Thomason copy)"
+url = "https://github.com/textcreationpartnership/A57975"
+sha256 = "9958a32bcd6f062814144fe6d8c4ecb34334dd40d2fac2f3ff3a7ca03f74f440"
+
+[[source]]
+file = "source/A57975.supplied.xml"
+description = "The transcription's keying slips corrected to the 1644 page (135 places), each read on the page images (the TCP file untouched; the illegible places are read in source/gaps.py)"
+url = "https://archive.org/details/lexrexlawandpri00maxwgoog"
+sha256 = "a245f80a1488f9ba99144f115232db7c5b97b79390360adbce7a960f2c5cec86"
+
+# Copies the edition was checked against, kept or not (one per witness):
+# [[witness]]
+# description = ""
+# url = ""
+[[witness]]
+description = "The 1644 printing, the Oxford copy (Google scan, archive.org): local OCR (Kraken and Tesseract) collated with the TCP; it lacks about 26 pages, which the Bodleian copy below supplies"
+url = "https://archive.org/details/lexrexlawandpri00maxwgoog"
+
+[[witness]]
+description = "The 1644 printing, the same Oxford copy in the Bodleian's complete scan (the second issue, with the 18-line errata): the missing pages and the gaps on them read here; its leaf pp. 154-155 and 376-377 is missing in every scan found, so those pages rest on the TCP and the 1843 reprint"
+url = "https://purl.ox.ac.uk/uuid/1b7f8381616947fd937cb918792e19d0"
+
+[[witness]]
+description = "Lex, Rex, or The Law and the Prince (Edinburgh, 1843 reprint): a third witness for the collation, the gaps and the two missing leaves"
+url = "https://archive.org/details/lexrexorlawprinc00ruth"

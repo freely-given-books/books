@@ -315,6 +315,10 @@ year = 1649
 description = "Thomas Shepard of Cambridge, New England, on the fourth commandment, in numbered theses first preached as sermons to his congregation. He argues that a seventh part of our time is owed to God by a moral and perpetual law, not a ceremony of Moses; that the Sabbath was rightly changed to the first day of the week, the Lord's day of Christ's resurrection; that the day begins at evening; and how it is to be kept holy. Along the way he takes up whether the moral law is a rule of life to the believer, against the antinomians of his day.\n\nThe 1650 London printing, with the 1649 first printing deciding its misprints."
 note = "New author on the site: Thomas Shepard (1605-1649), pastor at Cambridge, Massachusetts. The text is the 1650 octavo, the EEBO-TCP transcription checked against its page images, with the 1649 first printing as the witness for misprints."
 
+["samuel-rutherford/lex-rex"]
+year = 1644
+description = "Samuel Rutherford's argument, in forty-four Questions, against the royalist claim that a king is above the law. He holds that government is from God and the law of nature, but that the king is made by the people and is bound to them by oath and covenant. His power is therefore limited, and subjects and the Estates may lawfully defend themselves by arms against the king's violence. Much of it answers a prelate who wrote for the king's absolute power.\n\nThe 1644 London printing."
+
 ["john-wyclif/wyclif-on-simony"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 1380
