@@ -1095,3 +1095,45 @@ check = "colophon proof/proofread.py MODEL, QWEN4_PROMPT (0.81.0)"
 back_apply = "none"
 pending = []
 note = "Refines D-002 (the model and prompt of its flagging pass). Released books are not re-proofread. 2026-12-12 later: the gap marker moved to Qwen 4 as well (planted-slip benchmark 8/9 vs 7/9 in the top 15%, 13 vs 25 min; the editor: same/better work in half the time)."
+
+[[decision]]
+id = "D-056"
+date = 2026-12-13
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Translated books: the original-language transcription is the Classic (site + PDF only, not printed); our English translation is the Modern (print, EPUB, reader, audio); the site shows original | English side by side in place of Then & Now; labels 'Latin original' / 'English translation'; cover 'Translated from the Latin'."
+source = "Vikunja card #273 (id 488) Q4 option 1, the editor 2026-12-13: 'yes Latin on the site'; proposal in comment 169"
+doc = "EDITION-RULES.md#8-translated-books"
+check = ""
+back_apply = "none"
+pending = []
+note = "First books: Wyclif De simonia (Latin 1898), Hus O svatokupectví (Czech, Novotný 1907). Side-by-side view is colophon work, built when the first book is near ready."
+
+[[decision]]
+id = "D-122"
+date = 2026-12-13
+by = "editor"
+scope = "john-wyclif/wyclif-on-simony"
+edition = "modern"
+rule = "English more modern than the trial (shorter sentences, steps spelled out, voice kept); BSB quotations, Wyclif's Latin-Bible reading kept with the BSB in a note where his argument rests on it (Isa 33:15, 1 Kgs 13:33, Luke 2:14); the 1898 editors' side-notes kept as margin headings, credited; our explanatory notes kept, marked ‡, for the editor's review; obscure passages translated close with a note."
+source = "Vikunja cards #273 (id 488) Q1-3 and #274 (id 489), the editor 2026-12-13"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "Hus On Simony follows the same choices (card #275, option 1). 2026-12-13: all 162 ‡ notes fact-checked against sources (24 fixed or trimmed; work/wyclif-de-simonia/review/fact-check-ch*.md), then approved by the editor: 'let's say the footnotes are good.'"
+
+[[decision]]
+id = "D-123"
+date = 2026-12-13
+by = "editor"
+scope = "jan-hus/hus-on-simony"
+edition = "modern"
+rule = "Translated from Novotný's 1907 Czech under the Wyclif choices (D-122); Novotný's notes kept and credited; our 47 ‡ notes fact-checked against sources and approved."
+source = "Vikunja card #275 (id 490) option 1; the editor 2026-12-13: 'then let's say the footnotes are good'"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "Fact check: work/hus-svatokupectvi/review/fact-check.md (22 fixed or trimmed). ch6 *s tistami* = 'fathers-in-law' is our uncertain reading, said so in the note."

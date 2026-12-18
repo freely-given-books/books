@@ -368,6 +368,8 @@ Agreed with the editor, 2026-11-14:
    card #62): "Norliche \[Northleach\]", in the same `\[…\]` style as rule 6. The name is never
    replaced; a name already spelled the modern way (Whitechapel) needs no bracket; the Classic is
    untouched.
+8. **A translated book** (the author wrote in Latin or another language) has its own labels
+   and site view: `EDITION-RULES.md` section 8.
 
 ## 9. Footnotes, margin points and lists
 
