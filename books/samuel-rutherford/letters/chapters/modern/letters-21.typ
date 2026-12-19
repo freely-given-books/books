@@ -164,7 +164,9 @@ Grace, mercy and peace be to you. It has seemed good (as I hear) to him who has 
 
 #v(1em)
 
-#align(right)[Your Ladyship’s, in all respectful obedience in the Lord, S. R.#footnote[‡ In the first printing of the letters (1664), Part II, letter 52.]]
+#align(right)[Your Ladyship’s, in all respectful obedience in the Lord, S. R.]
+
+London, February 24, 1646.#footnote[‡ In the first printing of the letters (1664), Part II, letter 52.]
 
 === CCCXXII. #emph[To] M. O. (53)
 
