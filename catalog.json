@@ -1,6 +1,6 @@
 {
-  "release": "2026.12.12.2",
-  "colophon": "0.84.0",
+  "release": "2026.12.18",
+  "colophon": "0.87.0",
   "books": [
     {
       "book": "1689-baptist-confession/1689-baptist-confession",
@@ -129,7 +129,7 @@
         "note": "",
         "signature_verified": true
       },
-      "carried": false,
+      "carried": true,
       "template": "fgbooks 0.14.0",
       "sources": [
         {
@@ -938,6 +938,193 @@
           "name": "morning-and-evening-v1-cover-vol-2-modern-front.webp",
           "bytes": 204736,
           "sha256": "6bbbf4e1ffcaa23877d434f03280f649a8044af62652f9bff876892927476016"
+        }
+      ]
+    },
+    {
+      "book": "jan-hus/hus-on-simony",
+      "unit": "jan-hus/hus-on-simony",
+      "edition": "classic",
+      "folder": "hus-on-simony",
+      "title": "On Simony",
+      "author": "Jan Hus",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Jan Hus's Czech treatise On Simony (1413), with our own English translation: the Czech of Václav Novotný's edition (1907), transcribed and checked word by word against the printed page, and a new translation into modern English with Novotný's notes and our own, every note checked against a source.",
+      "signed_off": {
+        "tag": "jan-hus/hus-on-simony/v1",
+        "commit": "1b9991b91d010245230660dbf0ccc586d519944e",
+        "date": "2026-12-18",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.14.0",
+      "sources": [
+        {
+          "file": "source/o-svatokupectvi-1907.thml.xml",
+          "description": "Our transcription of Mistr Jan Hus, O svatokupectví, ed. Václav Novotný (Prague: J. Otto, 1907), pp. 3-156 (CC0): begun from the Simony Reading Room's transcription and corrected word by word against the page images and then read a second time in full (about 2,130 corrections, with two OCR readings of the scan as witnesses), Novotný's section letters as each chapter's divisions. Method: source/SOURCES.md",
+          "url": "https://simony.sellingjesus.org/d/hus-simony.pdf",
+          "sha256": "a1042bc4d541bbdc9d1777879f741dbc5b5db758be79516e9a17c87049aa8791"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The Simony Reading Room (Conley Owens): a Czech transcription and an English translation of O svatokupectví, both public domain by its author's wish; the transcription was the starting text of ours, the translation a cross-check of ours, chapter by chapter",
+          "url": "https://simony.sellingjesus.org/readings"
+        },
+        {
+          "description": "Mistra Jana Husi Sebrané spisy české, ed. K. J. Erben, vol. 1 (Prague, 1865): an earlier edition, consulted at hard places",
+          "url": "https://archive.org/details/sebranespisyesk01husjuoft"
+        }
+      ],
+      "coverage": {
+        "words": 32157,
+        "form": 12,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 193,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.87.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "hus-on-simony-v1-cover-front.png",
+          "bytes": 663889,
+          "sha256": "bc7afa477917b44bd9a449c0149ba0452647d8c5cc6255e6f399aa0d96299ec2"
+        },
+        {
+          "name": "hus-on-simony-v1-cover.pdf",
+          "bytes": 2338969,
+          "sha256": "437024f928528b91ec826542e2d0aeccd9d2b785a2080ff1f4d89c6e5373014c"
+        },
+        {
+          "name": "hus-on-simony-v1-on-simony.epub",
+          "bytes": 961359,
+          "sha256": "6864f76abfb62cd41a3eab9a4b1b5f35581c8cdd04422506008dc98ad810f588"
+        },
+        {
+          "name": "hus-on-simony-v1-on-simony.pdf",
+          "bytes": 729635,
+          "sha256": "31e8686ca27f8ae5a1038b0f5979fb97418febf16cfb0fbfac14f9b2451a60cb",
+          "print": {
+            "pages": 110,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "hus-on-simony-v1-on-simony-reader.html",
+          "bytes": 1393234,
+          "sha256": "4039c7052eabe5ea113f349cd648b8b6ac05bbdeef9bb63214d7f17cf96f30d2"
+        },
+        {
+          "name": "hus-on-simony-v1-on-simony-compare.html",
+          "bytes": 515930,
+          "sha256": "8ca23098c51e10415bd34b4bdbf65ce67f2c72b04daa8c6a1508b966a1c1a4e9"
+        },
+        {
+          "name": "hus-on-simony-v1-on-simony-parallel.html",
+          "bytes": 545774,
+          "sha256": "5457e034b79cf38001c32468f7d595fb0e3a667636500c8a5b4cd4adf5982b64"
+        }
+      ]
+    },
+    {
+      "book": "jan-hus/hus-on-simony",
+      "unit": "jan-hus/hus-on-simony/modern",
+      "edition": "modern",
+      "folder": "hus-on-simony",
+      "title": "On Simony (Modern English)",
+      "author": "Jan Hus",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Jan Hus's On Simony (1413) from the Old Czech of Václav Novotný's edition (1907), in modern English: Scripture from the Berean Standard Bible, Novotný's section letters, his notes and our own explanatory notes in the footnotes, every note checked against a source.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "jan-hus/hus-on-simony/modern/v1",
+        "commit": "1b9991b91d010245230660dbf0ccc586d519944e",
+        "date": "2026-12-18",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (jan-hus/hus-on-simony/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.14.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.87.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "hus-on-simony-v1-cover-modern-front.png",
+          "bytes": 668167,
+          "sha256": "71388677c8320bf3f7654c6c20f671899627b909ed22b79d1096cb7059c4cd2f"
+        },
+        {
+          "name": "hus-on-simony-v1-cover-modern.pdf",
+          "bytes": 2373155,
+          "sha256": "a23a27da2df94990b670c31fb8e6a688fa897db4281d3396e600378732ac5da5",
+          "wrap": {
+            "spine": 0.434,
+            "color": "#f4ead5",
+            "back": "hus-on-simony-v1-cover-modern-back.webp",
+            "spine_image": "hus-on-simony-v1-cover-modern-spine.webp",
+            "front": "hus-on-simony-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "hus-on-simony-v1-on-simony-modern.epub",
+          "bytes": 1000230,
+          "sha256": "9d964ec2ca507e4cecffe4d2f8a31a4993d9691a7ec47dad3cfe38deccc37c9b"
+        },
+        {
+          "name": "hus-on-simony-v1-on-simony-modern.pdf",
+          "bytes": 1600499,
+          "sha256": "8491f1a90852865a7024f683eec2302e53562ba992fc474e4b64a3d91d5a358b",
+          "print": {
+            "pages": 166,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "hus-on-simony-v1-on-simony-modern-reader.html",
+          "bytes": 1551409,
+          "sha256": "6239c5129e768bd24020f426974372c2e8c125181895706a0dec398b35111edc"
+        },
+        {
+          "name": "hus-on-simony-v1-cover-modern-back.webp",
+          "bytes": 13618,
+          "sha256": "12b6279343cb613d042158bdeeedd49fa288f08d079fafb64daee3eb4290f822"
+        },
+        {
+          "name": "hus-on-simony-v1-cover-modern-spine.webp",
+          "bytes": 4702,
+          "sha256": "b749f5b73b2e7b5cf49386f5848a9cbc7026967f362162ddabaca6c77a224df7"
+        },
+        {
+          "name": "hus-on-simony-v1-cover-modern-front.webp",
+          "bytes": 66102,
+          "sha256": "5a34112fbc8f997666d398656c637ea39362becc202b5ad2679f8d93a4f32ded"
         }
       ]
     },
@@ -1808,7 +1995,7 @@
         "note": "Print: changed since v1.1 (institutes-vol-2.pdf: 26 page(s) differ: 23, 24, 30, 32, 33, 34, 48, 53, 54, 89, 105, 108 ...; institutes-vol-4.pdf: 19 page(s) differ: 134, 172, 173, 178, 180, 237, 247, 253, 258, 260, 261, 262 ...; institutes-vol-5.pdf: 19 page(s) differ: 27, 36, 41, 44, 48, 73, 108, 123, 156, 169, 172, 180 ...; institutes-vol-6.pdf: 12 page(s) differ: 24, 51, 57, 91, 121, 157, 167, 173, 192, 197, 208, 223); not a Lulu revision.",
         "signature_verified": true
       },
-      "carried": false,
+      "carried": true,
       "template": "fgbooks 0.14.0",
       "sources": [
         {
@@ -2249,7 +2436,7 @@
         "note": "Based on: the Classic v1.2 (john-calvin/institutes-of-the-christian-religion/v1.2).",
         "signature_verified": true
       },
-      "carried": false,
+      "carried": true,
       "template": "fgbooks 0.14.0",
       "sources": [],
       "witnesses": [],
@@ -3782,6 +3969,193 @@
       ]
     },
     {
+      "book": "john-wyclif/wyclif-on-simony",
+      "unit": "john-wyclif/wyclif-on-simony",
+      "edition": "classic",
+      "folder": "wyclif-on-simony",
+      "title": "On Simony",
+      "author": "John Wyclif",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Wyclif's Latin treatise On Simony (c. 1379-80), with our own English translation: the Latin of the Wyclif Society's edition (1898), transcribed and checked word by word against the printed page, and a new translation into modern English with the 1898 editors' side-notes and source notes and our own explanatory notes.",
+      "signed_off": {
+        "tag": "john-wyclif/wyclif-on-simony/v1",
+        "commit": "1b9991b91d010245230660dbf0ccc586d519944e",
+        "date": "2026-12-18",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.14.0",
+      "sources": [
+        {
+          "file": "source/de-simonia-1898.thml.xml",
+          "description": "Our transcription of Iohannis Wyclif Tractatus de simonia, ed. Herzberg-Fränkel and Dziewicki (London: Wyclif Society, 1898), pp. 1-113 (CC0): begun from the Simony Reading Room's transcription and corrected word by word against the page images and then read a second time in full (about 1,220 corrections and the print's italics, with two OCR readings of the scan as witnesses), the 1898 English side-notes set as each chapter's headings. Method: source/SOURCES.md",
+          "url": "https://archive.org/details/iohanniswycliftr16wycl",
+          "sha256": "511e8590889cd2c823eb552e85abc1de6b9bfc222e229a3919d6100b10899a1e"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The Simony Reading Room (Conley Owens): a Latin transcription and an English translation of De simonia, both public domain by its author's wish; the transcription was the starting text of ours, the translation a cross-check of ours, chapter by chapter",
+          "url": "https://simony.sellingjesus.org/readings"
+        },
+        {
+          "description": "The 1898 scan's own OCR (archive.org text layer) and our Tesseract (Latin) reading of the same pages: witnesses in the word-by-word check",
+          "url": "https://archive.org/details/iohanniswycliftr16wycl"
+        }
+      ],
+      "coverage": {
+        "words": 30692,
+        "form": 185,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 1,
+        "by_machine": 284,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 99.4,
+        "form_pct": 0.6,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.87.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "wyclif-on-simony-v1-cover-front.png",
+          "bytes": 1248045,
+          "sha256": "f14f35cfc3996a3b30b2bee41d0035f2a3d71b14cc9b663bfe3b15a06b16f00a"
+        },
+        {
+          "name": "wyclif-on-simony-v1-cover.pdf",
+          "bytes": 4669933,
+          "sha256": "2af768f685bf052ebc45d69315cc9ed72167991800aa3edf74705f3abb90fcac"
+        },
+        {
+          "name": "wyclif-on-simony-v1-on-simony.epub",
+          "bytes": 1546981,
+          "sha256": "d8db448d1bee51393eb595a05c44e59cd6051f30552f2e98ece021068ccefc20"
+        },
+        {
+          "name": "wyclif-on-simony-v1-on-simony.pdf",
+          "bytes": 858056,
+          "sha256": "5d5167e8b2bf3da050d34eee779e96a1c3bee21da0ca8438ee077f89dec56c83",
+          "print": {
+            "pages": 119,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "wyclif-on-simony-v1-on-simony-reader.html",
+          "bytes": 2177138,
+          "sha256": "8def0bbcc743607c4d0954b0f2028eefd1b57b7cd1bb15b4a240adb8cf61791c"
+        },
+        {
+          "name": "wyclif-on-simony-v1-on-simony-compare.html",
+          "bytes": 555368,
+          "sha256": "82a4a8a09e6968bf060cbaac5190a6277102b10a4de9a75a651d12f74cb1103a"
+        },
+        {
+          "name": "wyclif-on-simony-v1-on-simony-parallel.html",
+          "bytes": 562095,
+          "sha256": "a88f1939a0027bbfe16a654cac2d191a659340494c43f9964943203967f04ba1"
+        }
+      ]
+    },
+    {
+      "book": "john-wyclif/wyclif-on-simony",
+      "unit": "john-wyclif/wyclif-on-simony/modern",
+      "edition": "modern",
+      "folder": "wyclif-on-simony",
+      "title": "On Simony (Modern English)",
+      "author": "John Wyclif",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Wyclif's On Simony (c. 1379-80) from the Latin of the Wyclif Society's edition (1898), in modern English: Scripture from the Berean Standard Bible, the 1898 editors' side-notes as headings, their identifications of Wyclif's sources and our own explanatory notes in the footnotes, every note checked against a source.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "john-wyclif/wyclif-on-simony/modern/v1",
+        "commit": "1b9991b91d010245230660dbf0ccc586d519944e",
+        "date": "2026-12-18",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (john-wyclif/wyclif-on-simony/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.14.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.87.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "wyclif-on-simony-v1-cover-modern-front.png",
+          "bytes": 1252513,
+          "sha256": "97573bd68c3ad6ce109e88123a33ba509278c7ef4cfc0b31cc4034c9d13832de"
+        },
+        {
+          "name": "wyclif-on-simony-v1-cover-modern.pdf",
+          "bytes": 4702359,
+          "sha256": "8c8a49ee55b4069ba9f4859e1968dee8018039f054a42c0123c96ea6ff59c90d",
+          "wrap": {
+            "spine": 0.434,
+            "color": "#f3e5cf",
+            "back": "wyclif-on-simony-v1-cover-modern-back.webp",
+            "spine_image": "wyclif-on-simony-v1-cover-modern-spine.webp",
+            "front": "wyclif-on-simony-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "wyclif-on-simony-v1-on-simony-modern.epub",
+          "bytes": 1582043,
+          "sha256": "60e69218c5fe6a1c552917a74ed478e7e8ddd01aea15a11d7b60f09b6adb6dec"
+        },
+        {
+          "name": "wyclif-on-simony-v1-on-simony-modern.pdf",
+          "bytes": 1666265,
+          "sha256": "38edc690c4a3ed72ae836ed85ef6b948007f0700a305437dab1ad47ac82717b7",
+          "print": {
+            "pages": 166,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "wyclif-on-simony-v1-on-simony-modern-reader.html",
+          "bytes": 2327270,
+          "sha256": "714ad0806d08d005b79daa027fa434fd432c6bc0feb5800acfe660cda068453d"
+        },
+        {
+          "name": "wyclif-on-simony-v1-cover-modern-back.webp",
+          "bytes": 18666,
+          "sha256": "a6c84cf0f3077d1d3512301aeaeeb61e6acbfc089d7fb95209ffcab5544e9823"
+        },
+        {
+          "name": "wyclif-on-simony-v1-cover-modern-spine.webp",
+          "bytes": 5174,
+          "sha256": "70cd3ac3d6413e06bb59ac30df65b23919fcdaff229dcd5b2194a5a7b3ed4a4e"
+        },
+        {
+          "name": "wyclif-on-simony-v1-cover-modern-front.webp",
+          "bytes": 130534,
+          "sha256": "e98c716125472c698fbd3e00e58bfaeb67675690cce850bb675a5eaf06345f1e"
+        }
+      ]
+    },
+    {
       "book": "jonathan-edwards/a-surprising-work-of-god",
       "unit": "jonathan-edwards/a-surprising-work-of-god",
       "edition": "classic",
@@ -4899,6 +5273,220 @@
           "name": "the-glorious-feast-of-the-gospel-v1-cover-modern-front.webp",
           "bytes": 36096,
           "sha256": "a6174c6dd362f340d8a98fc5bfaf373142ba91429f3afe9e63cbcc65bb0be50f"
+        }
+      ]
+    },
+    {
+      "book": "samuel-rutherford/lex-rex",
+      "unit": "samuel-rutherford/lex-rex",
+      "edition": "classic",
+      "folder": "lex-rex",
+      "title": "Lex, Rex",
+      "author": "Samuel Rutherford",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Samuel Rutherford's Lex, Rex (London, 1644), forty-four Questions on the power of kings and the rights of the people; in modern spelling from the EEBO-TCP transcription of the 1644 printing (Thomason copy), checked against page images of the Oxford copy and the 1843 Edinburgh reprint, with the Oxford copy's fuller errata list applied.",
+      "signed_off": {
+        "tag": "samuel-rutherford/lex-rex/v1",
+        "commit": "1b9991b91d010245230660dbf0ccc586d519944e",
+        "date": "2026-12-18",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [
+        {
+          "file": "source/A57975.tcp.xml",
+          "description": "EEBO-TCP A57975: Lex, Rex (London, John Field, 7 October 1644; Wing R2386; Thomason copy)",
+          "url": "https://github.com/textcreationpartnership/A57975",
+          "sha256": "9958a32bcd6f062814144fe6d8c4ecb34334dd40d2fac2f3ff3a7ca03f74f440"
+        },
+        {
+          "file": "source/A57975.supplied.xml",
+          "description": "The transcription's keying slips corrected to the 1644 page (135 places), each read on the page images (the TCP file untouched; the illegible places are read in source/gaps.py)",
+          "url": "https://archive.org/details/lexrexlawandpri00maxwgoog",
+          "sha256": "a245f80a1488f9ba99144f115232db7c5b97b79390360adbce7a960f2c5cec86"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The 1644 printing, the Oxford copy (Google scan, archive.org): local OCR (Kraken and Tesseract) collated with the TCP; it lacks about 26 pages, which the Bodleian copy below supplies",
+          "url": "https://archive.org/details/lexrexlawandpri00maxwgoog"
+        },
+        {
+          "description": "The 1644 printing, the same Oxford copy in the Bodleian's complete scan (the second issue, with the 18-line errata): the missing pages and the gaps on them read here; its leaf pp. 154-155 and 376-377 is missing in every scan found, so those pages rest on the TCP and the 1843 reprint",
+          "url": "https://purl.ox.ac.uk/uuid/1b7f8381616947fd937cb918792e19d0"
+        },
+        {
+          "description": "Lex, Rex, or The Law and the Prince (Edinburgh, 1843 reprint): a third witness for the collation, the gaps and the two missing leaves",
+          "url": "https://archive.org/details/lexrexorlawprinc00ruth"
+        }
+      ],
+      "coverage": {
+        "words": 218416,
+        "form": 27324,
+        "grammar": 17,
+        "wording": 810,
+        "added": 148,
+        "removed": 400,
+        "by_editor": 5996,
+        "by_machine": 22674,
+        "gaps": 1156,
+        "restored": 1156,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 2,
+        "unchanged": 87.1,
+        "form_pct": 12.5,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.4
+      },
+      "built_with": {
+        "colophon": "0.87.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "lex-rex-v1-cover-front.png",
+          "bytes": 909880,
+          "sha256": "3fa63d781b1117cd24607f237a80c38a2f3e2e7e2f2669a6a3fac078de0a0b0b"
+        },
+        {
+          "name": "lex-rex-v1-cover.pdf",
+          "bytes": 3034828,
+          "sha256": "8daf902fe9547f7e0bfdf7cebcf6fcce701964e38eaa42c3c370533f3b87b594",
+          "wrap": {
+            "spine": 1.272,
+            "color": "#ebdfcc",
+            "back": "lex-rex-v1-cover-back.webp",
+            "spine_image": "lex-rex-v1-cover-spine.webp",
+            "front": "lex-rex-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "lex-rex-v1.epub",
+          "bytes": 1629861,
+          "sha256": "b9f605d30a1d9c9ddfd6093f27de8f81a9352455be0467fc88f1dbf373431d84"
+        },
+        {
+          "name": "lex-rex-v1.pdf",
+          "bytes": 5954229,
+          "sha256": "3d253c9a569c24c99623dbf87754bd3fe2eaf63c303172e862aa72316f943531",
+          "print": {
+            "pages": 538,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "lex-rex-v1-reader.html",
+          "bytes": 2984917,
+          "sha256": "7c01fb80c058ab026986405277e3bec1c2ff8388f4565776f71409ad894f9afa"
+        },
+        {
+          "name": "lex-rex-v1-compare.html",
+          "bytes": 9478349,
+          "sha256": "836db7659139dc71aed47ff1a18b00480a1c220606be7671d95c43a1ee3d0610"
+        },
+        {
+          "name": "lex-rex-v1-cover-back.webp",
+          "bytes": 20918,
+          "sha256": "e86b0a8f926bab39fe0a9f87ba70a1f7d300fb50949122bf66773260b1d7df50"
+        },
+        {
+          "name": "lex-rex-v1-cover-spine.webp",
+          "bytes": 5002,
+          "sha256": "1516ca2f68e59f1e686e6c2eaff9d4e6a42b0c3f4058daa9c50d41bf8046b33a"
+        },
+        {
+          "name": "lex-rex-v1-cover-front.webp",
+          "bytes": 163372,
+          "sha256": "7936e7efc884da1a3c01afa7377b25df5a2c60934a2880a3e2f0854ec22aef30"
+        }
+      ]
+    },
+    {
+      "book": "samuel-rutherford/lex-rex",
+      "unit": "samuel-rutherford/lex-rex/modern",
+      "edition": "modern",
+      "folder": "lex-rex",
+      "title": "Lex, Rex (Modern English)",
+      "author": "Samuel Rutherford",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Samuel Rutherford's Lex, Rex (London, 1644), forty-four Questions on the power of kings and the rights of the people; in modern spelling from the EEBO-TCP transcription of the 1644 printing (Thomason copy), checked against page images of the Oxford copy and the 1843 Edinburgh reprint, with the Oxford copy's fuller errata list applied.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "samuel-rutherford/lex-rex/modern/v1",
+        "commit": "1b9991b91d010245230660dbf0ccc586d519944e",
+        "date": "2026-12-18",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (samuel-rutherford/lex-rex/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.87.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "lex-rex-v1-cover-modern-front.png",
+          "bytes": 912773,
+          "sha256": "0799f9be43386a09088ee22cfed914eab4303c14194ec97212ad3456bb073f2d"
+        },
+        {
+          "name": "lex-rex-v1-cover-modern.pdf",
+          "bytes": 3032219,
+          "sha256": "fd5c65147dee4fd11931d8266fa0e4e51c06cc33f961ebe5e091b428daaefdfc",
+          "wrap": {
+            "spine": 1.315,
+            "color": "#ebdfcb",
+            "back": "lex-rex-v1-cover-modern-back.webp",
+            "spine_image": "lex-rex-v1-cover-modern-spine.webp",
+            "front": "lex-rex-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "lex-rex-v1-modern.epub",
+          "bytes": 1643886,
+          "sha256": "8db5aa22210f65ea4c0435a4e32a003ee079956fd829ff5a501e17a7547037c5"
+        },
+        {
+          "name": "lex-rex-v1-modern.pdf",
+          "bytes": 5881631,
+          "sha256": "7b284e6cc3a1813e66dedfa8da8426078bc05f20c2b0f1d996f43e7be8044244",
+          "print": {
+            "pages": 557,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "lex-rex-v1-modern-reader.html",
+          "bytes": 3021032,
+          "sha256": "3ae2a59c7f835277e941826adea754c6cebe649d1d44616664b52a8828ad86ae"
+        },
+        {
+          "name": "lex-rex-v1-cover-modern-back.webp",
+          "bytes": 20486,
+          "sha256": "5e7dedc052efb73dd93dabf98559095f1def888a8c101e2d0d9e4449585a3518"
+        },
+        {
+          "name": "lex-rex-v1-cover-modern-spine.webp",
+          "bytes": 6500,
+          "sha256": "4ed8045b4f1353870f92f9791e2ec581f855400d442a15cc0571ad3c1684082c"
+        },
+        {
+          "name": "lex-rex-v1-cover-modern-front.webp",
+          "bytes": 163564,
+          "sha256": "8ac4473a1e0289c3d64f489bc7cbf820b0b776299b92c4c538a1a8a5435a74cc"
         }
       ]
     },

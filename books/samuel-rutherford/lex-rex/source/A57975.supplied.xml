@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected to the 1644 print as the source is read
+  (colophon/sources.py); the TCP file itself is untouched. Each read on the page image of the
+  archive.org scan of the 1644 printing (the Google/Oxford copy; its scan numbers are not the
+  printed page numbers), 2026-12-15 (work/lex-rex/slips-confirmed.tsv, gapread/slips-seen.txt,
+  crops in work/lex-rex/checks).
+
+  fix/@pb: the printed page as the TCP numbers it (a few numbers occur twice; the text around
+  each fix is found once).  before + tcp + after: the transcription's text there (in one text
+  node: a gap or g element ends it, so a slip beside a gap names only the text on its side; any
+  white space matches any white space), found exactly once on that page.  print: what is
+  printed in place of tcp.  evidence: kept in a comment in the TEI.  The print's own misprints
+  (holderh, Majoc, Gootius, iute, Isrdel, miraeles, revoltrd, Mait., ca ne) are not corrected here.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread, corrected to the print (archive.org scan of the 1644 printing).</desc>
+    <fix pb="13" before="himselfe amongst the" tcp="staffe" print="stuffe"
+         evidence="p. 13 (scan 56): 'amongst / the stuffe' (1 Sam 10:22), Kraken and Tesseract agree; the staffe is the TCP's"/>
+    <fix pb="67" before="" tcp="Eliah" print="Eliab"
+         evidence="p. 67 (scan 108): 'maketh David a King, not Eliab' (1 Sam 16), Kraken and Tesseract"/>
+    <fix pb="71" before="honour" tcp="property" print="properly" after="so called"
+         evidence="p. 71 (scan 112): 'honour properly so called', Kraken and Tesseract"/>
+    <fix pb="110" before="sweareth such" tcp="a" print="an" after="Oath"
+         evidence="p. 110 (scan 151): 'sweareth such an Oath', Tesseract"/>
+    <fix pb="145" before="most high" tcp="act" print="acts" after="of Royalty"
+         evidence="p. 145 (scan 182): 'most high acts of Royalty', Kraken and Tesseract"/>
+    <fix pb="233" before="I much doubt" tcp="it" print="if" after="for that"
+         evidence="p. 233 (scan 266): 'I much doubt if for that', Kraken and Tesseract"/>
+    <fix pb="236" before="without all" tcp="feire" print="feare"
+         evidence="p. 236 (scan 269): 'without all feare of Law', Kraken and Tesseract"/>
+    <fix pb="256" before="these" tcp="ear" print="eat" after="but dead men"
+         evidence="p. 256 (scan 285): 'for these eat but dead men', Tesseract"/>
+    <fix pb="375" before="such as Scotland" tcp="as" print="is" after="acknowledged"
+         evidence="p. 375 (scan 368): 'such as Scotland is acknowledged to be', Tesseract"/>
+    <fix pb="390" before="themselves, this power" tcp="to" print="no" after="inferiour Magistrate"
+         evidence="p. 390 (scan 381): 'this power no inferiour Magistrate hath', Tesseract"/>
+    <fix pb="390" before="" tcp="Pro re natâ" print="Pre re nata"
+         evidence="p. 390 (scan 381): 'Pre re nata', the print's own misprint for Pro (Kraken and Tesseract both read Pre re nata); orig follows the print, the reading text corrects it to 'Pro re nata'"/>
+    <fix pb="405" before="Lord of the" tcp="manner" print="mannor"
+         evidence="p. 405 (scan 396): 'Lord of the mannor', Tesseract"/>
+    <fix pb="442" before="of men," tcp="to" print="of" after="State, of Nations"
+         evidence="p. 442 (scan 429): 'of men, of State, of Nations', Kraken"/>
+    <fix pb="448" before="that he may" tcp="be" print="by" after="a lawlesse way"
+         evidence="p. 448 (scan 435): 'he may by a lawlesse way', Tesseract"/>
+    <fix pb="256" before="condere dicit." tcp="i." print="l." after="omnium,"
+         evidence="p. 256 (scan 285) margin: 'Imperator se leges in scrinio condere dicit. l. omnium', the abbreviation l. (lex), not i."/>
+    <fix pb="257" before="cast upon" tcp="ou" print="on"
+         evidence="p. 257 (scan 286) margin: 'one mans voice'; the TCP has ou before its gap, the print on (the gap is the e)"/>
+    <fix pb="266" before="." tcp="1.12." print="n. 12." after="for this"
+         evidence="p. 266 (scan 295) margin: 'nu. n. 12', zoomed; the TCP's '1.12.' is the print's 'n. 12.' (the gap before it is the u)"/>
+    <fix pb="6" before="" tcp="Sacro, an." print="Sacrosan." after="reg. maj."
+         evidence="p. 6 (scan 48) margin: 'Sacrosan. reg. maj.'; the TCP read the s as a comma"/>
+    <fix pb="8" before="Rivetus in" tcp="dee" print="dec"
+         evidence="p. 8 (scan 51) margin: 'Rivetus in decal. Mand. 5. pa. 194'; the TCP's e for c (gap = a)"/>
+    <fix pb="8" before="" tcp="t." print="l." after="Mand."
+         evidence="p. 8 (scan 51) margin: 'decal. Mand.'; the TCP's t. for l. (gap before it = a)"/>
+    <fix pb="366" before="he thought" tcp="felt" print="self"
+         evidence="p. 366 (scan 359) margin: 'because he thought self defence unlawfull' (long s, f without a crossbar), not felt"/>
+    <fix pb="50" before="" tcp="petius" print="potius"
+         evidence="p. 50 (scan 91) margin (a): 'Plus potius habet a natura', checked on the page (checks/p91-margin.png)"/>
+    <fix pb="50" before="" tcp="ice" print="ivè" after="rectivam"
+         evidence="p. 50 (scan 91) margin: 'vim activè rectivam' (the gap before is ct); the print is faint, ive with a grave over the e is the reading of two readers (checks/p91-margin.png)"/>
+    <fix pb="54" before="" tcp="honoros" print="honores"
+         evidence="p. 54 (scan 95) margin: 'honores a-/mant, regnum', checked on the page (checks/p95-margin.png)"/>
+    <fix pb="54" before="" tcp="nant," print="mant," after="regnum"
+         evidence="p. 54 (scan 95) margin: 'honores a-/mant, regnum' (checks/p95-margin.png)"/>
+    <fix pb="110" before="" tcp="15.116." print="15. 16."
+         evidence="p. 110 (scan 151) margin: 'c. 14; 15. 16.', the TCP's 116 for 16"/>
+    <fix pb="130" before="non" tcp="cam quae" print="eam qua" after="competit"
+         evidence="p. 130 (scan 167) margin (b): 'Potestatem intelligit non eam qua competit ex praecepto', checked on the page (checks/p167-margin.png)"/>
+    <fix pb="172" before="" tcp="sortior" print="fortior"
+         evidence="p. 172 (scan 205) margin: 'vis uni-ta fortior', long f with its crossbar (checks/p205-fortior.png)"/>
+    <fix pb="386" before="jure" tcp="Regu" print="Regn"
+         evidence="p. 386 (scan 377): 'ubi de jure Regni l.85'; the TCP keyed n as u (the gap after is the i)"/>
+    <fix pb="388" before="" tcp="Pa" print="Ba"
+         evidence="p. 388 (scan 379) margin: 'Barcl. cont. Monarch.'; the TCP's P for B (the gap after is rc)"/>
+    <fix pb="389" before="22.20, 21." tcp="Infer" print="Inter" after="by way"
+         evidence="p. 389 (scan 380): '21. Inter by way of argumentation', t with its crossbar, checked on the page (checks/p380-inter.png)"/>
+    <fix pb="404" before="qui" tcp="tura" print="iura"
+         evidence="p. 404 (scan 395) margin: 'An princeps qui iurat sub-ditis', the TCP read i as t"/>
+    <fix pb="444" before="" tcp="clinquentes" print="elinquentes"
+         evidence="p. 444 (scan 431) margin: 'ac delinquentes' (the gaps before are c and d); the print's e looks like c and the TCP keyed it c"/>
+    <fix pb="460" before="abiti" tcp="consugi" print="confugi"
+         evidence="p. 460 (scan 447) margin: 'confugi-/endi'; the TCP read f as s"/>
+    <!-- 2026-12-15: from the collation against the Bodleian PDF of the Oxford copy (Kraken + Tesseract + the 1843; work/lex-rex/tcp-collate-bod), each read on the PDF page (crops in work/lex-rex/checks/bod2) -->
+    <fix pb="123" before="F. de" tcp="conà." print="cond." after="indebit."
+         evidence="p. 123 (bod 170): 'F. de cond. indebit. cum aliis.'"/>
+    <fix pb="198" before="" tcp="but not" print="validly, but not" after=""
+         evidence="p. 198 (bod 243): 'he doth it validè, validly, but not jure by Law'; the TCP drops 'validly,'"/>
+    <fix pb="200" before="being under" tcp="the" print="that" after="Law of God"
+         evidence="p. 200 (bod 245): 'being under that Law of God, defend themselves'"/>
+    <fix pb="330" before="Protestant Churches of" tcp="the" print="the three Kingdoms, to actuall killing, rather then we be killed, and" after="suff"
+         evidence="p. 330 (bod 343): a whole line the TCP drops: 'of the / three Kingdoms, to actuall killing, rather then we be killed, and / suff[e]r Lawes'; the 1843 has it too"/>
+    <fix pb="334" before="si debitorem" tcp="nicum" print="meum" after=""
+         evidence="p. 334 (bod 347): 'si debitorem meum. ff. de hisque in fraud. credito.'"/>
+    <fix pb="420" before="Authority and power" tcp="of" print="to" after="disarme"
+         evidence="p. 420 (bod 431): 'Authority and power to disarme Papists, to / roote out'"/>
+    <fix pb="429" before="things arbitrary" tcp="ând" print="and" after="indifferent"
+         evidence="p. 429 (bod 440): 'appointing things arbitrary and indifferent'"/>
+    <fix pb="429" before="" tcp="Abiather," print="Abiathar," after="David"
+         evidence="p. 429 (bod 440): 'deposed Abiathar, David' (1 Kings 2:27)"/>
+    <fix pb="450" before="" tcp="So" print="Se" after="majorum consi"
+         evidence="p. 450 (bod 461): 'did sweare, Se majorum consiliis acquieturum'"/>
+    <fix pb="6" before="and " tcp="sloweth" print="floweth" after=" immediately"
+         evidence="p. 6: q15: print 'floweth immediately from humane election' (scan 49), Kraken both copies; stage 3a, 2026-12-15"/>
+    <fix pb="11" before="comparative " tcp="act on" print="action" after=" doth"
+         evidence="p. 11: q18: print 'a comparative / action doth positively infer an action' (scan 54); stage 3a, 2026-12-15"/>
+    <fix pb="120" before="rily " tcp="slow" print="flow" after=" from the law"
+         evidence="p. 120: q71/r103: print 'necessarily flow from the law of nature' (scan 157); stage 3a, 2026-12-15"/>
+    <fix pb="280" before="good Acts " tcp="slow" print="flow" after=" not"
+         evidence="p. 280: q194: print 'good Acts flow not from bad powers' (scan 325); stage 3a, 2026-12-15"/>
+    <fix pb="173" before="" tcp="iu" print="in" after=" foro Dei"
+         evidence="p. 173: q105: print 'in foro Dei' (scan 206); stage 3a, 2026-12-15"/>
+    <fix pb="184" before="ratio " tcp="five" print="sive" after=" mens"
+         evidence="p. 184: q113: print 'ratio sive mens' (long s), Bodleian scan 229; stage 3a, 2026-12-15"/>
+    <fix pb="232" before="The King cannot but " tcp="he" print="be" after=" subject"
+         evidence="p. 232: q163: print 'The King cannot but be subject' (scan 277); stage 3a, 2026-12-15"/>
+    <fix pb="241" before="Against " tcp="hee" print="thee" after=" only"
+         evidence="p. 241: q174: print 'Against thee only have I sinned' (scan 275); stage 3a, 2026-12-15"/>
+    <fix pb="248" before="ordinarily " tcp="unlawfulh" print="unlawfull" after=" 2"
+         evidence="p. 248: q179: print 'ordinarily unlawfull' (scan 293); stage 3a, 2026-12-15"/>
+    <fix pb="363" before="the King, " tcp="he" print="be" after=" an"
+         evidence="p. 363: q215: print 'be an unlawfull duty' (scan 356); stage 3a, 2026-12-15"/>
+    <fix pb="410" before="falleth " tcp="fron" print="from" after=" his"
+         evidence="p. 410: q250: print 'he falleth from his Cause' (scan 401); stage 3a, 2026-12-15"/>
+    <fix pb="418" before="grounds " tcp="a nent" print="anent" after=" the"
+         evidence="p. 418: q256: print 'grounds anent the peoples power' (scan 429); stage 3a, 2026-12-15"/>
+    <fix pb="426" before="underived " tcp="Majstie" print="Majestie"
+         evidence="p. 426: q264/r321: print 'underived Majestie' (scan 417); stage 3a, 2026-12-15"/>
+    <fix pb="427" before="They " tcp="did " print="" after="never"
+         evidence="p. 427: q266: print 'They never sought the help of the people' (scan 418); stage 3a, 2026-12-15"/>
+    <fix pb="70" before="a " tcp="contrardictory" print="contradictory"
+         evidence="p. 70: r62: print 'a contradictory Will of God' (scan 111); stage 3a, 2026-12-15"/>
+    <fix pb="276" before="obey, " tcp="J" print="I" after=" doe"
+         evidence="p. 276: r214: print 'obey, I doe not so much as resist' (italic I), Bodleian scan 321; stage 3a, 2026-12-15"/>
+    <fix pb="164" before="Rom. " tcp="23.2," print="13.2," after="3, 4."
+         evidence="p. 164 (scan 199): print 'Rom. 13. 2,3,4.' (Romans 13:2-4, the sword given to the magistrate); the TCP reads 13 as 23; stage 3c, 2026-12-15"/>
+    <!-- stage 4 (Modern stage 4, 2026-12-16): TCP keying slips among the Classic suspects (work/lex-rex-modern/stage4/final.tsv) -->
+    <fix pb="tcp:50873:3" before="" tcp="lunt ate" print="luntate" after=" miseri erant"
+         evidence="Kraken 1644 and Bodleian read &#x27;vo-/luntate miseri erant&#x27;; TCP has a stray space (lunt ate); 1843 reads voluntate; S145, stage 4, 2026-12-16"/>
+    <fix pb="3" before="strates " tcp="diste" print="diffe" after=""
+         evidence="margin note on image p.3 reads &#x27;Magi-/strates diffe-/rent.&#x27;; TCP read ff as s; S139, stage 4, 2026-12-16"/>
+    <fix pb="4" before="Licet vim " tcp="virepellere" print="vi repellere" after=", It is lawfull"
+         evidence="Bodleian Kraken p.4 reads &#x27;Licet vim vi reptllere&#x27; (vi separate); 1843 keeps virepellere; Latin &#x27;vim vi repellere&#x27; occurs elsewhere in the book spaced; S140, stage 4, 2026-12-16"/>
+    <fix pb="5" before="" tcp="all" print="rall" after=" notions"
+         evidence="Kraken 1644/Bodleian: &#x27;seve-/ rall notions&#x27; (line break seve-rall); TCP dropped the r at the break; 1843 several; S138, stage 4, 2026-12-16"/>
+    <fix pb="7" before="Vt opem " tcp="serat" print="ferat" after=" virtuti"
+         evidence="Bodleian Kraken reads &#x27;Vt opem ferat virtuti&#x27;; TCP read the f as long s; Latin ferre opem; S142, stage 4, 2026-12-16"/>
+    <fix pb="8" before="either of the two; " tcp="not" print="nor" after=" are we to think"
+         evidence="Bodleian Kraken reads &#x27;nor&#x27; (&#x27;of the two; nor&#x27;), 1843 reads &#x27;nor&#x27;; S143, stage 4, 2026-12-16"/>
+    <fix pb="9" before="officium " tcp="regime" print="regimi" after=""
+         evidence="Bodleian Kraken reads &#x27;reimi/nis&#x27; (regimi-nis); 1843 &#x27;regiminis&#x27;; TCP read i as e; S144, stage 4, 2026-12-16"/>
+    <fix pb="12" before="Hodie " tcp="quo que" print="quoque" after=" in liberis"
+         evidence="image 55 margin: &#x27;Hodie quo/que in liberis ... Deut. 1. eli-/gendi sunt, non ex affectibus.&#x27; (3 fixes, pairs joined by |||); &#x27;com. in Part 12 38.&#x27; is as printed (kept); 1843 reads quoque, eligendi, af; S005, stage 4, 2026-12-16"/>
+    <fix pb="12" before="" tcp="cli" print="eli" after=""
+         evidence="image 55 margin: &#x27;Hodie quo/que in liberis ... Deut. 1. eli-/gendi sunt, non ex affectibus.&#x27; (3 fixes, pairs joined by |||); &#x27;com. in Part 12 38.&#x27; is as printed (kept); 1843 reads quoque, eligendi, af; S005b, stage 4, 2026-12-16"/>
+    <fix pb="12" before="non ex " tcp="assectibus" print="affectibus" after="."
+         evidence="image 55 margin: &#x27;Hodie quo/que in liberis ... Deut. 1. eli-/gendi sunt, non ex affectibus.&#x27; (3 fixes, pairs joined by |||); &#x27;com. in Part 12 38.&#x27; is as printed (kept); 1843 reads quoque, eligendi, af; S005c, stage 4, 2026-12-16"/>
+    <fix pb="36" before="" tcp="l oynes" print="loynes" after=". It is a vaine"
+         evidence="Bodleian Kraken and image bod 83 read &#x27;Davids loynes&#x27; (one word); TCP has a space; S106, stage 4, 2026-12-16"/>
+    <fix pb="53" before="" tcp="persit" print="perfit" after=""
+         evidence="Bodleian Kraken l.4783 &quot;calleth the first perfit number&quot;; TCP keyed f as long s (&quot;persit&quot;); Classic spells perfit as perfect (e.g. &quot;more perfect&quot;); S032, stage 4, 2026-12-16"/>
+    <fix pb="54" before="Reipub." tcp="preserat" print="preferat" after=". atque"
+         evidence="Print (image, p.54 margin): &quot;Reipub. preferat.&quot; (f, not long s; TCP read preserat) and &quot;in / se factiosis con-/sceleratisque&quot; with a space (TCP joined). The other items are the print&#x27;s own: extilerit,; S037, stage 4, 2026-12-16"/>
+    <fix pb="54" before="regnum in" tcp="sefactiosis" print="se factiosis" after="con"
+         evidence="Print (image, p.54 margin): &quot;Reipub. preferat.&quot; (f, not long s; TCP read preserat) and &quot;in / se factiosis con-/sceleratisque&quot; with a space (TCP joined). The other items are the print&#x27;s own: extilerit,; S037b, stage 4, 2026-12-16"/>
+    <fix pb="59" before="gative of" tcp="King" print="Kings" after=""
+         evidence="Bodleian image p.106 margin: &quot;royall prero-/gative of Kings c.9.p.101.102&quot;; TCP &quot;King&quot;; the title is &quot;...Prerogative of Christian Kings&quot; and the other margin note (q.9 para 14) reads &quot;of Kings&quot;; S044, stage 4, 2026-12-16"/>
+    <fix pb="82" before="lust In" tcp="Ingurth" print="Iugurth" after="."
+         evidence="Two fixes (||). Bodleian Kraken l.6285 reads &quot;Iugurth.&quot; (I and u for J and v; TCP read In-); print &quot;queritu,&quot; (Kraken l.5966) is the print&#x27;s own dropped r (Tacitus Hist. 1.56 quaeritur) and needs a Cl; S023, stage 4, 2026-12-16"/>
+    <fix pb="82" before="harder then" tcp="death now" print="death: now" after="in reason"
+         evidence="Bodleian Kraken l.6322 &quot;harder then deach: now in reason&quot;, Kraken l.6002 &quot;derch:now&quot;; the colon is in the print, TCP dropped it; the Modern already has a full stop; S060, stage 4, 2026-12-16"/>
+    <fix pb="91" before="a" tcp="poltique" print="politique" after="re"
+         evidence="Image p.132 margin: &quot;A man is born consequenter, in a politique re-lation&quot; (TCP poltique). The Greek &quot;δουλοί τῆ φυσεί&quot; is the print&#x27;s own (gap read, medium, &quot;accents as they appear (small, blurred)&quot;),; S068, stage 4, 2026-12-16"/>
+    <fix pb="93" before="And the Law" tcp="faith" print="saith" after=""
+         evidence="Kraken scan-1644 l.134 reads &quot;Law saith, Omnes sumus&quot; (Bodleian Kraken reads f for the long s); 1843 l.5817 &quot;the law saith&quot;; TCP &quot;faith&quot;; S071, stage 4, 2026-12-16"/>
+    <fix pb="97" before="Arnis. de" tcp="an" print="au" after=""
+         evidence="Bodleian Kraken l.7101 &quot;Arnis. de au¬ / thorit. prin.&quot;; TCP an (u read n); the same TCP reads authorit. everywhere else; S212, stage 4, 2026-12-16"/>
+    <fix pb="99" before="" tcp="catenus," print="eatenus," after=""
+         evidence="Index (TCP l.295, 1843 l.386) and Kraken l.6870 read &quot;eatenus&quot;; TCP read e as c (note and body, two places; the note and the body text are separate hi elements). &quot;losed&quot; is print (Kraken l.6883, 1843 ; S215, stage 4, 2026-12-16"/>
+    <fix pb="99" before="" tcp="catenus" print="eatenus" after=""
+         evidence="Index (TCP l.295, 1843 l.386) and Kraken l.6870 read &quot;eatenus&quot;; TCP read e as c (note and body, two places; the note and the body text are separate hi elements). &quot;losed&quot; is print (Kraken l.6883, 1843 ; S215b, stage 4, 2026-12-16"/>
+    <fix pb="112" before="life of the " tcp="childaen" print="children" after=", and not"
+         evidence="TCP reads childaen; Kraken p.153 (scan-1644) reads &quot;tlie children&quot;, image p.153 reads &quot;children&quot;; Modern already children; S255, stage 4, 2026-12-16"/>
+    <fix pb="112" before="not one and the " tcp="fame" print="same" after="."
+         evidence="TCP &quot;fame&quot; = long s misread for f; margin note on p.112 (image 153) reads &quot;the same&quot; (sense plain: a fatherly and a political power are not one and the same); Modern already &quot;same&quot;; S256, stage 4, 2026-12-16"/>
+    <fix pb="115" before="the" tcp="Pro" print="Pre" after=""
+         evidence="TCP &quot;Pro&lt;EOL hyphen&gt;late&quot;; Kraken Bodleian p.162 reads &quot;saith the Pre- late&quot; (Prelate, as everywhere else for Maxwell); the TCP text node ends at the line-end gap; S259, stage 4, 2026-12-16"/>
+    <fix pb="118" before="" tcp="16·" print="16." after=""
+         evidence="TCP reads &quot;16·&quot; (mid-dot); Kraken and Tesseract Bodleian p.165 read &quot;c.16&quot; with no mark; stray mark is TCP, print is &quot;c.16.&quot; (page checked: page head 118); S262, stage 4, 2026-12-16"/>
+    <fix pb="122" before="" tcp="beneficit" print="beneficii" after=""
+         evidence="Kraken Bodleian p.169 reads &quot;beueficii debito rem sibi acqui-rere&quot;; 1843 &quot;beneficii debitorem sibi acquirere&quot;; TCP i-&gt;t and b-&gt;h; S267, stage 4, 2026-12-16"/>
+    <fix pb="122" before="debito rem " tcp="sihi" print="sibi" after=""
+         evidence="Kraken Bodleian p.169 reads &quot;beueficii debito rem sibi acqui-rere&quot;; 1843 &quot;beneficii debitorem sibi acquirere&quot;; TCP i-&gt;t and b-&gt;h; S267b, stage 4, 2026-12-16"/>
+    <fix pb="129" before="he may " tcp="berray" print="betray" after=" it to the Enemy"
+         evidence="Kraken Oxford p.166 and Kraken Bodleian p.176 both read &quot;he may betray it&quot;; TCP and Tesseract read berray. &quot;Hottoman, quest. Ill.&quot; is kept (Illustrium, TCP and Kraken agree); S276, stage 4, 2026-12-16"/>
+    <fix pb="130" before="Barclaius contra " tcp="Monar chom." print="Monarchom." after=" l."
+         evidence="image bod 177 margin: &quot;Monar·/chom.&quot; (hyphen set as a dot) and &quot;à peccato&quot;; &quot;qua competit&quot; already settled (supplement: eam qua competit); S277, stage 4, 2026-12-16"/>
+    <fix pb="141" before="and if he " tcp="stay" print="slay" after=" great Kings"
+         evidence="Kraken Bodleian reads &quot;slay great Kings&quot;, Tesseract &quot;flay&quot; (long s); 1843 &quot;slay&quot;; Ps 136:18 &quot;slew famous kings&quot;; S298, stage 4, 2026-12-16"/>
+    <fix pb="146" before="Ioan. " tcp="Rossens" print="Roffens" after=". De potest"
+         evidence="Kraken Bodleian p.193 margin reads &quot;Ioan. Roffens. De potest. pap. l.2. c.5.&quot;; the same author is &quot;Roffens.&quot; in two other TCP places (Joan. Roffensis); S301, stage 4, 2026-12-16"/>
+    <fix pb="160" before="nis " tcp="faculeas" print="facultas" after=" gubernandi"
+         evidence="image p.195 (scan-1644) margin reads &quot;Belli &amp; pac.&quot;, &quot;omnis facultas&quot;, &quot;defectum fit ca facultate&quot; (&quot;ca&quot; is the print&#x27;s own misprint for ea, 1843 ea, left); &quot;de pro actu privato&quot; is as printed (1843 s; S188, stage 4, 2026-12-16"/>
+    <fix pb="160" before="id " tcp="dosectum" print="defectum" after=" sit"
+         evidence="image p.195 (scan-1644) margin reads &quot;Belli &amp; pac.&quot;, &quot;omnis facultas&quot;, &quot;defectum fit ca facultate&quot; (&quot;ca&quot; is the print&#x27;s own misprint for ea, 1843 ea, left); &quot;de pro actu privato&quot; is as printed (1843 s; S188b, stage 4, 2026-12-16"/>
+    <fix pb="163" before="cut-rhroat" tcp="-;" print="" after=" Cavaliers"
+         evidence="Kraken Bodleian p.208 margin reads &quot;cut-throat-/Cavaliers rai-/sing&quot;: the hyphen is the line-end hyphen; the TCP&#x27;s &quot;-;&quot; is its keying (cut-rhroat-; Cavaliers); the Classic &quot;throat&quot; is already repaired; S197, stage 4, 2026-12-16"/>
+    <fix pb="165" before="Ps. " tcp="757" print="75.7" after="."
+         evidence="Kraken and Tesseract Bodleian read &quot;Ps.75.7.&quot; / &quot;PL. 75. 7&quot;; 1843 &quot;Psal. lxxv. 7&quot;; verse 75:7 &quot;God putteth down one, and setteth up another&quot;; the TCP lost the stops; S198, stage 4, 2026-12-16"/>
+    <fix pb="165" before="" tcp="dister" print="differ" after=""
+         evidence="Kraken Bodleian p.210 reads &quot;Iudges differ gra-/dually&quot; in the margin; TCP &quot;dister&quot; (long s for f); Modern already differ; S199, stage 4, 2026-12-16"/>
+    <fix pb="167" before="de " tcp="desens" print="defens" after=". Mynsing"
+         evidence="image bod 212 margin reads &quot;Zoan. tract.3.de defens. Mynsing. obs.18.cent.5.&quot;; 1843 &quot;de defens.&quot;; TCP s for the print&#x27;s f-with-s-abbreviation; S203, stage 4, 2026-12-16"/>
+    <fix pb="169" before="a Monarch, " tcp="slie" print="she" after=" by the fift"
+         evidence="TCP &quot;slie by the fift Commandement&quot;; sense is plain &quot;she&quot;; Modern already she; S205, stage 4, 2026-12-16"/>
+    <fix pb="172" before="" tcp="sorum" print="forum" after=""
+         evidence="TCP p.172 &quot;sorum Superbi ense&quot;; image (scan 205) reads italic &quot;forum Superbi-ense&quot; (Fuero de Sobrarbe); Bod Tesseract &quot;forums Superbi- enfe&quot;; S152, stage 4, 2026-12-16"/>
+    <fix pb="172" before="Doe whatsoever" tcp="soe" print="see" after=""
+         evidence="TCP &quot;soe&lt;EOL&gt;meth&quot;; image p.173 margin &quot;whatsoever see- / meth good to you, v.10&quot;; Kraken &quot;see- meth&quot;; S158, stage 4, 2026-12-16"/>
+    <fix pb="191" before="" tcp="primo." print="primo," after=""
+         evidence="image (Bod p.236, line &quot;actu / primo, Tyranny is Gods sufficient way&quot;) reads a comma; Bod Kraken &quot;actu primo, Tyranny&quot;; TCP has a stop; Modern reads through; S180, stage 4, 2026-12-16"/>
+    <fix pb="194" before="" tcp="polem" print="palem" after=""
+         evidence="Bod Kraken &quot;princi- palem&quot;; 1843 &quot;principalem&quot;; TCP &quot;princi polem&quot;; S234, stage 4, 2026-12-16"/>
+    <fix pb="198" before="1." tcp="The" print="Th." after="inferiour"
+         evidence="image (scan 231 margin) reads &quot;Th. Sanches de matr. tom.1.l.2.&quot;; Kraken &quot;Tb. Sauches de&quot;; TCP &quot;The Sa•ches&quot;; S239, stage 4, 2026-12-16"/>
+    <fix pb="198" before="" tcp="regalis" print="regulis" after=""
+         evidence="image (scan 231 margin, zoomed): &quot;nulli necessitati ſubjecta, nulliusq; publici juris regulis limita-/tu.&quot; (limita-tu is one word hyphenated; the print&#x27;s own limitatu for limitata is kept as Latin pri; S240b, stage 4, 2026-12-16"/>
+    <fix pb="200" before="Idols, or then to" tcp="sly" print="fly" after=", or suffer"
+         evidence="Kraken p.233 and Bod Kraken read &quot;fly&quot; in both places; 1843 &quot;fly&quot;; TCP long s for f. The Classic uses fly (cf &quot;to pray, or fly&quot; q22); Modern already &quot;flee&quot;; S244, stage 4, 2026-12-16"/>
+    <fix pb="200" before="should either" tcp="sly" print="fly" after="the Kingdome"
+         evidence="Kraken p.233 and Bod Kraken read &quot;fly&quot; in both places; 1843 &quot;fly&quot;; TCP long s for f. The Classic uses fly (cf &quot;to pray, or fly&quot; q22); Modern already &quot;flee&quot;; S244b, stage 4, 2026-12-16"/>
+    <fix pb="202" before="" tcp="Arnisaus" print="Arnisaeus" after=""
+         evidence="image (scan 235) shows italic &quot;Arniſæus&quot; with the ae ligature; TCP and Kraken drop the e; 1843 &quot;Arnisaeus&quot;; Classic q22 spells Arnisaeus; S250, stage 4, 2026-12-16"/>
+    <fix pb="219" before="" tcp="sane" print="sanc" after=""
+         evidence="Bod image p.264 margin: &quot;Sac.ſanc.Maj. c.16.159. Dr. Ferne, Conscience not ſatisfied, Sec.7. p. 28.&quot;; the print reads &quot;not&quot; (kept: Rutherford&#x27;s title); TCP &quot;sane&quot; and drops &quot;7.&quot;; S379, stage 4, 2026-12-16"/>
+    <fix pb="219" before="satisfied," tcp="Sec. p." print="Sec. 7. p." after="28."
+         evidence="Bod image p.264 margin: &quot;Sac.ſanc.Maj. c.16.159. Dr. Ferne, Conscience not ſatisfied, Sec.7. p. 28.&quot;; the print reads &quot;not&quot; (kept: Rutherford&#x27;s title); TCP &quot;sane&quot; and drops &quot;7.&quot;; S379b, stage 4, 2026-12-16"/>
+    <fix pb="224" before="over-awed as they are now." tcp="J" print="I" after="thinke he"
+         evidence="image (scan 257): italic &quot;I thinke he&quot; (italic capital I has the J form); Bod Kraken &quot;I thinke&quot;; the italics running on to &quot;he&quot; are the print&#x27;s own, kept; S383, stage 4, 2026-12-16"/>
+    <fix pb="233" before="" tcp="sut" print="sui" after=""
+         evidence="page image p.233 (img 266) margin note: &quot;propter excellentiam sui officii&quot; (long s); 1843 &quot;sui&quot;; TCP keyed &quot;sut&quot;; S407, stage 4, 2026-12-16"/>
+    <fix pb="240" before="the consequence valid, for the" tcp="founder" print="sounder" after="part may resist"
+         evidence="Bodleian and Kraken &quot;for the sounder part may resist&quot;, 1843 &quot;sounder&quot;; TCP keyed &quot;founder&quot; (long s); Modern already &quot;sounder&quot;; S418, stage 4, 2026-12-16"/>
+    <fix pb="270" before="" tcp="sarc." print="sanc." after=""
+         evidence="page image p.270 (img 299): margin note reads &quot;Sac. sanc. mac. 2 pag 28.&quot; (italic); TCP keyed &quot;sarc.&quot;; &quot;mac.&quot; is the print&#x27;s own (kept). &quot;Arnisaen&quot; is the print&#x27;s abbreviation (italic &quot;Arnisaen de pot; S367, stage 4, 2026-12-16"/>
+    <fix pb="326" before="" tcp="sleeth" print="fleeth" after=""
+         evidence="Bodleian OCR &quot;murtherer self-convicted fleeth from the just power&quot; and &quot;if the murtherer flee&quot;; TCP &quot;sleeth&quot;/&quot;slee&quot; (long s read for f). ALSO: (a) &quot;Rom. 3.&quot; in the print (TCP, Bodleian) must be Rom 13; S361, stage 4, 2026-12-16"/>
+    <fix pb="336" before="omnia jura permittunt in C." tcp="signisicasti." print="significasti." after="Garcias Fortunius"
+         evidence="Bodleian and Kraken &quot;C. significasti.&quot; (with the 1843); TCP keyed &quot;signisicasti&quot; (long s misread as f). ALSO: TCP &quot;pacit&quot; for print &quot;Grotius de jure belli &amp; pacis, l.2&quot; (Bodleian reads pacis): classic; S402, stage 4, 2026-12-16"/>
+    <fix pb="339" before="" tcp="10.1." print="to. 1." after=""
+         evidence="Bodleian &quot;Covar. to.1.par.2.S.1.&quot; (tomus 1); TCP keyed &quot;10.1.&quot;; &quot;m. l. liber homo&quot; is as printed in both (m. is a marginal letter), kept; S406, stage 4, 2026-12-16"/>
+    <fix pb="341" before="put to" tcp="slight" print="flight" after="all them of the valleyes"
+         evidence="image of Oxford copy p.334 (printed 341) reads &quot;put to flight all them of the valleyes&quot; with fl ligature; Bodleian OCR &quot;flight&quot;; TCP keyed &quot;slight&quot;; 1 Chr 12:15 &quot;put to flight&quot;; Modern already &quot;flight; S426, stage 4, 2026-12-16"/>
+    <fix pb="347" before="contra" tcp="a" print="" after="Huzzi-Iahu"
+         evidence="image p.347 (img 340) reads &quot;contra Huzzi-Iabu. the LXX&quot;; TCP keyed &quot;contra a Huzzi-Iahu&quot;; Kraken &quot;contra Huzzi-Iabu&quot;; S433, stage 4, 2026-12-16"/>
+    <fix pb="374" before="seeing" tcp="slight" print="flight" after="of all in that case"
+         evidence="image p.374 (img 367) reads &quot;(seeing flight of all in that case&quot;; fl ligature; Kraken &quot;flight&quot;; TCP &quot;slight&quot;; S511, stage 4, 2026-12-16"/>
+    <fix pb="392" before="" tcp="Father" print="Farther" after=""
+         evidence="margin image p.392 reads &quot;A Farther con-/sideration of/the place&quot;; TCP dropped the r; Modern writes further; S458, stage 4, 2026-12-16"/>
+    <fix pb="400" before="Plutarch. in" tcp="Agos." print="Ages." after="in pris."
+         evidence="Kraken and Bodleian p.400 read &quot;in Ages. in pris.&quot;; TCP read Agos.; &quot;Archidanius&quot; is printed so (TCP, Bodleian, 1843) and is left as printed; S533, stage 4, 2026-12-16"/>
+    <fix pb="401" before="degere" tcp="cum" print="eum" after="qui non sit"
+         evidence="Bodleian p.401 reads &quot;degere eum qui non sit&quot;; Kraken &quot;euns&quot;; TCP keyed e as c. Other items: &quot;counsel&quot; period spelling, &quot;policitus&quot; and &quot;mea&quot; printed so (TCP, Bodleian, 1843) kept; see S535b for futur; S535, stage 4, 2026-12-16"/>
+    <fix pb="405" before="" tcp="inferiou r" print="inferiour" after=""
+         evidence="Tesseract p.414 prints &quot;an inferiour Magistrate&quot;; the TCP split the word; Modern inferior; S539, stage 4, 2026-12-16"/>
+    <fix pb="414" before="" tcp="desens. sid." print="defens. fid." after=""
+         evidence="margin image p.405: &quot;L.3. defens. fid. Orth. c.3. n.2,3.&quot;; TCP read the f as long s; S469, stage 4, 2026-12-16"/>
+    <fix pb="412" before="that is Protestants as" tcp="the" print="they" after="expone it,"
+         evidence="Bodleian p.412 and 1843 read &quot;as they expone it&quot;; TCP the; S474, stage 4, 2026-12-16"/>
+    <fix pb="449" before="" tcp="Gabernatores" print="Gubernatores" after=""
+         evidence="image p.436 prints &quot;Gubernatores&quot;; Kraken and 1843 same; TCP and Bodleian OCR a; S589, stage 4, 2026-12-16"/>
+    <fix pb="450" before="decreto patrum, quod" tcp="summa orat" print="summae erat" after="potestatis"
+         evidence="Kraken &quot;summae erat&quot;, Bodleian &quot;summæ erat&quot;, 1843 &quot;summae&quot;; TCP summa orat; S591, stage 4, 2026-12-16"/>
+    <fix pb="451" before="" tcp="Reipublica" print="Reipublicae" after=""
+         evidence="Kraken and Bodleian print Reipublicæ; 1843 reipublicae; TCP dropped the ae; S592, stage 4, 2026-12-16"/>
+    <fix pb="451" before="" tcp="Saerificulorum" print="Sacrificulorum" after=""
+         evidence="Bodleian p.451 and 1843 read Sacrificulorum; TCP keyed c as e; S593, stage 4, 2026-12-16"/>
+    <fix pb="451" before="" tcp="regnistatum" print="regni statum" after=""
+         evidence="Bodleian &quot;totius regni statum&quot; and 1843; the TCP joined the words; S595, stage 4, 2026-12-16"/>
+    <fix pb="466" before="" tcp="Cleer," print="Cicer," after=""
+         evidence="Image p.466 (printed) reads italic &quot;Cicer,&quot; (Tesseract &quot;Cicer,&quot;, Kraken &quot;Cieer&quot;); TCP keyed &quot;Cleer&quot;; 1843 &quot;Cicero&quot;; Cicero De officiis 1.41 sense; S508, stage 4, 2026-12-16"/>
+    <fix pb="257" before="" tcp="Cornel," print="Cornel." after=""
+         evidence="Both Krakens read &quot;Cornel. à Lapide.&quot; (Tesseract same); TCP keyed a comma; Modern has Cornelius à Lapide; S339, stage 4, 2026-12-16"/>
+    <fix pb="326" before="" tcp="slee." print="flee." after=""
+         evidence="Bodleian OCR &#x27;if the murtherer flee&#x27;; TCP long s read for f; S361c, stage 4, 2026-12-16"/>
+    <fix pb="336" before="" tcp="pacit" print="pacis" after=""
+         evidence="Bodleian &#x27;de jure belli &amp; pacis&#x27;; TCP pacit; S402b, stage 4, 2026-12-16"/>
+  </corrections>
+</supplement>

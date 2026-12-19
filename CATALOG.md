@@ -1,4 +1,4 @@
-# Freely Given Books: release 2026.12.12.2
+# Freely Given Books: release 2026.12.18
 
 Get it: `git clone --recursive -b stable https://github.com/freely-given-books/books.git`, then `./fgb build`.
 
@@ -22,7 +22,7 @@ git diff --stat <author>/<book>/vN stable -- books/<author>/<book>   # that edit
 sha256sum -c SHA256SUMS                                         # the downloads
 ```
 
-Built with colophon 0.84.0.
+Built with colophon 0.87.0.
 
 | Book | Author | Edition | Version | Signed off |
 | --- | --- | --- | --- | --- |
@@ -34,6 +34,8 @@ Built with colophon 0.84.0.
 | [All of Grace (Modern English)](#all-of-grace-modern-english) | Charles Spurgeon | Modern English | v2 | 2026-11-22 |
 | [Morning and Evening](#morning-and-evening) | Charles Spurgeon | Classic | v1 | 2026-12-07 |
 | [Morning and Evening](#morning-and-evening) | Charles Spurgeon | Modern English | v1.1 (between Lulu revisions) | 2026-12-12 |
+| [On Simony](#on-simony) | Jan Hus | Classic | v1 | 2026-12-18 |
+| [On Simony (Modern English)](#on-simony-modern-english) | Jan Hus | Modern English | v1 | 2026-12-18 |
 | [Grace Abounding to the Chief of Sinners](#grace-abounding-to-the-chief-of-sinners) | John Bunyan | Classic | v3.1 (between Lulu revisions) | 2026-12-11 |
 | [Grace Abounding to the Chief of Sinners (Modern English)](#grace-abounding-to-the-chief-of-sinners-modern-english) | John Bunyan | Modern English | v2 | 2026-11-22 |
 | [The Pilgrim's Progress](#the-pilgrims-progress) | John Bunyan | Classic | v17 | 2026-11-27 |
@@ -56,6 +58,8 @@ Built with colophon 0.84.0.
 | [The Death of Death in the Death of Christ (Modern English)](#the-death-of-death-in-the-death-of-christ-modern-english) | John Owen | Modern English | v2 | 2026-12-08 |
 | [The Mortification of Sin](#the-mortification-of-sin) | John Owen | Classic | v4.1 (between Lulu revisions) | 2026-12-11 |
 | [The Mortification of Sin (Modern English)](#the-mortification-of-sin-modern-english) | John Owen | Modern English | v1 | 2026-11-22 |
+| [On Simony](#on-simony) | John Wyclif | Classic | v1 | 2026-12-18 |
+| [On Simony (Modern English)](#on-simony-modern-english) | John Wyclif | Modern English | v1 | 2026-12-18 |
 | [A Surprising Work of God](#a-surprising-work-of-god) | Jonathan Edwards | Classic | v1.1 (between Lulu revisions) | 2026-12-05 |
 | [A Surprising Work of God (Modern English)](#a-surprising-work-of-god-modern-english) | Jonathan Edwards | Modern English | v1 | 2026-12-05 |
 | [Religious Affections](#religious-affections) | Jonathan Edwards | Classic | v1.1 (between Lulu revisions) | 2026-12-11 |
@@ -66,6 +70,8 @@ Built with colophon 0.84.0.
 | [The Bruised Reed and Smoking Flax (Modern English)](#the-bruised-reed-and-smoking-flax-modern-english) | Richard Sibbes | Modern English | v1 | 2026-12-05 |
 | [The Glorious Feast of the Gospel](#the-glorious-feast-of-the-gospel) | Richard Sibbes | Classic | v16.1 (between Lulu revisions) | 2026-12-11 |
 | [The Glorious Feast of the Gospel (Modern English)](#the-glorious-feast-of-the-gospel-modern-english) | Richard Sibbes | Modern English | v1 | 2026-11-22 |
+| [Lex, Rex](#lex-rex) | Samuel Rutherford | Classic | v1 | 2026-12-18 |
+| [Lex, Rex (Modern English)](#lex-rex-modern-english) | Samuel Rutherford | Modern English | v1 | 2026-12-18 |
 | [The Crook in the Lot](#the-crook-in-the-lot) | Thomas Boston | Classic | v3 | 2026-11-27 |
 | [The Crook in the Lot (Modern English)](#the-crook-in-the-lot-modern-english) | Thomas Boston | Modern English | v2 | 2026-11-27 |
 | [Precious Remedies Against Satan’s Devices](#precious-remedies-against-satans-devices) | Thomas Brooks | Classic | v3.1 (between Lulu revisions) | 2026-12-11 |
@@ -115,6 +121,7 @@ The 1700 printing in modern spelling and grammar, with translations of the Latin
 - version v7: tag `anonymous/the-anatomy-of-simon-magus/v7`, signed off 2026-11-03 by Courtney
 - template: fgbooks 0.14.0
 - print: Lulu revision 7 of this paperback
+- changed since this sign-off and not signed off again: this release carries the signed version, built from its tag
 - source: EEBO-TCP A25330: The Anatomy of Simon Magus, or, The Sin of Simony Laid Open (London, Charles Brome, 1700) <https://github.com/textcreationpartnership/A25330>, `source/A25330.tcp.xml` (sha256 `3a437401c8512841…`)
 - files: `the-anatomy-of-simon-magus-v7.pdf`, `the-anatomy-of-simon-magus-v7-cover.pdf`, `the-anatomy-of-simon-magus-v7-cover-front.png`, `the-anatomy-of-simon-magus-v7.epub`, `the-anatomy-of-simon-magus-v7-reader.html`, `the-anatomy-of-simon-magus-v7-compare.html`, `the-anatomy-of-simon-magus-v7-cover-back.webp`, `the-anatomy-of-simon-magus-v7-cover-spine.webp`, `the-anatomy-of-simon-magus-v7-cover-front.webp`
 
@@ -234,6 +241,39 @@ Tools: the folder as at v1; the ebook as colophon 0.84.0 builds it (morning-and-
 
 Print: the same as v1, page for page (Lulu revision 1).
 - files: `morning-and-evening-v1-cover-modern-front.png`, `morning-and-evening-v1.1-modern.epub`, `morning-and-evening-v1-cover-vol-1-modern.pdf`, `morning-and-evening-v1-cover-vol-2-modern.pdf`, `morning-and-evening-v1-vol-1-modern.pdf`, `morning-and-evening-v1-vol-2-modern.pdf`, `morning-and-evening-v1.1-modern-reader.html`, `morning-and-evening-v1.1-modern-daily.html`, `morning-and-evening-v1-cover-vol-1-modern-back.webp`, `morning-and-evening-v1-cover-vol-1-modern-spine.webp`, `morning-and-evening-v1-cover-vol-1-modern-front.webp`, `morning-and-evening-v1-cover-vol-2-modern-back.webp`, `morning-and-evening-v1-cover-vol-2-modern-spine.webp`, `morning-and-evening-v1-cover-vol-2-modern-front.webp`
+
+## On Simony
+
+Jan Hus's Czech treatise On Simony (1413), with our own English translation: the Czech of Václav Novotný's edition (1907), transcribed and checked word by word against the printed page, and a new translation into modern English with Novotný's notes and our own, every note checked against a source.
+
+- folder: `books/jan-hus/hus-on-simony`
+- version v1: tag `jan-hus/hus-on-simony/v1`, signed off 2026-12-18 by Courtney
+- template: fgbooks 0.14.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription of Mistr Jan Hus, O svatokupectví, ed. Václav Novotný (Prague: J. Otto, 1907), pp. 3-156 (CC0): begun from the Simony Reading Room's transcription and corrected word by word against the page images and then read a second time in full (about 2,130 corrections, with two OCR readings of the scan as witnesses), Novotný's section letters as each chapter's divisions. Method: source/SOURCES.md <https://simony.sellingjesus.org/d/hus-simony.pdf>, `source/o-svatokupectvi-1907.thml.xml` (sha256 `a1042bc4d541bbdc…`)
+- witness: The Simony Reading Room (Conley Owens): a Czech transcription and an English translation of O svatokupectví, both public domain by its author's wish; the transcription was the starting text of ours, the translation a cross-check of ours, chapter by chapter <https://simony.sellingjesus.org/readings>
+- witness: Mistra Jana Husi Sebrané spisy české, ed. K. J. Erben, vol. 1 (Prague, 1865): an earlier edition, consulted at hard places <https://archive.org/details/sebranespisyesk01husjuoft>
+- files: `hus-on-simony-v1-cover-front.png`, `hus-on-simony-v1-cover.pdf`, `hus-on-simony-v1-on-simony.epub`, `hus-on-simony-v1-on-simony.pdf`, `hus-on-simony-v1-on-simony-reader.html`, `hus-on-simony-v1-on-simony-compare.html`, `hus-on-simony-v1-on-simony-parallel.html`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 32,157 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 12 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## On Simony (Modern English)
+
+Our English translation of Jan Hus's On Simony (1413) from the Old Czech of Václav Novotný's edition (1907), in modern English: Scripture from the Berean Standard Bible, Novotný's section letters, his notes and our own explanatory notes in the footnotes, every note checked against a source.
+
+- folder: `books/jan-hus/hus-on-simony`
+- version v1: tag `jan-hus/hus-on-simony/modern/v1`, signed off 2026-12-18 by Courtney
+- template: fgbooks 0.14.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (jan-hus/hus-on-simony/v1).
+- files: `hus-on-simony-v1-cover-modern-front.png`, `hus-on-simony-v1-cover-modern.pdf`, `hus-on-simony-v1-on-simony-modern.epub`, `hus-on-simony-v1-on-simony-modern.pdf`, `hus-on-simony-v1-on-simony-modern-reader.html`, `hus-on-simony-v1-cover-modern-back.webp`, `hus-on-simony-v1-cover-modern-spine.webp`, `hus-on-simony-v1-cover-modern-front.webp`
 
 ## Grace Abounding to the Chief of Sinners
 
@@ -390,6 +430,7 @@ Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (
 - version v1.2: tag `john-calvin/institutes-of-the-christian-religion/v1.2`, signed off 2026-12-05 by Courtney
 - template: fgbooks 0.14.0
 - print: Lulu revision 1 of this paperback
+- changed since this sign-off and not signed off again: this release carries the signed version, built from its tag
 - a point version: an improved ebook after Lulu revision 1; the print PDFs are that revision's (v1, built from its tag)
 - sign-off note: Print: changed since v1.1 (institutes-vol-2.pdf: 26 page(s) differ: 23, 24, 30, 32, 33, 34, 48, 53, 54, 89, 105, 108 ...; institutes-vol-4.pdf: 19 page(s) differ: 134, 172, 173, 178, 180, 237, 247, 253, 258, 260, 261, 262 ...; institutes-vol-5.pdf: 19 page(s) differ: 27, 36, 41, 44, 48, 73, 108, 123, 156, 169, 172, 180 ...; institutes-vol-6.pdf: 12 page(s) differ: 24, 51, 57, 91, 121, 157, 167, 173, 192, 197, 208, 223); not a Lulu revision.
 - source: CCEL ThML: John Calvin, Institutes of the Christian Religion, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845): the text <https://www.ccel.org/ccel/c/calvin/institutes.xml>, `source/institutes.thml.xml` (sha256 `d7995178c1fe1723…`)
@@ -416,6 +457,7 @@ Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (
 - template: fgbooks 0.14.0
 - print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
 - its text follows the Classic v1.2
+- changed since this sign-off and not signed off again: this release carries the signed version, built from its tag
 - sign-off note: Based on: the Classic v1.2 (john-calvin/institutes-of-the-christian-religion/v1.2).
 - files: `institutes-of-the-christian-religion-v1-institutes-vol-1-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-2-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-3-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-4-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-5-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-6-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-1-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-2-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-3-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-4-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-5-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-6-modern.epub`, `institutes-of-the-christian-religion-v1-institutes-vol-1-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-2-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-3-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-4-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-5-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-6-modern-reader.html`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-front.webp`
 
@@ -626,6 +668,39 @@ Owen's Of the Mortification of Sin in Believers from the second edition (London,
 - sign-off note: Based on: the Classic v4 (john-owen/the-mortification-of-sin/v4).
 - files: `the-mortification-of-sin-v1-modern.pdf`, `the-mortification-of-sin-v1-cover-modern.pdf`, `the-mortification-of-sin-v1-cover-modern-front.png`, `the-mortification-of-sin-v1-modern.epub`, `the-mortification-of-sin-v1-modern-reader.html`, `the-mortification-of-sin-v1-cover-modern-back.webp`, `the-mortification-of-sin-v1-cover-modern-spine.webp`, `the-mortification-of-sin-v1-cover-modern-front.webp`
 
+## On Simony
+
+Wyclif's Latin treatise On Simony (c. 1379-80), with our own English translation: the Latin of the Wyclif Society's edition (1898), transcribed and checked word by word against the printed page, and a new translation into modern English with the 1898 editors' side-notes and source notes and our own explanatory notes.
+
+- folder: `books/john-wyclif/wyclif-on-simony`
+- version v1: tag `john-wyclif/wyclif-on-simony/v1`, signed off 2026-12-18 by Courtney
+- template: fgbooks 0.14.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription of Iohannis Wyclif Tractatus de simonia, ed. Herzberg-Fränkel and Dziewicki (London: Wyclif Society, 1898), pp. 1-113 (CC0): begun from the Simony Reading Room's transcription and corrected word by word against the page images and then read a second time in full (about 1,220 corrections and the print's italics, with two OCR readings of the scan as witnesses), the 1898 English side-notes set as each chapter's headings. Method: source/SOURCES.md <https://archive.org/details/iohanniswycliftr16wycl>, `source/de-simonia-1898.thml.xml` (sha256 `511e8590889cd2c8…`)
+- witness: The Simony Reading Room (Conley Owens): a Latin transcription and an English translation of De simonia, both public domain by its author's wish; the transcription was the starting text of ours, the translation a cross-check of ours, chapter by chapter <https://simony.sellingjesus.org/readings>
+- witness: The 1898 scan's own OCR (archive.org text layer) and our Tesseract (Latin) reading of the same pages: witnesses in the word-by-word check <https://archive.org/details/iohanniswycliftr16wycl>
+- files: `wyclif-on-simony-v1-cover-front.png`, `wyclif-on-simony-v1-cover.pdf`, `wyclif-on-simony-v1-on-simony.epub`, `wyclif-on-simony-v1-on-simony.pdf`, `wyclif-on-simony-v1-on-simony-reader.html`, `wyclif-on-simony-v1-on-simony-compare.html`, `wyclif-on-simony-v1-on-simony-parallel.html`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 30,692 printed words; 99.4% as printed
+- changed in form only (spelling, case, punctuation): 185 words (0.6%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## On Simony (Modern English)
+
+Our English translation of Wyclif's On Simony (c. 1379-80) from the Latin of the Wyclif Society's edition (1898), in modern English: Scripture from the Berean Standard Bible, the 1898 editors' side-notes as headings, their identifications of Wyclif's sources and our own explanatory notes in the footnotes, every note checked against a source.
+
+- folder: `books/john-wyclif/wyclif-on-simony`
+- version v1: tag `john-wyclif/wyclif-on-simony/modern/v1`, signed off 2026-12-18 by Courtney
+- template: fgbooks 0.14.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (john-wyclif/wyclif-on-simony/v1).
+- files: `wyclif-on-simony-v1-cover-modern-front.png`, `wyclif-on-simony-v1-cover-modern.pdf`, `wyclif-on-simony-v1-on-simony-modern.epub`, `wyclif-on-simony-v1-on-simony-modern.pdf`, `wyclif-on-simony-v1-on-simony-modern-reader.html`, `wyclif-on-simony-v1-cover-modern-back.webp`, `wyclif-on-simony-v1-cover-modern-spine.webp`, `wyclif-on-simony-v1-cover-modern-front.webp`
+
 ## A Surprising Work of God
 
 Edwards's three writings on the revival in New England, 1737-1743, in one book and in modern spelling: A Faithful Narrative, from our own transcription of the third edition (Boston, 1738); The Distinguishing Marks, from the Evans-TCP transcription of its 1741 Boston printing; and his 1743 letter to Prince on the revival at Northampton, from our own transcription of its first printing in The Christian History (Boston, 1744).
@@ -835,6 +910,42 @@ Sibbes's sermons on Isaiah 25:6-9 from the first edition (1650), in modern spell
 - its text follows the Classic v16
 - sign-off note: Based on: the Classic v16 (richard-sibbes/the-glorious-feast-of-the-gospel/v16).
 - files: `the-glorious-feast-of-the-gospel-v1-modern.pdf`, `the-glorious-feast-of-the-gospel-v1-cover-modern.pdf`, `the-glorious-feast-of-the-gospel-v1-cover-modern-front.png`, `the-glorious-feast-of-the-gospel-v1-modern.epub`, `the-glorious-feast-of-the-gospel-v1-modern-reader.html`, `the-glorious-feast-of-the-gospel-v1-cover-modern-back.webp`, `the-glorious-feast-of-the-gospel-v1-cover-modern-spine.webp`, `the-glorious-feast-of-the-gospel-v1-cover-modern-front.webp`
+
+## Lex, Rex
+
+Samuel Rutherford's Lex, Rex (London, 1644), forty-four Questions on the power of kings and the rights of the people; in modern spelling from the EEBO-TCP transcription of the 1644 printing (Thomason copy), checked against page images of the Oxford copy and the 1843 Edinburgh reprint, with the Oxford copy's fuller errata list applied.
+
+- folder: `books/samuel-rutherford/lex-rex`
+- version v1: tag `samuel-rutherford/lex-rex/v1`, signed off 2026-12-18 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- source: EEBO-TCP A57975: Lex, Rex (London, John Field, 7 October 1644; Wing R2386; Thomason copy) <https://github.com/textcreationpartnership/A57975>, `source/A57975.tcp.xml` (sha256 `9958a32bcd6f0628…`)
+- source: The transcription's keying slips corrected to the 1644 page (135 places), each read on the page images (the TCP file untouched; the illegible places are read in source/gaps.py) <https://archive.org/details/lexrexlawandpri00maxwgoog>, `source/A57975.supplied.xml` (sha256 `a245f80a1488f9ba…`)
+- witness: The 1644 printing, the Oxford copy (Google scan, archive.org): local OCR (Kraken and Tesseract) collated with the TCP; it lacks about 26 pages, which the Bodleian copy below supplies <https://archive.org/details/lexrexlawandpri00maxwgoog>
+- witness: The 1644 printing, the same Oxford copy in the Bodleian's complete scan (the second issue, with the 18-line errata): the missing pages and the gaps on them read here; its leaf pp. 154-155 and 376-377 is missing in every scan found, so those pages rest on the TCP and the 1843 reprint <https://purl.ox.ac.uk/uuid/1b7f8381616947fd937cb918792e19d0>
+- witness: Lex, Rex, or The Law and the Prince (Edinburgh, 1843 reprint): a third witness for the collation, the gaps and the two missing leaves <https://archive.org/details/lexrexorlawprinc00ruth>
+- files: `lex-rex-v1-cover-front.png`, `lex-rex-v1-cover.pdf`, `lex-rex-v1.epub`, `lex-rex-v1.pdf`, `lex-rex-v1-reader.html`, `lex-rex-v1-compare.html`, `lex-rex-v1-cover-back.webp`, `lex-rex-v1-cover-spine.webp`, `lex-rex-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 218,416 printed words; 87.1% as printed
+- changed in form only (spelling, case, punctuation): 27,324 words (12.5%)
+- grammar modernized (hath -> has, thou -> you): 17 words (0.0%)
+- changed in wording (emendations): 810 words (0.4%); 148 words added, 400 removed
+- gaps in the transcription: 1156, 1156 restored, 0 left open
+- notes: 0 added by the editor, 2 printed notes left out
+
+## Lex, Rex (Modern English)
+
+Samuel Rutherford's Lex, Rex (London, 1644), forty-four Questions on the power of kings and the rights of the people; in modern spelling from the EEBO-TCP transcription of the 1644 printing (Thomason copy), checked against page images of the Oxford copy and the 1843 Edinburgh reprint, with the Oxford copy's fuller errata list applied.
+
+- folder: `books/samuel-rutherford/lex-rex`
+- version v1: tag `samuel-rutherford/lex-rex/modern/v1`, signed off 2026-12-18 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (samuel-rutherford/lex-rex/v1).
+- files: `lex-rex-v1-cover-modern-front.png`, `lex-rex-v1-cover-modern.pdf`, `lex-rex-v1-modern.epub`, `lex-rex-v1-modern.pdf`, `lex-rex-v1-modern-reader.html`, `lex-rex-v1-cover-modern-back.webp`, `lex-rex-v1-cover-modern-spine.webp`, `lex-rex-v1-cover-modern-front.webp`
 
 ## The Crook in the Lot
 

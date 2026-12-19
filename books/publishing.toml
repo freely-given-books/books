@@ -314,3 +314,37 @@ description = "Owen's treatise on the Sabbath, written for his commentary on Heb
 year = 1649
 description = "Thomas Shepard of Cambridge, New England, on the fourth commandment, in numbered theses first preached as sermons to his congregation. He argues that a seventh part of our time is owed to God by a moral and perpetual law, not a ceremony of Moses; that the Sabbath was rightly changed to the first day of the week, the Lord's day of Christ's resurrection; that the day begins at evening; and how it is to be kept holy. Along the way he takes up whether the moral law is a rule of life to the believer, against the antinomians of his day.\n\nThe 1650 London printing, with the 1649 first printing deciding its misprints."
 note = "New author on the site: Thomas Shepard (1605-1649), pastor at Cambridge, Massachusetts. The text is the 1650 octavo, the EEBO-TCP transcription checked against its page images, with the 1649 first printing as the witness for misprints."
+
+["samuel-rutherford/lex-rex"]
+ready = { date = "2026-12-18", commit = "a7c74545" }
+year = 1644
+description = "Samuel Rutherford's argument, in forty-four Questions, against the royalist claim that a king is above the law. He holds that government is from God and the law of nature, but that the king is made by the people and is bound to them by oath and covenant. His power is therefore limited, and subjects and the Estates may lawfully defend themselves by arms against the king's violence. Much of it answers a prelate who wrote for the king's absolute power.\n\nThe 1644 London printing."
+
+["john-wyclif/wyclif-on-simony"]
+ready = { date = "2026-12-18", commit = "a7c74545" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 1380
+description = "Wyclif's treatise against simony, the buying and selling of spiritual things, in his own Latin: the Wyclif Society's text of 1898, transcribed and checked against the printed page."
+paperback = false
+
+["john-wyclif/wyclif-on-simony/modern"]
+ready = { date = "2026-12-18", commit = "a7c74545" }
+# the English translation's own description; year as the book's (written c. 1379-80)
+description = "John Wyclif on simony, the buying and selling of spiritual things, newly translated from his Latin: why it is heresy, how it enters by the door of every church office, and how pope, bishops, lords and patrons must root it out."
+
+["jan-hus/hus-on-simony"]
+ready = { date = "2026-12-18", commit = "a7c74545" }
+# a translated book (EDITION-RULES.md section 8): this is the Czech original, on the site and as a PDF, not printed
+year = 1413
+description = "Jan Hus's treatise against simony, the buying and selling of spiritual things, in his own Czech: Václav Novotný's text of 1907, transcribed and checked against the printed page."
+paperback = false
+
+["jan-hus/hus-on-simony/modern"]
+ready = { date = "2026-12-18", commit = "a7c74545" }
+# the English translation's own description; year as the book's
+description = "Jan Hus on simony, the buying and selling of spiritual things, newly translated from his Czech: what heresy is, how pope, bishops, priests, monks and lords trade in holy things, and why what was freely received must be freely given."
+
+["samuel-rutherford/lex-rex/modern"]
+ready = { date = "2026-12-18", commit = "a7c74545" }
+# the Modern English edition's own (the Classic's names the 1644 printing as transcribed); year as the book's
+description = "Samuel Rutherford's Lex, Rex in modern English: his argument, in forty-four Questions, that the king is under the law, made by the people and bound to them by covenant, and that subjects may lawfully defend themselves against a king's violence. Brought into today's words from the 1644 London printing."
