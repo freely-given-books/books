@@ -271,11 +271,8 @@ site, clean, print and epub only.)
 - **Steps:**
   1. A runs `./fgb release --check` (every gate, without signing) and posts on the Signing card:
      the units to sign, whole or point version and why, and the exact commands in order (books
-     before the volumes made from them). It also asks, per unit, whether the wording is final
-     enough to record: books.freely.giving makes an audiobook only of an edition sent with
-     `"audioReady": true`, and every later text change means re-recording (card #236). On E's yes,
-     A sets `audio_ready = true` for that unit in `books/publishing.toml` (outside the book
-     folders, so no re-sign); otherwise it stays false.
+     before the volumes made from them). It does **not** ask about audio: no edition is marked ready
+     for audio at sign-off (D-124). `audio_ready` stays false.
   2. E runs `./fgb release sign BOOK [--modern] [--point]` (or `./release`).
 - **Decides:** E signs; C gates. A never cuts sign-off tags.
 - **Exit gate:** [auto] `run_gates` passes: record, site, clean, report, verify, print (Lulu
@@ -312,6 +309,10 @@ this book until it gets enough errors that it gets a worthy update", ebooks incl
   the book folders: no re-sign), and A commits it in a small PR. Only a signed edition can be locked.
   A locked edition is **ready for audio**: site.json sends `"audioReady": true` from the next release
   (so lock before sending Michael a book to record).
+- **Shake-out month (D-124):** an edition is locked for audio only after at least a month since its
+  signing with no blunder found in it (books.freely.giving re-records after any text change, so the
+  text must have proved stable first). A asks E about the lock per edition when its month is up;
+  a blunder found inside the month is fixed by a point version and the month starts again.
 - **While locked:** `./fgb release` shows "locked since DATE (N pending edits)"; `sign` refuses it,
   whole or point version; a release carries its last signed version (frozen files), as before. A fix
   found meanwhile (a reader's note, a proofread, a rule change by flow B) goes into
