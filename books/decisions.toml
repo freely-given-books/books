@@ -1137,3 +1137,17 @@ check = ""
 back_apply = "none"
 pending = []
 note = "Fact check: work/hus-svatokupectvi/review/fact-check.md (22 fixed or trimmed). ch6 *s tistami* = 'fathers-in-law' is our uncertain reading, said so in the note."
+
+[[decision]]
+id = "D-124"
+date = 2026-12-18
+by = "editor"
+scope = "all"
+edition = "both"
+rule = "No edition is marked ready for audio at sign-off. Each signed edition gets a shake-out month: at least a month after signing with no blunder found, then (and after its print is made) it may be locked and sent for audio. A blunder found inside the month restarts it."
+source = "the editor 2026-12-18, signing Wyclif/Hus On Simony and Lex, Rex: 'I want to ensure a stable book by giving it a month to shake out ... can I go a month without magically finding some blunder?'"
+doc = "PROCESS.md stage 9 step 1; stage 10 Lock"
+check = ""
+back_apply = "none"
+pending = []
+note = "So far the editor has read Christian Economy Modern in full and found nothing."
