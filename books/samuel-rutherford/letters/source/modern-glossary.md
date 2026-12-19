@@ -197,7 +197,7 @@ that sense, and list it in the reply. The brief's examples "wot", "ken", "gar", 
 | dyvour(s), dyvour-bill (27, 22) | debtor(s), bankrupt(s) by sense; dyvour-bill → bankrupt's bill |
 | feckless (27, 24) | worthless, feeble, useless |
 | moe (= more) (29, 27) | more |
-| watered, overguilded (plated) (12 *, 11) | plated, gilded |
+| watered (of metal), watered over, over-watered, overguilded (12 *, 11) | plated (brass, copper), gilded (chains, a cross, arrows "watered over" with consolations, love); but plain "watered with" comforts / consolations is irrigation and stays **watered** (stage 3: CCCXXXII "his own cross, watered with consolations", Bonar "watered with consolation") |
 | bud (= bribe) (26 *, 25) | bribe |
 | caution, cautioner, cautionry (25 *, 21) | surety, guarantor, suretyship |
 | compear, compearance (22, 19) | appear (in court), appearance |
@@ -278,7 +278,7 @@ that sense, and list it in the reply. The brief's examples "wot", "ken", "gar", 
 | souple (1, 1) | supple |
 | fire-flaught (1, 1) | flash of lightning |
 | browden (1, 1) | fond of |
-| sicker (1, 1) | firm, sure |
+| sicker (1, 1) | the one hit (CVII, "many a whole soul is in heaven, which was sicker than ye are") is the comparative of sick (Christ splints broken arms and legs next): kept "sicker"; Scots sicker (= sure) does not occur (stage 3) |
 
 Also by sense, from Bonar's glossary (`bonar-counts.tsv` has the counts): **affect** (= love, desire) → love, long for;
 **ado** → business, trouble; **back** (v.) → support, help on; **band**, "take band with" → bond, unite with; **beguile**
@@ -380,7 +380,7 @@ are undercounted). Decide by sense in each place.
 | put off (4) | **disown**, **put away** by sense |
 | fall to (4) | **set to**, **begin** |
 | espousals (2) | **betrothal** |
-| transportation(s) (2) | **rapture(s)**, **being carried away** |
+| transportation(s) (2) | **rapture(s)**, **being carried away**; a minister's removal to another charge → **transfer** (stage 3) |
 | husbandry (2) | **farm**, **cultivated field** |
 | desert (2) (= deserving) | **deserving**, **merit** |
 | convenient (2) | **fitting** |
@@ -465,7 +465,7 @@ the drafter lists each as a Classic suspect (stage 4 settles them on the page im
   card #282 option 1): one bracket per sentence in the long passage. "id est" → no bracket (dictionary Latin), as
   "etc." Where he translates it himself, nothing is added. Copy Latin and Greek **exactly**, accents included; list a
   suspected misprint, do not mend it.
-- **The Latin poem** *Ad Lectorem in Epistolas* (front matter, 16 couplets): the Latin stays as printed; after each
+- **The Latin poem** *Ad Lectorem in Epistolas* (front matter, 8 couplets, 16 lines): the Latin stays as printed; after each
   couplet, in the same block as its second line, our plain English rendering of the couplet in square brackets.
   Not verse of ours, not rhymed.
 - **Verse in the letters:** none found in Parts I-II. A hymn or psalm verse he quotes keeps its printed wording
@@ -493,6 +493,32 @@ the drafter lists each as a Classic suspect (stage 4 settles them on the page im
   kirk" (one hit) is unidentified: keep "Casfarne" and list it. Zion / Sion → **Zion**; Babylon, Rome kept.
 - Biblical names in the BSB's form (Elias → Elijah, Esay → Isaiah).
 
+### The names list (stage 3, 2026-12-19: one form each, applied to every head and body by `letters-coordinator-edits.py`)
+
+Places in today's spelling where only the spelling differs; families and persons as Bonar spells them where there is
+no modern form. The heads keep the Classic's capitals and italics; only the spelling is changed. The script's last
+check finds no head or body with a replaced form.
+
+| One form | Replaced forms (Classic or drafters) |
+|---|---|
+| **Earlstoun** (the laird, Alexander Gordon of Earlstoun, elder and younger; the Lady Earlstoun) | Earlestoun, Earlestown, Earlston (Bonar) |
+| **Kilconquhar** (the Lady Kilconquhar) | Kilconqhuair, Kilconquhair (Bonar at CCLXI) |
+| **Fullerton** (William, Provost of Kirkcudbright; Grizzel; Margaret) | Fullartoun, Fullertown, Fullarton |
+| **William Rigg of Athernie** | Rig, Rigge (Bonar mostly); Athernie kept (Bonar; today's Aithernie not confirmed) |
+| **Loudoun** (my Lord Loudoun) | Lowdoun, Lowdon, Loudon (Bonar) |
+| **Balmerino** (my Lord Balmerino) | Balmerinoch |
+| **Carsluith** (the laird) | Carsluth |
+| **Cassencarie** (the laird) | Cassincarry, Cassincarrie (Bonar) |
+| **Hugh Mackail** | Mc Kail, M'Kail, M’Kail |
+| **Marion M’Naught** (curly ’ always) | Mc Knaught, McKnaught, M'Naught |
+| **Cardoness** (John Gordon, elder and younger; the Lady) | Card nes, Cardonness |
+| **Carleton** (the laird and the Lady) | Carletoun, Carletown, Carlestoun |
+| Robert Cunningham, George Gillespie, James and William Guthrie, Robert and William Glendinning, William Dalgleish, John Fergushill, Matthew Mowat, Thomas Wylie, John Fenwick, Fulk Ellis, Agnes Macmath, Jean Macmillan, Jonet and Thomas Macculloch, Sibylla and James Macadam, Alexander Colville, John Laurie, John Fleming, Ephraim Melvin, Thomas Garven, John and Patrick Carsen, James Bautie, Margaret Ballantine, Robert Lennox of Disdove, George Dunbar, John Scot at Oxnam, Traill, John Stuart (Provost of Ayr), Robert and Henry Stuart, Sir James Stewart (a different man) | as Bonar (Cunyngame, Gillespy, Guthry, Glendining, Dalglish, Fer Gushill, Mathew, Wily, Fennick, Elis, McMath, Mc Millan, McCulloch, Mc Adam, Colvill, Lawry, Fleeming, Bauty, Balantine, Lenno x, Dumbar, Oxname, Trail) |
+| the Lady Busbie, Hallihill, Largirie, Dungueich, Kaskeberry, Gaitgirth, Robertland, Rowallan, Fingask, Culross, Ardross, Cally, Moncrieff, Knockgray, Knockbrex, Rusco, Whitepark, Roberton, Garloch, Nether Ardwell | as Bonar (Busby, Halhill, Largiry, Dungueigh, Caskiberry, Rovvaland, Moncriefe, Knokbrex, Risco, White park, Robertown, Garlock); today's Gadgirth, Aithernie, Caskieberran not used (not sure they are the same places) |
+| Cramond, Uxbridge, Girthon, Anwoth, Kilmalcolm, Kirkcudbright, St Andrews, Edinburgh, Argyll | Crawmond, Oxbridge, Girtoun, Anwooth, Kilmacolme, Kircudbright, St Andrew's, Edinb., Argyl |
+| Casfarne | unidentified, kept |
+| Dr William Leighton (CCLXXXIX) | Lighton; Bonar "Dr. Alexander Leighton": the Christian name is stage 4's (classic-suspects) |
+
 ## You and you⁺
 
 Every plural you / your / yours / yourselves is marked `you#super[+]` (rules §4.2), inside quotations too (§4.5).
@@ -511,3 +537,67 @@ Every plural you / your / yours / yourselves is marked `you#super[+]` (rules §4
 
 Recurring words a drafter renders that are not here: list them in the reply with the rendering used; stage 3 settles
 one form for the book, and adds it here.
+
+### One form for repeated things (stage 3, 2026-12-19)
+
+- **Closings:** "at all …" = **"in all …"**: "Yours in all obedience in Christ, S. R." (no comma after a bare
+  "Yours"); "Your Ladyship’s, in all obedience in Christ, S. R." (comma after the possessive); "at all respective
+  obedience / observance" → "in all respectful obedience / observance"; "Yours at all power" → "Yours in all power".
+  A closing the Classic prints otherwise keeps its words: "Yours, at all hours, in Christ" (= always), "Your
+  Lordship’s, in all command and obedience in Christ", "Your Lordship’s, in all obedience, S. R." (no "in Christ"),
+  "… in the Lord", "… in God", "to the best of my power, in the Lord". Capitals as the Classic prints each ("Your
+  loving Pastor" / "Your Loving Pastor"). In a letter plural throughout the closing's Your / Yours is you⁺ too.
+- **The ‡ notes** are the Classic's word for word; apostrophes curled ("Bonar’s", "Advocates’ Library").
+- **Verses quoted more than once:** Gal 2:20 "I live, yet not I, but Christ lives in me" both times (he leans on
+  "not I, but Christ"; BSB "I no longer live"); Isa 41:14 "Do not fear, O worm of Jacob" (BSB; "Do not fear, Jacob"
+  where he quotes no more); Song 6:3 BSB "I belong to my beloved and he belongs to me" (Song 2:16 stays "My beloved
+  is mine and I am his"); Col 1:24 is quoted in two different pieces ("what is lacking in regard to Christ’s
+  afflictions"; "the sufferings of Christ", his summary), both kept; 1 Pet 1:8 "joy inexpressible and glorious", but
+  the preface (M'Ward) keeps "full of glory", where his next words lean on "full".
+- **"in our blacks and whites"** (11 hits, at the Judgment: all men brought out "in their blacks and whites", their
+  bad and good as they are): kept word for word, one form everywhere; the sense is plain in context.
+
+### Glossary gaps settled at stage 3 (2026-12-19)
+
+The drafters' 460 gap rows (`work/rutherford-letters-modern/glossary-gaps.tsv`) were read term by term. Most are
+one-off words rendered by sense in their place (a Scots law term, a farm or market word met once): those renderings
+stand as the drafters wrote them and the rows are the record. Where a word recurs, one rendering is set here; where
+slices differed, the odd ones were brought into line by `work/rutherford-letters-modern/letters-coordinator-edits.py`
+(exact-match targets, counts printed). Names: the names list above.
+
+| Classic | Modern | Note |
+|---|---|---|
+| dâted, dawted, dawt, dâting | **pampered**, **pamper**, **pampering** | 5 "petted" / "made a darling of" brought into line |
+| obtest, obtestations | **implore**; **earnest appeals** | "adjure", "earnestly entreat" brought into line (2) |
+| avouch | **declare** (a statement); **acknowledge** (a person, Christ) | "confess him" → acknowledge (2) |
+| uncouth, uncouthness, uncouth-like | **strange**, **strangeness**, **like a stranger**; "uncouth and strange" → **unfamiliar and strange** | 2 "unknown" brought into line |
+| in the common of, in X's common | **in X's debt** ("in no man's common" → in no man's debt; "of new" → anew) | 3 "indebted to" brought into line; "it is ill my common" (= it ill becomes me) by sense |
+| pass from (a summons, suit, plea, the Covenant) | **withdraw** (from); pass from a claim → **give up** | 4 "drop" brought into line |
+| dike, dikeside, feal dikes | **wall** (an old dike → an old stone wall), **wall-side**, **turf walls** | all slices agree |
+| dumb (Sabbaths, providence) | **silent Sabbaths**; otherwise **mute**; "dumb and silent" → **mute and silent** | 5 "mute Sabbaths" brought into line |
+| earnest, earnest-penny | **pledge** (of heaven, the Spirit); **earnest money** (the market image) | 2 "pledge money" → earnest money |
+| Cautioner (Christ) | **Surety** (capital as the Classic prints it), cautionry → **suretyship** | |
+| bud (= bribe) | **bribe**; "bud my sufferings with" (sweeten) → **reward** | |
+| watered (metal) | see the Scots table: plated, gilded; "watered with" comforts stays watered | CCCXXXII put back to "watered" |
+| sicker | kept (= more sick) | see the Scots table |
+| take instruments | **take it on record** / **take formal record** | by sense, agree |
+| borrow and lend with | with the world, refused → **have no dealings with**; with Christ or a friend (familiarity) → the loan image kept ("borrow and lend", "on borrowing and lending terms") | the next sentence often leans on it |
+| frist, fristing | **on credit**, **give credit**, **defer** (by syntax) | |
+| wale, wail, waled | **pick**, **choose**, **chosen**; "the wail and the choice" → the pick and the choice | all agree |
+| hire | **wages** | all agree |
+| rights (of land) | **title deeds** | all agree |
+| sad earnest | **sober earnest** | all agree |
+| niggard, niggardly | **miser**, **stingy** / **stingily** | all agree |
+| on-waiting, on-waiter | **(patient) waiting on him**, **those who wait on him** | |
+| homely | **familiar**, on familiar terms | all agree |
+| trance | **passage** | all agree |
+| Former (God) | **Maker** | all agree |
+| accidents | **incidentals** (italic kept); "common Accidents to all the saints" → common accompaniments | |
+| misken | **disown**, **not recognize**, **ignore** (by sense) | as the Scots table |
+| cry down | **proclaim void** / **abolish** (a proclamation, an Act), **devalue** (coin), **disparage** / **decry** (a person); "cry down crosses, cry up joy" kept | by sense |
+| husbandman | **farmer**; God as vinedresser → **gardener** (John 15:1 sense) | |
+| event | **outcome**; "events are the Lord's" (the saying) kept | |
+| I rest | **I remain** | |
+| respective obedience / observance / kindness | **respectful** obedience / observance; **considerate** kindness | |
+| in our blacks and whites | kept (see above) | |
+
