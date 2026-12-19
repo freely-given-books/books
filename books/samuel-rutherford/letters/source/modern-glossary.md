@@ -8,13 +8,21 @@ Binding renderings for the Modern English edition of Samuel Rutherford's *Letter
 `~/Projects/fgbooks/work/rutherford-letters-modern/` (scripts in `tools/`; `scots-counts.tsv`, `bonar-counts.tsv`,
 `ff-classic-counts.tsv`, `verse-counts.tsv`, `allusion-counts.tsv`, `address-counts.txt`, `names-counts.txt`,
 `latin-runs.tsv`) and a sample read of letters (Classic order) 2, 4, 30-33, 77, 235, 264, 280, 284 and parts of 198,
-across 1634-1661, to ladies, ministers, a parish and a laird. **Counts are hits in the Classic's Parts I-II (284
-letters, ~227,000 words) as they stood on 12-19, in the print's spelling**; Part III and the later letters (~70,000
-words) are not yet counted. A count marked * is a gross count that includes the word's ordinary sense. Only the
-editor changes anything here.
+across 1634-1661, to ladies, ministers, a parish and a laird. **Counts in the Scots table are hits in all 365
+letters of the finished Classic reading text (stage 2, 12-19; ~277,000 words)**, re-counted at Modern stage 2 (the
+stage 1 counts, Parts I-II in the print's spelling, are kept in `stage1-counts/` there); the other tables' counts are
+still stage 1's (Parts I-II, print spelling: `ff-classic-counts.tsv` and `bonar-counts.tsv` hold the 365-letter
+counts). The 81 letters not in the 1664 print (Part III, the later finds: ~43,700 words) were read for words Parts
+I-II lack (`new-letters-words.tsv`): see "Part III and the later letters" below. A count marked * is a gross count
+that includes the word's ordinary sense. Only the editor changes anything here.
 
 The Classic's wording decisions are final. The Modern is drafted from the Classic as it stands after its stage 2
-(spelling, references, Bonar order): never from today's machine-pass text.
+(spelling, references, Bonar order; merged 12-19). That reading text already has modern spelling and American forms
+("honor", "through" for thorow, "and" for &, "than" after comparatives, "well-beloved", "convene", "tutor",
+"alas" mostly), so those need nothing; it keeps his Scots words, his grammar ("hath", "casten", "ye"), his
+abbreviations ("your La:", "Aberd.") and his square brackets, which the Modern renders as below. Part III and the
+later letters are less clean (OCR slips: "her selse", "glade", "chasse" for chaff, "meaves" for means): a drafter
+keeps the Classic's sense, never mends it, and lists each as a Classic suspect.
 
 ## The book's voice, and how much Scots (settled at stage 1, 2026-12-19)
 
@@ -43,22 +51,29 @@ The editor (12-19): no trial and no card on the voice or on Scots; settle both b
 
 ## Layout kept exactly
 
-The Classic is being reordered (stage 1c) into Bonar's order; the stage 2 brief takes the final shape from the files
-then. Whatever that shape is, the Modern copies it block for block. Today's shape, and what each block becomes:
+The Classic is in Bonar's order (`chapters/typ/letters-01.typ` … `letters-23.typ`, after `preface.typ` and
+`ad-lectorem.typ`). The Modern copies it block for block. The shape, and what each block becomes:
 
 - **Paragraph for paragraph**: the same blank-line blocks in the same order. Never merge or split a block.
-- **The file title** (`== Letters 1–9` today; the Bonar-order title then) is copied **exactly**.
-- **The letter head** (`=== To Mr #emph[ROBERT CUNYNGAME,] Minister of the Gospel at Holywood in Ireland. (Epist. 1.)`;
-  after the reorder, Bonar's number and the addressee line as printed): the number is copied exactly; the addressee
+- **The file title** (an `==` line, where a file has one) is copied **exactly**.
+- **The letter head** (`=== LVI. To my Lady #emph[KENMURE.] (23)`; `=== VI. For. MARION MC KNAUGHT.`; a joined
+  postscript `=== Postscript to XLIX. For MARION MC KNAUGHT.`): Bonar's roman number, and a trailing number in
+  parentheses where the head has one, are copied exactly; the addressee
   line is modernized like the text: words and spelling (Honourable → Honorable, Parochiners → Parishioners, Provest →
   Provost, Vicountesse → Viscountess, "&" → "and"), the person's name in ordinary capitals and in **Bonar's spelling**
-  (`order/bonar-map.tsv`, column `bonar_head`: CUNYNGAME → Cunningham, GILLESPY → Gillespie, McKNAUGHT → M'Naught,
-  Card nes → Cardoness), the Classic's italics kept, titles as the Classic ("Mr" → "Mr.", §7b).
+  (`~/Projects/fgbooks/work/rutherford-letters/order/bonar-map.tsv`, column `bonar_head`, for the 1664 letters;
+  `bonar-not-1664.tsv` there for the rest: CUNYNGAME → Cunningham, GILLESPY → Gillespie, MC KNAUGHT → M'Naught,
+  Card nes → Cardoness), the Classic's capitals and italics kept, titles as the Classic ("Mr" → "Mr.", §7b);
+  "For." → "For" (a stray stop).
 - **The salutation** (the first block: "MADAM.", "Reverend & dear Brother.") is modernized in words and spelling,
   its capitals as the Classic (below).
 - **`#v(1em)`, `#align(right)[…]` and the dateline** are copied as blocks; the words inside are modernized (below).
-- **The old-place note** under each letter (cards #286: "1664, Part I, letter 74") is a block of the Classic, so the
-  Modern has it too, in the same words (rules §1.2). It is our note, already modern: copy it exactly.
+- **The old-place note** (card #286) is a `#footnote[‡ …]` straight after the dateline (or the closing block where a
+  letter has no dateline): "#footnote[‡ In the first printing of the letters (1664), Part II, letter 23.]", "#footnote[‡
+  Not in the 1664 printing; first printed in 1675, Part III, Epist. 37.]". It is our note, already modern: the
+  Modern has it in the same place, **copied exactly**, ‡ included (rules §1.2).
+- **A postscript** ("A Postscript.", "Postscript MADAM …") is a block of the letter, before or after the closing as
+  the Classic sets it; "A Postscript." stays "A Postscript." (or "Postscript"), its words modernized.
 - **His own square brackets** (425 in 184 letters: `\[as we use to say\]`, `\[if I may speak so\]`) are his asides.
   Square brackets are ours alone in the Modern (rules §8.6, §8.7), so his become **parentheses**: `(as we say)`.
   The Classic keeps them. (Lex, Rex turned its nine into quotation marks, because there they marked quoted words.)
@@ -74,8 +89,8 @@ His forms stay his forms: modern spelling and punctuation, his order, his words,
 |---|---|
 | MADAM. (52), Sir. / Worthy Sir. / Much honoured Sir. (37), Dear Brother. (18), Reverend & dear Brother. (20), Loving / Dear Sister. (9), My Lord. (5), Right honourable. (4) | kept, modern spelling and "and": "Much honored Sir.", "Reverend and dear Brother.", "Right Honorable." |
 | **MISTRESS.** (25), Worthy Mistress., Good Mistress (the address to a gentlewoman: 31 hits) | **MADAM.**, "Worthy Madam.", "Good Madam": a false friend (today a man's lover), replaced (rules §3.6). **Before a name** "Mistress" stays, as titles follow the Classic (§7b: Mistress Taylor) |
-| Welbeloved, welbeloved (83) | well-beloved; Christ "my Well-beloved" with the Classic's capital where it has one |
-| your La:, your La (193), your Lo: (110), his Lo:, your Honour, his Worship | written out: **your Ladyship**, **your Lordship** (possessive "your La: love" → "your Ladyship's love"), your Honor, his Worship (as "M." → Master, §7b) |
+| well-beloved (118; the Classic now spells it so) | kept; Christ "my Well-beloved" with the Classic's capital where it has one |
+| your La:, your La., your La; (108 in the reading text), your Lo:, his Lo. (73), your Honor, his Worship | written out: **your Ladyship**, **your Lordship** (possessive "your La: love" → "your Ladyship's love"), your Honor, his Worship (as "M." → Master, §7b) |
 | Yours in his sweet Lord Jesus, S. R. (85+) and the other closings | **kept word for word**, spelling modernized: "Yours in his only, only Lord Jesus, S. R."; "Your lawful and loving Pastor, S. R."; "Yours and Christ's prisoner, S. R." |
 | Your La: at all obedience in Christ, S. R. (and "at all dutiful / submissive obedience") | **Your Ladyship's, in all obedience in Christ, S. R.** ("at all" = in every way); "Your Lo: obliged Servant" → "Your Lordship's obliged servant" |
 | S. R. | **S. R.** (never written out) |
@@ -167,57 +182,57 @@ that sense, and list it in the reply. The brief's examples "wot", "ken", "gar", 
 
 | Scots (hits in Parts I-II, letters) | Modern English |
 |---|---|
-| howbeit, how beit (136, 91) | although |
-| while (= until) (100 *, 74) | until (where it means until; "while" = during stays) |
-| gate (= way) (65 *, 49) | way, road (the gates of heaven / of hell stay gates) |
-| bairn(s) (60, 50) | child, children |
-| casten (participle) (54, 48) | cast (cast down, cast off) |
-| challenge(s) (of conscience) (51 *, 42) | accusations, charges (of conscience); challenge = summon to account |
-| dow, dought (= can, could) (48, 35) | can, could ("I dow not" → "I cannot") |
-| green, griening (= long for) (44 *, 35) | long for, yearn |
+| howbeit, how beit (160, 110) | although |
+| while (= until) (129 *, 95) | until (where it means until; "while" = during stays) |
+| gate (= way) (71 *, 55) | way, road (the gates of heaven / of hell stay gates) |
+| bairn(s) (71, 58) | child, children |
+| casten (participle) (58, 52) | cast (cast down, cast off) |
+| challenge(s) (of conscience) (54 *, 45) | accusations, charges (of conscience); challenge = summon to account |
+| dow, dought (= can, could) (55, 39) | can, could ("I dow not" → "I cannot") |
+| green, griening (= long for) (49 *, 40) | long for, yearn |
 | fy, alace (39 *, 21) | fie, alas |
-| bide (36 *, 32) | wait for, endure, stay |
-| fain (33, 30) | gladly, glad |
-| glooms, gloom (of Christ) (30, 27) | frowns, frown |
+| bide (39 *, 35) | wait for, endure, stay |
+| fain (41, 37) | gladly, glad |
+| glooms, gloom (of Christ) (31, 28) | frowns, frown |
 | dyvour(s), dyvour-bill (27, 22) | debtor(s), bankrupt(s) by sense; dyvour-bill → bankrupt's bill |
-| feckless (26, 23) | worthless, feeble, useless |
-| moe (= more) (26, 24) | more |
-| watered, overguilded (plated) (24 *, 23) | plated, gilded |
-| bud (= bribe) (23 *, 22) | bribe |
-| caution, cautioner, cautionry (22 *, 18) | surety, guarantor, suretyship |
-| compear, compearance (21, 18) | appear (in court), appearance |
-| summonds (21, 18) | summons |
+| feckless (27, 24) | worthless, feeble, useless |
+| moe (= more) (29, 27) | more |
+| watered, overguilded (plated) (12 *, 11) | plated, gilded |
+| bud (= bribe) (26 *, 25) | bribe |
+| caution, cautioner, cautionry (25 *, 21) | surety, guarantor, suretyship |
+| compear, compearance (22, 19) | appear (in court), appearance |
+| summonds (17, 17) | summons |
 | rue (upon) (19 *, 19) | regret; rue upon → pity |
-| frist (18, 16) | credit, delay ("on frist" → on credit) |
-| it's like (= it is likely) (17 *, 14) | it is likely, probably |
-| my/your/his alone (= by oneself) (16, 14) | alone, by myself / yourself |
-| cumber, cumbersome (15, 10) | trouble, burden; troublesome |
+| frist (19, 17) | credit, delay ("on frist" → on credit) |
+| it's like (= it is likely) (21 *, 17) | it is likely, probably |
+| my/your/his alone (= by oneself) (21, 18) | alone, by myself / yourself |
+| cumber, cumbersome (16, 11) | trouble, burden; troublesome |
 | halfer, halver (13, 10) | equal partner, sharer |
-| anent, thereanent (12, 9) | about, concerning |
+| anent, thereanent (26, 18) | about, concerning |
 | niffer (11, 11) | exchange, trade, bargain |
-| misken (11, 8) | ignore, overlook, disown |
+| misken (12, 9) | ignore, overlook, disown |
 | brae (11, 10) | hillside, slope; up the brae → uphill |
 | propine(s) (10, 8) | gift, present (verb: offer, present) |
 | meekle, mickle (9 *, 7) | much, great |
-| airth, airt (9, 8) | quarter, direction |
+| airth, airt (11, 10) | quarter, direction |
 | wodset (9, 8) | mortgage |
 | busk, buskings (9, 9) | adorn, dress up; finery |
 | plenishing (9, 8) | furnishings, possessions |
-| washen, ill-washen (9 *, 9) | washed; unwashed |
-| marrow, half-marrow, marrowless (8 *, 8) | match, equal; half-marrow → spouse, partner; marrowless → matchless |
+| washen, ill-washen (10 *, 10) | washed; unwashed |
+| marrow, half-marrow, marrowless (9 *, 9) | match, equal; half-marrow → spouse, partner; marrowless → matchless |
 | four-hours (8, 7) | afternoon meal |
 | dwine (8, 8) | pine away |
-| conveen (7, 6) | convene, gather |
+| conveen (11, 9) | convene, gather |
 | toom (6, 5) | empty |
 | sib (6, 6) | related, akin |
 | causey (6, 6) | street |
 | alongst (6, 6) | along |
 | hereaway, thereaway (6, 6) | here (in this world), there |
 | moyen (5, 5) | influence, means |
-| dittay (5, 4) | indictment |
+| dittay (7, 6) | indictment |
 | by-board (5, 5) | side table |
 | roup (5, 5) | auction, sell at auction |
-| hing (5, 5) | hang |
+| hing (6, 6) | hang |
 | ware, well-wared (= spend) (5 *, 5) | spend, lay out; well spent |
 | windlestrae (5, 5) | blade of straw |
 | blenk(s) (5, 5) | glimpse(s), gleam(s) |
@@ -230,7 +245,7 @@ that sense, and list it in the reply. The brief's examples "wot", "ken", "gar", 
 | fairding, faird (4, 4) | paint (cosmetics), disguise |
 | flitting, flitten (4, 4) | moving house; moved |
 | wit (= know), wist, wot (3, 3) | know, knew; "to wit" → namely |
-| decreet (3, 3) | decree, sentence |
+| decreet (6, 5) | decree, sentence |
 | tine, tint (3, 3) | lose, lost |
 | daft (3, 3) | foolish |
 | dorts (3, 3) | sulks |
@@ -290,7 +305,7 @@ sense (sorrowful "sad" stays); **salt** (= bitter) → bitter; **sanded** → ru
 **still** (= always) → always (rules §3.6); **suit** (= woo) → woo; **sundry** → separate, various; **taking** (=
 attractive) → attractive; **tell** (= count) → count; **through-other** → mixed up together; **train** (= entice) →
 entice; **tree** (= wood) → wood ("the tree of the cross" kept: his image); **tutor** (24, "Tutour": a guardian) →
-**guardian** (as Lex, Rex); **voyage** (= journey) → journey; **want** (188) → lack where it means lack (rules §3.12);
+**guardian** (as Lex, Rex; the reading text spells it "tutor", 33 hits); **voyage** (= journey) → journey; **want** (188) → lack where it means lack (rules §3.12);
 **watch-glass**, **night-glass** → hourglass; **well** (= weal) → welfare, good; **whiles** → at times; **white** (the
 target) → the bull's-eye; **win** (= reach) → reach, get to; "win away" → escape; **wit** (= know) → know; "to wit" →
 namely; **writ** → writing, document.
@@ -388,6 +403,59 @@ are undercounted). Decide by sense in each place.
 | therefore, hence, then (at his conclusions) | **kept** (rules §3.10) |
 | even (archaic) | rules §3.11: "even to suffer for his name" → "that is, to suffer for his name" |
 
+## Part III and the later letters (added at stage 2, 2026-12-19)
+
+The 81 letters not in the 1664 print (1675 Part III, the later finds) were read at Modern stage 2 for words Parts
+I-II lack (`~/Projects/fgbooks/work/rutherford-letters-modern/new-letters-words.tsv`, counts in all 365 letters
+from `bonar-counts.tsv`). They add a few Scots words and church-politics terms of the 1640s-1650s; the rest of
+the book's tables cover them. Bonar's definition is quoted where it settles the sense.
+
+| Classic (hits, all letters) | Modern English |
+|---|---|
+| aye (2; "the flesh would aye have deliverance") | always |
+| heartsome (5; Bonar "happy, cheerful") | cheerful, glad, heartening by sense ("an heartsome Savior" → "a cheering Savior") |
+| love-blinks (1; "my Bridegroom's love-blinks") | loving glances (his image kept) |
+| nay-say (2; Bonar "denial": "take no nay-say") | refusal, no ("take no refusal"; "give you a nay-say" → "give you a refusal") |
+| wombful (2; Bonar "bellyful": "their wombful of clay") | bellyful |
+| handsel (1; Bonar "to use for the first time": "Abel first handseled the cross") | was the first to bear ("Abel first bore the cross"), the image kept |
+| slot (3; Bonar "a moveable bolt; bar": "open the slot and shut the bar") | bolt ("draw back the bolt") |
+| gripe (4; "take a gripe of the prize") | grip, hold ("take hold of") |
+| mercat, mercat-way (6) | market; "the King's mercat-way" → "the King's market road" |
+| contrare, contrair (7) | contrary |
+| necessare (2) | necessary |
+| promove, promoving (2) | promote, promoting |
+| conveniency (2; "at best conveniency") | opportunity ("at the best opportunity") |
+| step-bairn (1) | stepchild |
+| fore-hammer (1) | sledgehammer |
+| tyths, kirk-rents (1) | tithes, church revenues |
+| Charter-Tailzy (1; Bonar "Tailzie: entail or charter of entail") | deed of entail ("Christ's deed of entail") |
+| by-past, by-pist (2; Bonar "time that has elapsed") | lately, in the past while ("this time by-past" → "this past while") |
+| brangle (1; Bonar "shake into disorder") | shake, throw into disorder |
+| bird-mouthed (1; Bonar "mealy-mouthed") | mealy-mouthed |
+| hable (1) | able |
+| newings (1; Bonar "novelties") | novelties |
+| evil-worthy (1; Bonar "unworthy") | unworthy |
+| school-heads (1; Bonar "worldly wise") | worldly-wise men |
+| conscionable (1) | reasonable, just |
+| construct (1; Bonar "for construe") | construe, interpret |
+| dreary (3; Bonar "sad") | sad, sorrowful |
+| opposites (2; Bonar "opponents") | opponents |
+| annual (2; Bonar "yearly rent, quit-rent") | yearly rent |
+| suite (2; "suite my Lord to help you", "cause to suite this of you") | plead with, ask |
+| richt, vary, proveist, remanent (one head, the 1650s letter to the Provost of Edinburgh) | right, very, Provost, the other (remaining) |
+| Bailzy, Baylies; Committy | Bailie, Bailies; Committee ("the Committee of Estates") |
+| Remonstrance, Remonstrators, Resolutioners, Protesters, the protesting party, toleration, Independents, Brownists, Antinomians, Anabaptists, Familists, Libertines, Separatists, sectarian, sects | kept (his terms for the parties and sects of the 1640s-50s) |
+| Synod, Presbytery, Commissioners, the Committee of Estates, stipends, the Treaty | kept |
+| fundamentals, non-fundamentals | kept |
+
+His OCR'd Part III spellings that are not Scots but slips of the Classic ("guid" for guide, "chasse" for chaff,
+"meaves" for means, "isdoms", "Christmafe" for Christmas, "wombtyes", "Ichota" in Micah's "counsel of" the Lord, "selse"
+for self, "glade" for glad): **not mended**; the Modern carries the Classic's evident sense where the rules allow and
+the drafter lists each as a Classic suspect (stage 4 settles them on the page images).
+
+**References in Part III** are sometimes "Verse 28." after a reference, as the Classic sets them: kept as written
+(check.py compares them).
+
 ## Latin, Greek and verse
 
 - **Latin in the letters is rare** (`latin-runs.tsv`): one long passage in a letter to a minister on kneeling at
@@ -417,8 +485,12 @@ are undercounted). Decide by sense in each place.
   Kircudbright → Kirkcudbright; St Andrewes → St Andrews; Edinb. → Edinburgh; Card nes → Cardoness). An old place
   name that is a different name today keeps it, with today's in brackets (rules §8.7: "Norliche \[Northleach\]");
   none found in Parts I-II (Anwoth 39, Aberdeen 238, Kirkcudbright 8, St Andrews 28, Galloway 14, Holywood, Ayr,
-  Leith, Earlstoun, Knockgray, Knockbrex, Ardwell, Rusco, Craighall all still bear their names). Part III's places
-  are checked at stage 2. Zion / Sion → **Zion**; Babylon, Rome kept.
+  Leith, Earlstoun, Knockgray, Knockbrex, Ardwell, Rusco, Craighall all still bear their names). Part III and the
+  later letters (checked at stage 2): Anwooth → Anwoth; Knokbrex, Knockbrecks → Knockbrex; Carletoun, Carletown,
+  Carlestoun → Carleton (the laird of Carleton, named by his land, as Earlstoun); Girtoun → Girthon; Crawmond →
+  Cramond; Edinbrugh → Edinburgh; Kirkcudbrights → Kirkcudbright's; St Andrew's, Saint-Andrews → St Andrews; Argyl →
+  Argyll; Oxbridge (the Treaty of 1645) → Uxbridge; Lochinvar, Barcapple, Ardross, Leuchars, Fife kept. "Casfarne
+  kirk" (one hit) is unidentified: keep "Casfarne" and list it. Zion / Sion → **Zion**; Babylon, Rome kept.
 - Biblical names in the BSB's form (Elias → Elijah, Esay → Isaiah).
 
 ## You and you⁺
@@ -427,8 +499,9 @@ Every plural you / your / yours / yourselves is marked `you#super[+]` (rules §4
 
 - **His "ye" and "you" to one person are singular** (the polite singular of 1630s Scots and English): Lady Kenmure,
   Marion M'Naught, a minister, a laird. Plain **you**, no mark. This is most of the book.
-- **Plural:** a letter to more than one person (Classic order 2 "To his Parishioners", 3 "To the … Professors of
-  Christ … in Ireland", 283 "To his reverend and dear Brethren": plural throughout; Part III has more), "you and your
+- **Plural:** a letter to more than one person ("To his Parishioners", "To the … Professors of Christ … in Ireland",
+  "To his reverend and dear Brethren", "To Aberdeen" (CCCLXIV), letters to a town's magistrates, "To the Presbytery
+  of …": plural throughout), "you and your
   husband", "you all", "all of you", "ye who …" to a group, Scripture's "ye", and a word to the addressee's household.
   Mark each.
 - "thou" (rare: to God, to his own soul, in Scripture) → you, unmarked.
