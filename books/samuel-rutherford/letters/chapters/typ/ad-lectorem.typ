@@ -6,9 +6,9 @@ Hoc, fuerant Sancto claustra Abredaea Viro:
 
 Profuit ut quondam tibi plus Ecclesia carcer,
 
-Libera quam patuli copia facta fort;
+Libera quam patuli copia facta fori;
 
-Hic tibi sic scriptis carcer plus profuit ist is,
+Hic tibi sic scriptis carcer plus profuit istis,
 
 Pulpita, quam raucâ quae sonuere tuba.
 
@@ -22,7 +22,7 @@ Gloria depicta est, horrida et ira Dei.
 
 Ardua materies, sublimibus apta cothurnis,
 
-Hic tenui et facilifusa, legenda stylo est.
+Hic tenui et facili fusa, legenda stylo est.
 
 Lividus at voces si carpat #emph[Zoilus] ullas,
 

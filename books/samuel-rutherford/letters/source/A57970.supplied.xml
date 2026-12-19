@@ -7,4 +7,605 @@
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
 <add src="R1675-part3.xml" xml:id="add-1675-part3"><desc>The Third Part of the 1675 printing (68 letters), transcribed from the archive.org film by three OCR engines collated word by word and read by eye where they disagree (R1675-part3.xml).</desc></add>
 <add src="B1863-later.xml" xml:id="add-bonar-1863"><desc>The fourteen letters first printed after 1675, from Andrew A. Bonar's first edition (Edinburgh, 1863), checked word by word against its scan (B1863-later.xml).</desc></add>
+  <corrections xml:id="tcp-corrections-stage4">
+    <desc>Words the TCP transcription misread, corrected to the page images of the 1664 printing (archive.org film; Kraken, PaddleOCR and PaddleOCR-VL read with the TCP), Modern stage 4, 2026-12-19.</desc>
+    <fix pb="tcp:57570:19" before="a certain " tcp="Iustre" print="lustre" after=" to the whole frame"
+         evidence="S002: f37 crop prints &#x27;luſtre&#x27; (l, not I); paddlevl luſtre, kraken lustre; Modern luster"/>
+    <fix pb="tcp:57570:20" before="he seeks himself, " tcp="flights" print="slights" after=" his Master&#x27;s"
+         evidence="S003.1: f38 crop: long-s word &#x27;ſlights&#x27; (TCP read f); kraken &#x27;slights&#x27;; Modern slights"/>
+    <fix pb="tcp:57570:23" before="I will " tcp="clothethy" print="clothe thy" after=" Priests with salvation"
+         evidence="S009.3: f45 crop: italic &#x27;clothe thy&#x27; with a gap; TCP ran the words together; Modern &#x27;clothe your&#x27;"/>
+    <fix pb="tcp:57570:24" before="very " tcp="sit" print="fit" after=" fewel, to make"
+         evidence="S012.3: f46 crop &#x27;fit fewel&#x27; (f crossbar faint, TCP read s); paddlevl/paddle/kraken fit; Modern &#x27;fit fuel&#x27;"/>
+    <fix pb="tcp:57570:25" before="copia facta " tcp="fort" print="fori" after=";"
+         evidence="S015: f48 crop: line ends &#x27;fori&#x27; (i with dot), TCP fort; genitive of forum; Modern gloss &#x27;open forum&#x27;"/>
+    <fix pb="tcp:57570:25" before="profuit " tcp="ist is" print="istis" after=","
+         evidence="S016: f48 crop: one word &#x27;iſtis&#x27; (italic), TCP split it; Latin istis scriptis"/>
+    <fix pb="450" before="" tcp="Answeth" print="Anwoth" after=""
+         evidence="S029: TCP &#x27;Answeth.&#x27;; kraken f502 &#x27;Anworb. Febr. 13.&#x27; (six letters, h read b); other 1664 datelines Anwoth; page crop not reached, so layer from witnesses only (context strings for source need filling)"/>
+    <fix pb="457" before="all " tcp="ether" print="other" after=" troubles are"
+         evidence="S035.1: f507 crop: print &quot;all other troubles&quot; (o chipped, reads cther in kraken/paddle); paddlevl other; TCP ether is keying. Modern other."/>
+    <fix pb="457" before="self" tcp="." print="," after=""
+         evidence="S035.2: f507 crop: print &quot;I perswade my self, Madam&quot;; comma. paddlevl+kraken comma, paddle period. Modern has comma."/>
+    <fix pb="458" before="&amp; " tcp="deelining" print="declining" after=""
+         evidence="S036.1: TCP &#x27;deelining&#x27;; kraken+paddlevl &#x27;declining&#x27;"/>
+    <fix pb="tcp:57570:15" before="finde somwhat " tcp="hereto" print="here to" after=" take thee"
+         evidence="S039.2: f29 crop: print &quot;som what here to take thee&quot; with a space. Modern here to take you."/>
+    <fix pb="tcp:57570:18" before="extraordinary " tcp="transpotts" print="transports" after=" of joy"
+         evidence="S041.13: f34 crop: print &quot;transpo:ts&quot; (r damaged, reads transports); kraken/paddlevl transports; TCP keyed transpotts. Modern raptures."/>
+    <fix pb="tcp:57570:18" before="at last " tcp="sinde" print="finde" after=" it so"
+         evidence="S041.14: f35 crop: print &quot;finde it ſo&quot; (f); paddlevl finde; TCP s for f. Modern find."/>
+    <fix pb="tcp:57570:16" before="how " tcp="pufled" print="pusled" after=" &amp; non-plus&#x27;d"
+         evidence="S041.4: f31 crop: print &quot;puſled&quot; (long s, puzzled); TCP f for long s; paddlevl pu?led. Modern puzzled."/>
+    <fix pb="427" before="although he should " tcp="stay" print="slay" after=" you"
+         evidence="S044.2: frame 479 line 2 shows long-s &#x27;ſlay&#x27;; TCP &#x27;stay&#x27;, paddlevl &#x27;say&#x27;; Job 13:15 &#x27;though he slay me&#x27;"/>
+    <fix pb="418" before="in a deadly swooning " tcp="sit" print="fit" after=" in the streets"
+         evidence="S046.1: frame 470 print &#x27;ſwooning fit&#x27;; paddlevl &#x27;fit&#x27;; TCP &#x27;sit&#x27;; Modern already &#x27;fainting fit&#x27;"/>
+    <fix pb="418" before="your earthly part" tcp="?" print=":" after=" As for"
+         evidence="S046.3: frame 470 print &#x27;earthly part:&#x27; (colon-like mark); TCP &#x27;?&#x27;; paddlevl &#x27;parts.&#x27;; Modern ends the sentence at &#x27;earthly part.&#x27; so sense unchanged"/>
+    <fix pb="427" before="from " tcp="om" print="our" after=""
+         evidence="S047.1: frame 479 print &#x27;cur/our Lord&#x27; (worn u); paddlevl &#x27;our Lord&#x27;; TCP &#x27;om&#x27;; Modern &#x27;our&#x27;"/>
+    <fix pb="430" before="by the footsteps of the " tcp="stock" print="flock" after=" &amp; feed your self"
+         evidence="S048.2: frame 482 print &#x27;ſlock&#x27; (long s with crossbar = f), paddlevl &#x27;flock&#x27;; TCP &#x27;stock&#x27;; Song 1:8 &#x27;footsteps of the flock&#x27;; Modern &#x27;flock&#x27;"/>
+    <fix pb="461" before="then many " tcp="Kingdome" print="Kingdoms" after=", and that ye"
+         evidence="S053: TCP &#x27;kingdome&#x27;; paddlevl+kraken &#x27;kingdoms&#x27;; sense plural (many)"/>
+    <fix pb="463" before="vineyard " tcp="froden" print="troden" after=" under foot"
+         evidence="S054.2: TCP &#x27;froden&#x27; (f for t); frame 513 crop reads &#x27;troden&#x27;; paddlevl/kraken troden"/>
+    <fix pb="467" before="truth to " tcp="ful the" print="fill the" after=" field &amp;"
+         evidence="S058.1: frame 517 print &#x27;fiil the fi ld&#x27; (fill the field); TCP &#x27;ful the field&#x27; (l dropped); Bonar 1891 and Modern &#x27;fill the field&#x27;"/>
+    <fix pb="467" before="And therefore now " tcp="were" print="ware" after=" your whole love"
+         evidence="S058.2: frame 517 print &#x27;w?re&#x27; with a damaged middle letter; paddlevl &#x27;ware&#x27;; Bonar 1891 &#x27;now ware your whole love upon&#x27;; ware = lay out, Scots/period; TCP &#x27;were&#x27;; Modern &#x27;lay&#x27;/&#x27;your whole love upon him&#x27; carries sense"/>
+    <fix pb="467" before="ye to doe here? This " tcp="would" print="world" after=" never looked"
+         evidence="S058.4: frame 517 print &#x27;This wo.ld never looked&#x27; (damaged middle letter); paddlevl &#x27;world&#x27;; sense &#x27;this world never looked like a friend&#x27;; Modern &#x27;This world&#x27;"/>
+    <fix pb="468" before="beseech you to " tcp="list" print="lift" after=" up your head"
+         evidence="S058.5: frame 518 print &#x27;liſt/lift up your head&#x27; (Luke 21:28 &#x27;lift up your heads&#x27;); paddlevl &#x27;lift&#x27;; TCP &#x27;list&#x27;"/>
+    <fix pb="tcp:57570:4" before="evermore: " tcp="he know" print="he knew" after=" more in this happy"
+         evidence="S062.1: vl, paddle, kraken all &quot;he knew more&quot;; TCP &quot;know&quot;; Modern &quot;knew more&quot;"/>
+    <fix pb="tcp:57570:8" before="souls; because " tcp="of our testimony" print="if our testimony" after=" be weighed"
+         evidence="S062.11: vl &quot;because if our testimony&quot;; sense plain; Modern &quot;if&quot;"/>
+    <fix pb="tcp:57570:8" before="followers, would even " tcp="he thought" print="be thought" after=" to doe God"
+         evidence="S062.13: vl &quot;even be thought&quot;, pd &quot;venbe&quot;, kr &quot;ue&quot;; Modern &quot;even be thought&quot;"/>
+    <fix pb="tcp:57570:10" before="it would fall about their " tcp="cars" print="ears" after=", &amp; but overwhelme"
+         evidence="S062.16: vl, pd, kr all &quot;ears&quot;; TCP &quot;cars&quot;"/>
+    <fix pb="tcp:57570:6" before="" tcp="Secrs" print="Seers" after=""
+         evidence="S062.8: vl reads &quot;Seers&quot;; TCP/kr &quot;Secrs&quot; (e read as c); Modern Seers"/>
+    <fix pb="tcp:57570:6" before="world; " tcp="whith" print="which" after=" could not be terrible"
+         evidence="S063.8: vl and pd &quot;which&quot;; TCP &quot;whith&quot;; kr &quot;xhich&quot;"/>
+    <fix pb="440" before="towards eternity, that your " tcp="saith" print="faith" after=" may grow and ripen"
+         evidence="S067.1: paddlevl &#x27;your faith may grow&#x27;; TCP &#x27;saith&#x27; (long s/f); Modern &#x27;faith&#x27;"/>
+    <fix pb="440" before="and shall cast " tcp="oft" print="off" after=" his flower as the olive"
+         evidence="S067.2: frame 492 italic print &#x27;caſt oſſ his flower&#x27; (ſſ = ff); paddlevl &#x27;off&#x27;; Job 15:33 &#x27;cast off his flower&#x27;; Modern &#x27;off&#x27;"/>
+    <fix pb="440" before="pleasure that are under " tcp="un" print="ſun" after=" &amp; Moon"
+         evidence="S067.4: frame 492 print &#x27;under: ſun &amp; Moon&#x27; (long s damaged); paddlevl &#x27;us &amp; Moon&#x27;; Modern &#x27;sun&#x27;"/>
+    <fix pb="441" before="&amp; his great court in " tcp="leaven" print="heaven" after=" hath not made him"
+         evidence="S067.5: paddlevl &#x27;great court in heaven&#x27;; TCP &#x27;leaven&#x27; (h/l); sense; Modern &#x27;heaven&#x27;"/>
+    <fix pb="445" before="Of " tcp="all thing." print="all things," after=""
+         evidence="S068.3: f497 crop: line &quot;all thing: then which&quot;; the print has damaged ink after g (a short s and comma, rendered &quot;:&quot;), not a full stop, so &quot;things,&quot; is the reading; TCP &quot;thing.&quot; drops the s; the sense needs plural (all things). Modern already &quot;Of all things, then, which&quot;"/>
+    <fix pb="445" before="white raiment at lovely Christ&#x27;s elbow. O " tcp="th ice" print="thrice" after=" fools are we"
+         evidence="S068.4: TCP &#x27;th ice&#x27; (r lost); sense &#x27;O thrice fools&#x27;; Modern &#x27;thrice&#x27;; page not cropped"/>
+    <fix pb="446" before="in the life " tcp="so" print="to" after=" come, &amp;"
+         evidence="S069.2: All three 1664 OCRs read &#x27;life to / come&#x27; (line break); TCP &#x27;so&#x27; is keying slip; Modern &#x27;life to come&#x27;"/>
+    <fix pb="447" before="doe not prigge " tcp="wish" print="with" after=" your frank-hearted"
+         evidence="S069.3: f499 crop: &#x27;prigge wi?h your frank-hearted&#x27; = with (paddlevl &#x27;with&#x27;); TCP &#x27;wish&#x27;; Modern &#x27;haggle with&#x27;"/>
+    <fix pb="448" before="cause you " tcp="one, day" print="one day" after=" to laugh"
+         evidence="S069.7: f500 line break &#x27;one-/day&#x27; (kraken &#x27;onc¬ day&#x27;, paddlevl &#x27;one / day&#x27;); TCP comma is keying of the break; Modern &#x27;one day&#x27;"/>
+    <fix pb="469" before="thinking it but " tcp="day" print="dry" after=" breasts"
+         evidence="S083.2: f519 crop prints &#x27;d?y breasts&#x27; (r smudged to a dot; paddle &#x27;diy&#x27;, kraken &#x27;diy&#x27;); Bonar &#x27;dry&#x27;; TCP &#x27;day&#x27; is keying; Modern &#x27;dry breasts&#x27;"/>
+    <fix pb="470" before="love &amp; " tcp="car" print="care" after=" to doe"
+         evidence="S084.1: f520 crop: &#x27;car&#x27; then a blank/faded space where e belongs; kraken/paddle &#x27;car&#x27;; TCP &#x27;car&#x27;; Modern &#x27;care&#x27;"/>
+    <fix pb="470" before="will " tcp="with" print="wish" after=""
+         evidence="S084.2: f520 crop: &#x27;will wi h me well&#x27; (kraken &#x27;wi h&#x27;, gap for the s); &#x27;with&#x27; is TCP&#x27;s guess; &#x27;wish me well&#x27; is the only sense (Bonar-line &#x27;wish&#x27;); Modern &#x27;will wish me well&#x27;"/>
+    <fix pb="455" before="" tcp="Zaon" print="Zion" after=","
+         evidence="S088.3: f505 crop: italic &#x27;Zion&#x27;; paddlevl and kraken &#x27;Zion&#x27;; TCP &#x27;Zaon&#x27;; Modern Zion ok"/>
+    <fix pb="455" before="your " tcp="partis" print="part is" after=""
+         evidence="S088.6: f505 crop: print &#x27;part is,in this caſe&#x27; (narrow gap); TCP &#x27;partis&#x27;; Classic &#x27;parties&#x27; from our edition step; sense &#x27;your part is ... to desire&#x27;; Modern &#x27;your part in this case ... is&#x27; ok"/>
+    <fix pb="454" before="" tcp="Bsal." print="Psal." after=""
+         evidence="S089.1: f504 crop: italic decorated P &#x27;Pſal.&#x27;; paddlevl and kraken &#x27;Psal.&#x27;; TCP &#x27;Bsal.&#x27; keying slip; Ps 147:2-3 fits (heals the brokenhearted); Modern still has Bsal."/>
+    <fix pb="455" before="" tcp="Caent" print="Cant" after=","
+         evidence="S089.2: f505 crop: italic &#x27;Cant, 8, v. 5&#x27;; TCP &#x27;Caent&#x27; keying slip; Song 8:5 &#x27;leaning upon her beloved&#x27;; Modern still has Caent"/>
+    <fix pb="43" before="he hath " tcp="lest" print="left" after=""
+         evidence="S116.2: frame 91 prints &#x27;le ſt&#x27; (left, st ligature; same as &#x27;left me&#x27; below); paddle &#x27;left&#x27;; Bonar left; TCP &#x27;lest&#x27; keying slip; Modern &#x27;left&#x27;"/>
+    <fix pb="200" before="I have lost nothing, the " tcp="in come" print="in-come" after=" is so great"
+         evidence="S118.2: frame 252 prints &#x27;in-come&#x27; (hyphen/point between, one word); paddlevl &#x27;income&#x27;; TCP &#x27;in come&#x27; with a space; Bonar income; Modern &#x27;income&#x27; ok"/>
+    <fix pb="107" before="in that day will tell his dream. I " tcp="beseeeh" print="beseech" after=" you in the Lord Jesus"
+         evidence="S123.3: f155 crop reads &#x27;beseech&#x27;; TCP beseeeh"/>
+    <fix pb="107" before="not ill to " tcp="befound" print="be found" after=", not Lordly"
+         evidence="S123.4: f155 crop reads &#x27;be found&#x27; (b-e damaged, spaced); TCP befound; Modern be found"/>
+    <fix pb="276" before="to quite will, pleasure, " tcp="wordly" print="worldly" after=" love, earthly hope"
+         evidence="S126.3: f328 kraken reads &#x27;worldly love&#x27;; TCP wordly"/>
+    <fix pb="278" before="warding of strokes off Christ" tcp=";" print="," after=" his Bride, the King&#x27;s"
+         evidence="S127.1: f330 kraken reads &#x27;strokes off Chaist, his Bride&#x27; with a comma; TCP semicolon; Modern &#x27;from Christ, his Bride&#x27;"/>
+    <fix pb="475" before="they have the worst " tcp="or it" print="of it" after="; for we have"
+         evidence="S130.4: frame 525 prints &#x27;worst o:it&#x27; (f damaged, &#x27;of it&#x27; plain); TCP &#x27;or it&#x27;; Bonar &#x27;of it&#x27;; Modern &#x27;of it&#x27;"/>
+    <fix pb="476" before="Love thinketh no evil: " tcp="If ve" print="If ye" after=""
+         evidence="S130.8: frame 526 prints &#x27;If ye&#x27; (y slightly broken); TCP &#x27;ve&#x27;; sense and Bonar ye; Modern &#x27;you&#x27;"/>
+    <fix pb="407" before="within my " tcp="soul." print="soul," after=" I would"
+         evidence="S133.2: frame 459 prints &#x27;soul,&#x27; (comma); TCP &#x27;soul.&#x27;; Modern joins as one sentence ok"/>
+    <fix pb="2" before="his followers can get no " tcp="lavv-suitie" print="lavv-surtie" after=", nor truce with crosses"
+         evidence="S134.5: frame 50 prints &#x27;lavv-ſu?tie&#x27; (middle letters damaged, &#x27;ſurtie&#x27;); TCP &#x27;suitie&#x27;; Bonar &#x27;law-surety&#x27;; sense (no legal security, no truce) and TCP &#x27;law-suretiship&#x27; elsewhere; Modern &#x27;legal surety&#x27; ok"/>
+    <fix pb="2" before="white Nazarites are " tcp="blck" print="black" after=""
+         evidence="S134.6: frame 50 prints &#x27;black&#x27;; TCP &#x27;blck&#x27; keying slip; Modern &#x27;black as coal&#x27;"/>
+    <fix pb="3" before="Our king shall " tcp="mowedown" print="mowe down" after=""
+         evidence="S134.8: frame 51 prints &#x27;mowe down&#x27; with a word space; TCP/paddlevl run together; Modern &#x27;mow down&#x27;"/>
+    <fix pb="409" before="left you. God&#x27;s " tcp="son" print="sun" after=""
+         evidence="S135.2: frame 461 prints &quot;Ged&#x27;s ſun&quot; (long s + u = sun); TCP &#x27;son&#x27;; sense: sun and fair weather; Bonar sun; Modern &#x27;sun&#x27;"/>
+    <fix pb="409" before="to my " tcp="time- Paradise" print="time-Paradise" after=""
+         evidence="S135.3: frame 461 prints &#x27;time- Paradiſe&#x27; as one hyphenated compound with a loose space; TCP kept a space after the hyphen; Modern &#x27;paradise for a time&#x27;"/>
+    <fix pb="409" before="my per shall " tcp="ye" print="lye" after=""
+         evidence="S135.5: frame 461 prints &#x27;lye&#x27; (= lie); TCP dropped the l; Bonar &#x27;lie&#x27;; Modern &#x27;must lie still&#x27;"/>
+    <fix pb="322" before="I said, what " tcp="adeth" print="aileth" after=""
+         evidence="S138.2: frame 374 prints &#x27;a.leth&#x27; (i damaged) = aileth; paddlevl &#x27;aileth&#x27;; paddle &#x27;aleth&#x27;; TCP &#x27;adeth&#x27;; Bonar aileth; sense plain; Modern &#x27;what ails Christ&#x27; or similar ok"/>
+    <fix pb="22" before="is most " tcp="indulgeat" print="indulgent" after=""
+         evidence="S139.3: frame 70 paddlevl &#x27;indulgent&#x27;; TCP &#x27;indulgeat&#x27; is a non-word keying slip; Modern &#x27;indulgent&#x27;"/>
+    <fix pb="359" before="night-watch, &amp; of our " tcp="sighting" print="fighting" after=" life in the fields"
+         evidence="S143.1: Frame 411 crop: print &#x27;fighting&#x27; (f); kraken &#x27;figlting&#x27;; TCP read f as long s"/>
+    <fix pb="105" before="now he hath " tcp="childed" print="chided" after=" himself friends"
+         evidence="S148.1: paddlevl and kraken &#x27;chided himself friends&#x27;; TCP &#x27;childed&#x27; keyed an extra l"/>
+    <fix pb="105" before="of his " tcp="sickelness" print="fickelness" after=" &amp; unconstaney"
+         evidence="S148.2: kraken &#x27;fickelness &amp; unconstancy&#x27;; TCP read f as long s; Bonar &#x27;fickleness&#x27;; Classic spells out as fickleness"/>
+    <fix pb="105" before="&amp; " tcp="unconstaney" print="unconstancy" after=""
+         evidence="S148.3: kraken &#x27;unconstancy&#x27;; TCP &#x27;unconstaney&#x27; (c keyed as e, n/y); Modern &#x27;inconstancy&#x27;"/>
+    <fix pb="176" before="because his " tcp="whose" print="whole" after=" providence"
+         evidence="S149.1: paddlevl &#x27;his whole providence&#x27;; TCP keyed whole as whose; Bonar whole"/>
+    <fix pb="178" before="visite you, &amp; " tcp="set" print="let" after=" it be unto you"
+         evidence="S149.8: Frame 230 crop: print &#x27;let it be unto you&#x27;; TCP read l as s; paddle &#x27;Iet&#x27;, kraken &#x27;iet&#x27;; paddlevl &#x27;ſet&#x27; is the long-s misreading of l"/>
+    <fix pb="385" before="Sicut deosculatio " tcp="religio sà" print="religiosâ" after=" imaginis aut"
+         evidence="S160.1: Frame 437 crop: print &#x27;religioſâ&#x27; one word (kraken &#x27;religiosâ&#x27;); TCP split it"/>
+    <fix pb="385" before="" tcp="religiosae" print="religiosa" after=""
+         evidence="S160.10: Frame 437 crop and kraken: print &#x27;religioſa geniculatio&#x27; (nominative, agrees with geniculatio); TCP &#x27;religiosae&#x27;"/>
+    <fix pb="385" before="est " tcp="externae" print="externa" after=" adoratio paniscoram"
+         evidence="S160.11: Frame 437 crop and kraken: print &#x27;externa adoratio&#x27;; TCP &#x27;externae&#x27;"/>
+    <fix pb="385" before="" tcp="religio sà" print="religiosâ" after="."
+         evidence="S160.2: Frame 437 crop: print &#x27;deoſculatione religioſâ&#x27;; TCP split"/>
+    <fix pb="385" before="" tcp="it a" print="ita" after=" geniculatio"
+         evidence="S160.3: Frame 437 crop: print &#x27;ita geniculatio&#x27;; TCP split ita"/>
+    <fix pb="342" before="set up the " tcp="brac" print="brae" after=" to the King"
+         evidence="S172.1: TCP brac; VL and kraken f394 read brae"/>
+    <fix pb="74" before="my " tcp="sever" print="fever" after=" conceived"
+         evidence="S173.1: TCP sever; VL and kraken f122 fever"/>
+    <fix pb="98" before="no mouth " tcp="steak" print="speak" after=" lawes"
+         evidence="S183.1: TCP steak; paddlevl and kraken f146 read speak"/>
+    <fix pb="99" before="heard the " tcp="fighing" print="sighing" after=" of the prisoner"
+         evidence="S183.3: TCP fighing; paddlevl and kraken f147 read sighing"/>
+    <fix pb="102" before="Oh " tcp="is it were" print="if it were" after=" lawfull"
+         evidence="S185.2: crop f150 reads &#x27;Oh if it were lawfull&#x27;; TCP &#x27;is&#x27;"/>
+    <fix pb="102" before="triumph in " tcp="losles" print="losses" after=", prisons"
+         evidence="S185.3: TCP losles; paddlevl and kraken f150 read losses"/>
+    <fix pb="104" before="upon him. " tcp="Off" print="O if" after=" this Land"
+         evidence="S185.6: TCP Off; paddlevl f152 &#x27;O if this Land&#x27;"/>
+    <fix pb="97" before="for Christ&#x27;s glory, " tcp="low" print="I ow" after=" it to Christ"
+         evidence="S190.2: f145 crop prints &#x27;Iow it&#x27; = capital I + ow (printer&#x27;s ow again lacks e); TCP keyed capital I as l"/>
+    <fix pb="96" before="for " tcp="he make" print="he makes" after=" me finde"
+         evidence="S191.1: f144 crop prints &#x27;he maks me finde&#x27; with long s-form &#x27;makes&#x27; (s present); TCP dropped s; paddlevl &#x27;makes&#x27;"/>
+    <fix pb="95" before="&amp; fill the " tcp="fieldwith" print="field with" after=" a quiet"
+         evidence="S191.2: f143 crop shows &#x27;field with&#x27; with a (narrow) space; TCP closed it; paddlevl &#x27;field with&#x27;"/>
+    <fix pb="237" before="either " tcp="offainting" print="of fainting" after=" [which"
+         evidence="S195.2: f289 crop shows &#x27;of fainting&#x27; with a thin space; TCP closed it; paddlevl &#x27;of fainting&#x27; (paddle/kraken &#x27;offainting&#x27;)"/>
+    <fix pb="238" before="leave him to " tcp="send" print="fend" after=" for himself"
+         evidence="S196.2: f290 crop prints &#x27;fend for himself&#x27; (f has no crossbar); TCP &#x27;send&#x27; keyed from long-s look; kraken/paddle &#x27;fend&#x27;; Bonar fend"/>
+    <fix pb="40" before="get their " tcp="eyeplucked" print="eye plucked" after=" off him"
+         evidence="S200.4: f88 crop prints &#x27;eye plucked&#x27; with a thin space; TCP closed it; kraken &#x27;eye pluched&#x27;"/>
+    <fix pb="40" before="again! " tcp="Lookup" print="Look up" after=" to him"
+         evidence="S200.5: f88 crop prints &#x27;Look up to him&#x27; with a plain space; TCP &#x27;Lookup&#x27;; kraken and paddlevl &#x27;Look up&#x27;"/>
+    <fix pb="40" before="to me " tcp="ifye" print="if ye" after=" would read"
+         evidence="S200.6: f88 crop prints &#x27;if ye would read&#x27; with thin space; TCP/paddle &#x27;ifye&#x27;; Modern reads fine"/>
+    <fix pb="39" before="and " tcp="delight some" print="delightsome" after=" torments"
+         evidence="S200.7: f87 crop prints &#x27;delightsome&#x27; as one word; TCP split; kraken/paddlevl &#x27;delightsome&#x27;"/>
+    <fix pb="38" before="need to " tcp="stir you" print="stir your" after=" time"
+         evidence="S201.1: f86 crop prints &#x27;ftir your time&#x27;; TCP dropped r; kraken &#x27;stir your time&#x27;; Modern &#x27;stir yourself in time&#x27; carries the sense"/>
+    <fix pb="41" before="&amp; never, " tcp="est" print="rest" after=" while they"
+         evidence="S202.1: f89 crop shows &#x27;never [r]est while&#x27; with damaged r; TCP/kraken &#x27;est&#x27;; sense plain; Modern &#x27;rest until&#x27;"/>
+    <fix pb="63" before="sought: " tcp="saith" print="faith" after=" hath not a vote"
+         evidence="S207.2: f111 crop prints &#x27;faith hath not a vote&#x27; (f); TCP s; kraken/paddle/paddlevl &#x27;faith&#x27;; Modern &#x27;Faith has no vote&#x27;"/>
+    <fix pb="64" before="put in our mouth. " tcp="No for" print="Now for" after=" my self; alace"
+         evidence="S208.5: f112 crop prints &#x27;Now for my felf&#x27; (w faint with show-through); TCP &#x27;No&#x27;; Bonar &#x27;Now&#x27;; Modern &#x27;Now, as for myself&#x27;"/>
+    <fix pb="84" before="being " tcp="easten" print="casten" after=" down"
+         evidence="S211.1: TCP easten; VL and kraken f132 casten"/>
+    <fix pb="84" before="acquaint your " tcp="Lae:" print="La:" after=" with"
+         evidence="S211.2: TCP Lae:; VL and paddle f132 &#x27;La:&#x27;"/>
+    <fix pb="84" before="for the " tcp="I&#x27;relats" print="Prelats" after=" velvets"
+         evidence="S211.3: TCP I&#x27;relats; VL/paddle/kraken f132 Prelats (=Prelates&#x27;, Bonar)"/>
+    <fix pb="223" before="our accounts " tcp="sitted" print="fitted" after=": A pardon"
+         evidence="S216.1: crop f275 shows long-s f form &#x27;ſitted&#x27; read fitted; Bonar fitted"/>
+    <fix pb="374" before="for I would " tcp="again" print="gain" after=" nothing of that"
+         evidence="S221.1: crop f426 reads &#x27;would gain nothing&#x27;; TCP &#x27;again&#x27;"/>
+    <fix pb="375" before="" tcp="MTSTRESS" print="MISTRESS" after="."
+         evidence="S222: TCP MTSTRESS; VL and kraken f175... print &#x27;MISTRESS&#x27;; Modern Madam by rule"/>
+    <fix pb="377" before="" tcp="right-dreams" print="&amp; night-dreams" after=". Alas that Christ"
+         evidence="S223.5: VL f428 &#x27;false appearances &amp; night&#x27; then f429 &#x27;-dreams&#x27;; TCP &#x27;[p.377] right-dreams&#x27; lost the &amp; and read n as r (TCP pb 376 to 377 break: patch the words right after [p.377])"/>
+    <fix pb="371" before="when " tcp="yeare" print="ye are" after=" upon the border"
+         evidence="S228: TCP &quot;yeare&quot;; paddlevl and kraken f423 &quot;ye are&quot;"/>
+    <fix pb="405" before="new occasion of " tcp="a vouching" print="avouching" after=" that truth"
+         evidence="S232: paddlevl, paddle, kraken f457 all &quot;avouching&quot;; TCP &quot;a vouching&quot;"/>
+    <fix pb="405" before="above] Christ " tcp="fealing" print="sealing" after=" this honourable"
+         evidence="S233: TCP long s keyed f; paddlevl and kraken f457 &quot;sealing&quot;"/>
+    <fix pb="76" before="" tcp="posed" print="" after=""
+         evidence="S237: TCP &quot;purposed [p.77] posed&quot;: catchword/page-break doubling"/>
+    <fix pb="79" before="late &amp; black " tcp="might" print="night" after=" with him"
+         evidence="S243: paddlevl and paddle f127 &quot;night&quot;"/>
+    <fix pb="369" before="whose ox or " tcp="whoseass" print="whose ass" after=" have I taken"
+         evidence="S251.3: crop f421 shows &#x27;whoſe aſs&#x27; spaced; TCP whoseass"/>
+    <fix pb="369" before="whom my soul " tcp="love this" print="loveth is" after=" come again"
+         evidence="S252: TCP &quot;love this come&quot;; paddlevl and kraken &quot;loveth is come&quot; (f421)"/>
+    <fix pb="369" before="he hath sealed " tcp="nay" print="my" after=" sufferings with"
+         evidence="S253.2: TCP &quot;nay&quot;; paddlevl and kraken &quot;my sufferings&quot; (f420-421)"/>
+    <fix pb="363" before="upon my " tcp="face." print="face," after=" [I being"
+         evidence="S255.2: crop f415: the mark after &quot;face&quot; is a comma; TCP and paddlevl read a period"/>
+    <fix pb="382" before="sinfull wretched " tcp="Dy your" print="Dyvour" after=" to pay"
+         evidence="S256.1: TCP &quot;Dy your&quot;; kraken f434 &quot;Dy vour&quot;; same word as preceding &quot;Dyvour&quot;"/>
+    <fix pb="397" before="" tcp="Worthy Six." print="Worthy Sir." after=""
+         evidence="S257: TCP keyed Six; crop f449 shows head Worthy Sir (page is &quot;(397.)&quot; top lines; line not legible as Six); sense plain"/>
+    <fix pb="398" before="Lord, whom " tcp="m n" print="men" after=" &amp; Ang"
+         evidence="S258.3: crop f450: &quot;m[e]n&quot; with the e worn out; TCP &quot;m n&quot;"/>
+    <fix pb="200" before="lingering and " tcp="long some" print="longsome" after=" visitation"
+         evidence="S264.1: f252 crop: print &#x27;and longsome visitation&#x27; (one word, tight space); TCP split &#x27;long some&#x27;; paddlevl &#x27;long-some&#x27;"/>
+    <fix pb="190" before="I finde Christ as " tcp="ve" print="ye" after=" write ay the longer"
+         evidence="S267.1: f242 crop: print &#x27;as ye write&#x27; (y clear); TCP and kraken &#x27;ve&#x27;; Modern &#x27;as you write&#x27; already"/>
+    <fix pb="45" before="graced to " tcp="prosesse" print="professe" after=", is Christs"
+         evidence="S269.1: f93 crop: print &#x27;profeſſe&#x27; (long s, s); TCP &#x27;prosesse&#x27; keyed f as s"/>
+    <fix pb="45" before="come out to the " tcp="strects" print="streets" after=", with Christ"
+         evidence="S269.2: f93 crop: print &#x27;ſtreets&#x27; (e with a closed eye looks like c, as in &#x27;comc&#x27;); TCP copied &#x27;strects&#x27;"/>
+    <fix pb="46" before="stipend, credit, " tcp="case" print="ease" after=", and Liberty"
+         evidence="S269.3: f94 crop: print &#x27;ease&#x27; (eaſe); paddlevl &#x27;ease&#x27;; TCP &#x27;case&#x27;; Modern &#x27;ease&#x27;"/>
+    <fix pb="46" before="wisdom, which deserveth " tcp="nor" print="not" after=" such a name"
+         evidence="S269.4: f94 crop: print &#x27;deserveth not&#x27;; kraken &#x27;not&#x27;; TCP &#x27;nor&#x27;"/>
+    <fix pb="49" before="and how " tcp="sat" print="fat" after=" a portion"
+         evidence="S271.1: f97 crop (4x): print &#x27;fat&#x27; (f with crossbar); sense (fat portion; Bonar fat); TCP &#x27;sat&#x27;; Modern &#x27;how fat a portion&#x27;"/>
+    <fix pb="53" before="Glory will make tight, and fast, our " tcp="looking" print="lecking" after=" and rifty vessels"
+         evidence="S273.1: f101 crop (3x): print &#x27;our lecking and rifty&#x27; (Scots leck = leak; k and c plain); TCP &#x27;looking&#x27;; Bonar leaking; Modern &#x27;leaking&#x27; ok"/>
+    <fix pb="117" before="harsh, rough, " tcp="ot" print="or" after=" unfatherly"
+         evidence="S281.3: TCP ot; VL f167 or"/>
+    <fix pb="118" before="there are " tcp="sewer" print="fewer" after=" miles"
+         evidence="S281.5: TCP sewer; VL f168 fewer"/>
+    <fix pb="120" before="my master " tcp="gotteth" print="getteth" after=" no service"
+         evidence="S286: TCP gotteth; VL and kraken f170 getteth"/>
+    <fix pb="65" before="Christ shooteth not at the " tcp="tovers" print="rovers" after=", he hitteth"
+         evidence="S298: f113 crop (3x): print &#x27;rovers&#x27; (r, o, v, e, r, s); TCP &#x27;tovers&#x27; keyed r as t; Bonar glossary &#x27;at rovers = at random&#x27;; Modern &#x27;at random&#x27;"/>
+    <fix pb="66" before="we may come in the " tcp="Quite" print="Quire" after=" &amp; lift our hoarse"
+         evidence="S301: f114 prints &#x27;Quire&#x27; (choir); TCP keyed &#x27;Quite&#x27;; Bonar Quire"/>
+    <fix pb="66" before="with reverence of him " tcp="ho" print="who" after=" liveth for ever"
+         evidence="S302: f114 shows &#x27;him [worn] ho liveth&#x27; with a blotted w; TCP &#x27;ho&#x27;; sense plain"/>
+    <fix pb="242" before="are still as glassy " tcp="yee" print="yce" after=", whereon my faith"
+         evidence="S311: f294 prints &#x27;glassy yce&#x27; (=ice); TCP keyed &#x27;yee&#x27;; paddlevl &#x27;yce&#x27;; Bonar ice"/>
+    <fix pb="244" before="sufferings: As ye " tcp="sinde" print="finde" after=" occasion"
+         evidence="S316: f296 prints &#x27;finde&#x27; with long-f; TCP keyed &#x27;sinde&#x27;; Bonar find"/>
+    <fix pb="245" before="submission to wait on" tcp=" my heart" print=", my heart" after=" is sad that"
+         evidence="S319: f297 prints &#x27;to wait on , my heart is sad&#x27; with a comma after on; TCP omitted it; Bonar has the stop"/>
+    <fix pb="301" before="no complaints on " tcp="eiher" print="either" after=" side in heaven"
+         evidence="S326.2: paddlevl and kraken print &#x27;either&#x27;; TCP keyed &#x27;eiher&#x27;"/>
+    <fix pb="301" before="our " tcp="husbend" print="husband" after=""
+         evidence="S326.3: paddle pass reads &#x27;husband Christ&#x27;; TCP &#x27;husbend&#x27;; sense plain"/>
+    <fix pb="301" before="let my " tcp="porter" print="potter" after=" frame"
+         evidence="S327: f353 prints &#x27;let my potter frame &amp; fashion me&#x27;; TCP and kraken &#x27;porter&#x27;; paddlevl potter; Bonar Potter"/>
+    <fix pb="302" before="&amp; the " tcp="fighes" print="sighes" after=" of the prisoners"
+         evidence="S328.1: f354 prints long-s &#x27;ſighes&#x27;; TCP keyed f; paddlevl &#x27;sighes&#x27;"/>
+    <fix pb="302" before="hope are " tcp="perfumes" print="perfumed" after=" with comforts"
+         evidence="S328.2: f354 prints &#x27;perfumed&#x27; (all 3 OCRs); TCP &#x27;perfumes&#x27;; Bonar perfumed"/>
+    <fix pb="302" before="cannot be " tcp="bred of found" print="bred or found" after=" in this side"
+         evidence="S329.1: f354 prints &#x27;bred or found&#x27; (all 3 OCRs); TCP &#x27;of&#x27;"/>
+    <fix pb="303" before="visite me with a " tcp="fight" print="sight" after=" of his beauty"
+         evidence="S330.1: paddlevl/kraken print &#x27;sight&#x27;; TCP &#x27;fight&#x27;; KJV sense; Bonar sight"/>
+    <fix pb="249" before="can take one as another " tcp="saileth" print="faileth" after=" them"
+         evidence="S331.1: f301 prints &#x27;faileth&#x27; (f with crossbar); TCP keyed s; Bonar faileth"/>
+    <fix pb="251" before="old " tcp="out cast" print="outcast" after=" &amp; forsaken wife"
+         evidence="S333.4: f303 prints &#x27;outcaſt&#x27; tight; paddlevl/kraken &#x27;outcast&#x27;; TCP split it"/>
+    <fix pb="250" before="to pay his debts" tcp=" neither" print=", neither" after=" his friends"
+         evidence="S333.6: f302 prints &#x27;debts·neither&#x27; with a raised stop; TCP omitted it (Bonar &#x27;debts. Neither&#x27;); comma chosen, low certainty which stop"/>
+    <fix pb="251" before="how doeth sin " tcp="dog" print="clog" after=" us in our journey"
+         evidence="S334.1: f303 line starts at the left margin with a squeezed 4-letter word &#x27;clog&#x27; (cl crowded); TCP and OCR &#x27;dog&#x27;; Bonar clog; sense fits &#x27;retard us&#x27;"/>
+    <fix pb="256" before="servants of the " tcp="vincyard" print="vineyard" after=" to give"
+         evidence="S337.2: f308 prints &#x27;vineyard&#x27;; TCP and kraken keyed c for e"/>
+    <fix pb="257" before="sleeping, &amp; " tcp="lving" print="lying" after=" down with us"
+         evidence="S339.2: f309 OCR reads &#x27;lying down with us&#x27;; TCP &#x27;lving&#x27;; no crop"/>
+    <fix pb="257" before="" tcp="himself" print="himself." after=""
+         evidence="S341.1: p.257 (frame 309) prints &#x27;That wilde himself.&#x27; with stop; TCP omits it; paddlevl has the stop. Modern already has &#x27;himself.&#x27;"/>
+    <fix pb="258" before="your heart with the " tcp="Lord Stand" print="Lord. Stand" after=" now by Christ"
+         evidence="S341.2: frame 310 shows &#x27;the Lord . Stand&#x27; with a stop; TCP drops it; paddlevl has it. Modern already has the stop"/>
+    <fix pb="350" before="be " tcp="take" print="taken" after=""
+         evidence="S342: f402 crop prints &#x27;takē&#x27; (macron = n); paddlevl &#x27;taken&#x27;, kraken &#x27;takẽ&#x27;"/>
+    <fix pb="350" before="so must " tcp="besome" print="be some" after=" more then"
+         evidence="S344: f402 crop prints &#x27;be some&#x27; (two words); TCP keyed &#x27;besome&#x27;; paddlevl &#x27;be some&#x27;, kraken &#x27;b. some&#x27;"/>
+    <fix pb="353" before="I would " tcp="beglodging" print="beg lodging" after=" for God&#x27;s"
+         evidence="S350.1: f405 crop prints &#x27;beg lodging&#x27; (two words); paddlevl &#x27;beg lodging&#x27;"/>
+    <fix pb="353" before="in " tcp="hell, hottest" print="hell&#x27;s hottest" after=" furnace"
+         evidence="S350.2: f405 crop prints &quot;hell&#x27;s&quot; with apostrophe; TCP keyed comma; paddlevl &quot;hell&#x27;s&quot;"/>
+    <fix pb="353" before="O " tcp="thatf" print="that" after=" we could mourn"
+         evidence="S351.1: f405 crop prints &#x27;that&#x27;; paddlevl, kraken &#x27;that&#x27;"/>
+    <fix pb="353" before="will " tcp="nto" print="not" after=" bear down"
+         evidence="S351.2: f405 crop prints &#x27;not&#x27;; paddlevl, kraken &#x27;not&#x27;"/>
+    <fix pb="358" before="they are " tcp="tree" print="free" after=" of scandalous"
+         evidence="S360.1: f410 crop (p.358) reads &#x27;free of scandalous&#x27; (f damaged); TCP keyed tree; sense"/>
+    <fix pb="358" before="carried over " tcp="see" print="sea" after=" &amp; land"
+         evidence="S360.2: f410 crop: &#x27;se.&#x27; with damaged last letter; sense is sea; TCP keyed see"/>
+    <fix pb="394" before="his breath hath " tcp="sinelled" print="smelled" after=" of the powder"
+         evidence="S366.1: f446 crop prints &#x27;ſmelled&#x27; (l damaged); kraken &#x27;smelled&#x27;; paddlevl &#x27;sinelled&#x27;"/>
+    <fix pb="394" before="he maketh a " tcp="now" print="new" after=" break to the gate"
+         evidence="S366.3: f446 crop prints &#x27;a n_w break&#x27; (damaged); paddlevl &#x27;new&#x27;; Bonar &#x27;new&#x27;"/>
+    <fix pb="393" before="it is much to me" tcp="; to keep" print=", to keep" after=" my thoughts"
+         evidence="S368: f445 crop prints &#x27;me, to keep&#x27; (comma); TCP semicolon; Bonar none"/>
+    <fix pb="396" before="to cause " tcp="out" print="our" after=" furnace"
+         evidence="S373.1: f448 crop prints &#x27;cause our / furnace&#x27;; paddlevl &#x27;our&#x27;; TCP/kraken &#x27;out&#x27;"/>
+    <fix pb="379" before="O " tcp="hea vens" print="heavens" after=", cleave in two"
+         evidence="S374.4: f431 crop prints &#x27;O hea / vens&#x27; split across lines without a hyphen; TCP kept the space"/>
+    <fix pb="4" before="sad Sabbaths I have " tcp="bad" print="had" after=" since I laid"
+         evidence="S376.3: f52 crop: print &#x27;I have had since&#x27; (h&#x27;s stem is cut by the margin); TCP &#x27;bad&#x27;; Modern &#x27;had&#x27;"/>
+    <fix pb="6" before="God, " tcp="so we" print="sowe" after=""
+         evidence="S378.1: frame 54 crop: print &quot;sowe no clouts&quot; (one word, = sew); paddlevl &quot;ſowe&quot;; TCP split &quot;so we&quot;. Modern &quot;Sew no patches&quot; ok"/>
+    <fix pb="11" before="spue, and fall, and " tcp="net" print="not" after=" rise again"
+         evidence="S383.5: frame 59 crop: print &quot;and nct rise&quot; with damaged o (reads not); paddlevl &quot;not&quot;; TCP/paddle/kraken &quot;net&quot;; sense not. Modern &quot;not rise again&quot;"/>
+    <fix pb="11" before="after it " tcp="honour" print=": honour" after=" your King"
+         evidence="S385.1: frame 59 crop: print &quot;follow after it : honour your King&quot; has a stop (colon) the TCP dropped. Modern punctuates it"/>
+    <fix pb="69" before="all joyes, all sweetness, all lovelyness " tcp="is" print="in" after=" one, O what a fair"
+         evidence="S387.1: frame 117 crop: print &quot;i? one&quot; with blotted n; paddlevl &quot;in one&quot;; TCP and kraken &quot;is one&quot;; sense in one (put all ... in one). Modern &quot;into one&quot;"/>
+    <fix pb="70" before="will not come, &amp; fetch all " tcp="then" print="their" after=" love to this fair one"
+         evidence="S387.3: frame 118 crop: print &quot;fetch all their love&quot;; paddlevl &quot;their&quot;; TCP &quot;then&quot;. Modern &quot;all their love&quot;"/>
+    <fix pb="72" before="" tcp="it is" print="is, is" after=" not"
+         evidence="S388.3: frame 120 crop: print &quot;honey-/comb is, is not so lovely&quot;; paddlevl &quot;comb is, is not&quot;; TCP &quot;it is&quot;. Modern &quot;is, is not so lovely&quot; already"/>
+    <fix pb="261" before="Lord will " tcp="seck" print="seek" after=" an account"
+         evidence="S392: TCP &#x27;seck&#x27;; paddlevl &#x27;seek&#x27; (frame 313 line). &#x27;seek&#x27; is the only sense. Modern has &#x27;seek&#x27;"/>
+    <fix pb="303" before="his fairness &amp; " tcp="store" print="stare" after=" him for ever in the face"
+         evidence="S406: frame 356 crop reads &#x27;ftare him&#x27;; paddlevl and kraken &#x27;stare&#x27;; TCP &#x27;store&#x27;. Modern &#x27;gaze him&#x27; fine"/>
+    <fix pb="305" before="welwisher &amp; " tcp="Christ" print="Christ&#x27;s" after=" prisoner, S. R."
+         evidence="S408: frame 357 signature &#x27;Christ’&#x27; + prisoner (apostrophe-s printed); paddlevl &#x27;Christ’s prisoner&#x27;; TCP &#x27;Christ prisoner&#x27;. Modern has Christ’s"/>
+    <fix pb="305" before="breadth &amp; length " tcp="often" print="of ten" after=" heavens in the estimation"
+         evidence="S410: frame 357 crop: &#x27;length of ten heavens&#x27; (spaced, tight); TCP joined &#x27;often&#x27;. Modern has &#x27;of ten heavens&#x27;"/>
+    <fix pb="306" before="tottering &amp; " tcp="wirless" print="witless" after=" souls in our Lord"
+         evidence="S411.2: frame 358 crop &#x27;witleſs&#x27;; TCP &#x27;wirless&#x27;. Modern has witless"/>
+    <fix pb="307" before="" tcp="send" print="fend" after=" himself"
+         evidence="S415: frame 359 crop &#x27;fend himſelf&#x27; (f with bar); kraken &#x27;fend&#x27;; TCP &#x27;send&#x27;. Bonar &#x27;fend for himself&#x27;. Modern has &#x27;fend for himself&#x27;"/>
+    <fix pb="306" before="Nay, God send " tcp="mesuch" print="me such" after=" a hell as Christ"
+         evidence="S416.4: frame 358 crop &#x27;ſend meſuch&#x27; set tight but two words; TCP joined. Modern &#x27;send me such&#x27;"/>
+    <fix pb="35" before="ye have law to " tcp="raise 2" print="raise a" after=" suspension against all"
+         evidence="S438.1: paddlevl f83 &#x27;raise a suspension&#x27;; TCP keyed 2 for a"/>
+    <fix pb="286" before="Ye should therefore " tcp="first" print="frist" after=" Christ&#x27;s kindness"
+         evidence="S453: f338 prints &#x27;frist Christ&#x27;s kindness&#x27; (frist = put off, as later &#x27;suspended and fristed&#x27;); TCP keyed first; Bonar frist"/>
+    <fix pb="287" before="JOHN " tcp="FER GUSHILL" print="FERGUSHILL" after=""
+         evidence="S455: f339 head prints &#x27;FERGUSHILL&#x27; (spaced capitals); TCP inserted a space; other heads of the same man read FERGUSHILL"/>
+    <fix pb="289" before="Because I was " tcp="indicially" print="iudicially" after=" accused"
+         evidence="S456.5: f341 prints &#x27;iudicially&#x27; (i for j, u); TCP keyed &#x27;indicially&#x27;; Bonar judicially"/>
+    <fix pb="311" before="ROBERT " tcp="LENNO X." print="LENNOX." after=""
+         evidence="S498: f363 crop: head prints LENNOX (wide letterspacing); TCP keyed &#x27;LENNO X&#x27;; all OCRs LENNOX"/>
+    <fix pb="145" before="prickly thorn " tcp="bende" print="beside" after=" it: Christ"
+         evidence="S500: frame 197: print reads beside/betide (damaged s); TCP &quot;bende&quot; is a non-word; paddlevl &quot;beside&quot;; Bonar beside"/>
+    <fix pb="145" before="raise a " tcp="lving" print="lying" after=" report on it"
+         evidence="S501: frame 197 crop: print &quot;lying report&quot;; TCP &quot;lving&quot; keying slip; Bonar lying"/>
+    <fix pb="145" before="and to put " tcp="out" print="our" after=" part of this drossie"
+         evidence="S503: frame 197 crop: print &quot;put ou[r] part&quot; (r damaged); TCP &quot;out&quot;; sense needs our; Bonar our"/>
+    <fix pb="147" before="Oh if " tcp="hebe" print="he be" after=" not well worthy"
+         evidence="S511: frame 199 crop: print &quot;if he b? not&quot; with a space after he; paddlevl &quot;he be&quot;; TCP ran the words together"/>
+    <fix pb="163" before="for Christ&#x27;s " tcp="in comes" print="in-comes" after=" &amp; casualities"
+         evidence="S515: frame 215 crop: print &quot;in-comes&quot; (hyphen) at a line-internal position, one word; TCP &quot;in comes&quot; lost the hyphen; paddlevl &quot;incomes&quot;. &quot;casualities&quot; is the print&#x27;s own period spelling (print &quot;caſualities&quot;), left as printed"/>
+    <fix pb="152" before="try, what " tcp="boundies" print="boundless" after=" joy it must be"
+         evidence="S534: frame 204 crop: print &quot;boundleſs&quot; (l read as i by TCP); kraken &quot;boundles&quot;; Bonar boundless"/>
+    <fix pb="153" before="thy incomparable " tcp="loved." print="love!" after=" O if I durst"
+         evidence="S536: frame 205 crop: print &quot;incomparaple love !&quot; then &quot;O if I durſt&quot;; TCP &quot;loved.&quot;; print has &quot;!&quot; (Bonar &quot;?&quot; is a variant); Modern turns the sentence to a question, fine"/>
+    <fix pb="154" before="company that " tcp="vilite" print="visite" after=" me; what I can doe"
+         evidence="S546: 3 OCR f206 &#x27;visite&#x27;/&#x27;vitite&#x27; (long s); TCP keyed l"/>
+    <fix pb="162" before="his mask a " tcp="sweet fight" print="sweet sight" after=", till God send"
+         evidence="S549.1: paddlevl f214 &#x27;sweet sight&#x27; (long s); TCP f; Bonar sight (not decisive)"/>
+    <fix pb="163" before="our Lord&#x27;s best " tcp="jewely" print="jewels" after=" lie:"
+         evidence="S549.2: paddlevl f215 &#x27;best jewels lie&#x27;"/>
+    <fix pb="164" before="it would still my " tcp="grieuing" print="griening" after=" &amp; love-sick"
+         evidence="S550: f216 crop: print &#x27;griening&#x27; (Scots, longing; also &#x27;griening soul&#x27; elsewhere); TCP &#x27;grieuing&#x27;; Bonar greening"/>
+    <fix pb="327" before="to you: Your " tcp="ease" print="case" after=" is unknown"
+         evidence="S552: TCP &#x27;ease&#x27; p327; paddlevl/kraken f379 &#x27;Your case is unknown&#x27;"/>
+    <fix pb="327" before="that we love " tcp="fall" print="full" after=" well"
+         evidence="S554: TCP &#x27;fall&#x27; p327; paddlevl/kraken f379 &#x27;full well&#x27;"/>
+    <fix pb="346" before="but " tcp="the leaveth" print="he leaveth" after=""
+         evidence="S558: TCP &#x27;the leaveth&#x27; p346; paddlevl/kraken f398 &#x27;but he leaveth drink-money&#x27;"/>
+    <fix pb="208" before="ye can doe " tcp="noless" print="no less" after=" then run"
+         evidence="S565: TCP &#x27;noless&#x27; p208; paddlevl/kraken f260 &#x27;no leſs then&#x27;; reading edition then-&gt;than"/>
+    <fix pb="248" before="withering professors " tcp="can come," print="can come." after=" 6. Consider"
+         evidence="S572: kraken f300 &#x27;can come. 6. Consider&#x27; stop; TCP comma p248; paddlevl not located"/>
+    <fix pb="410" before="I plead pardon " tcp="sor" print="for" after=" it]"
+         evidence="S573: TCP &#x27;sor&#x27; p410; paddlevl f462 &#x27;pardon for it&#x27;"/>
+    <fix pb="412" before="tent] &amp; " tcp="sold" print="fold" after=" together the two leaves"
+         evidence="S575: TCP &#x27;sold&#x27; p412; paddlevl/kraken f464 &#x27;fold together the two leaves&#x27;"/>
+    <fix pb="13" before="straw-bed, and " tcp="btead" print="bread" after=" by weight"
+         evidence="S581: TCP &#x27;btead&#x27; p13; paddlevl/kraken f61 &#x27;bread by weight&#x27;"/>
+    <fix pb="14" before="have been like a " tcp="rennent" print="tennent" after=" that sitteth"
+         evidence="S582: TCP &#x27;rennent&#x27; p14; kraken f62 &#x27;tennent&#x27;"/>
+    <fix pb="17" before="" tcp="my felf" print="my self" after=""
+         evidence="S584: TCP &#x27;felf&#x27; p17 (long s keyed f); print &#x27;my ſelf&#x27;"/>
+    <fix pb="17" before="aiming to be a " tcp="Christan" print="Christian" after=": Is it"
+         evidence="S587.1: TCP &#x27;Christan&#x27; p17; paddlevl f65 &#x27;Christian&#x27;"/>
+    <fix pb="158" before="partners in " tcp="pullin" print="pulling" after=" up the stakes"
+         evidence="S595.1: frame 210 crop: print &quot;pullin[g]&quot; (g partly shown); TCP &quot;pullin&quot;; paddlevl &quot;pulling&quot;"/>
+    <fix pb="158" before="that they " tcp="dàre" print="dare" after=" goe against"
+         evidence="S595.12: frame 210 crop: print &quot;dare&quot; (a speck above the a only); TCP keyed a grave accent"/>
+    <fix pb="158" before="that " tcp="ere is be long" print="ere it be long" after=""
+         evidence="S595.14: frame 210 crop: print &quot;ere i? be long&quot; (t damaged); paddlevl &quot;ere it be long&quot;; TCP &quot;is&quot;"/>
+    <fix pb="160" before="saving way for " tcp="rackel" print="racked" after=" consciences"
+         evidence="S595.18: frame 212 crop: print &quot;racked&quot; (small superior ed); TCP &quot;rackel&quot;"/>
+    <fix pb="158" before="wherein " tcp="yeare" print="ye are" after=""
+         evidence="S595.5: frame 210 crop: print &quot;ye are&quot; two words; TCP &quot;yeare&quot;; our text &quot;year&quot; dropped the e"/>
+    <fix pb="169" before="he hath the keys of " tcp="deaths hell" print="death &amp; hell" after="; &amp; what are"
+         evidence="S604.1: frame 221 crop: print &quot;keys of death [ ] hell&quot; with a blotted &amp;; TCP ran s on; Rev 1:18; Modern &quot;death and hell&quot;"/>
+    <fix pb="151" before="24. " tcp="Rov." print="Rev." after=""
+         evidence="S605.1: frame 203 crop: print &quot;Luk. 21. 29. Ioh. 17. 24. Rev. 3.21. &amp; Therefore&quot;; TCP &quot;Rov.&quot;; the Classic left the emph markup broken and the numbers outside it; Luke 21 corrected to 22 by the print&#x27;s own errata; capital T follows the printed stop, lower-cased after our reference restyle (and Modern keeps its capital sentence start)"/>
+    <fix pb="173" before="this dirty &amp; " tcp="soul-skinned" print="foul-skinned" after=" world."
+         evidence="S612.1: frame 225 crop: print &quot;foul-ſkinned&quot; with crossbar f; TCP and paddlevl read ſ; kraken &quot;foul-skinned&quot;; Modern already foul"/>
+    <fix pb="156" before="come through Christ&#x27;s " tcp="singers" print="fingers" after=", &amp; that he casteth"
+         evidence="S613.5: frame 208 crop: print &quot;fingers&quot; with f crossbar plain; TCP &quot;singers&quot;; kraken &quot;fingers&quot;"/>
+    <fix pb="314" before="drop hony &amp; " tcp="sloods" print="floods" after=" of consolation"
+         evidence="S616.1: TCP &#x27;sloods&#x27; (p314); page f366 reads &#x27;floods&#x27;; Modern already floods"/>
+    <fix pb="314" before="blessed: They " tcp="ave" print="have" after=" sent me"
+         evidence="S616.2: TCP &#x27;ave&#x27;; page f366 last line &#x27;They / have sent me&#x27; (crop b11-S616e)"/>
+    <fix pb="314" before="Anwoth, " tcp="Kirk cudbright" print="Kirkcudbright" after=" &amp; cet"
+         evidence="S616.3: TCP &#x27;Kirk cudbright&#x27;; page f366 italic reads Kirkcudbright (crop b11-S616c, small gap only); paddlevl Kirkcudbright; proper name one word"/>
+    <fix pb="297" before="forbear the " tcp="dishor ouring" print="dishonouring" after=" of the Lord&#x27;s"
+         evidence="S625.1: TCP &#x27;dishor ouring&#x27; (p297); page f349 (crop b11-S625) reads dishonouring (blurred n); Modern dishonoring"/>
+    <fix pb="317" before="if " tcp="with all" print="withall" after=" your anchor"
+         evidence="S630.2: paddlevl/kraken f369 &#x27;withall&#x27; one word; TCP split &#x27;with all&#x27;; word is withal"/>
+    <fix pb="150" before="I think the cross " tcp="beared" print="beareth" after=" b"
+         evidence="S633.1: TCP &#x27;beared b•th&#x27; (gap) p150; paddlevl f202 &#x27;beareth&#x27;; page reads beareth"/>
+    <fix pb="324" before="faith is not so " tcp="saint" print="faint" after=" &amp; foolish"
+         evidence="S636.1: TCP &#x27;saint&#x27; p324; kraken f376 &#x27;faint &amp; foolish&#x27;"/>
+    <fix pb="326" before="what a " tcp="great lead" print="great load" after=" I would bear"
+         evidence="S636.12: TCP &#x27;lead&#x27; p326; paddlevl f378 &#x27;great load&#x27;"/>
+    <fix pb="326" before="I think him well " tcp="worthy or" print="worthy of" after=" all my hope"
+         evidence="S636.13: TCP &#x27;worthy or&#x27; p326; paddlevl f378 &#x27;worthy of&#x27;"/>
+    <fix pb="325" before="a stock to " tcp="pre sent" print="present" after=" to Christ"
+         evidence="S636.3: paddlevl f377 &#x27;to present&#x27;; TCP &#x27;pre sent&#x27;"/>
+    <fix pb="210" before="" tcp="of" print="or" after=" suppose"
+         evidence="S645.2: frame 262 crop: print &quot;or ſuppoſe it were ſo&quot;; paddlevl &quot;or&quot;, kraken &quot;or&quot;; TCP &quot;of&quot;. Modern &quot;or, suppose it were so&quot;"/>
+    <fix pb="93" before="there I should be " tcp="overlastingly" print="everlastingly" after=" solaced with the sight"
+         evidence="S653: f141 crop clearly &quot;everlastingly&quot;; paddlevl &quot;everlastingly&quot;, kraken &quot;overlastingly&quot; (OCR echo of TCP); TCP keying slip. Modern already &quot;everlastingly&quot;"/>
+    <fix pb="108" before="polluted world: " tcp="Sir for aback" print="Sit far aback" after=" from the walls of this pest-house"
+         evidence="S655.1: f156 crop: print &quot;Sit far aback&quot; (Sit, far); kraken &quot;Sit far aback&quot;, paddlevl &quot;Sir far&quot;; TCP &quot;Sir for&quot; keying slip; Bonar &quot;Sit far aback&quot;. Modern already &quot;Sit far back&quot;"/>
+    <fix pb="109" before="in the earth but " tcp="room walls" print="toom walls" after=" &amp; burnt ashes"
+         evidence="S655.2: f157 crop: print &quot;toom walls&quot; (Scots toom = empty); all 3 OCRs &quot;toom&quot;; TCP &quot;room&quot; slip. Modern &quot;empty walls&quot; already right"/>
+    <fix pb="109" before="falling from heaven, &amp; many are " tcp="missed" print="misled" after=" &amp; seduced &amp; make up"
+         evidence="S655.3: f157 crop: print &quot;misled&quot; (paddlevl, kraken &quot;misled&quot;); TCP &quot;missed&quot; slip. Modern already &quot;misled&quot;"/>
+    <fix pb="109" before="however a " tcp="lowre" print="sowre" after=" world gloom upon you"
+         evidence="S657.1: f157 zoom: first letter is a short long-s with left nub (not the tall l of &quot;world&quot;/&quot;gloom&quot;); paddlevl &quot;sowre&quot;, paddle &quot;fowre&quot; (long s), kraken &quot;lowre&quot; (echo); TCP &quot;lowre&quot; slip; Bonar &quot;sour&quot;"/>
+    <fix pb="111" before="For your failings even " tcp="ye have a set tryst" print="when ye have a set tryst" after=" with Christ"
+         evidence="S658.2: f159 crop: &quot;your failings even when ye have a set tryst&quot;; paddlevl and kraken &quot;when&quot;; TCP drops &quot;when&quot;. Modern already &quot;even when you have&quot;"/>
+    <fix pb="111" before="laugh at our " tcp="filliness" print="silliness" after=", &amp; to put on us"
+         evidence="S660.2: f159: print &quot;ſilliness&quot; (long s); TCP keyed f; paddlevl and kraken &quot;silliness&quot;. Modern &quot;silliness&quot;"/>
+    <fix pb="112" before="feareth me, (" tcp="may" print="nay" after=" it is most certain)"
+         evidence="S660.3: paddlevl and kraken both &quot;(nay it is most certain)&quot;; TCP &quot;may&quot; (n/m slip); sense &quot;nay&quot; plain. Not cropped (both OCRs agree, Modern already without &quot;may&quot;)"/>
+    <fix pb="113" before="Christ&#x27;s way with a " tcp="foul" print="soul" after=" doe what ye can"
+         evidence="S662.2: f163 crop: print &quot;ſoul&quot; (long s); TCP f; Modern &quot;with a soul&quot;"/>
+    <fix pb="113" before="all their dayes, &amp; " tcp="was la" print="wash" after=" as they will, there will be filth"
+         evidence="S662.5: f163 crop: print &quot;&amp; wash / as they will&quot; (h at line end clipped); paddlevl &quot;wash&quot;; kraken &quot;wasla&quot;; TCP &quot;was la&quot; mis-split. Modern &quot;wash as they will&quot;"/>
+    <fix pb="114" before="my minde, whether " tcp="found comfort may" print="sound comfort may" after=" be found in prayer"
+         evidence="S665.2: f164 crop: print &quot;ſound comfort&quot;; TCP f; Modern &quot;sound comfort&quot;"/>
+    <fix pb="114" before="can not stand with " tcp="found" print="sound" after=" comfort; for that comfort"
+         evidence="S665.3: f164 crop: print &quot;ſound comfort&quot;; Modern &quot;sound comfort&quot;"/>
+    <fix pb="114" before="that is gotten at Dagon&#x27;s " tcp="sect" print="feet" after=" is a cheat"
+         evidence="S665.4: f164 crop: print &quot;Dagon&#x27;s feet&quot;; paddlevl and kraken &quot;feet&quot;/&quot;fect&quot;; Modern &quot;feet&quot;"/>
+    <fix pb="115" before="a spice of hypocrisie " tcp="in in it" print="is in it" after=", which would"
+         evidence="S666.1: f165 crop: print &quot;hypocriſie is in it&quot;; paddlevl &quot;is in it&quot;; TCP doubled in. Modern &quot;a touch of hypocrisy in it&quot;"/>
+    <fix pb="116" before="aske, if faith in that " tcp="ease be found" print="case be sound" after="? Ans"
+         evidence="S666.6: kraken &quot;iffaith in that case be sound?&quot;; TCP &quot;ease be found&quot; (c/e, s/f slips); not cropped but both fixes follow the same long-s/c-e patterns on this page. Modern &quot;in that case is sound&quot;"/>
+    <fix pb="420" before="onely, onely " tcp="fa e" print="fair" after=" &amp; market"
+         evidence="S669: TCP has gap-like &#x27;fa e&#x27;; Bonar fair; sense plain"/>
+    <fix pb="421" before="beginnings are " tcp="nouri hed" print="nourished" after=" by him"
+         evidence="S670.1: TCP &#x27;nouri hed&#x27;; paddlevl &#x27;nourished&#x27;, kraken &#x27;nourished&#x27;"/>
+    <fix pb="421" before="scarce wit to sin this " tcp="fin" print="sin" after=": But I advise"
+         evidence="S670.4: TCP &#x27;fin&#x27;; paddlevl f473 &#x27;sin this sin&#x27;"/>
+    <fix pb="423" before="the body of " tcp="fin" print="sin" after="!"
+         evidence="S670.5: TCP &#x27;fin&#x27; (long s read as f); sense plain"/>
+    <fix pb="422" before="For " tcp="osten" print="often" after=""
+         evidence="S670.6: TCP &#x27;osten&#x27;, plain &#x27;often&#x27;"/>
+    <fix pb="422" before="formal &amp; " tcp="lif les" print="lifeless" after=", except the wind"
+         evidence="S670.7: TCP &#x27;lif les&#x27;; kraken &#x27;lifeless&#x27;; paddlevl &#x27;lifeless&#x27;"/>
+    <fix pb="424" before="be " tcp="singering" print="fingering" after=""
+         evidence="S670.8: TCP &#x27;singering&#x27;; paddlevl f476 &#x27;fingering&#x27;"/>
+    <fix pb="423" before="no fault to " tcp="saye" print="save" after=" Satan&#x27;s labour"
+         evidence="S672: kraken &#x27;save&#x27;, paddle &#x27;fave&#x27; (long s); TCP &#x27;saye&#x27;"/>
+    <fix pb="478" before="no bastard cross, but as a " tcp="vintation" print="visitation" after=" of God"
+         evidence="S680.1: TCP/kraken &#x27;vintation&#x27;; paddlevl &#x27;visitation&#x27;; f528 crop shows damaged type &#x27;vi?tation&#x27;"/>
+    <fix pb="478" before="lead is consumed in the " tcp="fare" print="fire" after=", the founder"
+         evidence="S680.2: TCP &#x27;fare&#x27;; paddlevl, paddle, kraken &#x27;fire&#x27;; Jer 6:29"/>
+    <fix pb="478" before="keepeth you " tcp="inward" print="in ward" after=", lob."
+         evidence="S681: f528 crop: &#x27;in ward&#x27; with a gap; paddlevl &#x27;in ward&#x27;; TCP &#x27;inward&#x27;; Job 7:12 &#x27;set a watch over me&#x27;; &#x27;lob&#x27; = print &#x27;Iob&#x27; (I for J)"/>
+    <fix pb="481" before="" tcp="Heph Zibah" print="Hephzibah" after=""
+         evidence="S684.1: paddlevl &#x27;Heph-Zibah&#x27; (hyphen at line end), kraken &#x27;HephZibah&#x27;; KJV Hephzibah"/>
+    <fix pb="481" before="" tcp="Beislah" print="Beulah" after=","
+         evidence="S684.2: paddlevl, paddle, kraken &#x27;Beulah&#x27;; TCP &#x27;Beislah&#x27;"/>
+    <fix pb="481" before="doe hurt " tcp="[at least professedly)" print="[at least professedly]" after=" in all the holy"
+         evidence="S685: paddlevl &#x27;[at least professedly]&#x27;; kraken shows a bracket-like glyph; TCP closes with &#x27;)&#x27;"/>
+    <fix pb="482" before="a sight is it, to " tcp="see across" print="see a cross" after=" betwixt Christ"
+         evidence="S687.1: kraken f532 &#x27;see a cross&#x27;; TCP &#x27;across&#x27;"/>
+    <fix pb="484" before="" tcp="Irelats" print="Prelats" after=""
+         evidence="S690.2: TCP &#x27;Irelats&#x27;; paddlevl &#x27;Prelatus&#x27;, paddle &#x27;Prelats&#x27;; elsewhere same page &#x27;Prelats&#x27;"/>
+    <fix pb="486" before="Grace be with you " tcp="all.?" print="all." after=""
+         evidence="S693: TCP &#x27;all.?&#x27;; paddlevl, kraken &#x27;all.&#x27; (no question mark)"/>
+    <fix pb="571" before="we " tcp="wrettle" print="wrestle" after=" little: I am like"
+         evidence="S703.1: TCP &#x27;wrettle&#x27; (non-word, ſ-&gt;t); paddlevl f621 &#x27;wrestle little&#x27;; Modern wrestle"/>
+    <fix pb="541" before="above these " tcp="sive" print="five" after=" thousand years"
+         evidence="S711.2: paddlevl &#x27;five thousand&#x27;; TCP read f as long s (no crop)"/>
+    <fix pb="543" before="hide of a " tcp="singer" print="finger" after=", to the endless"
+         evidence="S714.2: kraken f593 &#x27;hide of a finger&#x27;; TCP s/f keying slip"/>
+    <fix pb="544" before="hope ye have " tcp="the the" print="of the" after=" fruition of that"
+         evidence="S714.6: kraken and paddlevl f594 &#x27;ye have of the fruition&#x27;; TCP doubled &#x27;the&#x27;"/>
+    <fix pb="524" before="out " tcp="or" print="of" after=""
+         evidence="S731.1: f574 crop: &#x27;out o: the Kingdom&#x27; with damaged f; sense &#x27;out of&#x27;; TCP keyed &#x27;or&#x27;"/>
+    <fix pb="527" before="But I know " tcp="yeare" print="ye are" after=" more in this work"
+         evidence="S733.3: f577 crop: &#x27;ye are&#x27; tightly spaced; TCP ran it together; paddlevl &#x27;ye are&#x27;"/>
+    <fix pb="532" before="of a life of " tcp="case" print="ease" after=" in the world"
+         evidence="S736.1: f582 crop: &#x27;eaſe&#x27;; TCP keyed c for e; paddlevl &#x27;ease&#x27;"/>
+    <fix pb="535" before="ye would " tcp="havelent" print="have lent" after=" her to glorifie"
+         evidence="S740.2: paddlevl &#x27;have lent&#x27;; TCP ran it together (no crop)"/>
+    <fix pb="538" before="" tcp="marke" print="make" after=" ready,"
+         evidence="S741.6: f588 crop prints italic &#x27;make ready&#x27;; paddle, paddlevl &#x27;make ready&#x27;; TCP &#x27;marke&#x27;; Modern Make ready"/>
+    <fix pb="500" before="can ye take but pray &amp; " tcp="first" print="frist" after=" Christ his own"
+         evidence="S747: f550 crop: print &#x27;frist&#x27; (Scots, to ask credit of); TCP &#x27;first&#x27;"/>
+    <fix pb="503" before="ride so " tcp="produly" print="proudly" after=" &amp; witlesly"
+         evidence="S749.1: paddlevl, kraken f553 &#x27;proudly&#x27;"/>
+    <fix pb="506" before="doe not beleeve " tcp="out" print="our" after=" Lord will build"
+         evidence="S752.5: paddlevl/paddle/kraken f556 &#x27;our Lord&#x27;"/>
+    <fix pb="509" before="I shall be obliged to " tcp="your" print="you" after=" if ye help me"
+         evidence="S752.8: f559 crop prints &#x27;be obliged to you if ye help&#x27; (TCP/kraken &#x27;your&#x27; is a keying slip; paddlevl and paddle &#x27;you&#x27;)"/>
+    <fix pb="505" before="Though he should " tcp="flay" print="slay" after=" me, I will trust"
+         evidence="S753: long s read as f in TCP and OCR; Job 13:15 &#x27;slay me&#x27;"/>
+    <fix pb="507" before="it is to sin " tcp="our" print="out" after=" [if it were possible]"
+         evidence="S755: f557 crop prints &#x27;it is to sin out [if it were possible]&#x27; (kraken &#x27;sin out&#x27;); TCP &#x27;our&#x27; keying slip; Modern &#x27;sin out&#x27; already"/>
+    <fix pb="510" before="behold the " tcp="Kingdom:" print="Kingdom" after=" of the world become"
+         evidence="S756.1: paddlevl, kraken f560 &#x27;Kingdom of the world&#x27;; Bonar &#x27;kingdoms&#x27; is a variant"/>
+    <fix pb="487" before="" tcp="Eritain" print="Britain" after=""
+         evidence="S759.1: TCP &#x27;Eritain&#x27;; paddlevl f537 &#x27;Britain&#x27;"/>
+    <fix pb="487" before="to rejoyce &amp; " tcp="fing" print="sing" after=" here while"
+         evidence="S759.2: TCP/kraken &#x27;fing&#x27; (long s); sense plain"/>
+    <fix pb="488" before="dear " tcp="Erother" print="Brother" after=""
+         evidence="S759.5: TCP &#x27;Erother&#x27;; paddlevl &#x27;Brother&#x27;"/>
+    <fix pb="489" before="train of Christ&#x27;s " tcp="tobe" print="robe" after=" royal in their arms"
+         evidence="S759.6: TCP &#x27;tobe&#x27;; kraken f539 &#x27;robe royal&#x27;"/>
+    <fix pb="488" before="beauty, &amp; " tcp="say" print="lay" after=" fore-against him"
+         evidence="S760.1: paddlevl f538 &#x27;lay fore-against him&#x27;; TCP &#x27;say&#x27;"/>
+    <fix pb="488" before="to bear &amp; " tcp="weight boundless excellency it to" print="weigh boundless excellency into" after="."
+         evidence="S760.2: paddlevl and kraken f538 &#x27;bear &amp; weigh boundless excellency into&#x27;; TCP &#x27;weight ... it to&#x27;"/>
+    <fix pb="489" before="Iesus, " tcp="S, R." print="S. R." after=""
+         evidence="S761: paddlevl f539 &#x27;S. R.&#x27;; TCP &#x27;S, R.&#x27;"/>
+    <fix pb="492" before="thrown in " tcp="tho" print="the" after=" fire"
+         evidence="S763.2: non-word &#x27;tho&#x27;; plain &#x27;the&#x27;"/>
+    <fix pb="494" before="take your " tcp="sill" print="fill" after=" of his love"
+         evidence="S763.4: paddlevl/paddle f544 &#x27;fill&#x27;; TCP/kraken &#x27;sill&#x27;"/>
+    <fix pb="496" before="wash " tcp="petjury" print="perjury" after=" and the denial"
+         evidence="S763.6: paddlevl, kraken f546 &#x27;perjury&#x27;"/>
+    <fix pb="493" before="of " tcp="venown" print="renown" after=""
+         evidence="S763.7: paddlevl, paddle, kraken f543 &#x27;renown&#x27;"/>
+    <fix pb="492" before="fire will not burn, " tcp="not" print="nor" after=" water drown"
+         evidence="S764.1: paddlevl, paddle f542 &#x27;nor water drown&#x27;; TCP/kraken &#x27;not&#x27;"/>
+    <fix pb="494" before="cannot be summoned " tcp="not" print="nor" after=" sentenced"
+         evidence="S764.2: paddlevl, kraken f544 &#x27;nor sentenced&#x27;"/>
+    <fix pb="497" before="cheek of the " tcp="standard, bearer" print="standard bearer" after=" and chief"
+         evidence="S767.2: paddlevl f547 &#x27;standard bearer&#x27; no comma; TCP comma"/>
+    <fix pb="498" before="he bites " tcp="forest" print="sorest" after=" when he bleeds"
+         evidence="S767.3: kraken f548 &#x27;sorest&#x27;; paddle &#x27;foreſt&#x27; (long s)"/>
+    <fix pb="498" before="tell, &amp; " tcp="ifye" print="if ye" after=" borrow by faith"
+         evidence="S767.4: run-together; plain &#x27;if ye&#x27;"/>
+    <fix pb="574" before="Jesus Christ: " tcp="yeare" print="ye are" after=" your alone, as a beacon"
+         evidence="S792.1: fr624 crop prints &quot;ye are your alone&quot; (two words, as at fr625 &quot;that ye are your alone&quot;); TCP yeare"/>
+    <fix pb="574" before="mountain; but " tcp="saint" print="faint" after=" not, Christ is a numerous"
+         evidence="S792.2: fr624 crop prints &quot;but faint not&quot;; TCP long s/f slip"/>
+    <fix pb="575" before="superstitious and " tcp="idolattous" print="idolatrous" after=" mandats"
+         evidence="S792.4: fr625 crop prints &quot;idolatrous&quot;; TCP keying"/>
+    <fix pb="575" before="Beware of the " tcp="ensuaring" print="ensnaring" after=" bonds and"
+         evidence="S792.5: fr625 crop prints &quot;enſnaring&quot;; TCP keying"/>
+    <fix pb="575" before="as the " tcp="slower" print="flower" after=" of his"
+         evidence="S792.7: fr625 crop prints &quot;flower&quot;; TCP long s/f"/>
+    <fix pb="557" before="so," tcp="that&#x27;" print="that" after="lumps of glorified"
+         evidence="S799.5: TCP stray apostrophe; paddlevl &#x27;ſo, that lumps&#x27;"/>
+    <fix pb="565" before="&amp;" tcp="Christ it" print="Christ is" after=""
+         evidence="S800.1: crop b14-S800.png fr615 reads &#x27;Christ is still Christ&#x27;; TCP &#x27;it&#x27;"/>
+    <fix pb="559" before="neither shall " tcp="therebe" print="there be" after=" any more pain"
+         evidence="S817.4: frame 610 italic line &#x27;neither shall there be any more pain&#x27; shows a small space between there and be (TCP joined); medium"/>
+    <fix pb="560" before="in this " tcp="afllicted" print="afflicted" after=" land"
+         evidence="S819.1: frame 610 prints &#x27;affli&#x27; with the fl ligature (a-f-fl-icted); TCP keyed afllicted"/>
+    <fix pb="563" before="of " tcp="slagons" print="flagons" after=""
+         evidence="S819.19: frame 613 italic &#x27;veſſels of flagons&#x27; (fl ligature); Isa 22:24 KJV flagons; TCP keyed s"/>
+    <fix pb="564" before="No seas or " tcp="sloods" print="floods" after=" flow"
+         evidence="S819.21: frame 614 &#x27;No ſeas or floods flow&#x27; (f damaged); TCP keyed sloods"/>
+    <fix pb="564" before="shall the night be " tcp="gene" print="gone" after=", the shadows"
+         evidence="S819.23: frame 614 &#x27;the night be gone, the shadows flee away&#x27;; TCP keyed gene"/>
+    <fix pb="561" before="And the " tcp="sed" print="sea" after=" gave up the dead"
+         evidence="S819.7: frame 611 italic &#x27;the ſea gave up the dead&#x27; (Rev 20:13); TCP keyed sed"/>
+    <fix pb="561" before="" tcp="cast" print="east" after=" countrey,"
+         evidence="S819.8: frame 611 &#x27;from th[e] eaſt countrey&#x27; (italic, first letters damaged); Zech 8:7 KJV &#x27;east country&#x27;; TCP keyed cast"/>
+    <fix pb="561" before="of the " tcp="seeble" print="feeble" after=", &amp;"
+         evidence="S819.9: frame 611 prints &#x27;the feeble&#x27; with f; TCP keyed s"/>
+  </corrections>
 </TEI>
