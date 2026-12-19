@@ -1,0 +1,33 @@
+== Ad Lectorem in Epistolas
+
+QUOD #emph[Chebar] & #emph[Patmos,] divinis Vatibus olim,
+
+Hoc, fuerant Sancto claustra Abredaea Viro:
+
+Profuit ut quondam tibi plus Ecclesia carcer,
+
+Libera quam patuli copia facta fort;
+
+Hic tibi sic scriptis carcer plus profuit ist is,
+
+Pulpita, quam raucâ quae sonuere tuba.
+
+#emph[Pharmaca] in hoc prostant, contritis corde, libello,
+
+Hic crucis El•s•s, est via s•rata r•sis.
+
+Hic Amor & Christi decor, hic coelestis et aulae
+
+Gloria depicta est, horrida & ira Dei.
+
+Ardua materies, sublimibus apta cothurnis,
+
+Hic tenui & facilifusa, legenda stylo est.
+
+Lividus at voces si carpat #emph[Zoilus] ullas,
+
+Non Divina sapit, Cor sine mente gerit.
+
+Praesulibus celerem attulerant haec #emph[Scripta] ruinam,
+
+#emph[Impressa,] extremum praestituuntque diem.

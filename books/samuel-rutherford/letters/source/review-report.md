@@ -1,0 +1,349 @@
+# Review decisions carried into the enriched TEI
+
+## Please check
+
+- Letter numbers: Part I has 214 letters, numbered 1-215 (no. 74 is not in the print); Part II has 70, numbered 1-71 (no. 13 is not in the print). See README.md.
+
+| kind | count |
+| --- | --- |
+| skipped | 273 |
+| emendation | 29 |
+| punctuation | 11 |
+| spelling | 9 |
+| spacing | 1 |
+| verse | 1 |
+
+## skipped
+
+- [part-1/letters-01.typ] new ¶ before 'Noble' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-01.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-02.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-02.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-02.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-02.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-02.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-02.typ] new ¶ before 'Honoured' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-03.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-03.typ] new ¶ before 'Dearest' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-03.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-03.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-03.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-03.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-03.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-03.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-03.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-03.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-03.typ] new ¶ before 'Right' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-04.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-04.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-04.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-04.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-04.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-04.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-04.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-04.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-04.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-04.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-04.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-04.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-05.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Honourable' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Right' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Dearest' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-06.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'Honoured' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-07.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'Right' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-08.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-09.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-09.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-09.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-09.typ] new ¶ before 'Dearly' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-09.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-09.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-09.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-09.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-09.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-09.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-09.typ] new ¶ before 'Dearly' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-09.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-09.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-10.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-10.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-10.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-10.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-10.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-10.typ] new ¶ before 'Right' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-10.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-10.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-10.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-10.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-10.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-10.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Dearly' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-11.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-12.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'MTSTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-13.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'Right' → not a paragraph (e.g. a list heading); kept as is
+- [part-1/letters-14.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-01.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-01.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-01.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'Right' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-03.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-03.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-03.typ] new ¶ before 'Truly' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-03.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-03.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-03.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-03.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-04.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'Sir' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'Sir' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [part-2/letters-05.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+
+## emendation
+
+- [preface.typ] a → 
+- [preface.typ] to → 
+- [preface.typ] but → 
+- [part-1/letters-02.typ] 45 → 54
+- [part-1/letters-02.typ] 2 → 1
+- [part-1/letters-03.typ] 51 → 41
+- [part-1/letters-04.typ] Aberd → 
+- [part-1/letters-04.typ] Sept → 
+- [part-1/letters-04.typ] 8 → 
+- [part-1/letters-04.typ] 1637 → 
+- [part-1/letters-04.typ] MADAM → 
+- [part-1/letters-04.typ] is → in
+- [part-1/letters-06.typ] 21 → 22
+- [part-1/letters-07.typ] for → sort
+- [part-1/letters-10.typ] bed → bode
+- [part-2/letters-01.typ] you → you an
+- [part-2/letters-02.typ] 9 → 3
+- [part-2/letters-02.typ] 30 → 39
+- [part-2/letters-02.typ] 6 → 5
+- [part-2/letters-03.typ] 2 → 1
+- [part-2/letters-03.typ] yet → 
+- [part-2/letters-03.typ] 51 → 56
+- [part-2/letters-03.typ] 36 → 56
+- [part-2/letters-04.typ] 46 → 48
+- [part-2/letters-05.typ] London → 
+- [part-2/letters-05.typ] Febr → 
+- [part-2/letters-05.typ] 24 → 
+- [part-2/letters-05.typ] 1646 → 
+- [part-2/letters-05.typ] MADAM → 
+
+## punctuation
+
+- [part-1/letters-04.typ] . → 
+- [part-1/letters-04.typ] . → 
+- [part-1/letters-04.typ] . → 
+- [part-1/letters-04.typ] . → 
+- [part-1/letters-04.typ] . → 
+- [part-2/letters-05.typ] . → 
+- [part-2/letters-05.typ] . → 
+- [part-2/letters-05.typ] . → 
+- [part-2/letters-05.typ] . → 
+- [part-2/letters-05.typ] . → 
+- [part-2/letters-05.typ] & → 
+
+## spelling
+
+- Arestotle → Aristotle
+- Eam → Lam
+- blinced → blinded
+- eek → seek
+- grace → grave
+- harden → Garden
+- miserably → miserable
+- witten → written
+- your → you
+

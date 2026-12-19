@@ -1,0 +1,10 @@
+# Release record of Letters (Rutherford): what this edition is made from. ./fgb release checks
+# it; the editor signs a version off with a signed tag, samuel-rutherford/letters/vN.
+
+summary = "Samuel Rutherford's Letters (Joshua Redivivus, 1664), Parts I and II: 284 letters from Anwoth, Aberdeen and St Andrews, in modern spelling from the EEBO-TCP transcription of the first edition."
+
+[[source]]
+file = "source/A57970.tcp.xml"
+description = "EEBO-TCP A57970: Joshua Redivivus, or Mr Rutherfoord's Letters (Rotterdam?, 1664; Wing R2381)"
+url = "https://github.com/textcreationpartnership/A57970"
+sha256 = "e50c2db06405b49ba387b9cc0080c6fc107f67834034386e99a8134b7d84160d"
