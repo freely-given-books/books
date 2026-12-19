@@ -104,11 +104,29 @@ FILE_STARTS = {1, 16, 29, 48, 69, 85, 101, 121, 148, 166, 178, 186, 199, 214, 22
                286, 293, 308, 326, 343}
 
 
+def _closer_salutes(root):
+    """Two closers print a second "MADAM." between the dateline and the signature (Part I letter 40
+    = CCXLV, Part II letter 52 = CCCXXI). A closer holding a salute is set as its signature only, so
+    their datelines were lost in the assembly (Modern stage 4, S715). The edition leaves that second
+    salute out (as before) and sets the closer as the others, signature then dateline: the salute is
+    taken out of the tree the layout reads (in memory only: the TEI is written from the source's
+    tokens and keeps it, as printed, in the orig layer)."""
+    for c in list(root.iter(f"{T}closer")):
+        kids = [k for k in c if isinstance(k.tag, str)]
+        tags = [k.tag for k in kids]
+        if f"{T}salute" in tags and f"{T}dateline" in tags and f"{T}signed" in tags:
+            for s in [k for k in kids if k.tag == f"{T}salute"]:
+                if s.tail and s.getprevious() is not None:
+                    s.getprevious().tail = (s.getprevious().tail or "") + s.tail
+                c.remove(s)
+
+
 def LAYOUT(root):
     """The preface, the Latin poem, and the 365 letters in Bonar's order, in runs of whole letters
     of about FILE_WORDS, each file titled by the Bonar numbers it holds ("Letters I–XIV"); every
     letter keeps its printed head as a heading in the file, with Bonar's number before it (set in
     chapters/typ) and the note of its old place under it."""
+    _closer_salutes(root)
     divs = layout.top_divs(root)
     readers = [d for d in divs if d.get("type") == "to_the_reader"]
     files = [{"file": "preface.typ", "title": "To the Christian Reader", "parts": layout.sections(readers[0])},

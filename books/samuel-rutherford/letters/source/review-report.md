@@ -7,9 +7,9 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 10358 |
+| punctuation | 10348 |
 | spelling | 1438 |
-| emendation | 1400 |
+| emendation | 1390 |
 | spacing | 385 |
 | note | 365 |
 | skipped | 351 |
@@ -1351,11 +1351,6 @@
 - [letters-16.typ] some what → somewhat
 - [letters-16.typ] it self → itself
 - [letters-16.typ] my self → myself
-- [letters-16.typ] Aberd → 
-- [letters-16.typ] Sept → 
-- [letters-16.typ] 8 → 
-- [letters-16.typ] 1637 → 
-- [letters-16.typ] MADAM → 
 - [letters-16.typ] To → CCXLVI. To
 - [letters-16.typ] your self → yourself
 - [letters-16.typ] To → CCXLVII. To
@@ -1681,11 +1676,6 @@
 - [letters-21.typ] a → 
 - [letters-21.typ] To → CCCXXI. To
 - [letters-21.typ] your self → yourself
-- [letters-21.typ] London → 
-- [letters-21.typ] Febr → 
-- [letters-21.typ] 24 → 
-- [letters-21.typ] 1646 → 
-- [letters-21.typ] MADAM → 
 - [letters-21.typ] To → CCCXXII. To
 - [letters-21.typ] what ever → whatever
 - [letters-21.typ] Joh . → John
@@ -8885,11 +8875,6 @@
 - [letters-16.typ] & → and
 - [letters-16.typ] & → and
 - [letters-16.typ] . → 
-- [letters-16.typ] . → 
-- [letters-16.typ] . → 
-- [letters-16.typ] . → 
-- [letters-16.typ] . → 
-- [letters-16.typ] . → 
 - [letters-16.typ] & → and
 - [letters-16.typ] & → and
 - [letters-16.typ] & → and
@@ -11667,11 +11652,6 @@
 - [letters-21.typ] & → and
 - [letters-21.typ] & → and
 - [letters-21.typ] & → and
-- [letters-21.typ] . → 
-- [letters-21.typ] . → 
-- [letters-21.typ] . → 
-- [letters-21.typ] . → 
-- [letters-21.typ] . → 
 - [letters-21.typ] & → and
 - [letters-21.typ] & → and
 - [letters-21.typ] ) → ]
