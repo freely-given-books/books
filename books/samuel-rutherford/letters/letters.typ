@@ -6,7 +6,9 @@
   // the Common Weal Press publisher's page, from the template (EDITION-RULES 6: the printing,
   // the transcription, the spelling modernized; nothing more)
   publishing-info: publisher-page(note: [
-    Set from the 1664 printing of Joshua Redivivus (EEBO-TCP A57970), with the spelling modernized.
+    Set from the 1664 printing of Joshua Redivivus (EEBO-TCP A57970), the Third Part of the 1675
+    edition (our own transcription), and Andrew A. Bonar's Edinburgh edition of 1863, with the
+    spelling modernized.
   ]),
   // 6x9 for now (the format card, one 6x9 volume or two, is open): change the trim here
   page-width: 6in,
@@ -19,50 +21,54 @@
 #show footnote.entry: it => block(breakable: false, it)
 
 // contents and running-head labels, one per chapter file in order (the template pairs them with
-// the chapters by index); each Part has its own heading page
+// the chapters by index)
 #metadata[To the Christian Reader] <short>
 #include "chapters/typ/preface.typ"
 #metadata[Ad Lectorem in Epistolas] <short>
 #include "chapters/typ/ad-lectorem.typ"
-
-= Part One
-#metadata[Part I: Letters 1–9] <short>
-#include "chapters/typ/part-1/letters-01.typ"
-#metadata[Part I: Letters 10–26] <short>
-#include "chapters/typ/part-1/letters-02.typ"
-#metadata[Part I: Letters 27–38] <short>
-#include "chapters/typ/part-1/letters-03.typ"
-#metadata[Part I: Letters 39–51] <short>
-#include "chapters/typ/part-1/letters-04.typ"
-#metadata[Part I: Letters 52–67] <short>
-#include "chapters/typ/part-1/letters-05.typ"
-#metadata[Part I: Letters 68–87] <short>
-#include "chapters/typ/part-1/letters-06.typ"
-#metadata[Part I: Letters 88–105] <short>
-#include "chapters/typ/part-1/letters-07.typ"
-#metadata[Part I: Letters 106–122] <short>
-#include "chapters/typ/part-1/letters-08.typ"
-#metadata[Part I: Letters 123–135] <short>
-#include "chapters/typ/part-1/letters-09.typ"
-#metadata[Part I: Letters 136–147] <short>
-#include "chapters/typ/part-1/letters-10.typ"
-#metadata[Part I: Letters 148–165] <short>
-#include "chapters/typ/part-1/letters-11.typ"
-#metadata[Part I: Letters 166–182] <short>
-#include "chapters/typ/part-1/letters-12.typ"
-#metadata[Part I: Letters 183–198] <short>
-#include "chapters/typ/part-1/letters-13.typ"
-#metadata[Part I: Letters 199–215] <short>
-#include "chapters/typ/part-1/letters-14.typ"
-
-= Part Two
-#metadata[Part II: Letters 1–10] <short>
-#include "chapters/typ/part-2/letters-01.typ"
-#metadata[Part II: Letters 11–26] <short>
-#include "chapters/typ/part-2/letters-02.typ"
-#metadata[Part II: Letters 27–33] <short>
-#include "chapters/typ/part-2/letters-03.typ"
-#metadata[Part II: Letters 34–50] <short>
-#include "chapters/typ/part-2/letters-04.typ"
-#metadata[Part II: Letters 51–71] <short>
-#include "chapters/typ/part-2/letters-05.typ"
+#metadata[Letters I–XV] <short>
+#include "chapters/typ/letters-01.typ"
+#metadata[Letters XVI–XXVIII] <short>
+#include "chapters/typ/letters-02.typ"
+#metadata[Letters XXIX–XLVII] <short>
+#include "chapters/typ/letters-03.typ"
+#metadata[Letters XLVIII–LXVIII] <short>
+#include "chapters/typ/letters-04.typ"
+#metadata[Letters LXIX–LXXXIV] <short>
+#include "chapters/typ/letters-05.typ"
+#metadata[Letters LXXXV–C] <short>
+#include "chapters/typ/letters-06.typ"
+#metadata[Letters CI–CXX] <short>
+#include "chapters/typ/letters-07.typ"
+#metadata[Letters CXXI–CXLVI] <short>
+#include "chapters/typ/letters-08.typ"
+#metadata[Letters CXLVII–CLXIV] <short>
+#include "chapters/typ/letters-09.typ"
+#metadata[Letters CLXV–CLXXVI] <short>
+#include "chapters/typ/letters-10.typ"
+#metadata[Letters CLXXVII–CLXXXIV] <short>
+#include "chapters/typ/letters-11.typ"
+#metadata[Letters CLXXXV–CXCVIII] <short>
+#include "chapters/typ/letters-12.typ"
+#metadata[Letters CXCIX–CCXIII] <short>
+#include "chapters/typ/letters-13.typ"
+#metadata[Letters CCXIV–CCXXVI] <short>
+#include "chapters/typ/letters-14.typ"
+#metadata[Letters CCXXVII–CCXXXIX] <short>
+#include "chapters/typ/letters-15.typ"
+#metadata[Letters CCXL–CCLVII] <short>
+#include "chapters/typ/letters-16.typ"
+#metadata[Letters CCLVIII–CCLXXV] <short>
+#include "chapters/typ/letters-17.typ"
+#metadata[Letters CCLXXVI–CCLXXXV] <short>
+#include "chapters/typ/letters-18.typ"
+#metadata[Letters CCLXXXVI–CCXCII] <short>
+#include "chapters/typ/letters-19.typ"
+#metadata[Letters CCXCIII–CCCVII] <short>
+#include "chapters/typ/letters-20.typ"
+#metadata[Letters CCCVIII–CCCXXV] <short>
+#include "chapters/typ/letters-21.typ"
+#metadata[Letters CCCXXVI–CCCXLII] <short>
+#include "chapters/typ/letters-22.typ"
+#metadata[Letters CCCXLIII–CCCLXV] <short>
+#include "chapters/typ/letters-23.typ"
