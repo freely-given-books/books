@@ -13,6 +13,9 @@
 # part may be added (the 1675 Third Part, card #285): it would be a "part-3/" run of files after
 # Part II, built the same way.
 
+import runpy as _runpy
+from pathlib import Path
+
 import layout
 
 T = "{http://www.tei-c.org/ns/1.0}"
@@ -34,9 +37,9 @@ SKIP_DIVISIONS = {"title_page", "errata"}
 # Each letter is a division under its file's title, one heading level down.
 DIV_LEVELS = {"LETTER": 3}
 
-# Every gap read on the page images (stage 1b): source/gaps.py, written by the work folder's
-# tools. None are read yet.
-GAP_FIXES = {}
+# Every gap read on the page images (work/rutherford-letters/gapread, 2026-12-18): source/gaps.py,
+# written by work/rutherford-letters/tools/merge_gaps.py. One stays open (REPORT_NOTES).
+GAP_FIXES = _runpy.run_path(str(Path(__file__).parent / "gaps.py"))["GAP_FIXES"]
 
 # A file holds a run of whole letters, cut at about this many words: long enough that a file is
 # a chapter and not a page or two (many letters are 200-500 words), short enough to read and to
@@ -103,6 +106,8 @@ def SKIP_BLOCKS(root):
 REPORT_NOTES = [
     "Letter numbers: Part I has 214 letters, numbered 1-215 (no. 74 is not in the print); Part II "
     "has 70, numbered 1-71 (no. 13 is not in the print). See README.md.",
+    "One gap stays open: 0027 ('of a •ly', the preface): the 1664 page leaves a blank there and the 1675 "
+    "lacks the preface, so no witness shows the letter.",
 ]
 
 # ./fgb epub / pdf / page (paths from the book folder)

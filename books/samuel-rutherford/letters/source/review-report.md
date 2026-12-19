@@ -3,13 +3,15 @@
 ## Please check
 
 - Letter numbers: Part I has 214 letters, numbered 1-215 (no. 74 is not in the print); Part II has 70, numbered 1-71 (no. 13 is not in the print). See README.md.
+- One gap stays open: 0027 ('of a •ly', the preface): the 1664 page leaves a blank there and the 1675 lacks the preface, so no witness shows the letter.
 
 | kind | count |
 | --- | --- |
 | skipped | 273 |
-| emendation | 29 |
+| emendation | 32 |
 | punctuation | 11 |
-| spelling | 9 |
+| spelling | 10 |
+| case | 2 |
 | spacing | 1 |
 | verse | 1 |
 
@@ -296,6 +298,7 @@
 - [preface.typ] but → 
 - [part-1/letters-02.typ] 45 → 54
 - [part-1/letters-02.typ] 2 → 1
+- [part-1/letters-03.typ] overgrownwithweeds, corruption is ranck & fat in me! O if I were answerableto this holy cause, & to that honourable Prince's love, for → overgrownwithweeds, corruption line〉
 - [part-1/letters-03.typ] 51 → 41
 - [part-1/letters-04.typ] Aberd → 
 - [part-1/letters-04.typ] Sept → 
@@ -315,6 +318,8 @@
 - [part-2/letters-03.typ] 51 → 56
 - [part-2/letters-03.typ] 36 → 56
 - [part-2/letters-04.typ] 46 → 48
+- [part-2/letters-04.typ] 13 → 10
+- [part-2/letters-04.typ] 13 → 3
 - [part-2/letters-05.typ] London → 
 - [part-2/letters-05.typ] Febr → 
 - [part-2/letters-05.typ] 24 → 
@@ -335,10 +340,16 @@
 - [part-2/letters-05.typ] . → 
 - [part-2/letters-05.typ] & → 
 
+## case
+
+- am → Am
+- the → The
+
 ## spelling
 
 - Arestotle → Aristotle
 - Eam → Lam
+- Minister → Ministers
 - blinced → blinded
 - eek → seek
 - grace → grave

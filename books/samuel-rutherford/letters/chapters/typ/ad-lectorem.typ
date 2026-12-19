@@ -14,7 +14,7 @@ Pulpita, quam raucâ quae sonuere tuba.
 
 #emph[Pharmaca] in hoc prostant, contritis corde, libello,
 
-Hic crucis El•s•s, est via s•rata r•sis.
+Hic crucis Elysius, est via strata rosis.
 
 Hic Amor & Christi decor, hic coelestis et aulae
 
