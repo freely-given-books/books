@@ -9,6 +9,40 @@ letters of the 1675 third edition) waits for the editor's card #285; the layout 
 `part-3/` run after Part II, cut the same way. The title, the format (one 6 x 9 volume or two) and
 the cover are open cards; `letters.typ` and `cover.typ` are placeholders.
 
+## Part III (1675), stage 1c: the source
+
+`source/R1675-part3.xml` is our transcription of the Third Part of the 1675 "third edition" (archive.org
+`bim_..._rutherfoords-letters-_rutherford-samuel-r_1675`, frames 583-688), marked like the 1664 TCP
+(`<div type="LETTER">`, `<head>`, `<opener><salute>`, `<p>`, `<closer><dateline>/<signed>`,
+`<pb facs="r1675:FRAME"/>`); `source/R1675-part3.header.xml` is its TEI header (the build script
+writes the file from it). It is not yet in the TEI or `chapters/typ` (the assembly in Bonar's order is
+the next step).
+
+**Method.** Three OCR engines read the frames (PaddleOCR-VL, PaddleOCR PP-OCRv6, Kraken CATMuS-Print
+with word boxes). `work/rutherford-letters/tools/collate3.py` aligns Paddle and Kraken to PaddleOCR-VL
+word by word, frame by frame, and settles each word: two engines agreeing (long s and f folded,
+since Paddle reads every long s as f; the long s is written s), else the 1664 printing's own vocabulary
+(a reading found there beats one that is not; where VL alone gives a common modern spelling against
+Paddle and Kraken agreeing on an old one, the old one stands: VL normalizes). Of ~38,400 words,
+29,900 agree in all three; 450 disagreements no rule settled were read by eye on line crops
+(`part3/crops/`, two readers); 23 the crop missed, 15 of those settled by context and the engines (`part3/readings.tsv`), 12 still open keep VL's word
+(`part3/decisions.tsv`, how = open). Two frames where VL failed (645, 677) were read by eye whole.
+Lines VL left out (frames 592, 606, 611, 626, 648, 671) were read on the frame (`part3/inserts.tsv`).
+The film shot frames 592-593 twice (594-595 repeat them); the repeat is skipped. The running heads and
+catchwords are dropped; the lost drop capitals at letter starts restored (MY, GRace, IF).
+
+**What it is not yet.** Italics are not marked (the OCR does not see them; the print sets names, dates
+and Scripture references in italic); paragraphs inside a letter are not marked (one `<p>`, a new one
+at a postscript); salutations and closers were split by rule and want a look in stage 2. Proofreading
+is stage 2.
+
+**Count.** 67 letters (the Part's last is headed "Epist. 68": the print's numbering is still to be
+compared). They match 66 of Bonar's numbers one to one; Part III letter 7 ("I have not time this day
+to write") is printed by Bonar as a postscript to his XLIX (Part III letter 12). The 1675 Postscript
+after the letters (frames 689-705, on the separatists of the day) is not a letter and is not
+transcribed. `work/rutherford-letters/order/letters.tsv` maps all 365 Bonar numbers to their source
+and old place.
+
 ## Layout
 
 | Path | What it is |
