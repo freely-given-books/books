@@ -403,6 +403,50 @@ are undercounted). Decide by sense in each place.
 | therefore, hence, then (at his conclusions) | **kept** (rules §3.10) |
 | even (archaic) | rules §3.11: "even to suffer for his name" → "that is, to suffer for his name" |
 
+**Added at stage 5 (2026-12-19, the false-friend scan: 1,890 hits, 195 sent to the decider, 125 changed).** By sense
+in each place; kept where the modern reader takes it rightly.
+
+| Rutherford | Modern English |
+|---|---|
+| wit (= mind, not cleverness) | **understanding**, **mind**, **judgment**, **wisdom**, **reason**, **sense** by sense ("more will than wit" → "more will than understanding") |
+| conversation (= manner of life) | **conduct** |
+| formal, formality (of religion, obedience) | **merely outward**, **mere outwardness**; "take formal record" (the glossary's "take instruments") kept; "formal praising" in his scholastic paragraph on kneeling (letters-11 ¶10) kept, his term |
+| the formality of a law | **the legal form** |
+| indifferent (things, matters) | **optional** (= neither commanded nor forbidden) |
+| answerable (to) | **equal to** |
+| terrible (= awe-inspiring) | **fearsome** where "terrible" would read "very bad" |
+| tempered (= governed) | **regulated** |
+| entertainment (= reception) | **hospitality** |
+| legal breach (by enacting it into law) | **statutory breach** |
+| mischief | **evil**, **harm** |
+| heartless (= dispirited) | **dispirited**; senseless (= without feeling) → **unfeeling** |
+| vanity (= emptiness) | **emptiness** where "vanity" would read "conceit" |
+| virtues (of a thing) | **qualities** |
+| satisfaction (= assurance) | **assurance** |
+| confusion (= shame, disappointment) | **shame**, **disappointment** |
+| retirement (= withdrawal) | **seclusion** |
+| pretend (= claim) | **profess**; protest (= declare) → **solemnly declare** |
+| narrowly (= closely) | **carefully**; meddle with → **touch** |
+| dispose of (= order) | **arrange** |
+| appearances (for God) | **public service**, **public witness** |
+| manners (= character) | **character** |
+| fond (= foolishly attached) | **attached to** |
+| properly (= strictly), immediately (= directly) | **strictly**, **directly** |
+| shift (someone) | **put aside** |
+| passages | **outlets**, **instances**, **events** by sense |
+| temper (= disposition) | **disposition** |
+| becomes (= befits) | **befits** |
+| may not | **might not**, **cannot**, **must not**, **is not allowed to** by sense; kept where it reads rightly ("consider whether … may not be required") |
+| strange (lovers, lords, gods, fire) | **other lovers**, **foreign lords/gods**, **unauthorized fire** (Lev 10:1 BSB); "strange" = remarkable kept; "If Jesus were strange" → **a stranger** |
+| beside (= besides; next to) | **besides**, **next to** ("a room beside himself" → "a room next to himself"), **alongside** |
+| close with (an outcome) | **end in** (close with Christ = **embrace**, above) |
+| profession (of silence) | **a promise of silence**; "a fair profession" → **a fair profession of faith** |
+| back parts (Exod 33:23) | **back** (BSB) |
+| creature, creatures | **created thing(s)** (as above, by sense) |
+| cunning (= skillful) | **ingenious** |
+| put off (a sin; the body; Christ's love) | **put away**, **lay aside**, **turn away**, **dismiss** by sense |
+| give (Christ) credit, on his credit | **trust (Christ) for**, **on his word** |
+
 ## Part III and the later letters (added at stage 2, 2026-12-19)
 
 The 81 letters not in the 1664 print (1675 Part III, the later finds) were read at Modern stage 2 for words Parts
