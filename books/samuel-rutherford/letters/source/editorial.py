@@ -9,9 +9,9 @@
 #
 # The print: title page, "To the Christian Reader" (the preface of Robert M'Ward), the Latin poem
 # Ad Lectorem in Epistolas, the errata leaf, then Part I (214 letters, numbered 1-215: no. 74 is
-# not in the print) and Part II (70 letters, numbered 1-71: no. 13 is not in the print). A third
-# part may be added (the 1675 Third Part, card #285): it would be a "part-3/" run of files after
-# Part II, built the same way.
+# not in the print) and Part II (70 letters, numbered 1-71: no. 13 is not in the print). The
+# supplement (A57970.supplied.xml) adds the 1675 Third Part (R1675-part3.xml) and the letters first
+# printed by Bonar (B1863-later.xml); the edition sets all 365 in Bonar's order (LAYOUT, README.md).
 
 import runpy as _runpy
 from pathlib import Path
@@ -51,50 +51,76 @@ def _words(el):
     return len("".join(el.itertext()).split())
 
 
-def _runs(letters):
-    """Cut a part's letters into runs of about FILE_WORDS, at a letter boundary: the part is
-    divided into the nearest whole number of equal-sized files, so no file is a stub."""
-    total = sum(_words(l) for l in letters)
-    n = max(1, round(total / FILE_WORDS))
-    goal = total / n
-    runs, cur, w = [], [], 0
-    for l in letters:
-        lw = _words(l)
-        if cur and len(runs) < n - 1 and w + lw / 2 > goal:
-            runs.append(cur)
-            cur, w = [], 0
-        cur.append(l)
-        w += lw
-    runs.append(cur)
-    return runs
-
-
 def _num(l):
     return int(l.get("n"))
 
 
+def roman(n):
+    r = ""
+    for v, s in ((100, "C"), (90, "XC"), (50, "L"), (40, "XL"), (10, "X"), (9, "IX"), (5, "V"),
+                 (4, "IV"), (1, "I")):
+        while n >= v:
+            r += s
+            n -= v
+    return r
+
+
+# Bonar's order and numbers (card #286, 2026-12-18): bonar-order.tsv gives, for each of his 365
+# numbers, where the letter's text is (part 1 or 2 = the 1664 TCP, 3 = the 1675 Third Part, later =
+# Bonar's finds; n = the number the old printing gives it) and the note set under it.
+ORDER = [dict(zip(("bonar", "part", "n", "note"), ln.split("\t")))
+         for ln in (Path(__file__).parent / "bonar-order.tsv").read_text(encoding="utf-8").splitlines()[1:]]
+
+
+def _letters_in_order(divs):
+    """The 365 letters in Bonar's order, as (bonar, [div, ...]): one div, or for XLIX the 1675
+    Third Part's letter 12 and its letter 7, which Bonar prints as XLIX's postscript."""
+    by = {}
+    for d in divs:
+        if d.get("type") == "part":
+            for l in d:
+                if l.get("type") == "LETTER":
+                    by[(d.get("n"), l.get("n"))] = l
+        elif d.get("type") == "later":
+            for l in d:
+                if l.get("type") == "LETTER":
+                    by[("later", l.get("n"))] = l
+    out = []
+    for r in ORDER:
+        ns = r["n"].split("+")
+        out.append((int(r["bonar"]), [by[(r["part"], k)] for k in ns]))
+    assert len({id(x) for _, ls in out for x in ls}) == len(by) == 366, len(by)
+    return out
+
+
+# The first letter of each file, fixed (cut once, 2026-12-19, at about FILE_WORDS words of the
+# machine text, at letter boundaries): a cut computed from the TEI's word count would move as the
+# review adds words, and a letter would change files under the editor.
+FILE_STARTS = {1, 16, 29, 48, 69, 85, 101, 121, 148, 166, 178, 186, 199, 214, 227, 240, 258, 276,
+               286, 293, 308, 326, 343}
+
+
 def LAYOUT(root):
-    """The preface, the Latin poem, and each Part's letters in runs of whole letters, each file
-    titled by the printed numbers it holds ("Letters 1-14"); every letter keeps its printed head
-    ("To Mr. DAVID DICKSON. (21)") as a heading in the file. The PART ONE / PART TWO headings
-    belong to letters.typ; "part" gives the ebook the same two."""
+    """The preface, the Latin poem, and the 365 letters in Bonar's order, in runs of whole letters
+    of about FILE_WORDS, each file titled by the Bonar numbers it holds ("Letters I–XIV"); every
+    letter keeps its printed head as a heading in the file, with Bonar's number before it (set in
+    chapters/typ) and the note of its old place under it."""
     divs = layout.top_divs(root)
     readers = [d for d in divs if d.get("type") == "to_the_reader"]
     files = [{"file": "preface.typ", "title": "To the Christian Reader", "parts": layout.sections(readers[0])},
              {"file": "ad-lectorem.typ", "title": "Ad Lectorem in Epistolas",
               "parts": layout.sections(readers[1])}]
-    for part in (d for d in divs if d.get("type") == "part"):
-        pn = int(part.get("n"))
-        letters = [d for d in part if d.get("type") == "LETTER"]
-        # the print's own head of Part II ("THE SECOND PART. Containing ...") is set by letters.typ
-        for k, run in enumerate(_runs(letters), 1):
-            a, b = _num(run[0]), _num(run[-1])
-            title = f"Letter {a}" if a == b else f"Letters {a}–{b}"
-            files.append({"file": f"part-{pn}/letters-{k:02d}.typ", "title": title,
-                          "short": f"Part {'I' * pn}: {title}",
-                          "parts": layout.sections(part, letters.index(run[0]) + 1,
-                                                   letters.index(run[-1]) + 1),
-                          "part": ("PART ONE" if pn == 1 else "PART TWO") if k == 1 else None})
+    letters = _letters_in_order(divs)
+    runs = []
+    for b, ls in letters:
+        if b in FILE_STARTS:
+            runs.append([])
+        runs[-1].append((b, ls))
+    for k, run in enumerate(runs, 1):
+        a, b = roman(run[0][0]), roman(run[-1][0])
+        title = f"Letter {a}" if a == b else f"Letters {a}–{b}"
+        files.append({"file": f"letters-{k:02d}.typ", "title": title, "short": title,
+                      "parts": [x for _, ls in run for x in ls]})
     return files
 
 

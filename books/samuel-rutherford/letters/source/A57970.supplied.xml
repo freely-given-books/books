@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Supplement to A57970.tcp.xml (the 1664 printing, Parts I and II, untouched): the letters the
+     1664 printing lacks, each set of them in its own transcription beside it, appended to the body
+     by colophon's sources.add (<add src>). The edition sets all 365 letters in Bonar's order
+     (editorial.py LAYOUT, bonar-order.tsv); the added divisions come after the 1664 text in the
+     TEI, so the 1664 gap and abbreviation indices (GAP_FIXES) are unchanged. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<add src="R1675-part3.xml" xml:id="add-1675-part3"><desc>The Third Part of the 1675 printing (68 letters), transcribed from the archive.org film by three OCR engines collated word by word and read by eye where they disagree (R1675-part3.xml).</desc></add>
+<add src="B1863-later.xml" xml:id="add-bonar-1863"><desc>The fourteen letters first printed after 1675, from Andrew A. Bonar's first edition (Edinburgh, 1863), checked word by word against its scan (B1863-later.xml).</desc></add>
+</TEI>
