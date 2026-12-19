@@ -6,9 +6,9 @@ Hoc, fuerant Sancto claustra Abredaea Viro: \[What Chebar and Patmos once were t
 
 Profuit ut quondam tibi plus Ecclesia carcer,
 
-Libera quam patuli copia facta fort; \[As once, O Church, a prison did you more good than liberty freely given in the open forum,\]
+Libera quam patuli copia facta fori; \[As once, O Church, a prison did you more good than liberty freely given in the open forum,\]
 
-Hic tibi sic scriptis carcer plus profuit ist is,
+Hic tibi sic scriptis carcer plus profuit istis,
 
 Pulpita, quam raucâ quae sonuere tuba. \[so here this prison, by these writings, has done you more good than pulpits that sounded with a hoarse trumpet.\]
 
@@ -22,7 +22,7 @@ Gloria depicta est, horrida et ira Dei. \[Here the love and the beauty of Christ
 
 Ardua materies, sublimibus apta cothurnis,
 
-Hic tenui et facilifusa, legenda stylo est. \[Lofty matter, fit for the high boots of tragedy, is here poured out in a plain and easy style, for all to read.\]
+Hic tenui et facili fusa, legenda stylo est. \[Lofty matter, fit for the high boots of tragedy, is here poured out in a plain and easy style, for all to read.\]
 
 Lividus at voces si carpat #emph[Zoilus] ullas,
 
