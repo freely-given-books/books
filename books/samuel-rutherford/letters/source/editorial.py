@@ -29,6 +29,10 @@ TYPST_ENUM = None
 VERSE_LINEBREAKS = True   # the Latin poem, line by line
 LATIN_RUNS = True         # Latin passages are left as printed
 
+# The book's old spellings the shared table leaves (EDITION-RULES 3; stage 2, 2026-12-19):
+# source/spelling_book.py, made by work/rutherford-letters/stage2/make_spelling.py.
+SPELLING = _runpy.run_path(str(Path(__file__).parent / "spelling_book.py"))["SPELLING"]
+
 # The title page and the errata leaf are the print's, not the edition's (EDITION-RULES 6); they
 # stay in the TEI as printed. The errata are applied in the reading text (work/rutherford-letters/
 # errata.md).
