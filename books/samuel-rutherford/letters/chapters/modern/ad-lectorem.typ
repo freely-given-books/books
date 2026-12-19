@@ -22,7 +22,7 @@ Gloria depicta est, horrida et ira Dei. \[Here the love and the beauty of Christ
 
 Ardua materies, sublimibus apta cothurnis,
 
-Hic tenui et facili fusa, legenda stylo est. \[Lofty matter, fit for the high boots of tragedy, is here poured out in a plain and easy style, for all to read.\]
+Hic tenui et facili fusa, legenda stylo est. \[Lofty matter, fit for the high boots of tragedy, is here poured out in a plain and easy style, to be read.\]
 
 Lividus at voces si carpat #emph[Zoilus] ullas,
 
