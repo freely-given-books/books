@@ -1,6 +1,6 @@
 == Ad Lectorem in Epistolas
 
-QUOD #emph[Chebar] and #emph[Patmos,] divinis Vatibus olim,
+QUOD #emph[Chebar] et #emph[Patmos,] divinis Vatibus olim,
 
 Hoc, fuerant Sancto claustra Abredaea Viro:
 
@@ -16,13 +16,13 @@ Pulpita, quam raucâ quae sonuere tuba.
 
 Hic crucis Elysius, est via strata rosis.
 
-Hic Amor and Christi decor, hic coelestis et aulae
+Hic Amor et Christi decor, hic coelestis et aulae
 
-Gloria depicta est, horrida and ira Dei.
+Gloria depicta est, horrida et ira Dei.
 
 Ardua materies, sublimibus apta cothurnis,
 
-Hic tenui and facilifusa, legenda stylo est.
+Hic tenui et facilifusa, legenda stylo est.
 
 Lividus at voces si carpat #emph[Zoilus] ullas,
 

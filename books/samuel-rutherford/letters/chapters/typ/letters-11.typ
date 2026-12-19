@@ -58,7 +58,7 @@ Grace, mercy and peace be to you: I have seen no letter from you since I came to
 
 Aberd. June. 16, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 28.]
 
-=== CLXXXIII. #emph[To Mr] J. R. (124.)
+=== CLXXXIII. #emph[To Mr] J. R. (124)
 
 Dear Brother.
 

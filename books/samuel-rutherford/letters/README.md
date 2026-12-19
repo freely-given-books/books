@@ -48,8 +48,10 @@ compared word by word with the 1863 OCR (long s folded); the differences that ar
 looked at and the 1863 reading taken (`later/readings-1863.tsv`: "&c." for "etc.", 1863's word order
 in 306, "ye" and "them" that 1891 adds, Scripture references that are Bonar's footnotes in 1863 and
 run in the text in 1891). Datelines are set as 1863 sets them ("St Andrew's"). Left out: Bonar's
-introductions, summaries and footnotes. Not yet checked against the 1863 scan: punctuation and points
-of abbreviation ("Mr." in 1891, "Mr" in 1863), a stage 2 proof.
+introductions, summaries and footnotes. Stage 2 compared the punctuation with the 1863 OCR
+(`work/rutherford-letters/stage2/punct-later.tsv`): the differences are the OCR's (it drops spaced
+semicolons, which the 1863 page has) but for 1891's "Mr." and "St." (1863 "Mr", "St", as the 1664
+letters print them: restored) and CCCLV's dateline, "the 23d October 1659" on the 1863 page (1891 "23rd").
 
 ## Part III (1675), stage 1c: the source
 
@@ -72,10 +74,13 @@ Lines VL left out (frames 592, 606, 611, 626, 648, 671) were read on the frame (
 The film shot frames 592-593 twice (594-595 repeat them); the repeat is skipped. The running heads and
 catchwords are dropped; the lost drop capitals at letter starts restored (MY, GRace, IF).
 
-**What it is not yet.** Italics are not marked (the OCR does not see them; the print sets names, dates
+**What it does not have.** Italics are not marked (the OCR does not see them; the print sets names, dates
 and Scripture references in italic); paragraphs inside a letter are not marked (one `<p>`, a new one
-at a postscript); salutations and closers were split by rule and want a look in stage 2. Proofreading
-is stage 2.
+at a postscript). Stage 2 left both so: restoring them means reading all 106 frames for italic runs
+and paragraph starts, not a cheap crop of a few places, so the Part III letters read as single
+paragraphs in roman. Salutations and closers were split by rule. The words left open at stage 1c are
+settled in stage 2 (`work/rutherford-letters/stage2/part3_step.py`: four read with Bonar as the check,
+"guest", "new", "passing", "fain"; the rest kept as read).
 
 **Count.** 68 letters, Epist. 1-68 as the print numbers them (stage 1d found letter 44, "For GRISSAL
 FULLERTOWN", Bonar 339, run into letter 43: its "For" stood alone at the top of frame 649). They match
@@ -123,11 +128,26 @@ open (`work/rutherford-letters/errata.md`).
 
 ## Settings and known edges of the machine pass
 
-* The Latin poem is set one line to a paragraph by the machine pass; it should be one stanza, line
-  by line (stage 2).
-* Two salutations are printed "MADAM.." (Part II, letters 1 and 5, as the TCP keys them): check on the frame.
-* `./fgb check` [6] (rules) shows 11 "holy Ghost/Spirit" capitals for the modernization stage.
-* `./fgb build` warns of 14 headings left at a page foot: page-fit is a later stage.
+* The Latin poem is set one line to a paragraph by the machine pass; one stanza, line by line, is a
+  layout matter for the page-fit stage (a `#linebreak()` in chapters/typ is not stored).
+* The two salutations printed "MADAM.." (Part II, letters 1 and 5) are set "MADAM." in stage 2.
+* `./fgb build` warns of headings left at a page foot and short chapter ends: page-fit is stage 4.
+
+## The reading edition (stage 2, 2026-12-19)
+
+Made by `work/rutherford-letters/stage2/stage2.sh` from the stage 1 chapters/typ (commit 085b382a);
+hand edits to chapters/typ belong in one of its steps. `source/spelling_book.py` is the book's
+`SPELLING` (964 printed forms: Lex, Rex's table where the word occurs, rule proposals the dictionary
+vouches for, words read by hand); `spell_step.py` makes the same change in the review copy, so the
+machine pass and chapters/typ agree and the changes are `#auto`. Kept as printed, as in Lex, Rex:
+his Scots words (casten, dyvour, compear, frist, niffer, glooms, toom ...), period grammar (keeped,
+striken, washen, builded), Latin, names. "thorow" is "through" here (every one of its 44 places).
+`edits_step.py`: & to "and" (9,838; "et" in the Latin, `latin_step.py`), then to "than" after a
+comparative (428), possessives (Christ's, God's, Lord's, men's, King's ...: 437), compounds (my self
+to myself ...: 480), elided forms (fram'd to framed). Then refstyle, four references whose verse is
+not the one quoted (`refs_step.py`), "the holy Ghost" to "the Holy Ghost" (11), the old printing's
+number after each head in one form "(89)", the Part III and later-letters readings above.
+`stage2/residue_check.py` lists what is left of the old letter forms (only "vv." for verses).
 
 ## Everyday commands
 

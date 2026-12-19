@@ -1,6 +1,6 @@
 == Letters LXXXV–C
 
-=== LXXXV. To #emph[JOHN KENNEDY] Bailiff of Ayr. (89:)
+=== LXXXV. To #emph[JOHN KENNEDY] Bailiff of Ayr. (89)
 
 Worthy and well-beloved Brother
 
@@ -76,7 +76,7 @@ Aberd. Feb. 7. 1637.#footnote[‡ In the first printing of the letters (1664), P
 
 Reverend and dear Brother.
 
-I Received your letter and am contented with all my heart that our acquaintance in our Lord continue. I am wrestling as I dow, up the mount with Christ's cross: My second is kind and able to help. As for your questions, because of my manifold distractions, and letters to multitudes, I have not time to answer them: What shall be said in common for that, shall be imparted to you; for I am upon these questions: therefore spare me a little; for the #emph[Service-book] would take a great time; but I think, #emph[Sicut deosculatio religio sà imaginis aut etiam elementorum, est in se idololatria externa, etsi intentio deosculandi tota quanta in actu est, feratur in Deum] πρωτοτυπὸν, #emph[it a geniculatio coram pane, quando nempe ex instituto totus homo externus and internus ver sare debeat circa elementaria signa, est adoratio relativa, and adoratioip sius panis. Ratio: Intentio adorandi objectum materiale, non est de essentiâ externae adorationis, ut patet in deosculatione religio sà. Sic geniculatio coram imagine Babylonicâ, est externa adoratio imaginis, etsitres pueri mente intendissent adorare Iehovam. Sic qui ex metu solo, aut spe pretij aut inanis gloria, geniculatur coram aureo vitulo Ieroboami (quod ab ipso rege, qui nullà religione inductus, sed libidine dominandi tantum, vitulumerexit, factitatum esse, textus satis luculenter clamat) adorat vitulum externâ adoratione, esto quod putaret vitulum esse meram creaturam, and honore nullo dignum: quia geniculatio, sive nos nolumus sive volumus, ex instituto Dei and naturae, in actu religioso, est symbolum religiosae adorationis: Ergo sicut panis signat corpus Christi etsi absit actus omnis nostrae intentionis, sic religiosae geniculatio sublatâ omni intentione humanâ, est externae adoratio paniscoram quo adoramus, ut coram signo vicario and repraesentativo Dei:] Thus recommending you to God's tender mercy, I desire that ye would remember me to God: sanctification shall settle you most in the truth. Grace be with you.
+I Received your letter and am contented with all my heart that our acquaintance in our Lord continue. I am wrestling as I dow, up the mount with Christ's cross: My second is kind and able to help. As for your questions, because of my manifold distractions, and letters to multitudes, I have not time to answer them: What shall be said in common for that, shall be imparted to you; for I am upon these questions: therefore spare me a little; for the #emph[Service-book] would take a great time; but I think, #emph[Sicut deosculatio religio sà imaginis aut etiam elementorum, est in se idololatria externa, etsi intentio deosculandi tota quanta in actu est, feratur in Deum] πρωτοτυπὸν, #emph[it a geniculatio coram pane, quando nempe ex instituto totus homo externus et internus ver sare debeat circa elementaria signa, est adoratio relativa, et adoratioip sius panis. Ratio: Intentio adorandi objectum materiale, non est de essentiâ externae adorationis, ut patet in deosculatione religio sà. Sic geniculatio coram imagine Babylonicâ, est externa adoratio imaginis, etsitres pueri mente intendissent adorare Iehovam. Sic qui ex metu solo, aut spe pretij aut inanis gloria, geniculatur coram aureo vitulo Ieroboami (quod ab ipso rege, qui nullà religione inductus, sed libidine dominandi tantum, vitulumerexit, factitatum esse, textus satis luculenter clamat) adorat vitulum externâ adoratione, esto quod putaret vitulum esse meram creaturam, et honore nullo dignum: quia geniculatio, sive nos nolumus sive volumus, ex instituto Dei et naturae, in actu religioso, est symbolum religiosae adorationis: Ergo sicut panis signat corpus Christi etsi absit actus omnis nostrae intentionis, sic religiosae geniculatio sublatâ omni intentione humanâ, est externae adoratio paniscoram quo adoramus, ut coram signo vicario et repraesentativo Dei:] Thus recommending you to God's tender mercy, I desire that ye would remember me to God: sanctification shall settle you most in the truth. Grace be with you.
 
 #v(1em)
 
@@ -144,7 +144,7 @@ Notwithstanding the great haste of the bearer I would bless your La: in paper: d
 
 Aberd. 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 10.]
 
-=== XCVII. #emph[To] ALEXANDER GORDON #emph[of Earlestoun.] (86.)
+=== XCVII. #emph[To] ALEXANDER GORDON #emph[of Earlestoun.] (86)
 
 Much honored Sir.
 

@@ -7,7 +7,8 @@
   // the transcription, the spelling modernized; nothing more)
   publishing-info: publisher-page(note: [
     Set from the 1664 printing of Joshua Redivivus (EEBO-TCP A57970), the Third Part of the 1675
-    edition, and Andrew A. Bonar's edition of 1863, with the spelling modernized.
+    edition (our own transcription), and Andrew A. Bonar's Edinburgh edition of 1863, with the
+    spelling modernized.
   ]),
   // 6x9 for now (the format card, one 6x9 volume or two, is open): change the trim here
   page-width: 6in,
