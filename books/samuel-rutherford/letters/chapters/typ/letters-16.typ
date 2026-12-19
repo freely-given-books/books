@@ -66,7 +66,9 @@ Grace, mercy and peace be to you: I received your letter and am well pleased tha
 
 #v(1em)
 
-#align(right)[Your La: in Christ. S. R.#footnote[‡ In the first printing of the letters (1664), Part I, letter 40.]]
+#align(right)[Your La: in Christ. S. R.]
+
+Aberd. Sept. 8. 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 40.]
 
 === CCXLVI. #emph[To Mr] THOMAS GARVEN. (188)
 

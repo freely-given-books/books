@@ -164,7 +164,9 @@ Grace, mercy and peace be to you: It hath seemed good \[as I hear\] to him who h
 
 #v(1em)
 
-#align(right)[Your La: at all respective obedience in the Lord. S. R.#footnote[‡ In the first printing of the letters (1664), Part II, letter 52.]]
+#align(right)[Your La: at all respective obedience in the Lord. S. R.]
+
+London. Febr. 24. 1646.#footnote[‡ In the first printing of the letters (1664), Part II, letter 52.]
 
 === CCCXXII. #emph[To] M. O. (53)
 
