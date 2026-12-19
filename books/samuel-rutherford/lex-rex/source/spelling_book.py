@@ -121,7 +121,7 @@ SPELLING = {
     'succour': 'succor', 'suddainly': 'suddenly', 'sufficent': 'sufficient', 'supream': 'supreme',
     'supreame': 'supreme', 'tacite': 'tacit', 'tacitely': 'tacitly', 'tast': 'taste',
     'tearmed': 'termed', 'tearming': 'terming', 'tenents': 'tenants', 'terrour': 'terror',
-    'theef': 'thief', 'theeves': 'thieves', 'theift': 'theft', 'thorow': 'through',
+    'theef': 'thief', 'theeves': 'thieves', 'theift': 'theft', 'thorow': 'thorough',
     'threatten': 'threaten', 'thred': 'thread', 'tollerate': 'tolerate',
     'tolleration': 'toleration', 'toyling': 'toiling', 'traffiquing': 'trafficking',
     'traitour': 'traitor', 'transferrible': 'transferable', 'travelled': 'traveled',
