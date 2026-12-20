@@ -30,4 +30,4 @@ Non Divina sapit, Cor sine mente gerit.
 
 Praesulibus celerem attulerant haec #emph[Scripta] ruinam,
 
-#emph[Impressa,] extremum praestituuntque diem.
+#emph[Impressa,] extremum praestituuntque diem.#footnote[‡ In English (our translation): What Chebar and Patmos once were to the prophets of God, the confines of Aberdeen were to this holy man. As once, O Church, a prison did you more good than liberty freely given in the open forum, so here this prison, by these writings, has done you more good than pulpits that sounded with a hoarse trumpet. In this little book remedies are set out for the contrite in heart; here is the Elysium of the cross, a way strewn with roses. Here the love and the beauty of Christ, here the glory of the heavenly court is painted, and the dreadful wrath of God. Lofty matter, fit for the high boots of tragedy, is here poured out in a plain and easy style, to be read. But if envious Zoilus carps at any of its words, he has no taste for divine things; he carries a heart without understanding. These writings had brought swift ruin on the prelates; printed, they fix beforehand their last day.]
