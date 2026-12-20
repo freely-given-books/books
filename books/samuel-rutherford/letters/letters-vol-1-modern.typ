@@ -42,7 +42,9 @@
   for (i, s) in read("chapters/modern/letters-01.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -57,7 +59,9 @@
   for (i, s) in read("chapters/modern/letters-02.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -72,7 +76,9 @@
   for (i, s) in read("chapters/modern/letters-03.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -88,7 +94,9 @@
   for (i, s) in read("chapters/modern/letters-04.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -106,7 +114,9 @@
   for (i, s) in read("chapters/modern/letters-06.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -122,7 +132,9 @@
   for (i, s) in read("chapters/modern/letters-07.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -138,7 +150,9 @@
   for (i, s) in read("chapters/modern/letters-08.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -153,7 +167,9 @@
   for (i, s) in read("chapters/modern/letters-09.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -169,7 +185,9 @@
   for (i, s) in read("chapters/modern/letters-10.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }

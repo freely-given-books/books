@@ -38,7 +38,9 @@
   for (i, s) in read("chapters/modern/letters-12.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -54,7 +56,9 @@
   for (i, s) in read("chapters/modern/letters-13.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -69,7 +73,9 @@
   for (i, s) in read("chapters/modern/letters-14.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -84,7 +90,9 @@
   for (i, s) in read("chapters/modern/letters-15.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -93,13 +101,15 @@
 #metadata[Letters CCXL–CCLVII] <short>
 // page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
 // alone at a page's top; spacing set so it falls well (page-fit skill)
-// by letter: CCXL, CCXLV, CCXLIX, CCLIII, CCLIV, CCLV, CCLVI, CCLVII
+// by letter: CCXL, CCXLV, CCXLIX, CCLIII, CCLIV, CCLV, CCLVI, CCLVII, CCXLVI, CCLI
 #{
-  let fit = ("1": (100%, -0.01em), "6": (120%, 0.01em), "10": (110%, 0.01em), "14": (115%, 0.015em), "15": (115%, 0.015em), "16": (120%, 0.01em), "17": (120%, 0.01em), "18": (120%, 0.01em),)
+  let fit = ("1": (100%, -0.01em), "6": (130%, 0.02em), "7": (130%, 0.02em), "10": (110%, 0.01em), "12": (120%, 0.02em), "14": (115%, 0.015em), "15": (124%, 0em), "16": (124%, 0em), "17": (120%, 0.01em), "18": (120%, 0.01em),)
   for (i, s) in read("chapters/modern/letters-16.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -108,13 +118,15 @@
 #metadata[Letters CCLVIII–CCLXXV] <short>
 // page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
 // alone at a page's top; spacing set so it falls well (page-fit skill)
-// by letter: CCLXV, CCLXVII, CCLXX
+// by letter: CCLXV, CCLXVII, CCLXX, CCLVIII, CCLIX, CCLXVI, CCLXVIII, CCLXIX
 #{
-  let fit = ("8": (120%, 0.01em), "10": (120%, 0em), "13": (110%, 0.01em),)
+  let fit = ("1": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "2": (124%, 0em), "8": (120%, 0.02em), "9": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "10": it => { set text(spacing: 120%, tracking: 0em); set par(linebreaks: "simple"); it }, "11": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "12": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "13": (110%, 0.01em),)
   for (i, s) in read("chapters/modern/letters-17.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -130,7 +142,9 @@
   for (i, s) in read("chapters/modern/letters-18.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -145,7 +159,9 @@
   for (i, s) in read("chapters/modern/letters-19.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -161,7 +177,9 @@
   for (i, s) in read("chapters/modern/letters-20.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -170,14 +188,16 @@
 #metadata[Letters CCCVIII–CCCXXV] <short>
 // page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
 // alone at a page's top; spacing set so it falls well (page-fit skill)
-// by letter: CCCXI, CCCXII, CCCXIII, CCCXIV, CCCXV, CCCXVI, CCCXVII, CCCXIX, CCCXXIV
+// by letter: CCCXI, CCCXII, CCCXIII, CCCXIV, CCCXV, CCCXVI, CCCXVII, CCCXIX, CCCXXIV, CCCVIII, CCCX
 #{
   set text(spacing: 115%, tracking: 0em)
-  let fit = ("4": (105%, 0em), "5": (115%, 0.015em), "6": (115%, 0.015em), "7": (115%, 0.015em), "8": (105%, 0em), "9": (105%, 0em), "10": (115%, 0.015em), "12": (100%, -0.01em), "17": (110%, 0.01em),)
+  let fit = ("1": it => { set text(spacing: 130%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "3": (130%, 0.02em), "4": (130%, 0.02em), "5": (115%, 0.015em), "6": (124%, 0em), "7": (115%, 0.015em), "8": (120%, 0.02em), "9": (105%, 0em), "10": (115%, 0.015em), "12": (100%, -0.01em), "17": (110%, 0.01em),)
   for (i, s) in read("chapters/modern/letters-21.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -193,7 +213,9 @@
   for (i, s) in read("chapters/modern/letters-22.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -202,14 +224,16 @@
 #metadata[Letters CCCXLIII–CCCLXV] <short>
 // page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
 // alone at a page's top; spacing set so it falls well (page-fit skill)
-// by letter: CCCXLVI, CCCXLVII, CCCXLVIII
+// by letter: CCCXLVI, CCCXLVII, CCCXLVIII, CCCL, CCCLIV, CCCLXI, CCCLXII, CCCLXIV
 #{
   set text(spacing: 112%, tracking: 0.015em)
-  let fit = ("4": (105%, 0em), "5": (105%, 0em), "6": (105%, 0em),)
+  let fit = ("4": (105%, 0em), "5": (105%, 0em), "6": (105%, 0em), "8": it => { set text(spacing: 112%, tracking: 0.015em); set par(linebreaks: "simple"); it }, "12": it => { set text(spacing: 112%, tracking: 0.015em); set par(linebreaks: "simple"); it }, "19": (124%, 0em), "20": (124%, 0em), "22": (130%, 0.02em),)
   for (i, s) in read("chapters/modern/letters-23.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
