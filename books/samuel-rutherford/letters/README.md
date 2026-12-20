@@ -75,11 +75,14 @@ Lines VL left out (frames 592, 606, 611, 626, 648, 671) were read on the frame (
 The film shot frames 592-593 twice (594-595 repeat them); the repeat is skipped. The running heads and
 catchwords are dropped; the lost drop capitals at letter starts restored (MY, GRace, IF).
 
-**What it does not have.** Italics are not marked (the OCR does not see them; the print sets names, dates
-and Scripture references in italic); paragraphs inside a letter are not marked (one `<p>`, a new one
-at a postscript). Stage 2 left both so: restoring them means reading all 106 frames for italic runs
-and paragraph starts, not a cheap crop of a few places, so the Part III letters read as single
-paragraphs in roman. Salutations and closers were split by rule. The words left open at stage 1c are
+**What it does not have.** The source XML has no italics (the OCR does not see them) and no paragraphs
+inside a letter (one `<p>`, a new one at a postscript). **Stage 6c (2026-12-19)** read all 68 letters
+against the 106 frames (four Opus readers) and restored the print's italics in the reading text (679 runs:
+names, places, Scripture quoted or cited, emphases, Latin; `work/rutherford-letters/stage2/claude6c_step.py`,
+table `work/rutherford-letters/stage6c/ital.tsv`; checked on frames 600 and 670); the same readers' slips
+(wrong, dropped and added words, lost capitals after abbreviations) are fixed there too. Paragraphs inside a
+letter are still not marked (the Modern pairs paragraph by paragraph with the Classic).
+Salutations and closers were split by rule. The words left open at stage 1c are
 settled in stage 2 (`work/rutherford-letters/stage2/part3_step.py`: four read with Bonar as the check,
 "guest", "new", "passing", "fain"; the rest kept as read).
 

@@ -20,7 +20,7 @@ sha256 = "3f0b72a29a05e3cf4cfa46237b8fd6da77d36e453c3de9e007162a4920645762"
 file = "source/R1675-part3.xml"
 description = "Our transcription of the Third Part of Mr Rutherfoord's Letters, the third edition (1675), 68 letters: three local OCRs (Kraken, PaddleOCR, PaddleOCR-VL) collated word by word, the disagreements read on the page images (README.md)"
 url = "https://archive.org/details/bim_early-english-books-1641-1700_rutherfoords-letters-_rutherford-samuel-r_1675"
-sha256 = "6084cb82e9a4ab137b07ca6e59c04ae8f5e869ce7ff7904fc7c8b5610a159bc6"
+sha256 = "ee1f628dc7f4dc18c81cc09876dac38c3ed64d333f463864f345ba9f294b7ed8"
 
 [[source]]
 file = "source/B1863-later.xml"
