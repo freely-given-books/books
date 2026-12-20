@@ -608,4 +608,33 @@
     <fix pb="561" before="of the " tcp="seeble" print="feeble" after=", &amp;"
          evidence="S819.9: frame 611 prints &#x27;the feeble&#x27; with f; TCP keyed s"/>
   </corrections>
+  <corrections xml:id="tcp-corrections-stage6b">
+    <desc>Words the TCP transcription misread, corrected to the page images of the 1664 printing (archive.org film; PaddleOCR-VL and Kraken read with the TCP), stage 6b, 2026-12-19.</desc>
+    <fix pb="tcp:57570:12" before="lovers of " tcp="holmess" print="holiness" after=","
+         evidence="P15: f22 PaddleOCR-VL and Kraken read &#x27;holineſs&#x27;"/>
+    <fix pb="tcp:57570:14" before="satisfying any, " tcp="the" print="thē" after=" they found"
+         evidence="P16: f26 VL &#x27;thẽ&#x27; (then = than): the tilde dropped"/>
+    <fix pb="tcp:57570:13" before="that a " tcp="broke" print="brokē" after=" on too"
+         evidence="P17: f25 VL &#x27;brokẽ&#x27;, Kraken &#x27;broké&#x27;: the tilde dropped"/>
+    <fix pb="tcp:57570:14" before="we " tcp="havo" print="have" after=" seen"
+         evidence="P26: f27 VL &#x27;have&#x27;"/>
+    <fix pb="tcp:57570:14" before="were " tcp="Nations." print="Nations," after=" Kinreds"
+         evidence="P27: f27 VL &#x27;Nations,&#x27;"/>
+    <fix pb="tcp:57570:22" before="Lament the " tcp="lose" print="loss" after=" of such"
+         evidence="P51: f42 VL &#x27;loss&#x27;"/>
+    <fix pb="tcp:57570:23" before="" tcp="It my be" print="It may be" after=" that he who waits"
+         evidence="P57: f45 VL &#x27;It may be&#x27;"/>
+    <fix pb="191" before="bid Christ " tcp="send" print="fend" after=" for himself if"
+         evidence="L09: f243 VL and Kraken &#x27;fend&#x27;"/>
+    <fix pb="44" before="" tcp="wich" print="with" after=" my sweet feasts"
+         evidence="L10: f92 VL &#x27;with&#x27;"/>
+    <fix pb="184" before="would fain " tcp="slay" print="ſtay" after=" &amp;"
+         evidence="L21: f236 VL &#x27;ftay&#x27; (ſtay)"/>
+    <fix pb="196" before="hinder me to " tcp="fleo" print="flee" after=":"
+         evidence="L27: f248 VL and Kraken &#x27;flee&#x27;"/>
+    <fix pb="567" before="fallen into, if " tcp="failing" print="sailing" after=" were not"
+         evidence="L65: f617 VL and Kraken &#x27;sailing&#x27;"/>
+    <fix pb="568" before="Wait upon the " tcp="not-carrying" print="not-tarrying" after=""
+         evidence="L66: f618 VL and Kraken &#x27;not-tarrying&#x27;"/>
+  </corrections>
 </TEI>
