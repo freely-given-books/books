@@ -45,7 +45,7 @@
 // page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
 // falls well (page-fit skill)
 #[
-  #set text(spacing: 100%, tracking: 0.01em)
+  #set text(spacing: 115%, tracking: 0.015em)
   #include "chapters/typ/letters-04.typ"
 ]
 #metadata[Letters LXIX–LXXXIV] <short>
@@ -59,7 +59,7 @@
 // page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
 // falls well (page-fit skill)
 #[
-  #set text(spacing: 115%, tracking: 0em)
+  #set text(spacing: 105%, tracking: 0.005em)
   #include "chapters/typ/letters-06.typ"
 ]
 #metadata[Letters CI–CXX] <short>

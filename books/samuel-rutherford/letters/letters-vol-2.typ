@@ -80,8 +80,13 @@
 // page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
 // falls well (page-fit skill)
 #[
-  #set text(spacing: 115%, tracking: 0em)
+  #set text(spacing: 105%, tracking: 0.005em)
   #include "chapters/typ/letters-22.typ"
 ]
 #metadata[Letters CCCXLIII–CCCLXV] <short>
-#include "chapters/typ/letters-23.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 105%, tracking: 0em)
+  #include "chapters/typ/letters-23.typ"
+]
