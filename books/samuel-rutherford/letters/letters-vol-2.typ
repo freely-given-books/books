@@ -36,7 +36,9 @@
   for (i, s) in read("chapters/typ/letters-12.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -52,7 +54,9 @@
   for (i, s) in read("chapters/typ/letters-13.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -67,7 +71,9 @@
   for (i, s) in read("chapters/typ/letters-14.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -83,7 +89,9 @@
   for (i, s) in read("chapters/typ/letters-15.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -98,7 +106,9 @@
   for (i, s) in read("chapters/typ/letters-16.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -114,7 +124,9 @@
   for (i, s) in read("chapters/typ/letters-17.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -130,7 +142,9 @@
   for (i, s) in read("chapters/typ/letters-18.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -152,7 +166,9 @@
   for (i, s) in read("chapters/typ/letters-20.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -161,13 +177,15 @@
 #metadata[Letters CCCVIII–CCCXXV] <short>
 // page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
 // alone at a page's top; spacing set so it falls well (page-fit skill)
-// by letter: CCCX, CCCXXI, CCCXXII
+// by letter: CCCX, CCCXXI, CCCXXII, CCCVIII
 #{
-  let fit = ("3": (110%, 0.01em), "14": (110%, 0em), "15": (120%, 0.01em),)
+  let fit = ("1": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "3": (124%, 0em), "14": (110%, 0em), "15": (120%, 0.01em),)
   for (i, s) in read("chapters/typ/letters-21.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -176,14 +194,16 @@
 #metadata[Letters CCCXXVI–CCCXLII] <short>
 // page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
 // alone at a page's top; spacing set so it falls well (page-fit skill)
-// by letter: CCCXXXVII, CCCXXXV, CCCXXXVI, CCCXXXVIII
+// by letter: CCCXXXVII, CCCXXXV, CCCXXXVI, CCCXXXVIII, CCCXXIX
 #{
   set text(spacing: 105%, tracking: 0.005em)
-  let fit = ("10": (115%, 0.015em), "11": (115%, 0.015em), "12": (115%, 0.015em), "13": (115%, 0.015em),)
+  let fit = ("4": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "10": (115%, 0.015em), "11": (115%, 0.015em), "12": (115%, 0.015em), "13": (124%, 0em),)
   for (i, s) in read("chapters/typ/letters-22.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -199,7 +219,9 @@
   for (i, s) in read("chapters/typ/letters-23.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }

@@ -44,7 +44,9 @@
   for (i, s) in read("chapters/typ/letters-01.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -60,7 +62,9 @@
   for (i, s) in read("chapters/typ/letters-02.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -75,7 +79,9 @@
   for (i, s) in read("chapters/typ/letters-03.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -87,11 +93,13 @@
 // by letter: XLIX, LIV, LVI, LIX, LXIII, LXIV, LXV
 #{
   set text(spacing: 115%, tracking: 0.015em)
-  let fit = ("2": (120%, 0.015em), "8": (104%, 0em), "10": (104%, 0em), "13": (100%, -0.005em), "17": (97%, -0.01em), "18": (116%, 0.01em), "19": (116%, 0.01em),)
+  let fit = ("2": (120%, 0.015em), "8": (104%, 0em), "10": (104%, 0em), "13": (100%, -0.005em), "17": (97%, -0.01em), "18": (116%, 0.01em), "19": it => { set text(spacing: 116%, tracking: 0.01em); show heading.where(level: 3): h => { v(2pt); h }; it },)
   for (i, s) in read("chapters/typ/letters-04.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -107,7 +115,9 @@
   for (i, s) in read("chapters/typ/letters-05.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -123,7 +133,9 @@
   for (i, s) in read("chapters/typ/letters-06.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -139,7 +151,9 @@
   for (i, s) in read("chapters/typ/letters-07.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -155,7 +169,9 @@
   for (i, s) in read("chapters/typ/letters-08.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -171,7 +187,9 @@
   for (i, s) in read("chapters/typ/letters-09.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
@@ -187,7 +205,9 @@
   for (i, s) in read("chapters/typ/letters-10.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
-    if f == none { eval(src, mode: "markup") } else {
+    if f == none { eval(src, mode: "markup") } else if type(f) == function {
+      f(eval(src, mode: "markup"))
+    } else {
       set text(spacing: f.at(0), tracking: f.at(1))
       eval(src, mode: "markup")
     }
