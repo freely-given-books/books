@@ -12,7 +12,7 @@
 | emendation | 1621 |
 | italic | 1013 |
 | spacing | 451 |
-| note | 365 |
+| note | 366 |
 | skipped | 351 |
 | case | 107 |
 | grammar | 79 |
