@@ -8,13 +8,13 @@
 | kind | count |
 | --- | --- |
 | punctuation | 10390 |
-| spelling | 2147 |
+| spelling | 2195 |
 | emendation | 1459 |
 | spacing | 435 |
 | note | 365 |
 | skipped | 351 |
 | italic | 335 |
-| grammar | 47 |
+| grammar | 48 |
 | case | 41 |
 | gap | 38 |
 | expansion | 5 |
@@ -1888,9 +1888,9 @@
 ## grammar
 
 - Provest → Provost (×10)
+- hast → haste (×4)
 - lest → least (×4)
 - forrest → forest (×3)
-- hast → haste (×3)
 - begineth → beginneth (×2)
 - Devil'shonest → Devil's-honest
 - berest → bereft
@@ -12355,34 +12355,36 @@
 - Kings → King's (×34)
 - quite → quit (×26)
 - ow → owe (×21)
+- vail → veil (×20)
 - Aberden → Aberdeen (×19)
+- born → borne (×19)
+- breath → breathe (×18)
 - payed → paid (×18)
 - past → passed (×16)
-- breath → breathe (×12)
 - alace → alas (×11)
 - mans → man's (×11)
 - their → there (×10)
 - Fathers → Father's (×8)
 - VICOUNTESSE → VISCOUNTESS (×8)
-- born → borne (×7)
+- borne → born (×7)
 - dâted → dawted (×7)
 - Alace → Alas (×6)
 - aw → awe (×6)
 - honourably → honorably (×6)
 - tentations → temptations (×6)
 - the → thee (×6)
+- Counsel → Council (×5)
 - compassionat → compassionate (×5)
 - glade → glad (×5)
 - holly → holey (×5)
 - most → must (×5)
-- Counsel → Council (×4)
 - Vicountesse → Viscountess (×4)
-- borne → born (×4)
 - extoll → extol (×4)
 - labourer → laborer (×4)
 - plea's → pleas (×4)
 - tentation → temptation (×4)
 - there → their (×4)
+- whether → whither (×4)
 - whither → whether (×4)
 - Childrens → Children's (×3)
 - Jacobs → Jacob's (×3)
@@ -12396,6 +12398,7 @@
 - hight → height (×3)
 - labourers → laborers (×3)
 - lilly → lily (×3)
+- loose → lose (×3)
 - marchant → merchant (×3)
 - pawned → pawn (×3)
 - peoples → people's (×3)
@@ -12439,7 +12442,7 @@
 - i → is (×2)
 - jewell → jewel (×2)
 - lek → leak (×2)
-- loose → lose (×2)
+- loosed → lost (×2)
 - lyon → lion (×2)
 - no → not (×2)
 - nor → not (×2)
@@ -12461,7 +12464,6 @@
 - sow → sew (×2)
 - strick → strike (×2)
 - th → the (×2)
-- vail → veil (×2)
 - wa → was (×2)
 - well → will (×2)
 - white's → whites (×2)
@@ -12491,6 +12493,7 @@
 - Chrssts → Christ's
 - Chrst → Christ
 - Clasgow → Glasgow
+- Counsel's → Council's
 - Crave → Grave
 - Crhist's → Christ's
 - Daer → Dear
@@ -12631,6 +12634,7 @@
 - conveener → convener
 - coosen → cozen
 - coosening → cozening
+- counsel → council
 - countreymen → countrymen
 - course → coarse
 - couscience → conscience
@@ -12802,7 +12806,6 @@
 - linning → linen
 - listed → lifted
 - loath → loathe
-- loosed → lost
 - lords → Lord's
 - lorify → glorify
 - los → loss
@@ -13043,6 +13046,7 @@
 - unintelligble → unintelligible
 - unit → unite
 - use → us
+- vails → veils
 - vainities → vanities
 - vainity → vanity
 - vainty → vanity
@@ -13060,7 +13064,6 @@
 - where → were
 - wherherto → whitherto
 - wherto → whereto
-- whether → whither
 - whit's → white's
 - whit's → whites
 - whith → with
