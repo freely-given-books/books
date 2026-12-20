@@ -25,6 +25,7 @@ VOL2_FIRST = "letters-12.typ"   # CLXXXV (editorial.py FILE_STARTS)
 # work/rutherford-letters/pagefit/search.py.
 PAGEFIT = {
     (1, False): {
+        "preface.typ": ("106%", "0em"),
         "letters-02.typ": ("105%", "0em"),
         "letters-04.typ": ("115%", "0.015em"),
         "letters-05.typ": ("105%", "0em"),
@@ -43,7 +44,7 @@ PAGEFIT = {
         "letters-18.typ": ("110%", "0.005em"),
         "letters-19.typ": ("105%", "0em"),
         "letters-22.typ": ("105%", "0.005em"),
-        "letters-23.typ": ("105%", "0em"),
+        "letters-23.typ": ("102%", "0em"),
     },
     (1, True): {
         "letters-04.typ": ("105%", "0em"),
