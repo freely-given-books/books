@@ -34,49 +34,146 @@
 #metadata[Ad Lectorem in Epistolas] <short>
 #include "chapters/modern/ad-lectorem.typ"
 #metadata[Letters I–XV] <short>
-#include "chapters/modern/letters-01.typ"
+// page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
+// alone at a page's top; spacing set so it falls well (page-fit skill)
+// by letter: IV, VII, XIV
+#{
+  let fit = ("4": (100%, -0.01em), "7": (116%, 0em), "14": (100%, -0.015em),)
+  for (i, s) in read("chapters/modern/letters-01.typ").split("\n=== ").enumerate() {
+    let src = if i == 0 { s } else { "=== " + s }
+    let f = fit.at(str(i), default: none)
+    if f == none { eval(src, mode: "markup") } else {
+      set text(spacing: f.at(0), tracking: f.at(1))
+      eval(src, mode: "markup")
+    }
+  }
+}
 #metadata[Letters XVI–XXVIII] <short>
-#include "chapters/modern/letters-02.typ"
+// page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
+// alone at a page's top; spacing set so it falls well (page-fit skill)
+// by letter: XVI
+#{
+  let fit = ("1": (120%, 0.01em),)
+  for (i, s) in read("chapters/modern/letters-02.typ").split("\n=== ").enumerate() {
+    let src = if i == 0 { s } else { "=== " + s }
+    let f = fit.at(str(i), default: none)
+    if f == none { eval(src, mode: "markup") } else {
+      set text(spacing: f.at(0), tracking: f.at(1))
+      eval(src, mode: "markup")
+    }
+  }
+}
 #metadata[Letters XXIX–XLVII] <short>
-#include "chapters/modern/letters-03.typ"
+// page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
+// alone at a page's top; spacing set so it falls well (page-fit skill)
+// by letter: XXXII, XXXIX
+#{
+  let fit = ("4": (120%, 0.01em), "11": (120%, 0em),)
+  for (i, s) in read("chapters/modern/letters-03.typ").split("\n=== ").enumerate() {
+    let src = if i == 0 { s } else { "=== " + s }
+    let f = fit.at(str(i), default: none)
+    if f == none { eval(src, mode: "markup") } else {
+      set text(spacing: f.at(0), tracking: f.at(1))
+      eval(src, mode: "markup")
+    }
+  }
+}
 #metadata[Letters XLVIII–LXVIII] <short>
-// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
-// falls well (page-fit skill)
-#[
-  #set text(spacing: 105%, tracking: 0em)
-  #include "chapters/modern/letters-04.typ"
-]
+// page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
+// alone at a page's top; spacing set so it falls well (page-fit skill)
+// by letter: LII, LIX, LXIII, LXVI
+#{
+  set text(spacing: 105%, tracking: 0em)
+  let fit = ("6": (120%, 0.015em), "13": (100%, -0.005em), "17": (120%, 0.005em), "20": (100%, -0.015em),)
+  for (i, s) in read("chapters/modern/letters-04.typ").split("\n=== ").enumerate() {
+    let src = if i == 0 { s } else { "=== " + s }
+    let f = fit.at(str(i), default: none)
+    if f == none { eval(src, mode: "markup") } else {
+      set text(spacing: f.at(0), tracking: f.at(1))
+      eval(src, mode: "markup")
+    }
+  }
+}
 #metadata[Letters LXIX–LXXXIV] <short>
 #include "chapters/modern/letters-05.typ"
 #metadata[Letters LXXXV–C] <short>
-// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
-// falls well (page-fit skill)
-#[
-  #set text(spacing: 115%, tracking: 0em)
-  #include "chapters/modern/letters-06.typ"
-]
+// page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
+// alone at a page's top; spacing set so it falls well (page-fit skill)
+// by letter: LXXXVI, XCII, XCIV
+#{
+  set text(spacing: 115%, tracking: 0em)
+  let fit = ("2": (100%, -0.005em), "8": (120%, 0.005em), "10": (120%, 0.015em),)
+  for (i, s) in read("chapters/modern/letters-06.typ").split("\n=== ").enumerate() {
+    let src = if i == 0 { s } else { "=== " + s }
+    let f = fit.at(str(i), default: none)
+    if f == none { eval(src, mode: "markup") } else {
+      set text(spacing: f.at(0), tracking: f.at(1))
+      eval(src, mode: "markup")
+    }
+  }
+}
 #metadata[Letters CI–CXX] <short>
-// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
-// falls well (page-fit skill)
-#[
-  #set text(spacing: 110%, tracking: 0.005em)
-  #include "chapters/modern/letters-07.typ"
-]
+// page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
+// alone at a page's top; spacing set so it falls well (page-fit skill)
+// by letter: CVI, CXV, CXVIII, CXIX, CXX
+#{
+  set text(spacing: 110%, tracking: 0.005em)
+  let fit = ("6": (100%, -0.01em), "15": (120%, 0.01em), "18": (100%, -0.015em), "19": (100%, -0.015em), "20": (100%, -0.015em),)
+  for (i, s) in read("chapters/modern/letters-07.typ").split("\n=== ").enumerate() {
+    let src = if i == 0 { s } else { "=== " + s }
+    let f = fit.at(str(i), default: none)
+    if f == none { eval(src, mode: "markup") } else {
+      set text(spacing: f.at(0), tracking: f.at(1))
+      eval(src, mode: "markup")
+    }
+  }
+}
 #metadata[Letters CXXI–CXLVII] <short>
-// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
-// falls well (page-fit skill)
-#[
-  #set text(spacing: 110%, tracking: 0em)
-  #include "chapters/modern/letters-08.typ"
-]
+// page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
+// alone at a page's top; spacing set so it falls well (page-fit skill)
+// by letter: CXXVI, CXXXI
+#{
+  set text(spacing: 110%, tracking: 0em)
+  let fit = ("6": (100%, -0.005em), "11": (100%, -0.01em),)
+  for (i, s) in read("chapters/modern/letters-08.typ").split("\n=== ").enumerate() {
+    let src = if i == 0 { s } else { "=== " + s }
+    let f = fit.at(str(i), default: none)
+    if f == none { eval(src, mode: "markup") } else {
+      set text(spacing: f.at(0), tracking: f.at(1))
+      eval(src, mode: "markup")
+    }
+  }
+}
 #metadata[Letters CXLVIII–CLXV] <short>
-#include "chapters/modern/letters-09.typ"
+// page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
+// alone at a page's top; spacing set so it falls well (page-fit skill)
+// by letter: CLIV, CLXII, CLXIII
+#{
+  let fit = ("7": (110%, 0.005em), "15": (120%, 0.015em), "16": (120%, 0.005em),)
+  for (i, s) in read("chapters/modern/letters-09.typ").split("\n=== ").enumerate() {
+    let src = if i == 0 { s } else { "=== " + s }
+    let f = fit.at(str(i), default: none)
+    if f == none { eval(src, mode: "markup") } else {
+      set text(spacing: f.at(0), tracking: f.at(1))
+      eval(src, mode: "markup")
+    }
+  }
+}
 #metadata[Letters CLXVI–CLXXVII] <short>
-// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
-// falls well (page-fit skill)
-#[
-  #set text(spacing: 100%, tracking: -0.005em)
-  #include "chapters/modern/letters-10.typ"
-]
+// page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
+// alone at a page's top; spacing set so it falls well (page-fit skill)
+// by letter: CLXVII, CLXXIV, CLXXVI
+#{
+  set text(spacing: 100%, tracking: -0.005em)
+  let fit = ("2": (120%, 0.005em), "9": (120%, 0.01em), "11": (104%, 0em),)
+  for (i, s) in read("chapters/modern/letters-10.typ").split("\n=== ").enumerate() {
+    let src = if i == 0 { s } else { "=== " + s }
+    let f = fit.at(str(i), default: none)
+    if f == none { eval(src, mode: "markup") } else {
+      set text(spacing: f.at(0), tracking: f.at(1))
+      eval(src, mode: "markup")
+    }
+  }
+}
 #metadata[Letters CLXXVIII–CLXXXIV] <short>
 #include "chapters/modern/letters-11.typ"
