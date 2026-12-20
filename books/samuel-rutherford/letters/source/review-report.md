@@ -199,7 +199,7 @@
 - [letters-11.typ] new ¶ before 'Dearest' → not a paragraph (e.g. a list heading); kept as is
 - [letters-11.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
 - [letters-11.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
-- [letters-11.typ] new ¶ before 'Dearly' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'Dearly' → not a paragraph (e.g. a list heading); kept as is
 - [letters-12.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
 - [letters-12.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
 - [letters-12.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
@@ -1137,8 +1137,8 @@
 - [letters-11.typ] it self & → itself and
 - [letters-11.typ] my self → myself
 - [letters-11.typ] it self → itself
-- [letters-11.typ] To → CLXXXV. To
-- [letters-11.typ] my self → myself
+- [letters-12.typ] To → CLXXXV. To
+- [letters-12.typ] my self → myself
 - [letters-12.typ] To → CLXXXVI. To
 - [letters-12.typ] your self & → yourself and
 - [letters-12.typ] bed → bode
@@ -6735,40 +6735,40 @@
 - [letters-11.typ] & → and
 - [letters-11.typ] & → and
 - [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
-- [letters-11.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
 - [letters-12.typ] . → 
 - [letters-12.typ] & → and
 - [letters-12.typ] & → and

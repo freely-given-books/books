@@ -100,7 +100,9 @@ def _letters_in_order(divs):
 # The first letter of each file, fixed (cut once, 2026-12-19, at about FILE_WORDS words of the
 # machine text, at letter boundaries): a cut computed from the TEI's word count would move as the
 # review adds words, and a letter would change files under the editor.
-FILE_STARTS = {1, 16, 29, 48, 69, 85, 101, 121, 148, 166, 178, 186, 199, 214, 227, 240, 258, 276,
+# 185 (not 186): Volume I of the print ends at Letter CLXXXIV (D-127), so CLXXXV opens letters-12
+# (work/rutherford-letters/stage2/split_step.py moved it, 2026-12-19).
+FILE_STARTS = {1, 16, 29, 48, 69, 85, 101, 121, 148, 166, 178, 185, 199, 214, 227, 240, 258, 276,
                286, 293, 308, 326, 343}
 
 
@@ -162,4 +164,9 @@ REPORT_NOTES = [
 EPUB = {"title": "Letters", "author": "Samuel Rutherford",
         "file": "letters.epub", "front": "ebook-front.html", "cover": "cover.typ",
         "css": ["../../resources/css/ebook.css", "ebook-override.css"], "toc_short": True}
-PRINT = ["letters.typ"]
+# D-127: print = two 6x9 paperbacks, Volume I = Letters I-CLXXXIV (with the preface and Ad Lectorem),
+# Volume II = CLXXXV-CCCLXV; the ebook and web edition one book of all 365 (EPUB above, cover.typ), as
+# Morning and Evening. source/make_volumes.py writes the volume files (and letters.typ, the whole book
+# as one print file, a working proof only, not built here).
+PRINT = ["letters-vol-1.typ", "letters-vol-2.typ"]
+COVERS = ["cover-vol-1.typ", "cover-vol-2.typ"]
