@@ -41,3 +41,18 @@ scan below, gaps read on the page images.
   date order). Project Gutenberg 42557 (`sources/archive/bonar1891-gutenberg-42557.txt`); scan
   archive.org `letterssamuelru00bonagoog`. A later editor's text: wording votes and notes on
   correspondents only.
+
+## Cover
+
+**The portrait** (the editor, card #287, 2026-12-19): Samuel Rutherford, oil on canvas, 17th century,
+unidentified painter (Commons: "Unidentified painter / Robert Walker"), St Andrews (Art UK
+`samuel-rutherford-16001661-125640`). Public domain. Wikimedia Commons
+[File:Samuel Rutherford St. Andrews.jpg](https://commons.wikimedia.org/wiki/File:Samuel_Rutherford_St._Andrews.jpg),
+the original file (`imageinfo` url, 2026-12-19): 1200x1263 px, sha1 44290fabd24e6c101879b6585f57830d4082973d,
+kept untouched as `art/rutherford-st-andrews.jpg`; the same image as the author page on the site
+(commonwealpress `public/authors/SOURCES.md`). Commons offers nothing larger.
+`art/fade.py` sets it, unresampled, on a wider canvas of the cover's ground and fades it in
+(`art/plate.jpg`), placed 5in wide on the front: 300 ppi.
+
+**Back:** Rutherford's own words, Letter CXXXIV (Aberdeen, March 13, 1637, to John Ewart), quoted from
+`chapters/typ/letters-08.typ` (the Modern's back: the same lines from `chapters/modern/letters-08.typ`).
