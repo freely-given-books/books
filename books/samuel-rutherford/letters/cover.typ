@@ -27,8 +27,8 @@
   accent: rgb("#7A4E2D"),
   label: rgb("#F2E8D8"),
   paper: rgb("#4A2E1C"),
-  epigraph: if epigraph-text == none [Seeing it is a righteous thing with God to recompense tribulation to them that trouble you.] else epigraph-text,
-  epigraph-source: if epigraph-source == none [2 Thess 1:6, from the 1664 title page] else epigraph-source,
+  epigraph: if epigraph-text == none { [Seeing it is a righteous thing with God to recompense tribulation to them that trouble you.] } else { epigraph-text },
+  epigraph-source: if epigraph-source == none { [2 Thess 1:6, from the 1664 title page] } else { epigraph-source },
 )
 
 #cover()
