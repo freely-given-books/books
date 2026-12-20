@@ -40,3 +40,14 @@ url = "https://www.gutenberg.org/ebooks/42557"
 [[witness]]
 description = "Bonar's first edition (Edinburgh, 1863), vol. I"
 url = "https://archive.org/details/letsamr01ruth"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (samuel-rutherford/letters/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+# summary = ""
+# The Classic version whose text it follows: the Classic's first sign-off (v1); sign the Classic first.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []
