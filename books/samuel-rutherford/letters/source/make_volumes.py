@@ -18,6 +18,34 @@ TYP = BOOK / "chapters" / "typ"
 MOD = BOOK / "chapters" / "modern"
 VOL2_FIRST = "letters-12.typ"   # CLXXXV (editorial.py FILE_STARTS)
 
+# Page fit (stage 4b, page-fit skill; the editor 12-12: loosen first, word spacing before tracking): per print
+# volume, a chapter file's word spacing and letter spacing, set in a scope round its #include so a chapter
+# that would end on a few lines alone, a letter heading stranded at a page's foot, or a footnote set apart
+# falls well. Key (volume, modern): {"file.typ": (spacing, tracking)}. Found by
+# work/rutherford-letters/pagefit/search.py.
+PAGEFIT = {
+    (1, False): {
+        "letters-02.typ": ("105%", "0em"),
+        "letters-04.typ": ("100%", "0.01em"),
+        "letters-05.typ": ("105%", "0em"),
+        "letters-06.typ": ("115%", "0em"),
+        "letters-07.typ": ("105%", "0em"),
+        "letters-08.typ": ("115%", "0em"),
+        "letters-09.typ": ("110%", "0.005em"),
+        "letters-10.typ": ("105%", "0em"),
+        "letters-11.typ": ("110%", "0.005em"),
+    },
+    (2, False): {
+        "letters-12.typ": ("115%", "0em"),
+        "letters-13.typ": ("110%", "0.01em"),
+        "letters-15.typ": ("110%", "0em"),
+        "letters-17.typ": ("115%", "0em"),
+        "letters-18.typ": ("110%", "0.005em"),
+        "letters-19.typ": ("105%", "0em"),
+        "letters-22.typ": ("115%", "0em"),
+    },
+}
+
 FRONT = [("preface.typ", "To the Christian Reader"), ("ad-lectorem.typ", "Ad Lectorem in Epistolas")]
 
 MODERN_NOTE = ("Set from the 1664 printing of Joshua Redivivus (EEBO-TCP A57970), the Third Part of the 1675\n"
@@ -68,8 +96,18 @@ def header(subtitle, margin, note_extra, comment, note=NOTE):
 """
 
 
-def body(files, d="typ"):
-    return "".join(f"#metadata[{lab}] <short>\n#include \"chapters/{d}/{f}\"\n" for f, lab in files)
+def include(f, d, fit):
+    inc = f"#include \"chapters/{d}/{f}\""
+    if f not in fit:
+        return inc + "\n"
+    sp, tr = fit[f]
+    return (f"// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it\n"
+            f"// falls well (page-fit skill)\n#[\n  #set text(spacing: {sp}, tracking: {tr})\n  {inc}\n]\n")
+
+
+def body(files, d="typ", fit=None):
+    fit = fit or {}
+    return "".join(f"#metadata[{lab}] <short>\n" + include(f, d, fit) for f, lab in files)
 
 
 def main():
@@ -90,11 +128,11 @@ def main():
         "letters-vol-1.typ": header(f"Volume I: Letters {first}–{last}", vol_margin,
                                     "Volume 1 of two.",
                                     f"Print Volume I (D-127): the preface, Ad Lectorem, Letters {first}–{last}.")
-        + body(v1),
+        + body(v1, fit=PAGEFIT.get((1, False))),
         "letters-vol-2.typ": header(f"Volume II: Letters {first2}–{last2}", vol_margin,
                                     "Volume 2 of two.",
                                     f"Print Volume II (D-127): Letters {first2}–{last2}, with its own title page.")
-        + body(v2),
+        + body(v2, fit=PAGEFIT.get((2, False))),
     }
     # the Modern English volumes: the same split, text and labels from chapters/modern (paragraph for
     # paragraph with chapters/typ), the MODERN ENGLISH label under the subtitle, the Modern's note
@@ -103,11 +141,11 @@ def main():
     out["letters-vol-1-modern.typ"] = header(
         f"Volume I: Letters {first}–{last}{LABEL}", vol_margin, "Volume 1 of two.",
         f"The Modern English edition (MODERN-ENGLISH-RULES.md) of print Volume I: Letters {first}–{last}.",
-        MODERN_NOTE) + body(m1, "modern")
+        MODERN_NOTE) + body(m1, "modern", PAGEFIT.get((1, True)))
     out["letters-vol-2-modern.typ"] = header(
         f"Volume II: Letters {first2}–{last2}{LABEL}", vol_margin, "Volume 2 of two.",
         f"The Modern English edition (MODERN-ENGLISH-RULES.md) of print Volume II: Letters {first2}–{last2}.",
-        MODERN_NOTE) + body(m2, "modern")
+        MODERN_NOTE) + body(m2, "modern", PAGEFIT.get((2, True)))
     for name, text in out.items():
         (BOOK / name).write_text(text, encoding="utf-8")
         print(f"wrote {name}")

@@ -33,22 +33,67 @@
 #metadata[Letters I–XV] <short>
 #include "chapters/typ/letters-01.typ"
 #metadata[Letters XVI–XXVIII] <short>
-#include "chapters/typ/letters-02.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 105%, tracking: 0em)
+  #include "chapters/typ/letters-02.typ"
+]
 #metadata[Letters XXIX–XLVII] <short>
 #include "chapters/typ/letters-03.typ"
 #metadata[Letters XLVIII–LXVIII] <short>
-#include "chapters/typ/letters-04.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 100%, tracking: 0.01em)
+  #include "chapters/typ/letters-04.typ"
+]
 #metadata[Letters LXIX–LXXXIV] <short>
-#include "chapters/typ/letters-05.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 105%, tracking: 0em)
+  #include "chapters/typ/letters-05.typ"
+]
 #metadata[Letters LXXXV–C] <short>
-#include "chapters/typ/letters-06.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 115%, tracking: 0em)
+  #include "chapters/typ/letters-06.typ"
+]
 #metadata[Letters CI–CXX] <short>
-#include "chapters/typ/letters-07.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 105%, tracking: 0em)
+  #include "chapters/typ/letters-07.typ"
+]
 #metadata[Letters CXXI–CXLVII] <short>
-#include "chapters/typ/letters-08.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 115%, tracking: 0em)
+  #include "chapters/typ/letters-08.typ"
+]
 #metadata[Letters CXLVIII–CLXV] <short>
-#include "chapters/typ/letters-09.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 110%, tracking: 0.005em)
+  #include "chapters/typ/letters-09.typ"
+]
 #metadata[Letters CLXVI–CLXXVII] <short>
-#include "chapters/typ/letters-10.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 105%, tracking: 0em)
+  #include "chapters/typ/letters-10.typ"
+]
 #metadata[Letters CLXXVIII–CLXXXIV] <short>
-#include "chapters/typ/letters-11.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 110%, tracking: 0.005em)
+  #include "chapters/typ/letters-11.typ"
+]
