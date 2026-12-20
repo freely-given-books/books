@@ -28,12 +28,16 @@ VOL2_FIRST = "letters-12.typ"   # CLXXXV (editorial.py FILE_STARTS)
 # clear them, so a file may also set single letters: {"file": (..) or None, "letters": {"CCCLIII": (..)}} (see
 # include()). Found by pagefit/letterfit.py (+ --pass2) and hill.py; loosening tried first, tightening only where
 # no loosening cleared a fault (never past -0.015em tracking / 97% word spacing).
+# 12-20 closer B (the editor: no such page at all): the last ones were set with, in order, line-breaking costs and
+# par linebreaks (no spacing change), word spacing to 130% and tracking to +0.02em, and space round a head; a letter's
+# value may carry those as a third item (fit_value()). Found by pagefit/closerB2.py (--sweep: page order, a fix may
+# move a fault later in its file, which is then fixed in turn).
 PAGEFIT = {
     (1, False): {
         "letters-01.typ": {"file": None, "letters": {"IV": ("100%", "-0.005em"), "VII": ("100%", "0.01em")}},
         "letters-02.typ": {"file": ("105%", "0em"), "letters": {"XVII": ("100%", "-0.005em"), "XX": ("120%", "0.01em"), "XXVII": ("100%", "-0.01em")}},
         "letters-03.typ": {"file": None, "letters": {"XXIX": ("104%", "0em"), "XXXI": ("120%", "0.015em"), "XXXII": ("120%", "0.015em"), "XXXIII": ("120%", "0.015em"), "XXXIV": ("120%", "0.015em"), "XLI": ("120%", "0.01em"), "XLII": ("120%", "0.01em")}},
-        "letters-04.typ": {"file": ("115%", "0.015em"), "letters": {"XLIX": ("120%", "0.015em"), "LIV": ("104%", "0em"), "LVI": ("104%", "0em"), "LIX": ("100%", "-0.005em"), "LXIII": ("97%", "-0.01em"), "LXIV": ("116%", "0.01em"), "LXV": ("116%", "0.01em")}},
+        "letters-04.typ": {"file": ("115%", "0.015em"), "letters": {"XLIX": ("120%", "0.015em"), "LIV": ("104%", "0em"), "LVI": ("104%", "0em"), "LIX": ("100%", "-0.005em"), "LXIII": ("97%", "-0.01em"), "LXIV": ("116%", "0.01em"), "LXV": ("116%", "0.01em", {"above": "2pt"})}},
         "letters-05.typ": {"file": ("105%", "0em"), "letters": {"LXXXII": ("110%", "0.005em")}},
         "letters-06.typ": {"file": ("105%", "0.005em"), "letters": {"LXXXVIII": ("120%", "0.01em"), "LXXXIX": ("120%", "0.015em")}},
         "letters-07.typ": {"file": ("105%", "0em"), "letters": {"CVIII": ("120%", "0.005em")}},
@@ -53,8 +57,8 @@ PAGEFIT = {
         "letters-18.typ": {"file": ("110%", "0.005em"), "letters": {"CCLXXVIII": ("100%", "-0.005em"), "CCLXXXI": ("120%", "0.005em")}},
         "letters-19.typ": ("105%", "0em"),
         "letters-20.typ": {"file": None, "letters": {"CCXCV": ("108%", "0em")}},
-        "letters-21.typ": {"file": None, "letters": {"CCCX": ("110%", "0.01em"), "CCCXXI": ("110%", "0em"), "CCCXXII": ("120%", "0.01em")}},
-        "letters-22.typ": {"file": ("105%", "0.005em"), "letters": {"CCCXXXVII": ("115%", "0.015em"), "CCCXXXV": ("115%", "0.015em"), "CCCXXXVI": ("115%", "0.015em"), "CCCXXXVIII": ("115%", "0.015em")}},
+        "letters-21.typ": {"file": None, "letters": {"CCCX": ("124%", "0em"), "CCCXXI": ("110%", "0em"), "CCCXXII": ("120%", "0.01em"), "CCCVIII": ("120%", "0.02em", {"linebreaks": "simple"})}},
+        "letters-22.typ": {"file": ("105%", "0.005em"), "letters": {"CCCXXXVII": ("115%", "0.015em"), "CCCXXXV": ("115%", "0.015em"), "CCCXXXVI": ("115%", "0.015em"), "CCCXXXVIII": ("124%", "0em"), "CCCXXIX": ("120%", "0.02em", {"linebreaks": "simple"})}},
         "letters-23.typ": {"file": ("102%", "0em"), "letters": {"CCCXLV": ("115%", "0.015em"), "CCCXLVI": ("115%", "0.015em"), "CCCXLVII": ("115%", "0.015em"), "CCCXLIX": ("110%", "0.01em"), "CCCL": ("110%", "0.01em"), "CCCLI": ("110%", "0.01em"), "CCCLIII": ("110%", "0.01em"), "CCCLIX": ("120%", "0.01em")}},
     },
     (1, True): {
@@ -151,13 +155,13 @@ def include(f, d, fit):
             "// alone at a page's top; spacing set so it falls well (page-fit skill)\n")
     letters = spec.get("letters") or {}
     if not letters:
-        sp, tr = spec["file"]
+        sp, tr = spec["file"][:2]
         return head + f"#[\n  #set text(spacing: {sp}, tracking: {tr})\n  {inc.strip()}\n]\n"
     parts = (TYP.parent / d / f).read_text(encoding="utf-8").split("\n=== ")
     at = {}
-    for num, (sp, tr) in letters.items():
-        i = next(i for i, x in enumerate(parts) if i and x.startswith(num + "."))
-        at[str(i)] = f"({sp}, {tr})"
+    for num, val in letters.items():
+        i = 0 if num == "TITLE" else next(i for i, x in enumerate(parts) if i and x.startswith(num + "."))
+        at[str(i)] = fit_value(*val, title=(num == "TITLE"))
     whole = f"\n  set text(spacing: {spec['file'][0]}, tracking: {spec['file'][1]})" if spec.get("file") else ""
     table = "(" + ", ".join(f'"{i}": {v}' for i, v in sorted(at.items(), key=lambda z: int(z[0]))) + ",)"
     names = ", ".join(letters)
@@ -165,8 +169,30 @@ def include(f, d, fit):
             f"  for (i, s) in read(\"{path}\").split(\"\\n=== \").enumerate() {{\n"
             f"    let src = if i == 0 {{ s }} else {{ \"=== \" + s }}\n"
             f"    let f = fit.at(str(i), default: none)\n"
-            f"    if f == none {{ eval(src, mode: \"markup\") }} else {{\n"
+            f"    if f == none {{ eval(src, mode: \"markup\") }} else if type(f) == function {{\n"
+            f"      f(eval(src, mode: \"markup\"))\n    }} else {{\n"
             f"      set text(spacing: f.at(0), tracking: f.at(1))\n      eval(src, mode: \"markup\")\n    }}\n  }}\n}}\n")
+
+
+COSTS = ("hyphenation", "runt", "widow", "orphan")
+
+
+def fit_value(sp, tr, opts=None, title=False):
+    """One letter's setting in include()'s table: (spacing, tracking), or with opts (12-20, closer B) a function
+    that sets them and more round the letter: line-breaking costs {"hyphenation"|"runt"|"widow"|"orphan": "300%"}
+    and "linebreaks": "simple" (how many lines a paragraph takes, no spacing change), and vertical space
+    "above"/"below": "2pt" (or "-2pt") added round the letter's own head, or under the file's title (key "TITLE")."""
+    if not opts:
+        return f"({sp}, {tr})"
+    costs = ", ".join(f"{k}: {opts[k]}" for k in COSTS if k in opts)
+    rules = [f"set text(spacing: {sp}, tracking: {tr}" + (f", costs: ({costs},)" if costs else "") + ")"]
+    if "linebreaks" in opts:
+        rules.append(f'set par(linebreaks: "{opts["linebreaks"]}")')
+    if "above" in opts or "below" in opts:
+        a = f"v({opts['above']}); " if "above" in opts else ""
+        b = f"; v({opts['below']})" if "below" in opts else ""
+        rules.append(f"show heading.where(level: {2 if title else 3}): h => {{ {a}h{b} }}")
+    return "it => { " + "; ".join(rules) + "; it }"
 
 
 def body(files, d="typ", fit=None):
