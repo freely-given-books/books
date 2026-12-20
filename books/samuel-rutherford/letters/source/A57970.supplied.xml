@@ -637,4 +637,23 @@
     <fix pb="568" before="Wait upon the " tcp="not-carrying" print="not-tarrying" after=""
          evidence="L66: f618 VL and Kraken &#x27;not-tarrying&#x27;"/>
   </corrections>
+  <corrections xml:id="tcp-corrections-stage6b2">
+    <desc>Words the TCP transcription misread, corrected to the page images of the 1664 printing (archive.org film; PaddleOCR-VL and Kraken read with the TCP), stage 6b part 2 (full Claude read), 2026-12-19.</desc>
+    <fix pb="29" before="Your " tcp="Lae" print="La:" after=" in all duty"
+         evidence="C01: VL64 &#x27;La·&#x27; (closer of XCIV)"/>
+    <fix pb="40" before="and " tcp="cast," print="cast" after=" a knot on it"
+         evidence="C02: VL64 no comma"/>
+    <fix pb="61" before="I will in " tcp="no," print="no" after=" case cast out"
+         evidence="C03: VL64 no comma"/>
+    <fix pb="469" before="goe before you &amp; take your " tcp="hands" print="hand:" after=" His love"
+         evidence="C05: VL64 &#x27;hand:&#x27;"/>
+    <fix pb="117" before="it hath a better " tcp="side." print="side," after=" &amp; God shall"
+         evidence="C06: VL64 and Kraken &#x27;side,&#x27;"/>
+    <fix pb="259" before="off your hand to " tcp="Christ," print="Christ." after=" It is not possible"
+         evidence="C07: VL64 &#x27;Christ.&#x27;"/>
+    <fix pb="341" before="I wonder not of it, " tcp="possibly." print="possibly" after=" I might have"
+         evidence="C08: VL64 no stop"/>
+    <fix pb="212" before="fold " tcp="heart somly" print="heartsomly" after=" about Christ"
+         evidence="C09: VL64 &#x27;heartsomly&#x27;"/>
+  </corrections>
 </TEI>

@@ -7,16 +7,16 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 10384 |
-| spelling | 1518 |
-| emendation | 1434 |
-| spacing | 428 |
+| punctuation | 10390 |
+| spelling | 2147 |
+| emendation | 1459 |
+| spacing | 435 |
 | note | 365 |
 | skipped | 351 |
-| italic | 331 |
+| italic | 335 |
+| grammar | 47 |
+| case | 41 |
 | gap | 38 |
-| case | 38 |
-| grammar | 20 |
 | expansion | 5 |
 | verse | 1 |
 
@@ -542,6 +542,7 @@
 - [letters-01.typ] 4 → 6
 - [letters-01.typ] 16 → 14
 - [letters-01.typ] For → VIII. For
+- [letters-01.typ] day - ly → daily
 - [letters-01.typ] For → IX. For
 - [letters-01.typ] For → X. For
 - [letters-01.typ] your self → yourself
@@ -664,6 +665,7 @@
 - [letters-03.typ] your self → yourself
 - [letters-03.typ] Cant . → Song
 - [letters-03.typ] To → XXXI. To
+- [letters-03.typ] where of → whereof
 - [letters-03.typ] my self → myself
 - [letters-03.typ] For → XXXII. For
 - [letters-03.typ] our selves Christs → ourselves Christ's
@@ -907,6 +909,7 @@
 - [letters-07.typ] To → CIII. To
 - [letters-07.typ] in → is
 - [letters-07.typ] Psal . → Ps
+- [letters-07.typ] They'are → They are
 - [letters-07.typ] my self → myself
 - [letters-07.typ] To → CIV. To
 - [letters-07.typ] 45 → 54
@@ -921,6 +924,7 @@
 - [letters-07.typ] can not → cannot
 - [letters-07.typ] Ephes . → Eph
 - [letters-07.typ] your self → yourself
+- [letters-07.typ] livingseed → living seed
 - [letters-07.typ] 23 → 22
 - [letters-07.typ] To → CVII. To
 - [letters-07.typ] my self → myself
@@ -971,6 +975,7 @@
 - [letters-08.typ] To → CXXVIII. To
 - [letters-08.typ] To → CXXIX. To
 - [letters-08.typ] To → CXXX. To
+- [letters-08.typ] asteep → a steep
 - [letters-08.typ] Colos . → Col
 - [letters-08.typ] a hamed → ashamed
 - [letters-08.typ] my self → myself
@@ -1004,6 +1009,8 @@
 - [letters-08.typ] To → CXLIV. To
 - [letters-08.typ] To → CXLV. To
 - [letters-08.typ] To → CXLVI. To
+- [letters-08.typ] new - borne → newborn
+- [letters-08.typ] & longdesired → and long-desired
 - [letters-08.typ] To → CXLVII. To
 - [letters-08.typ] your self → yourself
 - [letters-08.typ] Act . → Acts
@@ -1042,8 +1049,10 @@
 - [letters-09.typ] hea en → heaven
 - [letters-09.typ] ofhis → of his
 - [letters-09.typ] To → CLIX. To
+- [letters-09.typ] not withstanding → notwithstanding
 - [letters-09.typ] my self → myself
 - [letters-09.typ] I → 
+- [letters-09.typ] somethings → some things
 - [letters-09.typ] my self → myself
 - [letters-09.typ] 1367 → 1637
 - [letters-09.typ] To → CLX. To
@@ -1099,6 +1108,7 @@
 - [letters-10.typ] To → CLXXII. To
 - [letters-10.typ] your self → yourself
 - [letters-10.typ] your self → yourself
+- [letters-10.typ] & thank giving → and thanksgiving
 - [letters-10.typ] your self → yourself
 - [letters-10.typ] To → CLXXIII. To
 - [letters-10.typ] To → CLXXIV. To
@@ -1116,6 +1126,7 @@
 - [letters-10.typ] my self → myself
 - [letters-10.typ] pur posed → purposed
 - [letters-10.typ] fair st → fairest
+- [letters-10.typ] & whiteskin'd → and white-skinned
 - [letters-10.typ] it self → itself
 - [letters-10.typ] your self → yourself
 - [letters-10.typ] King , → King's
@@ -1149,6 +1160,7 @@
 - [letters-11.typ] Joh . → John
 - [letters-11.typ] ironlocks → iron locks
 - [letters-11.typ] be moan → bemoan
+- [letters-11.typ] natur's il → nature's ill-
 - [letters-11.typ] who ever → whoever
 - [letters-11.typ] my self → myself
 - [letters-11.typ] lillyfekless → silly feckless
@@ -1229,6 +1241,7 @@
 - [letters-13.typ] our selves & → ourselves and
 - [letters-13.typ] of → 
 - [letters-13.typ] To → CCI. To
+- [letters-13.typ] to → to lay
 - [letters-13.typ] my self → myself
 - [letters-13.typ] our selves → ourselves
 - [letters-13.typ] my self → myself
@@ -1236,6 +1249,7 @@
 - [letters-13.typ] To → CCIII. To
 - [letters-13.typ] To → CCIV. To
 - [letters-13.typ] For → CCV. For
+- [letters-13.typ] up - on → upon
 - [letters-13.typ] my self → myself
 - [letters-13.typ] an other → another
 - [letters-13.typ] For → CCVI. For
@@ -1312,6 +1326,7 @@
 - [letters-14.typ] Zechar . → Zech
 - [letters-14.typ] ver → 2
 - [letters-14.typ] 23 → 3
+- [letters-14.typ] viledogs → vile dogs
 - [letters-14.typ] well → leal
 - [letters-14.typ] my self → myself
 - [letters-14.typ] haththe → hath the
@@ -1352,6 +1367,7 @@
 - [letters-15.typ] my self → myself
 - [letters-15.typ] To → CCXXXIV. To
 - [letters-15.typ] it self → itself
+- [letters-15.typ] loath some → loathsome
 - [letters-15.typ] Reprobatsare → Reprobates are
 - [letters-15.typ] To → CCXXXV. To
 - [letters-15.typ] To → CCXXXVI. To
@@ -1364,6 +1380,7 @@
 - [letters-15.typ] my self → myself
 - [letters-15.typ] my self → myself
 - [letters-15.typ] my self → myself
+- [letters-15.typ] how beit → howbeit
 - [letters-15.typ] my self → myself
 - [letters-15.typ] my self → myself
 - [letters-15.typ] v . → 
@@ -1415,6 +1432,7 @@
 - [letters-16.typ] To → CCLVI. To
 - [letters-16.typ] your self → yourself
 - [letters-16.typ] what ever → whatever
+- [letters-16.typ] how beit → howbeit
 - [letters-16.typ] my self & → myself and
 - [letters-16.typ] my self → myself
 - [letters-16.typ] To → CCLVII. To
@@ -1422,7 +1440,7 @@
 - [letters-16.typ] i ▪ → his
 - [letters-17.typ] To → CCLVIII. To
 - [letters-17.typ] co cur → concur
-- [letters-17.typ] your sel → yourself
+- [letters-17.typ] ow your sel → owe yourself
 - [letters-17.typ] anhoof → an
 - [letters-17.typ] matt → hoof
 - [letters-17.typ] h ad → head
@@ -1532,6 +1550,7 @@
 - [letters-18.typ] To → CCLXXXV. To
 - [letters-18.typ] my self → myself
 - [letters-18.typ] it self → itself
+- [letters-18.typ] how beit → howbeit
 - [letters-18.typ] it self → itself
 - [letters-18.typ] your self → yourself
 - [letters-18.typ] Act . → Acts
@@ -1571,6 +1590,7 @@
 - [letters-19.typ] To → CCLXXXVIII. To
 - [letters-19.typ] Joh . → John
 - [letters-19.typ] 35 → 33
+- [letters-19.typ] strangething → strange thing
 - [letters-19.typ] v . → 
 - [letters-19.typ] Cant . → Song
 - [letters-19.typ] Numb . → Num
@@ -1582,6 +1602,7 @@
 - [letters-19.typ] . Is → is
 - [letters-19.typ] 38 → 58
 - [letters-19.typ] a → 
+- [letters-19.typ] & prophanelife → and profane life
 - [letters-19.typ] my self & → myself and
 - [letters-19.typ] of → 
 - [letters-19.typ] To → CCLXXXIX. To
@@ -1645,6 +1666,7 @@
 - [letters-20.typ] my self → myself
 - [letters-20.typ] To → CCXCIX. To
 - [letters-20.typ] whom → whom the
+- [letters-20.typ] how beit → howbeit
 - [letters-20.typ] Psal . → Ps
 - [letters-20.typ] . & → and
 - [letters-20.typ] . 46 → 48
@@ -1666,6 +1688,7 @@
 - [letters-20.typ] issas → is as
 - [letters-20.typ] thou - sand → thousand
 - [letters-20.typ] For → CCCV. For
+- [letters-20.typ] my self → myself
 - [letters-20.typ] To → CCCVI. To
 - [letters-20.typ] To → CCCVII. To
 - [letters-21.typ] For → CCCVIII. For
@@ -1836,6 +1859,7 @@
 - [letters-23.typ] who ever → whoever
 - [letters-23.typ] po - wers → powers
 - [letters-23.typ] expres - sed → expressed
+- [letters-23.typ] this draught of a petition , → 
 - [letters-23.typ] Who ever → Whoever
 - [letters-23.typ] For → CCCLX. For
 - [letters-23.typ] fly → flee
@@ -1848,6 +1872,7 @@
 - [letters-23.typ] safe → safe to
 - [letters-23.typ] thanks → thanks. 6
 - [letters-23.typ] For → CCCLXII. For
+- [letters-23.typ] whether it be to exile , → 
 - [letters-23.typ] To → CCCLXIII. To
 - [letters-23.typ] stmy → duty
 - [letters-23.typ] To → CCCLXIV. To
@@ -1862,23 +1887,35 @@
 
 ## grammar
 
-- lest → least (×3)
+- Provest → Provost (×10)
+- lest → least (×4)
+- forrest → forest (×3)
+- hast → haste (×3)
+- begineth → beginneth (×2)
 - Devil'shonest → Devil's-honest
-- Provest → Provost
-- begineth → beginneth
 - berest → bereft
 - blest → blessed
+- choisest → choicest
+- defereth → deferreth
 - estemeeth → esteemeth
+- floorisheth → flourisheth
 - forgeteth → forgetteth
 - greaest → greatest
-- hast → haste
+- hartiest → heartiest
+- higest → highest
+- hotest → hottest
 - hundreth → hundred
+- lovliest → loveliest
+- lyeth → lieth
+- pourtraieth → portrayeth
 - rest → reft
 - ruineth → runneth
 - sieth → seeth
 - siteth → sitteth
 - staveth → stayeth
+- suteth → suiteth
 - thy → thyself
+- wast → waste
 - ye → yet
 
 ## punctuation
@@ -3288,6 +3325,7 @@
 - [letters-03.typ] & → and
 - [letters-03.typ] & → and
 - [letters-03.typ] & → and
+- [letters-03.typ] . → ,
 - [letters-03.typ] & → and
 - [letters-03.typ] & → and
 - [letters-03.typ] & → and
@@ -3403,6 +3441,7 @@
 - [letters-04.typ] & → and
 - [letters-04.typ] . → 
 - [letters-04.typ] & → and
+- [letters-04.typ] . → ,
 - [letters-04.typ] & → and
 - [letters-04.typ] & → and
 - [letters-04.typ] . → 
@@ -4284,6 +4323,7 @@
 - [letters-06.typ] & → and
 - [letters-06.typ] & → and
 - [letters-06.typ] & → and
+- [letters-06.typ] , → 
 - [letters-06.typ] & → and
 - [letters-06.typ] & → and
 - [letters-06.typ] & → and
@@ -4430,6 +4470,7 @@
 - [letters-06.typ] & → and
 - [letters-06.typ] & → and
 - [letters-06.typ] & → and
+- [letters-06.typ] . → ,
 - [letters-06.typ] & → and
 - [letters-06.typ] & → and
 - [letters-06.typ] & → and
@@ -4851,6 +4892,7 @@
 - [letters-07.typ] & → and
 - [letters-07.typ] & → and
 - [letters-07.typ] & → and
+- [letters-07.typ] , → .
 - [letters-07.typ] & → and
 - [letters-07.typ] & → and
 - [letters-07.typ] & → and
@@ -4932,7 +4974,8 @@
 - [letters-07.typ] & → and
 - [letters-07.typ] & → and
 - [letters-07.typ] & → and
-- [letters-07.typ] & → and
+- [letters-07.typ] & → 
+- [letters-07.typ] , → , and
 - [letters-07.typ] & → and
 - [letters-07.typ] & → and
 - [letters-07.typ] & → and
@@ -5239,7 +5282,7 @@
 - [letters-08.typ] & → and
 - [letters-08.typ] & → and
 - [letters-08.typ] & → and
-- [letters-08.typ] & → and
+- [letters-08.typ] & → And
 - [letters-08.typ] & → and
 - [letters-08.typ] & → and
 - [letters-08.typ] & → and
@@ -5425,7 +5468,6 @@
 - [letters-08.typ] & → and
 - [letters-08.typ] [ → (
 - [letters-08.typ] ] → )
-- [letters-08.typ] & → and
 - [letters-08.typ] & → and
 - [letters-08.typ] & → and
 - [letters-08.typ] & → and
@@ -6184,7 +6226,6 @@
 - [letters-10.typ] & → and
 - [letters-10.typ] & → and
 - [letters-10.typ] & → and
-- [letters-10.typ] & → and
 - [letters-10.typ] . → 
 - [letters-10.typ] & → and
 - [letters-10.typ] & → and
@@ -6244,7 +6285,6 @@
 - [letters-10.typ] & → and
 - [letters-10.typ] . → 
 - [letters-10.typ] . → :
-- [letters-10.typ] & → and
 - [letters-10.typ] & → and
 - [letters-10.typ] & → and
 - [letters-10.typ] & → and
@@ -6598,6 +6638,7 @@
 - [letters-11.typ] & → and
 - [letters-11.typ] & → and
 - [letters-11.typ] & → and
+- [letters-11.typ] , → 
 - [letters-11.typ] & → and
 - [letters-11.typ] & → and
 - [letters-11.typ] & → and
@@ -7268,6 +7309,7 @@
 - [letters-12.typ] & → and
 - [letters-12.typ] & → and
 - [letters-12.typ] & → and
+- [letters-12.typ] . → ,
 - [letters-12.typ] & → and
 - [letters-12.typ] & → and
 - [letters-12.typ] & → and
@@ -8820,6 +8862,7 @@
 - [letters-15.typ] & → and
 - [letters-15.typ] & → and
 - [letters-15.typ] & → and
+- [letters-15.typ] . → ,
 - [letters-15.typ] & → and
 - [letters-15.typ] & → and
 - [letters-15.typ] & → and
@@ -10764,7 +10807,6 @@
 - [letters-19.typ] & → and
 - [letters-19.typ] & → and
 - [letters-19.typ] & → and
-- [letters-19.typ] & → and
 - [letters-19.typ] . → 
 - [letters-19.typ] & → and
 - [letters-19.typ] & → and
@@ -10878,6 +10920,7 @@
 - [letters-19.typ] & → and
 - [letters-19.typ] & → and
 - [letters-19.typ] & → and
+- [letters-19.typ] - → 
 - [letters-19.typ] & → and
 - [letters-19.typ] & → and
 - [letters-19.typ] & → and
@@ -12290,45 +12333,84 @@
 - Withal → withal
 - Yea → yea
 - am → Am
+- assembly → Assembly
 - france → France
 - god → God
 - he → He
+- lebanon → Lebanon
 - lord → Lord
+- perth → Perth
 - satan → Satan
 - son → Son
 
 ## spelling
 
-- then → than (×433)
+- then → than (×575)
 - Christs → Christ's (×153)
-- Lords → Lord's (×88)
+- Lords → Lord's (×90)
 - Gods → God's (×83)
+- it's → its (×62)
 - mens → men's (×41)
+- lye → lie (×35)
 - Kings → King's (×34)
+- quite → quit (×26)
+- ow → owe (×21)
+- Aberden → Aberdeen (×19)
+- payed → paid (×18)
+- past → passed (×16)
+- breath → breathe (×12)
+- alace → alas (×11)
 - mans → man's (×11)
 - their → there (×10)
 - Fathers → Father's (×8)
+- VICOUNTESSE → VISCOUNTESS (×8)
+- born → borne (×7)
+- dâted → dawted (×7)
+- Alace → Alas (×6)
+- aw → awe (×6)
+- honourably → honorably (×6)
+- tentations → temptations (×6)
 - the → thee (×6)
-- alace → alas (×5)
 - compassionat → compassionate (×5)
-- breath → breathe (×4)
-- most → must (×4)
+- glade → glad (×5)
+- holly → holey (×5)
+- most → must (×5)
+- Counsel → Council (×4)
+- Vicountesse → Viscountess (×4)
+- borne → born (×4)
+- extoll → extol (×4)
+- labourer → laborer (×4)
+- plea's → pleas (×4)
+- tentation → temptation (×4)
 - there → their (×4)
+- whither → whether (×4)
 - Childrens → Children's (×3)
+- Jacobs → Jacob's (×3)
+- black's → blacks (×3)
 - bussiness → business (×3)
 - case → ease (×3)
-- glade → glad (×3)
+- eternitie's → eternity's (×3)
+- gardiner → gardener (×3)
+- gloomes → glooms (×3)
 - guilded → gilded (×3)
-- ow → owe (×3)
+- hight → height (×3)
+- labourers → laborers (×3)
+- lilly → lily (×3)
+- marchant → merchant (×3)
 - pawned → pawn (×3)
 - peoples → people's (×3)
+- persecut → persecute (×3)
 - shall → shalt (×3)
+- sharpe → sharp (×3)
+- showen → shown (×3)
 - skin'd → skinned (×3)
+- suite → suit (×3)
 - summoned → summon (×3)
+- too → to (×3)
 - waves → ways (×3)
 - wer → were (×3)
 - wordly → worldly (×3)
-- Counsel → Council (×2)
+- Almightie's → Almighty's (×2)
 - Cur → Our (×2)
 - Devils → Devil's (×2)
 - Jess → Jesse (×2)
@@ -12336,36 +12418,54 @@
 - Pasior → Pastor (×2)
 - Prelates → Prelates' (×2)
 - Satans → Satan's (×2)
+- Sathan → Satan (×2)
+- Vicountess → Viscountess (×2)
 - Your → Yours (×2)
 - ane → an (×2)
 - bels → belts (×2)
+- cary → carry (×2)
 - coloured → colored (×2)
 - colours → colors (×2)
+- died → dyed (×2)
+- don → done (×2)
+- dy → dye (×2)
 - fathers → Father's (×2)
+- fathers → father's (×2)
 - fourty → forty (×2)
 - guid → guide (×2)
 - hall → shall (×2)
+- hew → hue (×2)
 - hi → his (×2)
-- hight → height (×2)
-- holly → holey (×2)
 - i → is (×2)
+- jewell → jewel (×2)
 - lek → leak (×2)
+- loose → lose (×2)
+- lyon → lion (×2)
 - no → not (×2)
 - nor → not (×2)
+- nothing's → nothings (×2)
+- ods → odds (×2)
 - on → one (×2)
 - our → out (×2)
 - out → but (×2)
 - out → our (×2)
-- persecut → persecute (×2)
+- paine → pain (×2)
 - pusled → puzzled (×2)
-- quite → quit (×2)
+- refreshfull → refreshful (×2)
+- rouze → rouse (×2)
 - savation → salvation (×2)
 - savor → favor (×2)
+- savoury → savory (×2)
 - sham'd → shamed (×2)
+- souls → soul's (×2)
+- sow → sew (×2)
 - strick → strike (×2)
 - th → the (×2)
+- vail → veil (×2)
 - wa → was (×2)
 - well → will (×2)
+- white's → whites (×2)
+- wich → which (×2)
 - wrapt → wrapped (×2)
 - writs → writes (×2)
 - your → you (×2)
@@ -12375,7 +12475,6 @@
 - 5 → 5:
 - 7 → 7:
 - Abed → Aberd
-- Aberden → Aberdeen
 - Abord → Aberd
 - Agust → August
 - Aloens → Aloes
@@ -12384,8 +12483,10 @@
 - Britan → Britain
 - CASSINCARRY → CASSINCARRIE
 - Cajapcas → Caiaphas
+- Carpenters → Carpenter's
 - Chathedral → Cathedral
 - Chist's → Christ's
+- Christ → Christ.
 - Christs' → Christ's
 - Chrssts → Christ's
 - Chrst → Christ
@@ -12393,8 +12494,13 @@
 - Crave → Grave
 - Crhist's → Christ's
 - Daer → Dear
+- Davids → David's
+- Dâted → Dawted
+- Edinbrugh → Edinburgh
 - Exhorr → Exhort
 - GILLESPY → GILLESPIE
+- Galily → Galilee
+- Gentil → Gentile
 - Gentils → Gentiles
 - Gods → God
 - Governours → governors
@@ -12402,14 +12508,17 @@
 - Haven → Heaven
 - Hebr → Heb
 - Hes → Has
+- I'le → I'll
 - If → I
 - Jaylour → Jailer
 - Jehova → Jehovah
 - Judgement → Judgment
+- Kenmures → Kenmure's
 - Kinreds → Kindreds
 - LARGIRY → LARGIRIE
 - Lambs → Lamb's
 - Lod → Lord
+- Lord's → Lords
 - Lotd → Lord
 - Luk → Luke
 - MARIOM → MARION
@@ -12419,41 +12528,57 @@
 - Minister → Ministers
 - Misters → Mistress
 - Newcasile → Newcastle
+- Oxbridge → Uxbridge
 - P'rophets → Prophets
 - Pharasees → Pharisees
+- Phinehas → Phinehas'
 - Pop's → Pope's
 - Prelaus → Prelates
+- Princes → Prince's
 - R → R.
 - Remenber → Remember
+- Rouze → Rouse
 - Runing → Running
 - S → S.
 - Scosland → Scotland
 - Stevart → Steuart
 - Then → than
 - WYLY → WILY
+- Wedensday → Wednesday
 - Wellwiskers → Wellwishers
 - Whitsorday → Whitsunday
+- Zions → Zion's
 - a → as
+- abait → abate
 - accorcording → according
 - acers → acres
+- advantagious → advantageous
+- advertisment → advertisement
 - affaris → affairs
 - again → against
 - aganst → against
+- aide → aid
 - all → shall
+- allegiance → allegeance
 - alley → allay
 - als → as
 - ambitous → ambitious
 - amdist → amidst
+- another → another's
 - anothers → another's
 - areers → arrears
 - argells → angels
+- assignayes → assignees
 - ast → last
 - ature → nature
 - avaritions → avaritious
 - awak → awake
+- bable → babble
 - backslding → backsliding
+- balmeing → balming
 - band → hand
 - banishmet → banishment
+- bastardlovers → bastard-lovers
 - beacuse → because
 - bearth → beareth
 - beavens → heavens
@@ -12465,23 +12590,33 @@
 - bill → hill
 - blad → blade
 - blake → black
+- blew → blue
 - blinced → blinded
+- bord → board
 - bosh → both
 - bottomeless → bottomless
+- braclets → bracelets
+- brenches → branches
+- bridgroom's → bridegroom's
+- bridgroomes → bridegroom's
 - brokē → broken
 - bue → but
+- bundel → bundle
 - burdens → burdened
 - butiness → business
 - cait → cast
+- call's → calls
 - cannonicall → canonical
 - cap → cup
 - carriyng → carrying
-- cary → carry
+- casualities → casualties
 - caust → canst
 - checks → cheeks
+- chiefily → chiefly
 - childrens → children
 - childrens → children's
 - chimærd → chimæra
+- clayy → clayey
 - clos → close
 - clusion → conclusion
 - coerernal → coeternal
@@ -12494,6 +12629,10 @@
 - contian → contain
 - contrait → contrary
 - conveener → convener
+- coosen → cozen
+- coosening → cozening
+- countreymen → countrymen
+- course → coarse
 - couscience → conscience
 - coutradicting → contradicting
 - covit → court
@@ -12505,6 +12644,7 @@
 - daves → days
 - dceeive → deceive
 - dcreed → decreed
+- deaths → death's
 - defaite → defeat
 - defenders → defender's
 - denred → desired
@@ -12514,17 +12654,25 @@
 - dime → dim
 - disert → dessert
 - dit → dite
-- don → done
+- doings → doings.
+- dot → dote
+- doune → down
 - drousy → drowsy
+- drowping → drooping
 - drving → drying
-- dy → dye
+- dye → die
+- dyed → died
 - easten → casten
 - eek → seek
+- effectualy → effectually
 - ehilde → child
 - eight → eighth
+- enamle → enamel
 - enemies → enemy
 - enimies → enemies
 - enoughprized → enough-prized
+- estemed → esteemed
+- estrangment → estrangement
 - esus → Jesus
 - eveing → eyeing
 - ever → never
@@ -12533,15 +12681,19 @@
 - excuting → executing
 - execedingly → exceedingly
 - exprctation → expectation
+- exspatiat → expatiate
+- exspect → expect
 - exspected → expected
 - extremittes → extremities
 - ezcellent → excellent
 - failing → sailing
 - faino → fain
 - faith → saith
+- fall's → falls
 - fat → fate
 - fearsull → fearful
 - festiness → festinet
+- feverravings → fever-ravings
 - fevising → revising
 - fick → sick
 - fickelness → fickleness
@@ -12554,10 +12706,12 @@
 - fluctuaring → fluctuating
 - foolslaughter → fools-laughter
 - fordward → forward
+- foresaken → forsaken
 - foretuner → forerunner
 - forms → former
 - foul → fowl
 - foundamentall → fundamental
+- fourbished → furbished
 - fours → four
 - fourtains → fountains
 - fram'd → framed
@@ -12568,6 +12722,7 @@
 - fulious → furious
 - furnance → furnace
 - gail → gale
+- gardner → gardener
 - gift → gifts
 - give → given
 - glob → globe
@@ -12581,6 +12736,8 @@
 - guileded → gilded
 - guiltivess → guiltiness
 - gust → guest
+- gâdes → gauds
+- halfes → halves
 - hansel'd → handseled
 - harbry → harbor
 - harden → Garden
@@ -12589,15 +12746,20 @@
 - hats → hates
 - he → the
 - hearry → hearty
+- heart → heart-
+- heartsomly → heartsomely
 - heat → heart
 - heaven'd → heavened
 - heavniesse → heaviness
 - heayen → heaven
 - held → field
+- heresees → heresies
 - hes → has
+- higly → highly
 - hops → hopes
 - hors'd → horsed
 - hs → his
+- humane → human
 - humlity → humility
 - hunded → hounded
 - hundredth → hundred
@@ -12613,12 +12775,13 @@
 - infimity → infirmity
 - instrumet → instrument
 - interdited → interdicted
+- inticeings → enticings
+- intreat → entreat
 - intreaty → entreaty
 - inuit → invite
 - inuits → invites
 - invy → invite
 - it' → it's
-- it's → its
 - ith → with
 - jor → for
 - justs → lusts
@@ -12626,12 +12789,17 @@
 - knce → knee
 - la → last
 - lake → lack
+- lanching → launching
 - langerous → dangerous
+- latter → later
+- lattes → lattice
+- least → lest
 - leks → leaks
 - leprousy → leprosy
 - lies → lilies
 - lik → like
 - likness → likeness
+- linning → linen
 - listed → lifted
 - loath → loathe
 - loosed → lost
@@ -12643,25 +12811,31 @@
 - loss → less
 - loss → lose
 - lou's → love's
+- lovekisses → love-kisses
+- lovileness → loveliness
 - lowness → lowns
 - luster → lustre
-- lye → lie
 - lyes' → lies
 - mad → made
 - mak → make
 - malitions → malicious
+- manchilde → man-child
 - marker → market
 - marring → marriage
+- marvell → marvel
+- masters → master's
 - maters → matters
 - may → my
 - me → men
 - me,e → me,
 - meerings → meetings
 - menaceing → menacing
+- mil → mill
 - mindefull → mindful
 - miniching → minching
 - minute → minutes
 - miserably → miserable
+- misiearned → misleared
 - mislead → misled
 - monitor → monitore
 - most → midst
@@ -12691,13 +12865,15 @@
 - ond → one
 - one → on
 - onsolation → consolation
+- ontrun → outrun
 - opperssor → oppressor
 - oppornity → opportunity
+- ordinarly → ordinarily
 - our → your
 - overtakè → overtake
 - pafacing → passing
-- paine → pain
 - paired → pared
+- parcicularly → particularly
 - parcular → particular
 - parr → part
 - pastors → pastures
@@ -12706,6 +12882,7 @@
 - persecurers → persecutors
 - perserves → preserves
 - peswaded → persuaded
+- plaid → played
 - plaint → plant
 - play'd → played
 - pleasure → pleasures
@@ -12717,9 +12894,12 @@
 - prejudicat → prejudicate
 - procedor → procedure
 - procurment → procurement
+- prophecy → prophesy
 - providence → providence,
 - publict → public
+- publikly → publicly
 - puttingh → putting
+- quit → quite
 - recommed → recommend
 - reconcilation → reconciliation
 - reeompence → recompense
@@ -12730,6 +12910,7 @@
 - remant → remnant
 - render → tender
 - reockened → reckoned
+- reparing → repairing
 - reporoaches → reproaches
 - rerror → terror
 - restament → testament
@@ -12741,15 +12922,17 @@
 - rob → robe
 - robe → rob
 - roberoyal → robe-royal
+- runningout → running-out
 - saiah → Isaiah
 - sain → fain
+- saints → saint's
 - salated → saluted
 - sale → sail
 - sallen → fallen
+- saphires → sapphires
 - se → see
 - seen → seem
 - self → myself
-- self → selfe
 - selfart → art
 - send → fend
 - sent → scent
@@ -12757,52 +12940,64 @@
 - serions → serious
 - shail → shall
 - share → snare
+- sheard → shard
 - sheepherd → shepherd
 - sheir → their
 - shephered → shepherd
 - shorthly → shortly
+- shortliving → short-living
 - shufle → shuffle
 - sicles → sickles
 - sighhing → sighing
-- sighs → sighes
 - sind → find
 - sius → ipsius
+- skined → skinned
 - smeling: → smelling:
 - smit → smite
 - snn → sun
+- solistation → solicitation
 - solisting → soliciting
 - solves → selves
 - sore → soar
 - soul → souls
 - sould → should
 - soulders → soldiers
-- souls → soul's
-- sow → sew
+- soulrefreshing → soul-refreshing
 - specy → specie
 - spil → spoil
 - spiting → spitting
 - splen → spleen
+- squising → squeezing
+- staggar → stagger
 - staim → stains
 - stain → slain
 - stanger → stranger
 - starr → star
 - sted → stead
 - steel → steal
+- stile → style
 - strairs → straits
 - strentgh → strength
 - striped → stripped
 - strips → stripes
+- stroke → struck
+- submissivily → submissively
+- subtile → subtle
 - suffet → suffer
 - suggard → sugared
 - suggared → sugared
 - summerdew → summer-dew
 - summertroubles → summer-troubles
 - summmer → summer
+- summonds → summons
 - superfluites → superfluities
 - suretiship → suretyship
 - surffet → surfeit
 - surposse → surpass
 - surty → surety
+- suters → suitors
+- sutes → suits
+- suting → suiting
 - sware → swear
 - swe → sweet
 - sweet → sweat
@@ -12819,8 +13014,10 @@
 - temptation → temptations
 - tern → term
 - terrovis → terrors
+- than → then
 - the → he
 - the → they
+- their's → theirs
 - then → them
 - thi → this
 - thiiven → thrive
@@ -12828,35 +13025,49 @@
 - tho → the
 - though → through
 - thrifing → thriving
+- through → thorough
 - tick → sick
 - time' → time's
+- tinckling → tinkling
 - tinterpret → interpret
-- too → to
+- to → to.
+- to → too
 - tooth'd → toothed
+- tope → top
+- toward's → towards
 - towns' → towns,
 - trafficquers → traffickers
 - travel → travail
 - trimmph → triumph
 - unbeseemeing → unbeseeming
 - unintelligble → unintelligible
+- unit → unite
 - use → us
+- vainities → vanities
+- vainity → vanity
 - vainty → vanity
 - very → every
 - vet → yet
+- vicountesse → Viscountess
+- vineyeards → vineyards
 - wail → wale
 - wakled → walked
 - wantoness → wantonness
+- watters → waters
 - we → woe
 - were → where
 - whath → what
 - where → were
 - wherherto → whitherto
 - wherto → whereto
+- whether → whither
 - whit's → white's
-- whiteskin'd → whiteskinned
+- whit's → whites
 - whith → with
-- wich → which
+- widowwife → widow-wife
 - wieghty → weighty
+- wifes → wife's
+- will → wilt
 - windeings → windings
 - wisking → wishing
 - wite → with
@@ -12872,6 +13083,8 @@
 - y → ye
 - yce → ice
 - yed → ye
+- yeildes → yields
 - you → you;
 - you → your
+- yow → you
 
