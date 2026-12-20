@@ -23,9 +23,9 @@ VOL2_FIRST = "letters-12.typ"   # CLXXXV (editorial.py FILE_STARTS)
 PAGEFIT = {
     (1, False): {
         "letters-02.typ": ("105%", "0em"),
-        "letters-04.typ": ("100%", "0.01em"),
+        "letters-04.typ": ("115%", "0.015em"),
         "letters-05.typ": ("105%", "0em"),
-        "letters-06.typ": ("115%", "0em"),
+        "letters-06.typ": ("105%", "0.005em"),
         "letters-07.typ": ("105%", "0em"),
         "letters-08.typ": ("115%", "0em"),
         "letters-09.typ": ("110%", "0.005em"),
@@ -39,7 +39,8 @@ PAGEFIT = {
         "letters-17.typ": ("115%", "0em"),
         "letters-18.typ": ("110%", "0.005em"),
         "letters-19.typ": ("105%", "0em"),
-        "letters-22.typ": ("115%", "0em"),
+        "letters-22.typ": ("105%", "0.005em"),
+        "letters-23.typ": ("105%", "0em"),
     },
 }
 
