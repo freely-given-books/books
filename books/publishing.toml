@@ -323,6 +323,12 @@ description = "Samuel Rutherford's argument, in forty-four Questions, against th
 ["samuel-rutherford/letters"]
 year = 1664
 description = "All 365 of Samuel Rutherford's letters, written between 1624 and his death in 1661: from his parish of Anwoth, from his banishment to Aberdeen in 1636-1638, and from St Andrews. He writes to noblewomen and farmers, ministers and parishioners, the bereaved and the persecuted, and his theme in almost every letter is the love of Christ, which he finds sweetest under the cross. They are set in Andrew Bonar's order, by date, with Bonar's numbers.\n\nThe 1664 printing (Joshua Redivivus), the Third Part of the 1675 edition, and the letters Bonar first printed in 1863."
+# two paperbacks (D-127: Volume I = Letters I-CLXXXIV, Volume II = CLXXXV-CCCLXV), one ebook of all 365
+volume_descriptions = [
+  "Volume I of Samuel Rutherford's Letters, I-CLXXXIV, in Andrew Bonar's order by date: the letters from his parish of Anwoth (from 1624) and the first months of his banishment to Aberdeen, to June 1637, with the 1664 preface to the Christian reader.",
+  "Volume II of Samuel Rutherford's Letters, CLXXXV-CCCLXV, in Andrew Bonar's order by date: the rest of the letters from his banishment in Aberdeen (1637-1638), and those from St Andrews and from London, where he sat in the Westminster Assembly, to his last letters of 1661.",
+]
+lulu = ["", ""]
 
 ["john-wyclif/wyclif-on-simony"]
 ready = { date = "2026-12-18", commit = "a7c74545" }

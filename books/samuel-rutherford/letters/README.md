@@ -5,8 +5,9 @@ each letter from its first printing: the 1664 *Joshua Redivivus, or Mr. Rutherfo
 R2381; EEBO-TCP A57970, untouched in `source/`) for Parts I and II (284 letters), with its preface "To
 the Christian Reader" (Robert M'Ward) and the Latin poem *Ad Lectorem in Epistolas*; the Third Part of
 the 1675 edition (67 of Bonar's numbers, our own transcription); and Bonar's first edition (1863) for
-the 14 letters first printed after 1675. In modern spelling. The title, the format (one 6 x 9 volume
-or two) and the cover are open cards; `cover.typ` is a placeholder.
+the 14 letters first printed after 1675. In modern spelling. Print: two 6 x 9 paperbacks, Volume I =
+Letters I-CLXXXIV, Volume II = CLXXXV-CCCLXV; ebook and web one book (D-127). The cover image is card
+#287; `cover.typ` is a placeholder.
 
 ## Assembly in Bonar's order (stage 1d, 2026-12-19)
 
@@ -99,8 +100,9 @@ and the like; ten where VL misread were set by context (`part3/readings.tsv`, "s
 | --- | --- |
 | `chapters/typ/preface.typ`, `ad-lectorem.typ` | the Preface and the Latin poem |
 | `chapters/typ/letters-01.typ` … `-23.typ` | the 365 letters in Bonar's order, runs of whole letters (about 12,000 words each) |
-| `letters.typ` | print edition, 6 x 9in at 10.5pt; contents and running heads |
-| `cover.typ` | placeholder type cover |
+| `letters-vol-1.typ`, `letters-vol-2.typ` | the two print volumes, 6 x 9in at 10.5pt (written by `source/make_volumes.py`) |
+| `letters.typ` | all 365 in one print file, a working proof only (not built; also from `make_volumes.py`) |
+| `cover.typ` | placeholder type cover, the ebook's; `cover-vol-1.typ`, `cover-vol-2.typ` call it with the volume |
 | `source/A57970.tcp.xml` | EEBO-TCP A57970 (1664), untouched |
 | `source/A57970.supplied.xml` | its supplement: adds the two files below |
 | `source/R1675-part3.xml` | the 1675 Third Part, our transcription |
@@ -153,5 +155,5 @@ number after each head in one form "(89)", the Part III and later-letters readin
 
 ``` sh
 $ ./fgb check samuel-rutherford/letters     # verify
-$ ./fgb build samuel-rutherford/letters     # print PDF, cover and checked EPUB into dist/
+$ ./fgb build samuel-rutherford/letters     # both print PDFs, covers and checked EPUB into dist/
 ```
