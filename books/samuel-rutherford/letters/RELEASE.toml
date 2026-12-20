@@ -14,13 +14,13 @@ sha256 = "e50c2db06405b49ba387b9cc0080c6fc107f67834034386e99a8134b7d84160d"
 file = "source/A57970.supplied.xml"
 description = "The supplement: the TCP's keying slips corrected to the 1664 page images, and the two other transcriptions added after the 1664 text (<add src>); the TCP file untouched, its illegible places read in source/gaps.py"
 url = "https://archive.org/details/bim_early-english-books-1641-1700_joshua-redivivus_rutherford-samuel_1664"
-sha256 = "436845c91effd929097f76c56f7a7101cbfa8f1724b377ef40bb211e285da028"
+sha256 = "d7c11db31027432e6cba94f8ccfc879364696af7806fa1be45cdb806bab5f2b5"
 
 [[source]]
 file = "source/R1675-part3.xml"
 description = "Our transcription of the Third Part of Mr Rutherfoord's Letters, the third edition (1675), 68 letters: three local OCRs (Kraken, PaddleOCR, PaddleOCR-VL) collated word by word, the disagreements read on the page images (README.md)"
 url = "https://archive.org/details/bim_early-english-books-1641-1700_rutherfoords-letters-_rutherford-samuel-r_1675"
-sha256 = "e1c2d19896886cc8e4b581894f3e42fc83580ae397c093d1a74d44aa3a05abf0"
+sha256 = "6084cb82e9a4ab137b07ca6e59c04ae8f5e869ce7ff7904fc7c8b5610a159bc6"
 
 [[source]]
 file = "source/B1863-later.xml"

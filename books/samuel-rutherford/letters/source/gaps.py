@@ -337,7 +337,7 @@ GAP_FIXES = {
          'f111 italic "God reward the winners"', '#editor'),
     165: ('in.', 'medium',
          'f112 "weigh me in. Oh"; page overprinted (show-through); full stop between the two gaps, in print; Bonar "me in. Oh"', '#editor'),
-    166: ('Oh', 'medium',
+    166: (' Oh', 'medium',
          'f112 "in. Oh, but I am"; overprinted; Bonar', '#editor'),
     167: ('ll', 'medium',
          'f112 "a lilly [feck]less body" (print looks lilly/silly); overprinted; Bonar silly', '#editor'),
