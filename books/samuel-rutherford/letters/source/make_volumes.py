@@ -44,6 +44,21 @@ PAGEFIT = {
         "letters-19.typ": ("105%", "0em"),
         "letters-22.typ": ("115%", "0em"),
     },
+    (1, True): {
+        "letters-04.typ": ("105%", "0em"),
+        "letters-06.typ": ("115%", "0em"),
+        "letters-07.typ": ("110%", "0.005em"),
+        "letters-08.typ": ("110%", "0em"),
+        "letters-10.typ": ("100%", "-0.005em"),
+    },
+    (2, True): {
+        "letters-13.typ": ("105%", "0em"),
+        "letters-18.typ": ("115%", "0em"),
+        "letters-20.typ": ("110%", "0.005em"),
+        "letters-21.typ": ("115%", "0em"),
+        "letters-22.typ": ("105%", "0em"),
+        "letters-23.typ": ("100%", "0.01em"),
+    },
 }
 
 FRONT = [("preface.typ", "To the Christian Reader"), ("ad-lectorem.typ", "Ad Lectorem in Epistolas")]

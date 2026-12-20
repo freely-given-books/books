@@ -32,7 +32,12 @@
 #metadata[Letters CLXXXV–CXCVIII] <short>
 #include "chapters/modern/letters-12.typ"
 #metadata[Letters CXCIX–CCXIII] <short>
-#include "chapters/modern/letters-13.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 105%, tracking: 0em)
+  #include "chapters/modern/letters-13.typ"
+]
 #metadata[Letters CCXIV–CCXXVI] <short>
 #include "chapters/modern/letters-14.typ"
 #metadata[Letters CCXXVII–CCXXXIX] <short>
@@ -42,14 +47,39 @@
 #metadata[Letters CCLVIII–CCLXXV] <short>
 #include "chapters/modern/letters-17.typ"
 #metadata[Letters CCLXXVI–CCLXXXV] <short>
-#include "chapters/modern/letters-18.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 115%, tracking: 0em)
+  #include "chapters/modern/letters-18.typ"
+]
 #metadata[Letters CCLXXXVI–CCXCII] <short>
 #include "chapters/modern/letters-19.typ"
 #metadata[Letters CCXCIII–CCCVII] <short>
-#include "chapters/modern/letters-20.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 110%, tracking: 0.005em)
+  #include "chapters/modern/letters-20.typ"
+]
 #metadata[Letters CCCVIII–CCCXXV] <short>
-#include "chapters/modern/letters-21.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 115%, tracking: 0em)
+  #include "chapters/modern/letters-21.typ"
+]
 #metadata[Letters CCCXXVI–CCCXLII] <short>
-#include "chapters/modern/letters-22.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 105%, tracking: 0em)
+  #include "chapters/modern/letters-22.typ"
+]
 #metadata[Letters CCCXLIII–CCCLXV] <short>
-#include "chapters/modern/letters-23.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 100%, tracking: 0.01em)
+  #include "chapters/modern/letters-23.typ"
+]
