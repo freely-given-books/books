@@ -59,7 +59,7 @@ PAGEFIT = {
         "letters-20.typ": ("110%", "0.005em"),
         "letters-21.typ": ("115%", "0em"),
         "letters-22.typ": ("105%", "0em"),
-        "letters-23.typ": ("100%", "0.01em"),
+        "letters-23.typ": ("112%", "0.015em"),
     },
 }
 

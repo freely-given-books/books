@@ -80,6 +80,6 @@
 // page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
 // falls well (page-fit skill)
 #[
-  #set text(spacing: 100%, tracking: 0.01em)
+  #set text(spacing: 112%, tracking: 0.015em)
   #include "chapters/modern/letters-23.typ"
 ]
