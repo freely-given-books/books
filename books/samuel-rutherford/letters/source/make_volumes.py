@@ -4,6 +4,8 @@
                      a working proof only: not built by ./fgb build, see editorial.py PRINT)
   letters-vol-1.typ  print Volume I: the preface, Ad Lectorem, Letters I-CLXXXIV
   letters-vol-2.typ  print Volume II: Letters CLXXXV-CCCLXV, with its own title page
+  letters-vol-1-modern.typ, letters-vol-2-modern.typ
+                     the Modern English edition's two volumes, the same split, from chapters/modern
 
 Each chapter file's contents and running-head label is its own heading ("== Letters I–XV"), read
 here, so the labels cannot fall out of step with the files (as they had, 2026-12-19).
@@ -13,23 +15,31 @@ from pathlib import Path
 
 BOOK = Path(__file__).resolve().parent.parent
 TYP = BOOK / "chapters" / "typ"
+MOD = BOOK / "chapters" / "modern"
 VOL2_FIRST = "letters-12.typ"   # CLXXXV (editorial.py FILE_STARTS)
 
 FRONT = [("preface.typ", "To the Christian Reader"), ("ad-lectorem.typ", "Ad Lectorem in Epistolas")]
+
+MODERN_NOTE = ("Set from the 1664 printing of Joshua Redivivus (EEBO-TCP A57970), the Third Part of the 1675\n"
+    "    edition (our own transcription), and Andrew A. Bonar's Edinburgh edition of 1863, in modern English.\n\n"
+    "    Scripture is quoted from the Berean Standard Bible, kept closer to the author's own Bible where his\n"
+    "    argument rests on its wording; capitals for God in quotations (He, His) follow the BSB.\n"
+    "    \u201cYou#super[+]\u201d marks every plural \u201cyou\u201d (the older \u201cye\u201d); a plain \u201cyou\u201d is singular or general.")
+LABEL = " \\ #v(0.4em) #text(size: 0.85em, tracking: 0.12em)[MODERN ENGLISH]"
 
 NOTE = ("Set from the 1664 printing of Joshua Redivivus (EEBO-TCP A57970), the Third Part of the 1675\n"
         "    edition (our own transcription), and Andrew A. Bonar's Edinburgh edition of 1863, with the\n"
         "    spelling modernized.")
 
 
-def label(f):
-    first = (TYP / f).read_text(encoding="utf-8").split("\n", 1)[0]
+def label(f, d=TYP):
+    first = (d / f).read_text(encoding="utf-8").split("\n", 1)[0]
     m = re.match(r"==\s+(.+)$", first)
     assert m, f"{f}: no file heading"
     return m.group(1).strip()
 
 
-def header(subtitle, margin, note_extra, comment):
+def header(subtitle, margin, note_extra, comment, note=NOTE):
     sub = f"\n  subtitle: [{subtitle}]," if subtitle else ""
     extra = f"\n\n    {note_extra}" if note_extra else ""
     return f"""#import "@local/fgbooks:0.15.0": *
@@ -42,7 +52,7 @@ def header(subtitle, margin, note_extra, comment):
   // the Common Weal Press publisher's page, from the template (EDITION-RULES 6: the printing,
   // the transcription, the spelling modernized; nothing more)
   publishing-info: publisher-page(note: [
-    {NOTE}{extra}
+    {note}{extra}
   ]),
   page-width: 6in,
   page-height: 9in,
@@ -58,8 +68,8 @@ def header(subtitle, margin, note_extra, comment):
 """
 
 
-def body(files):
-    return "".join(f"#metadata[{lab}] <short>\n#include \"chapters/typ/{f}\"\n" for f, lab in files)
+def body(files, d="typ"):
+    return "".join(f"#metadata[{lab}] <short>\n#include \"chapters/{d}/{f}\"\n" for f, lab in files)
 
 
 def main():
@@ -86,6 +96,18 @@ def main():
                                     f"Print Volume II (D-127): Letters {first2}–{last2}, with its own title page.")
         + body(v2),
     }
+    # the Modern English volumes: the same split, text and labels from chapters/modern (paragraph for
+    # paragraph with chapters/typ), the MODERN ENGLISH label under the subtitle, the Modern's note
+    m1 = [(f, label(f, MOD)) for f, _ in v1]
+    m2 = [(f, label(f, MOD)) for f, _ in v2]
+    out["letters-vol-1-modern.typ"] = header(
+        f"Volume I: Letters {first}–{last}{LABEL}", vol_margin, "Volume 1 of two.",
+        f"The Modern English edition (MODERN-ENGLISH-RULES.md) of print Volume I: Letters {first}–{last}.",
+        MODERN_NOTE) + body(m1, "modern")
+    out["letters-vol-2-modern.typ"] = header(
+        f"Volume II: Letters {first2}–{last2}{LABEL}", vol_margin, "Volume 2 of two.",
+        f"The Modern English edition (MODERN-ENGLISH-RULES.md) of print Volume II: Letters {first2}–{last2}.",
+        MODERN_NOTE) + body(m2, "modern")
     for name, text in out.items():
         (BOOK / name).write_text(text, encoding="utf-8")
         print(f"wrote {name}")
