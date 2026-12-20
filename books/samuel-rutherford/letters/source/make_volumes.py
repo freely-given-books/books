@@ -20,28 +20,39 @@ VOL2_FIRST = "letters-12.typ"   # CLXXXV (editorial.py FILE_STARTS)
 # that would end on a few lines alone, a letter heading stranded at a page's foot, or a footnote set apart
 # falls well. Key (volume, modern): {"file.typ": (spacing, tracking)}. Found by
 # work/rutherford-letters/pagefit/search.py.
+# 12-19 (the editor: Modern II p. 324, a dateline alone at a page's top): no page may open with only a letter's
+# closing, or 1-2 lines of its last paragraph and the closing (pagefit/audit.py). One spacing per file could not
+# clear them, so a file may also set single letters: {"file": (..) or None, "letters": {"CCCLIII": (..)}} (see
+# include()). Found by pagefit/letterfit.py (+ --pass2) and hill.py; loosening tried first, tightening only where
+# no loosening cleared a fault (never past -0.015em tracking / 97% word spacing).
 PAGEFIT = {
     (1, False): {
-        "preface.typ": ("106%", "0em"),
-        "letters-02.typ": ("105%", "0em"),
-        "letters-04.typ": ("115%", "0.015em"),
-        "letters-05.typ": ("105%", "0em"),
-        "letters-06.typ": ("105%", "0.005em"),
-        "letters-07.typ": ("105%", "0em"),
-        "letters-08.typ": ("115%", "0em"),
-        "letters-09.typ": ("110%", "0.005em"),
-        "letters-10.typ": ("105%", "0em"),
+        "letters-01.typ": {"file": None, "letters": {"IV": ("100%", "-0.005em"), "VII": ("100%", "0.01em")}},
+        "letters-02.typ": {"file": ("105%", "0em"), "letters": {"XVII": ("100%", "-0.005em"), "XX": ("120%", "0.01em"), "XXVII": ("100%", "-0.01em")}},
+        "letters-03.typ": {"file": None, "letters": {"XXIX": ("104%", "0em"), "XXXI": ("120%", "0.015em"), "XXXII": ("120%", "0.015em"), "XXXIII": ("120%", "0.015em"), "XXXIV": ("120%", "0.015em"), "XLI": ("120%", "0.01em"), "XLII": ("120%", "0.01em")}},
+        "letters-04.typ": {"file": ("115%", "0.015em"), "letters": {"XLIX": ("120%", "0.015em"), "LIV": ("104%", "0em"), "LVI": ("104%", "0em"), "LIX": ("100%", "-0.005em"), "LXIII": ("97%", "-0.01em"), "LXIV": ("116%", "0.01em"), "LXV": ("116%", "0.01em")}},
+        "letters-05.typ": {"file": ("105%", "0em"), "letters": {"LXXXII": ("110%", "0.005em")}},
+        "letters-06.typ": {"file": ("105%", "0.005em"), "letters": {"LXXXVIII": ("120%", "0.01em"), "LXXXIX": ("120%", "0.015em")}},
+        "letters-07.typ": {"file": ("105%", "0em"), "letters": {"CVIII": ("120%", "0.005em")}},
+        "letters-08.typ": {"file": ("115%", "0em"), "letters": {"CXXXI": ("104%", "0em"), "CXXXVIII": ("115%", "0.015em"), "CXXXIX": ("115%", "0.015em"), "CXL": ("115%", "0.015em"), "CXLI": ("115%", "0.015em"), "CXLII": ("115%", "0.015em"), "CXLIII": ("120%", "0.01em")}},
+        "letters-09.typ": {"file": ("110%", "0.005em"), "letters": {"CLV": ("104%", "0em"), "CLXIII": ("120%", "0.01em")}},
+        "letters-10.typ": {"file": ("105%", "0em"), "letters": {"CLXVII": ("120%", "0.005em"), "CLXXII": ("116%", "0em")}},
         "letters-11.typ": ("110%", "0.005em"),
+        "preface.typ": ("106%", "0em"),
     },
     (2, False): {
-        "letters-12.typ": ("115%", "0em"),
-        "letters-13.typ": ("110%", "0.01em"),
-        "letters-15.typ": ("110%", "0em"),
-        "letters-17.typ": ("115%", "0em"),
-        "letters-18.typ": ("110%", "0.005em"),
+        "letters-12.typ": {"file": ("115%", "0em"), "letters": {"CLXXXV": ("100%", "-0.005em"), "CLXXXVI": ("104%", "0em"), "CLXXXIX": ("120%", "0.015em"), "CXCIV": ("120%", "0.01em"), "CXCVII": ("120%", "0.01em")}},
+        "letters-13.typ": {"file": ("110%", "0.01em"), "letters": {"CXCIX": ("104%", "0em"), "CCII": ("120%", "0.005em")}},
+        "letters-14.typ": {"file": None, "letters": {"CCXIV": ("120%", "0em"), "CCXVIII": ("110%", "0.01em"), "CCXIX": ("110%", "0.01em"), "CCXX": ("110%", "0.01em"), "CCXXI": ("110%", "0.01em"), "CCXXV": ("120%", "0em")}},
+        "letters-15.typ": {"file": ("110%", "0em"), "letters": {"CCXXXI": ("120%", "0.01em"), "CCXXXVI": ("120%", "0.015em")}},
+        "letters-16.typ": {"file": None, "letters": {"CCXLII": ("104%", "0em"), "CCXLV": ("120%", "0.01em"), "CCXLVI": ("100%", "-0.015em"), "CCXLIX": ("112%", "0em"), "CCL": ("110%", "0.01em")}},
+        "letters-17.typ": {"file": ("115%", "0em"), "letters": {"CCLIX": ("104%", "0em"), "CCLX": ("120%", "0.015em"), "CCLXV": ("100%", "-0.01em"), "CCLXVII": ("120%", "0.015em")}},
+        "letters-18.typ": {"file": ("110%", "0.005em"), "letters": {"CCLXXVIII": ("100%", "-0.005em"), "CCLXXXI": ("120%", "0.005em")}},
         "letters-19.typ": ("105%", "0em"),
-        "letters-22.typ": ("105%", "0.005em"),
-        "letters-23.typ": ("102%", "0em"),
+        "letters-20.typ": {"file": None, "letters": {"CCXCV": ("108%", "0em")}},
+        "letters-21.typ": {"file": None, "letters": {"CCCX": ("110%", "0.01em"), "CCCXXI": ("110%", "0em"), "CCCXXII": ("120%", "0.01em")}},
+        "letters-22.typ": {"file": ("105%", "0.005em"), "letters": {"CCCXXXVII": ("115%", "0.015em"), "CCCXXXV": ("115%", "0.015em"), "CCCXXXVI": ("115%", "0.015em"), "CCCXXXVIII": ("115%", "0.015em")}},
+        "letters-23.typ": {"file": ("102%", "0em"), "letters": {"CCCXLV": ("115%", "0.015em"), "CCCXLVI": ("115%", "0.015em"), "CCCXLVII": ("115%", "0.015em"), "CCCXLIX": ("110%", "0.01em"), "CCCL": ("110%", "0.01em"), "CCCLI": ("110%", "0.01em"), "CCCLIII": ("110%", "0.01em"), "CCCLIX": ("120%", "0.01em")}},
     },
 }
 
@@ -89,12 +100,38 @@ def header(subtitle, margin, note_extra, comment):
 
 
 def include(f, d, fit):
-    inc = f"#include \"chapters/{d}/{f}\""
-    if f not in fit:
-        return inc + "\n"
-    sp, tr = fit[f]
-    return (f"// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it\n"
-            f"// falls well (page-fit skill)\n#[\n  #set text(spacing: {sp}, tracking: {tr})\n  {inc}\n]\n")
+    """A chapter file, as is or in its page-fit spacing: fit[f] is (word spacing, tracking) for the whole file, or
+    {"file": (..) or None, "letters": {"CCCLIII": (..), ...}} to set single letters as well (12-19, a letter's
+    closing alone at a page's top: one file's 20-odd letters are too many for one spacing). Per letter, the file
+    is read and set letter by letter (split at its "=== " letter heads, each part evaluated as markup: the same
+    text and the same page flow as the #include; chapters/typ untouched)."""
+    path = f"chapters/{d}/{f}"
+    inc = f"#include \"{path}\"\n"
+    spec = fit.get(f)
+    if spec is None:
+        return inc
+    if isinstance(spec, tuple):
+        spec = {"file": spec}
+    head = ("// page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing\n"
+            "// alone at a page's top; spacing set so it falls well (page-fit skill)\n")
+    letters = spec.get("letters") or {}
+    if not letters:
+        sp, tr = spec["file"]
+        return head + f"#[\n  #set text(spacing: {sp}, tracking: {tr})\n  {inc.strip()}\n]\n"
+    parts = (TYP.parent / d / f).read_text(encoding="utf-8").split("\n=== ")
+    at = {}
+    for num, (sp, tr) in letters.items():
+        i = next(i for i, x in enumerate(parts) if i and x.startswith(num + "."))
+        at[str(i)] = f"({sp}, {tr})"
+    whole = f"\n  set text(spacing: {spec['file'][0]}, tracking: {spec['file'][1]})" if spec.get("file") else ""
+    table = "(" + ", ".join(f'"{i}": {v}' for i, v in sorted(at.items(), key=lambda z: int(z[0]))) + ",)"
+    names = ", ".join(letters)
+    return (head + f"// by letter: {names}\n#{{{whole}\n  let fit = {table}\n"
+            f"  for (i, s) in read(\"{path}\").split(\"\\n=== \").enumerate() {{\n"
+            f"    let src = if i == 0 {{ s }} else {{ \"=== \" + s }}\n"
+            f"    let f = fit.at(str(i), default: none)\n"
+            f"    if f == none {{ eval(src, mode: \"markup\") }} else {{\n"
+            f"      set text(spacing: f.at(0), tracking: f.at(1))\n      eval(src, mode: \"markup\")\n    }}\n  }}\n}}\n")
 
 
 def body(files, d="typ", fit=None):
