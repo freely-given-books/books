@@ -9,3 +9,45 @@ why = "old spelling the spelling pass missed (bruit = brute, the beast)"
 found = 2026-12-12
 source = "a scan for the colophon faults found on The Young Man's Guide"
 
+
+# Found 4 on 2026-12-19 (colophon page check end-of-volume/title-start fix (PR #154)); the editor 12-19: page fittings of released books are rolled into one future release.
+
+[[edit]]
+edition = "classic"
+volume = 2
+where = "p. 268 of the printed Volume 2 (v4)"
+current = "the Fourth Treatise section \"A Husband's Humble Gentleness to His Wife\" ends with 3 lines alone on p. 268 (\"are much prone hereunto ... be not bitter unto them.\") before the next section's title"
+change = "page fit: loosen the chapter (page-fit skill) so the ending has at least 5 lines or none"
+why = "a short ending before a section title larger than the chapter heads, which the old page check did not count as a start"
+found = 2026-12-19
+source = "colophon page check end-of-volume/title-start fix (PR #154)"
+
+[[edit]]
+edition = "modern"
+volume = 2
+where = "p. 182 of the printed Volume 2 (Modern v1)"
+current = "the Third Treatise section \"A Wife's Not Going Against Her Husband's Will (I)\" ends with 2 lines alone on p. 182 (\"she must not think ... give place and yield.\") before part (II)'s title"
+change = "page fit: loosen the chapter (page-fit skill) so the ending has at least 5 lines or none"
+why = "a short ending before a section title larger than the chapter heads, which the old page check did not count as a start"
+found = 2026-12-19
+source = "colophon page check end-of-volume/title-start fix (PR #154)"
+
+[[edit]]
+edition = "modern"
+volume = 3
+where = "p. 26 of the printed Volume 3 (Modern v1)"
+current = "the Fifth Treatise section \"Children Showing Respect for Parents\" ends with 3 lines alone on p. 26 (\"He begged and begged ... Their obedience follows.\") before the next section's title"
+change = "page fit: loosen the chapter (page-fit skill) so the ending has at least 5 lines or none"
+why = "a short ending before a section title larger than the chapter heads, which the old page check did not count as a start"
+found = 2026-12-19
+source = "colophon page check end-of-volume/title-start fix (PR #154)"
+
+[[edit]]
+edition = "modern"
+volume = 3
+where = "p. 108 of the printed Volume 3 (Modern v1)"
+current = "the Fifth Treatise's last section, \"Children Honoring Father and Mother in the Lord\", ends with 2 lines alone on p. 108 (\"because of the promise ... §. 97, 98, etc.\") before the Sixth Treatise's title"
+change = "page fit: loosen the chapter (page-fit skill) so the ending has at least 5 lines or none"
+why = "a short ending before a section title larger than the chapter heads, which the old page check did not count as a start"
+found = 2026-12-19
+source = "colophon page check end-of-volume/title-start fix (PR #154)"
