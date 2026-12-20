@@ -27,7 +27,12 @@
 // contents and running-head labels, one per chapter file in order (the template pairs them with
 // the chapters by index)
 #metadata[To the Christian Reader] <short>
-#include "chapters/typ/preface.typ"
+// page fit: a letter heading at a page's foot, a short chapter end or a note apart; spacing set so it
+// falls well (page-fit skill)
+#[
+  #set text(spacing: 106%, tracking: 0em)
+  #include "chapters/typ/preface.typ"
+]
 #metadata[Ad Lectorem in Epistolas] <short>
 #include "chapters/typ/ad-lectorem.typ"
 #metadata[Letters I–XV] <short>
