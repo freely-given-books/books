@@ -8,8 +8,8 @@
 | kind | count |
 | --- | --- |
 | punctuation | 10379 |
-| spelling | 2484 |
-| emendation | 1620 |
+| spelling | 2486 |
+| emendation | 1621 |
 | italic | 1021 |
 | spacing | 450 |
 | note | 366 |
@@ -1148,6 +1148,7 @@
 - [letters-09.typ] out side → outside
 - [letters-09.typ] thoulyest → thou liest
 - [letters-09.typ] work men → workmen
+- [letters-09.typ] ot → or
 - [letters-09.typ] your self → yourself
 - [letters-09.typ] : 31 → 51
 - [letters-09.typ] my self → myself
@@ -12878,6 +12879,7 @@
 - blenke → blenk
 - blew → blue
 - blinced → blinded
+- bnt → but
 - bosh → both
 - bottomeless → bottomless
 - braclets → bracelets
@@ -13128,6 +13130,7 @@
 - least → lest
 - leks → leaks
 - leprousy → leprosy
+- lettet → letter
 - lies → lilies
 - lifes → lives
 - lik → like

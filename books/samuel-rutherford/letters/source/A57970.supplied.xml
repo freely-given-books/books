@@ -253,8 +253,6 @@
          evidence="S271.1: f97 crop (4x): print &#x27;fat&#x27; (f with crossbar); sense (fat portion; Bonar fat); TCP &#x27;sat&#x27;; Modern &#x27;how fat a portion&#x27;"/>
     <fix pb="53" before="Glory will make tight, and fast, our " tcp="looking" print="lecking" after=" and rifty vessels"
          evidence="S273.1: f101 crop (3x): print &#x27;our lecking and rifty&#x27; (Scots leck = leak; k and c plain); TCP &#x27;looking&#x27;; Bonar leaking; Modern &#x27;leaking&#x27; ok"/>
-    <fix pb="117" before="harsh, rough, " tcp="ot" print="or" after=" unfatherly"
-         evidence="S281.3: TCP ot; VL f167 or"/>
     <fix pb="118" before="there are " tcp="sewer" print="fewer" after=" miles"
          evidence="S281.5: TCP sewer; VL f168 fewer"/>
     <fix pb="120" before="my master " tcp="gotteth" print="getteth" after=" no service"
@@ -692,6 +690,10 @@
          evidence="q046: f470 dateline &#x27;July: 27.&#x27; (colon)"/>
     <fix pb="456" before="" tcp="Iesus" print="iesus" after="!"
          evidence="q051: f506 italic lower-case &#x27;ieſus&#x27; (misprint; reading text Jesus)"/>
+    <fix pb="40" before="would read this " tcp="letter" print="lettet" after=" to that people"
+         evidence="x56-88: f88 prints &#x27;lettet&#x27; (misprint; reading text letter)"/>
+    <fix pb="138" before="Oh if I could " tcp="but" print="bnt" after=" creep one foot"
+         evidence="x56-190: f190 prints &#x27;bnt&#x27; (misprint; reading text but)"/>
     <fix pb="560" before="Judah. Mic: 4: " tcp="10:" print="10;" after=""
          evidence="q059: f610 semicolon after 10"/>
   </corrections>
