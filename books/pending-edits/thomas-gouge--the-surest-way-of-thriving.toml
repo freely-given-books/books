@@ -2,6 +2,33 @@
 
 [[edit]]
 edition = "classic"
+where = "chapters/typ/ch11-directions.typ, line 41"
+current = 'seeth his brother in need, and shuteth up his bowels of'
+change = 'seeth his brother in need, and shutteth up his bowels of'
+why = "our spelling step cut the printed doubled consonant (shutteth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch12-means.typ, line 78"
+current = 'seeth his brother in need, and shuteth up his bowels of'
+change = 'seeth his brother in need, and shutteth up his bowels of'
+why = "our spelling step cut the printed doubled consonant (shutteth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch14-application.typ, line 23"
+current = 'his brother in need, and shuteth up the bowels of his'
+change = 'his brother in need, and shutteth up the bowels of his'
+why = "our spelling step cut the printed doubled consonant (shutteth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
 where = "chapters/typ/ch13-ministers.typ"
 current = "are converted unto God, #emph[act.] 26. 18."
 change = "are converted unto God, Acts 26:18."

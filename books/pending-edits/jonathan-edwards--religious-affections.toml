@@ -2,6 +2,78 @@
 
 [[edit]]
 edition = "classic"
+where = "chapters/typ/part-3/sign-01.typ, line 109"
+current = 'saith, #emph[He that commiteth sin is of the devil.]'
+change = 'saith, #emph[He that committeth sin is of the devil.]'
+why = "our spelling step cut the printed doubled consonant (committeth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/part-3/sign-08.typ, line 35"
+current = 'his brother have need, and shuteth up his bowels of'
+change = 'his brother have need, and shutteth up his bowels of'
+why = "our spelling step cut the printed doubled consonant (shutteth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/part-3/sign-12.typ, line 9"
+current = 'sin; John 8:34. #emph[He that commiteth sin is the servant of'
+change = 'sin; John 8:34. #emph[He that committeth sin is the servant of'
+why = "our spelling step cut the printed doubled consonant (committeth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/part-3/sign-12.typ, line 9"
+current = 'as he is righteous. He that commiteth sin, is of the devil.]'
+change = 'as he is righteous. He that committeth sin, is of the devil.]'
+why = "our spelling step cut the printed doubled consonant (committeth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/part-3/sign-12.typ, line 137"
+current = "hath this world's goods, and shuteth up his bowels,] &c."
+change = "hath this world's goods, and shutteth up his bowels,] &c."
+why = "our spelling step cut the printed doubled consonant (shutteth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/part-3/sign-12.typ, line 141"
+current = 'his brother have need, and shuteth up his bowels of'
+change = 'his brother have need, and shutteth up his bowels of'
+why = "our spelling step cut the printed doubled consonant (shutteth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/part-3/sign-12.typ, line 143"
+current = 'as he is righteous; he that commiteth sin is of the'
+change = 'as he is righteous; he that committeth sin is of the'
+why = "our spelling step cut the printed doubled consonant (committeth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/part-3/sign-12.typ, line 145"
+current = "as he is righteous: he that commiteth sin is of the devil.'"
+change = "as he is righteous: he that committeth sin is of the devil.'"
+why = "our spelling step cut the printed doubled consonant (committeth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
 where = "chapters/typ/part-3/sign-12.typ"
 current = "an even ballance"
 change = "an even balance"

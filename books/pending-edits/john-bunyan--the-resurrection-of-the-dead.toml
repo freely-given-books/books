@@ -1,0 +1,10 @@
+# Pending edits of john-bunyan/the-resurrection-of-the-dead: see README.md.
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch03-the-manner-of-the-resurrection-of-the-just.typ, line 71"
+current = 'purest, completest, and beautifulest creature that ever God'
+change = 'purest, completest, and beautifullest creature that ever God'
+why = "our spelling step cut the printed doubled consonant (beautifullest, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"

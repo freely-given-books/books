@@ -2,6 +2,51 @@
 
 [[edit]]
 edition = "classic"
+where = "chapters/typ/ch02-christ-will-not-break-the-bruised-reed.typ, line 23"
+current = 'their own case. Hereupon God admiteth of such a plea'
+change = 'their own case. Hereupon God admitteth of such a plea'
+why = "our spelling step cut the printed doubled consonant (admitteth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch05-christ-will-not-quench-small-beginnings.typ, line 37"
+current = 'nor #emph[open] where GOD shuteth, nor #emph[shut] where'
+change = 'nor #emph[open] where GOD shutteth, nor #emph[shut] where'
+why = "our spelling step cut the printed doubled consonant (shutteth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch06-examine-whether-we-be-such.typ, line 41"
+current = 'aguish distempers, because it stireth humors, and doth not'
+change = 'aguish distempers, because it stirreth humors, and doth not'
+why = "our spelling step cut the printed doubled consonant (stirreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch13-christ-is-so-mild-that-yet-he-will-rule.typ, line 3"
+current = 'himself, and our love to him stireth us up, to be such as'
+change = 'himself, and our love to him stirreth us up, to be such as'
+why = "our spelling step cut the printed doubled consonant (stirreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/to-the-reader.typ, line 3"
+current = 'is no truth that the heart shuteth it self more against,'
+change = 'is no truth that the heart shutteth it self more against,'
+why = "our spelling step cut the printed doubled consonant (shutteth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
 where = "chapters/typ/ch03-grace-is-little-at-the-first.typ"
 current = "small seeds of plants lye hid both bulk"
 change = "small seeds of plants lie hid both bulk"
