@@ -1164,4 +1164,4 @@ doc = "PROCESS.md stage 11, Spacing of revisions"
 check = ""
 back_apply = "none"
 pending = []
-note = "First use: 51 words in 12 Classics (commiteth, shuteth ...), cut by the spelling step; fixed at the cause in colophon PR #155. No length was set for the gap: the editor judges when a book's list is worth a revision."
+note = "First use: 51 words in 12 Classics (commiteth, shuteth ...), cut by the spelling step; fixed at the cause in colophon PR #155 (`KEEP_DOUBLED_ETH = True`, a book setting: turn it on when a book's pending edits are applied). No length was set for the gap: the editor judges when a book's list is worth a revision."
