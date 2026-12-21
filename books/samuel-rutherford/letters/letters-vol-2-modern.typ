@@ -86,7 +86,7 @@
 // alone at a page's top; spacing set so it falls well (page-fit skill)
 // by letter: CCXXXI, CCXXXV, CCXXXVIII
 #{
-  let fit = ("5": (108%, 0em), "9": (120%, 0.005em), "12": (120%, 0.005em),)
+  let fit = ("5": it => { set text(spacing: 108%, tracking: 0em); set par(linebreaks: "simple"); it }, "9": (120%, 0.005em), "12": (120%, 0.005em),)
   for (i, s) in read("chapters/modern/letters-15.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)

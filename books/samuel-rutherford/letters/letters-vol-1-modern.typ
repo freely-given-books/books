@@ -87,10 +87,10 @@
 #metadata[Letters XLVIII–LXVIII] <short>
 // page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
 // alone at a page's top; spacing set so it falls well (page-fit skill)
-// by letter: LII, LIX, LXIII, LXVI
+// by letter: LII, LIX, LXIII, LXVI, LXII, LXV, LXVII
 #{
   set text(spacing: 105%, tracking: 0em)
-  let fit = ("6": (120%, 0.015em), "13": (100%, -0.005em), "17": (120%, 0.005em), "20": (100%, -0.015em),)
+  let fit = ("6": (120%, 0.015em), "13": (120%, 0.02em), "16": (120%, 0.02em), "17": it => { set text(spacing: 124%, tracking: 0em); set par(linebreaks: "simple"); it }, "19": (120%, 0.02em), "20": (120%, 0.02em), "21": (120%, 0.02em),)
   for (i, s) in read("chapters/modern/letters-04.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
@@ -110,7 +110,7 @@
 // by letter: LXXXVI, XCII, XCIV
 #{
   set text(spacing: 115%, tracking: 0em)
-  let fit = ("2": (100%, -0.005em), "8": (120%, 0.005em), "10": (120%, 0.015em),)
+  let fit = ("2": (100%, -0.005em), "8": (120%, 0.005em), "10": it => { set text(spacing: 120%, tracking: 0.015em); set par(linebreaks: "simple"); it },)
   for (i, s) in read("chapters/modern/letters-06.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
