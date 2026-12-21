@@ -312,6 +312,14 @@ Reviewers and correction passes do not reopen these; a finding against one is no
   ch. 10), though "desert" may be meant. Only printers' errors and wrong references are corrected.
 - Titles before names follow the Classic exactly: "Master" stays Master, "Mr." stays Mr.; an abbreviated
   "M." before a name is written out as "Master" (the editor, 2026-12-10, Theses Sabbaticae).
+- "Bosom" is replaced in the Modern: readers today won't understand it without familiarity with older
+  writing (the editor, 2026-12-21). Change it by what it means in each place: a thing returned to the giver
+  ("returned into his bosom with increase") plainly ("returned to him with increase"); a Bible phrase by the
+  BSB's wording ("Abraham's side", "at the Father's side", "close to His heart"); "bosom sin/friend" →
+  "cherished sin" / "close friend"; inside, in the heart ("in his own bosom") by saying so; nearness to Christ
+  ("lay my head in his bosom") keeping its warmth ("on his breast", "in his arms", "close to his heart").
+  The Classic keeps "bosom". Done in The Surest Way of Thriving (pending edits) and Rutherford's Letters;
+  the released Moderns are reviewed later and their places added to pending edits (to-do card #11).
 
 ## 7a. The meaning audit (every book, before the editor's read)
 
