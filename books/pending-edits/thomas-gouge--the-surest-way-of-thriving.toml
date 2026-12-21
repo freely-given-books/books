@@ -81,3 +81,12 @@ why = "old spelling the spelling pass missed: the dictionary accepts \"lye\""
 found = 2026-12-12
 source = "a scan for the colophon faults found on The Young Man's Guide"
 
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch03-the-main-point.typ, paragraph 9 (printed p. 17)"
+current = "Luke 16:9: “Make friends for yourselves#super[+] by means of the mammon of unrighteousness, so that when you#super[+] fail, they will receive you#super[+] into eternal dwellings.”"
+change = "Luke 16:9: “Use worldly wealth to make friends for yourselves#super[+], so that when it is gone, they will welcome you#super[+] into eternal dwellings.”"
+why = "the Modern quotes Scripture from the BSB (MODERN-ENGLISH-RULES, “Quotations are from the BSB”); this quotation kept the KJV wording, and nothing in the paragraph rests on it. (The same verse in ch10-exhortation, paragraph 20, keeps “mammon of unrighteousness” on purpose: Gouge explains both words right after it, so the BSB is adjusted there, as the rules allow where the argument rests on the King James wording.)"
+found = 2026-12-20
+source = "the editor"
