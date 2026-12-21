@@ -224,10 +224,10 @@
 #metadata[Letters CCCXLIII–CCCLXV] <short>
 // page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
 // alone at a page's top; spacing set so it falls well (page-fit skill)
-// by letter: CCCXLVI, CCCXLVII, CCCXLVIII, CCCL, CCCLIV, CCCLXI, CCCLXII, CCCLXIV
+// by letter: CCCXLVI, CCCXLVII, CCCXLVIII, CCCL, CCCLIV, CCCLXI, CCCLXII, CCCLXIV, TITLE, CCCLIII, CCCLII, CCCLVI
 #{
   set text(spacing: 112%, tracking: 0.015em)
-  let fit = ("4": (105%, 0em), "5": (105%, 0em), "6": (105%, 0em), "8": it => { set text(spacing: 112%, tracking: 0.015em); set par(linebreaks: "simple"); it }, "12": it => { set text(spacing: 112%, tracking: 0.015em); set par(linebreaks: "simple"); it }, "19": (124%, 0em), "20": (124%, 0em), "22": (130%, 0.02em),)
+  let fit = ("0": it => { set text(spacing: 112%, tracking: 0.015em); show heading.where(level: 2): h => { set text(top-edge: 0.7em + 68pt); h }; it }, "4": (105%, 0em), "5": (105%, 0em), "6": (120%, 0.02em), "8": it => { set text(spacing: 112%, tracking: 0.015em); set par(linebreaks: "simple"); it }, "10": (120%, 0.02em), "11": it => { set text(spacing: 120%, tracking: 0.02em); show heading.where(level: 3): h => { v(-2pt); h }; it }, "12": it => { set text(spacing: 112%, tracking: 0.015em); set par(linebreaks: "simple"); it }, "14": (124%, 0em), "19": (124%, 0em), "20": (124%, 0em), "22": (130%, 0.02em),)
   for (i, s) in read("chapters/modern/letters-23.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
