@@ -1,0 +1,82 @@
+# Pending edits of thomas-gouge/the-young-mans-guide: see README.md.
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-02.typ, line 40"
+current = '#emph[The longer thou deferest thy Reformation and'
+change = '#emph[The longer thou deferrest thy Reformation and'
+why = "our spelling step cut the printed doubled consonant (deferrest, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-02.typ, line 58"
+current = '#emph[The sooner thou beginest to serve God here, the'
+change = '#emph[The sooner thou beginnest to serve God here, the'
+why = "our spelling step cut the printed doubled consonant (beginnest, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-02.typ, line 58"
+current = 'heaven. Now the sooner any man begineth to engage his heart to'
+change = 'heaven. Now the sooner any man beginneth to engage his heart to'
+why = "our spelling step cut the printed doubled consonant (beginneth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-12.typ, line 66"
+current = 'the discretion of a man defereth his anger,] Prov'
+change = 'the discretion of a man deferreth his anger,] Prov'
+why = "our spelling step cut the printed doubled consonant (deferreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-13.typ, line 37"
+current = 'faculties of the soul.] For it besoteth the Wit, infeebleth'
+change = 'faculties of the soul.] For it besotteth the Wit, infeebleth'
+why = "our spelling step cut the printed doubled consonant (besotteth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-14.typ, line 49"
+current = 'name, Prov 6:33. #emph[Whoso commiteth Adultery, lacketh'
+change = 'name, Prov 6:33. #emph[Whoso committeth Adultery, lacketh'
+why = "our spelling step cut the printed doubled consonant (committeth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-14.typ, line 51"
+current = 'fire of Hell, #emph[he that commiteth Adultery with a woman,'
+change = 'fire of Hell, #emph[he that committeth Adultery with a woman,'
+why = "our spelling step cut the printed doubled consonant (committeth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-21.typ, line 32"
+current = 'practice of a known sin is the dreadfulest judgement in the'
+change = 'practice of a known sin is the dreadfullest judgement in the'
+why = "our spelling step cut the printed doubled consonant (dreadfullest, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-30.typ, line 34"
+current = 'blessing of God, such as exceleth all other temporal'
+change = 'blessing of God, such as excelleth all other temporal'
+why = "our spelling step cut the printed doubled consonant (excelleth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"

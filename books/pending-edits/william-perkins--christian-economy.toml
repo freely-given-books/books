@@ -1,0 +1,10 @@
+# Pending edits of william-perkins/christian-economy: see README.md.
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-17.typ, line 17"
+current = 'crime is committed, which incureth public censure; he is'
+change = 'crime is committed, which incurreth public censure; he is'
+why = "our spelling step cut the printed doubled consonant (incurreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"

@@ -1,0 +1,37 @@
+# Pending edits of john-owen/indwelling-sin: see README.md.
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-01.typ, line 8"
+current = 'offer itself. And here first occureth, that which he'
+change = 'offer itself. And here first occurreth, that which he'
+why = "our spelling step cut the printed doubled consonant (occurreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-06.typ, line 44"
+current = 'doth so continually. It #emph[stireth] in the soul by one'
+change = 'doth so continually. It #emph[stirreth] in the soul by one'
+why = "our spelling step cut the printed doubled consonant (stirreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-08.typ, line 84"
+current = 'it #emph[slightly,] and rather skineth over, than cureth its'
+change = 'it #emph[slightly,] and rather skinneth over, than cureth its'
+why = "our spelling step cut the printed doubled consonant (skinneth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-13.typ, line 42"
+current = 'all the assistances which God stireth up for deliverance of'
+change = 'all the assistances which God stirreth up for deliverance of'
+why = "our spelling step cut the printed doubled consonant (stirreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"

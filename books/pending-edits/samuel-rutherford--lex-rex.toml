@@ -1,0 +1,91 @@
+# Pending edits of samuel-rutherford/lex-rex: see README.md.
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/question-02.typ, line 7"
+current = 'and positive, and that it infereth some servitude,'
+change = 'and positive, and that it inferreth some servitude,'
+why = "our spelling step cut the printed doubled consonant (inferreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/question-05.typ, line 11"
+current = 'by the doing of the deed confereth grace, #emph[nisi'
+change = 'by the doing of the deed conferreth grace, #emph[nisi'
+why = "our spelling step cut the printed doubled consonant (conferreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/question-07.typ, line 17"
+current = 'followeth? #emph[Ergo,] God confereth this authority'
+change = 'followeth? #emph[Ergo,] God conferreth this authority'
+why = "our spelling step cut the printed doubled consonant (conferreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/question-08.typ, line 7"
+current = 'the Prelate shall deny, for he avereth, p. 96. Out of'
+change = 'the Prelate shall deny, for he averreth, p. 96. Out of'
+why = "our spelling step cut the printed doubled consonant (averreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/question-09.typ, line 7"
+current = 'as that whereby God confereth remission of sins by'
+change = 'as that whereby God conferreth remission of sins by'
+why = "our spelling step cut the printed doubled consonant (conferreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/question-10.typ, line 39"
+current = 'that the #emph[monarchy] compeleth the free subjects to'
+change = 'that the #emph[monarchy] compelleth the free subjects to'
+why = "our spelling step cut the printed doubled consonant (compelleth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/question-12.typ, line 5"
+current = 'The #emph[Prelate] avereth confidently that a'
+change = 'The #emph[Prelate] averreth confidently that a'
+why = "our spelling step cut the printed doubled consonant (averreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/question-14.typ, line 19"
+current = 'no #emph[King,] that annuleth the royal covenant,'
+change = 'no #emph[King,] that annulleth the royal covenant,'
+why = "our spelling step cut the printed doubled consonant (annulleth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/question-26.typ, line 109"
+current = 'are so mad, who wasted their faithfulest subjects.]]'
+change = 'are so mad, who wasted their faithfullest subjects.]]'
+why = "our spelling step cut the printed doubled consonant (faithfullest, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/question-40.typ, line 79"
+current = 'in the fountain and cause, and confereth it on the man who is'
+change = 'in the fountain and cause, and conferreth it on the man who is'
+why = "our spelling step cut the printed doubled consonant (conferreth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"

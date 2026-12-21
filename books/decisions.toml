@@ -1151,3 +1151,17 @@ check = ""
 back_apply = "none"
 pending = []
 note = "So far the editor has read Christian Economy Modern in full and found nothing."
+
+[[decision]]
+id = "D-128"
+date = 2026-12-21
+by = "editor"
+scope = "all"
+edition = "both"
+rule = "Revisions of a released book are spaced well apart. A fault found after release is recorded in books/pending-edits/ (locked or not) and goes into a later edition with the others gathered by then; only a glaring error gets a revision of its own."
+source = "the editor 2026-12-21, on Vikunja card #289: 'make it so they go into later editions. I want to put a sizable time gap in between revisions unless there's some very glaring errors'"
+doc = "PROCESS.md stage 11, Spacing of revisions"
+check = ""
+back_apply = "none"
+pending = []
+note = "First use: 51 words in 12 Classics (commiteth, shuteth ...), cut by the spelling step; fixed at the cause in colophon PR #155 (`KEEP_DOUBLED_ETH = True`, a book setting: turn it on when a book's pending edits are applied). No length was set for the gap: the editor judges when a book's list is worth a revision."

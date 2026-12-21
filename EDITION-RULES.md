@@ -106,6 +106,7 @@ What the finished books show (counted from their TEIs, 2026-11-08):
 | printer's misprints | be → he where the sense needs it, a wrong verse number fixed from the page | with evidence; a reference whose verse is not the one quoted is corrected to it (check every quotation against its verse, italic ones too: Indwelling Sin had 12; genuine mistakes in a Classic are corrected, the editor, 2026-11-14) |
 | & | → and | Indwelling Sin, Of Temptation (2026-11-09) |
 | &c. | → etc. where the book sets `EXPAND_ETC` | per book |
+| committeth, beginnest | the doubled consonant before -eth/-est stays: set `KEEP_DOUBLED_ETH = True` in every new book, and in a released book when its pending edits are applied (2026-12-21) | per book |
 
 A spelling review page lists the book's remaining old spellings with these defaults already standing
 (modern American form taken; the author's own words, Latin, names and contractions kept); the editor

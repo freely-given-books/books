@@ -2,6 +2,60 @@
 
 [[edit]]
 edition = "classic"
+where = "chapters/typ/vol-1/07-marital-love-and-self-love.typ, line 248"
+current = 'If any think that it more befiteth beasts, or natural men'
+change = 'If any think that it more befitteth beasts, or natural men'
+why = "our spelling step cut the printed doubled consonant (befitteth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/vol-1/12-the-parents-duty-towards-their-children.typ, line 66"
+current = 'out #emph[such a discipline as befiteth a lad, or a young'
+change = 'out #emph[such a discipline as befitteth a lad, or a young'
+why = "our spelling step cut the printed doubled consonant (befitteth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/vol-1/12-the-parents-duty-towards-their-children.typ, line 66"
+current = 'of discipline being such as befiteth a child, keepeth from'
+change = 'of discipline being such as befitteth a child, keepeth from'
+why = "our spelling step cut the printed doubled consonant (befitteth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/vol-3/07-parents-nurturing-teaching-and-training-children.typ, line 237"
+current = 'their sight: she feedeth, she appareleth them, she tendeth them'
+change = 'their sight: she feedeth, she apparelleth them, she tendeth them'
+why = "our spelling step cut the printed doubled consonant (apparelleth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/vol-3/09-parents-directing-children-into-adulthood.typ, line 163"
+current = 'ruled case, that #emph[no man disannuleth or addeth any thing to'
+change = 'ruled case, that #emph[no man disannulleth or addeth any thing to'
+why = "our spelling step cut the printed doubled consonant (disannulleth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/vol-4/03-a-servants-obedience-to-his-master.typ, line 104"
+current = 'the wisest statesmen, and the skilfulest artists, or tradesmen'
+change = 'the wisest statesmen, and the skilfullest artists, or tradesmen'
+why = "our spelling step cut the printed doubled consonant (skilfullest, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
 where = "chapters/typ/vol-2/01-seeking-marriage.typ"
 current = "the bruit beasts"
 change = "the brute beasts"

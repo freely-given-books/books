@@ -2,6 +2,15 @@
 
 [[edit]]
 edition = "classic"
+where = "chapters/typ/question-4.typ, line 94"
+current = 'by reason of the glory that exceleth. For if that which is'
+change = 'by reason of the glory that excelleth. For if that which is'
+why = "our spelling step cut the printed doubled consonant (excelleth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"
+
+[[edit]]
+edition = "classic"
 where = "chapters/typ/question-5.typ"
 current = "with a lye)"
 change = "with a lie)"

@@ -1,0 +1,10 @@
+# Pending edits of thomas-shepard/theses-sabbaticae: see README.md.
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/part-1-morality.typ, line 492"
+current = 'by reason of the glory which exceleth: and lastly the'
+change = 'by reason of the glory which excelleth: and lastly the'
+why = "our spelling step cut the printed doubled consonant (excelleth, right in the print); colophon PR #155 fixes the cause"
+found = 2026-12-21
+source = "the word check of Gill's Exposition; Vikunja card #289, option A"

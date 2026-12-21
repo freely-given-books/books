@@ -303,6 +303,10 @@ The editor, 2026-12-10: once a paperback is printed, an edition may be **locked*
 this book until it gets enough errors that it gets a worthy update", ebooks included. Per edition
 (Classic and Modern are separate units and Lulu books).
 
+- **Spacing of revisions (D-128):** leave a sizable gap between revisions of a released book, locked
+  or not. A fault found after release goes into `books/pending-edits/` and waits for a later edition;
+  only a glaring error (a wrong word that changes the sense or doctrine, missing or broken text) is a
+  card for E at once. E judges when a book's list is worth a revision.
 - **Lock:** after the print is made (Lulu revision N on sale), on E's word, A runs
   `./fgb release lock BOOK [--modern] --reason "printed: Lulu revision N"` (colophon 0.80.0): it
   writes `locked` (the date) and `locked_reason` under the unit in `books/publishing.toml` (outside
