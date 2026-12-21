@@ -99,3 +99,48 @@ change = "will be returned to them here again with increase?"
 why = "“bosom” is dated and reads oddly to a modern reader; the plain wording keeps the meaning (given back to the giver, with increase)"
 found = 2026-12-20
 source = "the editor"
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch04-proofs-from-scripture.typ"
+current = "it will not be lost, but will certainly be returned into your bosom with increase."
+change = "it will not be lost, but will certainly be returned to you with increase."
+why = "“bosom” for what comes back to the giver needs familiarity with older writing; modern readers miss it (editor, 12-20: change every such “bosom” in the Modern)"
+found = 2026-12-20
+source = "the editor"
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch08-the-reasons.typ, reason 1"
+current = "he will speedily return into his bosom with advantage."
+change = "he will speedily return to him with advantage."
+why = "“bosom” for what comes back to the giver needs familiarity with older writing; modern readers miss it (editor, 12-20: change every such “bosom” in the Modern)"
+found = 2026-12-20
+source = "the editor"
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch08-the-reasons.typ"
+current = "by returning the good they have done into their own bosoms."
+change = "by returning the good they have done to them again."
+why = "“bosom” for what comes back to the giver needs familiarity with older writing; modern readers miss it (editor, 12-20: change every such “bosom” in the Modern)"
+found = 2026-12-20
+source = "the editor"
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch10-exhortation.typ"
+current = "you#super[+] will have the same in kind returned here sevenfold into your#super[+] bosoms."
+change = "you#super[+] will have the same in kind returned to you#super[+] here sevenfold."
+why = "“bosom” for what comes back to the giver needs familiarity with older writing; modern readers miss it (editor, 12-20: change every such “bosom” in the Modern)"
+found = 2026-12-20
+source = "the editor"
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch12-means.typ"
+current = "and it will certainly be returned into my bosom with increase?"
+change = "and it will certainly be returned to me with increase?"
+why = "“bosom” for what comes back to the giver needs familiarity with older writing; modern readers miss it (editor, 12-20: change every such “bosom” in the Modern)"
+found = 2026-12-20
+source = "the editor"
