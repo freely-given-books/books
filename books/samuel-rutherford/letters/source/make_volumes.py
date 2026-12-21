@@ -32,6 +32,9 @@ VOL2_FIRST = "letters-12.typ"   # CLXXXV (editorial.py FILE_STARTS)
 # par linebreaks (no spacing change), word spacing to 130% and tracking to +0.02em, and space round a head; a letter's
 # value may carry those as a third item (fit_value()). Found by pagefit/closerB2.py (--sweep: page order, a fix may
 # move a fault later in its file, which is then fixed in turn).
+# 12-20 CCCXLIII title (the editor, card #66, option B): letters-23's title is set lower on its opening page (key
+# "TITLE", "above": Classic 84pt, Modern 68pt) so that CCCXLIII's closing no longer opens the next page; the faults that
+# moved further on were cleared with the levers above (pagefit/title23/sweep23.py).
 PAGEFIT = {
     (1, False): {
         "letters-01.typ": {"file": None, "letters": {"IV": ("100%", "-0.005em"), "VII": ("100%", "0.01em")}},
@@ -59,7 +62,7 @@ PAGEFIT = {
         "letters-20.typ": {"file": None, "letters": {"CCXCV": ("108%", "0em")}},
         "letters-21.typ": {"file": None, "letters": {"CCCX": ("124%", "0em"), "CCCXXI": ("110%", "0em"), "CCCXXII": ("120%", "0.01em"), "CCCVIII": ("120%", "0.02em", {"linebreaks": "simple"})}},
         "letters-22.typ": {"file": ("105%", "0.005em"), "letters": {"CCCXXXVII": ("115%", "0.015em"), "CCCXXXV": ("115%", "0.015em"), "CCCXXXVI": ("115%", "0.015em"), "CCCXXXVIII": ("124%", "0em"), "CCCXXIX": ("120%", "0.02em", {"linebreaks": "simple"})}},
-        "letters-23.typ": {"file": ("102%", "0em"), "letters": {"CCCXLV": ("115%", "0.015em"), "CCCXLVI": ("115%", "0.015em"), "CCCXLVII": ("115%", "0.015em"), "CCCXLIX": ("110%", "0.01em"), "CCCL": ("110%", "0.01em"), "CCCLI": ("110%", "0.01em"), "CCCLIII": ("110%", "0.01em"), "CCCLIX": ("120%", "0.01em")}},
+        "letters-23.typ": {"file": ("102%", "0em"), "letters": {"CCCXLV": ("115%", "0.015em"), "CCCXLVI": ("115%", "0.015em"), "CCCXLVII": ("115%", "0.015em"), "CCCXLIX": ("110%", "0.01em"), "CCCL": ("110%", "0.01em"), "CCCLI": ("110%", "0.01em"), "CCCLIII": ("120%", "0.02em", {"linebreaks": "simple"}), "CCCLIX": ("120%", "0.01em"), "TITLE": ("102%", "0em", {"above": "84pt"}), "CCCXLIII": ("120%", "0.02em"), "CCCXLVIII": ("102%", "0em", {"linebreaks": "simple"}), "CCCLIV": ("102%", "0em", {"hyphenation": "0%"}), "CCCLXIII": ("130%", "0.02em")}},
     },
     (1, True): {
         "letters-01.typ": {"file": None, "letters": {"IV": ("100%", "-0.01em"), "VII": ("116%", "0em"), "XIV": ("100%", "-0.015em")}},
@@ -181,13 +184,19 @@ def fit_value(sp, tr, opts=None, title=False):
     """One letter's setting in include()'s table: (spacing, tracking), or with opts (12-20, closer B) a function
     that sets them and more round the letter: line-breaking costs {"hyphenation"|"runt"|"widow"|"orphan": "300%"}
     and "linebreaks": "simple" (how many lines a paragraph takes, no spacing change), and vertical space
-    "above"/"below": "2pt" (or "-2pt") added round the letter's own head, or under the file's title (key "TITLE")."""
+    "above"/"below": "2pt" (or "-2pt") added round the letter's own head, or round the file's title (key "TITLE": "above"
+    sinks the title lower on its page, "below" adds space under it)."""
     if not opts:
         return f"({sp}, {tr})"
     costs = ", ".join(f"{k}: {opts[k]}" for k in COSTS if k in opts)
     rules = [f"set text(spacing: {sp}, tracking: {tr}" + (f", costs: ({costs},)" if costs else "") + ")"]
     if "linebreaks" in opts:
         rules.append(f'set par(linebreaks: "{opts["linebreaks"]}")')
+    if title and "above" in opts:
+        # the file's title sunk lower on its opening page: v() before it would fall before the template's page
+        # break, so its line is made taller above (top edge: the cap height, ~0.7em, and the space)
+        rules.append(f"show heading.where(level: 2): h => {{ set text(top-edge: 0.7em + {opts['above']}); h }}")
+        opts = {k: v for k, v in opts.items() if k != "above"}
     if "above" in opts or "below" in opts:
         a = f"v({opts['above']}); " if "above" in opts else ""
         b = f"; v({opts['below']})" if "below" in opts else ""
