@@ -36,7 +36,7 @@ PAGEFIT = {
     (1, False): {
         "letters-01.typ": {"file": None, "letters": {"IV": ("100%", "-0.005em"), "VII": ("100%", "0.01em")}},
         "letters-02.typ": {"file": ("105%", "0em"), "letters": {"XVII": ("100%", "-0.005em"), "XX": ("120%", "0.01em"), "XXVII": ("100%", "-0.01em")}},
-        "letters-03.typ": {"file": None, "letters": {"XXIX": ("104%", "0em"), "XXXI": ("120%", "0.015em"), "XXXII": ("120%", "0.015em"), "XXXIII": ("120%", "0.015em"), "XXXIV": ("120%", "0.015em"), "XLI": ("120%", "0.01em"), "XLII": ("120%", "0.01em")}},
+        "letters-03.typ": {"file": None, "letters": {"XXIX": ("104%", "0em"), "XXXI": ("120%", "0.015em"), "XXXII": ("120%", "0.015em"), "XXXIII": ("120%", "0.015em"), "XXXIV": ("120%", "0.015em", {"linebreaks": "simple"}), "XLI": ("120%", "0.01em"), "XLII": ("120%", "0.01em"), "XXXV": ("100%", "0em", {"linebreaks": "simple"})}},
         "letters-04.typ": {"file": ("115%", "0.015em"), "letters": {"XLIX": ("120%", "0.015em"), "LIV": ("104%", "0em"), "LVI": ("104%", "0em"), "LIX": ("100%", "-0.005em"), "LXIII": ("97%", "-0.01em"), "LXIV": ("116%", "0.01em"), "LXV": ("116%", "0.01em", {"above": "2pt"})}},
         "letters-05.typ": {"file": ("105%", "0em"), "letters": {"LXXXII": ("110%", "0.005em")}},
         "letters-06.typ": {"file": ("105%", "0.005em"), "letters": {"LXXXVIII": ("120%", "0.01em"), "LXXXIX": ("120%", "0.015em")}},
@@ -56,7 +56,7 @@ PAGEFIT = {
         "letters-17.typ": {"file": ("115%", "0em"), "letters": {"CCLIX": ("104%", "0em"), "CCLX": ("120%", "0.015em"), "CCLXV": ("100%", "-0.01em"), "CCLXVII": ("120%", "0.015em")}},
         "letters-18.typ": {"file": ("110%", "0.005em"), "letters": {"CCLXXVIII": ("100%", "-0.005em"), "CCLXXXI": ("120%", "0.005em")}},
         "letters-19.typ": ("105%", "0em"),
-        "letters-20.typ": {"file": None, "letters": {"CCXCV": ("108%", "0em")}},
+        "letters-20.typ": {"file": None, "letters": {"CCXCV": ("108%", "0em"), "CCXCIII": ("100%", "0em", {"linebreaks": "simple"})}},
         "letters-21.typ": {"file": None, "letters": {"CCCX": ("124%", "0em"), "CCCXXI": ("110%", "0em"), "CCCXXII": ("120%", "0.01em"), "CCCVIII": ("120%", "0.02em", {"linebreaks": "simple"})}},
         "letters-22.typ": {"file": ("105%", "0.005em"), "letters": {"CCCXXXVII": ("115%", "0.015em"), "CCCXXXV": ("115%", "0.015em"), "CCCXXXVI": ("115%", "0.015em"), "CCCXXXVIII": ("124%", "0em"), "CCCXXIX": ("120%", "0.02em", {"linebreaks": "simple"})}},
         "letters-23.typ": {"file": ("102%", "0em"), "letters": {"CCCXLV": ("115%", "0.015em"), "CCCXLVI": ("115%", "0.015em"), "CCCXLVII": ("115%", "0.015em"), "CCCXLIX": ("110%", "0.01em"), "CCCL": ("110%", "0.01em"), "CCCLI": ("110%", "0.01em"), "CCCLIII": ("120%", "0.02em", {"linebreaks": "simple"}), "CCCLIX": ("120%", "0.01em"), "TITLE": ("102%", "0em", {"above": "84pt"}), "CCCXLIII": ("120%", "0.02em"), "CCCXLVIII": ("102%", "0em", {"linebreaks": "simple"}), "CCCLIV": ("102%", "0em", {"hyphenation": "0%"}), "CCCLXIII": ("130%", "0.02em")}},

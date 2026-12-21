@@ -160,9 +160,9 @@
 #metadata[Letters CCXCIII–CCCVII] <short>
 // page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
 // alone at a page's top; spacing set so it falls well (page-fit skill)
-// by letter: CCXCV
+// by letter: CCXCV, CCXCIII
 #{
-  let fit = ("3": (108%, 0em),)
+  let fit = ("1": it => { set text(spacing: 100%, tracking: 0em); set par(linebreaks: "simple"); it }, "3": (108%, 0em),)
   for (i, s) in read("chapters/typ/letters-20.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)

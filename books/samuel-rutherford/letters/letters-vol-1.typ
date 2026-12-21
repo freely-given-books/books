@@ -73,9 +73,9 @@
 #metadata[Letters XXIX–XLVII] <short>
 // page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
 // alone at a page's top; spacing set so it falls well (page-fit skill)
-// by letter: XXIX, XXXI, XXXII, XXXIII, XXXIV, XLI, XLII
+// by letter: XXIX, XXXI, XXXII, XXXIII, XXXIV, XLI, XLII, XXXV
 #{
-  let fit = ("1": (104%, 0em), "3": (120%, 0.015em), "4": (120%, 0.015em), "5": (120%, 0.015em), "6": (120%, 0.015em), "13": (120%, 0.01em), "14": (120%, 0.01em),)
+  let fit = ("1": (104%, 0em), "3": (120%, 0.015em), "4": (120%, 0.015em), "5": (120%, 0.015em), "6": it => { set text(spacing: 120%, tracking: 0.015em); set par(linebreaks: "simple"); it }, "7": it => { set text(spacing: 100%, tracking: 0em); set par(linebreaks: "simple"); it }, "13": (120%, 0.01em), "14": (120%, 0.01em),)
   for (i, s) in read("chapters/typ/letters-03.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
