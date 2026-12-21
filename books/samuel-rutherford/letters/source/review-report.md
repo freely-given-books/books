@@ -9,9 +9,9 @@
 | --- | --- |
 | punctuation | 10379 |
 | spelling | 2484 |
-| emendation | 1621 |
-| italic | 1013 |
-| spacing | 451 |
+| emendation | 1620 |
+| italic | 1021 |
+| spacing | 450 |
 | note | 366 |
 | skipped | 351 |
 | case | 107 |
@@ -1043,6 +1043,7 @@
 - [letters-08.typ] For → CXXVI. For
 - [letters-08.typ] To → CXXVII. To
 - [letters-08.typ] in stead → instead
+- [letters-08.typ] marr → 
 - [letters-08.typ] To → CXXVIII. To
 - [letters-08.typ] my → 
 - [letters-08.typ] To → CXXIX. To
@@ -1146,7 +1147,6 @@
 - [letters-09.typ] 28 . → 
 - [letters-09.typ] out side → outside
 - [letters-09.typ] thoulyest → thou liest
-- [letters-09.typ] rideupon → ride upon
 - [letters-09.typ] work men → workmen
 - [letters-09.typ] your self → yourself
 - [letters-09.typ] : 31 → 51
@@ -1218,7 +1218,6 @@
 - [letters-10.typ] it self → itself
 - [letters-10.typ] top sail → topsail
 - [letters-10.typ] your self → yourself
-- [letters-10.typ] King , → King's
 - [letters-10.typ] is → in
 - [letters-10.typ] To → CLXXVII. To
 - [letters-10.typ] him self → himself
@@ -5997,7 +5996,7 @@
 - [letters-09.typ] & → and
 - [letters-09.typ] & → and
 - [letters-09.typ] . → 
-- [letters-09.typ] . → :
+- [letters-09.typ] , → :
 - [letters-09.typ] & → and
 - [letters-09.typ] & → and
 - [letters-09.typ] & → and
@@ -12562,7 +12561,7 @@
 - Gods → God's (×83)
 - it's → its (×61)
 - mens → men's (×41)
-- Kings → King's (×35)
+- Kings → King's (×36)
 - lye → lie (×35)
 - ballance → balance (×31)
 - quite → quit (×26)
@@ -12689,7 +12688,6 @@
 - loosed → lost (×2)
 - lyon → lion (×2)
 - no → not (×2)
-- nor → not (×2)
 - nothing's → nothings (×2)
 - ods → odds (×2)
 - on → one (×2)
@@ -12842,7 +12840,6 @@
 - again → against
 - aganst → against
 - aide → aid
-- all → shall
 - allegiance → allegeance
 - alley → allay
 - aloose → aloof
@@ -12884,6 +12881,7 @@
 - bosh → both
 - bottomeless → bottomless
 - braclets → bracelets
+- braise → brass
 - brenches → branches
 - bridegrooms → bridegroom's
 - bridgroom's → bridegroom's
@@ -13159,7 +13157,6 @@
 - malitions → malicious
 - manchilde → man-child
 - marker → market
-- marring → marriage
 - marvell → marvel
 - masters → master's
 - maters → matters
@@ -13192,8 +13189,10 @@
 - niceness → niceness,
 - nights → night's
 - ninteen → nineteen
+- nnderstanding → understanding
 - noe → no
 - non → none
+- nor → not
 - not → nor
 - nothing → nothings
 - nowledge → knowledge
@@ -13232,7 +13231,6 @@
 - plaint → plant
 - play'd → played
 - pleasure → pleasures
-- pleatures → pleasures
 - plus'd → plussed
 - posfession → possession
 - pravers → prayers
@@ -13305,6 +13303,7 @@
 - shufle → shuffle
 - sicles → sickles
 - sighhing → sighing
+- sighting → fighting
 - sind → find
 - sius → ipsius
 - skaile → skail
