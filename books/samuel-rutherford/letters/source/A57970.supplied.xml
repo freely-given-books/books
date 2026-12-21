@@ -656,4 +656,43 @@
     <fix pb="212" before="fold " tcp="heart somly" print="heartsomly" after=" about Christ"
          evidence="C09: VL64 &#x27;heartsomly&#x27;"/>
   </corrections>
+  <corrections xml:id="tcp-corrections-cold">
+    <desc>Words and stops the TCP transcription misread, corrected to the page images of the 1664 printing (archive.org film), settled blind on 3-line crops in the cold-read trial and seen again, 2026-12-21.</desc>
+    <fix pb="28" before="according to Angels " tcp="understanding" print="nnderstanding" after=", in millions"
+         evidence="q005: f76 prints &#x27;nnderſtanding&#x27; (misprint; reading text understanding)"/>
+    <fix pb="28" before="no vent: " tcp="alace" print="alace," after=" what can a dumb"
+         evidence="q006: f76 comma after alace (set low)"/>
+    <fix pb="31" before="preaching is " tcp="nor" print="not" after=" Christ"
+         evidence="q007: f79 &#x27;not&#x27;"/>
+    <fix pb="40" before="mountains pens of " tcp="brasse" print="braise" after=", &amp; I were"
+         evidence="q013: f88 prints &#x27;braiſe&#x27; (misprint; reading text brass)"/>
+    <fix pb="40" before="young bride to " tcp="Christ:" print="Christ;" after=" that is at"
+         evidence="q015: f88 semicolon after Christ"/>
+    <fix pb="79" before="There is no " tcp="hope," print="hope;" after=""
+         evidence="q020: f127 worn semicolon (raised point, tail below) after hope"/>
+    <fix pb="79" before="" tcp="all" print="shall" after=" see the Salvation of God."
+         evidence="q022: f127 &#x27;I ſhall see&#x27; (TCP &#x27;I&#x27; + 1-letter gap + &#x27;all&#x27;; the gap step left &#x27;I all&#x27;)"/>
+    <fix pb="79" before="was a " tcp="King," print="Kings" after=" word when"
+         evidence="q023: f127 worn s after King, not a comma"/>
+    <fix pb="117" before="Canonick scripture; " tcp="fighting" print="ſighting" after=" for the promised land"
+         evidence="q026: f167 prints &#x27;ſighting&#x27; (misprint; reading text fighting, as Bonar)"/>
+    <fix pb="117" before="If our Lord " tcp="rideupon" print="ride upon" after=" a straw"
+         evidence="q028: f167 space between ride and upon"/>
+    <fix pb="117" before="nor fall, Rom. " tcp="8." print="8," after=" 28."
+         evidence="q029: f167 comma after 8"/>
+    <fix pb="271" before="make it known to " tcp="others:" print="others;" after=" but I never"
+         evidence="q035: f323 semicolon after others"/>
+    <fix pb="345" before="smoke in stead of " tcp="pleatures" print="pleasures" after=", &amp; but"
+         evidence="q036: f397 &#x27;pleaſures&#x27; (ſ faint)"/>
+    <fix pb="345" before="" tcp="ing -love" print="iage-love" after=": We have made up"
+         evidence="q038: f397 &#x27;marriag -love&#x27;: the e not inked; the gap fill &#x27;rr&#x27; had &#x27;marring&#x27;; Bonar marriage-love"/>
+    <fix pb="345" before="My " tcp="whiteside" print="white side" after=" cometh out in paper"
+         evidence="q039: f397 &#x27;white ſide&#x27;, two words (Bonar white side)"/>
+    <fix pb="418" before="" tcp="July." print="July:" after=" 27. 1628."
+         evidence="q046: f470 dateline &#x27;July: 27.&#x27; (colon)"/>
+    <fix pb="456" before="" tcp="Iesus" print="iesus" after="!"
+         evidence="q051: f506 italic lower-case &#x27;ieſus&#x27; (misprint; reading text Jesus)"/>
+    <fix pb="560" before="Judah. Mic: 4: " tcp="10:" print="10;" after=""
+         evidence="q059: f610 semicolon after 10"/>
+  </corrections>
 </TEI>
