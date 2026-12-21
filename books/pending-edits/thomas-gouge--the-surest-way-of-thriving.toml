@@ -90,3 +90,12 @@ change = "Luke 16:9: “Use worldly wealth to make friends for yourselves#super[
 why = "the Modern quotes Scripture from the BSB (MODERN-ENGLISH-RULES, “Quotations are from the BSB”); this quotation kept the KJV wording, and nothing in the paragraph rests on it. (The same verse in ch10-exhortation, paragraph 20, keeps “mammon of unrighteousness” on purpose: Gouge explains both words right after it, so the BSB is adjusted there, as the rules allow where the argument rests on the King James wording.)"
 found = 2026-12-20
 source = "the editor"
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch03-the-main-point.typ, the paragraph on temporal blessings (printed p. 18)"
+current = "will be returned here into their bosoms again with increase?"
+change = "will be returned to them here again with increase?"
+why = "“bosom” is dated and reads oddly to a modern reader; the plain wording keeps the meaning (given back to the giver, with increase)"
+found = 2026-12-20
+source = "the editor"
