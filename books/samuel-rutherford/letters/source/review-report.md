@@ -9,7 +9,7 @@
 | --- | --- |
 | punctuation | 10379 |
 | spelling | 2486 |
-| emendation | 1621 |
+| emendation | 1620 |
 | italic | 1021 |
 | spacing | 450 |
 | note | 366 |
@@ -1213,7 +1213,6 @@
 - [letters-10.typ] To → CLXXV. To
 - [letters-10.typ] To → CLXXVI. To
 - [letters-10.typ] my self → myself
-- [letters-10.typ] pur posed → purposed
 - [letters-10.typ] fair st → fairest
 - [letters-10.typ] & whiteskin'd → and white-skinned
 - [letters-10.typ] it self → itself
