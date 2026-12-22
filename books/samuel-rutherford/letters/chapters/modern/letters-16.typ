@@ -1,6 +1,6 @@
 == Letters 240–257
 
-=== 240. #emph[To Mr.] JOHN MEINE. (80)
+=== 240. #emph[To Mr.] JOHN MEINE.
 
 Dear Brother.
 
@@ -12,7 +12,7 @@ I received your letter. I cannot but testify under my own hand that Christ is al
 
 Aberdeen, 7 September 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 80.]
 
-=== 241. #emph[To] JOHN FLEMING. #emph[Bailie of Leith.] (81)
+=== 241. #emph[To] JOHN FLEMING. #emph[Bailie of Leith.]
 
 Much honored in the Lord.
 
@@ -24,7 +24,7 @@ Grace, mercy and peace be to you. I am still on good terms with Christ. However 
 
 Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 81.]
 
-=== 242. To the Lady #emph[ROWALLAN.] (107)
+=== 242. To the Lady #emph[ROWALLAN.]
 
 MADAM.
 
@@ -58,7 +58,7 @@ Zech 12:3. “On that day, when all the nations of the earth gather against her,
 
 Aberdeen.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 40.]
 
-=== 245. To my Lady Boyd. (40)
+=== 245. To my Lady Boyd.
 
 My Very Honorable and Christian Lady.
 
@@ -70,7 +70,7 @@ Grace, mercy and peace be to you. I received your letter, and am well pleased th
 
 Aberdeen, September 8, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 40.]
 
-=== 246. #emph[To Mr.] THOMAS GARVEN. (188)
+=== 246. #emph[To Mr.] THOMAS GARVEN.
 
 Dear Brother.
 
@@ -82,7 +82,7 @@ Grace, mercy and peace be to you. I rejoice that you cannot be rid of Christ (if
 
 Aberdeen, September 8, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 188.]
 
-=== 247. #emph[To] JANET KENNEDY. (48)
+=== 247. #emph[To] JANET KENNEDY.
 
 Loving and Dear Sister.
 
@@ -94,7 +94,7 @@ Grace, mercy and peace be to you. I received your letter. I know that the savor 
 
 Aberdeen, September 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 48.]
 
-=== 248. #emph[To] MARGARET REID. (49)
+=== 248. #emph[To] MARGARET REID.
 
 My very Dear and worthy Sister,
 
@@ -106,7 +106,7 @@ Grace, mercy and peace be to you. You are truly blessed of the Lord, however a s
 
 Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 49.]
 
-=== 249. #emph[To] JAMES BAUTIE. (50)
+=== 249. #emph[To] JAMES BAUTIE.
 
 Loving Brother.
 
@@ -118,7 +118,7 @@ Grace, mercy and peace be to you. I received your letter, and thank you for it; 
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 50.]
 
-=== 250. To the Lady Largirie. (64)
+=== 250. To the Lady Largirie.
 
 MADAM.
 
@@ -130,7 +130,7 @@ Grace, mercy and peace be to you. I hope you know what conditions passed between
 
 Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 64.]
 
-=== 251. To the Lady #emph[DUNGUEICH.] (65)
+=== 251. To the Lady #emph[DUNGUEICH.]
 
 MADAM.
 
@@ -142,7 +142,7 @@ I long to hear from you, and how you go on with Christ. I am sure that Christ an
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 65.]
 
-=== 252. #emph[To] JONET MACCULLOCH. (66)
+=== 252. #emph[To] JONET MACCULLOCH.
 
 Loving Sister.
 
@@ -154,7 +154,7 @@ Grace, mercy, and peace be to you. Hold on your course, for it may be I will not
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 66.]
 
-=== 253. To his reverend and very dear brother Mr. #emph[GEORGE GILLESPIE.] (78)
+=== 253. To his reverend and very dear brother Mr. #emph[GEORGE GILLESPIE.]
 
 My very Dear Brother.
 
@@ -166,7 +166,7 @@ I received yours. I am still with the Lord. His cross has done what I once thoug
 
 Aberdeen, 9 September 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 78.]
 
-=== 254. To his Reverend and dear Brother Mr. #emph[ROBERT BLAIR.] (172)
+=== 254. To his Reverend and dear Brother Mr. #emph[ROBERT BLAIR.]
 
 Reverend and dear Brother.
 
@@ -178,7 +178,7 @@ The reason you gave for not writing to me affects me much and dashes me, when su
 
 Aberdeen, September 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 172.]
 
-=== 255. To the Lady #emph[CARLETON.] (173)
+=== 255. To the Lady #emph[CARLETON.]
 
 MADAM.
 
@@ -190,7 +190,7 @@ Grace, mercy and peace be to you. My soul longs once again to be among you#super
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 173.]
 
-=== 256. To #emph[WILLIAM RIGG] of Athernie. (60)
+=== 256. To #emph[WILLIAM RIGG] of Athernie.
 
 Much honored and worthy Sir.
 
@@ -202,7 +202,7 @@ Your letter full of complaints, bemoaning your guiltiness, has humbled me. But g
 
 Aberdeen, 10 September 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 60.]
 
-=== 257. To the Lady #emph[CRAIGHALL.] (70)
+=== 257. To the Lady #emph[CRAIGHALL.]
 
 Honorable and Christian Lady.
 

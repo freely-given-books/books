@@ -12,7 +12,7 @@ I longed much to have conferred with you at this time. I am grieved at anything 
 
 Anwoth, August 20, 1633.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 27.]
 
-=== 30. To my Lady #emph[KENMURE.] (17)
+=== 30. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -24,7 +24,7 @@ I determined, and was desirous also, to have seen your #emph[Ladyship,] but beca
 
 Anwoth, November 15, 1633.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 17.]
 
-=== 31. To my Lady #emph[KENMURE.] (18)
+=== 31. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -72,7 +72,7 @@ My old and dearest love in Christ remembered. Know that I have been visiting my 
 
 Anwoth, April 25, 1634.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 31.]
 
-=== 35. To my Lady #emph[KENMURE.] (19)
+=== 35. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -96,7 +96,7 @@ My love in Christ remembered. I hear today that your town is to choose a commiss
 
 Anwoth, May 20.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 30.]
 
-=== 37. To my Lady #emph[KENMURE.] (20)
+=== 37. To my Lady #emph[KENMURE.]
 
 My very Noble and worthy Lady.
 
@@ -120,7 +120,7 @@ My dearest love in Christ remembered. I entreat you, charge your soul to return 
 
 To Anwoth, September 25, 1634.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 32.]
 
-=== 39. To my Lady #emph[KENMURE.] (21)
+=== 39. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -132,7 +132,7 @@ All dutiful obedience in our Lord remembered. I know you are now near one of tho
 
 Anwoth, November 29, 1634.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 21.]
 
-=== 40. To my Lady #emph[KENMURE.] (22)
+=== 40. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -158,7 +158,7 @@ A Postscript. Madam. I had no time to give my advice to your daughter Grizel; yo
 
 Edinburgh.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 34.]
 
-=== 42. To my Lady #emph[KENMURE.] (14)
+=== 42. To my Lady #emph[KENMURE.]
 
 MADAM.
 

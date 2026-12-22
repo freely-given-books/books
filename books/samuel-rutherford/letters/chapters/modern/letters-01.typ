@@ -12,7 +12,7 @@ My love in Christ remembered. I have sent to you your daughter Grizel with Rober
 
 Anwoth, June 6, 1624.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 1.]
 
-=== 2. To a Christian Gentlewoman. (3)
+=== 2. To a Christian Gentlewoman.
 
 MADAM.
 
@@ -24,7 +24,7 @@ My love in Christ remembered to you. I was indeed sorrowful at my departure from
 
 Anwoth, April 23, 1628.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 3.]
 
-=== 3. To the Viscountess of Kenmure. (1)
+=== 3. To the Viscountess of Kenmure.
 
 MADAM.
 
@@ -36,7 +36,7 @@ All dutiful obedience in the Lord remembered. I have heard of your Ladyship’s 
 
 Anwoth, July 27, 1628.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 1.]
 
-=== 4. To the elect and noble Lady my Lady Kenmure. (4)
+=== 4. To the elect and noble Lady my Lady Kenmure.
 
 MADAM.
 
@@ -48,7 +48,7 @@ Saluting your #emph[Ladyship] with grace and mercy from God our Father and from 
 
 Anwoth, January 15, 1629.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 4.]
 
-=== 5. To my Lady #emph[KENMURE.] (5)
+=== 5. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -72,7 +72,7 @@ If ever you would do me a kindness, entreat the Lord for me now, when I am so co
 
 Anwoth, November 17, 1629.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 2.]
 
-=== 7. To my Lady #emph[KENMURE.] (7)
+=== 7. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -120,7 +120,7 @@ I could not get an answer written to your letter until now, because of my wife�
 
 Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 19.]
 
-=== 11. To my Lady #emph[KENMURE.] (8)
+=== 11. To my Lady #emph[KENMURE.]
 
 MADAM.
 

@@ -1,6 +1,6 @@
 == Letters 227–239
 
-=== 227. To my Lord #emph[CRAIGHALL.] (174)
+=== 227. To my Lord #emph[CRAIGHALL.]
 
 My Lord.
 
@@ -12,7 +12,7 @@ I received one letter from your Lordship from C., and another lately from A. B.,
 
 Aberdeen, August 10, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 174.]
 
-=== 228. #emph[To Mr.] JAMES FLEMING. (138)
+=== 228. #emph[To Mr.] JAMES FLEMING.
 
 Reverend and well-beloved in our Lord.
 
@@ -24,7 +24,7 @@ Grace, mercy and peace be to you. I received your letter, which has refreshed me
 
 Aberdeen, August 15, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 138.]
 
-=== 229. #emph[To Mr.] HUGH MACKAIL. (196)
+=== 229. #emph[To Mr.] HUGH MACKAIL.
 
 My very dear Brother.
 
@@ -36,7 +36,7 @@ You know that men may take their sweet fill of the sour #emph[Law] in #emph[Grac
 
 Aberdeen, September 5, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 196.]
 
-=== 230. To the right honorable and Christian Lady, my Lady #emph[KENMURE.] (13)
+=== 230. To the right honorable and Christian Lady, my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -48,7 +48,7 @@ Grace, mercy and peace be to your Ladyship. God be thanked, you are still in pos
 
 Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 13.]
 
-=== 231. To the right honorable my Lord #emph[LINDSAY.] (38)
+=== 231. To the right honorable my Lord #emph[LINDSAY.]
 
 Right honorable and my very good Lord.
 
@@ -60,7 +60,7 @@ Grace, mercy and peace be to your Lordship. Pardon my boldness in expressing mys
 
 Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 38.]
 
-=== 232. To my Lord Boyd. (39)
+=== 232. To my Lord Boyd.
 
 My very honorable and good Lord.
 
@@ -72,7 +72,7 @@ Grace, mercy and peace be to you. I am glad to hear that you, in the morning of 
 
 Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 39.]
 
-=== 233. To his worthy and much honored friend #emph[FULK ELLIS.] (61)
+=== 233. To his worthy and much honored friend #emph[FULK ELLIS.]
 
 Worthy and much honored in our Lord.
 
@@ -84,7 +84,7 @@ Grace, mercy and peace be to you. I am glad of our more than paper acquaintance.
 
 Aberdeen, 7 September 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 61.]
 
-=== 234. #emph[To] JAMES LINDSAY. (62)
+=== 234. #emph[To] JAMES LINDSAY.
 
 Dear Brother.
 
@@ -96,7 +96,7 @@ The constant and daily observing of God’s going along with you, in his coming,
 
 Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 62.]
 
-=== 235. To my Lord #emph[CRAIGHALL.] (67)
+=== 235. To my Lord #emph[CRAIGHALL.]
 
 My Lord.
 
@@ -108,7 +108,7 @@ I cannot interpret your #emph[Lordship’s] contrary tides, and these temptation
 
 Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 67.]
 
-=== 236. #emph[To Mr.] JAMES HAMILTON. (71)
+=== 236. #emph[To Mr.] JAMES HAMILTON.
 
 Reverend and dear Brother.
 
@@ -120,7 +120,7 @@ Peace be to you from God our Father and from our Lord Jesus. I am laid low when 
 
 Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 71.]
 
-=== 237. To the Laird of #emph[GAITGIRTH.] (76)
+=== 237. To the Laird of #emph[GAITGIRTH.]
 
 Much honored Sir.
 
@@ -132,7 +132,7 @@ Grace, mercy and peace be to you. I can do no more than thank you on paper, and 
 
 Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 76.]
 
-=== 238. To the Lady #emph[GAITGIRTH.] (77)
+=== 238. To the Lady #emph[GAITGIRTH.]
 
 Much honored and Christian Lady.
 
@@ -144,7 +144,7 @@ Grace, mercy and peace be to you. I long to hear how it goes with you and your c
 
 Aberdeen, 7 September 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 77.]
 
-=== 239. #emph[To] Mr. MATTHEW MOWAT. (79)
+=== 239. #emph[To] Mr. MATTHEW MOWAT.
 
 Reverend and Dear Brother.
 

@@ -1,6 +1,6 @@
 == Letters 286–292
 
-=== 286. To the Parishioners of #emph[KILMALCOLM.] (2)
+=== 286. To the Parishioners of #emph[KILMALCOLM.]
 
 Worthy and well-beloved in Christ Jesus our Lord.
 
@@ -14,7 +14,7 @@ Grace, mercy and peace be to you#super[+]. Your#super[+] letters could not have 
 
 Anwoth, August 5, 1639.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 2.]
 
-=== 287. To the Viscountess of #emph[KENMURE.] (26)
+=== 287. To the Viscountess of #emph[KENMURE.]
 
 MADAM.
 
@@ -26,7 +26,7 @@ Grace, mercy and peace be to you. I know you are near many comforters, and that 
 
 Kirkcudbright, October 1, 1639.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 26.]
 
-=== 288. To the persecuted Church in Ireland. (27)
+=== 288. To the persecuted Church in Ireland.
 
 Much honored, reverend and dearly beloved in our Lord.
 
@@ -38,7 +38,7 @@ Grace, mercy and peace be to you#super[+] all. I know there are many in this nat
 
 Anwoth, 1639.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 27.]
 
-=== 289. To his reverend and much honored Brother, #emph[Dr. WILLIAM LEIGHTON,] Christ’s prisoner in bonds at London. (28)
+=== 289. To his reverend and much honored Brother, #emph[Dr. WILLIAM LEIGHTON,] Christ’s prisoner in bonds at London.
 
 Reverend and much honored prisoner of hope.
 
@@ -83,7 +83,7 @@ Grace, mercy and peace be to you#super[+], from God our Father and our Lord Jesu
 
 St Andrews, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 29.]
 
-=== 292. For Mistress #emph[PONT,] prisoner at #emph[Dublin.] (30)
+=== 292. For Mistress #emph[PONT,] prisoner at #emph[Dublin.]
 
 Worthy and dear Madam.
 

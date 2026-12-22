@@ -1,6 +1,6 @@
 == Letters 185–198
 
-=== 185. #emph[To] MARION M’NAUGHT. (126)
+=== 185. #emph[To] MARION M’NAUGHT.
 
 Dearly beloved in our Lord Jesus Christ.
 
@@ -12,7 +12,7 @@ Grace, mercy and peace be to you. Few know the heart of a stranger and prisoner.
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 126.]
 
-=== 186. #emph[To] ROBERT STUART. (143)
+=== 186. #emph[To] ROBERT STUART.
 
 My Very dear Brother.
 
@@ -24,7 +24,7 @@ Grace, mercy and peace be to you. You are heartily welcome to my world of suffer
 
 Aberdeen, June 17, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 143.]
 
-=== 187. To the Lady #emph[GAITGIRTH.] (144)
+=== 187. To the Lady #emph[GAITGIRTH.]
 
 MADAM.
 
@@ -36,7 +36,7 @@ Grace, mercy and peace be to you. I long to know how matters stand between Chris
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 144.]
 
-=== 188. #emph[To Mr.] JOHN FERGUSHILL. (145)
+=== 188. #emph[To Mr.] JOHN FERGUSHILL.
 
 Reverend and Dear Brother.
 
@@ -48,7 +48,7 @@ Grace, mercy and peace be to you. My longings and desires for a sight of the new
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 145.]
 
-=== 189. To #emph[JOHN STUART.] Provost of Ayr. (146)
+=== 189. To #emph[JOHN STUART.] Provost of Ayr.
 
 Worthy Sir.
 
@@ -60,7 +60,7 @@ Grace, mercy and peace be to you. I long for the time when I shall see the beaut
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 146.]
 
-=== 190. #emph[To] CARSLUITH. (147)
+=== 190. #emph[To] CARSLUITH.
 
 Much honored Sir.
 
@@ -72,7 +72,7 @@ I long to hear how your soul prospers. I earnestly desire you to examine how mat
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 147.]
 
-=== 191. #emph[To] CASSENCARIE. (148)
+=== 191. #emph[To] CASSENCARIE.
 
 Much honored Sir.
 
@@ -84,7 +84,7 @@ Grace, mercy and peace be to you. I have been too long in writing to you. I am c
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 148.]
 
-=== 192. To the Lady #emph[CARDONESS.] (150)
+=== 192. To the Lady #emph[CARDONESS.]
 
 MADAM.
 
@@ -96,7 +96,7 @@ I beseech you in the Lord Jesus, make more and more of Christ every day, and tes
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 150.]
 
-=== 193. #emph[To] SIBYLLA MACADAM. (151)
+=== 193. #emph[To] SIBYLLA MACADAM.
 
 MADAM.
 
@@ -108,7 +108,7 @@ Grace, mercy and peace be to you. I can bear witness in my bonds that Christ is 
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 151.]
 
-=== 194. #emph[To Mr.] HUGH HENDERSON. (128)
+=== 194. #emph[To Mr.] HUGH HENDERSON.
 
 Reverend and dear Brother.
 
@@ -120,7 +120,7 @@ Who knows but the wind may turn into the west again upon Christ and his desolate
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 128.]
 
-=== 195. #emph[To the Lady] LARGIRIE. (129)
+=== 195. #emph[To the Lady] LARGIRIE.
 
 MADAM.
 
@@ -132,7 +132,7 @@ Grace, mercy and peace be to you. I exhort you in the Lord to go on in your jour
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 129.]
 
-=== 196. To #emph[EARLSTOUN] Younger (130)
+=== 196. To #emph[EARLSTOUN] Younger
 
 Worthy and dearly beloved in the Lord.
 
@@ -144,7 +144,7 @@ Grace, mercy and peace be to you. I long to hear from you. I remain still a pris
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 130.]
 
-=== 197. #emph[To Mr.] WILLIAM DALGLEISH. (131)
+=== 197. #emph[To Mr.] WILLIAM DALGLEISH.
 
 Reverend and dear Brother.
 
@@ -156,7 +156,7 @@ Grace, mercy and peace be to you. I received your letter. I bless our high and o
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 131.]
 
-=== 198. To the Laird of #emph[CALLY.] (132)
+=== 198. To the Laird of #emph[CALLY.]
 
 Much honored Sir.
 

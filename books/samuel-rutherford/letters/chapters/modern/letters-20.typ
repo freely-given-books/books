@@ -1,6 +1,6 @@
 == Letters 293–307
 
-=== 293. #emph[To Mr.] JAMES WILSON. (31)
+=== 293. #emph[To Mr.] JAMES WILSON.
 
 Dear Brother
 
@@ -12,7 +12,7 @@ Grace, mercy and peace be multiplied upon you. I bless our rich and only wise Lo
 
 St Andrews, January 8, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 31.]
 
-=== 294. To my Lady #emph[BOYD.] (32)
+=== 294. To my Lady #emph[BOYD.]
 
 MADAM.
 
@@ -24,7 +24,7 @@ I received your Ladyship’s letter, but because I was continually going through
 
 St Andrews.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 32.]
 
-=== 295. To his very dear friend #emph[JOHN FENWICK.] (33)
+=== 295. To his very dear friend #emph[JOHN FENWICK.]
 
 Much honored and dear friend.
 
@@ -36,7 +36,7 @@ Grace, mercy and peace be to you. The necessary hindrances of my calling have ke
 
 St Andrews, February 13, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 33.]
 
-=== 296. To the much honored #emph[PETER STIRLING.] (34)
+=== 296. To the much honored #emph[PETER STIRLING.]
 
 Much honored and worthy Sir.
 
@@ -48,7 +48,7 @@ I received yours, and cannot but be ashamed that mistaken love has brought me in
 
 St Andrews, March 6, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 34.]
 
-=== 297. To the Lady #emph[FINGASK.] (35)
+=== 297. To the Lady #emph[FINGASK.]
 
 MADAM.
 
@@ -60,7 +60,7 @@ Grace, mercy and peace be to you. Though we are not acquainted, yet at the desir
 
 St Andrews, March 27, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 35.]
 
-=== 298. To his reverend and dear Brother Mr. #emph[DAVID DICKSON.] (36)
+=== 298. To his reverend and dear Brother Mr. #emph[DAVID DICKSON.]
 
 Reverend and dear Brother.
 
@@ -72,7 +72,7 @@ You look like the house of which you are a branch: the Cross is a part of the li
 
 St Andrews, May 28, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 36.]
 
-=== 299. To my Lady BOYD. (37)
+=== 299. To my Lady BOYD.
 
 MADAM.
 
@@ -84,7 +84,7 @@ Grace, mercy and peace be to you. Do not impute it to a disrespectful forgetfuln
 
 St Andrews, October 15, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 37.]
 
-=== 300. #emph[To] AGNES MACMATH. (38)
+=== 300. #emph[To] AGNES MACMATH.
 
 Dear Sister.
 
@@ -96,7 +96,7 @@ If our Lord has taken away your child, your lease of him has expired; and seeing
 
 St Andrews, October 15, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 38.]
 
-=== 301. #emph[To Mr.] MATTHEW MOWAT. (39)
+=== 301. #emph[To Mr.] MATTHEW MOWAT.
 
 Reverend and dear Brother.
 
@@ -108,7 +108,7 @@ What am I to answer you? Alas! my books are all bare and show me little of God. 
 
 St Andrews, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 39.]
 
-=== 302. To my Lady #emph[KENMURE.] (40)
+=== 302. To my Lady #emph[KENMURE.]
 
 MADAM.
 

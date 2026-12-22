@@ -1,6 +1,6 @@
 == Letters 258–275
 
-=== 258. To the right honorable, my Lord #emph[LOUDOUN.] (75)
+=== 258. To the right honorable, my Lord #emph[LOUDOUN.]
 
 Right Honorable.
 
@@ -12,7 +12,7 @@ Grace, mercy and peace be to your Lordship. I rejoice exceedingly to hear that y
 
 Aberdeen, September 10, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 75.]
 
-=== 259. #emph[To Mr.] DAVID DICKSON. (73)
+=== 259. #emph[To Mr.] DAVID DICKSON.
 
 Reverend and well-beloved brother in the Lord.
 
@@ -24,7 +24,7 @@ I bless the Lord, who has so wonderfully stopped the progress of that lawless pr
 
 Aberdeen, September 11, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 73.]
 
-=== 260. #emph[To] ALEXANDER GORDON #emph[of Earlstoun.] (82)
+=== 260. #emph[To] ALEXANDER GORDON #emph[of Earlstoun.]
 
 Much honored Sir.
 
@@ -36,7 +36,7 @@ Although I would have been glad to see you, yet seeing our Lord has been pleased
 
 Aberdeen, September 12, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 82.]
 
-=== 261. To the Lady #emph[KILCONQUHAR.] (69)
+=== 261. To the Lady #emph[KILCONQUHAR.]
 
 MADAM.
 
@@ -48,7 +48,7 @@ Grace, mercy and peace be to you. I received your letter. I am heartily glad tha
 
 Aberdeen, September 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 69.]
 
-=== 262. #emph[To] ROBERT LENNOX #emph[of Disdove.] (83)
+=== 262. #emph[To] ROBERT LENNOX #emph[of Disdove.]
 
 Worthy and dear Brother.
 
@@ -60,7 +60,7 @@ I do not forget you in my bonds. I know you are looking to Christ, and I beseech
 
 Aberdeen, September 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 83.]
 
-=== 263. #emph[To] MARION M’NAUGHT. (84)
+=== 263. #emph[To] MARION M’NAUGHT.
 
 Dearest in our Lord Jesus.
 
@@ -72,7 +72,7 @@ Count it your honor that Christ has begun with you, to refine you first. “Do n
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 84.]
 
-=== 264. #emph[To] THOMAS CORBET. (85)
+=== 264. #emph[To] THOMAS CORBET.
 
 Dear friend.
 
@@ -84,7 +84,7 @@ I do not forget you. It shall be my joy that you follow after Christ until you f
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 85.]
 
-=== 265. #emph[To] Mr. GEORGE DUNBAR. (72)
+=== 265. #emph[To] Mr. GEORGE DUNBAR.
 
 Reverend and Dearly beloved in the Lord.
 
@@ -96,7 +96,7 @@ Grace, mercy and peace be to you. Because your words have strengthened many, I w
 
 Aberdeen, September 17, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 72.]
 
-=== 266. To #emph[JOHN FLEMING] Bailie of Leith. (157)
+=== 266. To #emph[JOHN FLEMING] Bailie of Leith.
 
 Worthy Sir.
 
@@ -108,7 +108,7 @@ Grace, mercy and peace be to you. The Lord has brought me safe to this strange t
 
 Aberdeen, September 20, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 157.]
 
-=== 267. To #emph[WILLIAM GLENDINNING.] Bailie of Kirkcudbright. (158)
+=== 267. To #emph[WILLIAM GLENDINNING.] Bailie of Kirkcudbright.
 
 Worthy Sir.
 
@@ -120,7 +120,7 @@ Grace, mercy and peace be to you. I am well, honor be to God, and as well as a r
 
 Aberdeen, September 21, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 158.]
 
-=== 268. To the Earl of Cassillis. (63)
+=== 268. To the Earl of Cassillis.
 
 My very honorable and Noble Lord.
 
@@ -132,7 +132,7 @@ Grace, mercy and peace be to your Lordship. Pardon me for expressing my earnest 
 
 Aberdeen, September 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 63.]
 
-=== 269. To his Parishioners at Anwoth. (149)
+=== 269. To his Parishioners at Anwoth.
 
 Dearly beloved in our Lord.
 
@@ -144,7 +144,7 @@ Grace, mercy and peace from God our Father and from our Lord Jesus Christ be mul
 
 Aberdeen, September 23, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 149.]
 
-=== 270. To the Lady Busbie. (54)
+=== 270. To the Lady Busbie.
 
 MADAM.
 
@@ -156,7 +156,7 @@ Although we are not acquainted, yet because we are the Father’s children, I th
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 54.]
 
-=== 271. To #emph[EARLSTOUN] Younger. (160)
+=== 271. To #emph[EARLSTOUN] Younger.
 
 Much Honored Sir.
 
@@ -168,7 +168,7 @@ Grace, mercy and peace be to you. I am well; Christ triumphs in me, blessed be h
 
 Aberdeen, September 22, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 160.]
 
-=== 272. #emph[To] JOHN GORDON. (161)
+=== 272. #emph[To] JOHN GORDON.
 
 Worthy and dear Brother.
 
@@ -180,7 +180,7 @@ Grace, mercy and peace be to you. I have been too long in writing to you, but a 
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 161.]
 
-=== 273. To #emph[WILLIAM RIGG] of Athernie. (68)
+=== 273. To #emph[WILLIAM RIGG] of Athernie.
 
 Worthy and much honored Sir.
 
@@ -192,7 +192,7 @@ Grace, mercy and peace be to you. How sad a prisoner I would be, if I did not kn
 
 Aberdeen, September 30, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 68.]
 
-=== 274. #emph[To] JAMES MURRAY. (163)
+=== 274. #emph[To] JAMES MURRAY.
 
 Dear Brother.
 
@@ -204,7 +204,7 @@ I received your letter. I am in good health of body, but far better in my soul. 
 
 Aberdeen, November 21, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 163.]
 
-=== 275. #emph[To Mr.] JOHN FERGUSHILL. (166)
+=== 275. #emph[To Mr.] JOHN FERGUSHILL.
 
 Reverend and well-beloved in our Lord Jesus.
 

@@ -163,7 +163,7 @@
 // alone at a page's top; spacing set so it falls well (page-fit skill)
 // by letter: 154, 162, 163
 #{
-  let fit = ("7": (110%, 0.005em), "15": (120%, 0.015em), "16": (120%, 0.005em),)
+  let fit = ("7": (110%, 0.005em), "15": it => { set text(spacing: 120%, tracking: 0.015em); set par(linebreaks: "simple"); it }, "16": (120%, 0.005em),)
   for (i, s) in read("chapters/modern/letters-09.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)

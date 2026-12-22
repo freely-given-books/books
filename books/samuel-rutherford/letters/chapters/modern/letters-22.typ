@@ -1,6 +1,6 @@
 == Letters 326–342
 
-=== 326. To Mistress #emph[GILLESPIE.] (56)
+=== 326. To Mistress #emph[GILLESPIE.]
 
 Dear Sister.
 
@@ -24,7 +24,7 @@ I am sorry that your Lordship should be offended at any sinister misinformation 
 
 St Andrews, #emph[December 24, 1649].#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), from the original among the Balcarras Papers (vol. ix, no. 135, Advocates’ Library).]
 
-=== 328. To the worthy and much honored Colonel #emph[G. KER.] (57)
+=== 328. To the worthy and much honored Colonel #emph[G. KER.]
 
 Much honored and truly worthy.
 
@@ -36,7 +36,7 @@ I hope I shall not need to show you that you are in greater danger from yourself
 
 St Andrews, August 10, 1650.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 57.]
 
-=== 329. To the worthy and much honored, Colonel #emph[G. KER.] (58)
+=== 329. To the worthy and much honored, Colonel #emph[G. KER.]
 
 Much honored and worthy Sir.
 
@@ -60,7 +60,7 @@ I did not dream of such shortness of breath, and fainting in the way toward our 
 
 St Andrews.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 66.]
 
-=== 331. To the worthy and much honored Colonel #emph[G. KER.] (59)
+=== 331. To the worthy and much honored Colonel #emph[G. KER.]
 
 Much honored and worthy Sir.
 
@@ -72,7 +72,7 @@ It is worth considering that the Lord may, and often does, call to a work and ye
 
 Perth, 23 November 1650.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 59.]
 
-=== 332. To the much honored and truly worthy, Colonel #emph[G. KER.] Hab 2:3-4. (61)
+=== 332. To the much honored and truly worthy, Colonel #emph[G. KER.] Hab 2:3-4.
 
 Much honored and worthy Sir.
 
@@ -84,7 +84,7 @@ Your chains now shine as much for Christ, the cause being his, as your sword was
 
 St Andrews, January 7, 1651.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 61.]
 
-=== 333. To the much honored and truly worthy, Colonel #emph[G. KER.] (62)
+=== 333. To the much honored and truly worthy, Colonel #emph[G. KER.]
 
 Much honored and worthy Sir.
 
@@ -96,7 +96,7 @@ I have heard of your continued captivity in #emph[England] as well as in this af
 
 St Andrews, May 14, 1651.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 62.]
 
-=== 334. To the worthy and much honored, Colonel #emph[G. KER.] (60)
+=== 334. To the worthy and much honored, Colonel #emph[G. KER.]
 
 Much honored and worthy Sir.
 
@@ -108,7 +108,7 @@ I do not know why the people of God should not take notice of the bonds of anyon
 
 Edinburgh, May 18, 1651.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 60.]
 
-=== 335. To my Lady #emph[KENMURE.] (63)
+=== 335. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -180,7 +180,7 @@ The Lord be with your#super[+] spirit.
 
 St Andrews, #emph[March 23, 1653].#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), from the original among the Wodrow manuscripts (vol. xxix, 4to, no. 66).]
 
-=== 341. To my Lady #emph[KENMURE.] (64)
+=== 341. To my Lady #emph[KENMURE.]
 
 MADAM.
 

@@ -1,6 +1,6 @@
 == Letters 148–165
 
-=== 148. To the Lady #emph[HALLIHILL.] (37)
+=== 148. To the Lady #emph[HALLIHILL.]
 
 Dear and Christian Lady, grace, mercy and peace be to you. I have longed much to write to your Ladyship; but now, the Lord offering a fit occasion, I would not fail to do it. I cannot but acquaint your Ladyship with the kind dealing of Christ with my soul in this house of my pilgrimage, that your Ladyship may know Christ is as good as he is called. For at my first entry into this trial (being cast down and troubled with accusations and suspicions of his love, whose name and testimony I now bear in my bonds), I feared nothing more than that I was cast over the wall of the vineyard as a dry tree. But blessed be his great name, the dry tree was in the fire and was not burnt; his dew came down and revived the root of a withered plant; and now he has come again with joy, and has been pleased to feast his exiled and afflicted prisoner with the joy of his consolations. Now I weep, but am not sad; I am chastened, but I do not die; I have loss, but I lack nothing. This water cannot drown me, this fire cannot burn me, because of the goodwill of him who dwelt in the bush. The worst things of Christ, his reproaches, his cross, are better than Egypt’s treasures. He has opened his door and taken into his house of wine a poor sinner, and has left me so sick with love for my Lord Jesus that, if heaven were at my disposal, I would give it for Christ, and would not be content to go to heaven unless I were persuaded Christ were there. I would not give nor exchange my bonds for the prelates’ velvets, nor my prison for their coaches, nor my sighs for all the world’s laughter. This clay idol, the world, has no great favor in my soul. Christ has come and run away to heaven with my heart and my love, so that neither heart nor love is mine. I pray God that Christ may keep both, with no right of redemption. In my estimation, as I am now disposed, if my part of this world’s clay were auctioned and sold, I would think it dear at a drink of water. #emph[I] see Christ’s love is so kingly that it will not endure an equal; it must have a throne all alone in the soul. And I see that apples beguile children, although they are worm-eaten: the moth-eaten pleasures of this present world make children believe ten is a hundred, and yet all that are here are only shadows. If they would draw aside the curtain that is hung between them and Christ, they would think themselves fools who have so long ignored the Son of God. I seek no more, next to heaven, than that he may be glorified in a prisoner of Christ, and that on my behalf many would praise his high and glorious name, who hears the sighing of the prisoner. Remember my service to the Laird your husband, and to your son, my acquaintance. I wish Christ had his young love, and that in the morning he would set out on the way to seek what this world does not know, and therefore does not seek. The grace of our Lord Jesus Christ be with you.
 
@@ -10,7 +10,7 @@ Dear and Christian Lady, grace, mercy and peace be to you. I have longed much to
 
 Aberdeen, March 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 37.]
 
-=== 149. To the much honored #emph[JOHN OSBURN,] Provost of Ayr. (43)
+=== 149. To the much honored #emph[JOHN OSBURN,] Provost of Ayr.
 
 Much honored Sir,
 
@@ -22,7 +22,7 @@ Grace, mercy and peace be to you. Upon our small acquaintance, and the good repo
 
 Aberdeen, March 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 43.]
 
-=== 150. To his loving friend #emph[JOHN HENDERSON.] (103)
+=== 150. To his loving friend #emph[JOHN HENDERSON.]
 
 Loving friend.
 
@@ -34,7 +34,7 @@ Continue in the love of Christ and the doctrine which I taught you faithfully an
 
 Aberdeen, March 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 103.]
 
-=== 151. #emph[To] JOHN MEINE. (116)
+=== 151. #emph[To] JOHN MEINE.
 
 Dear Brother.
 
@@ -46,7 +46,7 @@ Grace, mercy and peace be to you. I wonder that you did not send me an answer to
 
 Aberdeen, March 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 116.]
 
-=== 152. #emph[To Mr.] THOMAS GARVEN. (117)
+=== 152. #emph[To Mr.] THOMAS GARVEN.
 
 Reverend and dear Brother.
 
@@ -58,7 +58,7 @@ I bless you for your letter; it was a shower on the new-mown grass. The Lord has
 
 Aberdeen, March 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 117.]
 
-=== 153. #emph[To] BETHAIA AIRD. (118)
+=== 153. #emph[To] BETHAIA AIRD.
 
 Worthy Sister.
 
@@ -70,7 +70,7 @@ Grace, mercy and peace be to you. I know you desire news from my prison, and I s
 
 Aberdeen, March 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 118.]
 
-=== 154. #emph[To] ALEXANDER GORDON #emph[Of Knockgray.] (119)
+=== 154. #emph[To] ALEXANDER GORDON #emph[Of Knockgray.]
 
 Dear Brother.
 
@@ -82,7 +82,7 @@ I do not have leisure to write to you. Christ’s ways were known to you long be
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 119.]
 
-=== 155. #emph[To] GRIZZEL FULLERTON. (176)
+=== 155. #emph[To] GRIZZEL FULLERTON.
 
 Dear Sister.
 
@@ -94,7 +94,7 @@ I exhort you in the Lord to seek your #emph[one thing, Mary’s] good part, that
 
 Aberdeen, March 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 176.]
 
-=== 156. #emph[To] PATRICK CARSEN. (177)
+=== 156. #emph[To] PATRICK CARSEN.
 
 Dear and loving friend.
 
@@ -106,7 +106,7 @@ I cannot but, upon the opportunity of a bearer, exhort you to surrender the love
 
 Aberdeen, March 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 177.]
 
-=== 157. #emph[To] CARLETON. (193)
+=== 157. #emph[To] CARLETON.
 
 Much honored Sir.
 
@@ -118,7 +118,7 @@ I will not attribute your not writing to me to forgetfulness. However, I have On
 
 Aberdeen, March 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 193.]
 
-=== 158. To the Lady #emph[BUSBIE.] (194)
+=== 158. To the Lady #emph[BUSBIE.]
 
 MADAM.
 
@@ -130,7 +130,7 @@ I know you are thinking at times about what Christ is doing in Zion, and that th
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 194.]
 
-=== 159. #emph[To] JOHN FLEMING, #emph[Bailie of Leith] (120)
+=== 159. #emph[To] JOHN FLEMING, #emph[Bailie of Leith]
 
 Worthy and dearly beloved in the Lord.
 
@@ -142,7 +142,7 @@ Grace, mercy and peace be to you. I received your letter. I wish I could satisfy
 
 Aberdeen, March 15, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 120.]
 
-=== 160. To #emph[ALEXANDER GORDON,] Of Earlstoun. (122)
+=== 160. To #emph[ALEXANDER GORDON,] Of Earlstoun.
 
 Much honored and worthy Sir.
 
@@ -154,7 +154,7 @@ Grace, mercy and peace be to you. I long to hear from you. I have received few l
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 122.]
 
-=== 161. To #emph[JOHN STUART.] Provost of Ayr, now in Ireland. (51)
+=== 161. To #emph[JOHN STUART.] Provost of Ayr, now in Ireland.
 
 Much honored Sir.
 
@@ -166,7 +166,7 @@ Grace, mercy and peace be to you. I long to hear from you, being now removed fro
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 51.]
 
-=== 162. To #emph[JOHN STUART] Provost of Ayr. (52)
+=== 162. To #emph[JOHN STUART] Provost of Ayr.
 
 Much honored and Dearest in Christ.
 
@@ -178,7 +178,7 @@ Grace, mercy and peace from God our father and from our Lord Jesus Christ be upo
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 52.]
 
-=== 163. To #emph[JOHN STUART.] Provost of Ayr. (53)
+=== 163. To #emph[JOHN STUART.] Provost of Ayr.
 
 Worthy and dearly beloved in our Lord.
 
@@ -190,7 +190,7 @@ Grace, mercy and peace be to you. I was refreshed and comforted by your letter. 
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 53.]
 
-=== 164. #emph[To] NINIAN MURE. (55)
+=== 164. #emph[To] NINIAN MURE.
 
 Loving friend.
 
@@ -202,7 +202,7 @@ I received your letter. I entreat you, now in the morning of your life, seek the
 
 Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 55.]
 
-=== 165. #emph[To Mr.] THOMAS GARVEN. (56)
+=== 165. #emph[To Mr.] THOMAS GARVEN.
 
 Reverend and Dear Brother.
 

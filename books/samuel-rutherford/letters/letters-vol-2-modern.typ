@@ -118,9 +118,9 @@
 #metadata[Letters 258–275] <short>
 // page fit: a letter heading at a page's foot, a short chapter end, a note apart or a letter's closing
 // alone at a page's top; spacing set so it falls well (page-fit skill)
-// by letter: 265, 267, 270, 258, 259, 266, 268, 269
+// by letter: 265, 267, 270, 258, 259, 266, 268, 269, 260
 #{
-  let fit = ("1": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "2": (124%, 0em), "8": (120%, 0.02em), "9": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "10": it => { set text(spacing: 120%, tracking: 0em); set par(linebreaks: "simple"); it }, "11": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "12": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "13": (110%, 0.01em),)
+  let fit = ("1": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "2": (124%, 0em), "3": it => { set text(spacing: 100%, tracking: 0em); set par(linebreaks: "simple"); it }, "8": (120%, 0.02em), "9": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "10": it => { set text(spacing: 120%, tracking: 0em); set par(linebreaks: "simple"); it }, "11": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "12": it => { set text(spacing: 120%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "13": (110%, 0.01em),)
   for (i, s) in read("chapters/modern/letters-17.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
@@ -191,7 +191,7 @@
 // by letter: 311, 312, 313, 314, 315, 316, 317, 319, 324, 308, 310
 #{
   set text(spacing: 115%, tracking: 0em)
-  let fit = ("1": it => { set text(spacing: 130%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "3": (130%, 0.02em), "4": (130%, 0.02em), "5": (115%, 0.015em), "6": (124%, 0em), "7": (115%, 0.015em), "8": (120%, 0.02em), "9": (105%, 0em), "10": (115%, 0.015em), "12": (100%, -0.01em), "17": (110%, 0.01em),)
+  let fit = ("1": it => { set text(spacing: 130%, tracking: 0.02em); set par(linebreaks: "simple"); it }, "3": (130%, 0.02em), "4": (130%, 0.02em), "5": (115%, 0.015em), "6": (124%, 0em), "7": (115%, 0.015em), "8": it => { set text(spacing: 120%, tracking: 0.02em, costs: (runt: 0%,)); it }, "9": (105%, 0em), "10": (115%, 0.015em), "12": (100%, -0.01em), "17": (110%, 0.01em),)
   for (i, s) in read("chapters/modern/letters-21.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)
@@ -209,7 +209,7 @@
 // by letter: 329, 337, 336, 339, 338
 #{
   set text(spacing: 105%, tracking: 0em)
-  let fit = ("4": (120%, 0.015em), "11": (120%, 0.015em), "12": (110%, 0.01em), "13": it => { set text(spacing: 105%, tracking: 0em); set par(linebreaks: "simple"); it }, "14": (110%, 0.005em),)
+  let fit = ("4": (120%, 0.015em), "11": (120%, 0.015em), "12": it => { set text(spacing: 110%, tracking: 0.01em); set par(linebreaks: "simple"); it }, "13": it => { set text(spacing: 105%, tracking: 0em); set par(linebreaks: "simple"); it }, "14": it => { set text(spacing: 110%, tracking: 0.005em); set par(linebreaks: "simple"); it },)
   for (i, s) in read("chapters/modern/letters-22.typ").split("\n=== ").enumerate() {
     let src = if i == 0 { s } else { "=== " + s }
     let f = fit.at(str(i), default: none)

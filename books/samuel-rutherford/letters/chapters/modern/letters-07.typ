@@ -1,6 +1,6 @@
 == Letters 101–120
 
-=== 101. #emph[To] JONET MACCULLOCH. (170)
+=== 101. #emph[To] JONET MACCULLOCH.
 
 Dear Sister.
 
@@ -12,7 +12,7 @@ Grace, mercy and peace be to you. I long to hear how your soul prospers. I am as
 
 Aberdeen, February 20, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 170.]
 
-=== 102. To #emph[ALEXANDER GORDON.] Of Knockgray. (110)
+=== 102. To #emph[ALEXANDER GORDON.] Of Knockgray.
 
 Dear Brother.
 
@@ -24,7 +24,7 @@ Grace, mercy and peace be to you. I long to hear how your soul prospers; I expec
 
 Aberdeen, February 23, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 110.]
 
-=== 103. #emph[To the Lady] CARDONESS ELDER. (180)
+=== 103. #emph[To the Lady] CARDONESS ELDER.
 
 Worthy and well-beloved in the Lord
 
@@ -36,7 +36,7 @@ Grace, mercy and peace be to you. I long to hear from you on paper, that I may k
 
 Aberdeen, March 6, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 180.]
 
-=== 104. To the right honorable and Christian Lady, my Lady #emph[VISCOUNTESS of KENMURE] (11)
+=== 104. To the right honorable and Christian Lady, my Lady #emph[VISCOUNTESS of KENMURE]
 
 MADAM.
 
@@ -48,7 +48,7 @@ Grace, mercy and peace to you. I am refreshed by your letter. The right hand of 
 
 Aberdeen, #emph[March] 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 11.]
 
-=== 105. To a Gentlewoman upon the death of her husband. (200)
+=== 105. To a Gentlewoman upon the death of her husband.
 
 MADAM.
 
@@ -60,7 +60,7 @@ Grace, mercy and peace be to you. I cannot but rejoice, and also be grieved, at 
 
 Aberdeen, March 7, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 200.]
 
-=== 106. To the right honorable and Christian Lady, my Lady #emph[KENMURE.] (12)
+=== 106. To the right honorable and Christian Lady, my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -72,7 +72,7 @@ Upon the opportunity offered by this worthy bearer, I could not neglect to answe
 
 Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 12.]
 
-=== 107. To the right honorable and Christian Lady, my Lady #emph[BOYD.] (15)
+=== 107. To the right honorable and Christian Lady, my Lady #emph[BOYD.]
 
 MADAM.
 
@@ -84,7 +84,7 @@ Grace, mercy and peace be to you, from God our Father, and from our Lord Jesus C
 
 Aberdeen, March 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 15.]
 
-=== 108. To the Lady Kaskeberry. (31)
+=== 108. To the Lady Kaskeberry.
 
 MADAM.
 
@@ -96,7 +96,7 @@ Grace, mercy and peace be to you. I long to hear how your Ladyship is. I do not 
 
 Aberdeen, March 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 31.]
 
-=== 109. To the Lady Earlstoun. (33)
+=== 109. To the Lady Earlstoun.
 
 MADAM.
 
@@ -108,7 +108,7 @@ Grace, mercy and peace be to you. I long to hear how your soul prospers. I exhor
 
 Aberdeen, March 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 33.]
 
-=== 110. To his Reverend and Dear Brother, #emph[Mr. DAVID DICKSON.] (92)
+=== 110. To his Reverend and Dear Brother, #emph[Mr. DAVID DICKSON.]
 
 Reverend and dearest Brother.
 
@@ -120,7 +120,7 @@ What joy have I outside heaven’s gates but that my Lord Jesus be glorified in 
 
 Aberdeen, March 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 92.]
 
-=== 111. #emph[To] JEAN BROWN. (100)
+=== 111. #emph[To] JEAN BROWN.
 
 Well-beloved and dear Sister.
 
@@ -132,7 +132,7 @@ Grace, mercy and peace be to you. I received your letter, which I esteem an evid
 
 Aberdeen, March 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 100.]
 
-=== 112. #emph[To Mr.] JOHN FERGUSHILL. (101)
+=== 112. #emph[To Mr.] JOHN FERGUSHILL.
 
 Reverend and well-beloved in the Lord.
 
@@ -144,7 +144,7 @@ I was refreshed by your letter. I am sorry for that lingering and long-lasting t
 
 Aberdeen, March 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 101.]
 
-=== 113. To his reverend and dear Brother, #emph[Mr. ROBERT DOUGLAS.] (102)
+=== 113. To his reverend and dear Brother, #emph[Mr. ROBERT DOUGLAS.]
 
 My very reverend and dear Brother.
 
@@ -156,7 +156,7 @@ Grace, mercy and peace be to you. I long to see you on paper. I cannot but write
 
 Aberdeen, March 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 102.]
 
-=== 114. To the Much honored #emph[WILLIAM RIGG] of Athernie. (93)
+=== 114. To the Much honored #emph[WILLIAM RIGG] of Athernie.
 
 Much honored Sir.
 
@@ -168,7 +168,7 @@ Grace, mercy and peace be to you. I received your long-looked-for and short lett
 
 Aberdeen, March 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 93.]
 
-=== 115. #emph[To Mr.] ALEXANDER HENDERSON. (16)
+=== 115. #emph[To Mr.] ALEXANDER HENDERSON.
 
 My reverend and dear Brother.
 
@@ -180,7 +180,7 @@ I received your letters. They are like apples of gold to me; for with my sweet f
 
 Aberdeen, March 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 16.]
 
-=== 116. To the right honorable my Lord #emph[LOUDOUN.] (17)
+=== 116. To the right honorable my Lord #emph[LOUDOUN.]
 
 My very noble and honorable Lord, grace, mercy and peace be to you. I make bold to write to your Lordship, that you may know that the honorable cause you are graced to profess is Christ’s own truth. You are many ways blessed by God, who has taken it upon you to come out into the streets with Christ on your forehead, when so many are ashamed of him and hide him (as it were) under their cloak, as if he were a stolen Christ. If this faithless generation (and especially the nobles of this kingdom) did not think Christ dear wares, and religion expensive, hazardous and dangerous, they would not slip away from his cause as they do, and stand looking on with their hands folded behind their backs, while rascals are running away with the spoil of Zion on their backs, and the boards of the Son of God’s tabernacle. Law and justice are to be had by anyone, especially for money and influence; but Christ can get no law, cheap or dear. It would be the glory and honor of you#super[+] who are the nobles of this land to plead for your#super[+] wronged Bridegroom and his oppressed Spouse, as far as zeal and standing law will go with you#super[+]. Your#super[+] usual logic, from the outcome #emph[(that it will do no good)] to the cause #emph[(and therefore silence is best, until the Lord puts to his own hand)], is not (with reverence to your Lordship’s learning) worth a straw. Events are God’s. Let us do, and not plead against God’s office; let him sit at his own helm, who governs all events. It is not a good course to complain that we cannot get a providence of gold, when our laziness, cold zeal, temporizing and faithless fearfulness spoil good providence. Your Lordship will pardon me: I am not of the mind that tumults or arms are the way to put Christ on his throne, or that Christ will be served and truth vindicated only by the arm of flesh and blood. No; Christ does his work with less noise than with garments rolled in blood. But I wish the zeal of God were in the nobles, to do their part for Christ. And I must be pardoned for writing this to your Lordship: I cannot, I dare not, but speak to others of what God has done to the soul of his poor, afflicted, exiled prisoner. His comfort is more than I ever knew before. He has sealed the honorable cause I now suffer for, and I shall not believe that Christ will put his #emph[Amen] and ring upon an imagination. He has made all his promises good to me, and has filled up all the blanks with his own hand. I would not exchange my bonds for the plastered joy of this whole world. It has pleased him to make a sinner like me a regular banqueter in his house of wine, with that royal, princely One, Christ Jesus. O what weighing! O what counting is in his love! How sweet he must be, when that black and burdensome tree, his own cross, is so perfumed with joy and gladness! O for help to lift him up by praises on his royal throne! I seek no more but that his name may be spread far and wide in me, that much good may be spoken of Christ on my behalf. This being done, my losses, place, stipend, reputation, ease and liberty shall all be made up to my full contentment and joy of heart. I am confident your Lordship will go on in the strength of the Lord, and keep Christ and acknowledge him, that he may read your name publicly before men and angels. I entreat your Lordship to exhort and encourage that nobleman your Chief to do the same. But I am sorry that many of you#super[+] find a new wisdom, which does not deserve such a name; it would be better for men to see to it that their wisdom is holy and their holiness wise. I must be bold to ask your Lordship to add to your former favors to me (for which your Lordship has a prisoner’s blessing and prayers) this: that you would be pleased to befriend my brother, now suffering for the same cause. For he is to live near your Lordship’s lands; your Lordship’s word and favor may help him. So, commending your Lordship to the saving grace and tender mercy of Christ Jesus our Lord, I rest.
 
@@ -190,7 +190,7 @@ My very noble and honorable Lord, grace, mercy and peace be to you. I make bold 
 
 Aberdeen, March 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 17.]
 
-=== 117. To Mr. #emph[WILLIAM DALGLEISH,] Minister of the Gospel. (18)
+=== 117. To Mr. #emph[WILLIAM DALGLEISH,] Minister of the Gospel.
 
 Reverend and Dear Brother,
 
@@ -202,7 +202,7 @@ Grace, mercy and peace be to you. I am well; my Lord Jesus is kinder to me than 
 
 Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 18.]
 
-=== 118. To Mr. #emph[HUGH MACKAIL,] Minister of the Gospel. (19)
+=== 118. To Mr. #emph[HUGH MACKAIL,] Minister of the Gospel.
 
 Reverend and Dear Brother.
 
@@ -214,7 +214,7 @@ I bless you for your letter. He has come down like rain upon the mown grass; he 
 
 Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 19.]
 
-=== 119. #emph[To Mr.] DAVID DICKSON. (21)
+=== 119. #emph[To Mr.] DAVID DICKSON.
 
 Reverend and Dear Brother.
 
@@ -226,7 +226,7 @@ Grace, mercy and peace be to you. I find great men, especially old friends, shy 
 
 Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 21.]
 
-=== 120. #emph[To] Mr. MATTHEW MOWAT. (22)
+=== 120. #emph[To] Mr. MATTHEW MOWAT.
 
 Reverend and dear brother, I am a man very much misjudged: if others knew how poor my capital is, they would think of someone like me only with compassion; for I am like one kept under a strict guardian. I would have more than my guardian allows me; but it is good that a child’s wit is not the rule that governs my Lord Jesus. Let him give what he will, it shall always be above merit, and above my ability to gain with it. I would not wish a better capital (until heaven is my capital) than to live on credit at Christ’s hands, borrowing daily. Surely that running-over love, that vast, huge, boundless love of Christ (in which there is counting enough for man and angel), is the only thing I would most gladly have to do with. He knows I have little but the love of that love, and that I shall be happy even if I never get another heaven, but only an eternal, lasting feast of that love. But though my wishes are poor, he is not poor: Christ is dropping sweetness in all the seasons of the year; if I had vessels, I might fill them. But my old, split, holed and leaking dish, even when I am at the well, can bring little away. Nothing but glory will make our leaking and cracked vessels tight and firm. Alas, I have spilled more of Christ’s grace, love, faith, humility and godly sorrow than I have brought with me. How little of the sea can a child carry in his hand! As little can I take away of my great sea, my boundless and running-over Christ Jesus. I have not hit upon the right way of putting Christ in the bank and making myself rich with him. My mismanagement and childish trading with that matchless pearl, that jewel of heaven, the jewel of the Father’s delights, has put me to a great loss. O that he would take me and my capital on loan, and put his name on all my bonds, and make himself heir to the poor, mean portion I have, and be accountable for the talent himself! Gladly would I put Christ in my place, to manage all, and let me be only a servant to run errands and do as he directs. Let me be his heir under legal restraint: Lord Jesus, take charge of me in my minority, and let him win a ward’s blessing. Oh, how I would rejoice to have this work of my salvation legally fastened upon Christ! A counter-bond from my Lord Jesus, that it should be delivered to the Orphan, would be my happiness. Dependence on Christ would be my surest way; if Christ were my foundation, I would be sure enough. I thought managing grace had been no art; I thought it would come by willing. But I would spoil my own heaven yet, if I had not burdened Christ with #emph[All:] I only lend my bare name to the sweet covenant; Christ, behind and before and on either side, makes all sure. God will not take an Arminian surety, #emph[Freewill,] a weathercock turning at a serpent’s tongue, a guardian who overturned our father Adam for us, and brought down the house, and sold the land, and sent the father and mother and all the children through the earth to beg their bread. In the Gospel nature has broken its credit. O well is it with my poor soul forevermore, that my Lord called grace to the council, and put Christ Jesus, with free merits and the blood of God, foremost in the chase, to draw sinners after a ransomer! O what a sweet bargain it was, by way of buying and selling, to give and count down a ransom for grace and glory to bankrupts! O would to my Lord I could make paper and ink speak the worth and excellency, the high and loud praises, of a Brother-ransomer! O the Ransomer does not need my report; but oh, if he would take it and make use of it! I would be happy if I had an errand to this world for only a few years, to spread proclamations and outcries and love letters of the highness (the highness forevermore), the glory (the glory forevermore), of the Ransomer, whose clothes were wet and dyed in blood; even though, after I had done that, my soul and body should go back to the mother, #emph[nothing,] that their Creator once brought them out from, as from their beginning. But why should I pine away and pain myself with wishes, and not rather believe that Christ will hire such an outcast as I am, a masterless person, put out of the house by the sons of my mother, and give me employment and a calling, one way or another, to lay out Christ and his wares for sale to country buyers, and to offer Christ to some poor souls, and press him upon them, who would receive him more gladly than their life? You complain heavily of your falling short in practice, and in venturing on suffering for Christ: you have many equals. For the first, I would not put you off a sense of wretchedness; hold on. Christ never yet slew a sighing, groaning child. More of that would make you goods already won, and a fit prey for Christ. Alas, I have too little of it! For venturing on suffering, I did not have so much spare money, when I came to Christ’s camp, as to buy a sword: a wonder that Christ did not laugh at such a soldier! I am no better yet; but faith lives and spends at our Captain’s expense, who is able to pay for all. We need not pity him; he is rich enough. You also ask me not to mistake Christ under a mask. I bless you and thank God for it; but alas, masked or barefaced, kissing or frowning, I mistake him! Yes, I mistake him furthest when the mask is off; for then I play with his sweetness. I am like a child that has a golden book, that plays more with the ribbons and the gilding and the picture on the first page than reads its contents. Certainly, if my desires for my well-beloved were fulfilled, I could challenge devils and crosses and the world and temptations to the field; but oh, my poor weakness makes me lie behind the bush and hide. Remember my service and my blessing to my Lord; I am mindful of him as I am able. Ask him, from a prisoner, to come and visit my good master, and feel only the smell of his love. It becomes him well, although he is young, to make Christ his garland. I could not wish him in a better state than in a fever of lovesickness for Christ. Remember my bonds. #emph[The Lord Jesus] be with your spirit.
 

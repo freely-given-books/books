@@ -36,7 +36,7 @@ My love in Christ remembered. Our Communion is on the Sabbath eight days from no
 
 Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 20.]
 
-=== 19. To my Lady #emph[KENMURE] (9)
+=== 19. To my Lady #emph[KENMURE]
 
 MADAM.
 
@@ -48,7 +48,7 @@ Having greeted you in the Lord Jesus, I thought it my duty, having the opportuni
 
 Anwoth, November 26, 1631.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 9.]
 
-=== 20. To my Lady #emph[KENMURE.] (10)
+=== 20. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -60,7 +60,7 @@ I am exceedingly grieved that your #emph[Ladyship] should think, or have cause t
 
 Anwoth, January 4, 1632.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 10.]
 
-=== 21. To my Lady #emph[KENMURE.] (11)
+=== 21. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -72,7 +72,7 @@ Learning, a little after the writing of my last letter, of the going of this bea
 
 Anwoth, 14 January 1632.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 11.]
 
-=== 22. #emph[To] JOHN KENNEDY. (6)
+=== 22. #emph[To] JOHN KENNEDY.
 
 My loving and most affectionate brother in Christ.
 
@@ -84,7 +84,7 @@ I greet you with grace, mercy and peace from God our Father and from our Lord Je
 
 Anwoth, February 2, 1637.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 6.]
 
-=== 23. To my Lady #emph[KENMURE.] (12)
+=== 23. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -130,7 +130,7 @@ My love in Christ remembered. You are not ignorant of what our Lord, in his visi
 
 Anwoth, September 19, 1632.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 9.]
 
-=== 27. To my Lady #emph[KENMURE.] (15)
+=== 27. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -142,7 +142,7 @@ Having greeted you with grace and mercy from God our Father and from our Lord Je
 
 Anwoth.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 15.]
 
-=== 28. To my Lady #emph[KENMURE.] (16)
+=== 28. To my Lady #emph[KENMURE.]
 
 MADAM.
 

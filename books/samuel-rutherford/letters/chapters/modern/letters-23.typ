@@ -26,7 +26,7 @@ No man owes more to the Church of God among you#super[+] than poor and wretched 
 
 St Andrews, June 15, 1655.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 60.]
 
-=== 345. To my Lady #emph[KENMURE.] (65)
+=== 345. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -50,7 +50,7 @@ I would commend to you the bearer, Mr. James Simpson, a faithful preacher of the
 
 1656.#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), which does not say where he found it.]
 
-=== 347. To my Lady #emph[KENMURE.] (66)
+=== 347. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -62,7 +62,7 @@ I confess I have cause to be grieved at my long silence, or laziness in writing.
 
 St Andrews, June 1657.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 66.]
 
-=== 348. To my Lady #emph[KENMURE.] (67)
+=== 348. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -122,7 +122,7 @@ Your letter that came to me, of August 2, asking me to be at Edinburgh on August
 
 St Andrews, August 8, 1658.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 59.]
 
-=== 353. To my Lady #emph[KENMURE.] (68)
+=== 353. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -134,7 +134,7 @@ I am ashamed of my long silence to your Ladyship. Your tossings and wanderings a
 
 St Andrews, May 26, 1659.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 68.]
 
-=== 354. To my Lady #emph[KENMURE.] (69)
+=== 354. To my Lady #emph[KENMURE.]
 
 MADAM.
 
@@ -172,7 +172,7 @@ My wife sends you her greetings. Remember me to your own wife. Grace be with you
 
 St Andrews, #emph[January 25, 1660].#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), from the original among the Wodrow manuscripts (vol. xxvii, folio, no. 42).]
 
-=== 357. To his reverend and dear Brethren. #emph[MR. GUTHRIE, MR. TRAILL,] And the rest of their Brethren imprisoned in the Castle of Edinburgh. (70)
+=== 357. To his reverend and dear Brethren. #emph[MR. GUTHRIE, MR. TRAILL,] And the rest of their Brethren imprisoned in the Castle of Edinburgh.
 
 Reverend, Very Dear, and now much honored Prisoners for Christ.
 
@@ -242,7 +242,7 @@ We are very often comforted by the word of promise, though we stumble not a litt
 
 St Andrews, February 15, 1661.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 67.]
 
-=== 363. #emph[To Mr.] ROBERT CAMPBELL. (71)
+=== 363. #emph[To Mr.] ROBERT CAMPBELL.
 
 Reverend and dear Brother.
 
