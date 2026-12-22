@@ -1,0 +1,13473 @@
+# Review decisions carried into the enriched TEI
+
+## Please check
+
+- Letter numbers: Part I has 214 letters, numbered 1-215 (no. 74 is not in the print); Part II has 70, numbered 1-71 (no. 13 is not in the print). See README.md.
+- One gap stays open: 0027 ('of a •ly', the preface): the 1664 page leaves a blank there and the 1675 lacks the preface, so no witness shows the letter.
+
+| kind | count |
+| --- | --- |
+| punctuation | 10379 |
+| spelling | 2486 |
+| emendation | 1620 |
+| italic | 1021 |
+| spacing | 450 |
+| note | 366 |
+| skipped | 351 |
+| case | 107 |
+| grammar | 79 |
+| gap | 39 |
+| expansion | 5 |
+| verse | 1 |
+
+## skipped
+
+- [letters-01.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'Mistresse' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'Mistress' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'Welbelozed' → not a paragraph (e.g. a list heading); kept as is
+- [letters-01.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-02.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-02.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-02.typ] new ¶ before 'Mistresse' → not a paragraph (e.g. a list heading); kept as is
+- [letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-02.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-02.typ] new ¶ before 'Beloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-02.typ] new ¶ before 'Mistress' → not a paragraph (e.g. a list heading); kept as is
+- [letters-02.typ] new ¶ before 'Dearly' → not a paragraph (e.g. a list heading); kept as is
+- [letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-02.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'Mistresse' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'Mistress' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'Mistress' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-03.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Mistresse' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Honoured' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Right' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Noble' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-04.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'Right' → not a paragraph (e.g. a list heading); kept as is
+- [letters-05.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'Honoured' → not a paragraph (e.g. a list heading); kept as is
+- [letters-06.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-07.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'Honoured' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'Welbeloved' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-08.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before '.' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-09.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-10.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-10.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-10.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-10.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-10.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-10.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-10.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-10.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-10.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-10.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-10.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-10.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-11.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-11.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-11.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-11.typ] new ¶ before 'Dearest' → not a paragraph (e.g. a list heading); kept as is
+- [letters-11.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-11.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'Dearly' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-12.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-13.typ] new ¶ before '.' → not a paragraph (e.g. a list heading); kept as is
+- [letters-13.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-13.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-13.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-13.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-13.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-13.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-13.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-13.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-13.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-13.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-13.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-13.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-14.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-14.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-14.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-14.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-14.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-14.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-14.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-14.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-14.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-14.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-14.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-14.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-15.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-15.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-15.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-15.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-15.typ] new ¶ before 'Right' → not a paragraph (e.g. a list heading); kept as is
+- [letters-15.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-15.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-15.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-15.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-15.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-15.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-15.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-15.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before '.' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-16.typ] new ¶ before 'Honourable' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Right' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Dearest' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before '.' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-17.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-18.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-18.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-18.typ] new ¶ before 'Right' → not a paragraph (e.g. a list heading); kept as is
+- [letters-18.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-18.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-18.typ] new ¶ before 'Right' → not a paragraph (e.g. a list heading); kept as is
+- [letters-18.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-18.typ] new ¶ before 'REVERENT' → not a paragraph (e.g. a list heading); kept as is
+- [letters-18.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-19.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-19.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-19.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-19.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-19.typ] new ¶ before 'REVEREND' → not a paragraph (e.g. a list heading); kept as is
+- [letters-19.typ] new ¶ before 'Truly' → not a paragraph (e.g. a list heading); kept as is
+- [letters-19.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'My' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'REVEREND' → not a paragraph (e.g. a list heading); kept as is
+- [letters-20.typ] new ¶ before 'WORTHY' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'Loving' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'Worthy' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'MISTRESS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'Sir' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'Sir' → not a paragraph (e.g. a list heading); kept as is
+- [letters-21.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'MY' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'RIGHT' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'SIR' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'Mistress' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'THOMAS' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-22.typ] new ¶ before 'Much' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'MUCH' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'REVEREND' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'Sir' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'Andrews' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'REVEREND' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'MADAM' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'Mistresse' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'Dear' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'Reverend' → not a paragraph (e.g. a list heading); kept as is
+- [letters-23.typ] new ¶ before 'REVEREND' → not a paragraph (e.g. a list heading); kept as is
+
+## gap
+
+- [preface.typ] flay → fray
+- [preface.typ] rescessary → rescissary
+- [preface.typ] lest → least
+- [letters-01.typ] trust → I rest
+- [letters-01.typ] we → ye
+- [letters-02.typ] foor → floor
+- [letters-04.typ] eft → left
+- [letters-04.typ] thisland → this land
+- [letters-04.typ] & → and
+- [letters-05.typ] isi → is I
+- [letters-05.typ] send → land
+- [letters-06.typ] adoratioip → adoratio
+- [letters-07.typ] Christs → Christ's
+- [letters-08.typ] ! → 
+- [letters-08.typ] him → his
+- [letters-09.typ] then → than
+- [letters-09.typ] gathereth → fathereth
+- [letters-10.typ] & → and
+- [letters-10.typ] dazleth → dazzleth
+- [letters-10.typ] place → peace
+- [letters-10.typ] faileth → saileth
+- [letters-10.typ] lay → say
+- [letters-10.typ] Ish → I
+- [letters-10.typ] & he → and he
+- [letters-10.typ] kindnessat → kindness at
+- [letters-11.typ] tho → thee
+- [letters-12.typ] ofk → of
+- [letters-15.typ] trut → truth
+- [letters-15.typ] leproussoul → leprous soul
+- [letters-16.typ] trimeth → trimmeth
+- [letters-17.typ] loosng → loosing
+- [letters-17.typ] ifi → if I
+- [letters-17.typ] cast → cart
+- [letters-19.typ] & → and
+- [letters-20.typ] him → his
+- [letters-20.typ] ascent& → ascent and
+- [letters-21.typ] in → is
+- [letters-22.typ] forthout → forth out
+- [letters-23.typ] & → and
+
+## expansion
+
+- [letters-02.typ] fron → from
+- [letters-08.typ] whon → whom
+- [letters-09.typ] tenpting → tempting
+- [letters-22.typ] conforts → comforts
+- [letters-22.typ] esteen → esteem
+
+## emendation
+
+- [preface.typ] my self → myself
+- [preface.typ] my self → myself
+- [preface.typ] interris → in terris
+- [preface.typ] in stead → instead
+- [preface.typ] is → it
+- [preface.typ] there by → thereby
+- [preface.typ] it self → itself
+- [preface.typ] a broad → abroad
+- [preface.typ] had → shed
+- [preface.typ] in heritance → inheritance
+- [preface.typ] thy self → thyself
+- [preface.typ] a → 
+- [preface.typ] & in stead → and instead
+- [preface.typ] thy self → thyself
+- [preface.typ] de → be
+- [preface.typ] it's hundred fold → its hundredfold
+- [preface.typ] our selves → ourselves
+- [preface.typ] bestrange → be strange
+- [preface.typ] faith full → faithful
+- [preface.typ] & est blishing → and establishing
+- [preface.typ] & a broad → and abroad
+- [preface.typ] & not withstanding → and notwithstanding
+- [preface.typ] for mality → formality
+- [preface.typ] a•ly → a lie
+- [preface.typ] to → 
+- [preface.typ] & but → and
+- [preface.typ] what ever → whatever
+- [preface.typ] it self → itself
+- [preface.typ] befind → be, find
+- [preface.typ] in stead → instead
+- [preface.typ] it self → itself
+- [preface.typ] in stead → instead
+- [preface.typ] my self → myself
+- [preface.typ] be → he
+- [preface.typ] thy self → thyself
+- [preface.typ] thy self → thyself
+- [preface.typ] thy self → thyself
+- [preface.typ] thē → than
+- [preface.typ] thy self → thyself
+- [preface.typ] our selves → ourselves
+- [preface.typ] on → in
+- [preface.typ] encom passing → encompassing
+- [preface.typ] besaid → be said
+- [preface.typ] & in stead → and instead
+- [preface.typ] else where → elsewhere
+- [preface.typ] in stead → instead
+- [preface.typ] him self → himself
+- [preface.typ] ever lasting → everlasting
+- [preface.typ] it self → itself
+- [preface.typ] it self → itself
+- [preface.typ] it self → itself
+- [preface.typ] it self → itself
+- [preface.typ] Where upon → Whereupon
+- [preface.typ] mean time → meantime
+- [preface.typ] asur my self → assure myself
+- [preface.typ] it → it is
+- [preface.typ] thy self → thyself
+- [preface.typ] thy self → thyself
+- [preface.typ] thy self → thyself
+- [preface.typ] hence forth → henceforth
+- [preface.typ] thy self → thyself
+- [preface.typ] my self → myself
+- [preface.typ] what ever → whatever
+- [preface.typ] blame worthy → blameworthy
+- [preface.typ] my self → myself
+- [preface.typ] what ever → whatever
+- [preface.typ] our selves → ourselves
+- [preface.typ] an other → another
+- [preface.typ] mean time → meantime
+- [preface.typ] be sides → besides
+- [preface.typ] & that → and
+- [preface.typ] othertimes → other times
+- [preface.typ] the asur → measure
+- [preface.typ] luke warness → lukewarmness
+- [preface.typ] them selves → themselves
+- [preface.typ] Dyon sius → Dyonsius
+- [preface.typ] if → if he
+- [preface.typ] my self → myself
+- [preface.typ] my self → myself
+- [preface.typ] thy self → thyself
+- [preface.typ] the be side → thee beside
+- [ad-lectorem.typ] & facilifusa → et facili fusa
+- [letters-01.typ] For → I. For
+- [letters-01.typ] To → II. To
+- [letters-01.typ] my self → myself
+- [letters-01.typ] 62 → 63
+- [letters-01.typ] Psal . → Ps
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] in stead → instead
+- [letters-01.typ] & affects not → and affectionate
+- [letters-01.typ] To → III. To
+- [letters-01.typ] Cant . → Song
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] it self → itself
+- [letters-01.typ] To → IV. To
+- [letters-01.typ] getscarce → get scarce
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] to morrow → tomorrow
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] Numb . → Num
+- [letters-01.typ] To → V. To
+- [letters-01.typ] . To → to
+- [letters-01.typ] where ever → wherever
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] Cant . → Song
+- [letters-01.typ] Psal . → Ps
+- [letters-01.typ] Psal . → Ps
+- [letters-01.typ] 9 → 4
+- [letters-01.typ] For → VI. For
+- [letters-01.typ] overcome → overcome the
+- [letters-01.typ] v . → 
+- [letters-01.typ] v . → 
+- [letters-01.typ] To → VII. To
+- [letters-01.typ] Cant . → Song
+- [letters-01.typ] Joh . → John
+- [letters-01.typ] Joh . → John
+- [letters-01.typ] 5 → 4
+- [letters-01.typ] Joh . → John
+- [letters-01.typ] . & → and
+- [letters-01.typ] Psal . → Ps
+- [letters-01.typ] strong hold → stronghold
+- [letters-01.typ] thy self → thyself
+- [letters-01.typ] 4 → 6
+- [letters-01.typ] 16 → 14
+- [letters-01.typ] For → VIII. For
+- [letters-01.typ] day - ly → daily
+- [letters-01.typ] For → IX. For
+- [letters-01.typ] over bord → overboard
+- [letters-01.typ] For → X. For
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] To → XI. To
+- [letters-01.typ] & de ar → and dear
+- [letters-01.typ] heat en & → heathen and
+- [letters-01.typ] will → will I
+- [letters-01.typ] For → XII. For
+- [letters-01.typ] noon tide → noontide
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] at → as
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] my self → myself
+- [letters-01.typ] thy self → thyself
+- [letters-01.typ] thy self → thyself
+- [letters-01.typ] my self → myself
+- [letters-01.typ] spokes man → spokesman
+- [letters-01.typ] Kmx → Knox
+- [letters-01.typ] bed side → bedside
+- [letters-01.typ] For → XIII. For
+- [letters-01.typ] ver . → 
+- [letters-01.typ] ver . → 
+- [letters-01.typ] ver . → 
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] ver . → 
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] ver . → 
+- [letters-01.typ] ver . → 
+- [letters-01.typ] watch tower → watchtower
+- [letters-01.typ] the → 
+- [letters-01.typ] ver . → 
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] your self → yourself
+- [letters-01.typ] For → XIV. For
+- [letters-01.typ] my self → myself
+- [letters-01.typ] Cant → Song 8
+- [letters-01.typ] 8 . ver . → 
+- [letters-01.typ] . ver . → :
+- [letters-01.typ] Mat . → Matt
+- [letters-01.typ] Child - ren → Children
+- [letters-01.typ] For → XV. For
+- [letters-01.typ] your self → yourself
+- [letters-02.typ] For → XVI. For
+- [letters-02.typ] ver . → 
+- [letters-02.typ] ver . → 
+- [letters-02.typ] . ver . → :
+- [letters-02.typ] my self → myself
+- [letters-02.typ] For → XVII. For
+- [letters-02.typ] my self → myself
+- [letters-02.typ] ver . → 
+- [letters-02.typ] ver . → 
+- [letters-02.typ] ver . → 
+- [letters-02.typ] ver . → 
+- [letters-02.typ] Ver . → Verse
+- [letters-02.typ] watch tower → watchtower
+- [letters-02.typ] mean time → meantime
+- [letters-02.typ] ver . → 
+- [letters-02.typ] Ver . → Verse
+- [letters-02.typ] our selves → ourselves
+- [letters-02.typ] For → XVIII. For
+- [letters-02.typ] time → sins
+- [letters-02.typ] my self → myself
+- [letters-02.typ] Zach . → Zech
+- [letters-02.typ] corner stones → cornerstones
+- [letters-02.typ] corner stone → cornerstone
+- [letters-02.typ] To → XIX. To
+- [letters-02.typ] Isa → Isa 52
+- [letters-02.typ] 52 , → 
+- [letters-02.typ] you → you an
+- [letters-02.typ] apart → a part
+- [letters-02.typ] To → XX. To
+- [letters-02.typ] my self → myself
+- [letters-02.typ] Luk → Luke 10
+- [letters-02.typ] 10 , → 
+- [letters-02.typ] thereis → there is
+- [letters-02.typ] eveedelighting & → ever-delighting and
+- [letters-02.typ] Nahum . → Nah
+- [letters-02.typ] . & → and
+- [letters-02.typ] 8 → 21
+- [letters-02.typ] new born → newborn
+- [letters-02.typ] To → XXI. To
+- [letters-02.typ] Joh . → John
+- [letters-02.typ] it self → itself
+- [letters-02.typ] the → this
+- [letters-02.typ] in stead → instead
+- [letters-02.typ] often → of ten
+- [letters-02.typ] what ever → whatever
+- [letters-02.typ] the → 
+- [letters-02.typ] To → XXII. To
+- [letters-02.typ] & or → and
+- [letters-02.typ] to day → today
+- [letters-02.typ] to morrow → tomorrow
+- [letters-02.typ] face → free
+- [letters-02.typ] To → XXIII. To
+- [letters-02.typ] Matth . → Matt
+- [letters-02.typ] v . → 
+- [letters-02.typ] v . → 
+- [letters-02.typ] 9 → 10
+- [letters-02.typ] it self → itself
+- [letters-02.typ] For → XXIV. For
+- [letters-02.typ] ver . 22 → 23
+- [letters-02.typ] Husband man → Husbandman
+- [letters-02.typ] Cant . → Song
+- [letters-02.typ] ver . → 
+- [letters-02.typ] well head → wellhead
+- [letters-02.typ] ver . → 
+- [letters-02.typ] ver . → 
+- [letters-02.typ] . ver . → :
+- [letters-02.typ] ver → v
+- [letters-02.typ] rain bow → rainbow
+- [letters-02.typ] Happy → 
+- [letters-02.typ] To → XXV. To
+- [letters-02.typ] Gentle Woman → Gentlewoman
+- [letters-02.typ] For → XXVI. For
+- [letters-02.typ] Cant . → Song
+- [letters-02.typ] ver . → 
+- [letters-02.typ] be hind → behind
+- [letters-02.typ] Je rusalem → Jerusalem
+- [letters-02.typ] To → XXVII. To
+- [letters-02.typ] my self → myself
+- [letters-02.typ] Luk . → Luke
+- [letters-02.typ] my self → myself
+- [letters-02.typ] Psal . → Ps
+- [letters-02.typ] . & → and
+- [letters-02.typ] To → XXVIII. To
+- [letters-02.typ] our selves → ourselves
+- [letters-03.typ] For → XXIX. For
+- [letters-03.typ] ver . → 
+- [letters-03.typ] , sham'd → shamed
+- [letters-03.typ] To → XXX. To
+- [letters-03.typ] your self → yourself
+- [letters-03.typ] vain glory → vainglory
+- [letters-03.typ] Cant . → Song
+- [letters-03.typ] To → XXXI. To
+- [letters-03.typ] where of → whereof
+- [letters-03.typ] under foot → underfoot
+- [letters-03.typ] & luke warmness → and lukewarmness
+- [letters-03.typ] my self → myself
+- [letters-03.typ] For → XXXII. For
+- [letters-03.typ] our selves Christs → ourselves Christ's
+- [letters-03.typ] ver , → 
+- [letters-03.typ] For → XXXIII. For
+- [letters-03.typ] For → XXXIV. For
+- [letters-03.typ] my self → myself
+- [letters-03.typ] her self → herself
+- [letters-03.typ] a - nent → anent
+- [letters-03.typ] To → XXXV. To
+- [letters-03.typ] Chirurgian → Surgeon
+- [letters-03.typ] 30 → 39
+- [letters-03.typ] 6 → 5
+- [letters-03.typ] v . → 
+- [letters-03.typ] your self → yourself
+- [letters-03.typ] it self → itself
+- [letters-03.typ] For → XXXVI. For
+- [letters-03.typ] our selves → ourselves
+- [letters-03.typ] To → XXXVII. To
+- [letters-03.typ] my self → myself
+- [letters-03.typ] Cant . → Song
+- [letters-03.typ] . & → and
+- [letters-03.typ] . & → and
+- [letters-03.typ] esy → defy
+- [letters-03.typ] To → XXXVIII. To
+- [letters-03.typ] . ver . → :
+- [letters-03.typ] . 44 → 49
+- [letters-03.typ] ver . → 
+- [letters-03.typ] Ver . → Verse
+- [letters-03.typ] be → 
+- [letters-03.typ] ver . → 
+- [letters-03.typ] O → O but
+- [letters-03.typ] To → XXXIX. To
+- [letters-03.typ] an other → another
+- [letters-03.typ] Yknow → Ye know
+- [letters-03.typ] I our → your
+- [letters-03.typ] To → XL. To
+- [letters-03.typ] For → XLI. For
+- [letters-03.typ] my self → myself
+- [letters-03.typ] worthy → worthy such
+- [letters-03.typ] Psalm → Ps
+- [letters-03.typ] her self → herself
+- [letters-03.typ] her self → herself
+- [letters-03.typ] my self → myself
+- [letters-03.typ] To → XLII. To
+- [letters-03.typ] . & → and
+- [letters-03.typ] your self → yourself
+- [letters-03.typ] Psal . → Ps
+- [letters-03.typ] your self → yourself
+- [letters-03.typ] I → 
+- [letters-03.typ] Psal . → Ps
+- [letters-03.typ] my self → myself
+- [letters-03.typ] Cant → Son
+- [letters-03.typ] , v . → :
+- [letters-03.typ] Ch . → Chapter
+- [letters-03.typ] For → XLIII. For
+- [letters-03.typ] Zach . → Zech
+- [letters-03.typ] my self → myself
+- [letters-03.typ] . Before → before
+- [letters-03.typ] Zach . → Zech
+- [letters-03.typ] ver . → 
+- [letters-03.typ] For → XLIV. For
+- [letters-03.typ] . 16 → 26
+- [letters-03.typ] your self → yourself
+- [letters-03.typ] with in → within
+- [letters-03.typ] For → XLV. For
+- [letters-03.typ] your self → yourself
+- [letters-03.typ] my self → myself
+- [letters-03.typ] To → XLVI. To
+- [letters-03.typ] my self → myself
+- [letters-03.typ] corner stone → cornerstone
+- [letters-03.typ] stir → flit
+- [letters-03.typ] For → XLVII. For
+- [letters-03.typ] my self → myself
+- [letters-03.typ] fore noon → forenoon
+- [letters-03.typ] after noon → afternoon
+- [letters-04.typ] For → XLVIII. For
+- [letters-04.typ] my self → myself
+- [letters-04.typ] my self → myself
+- [letters-04.typ] Ver . → Verse
+- [letters-04.typ] . ver . → :
+- [letters-04.typ] Ver . → Verse
+- [letters-04.typ] our selves → ourselves
+- [letters-04.typ] Cant . → Song
+- [letters-04.typ] To → XLIX. To
+- [letters-04.typ] For → Postscript to XLIX. For
+- [letters-04.typ] For → L. For
+- [letters-04.typ] ver . → 
+- [letters-04.typ] . ver . → :
+- [letters-04.typ] ver . → 
+- [letters-04.typ] ver . → 
+- [letters-04.typ] ver . → 
+- [letters-04.typ] ver → v
+- [letters-04.typ] af ter → after
+- [letters-04.typ] a far → afar
+- [letters-04.typ] To → LI. To
+- [letters-04.typ] watch men → watchmen
+- [letters-04.typ] mean time → meantime
+- [letters-04.typ] For → LII. For
+- [letters-04.typ] your self → yourself
+- [letters-04.typ] Luk . → Luke
+- [letters-04.typ] For → LIII. For
+- [letters-04.typ] ver . → 
+- [letters-04.typ] For → LIV. For
+- [letters-04.typ] your self → yourself
+- [letters-04.typ] ver . → 
+- [letters-04.typ] Ver . → Verse
+- [letters-04.typ] Ver . → Verse
+- [letters-04.typ] . ver . → :
+- [letters-04.typ] Numb . → Num
+- [letters-04.typ] . ver . → :
+- [letters-04.typ] it self → itself
+- [letters-04.typ] To → LV. To
+- [letters-04.typ] To → LVI. To
+- [letters-04.typ] Who ever → Whoever
+- [letters-04.typ] it self → itself
+- [letters-04.typ] For → LVII. For
+- [letters-04.typ] To → LVIII. To
+- [letters-04.typ] your self → yourself
+- [letters-04.typ] To → LIX. To
+- [letters-04.typ] ver → v
+- [letters-04.typ] your self → yourself
+- [letters-04.typ] your self → yourself
+- [letters-04.typ] Year ahead → ye are a head
+- [letters-04.typ] thatsect → that sect
+- [letters-04.typ] is → as
+- [letters-04.typ] it self → itself
+- [letters-04.typ] To → LX. To
+- [letters-04.typ] To → LXI. To
+- [letters-04.typ] day light → daylight
+- [letters-04.typ] sparenow → spare now
+- [letters-04.typ] To → LXII. To
+- [letters-04.typ] my self → myself
+- [letters-04.typ] ve → ye
+- [letters-04.typ] un couth → uncouth
+- [letters-04.typ] To → LXIII. To
+- [letters-04.typ] head strong → headstrong
+- [letters-04.typ] can not → cannot
+- [letters-04.typ] To → LXIV. To
+- [letters-04.typ] To → LXV. To
+- [letters-04.typ] S . → 
+- [letters-04.typ] To → LXVI. To
+- [letters-04.typ] it self → itself
+- [letters-04.typ] my self → myself
+- [letters-04.typ] our selves → ourselves
+- [letters-04.typ] For → LXVII. For
+- [letters-04.typ] alswel → as well
+- [letters-04.typ] my self → myself
+- [letters-04.typ] To → LXVIII. To
+- [letters-04.typ] Psal . → Ps
+- [letters-05.typ] To → LXIX. To
+- [letters-05.typ] hand - somely → handsomely
+- [letters-05.typ] your self → yourself
+- [letters-05.typ] him self → himself
+- [letters-05.typ] & fronstartling → and from startling
+- [letters-05.typ] To → LXX. To
+- [letters-05.typ] Ifai → Isa
+- [letters-05.typ] Psal . → Ps
+- [letters-05.typ] aynigh → ay nigh
+- [letters-05.typ] To → LXXI. To
+- [letters-05.typ] To → LXXII. To
+- [letters-05.typ] our selves → ourselves
+- [letters-05.typ] mean time → meantime
+- [letters-05.typ] what ever → whatever
+- [letters-05.typ] your self → yourself
+- [letters-05.typ] my self → myself
+- [letters-05.typ] To → LXXIII. To
+- [letters-05.typ] hundred fold → hundredfold
+- [letters-05.typ] To → LXXIV. To
+- [letters-05.typ] hundred fold → hundredfold
+- [letters-05.typ] wou ded & → wounded and
+- [letters-05.typ] his → 
+- [letters-05.typ] To → LXXV. To
+- [letters-05.typ] our selves → ourselves
+- [letters-05.typ] & an other → and another
+- [letters-05.typ] To → LXXVI. To
+- [letters-05.typ] my self → myself
+- [letters-05.typ] I'be → I be
+- [letters-05.typ] my self → myself
+- [letters-05.typ] 1367 → 1637
+- [letters-05.typ] To → LXXVII. To
+- [letters-05.typ] my self → myself
+- [letters-05.typ] some times → sometimes
+- [letters-05.typ] some what → somewhat
+- [letters-05.typ] To → LXXVIII. To
+- [letters-05.typ] your self → yourself
+- [letters-05.typ] your self → yourself
+- [letters-05.typ] To → LXXIX. To
+- [letters-05.typ] mean time → meantime
+- [letters-05.typ] 21 → 11
+- [letters-05.typ] there after → thereafter
+- [letters-05.typ] For → LXXX. For
+- [letters-05.typ] To → LXXXI. To
+- [letters-05.typ] himselfthen → himself then
+- [letters-05.typ] To → LXXXII. To
+- [letters-05.typ] sy → fy
+- [letters-05.typ] mad men → madmen
+- [letters-05.typ] To → LXXXIII. To
+- [letters-05.typ] your selves singley → yourselves singly
+- [letters-05.typ] our selves → ourselves
+- [letters-05.typ] can not → cannot
+- [letters-05.typ] To → LXXXIV. To
+- [letters-05.typ] it self → itself
+- [letters-05.typ] our selves → ourselves
+- [letters-06.typ] To → LXXXV. To
+- [letters-06.typ] Free holder → Freeholder
+- [letters-06.typ] rest → 
+- [letters-06.typ] mid winter → midwinter
+- [letters-06.typ] To → LXXXVI. To
+- [letters-06.typ] hour , → hours'
+- [letters-06.typ] w it → wit
+- [letters-06.typ] worthyman → worthy man
+- [letters-06.typ] standinginaw → standing in awe
+- [letters-06.typ] mean time → meantime
+- [letters-06.typ] To → LXXXVII. To
+- [letters-06.typ] my self → myself
+- [letters-06.typ] thy self → thyself
+- [letters-06.typ] To → LXXXVIII. To
+- [letters-06.typ] our selves → ourselves
+- [letters-06.typ] piece → piece of
+- [letters-06.typ] or → of
+- [letters-06.typ] To → LXXXIX. To
+- [letters-06.typ] my self → myself
+- [letters-06.typ] then → 
+- [letters-06.typ] 3 . & → 5 and
+- [letters-06.typ] Jerus them → Jerusalem
+- [letters-06.typ] is → in
+- [letters-06.typ] burden som → burdensome
+- [letters-06.typ] Prelate , → Prelates'
+- [letters-06.typ] dâte → dawt
+- [letters-06.typ] To → XC. To
+- [letters-06.typ] your selves → yourselves
+- [letters-06.typ] To → XCI. To
+- [letters-06.typ] ver sare → versare
+- [letters-06.typ] etsitres → etsi tres
+- [letters-06.typ] vitulumerexit → vitulum erexit
+- [letters-06.typ] paniscoram → panis coram
+- [letters-06.typ] To → XCII. To
+- [letters-06.typ] in stead → instead
+- [letters-06.typ] To → XCIII. To
+- [letters-06.typ] your self → yourself
+- [letters-06.typ] some what → somewhat
+- [letters-06.typ] To → XCIV. To
+- [letters-06.typ] your self → yourself
+- [letters-06.typ] your self & → yourself and
+- [letters-06.typ] Javouch → I avouch
+- [letters-06.typ] day light → daylight
+- [letters-06.typ] To → XCV. To
+- [letters-06.typ] To → XCVI. To
+- [letters-06.typ] your self → yourself
+- [letters-06.typ] To → XCVII. To
+- [letters-06.typ] mel → me I
+- [letters-06.typ] To → XCVIII. To
+- [letters-06.typ] my self → myself
+- [letters-06.typ] my self → myself
+- [letters-06.typ] To → XCIX. To
+- [letters-06.typ] dâte → dawt
+- [letters-06.typ] our selves & → ourselves and
+- [letters-06.typ] our selves → ourselves
+- [letters-06.typ] thread bare → threadbare
+- [letters-06.typ] To → C. To
+- [letters-06.typ] our selves → ourselves
+- [letters-06.typ] your self → yourself
+- [letters-07.typ] To → CI. To
+- [letters-07.typ] sy → fy
+- [letters-07.typ] To → CII. To
+- [letters-07.typ] my self → myself
+- [letters-07.typ] to → 
+- [letters-07.typ] strong hold → stronghold
+- [letters-07.typ] To → CIII. To
+- [letters-07.typ] in → is
+- [letters-07.typ] Psal . → Ps
+- [letters-07.typ] They'are → They are
+- [letters-07.typ] my self → myself
+- [letters-07.typ] To → CIV. To
+- [letters-07.typ] 45 → 54
+- [letters-07.typ] Isai . → Isa
+- [letters-07.typ] To → CV. To
+- [letters-07.typ] Gentle woman → Gentlewoman
+- [letters-07.typ] wand . Ing → wandering
+- [letters-07.typ] fid → side
+- [letters-07.typ] storn iy → stormy
+- [letters-07.typ] a shore → ashore
+- [letters-07.typ] my self → myself
+- [letters-07.typ] To → CVI. To
+- [letters-07.typ] can not → cannot
+- [letters-07.typ] Ephes . → Eph
+- [letters-07.typ] your self → yourself
+- [letters-07.typ] livingseed → living seed
+- [letters-07.typ] 23 → 22
+- [letters-07.typ] To → CVII. To
+- [letters-07.typ] my self → myself
+- [letters-07.typ] Isai . → Isa
+- [letters-07.typ] hisbairns → his bairns
+- [letters-07.typ] mean time → meantime
+- [letters-07.typ] your selves → yourselves
+- [letters-07.typ] challengingdevil → challenging devil
+- [letters-07.typ] To → CVIII. To
+- [letters-07.typ] your self → yourself
+- [letters-07.typ] To → CIX. To
+- [letters-07.typ] To → CX. To
+- [letters-07.typ] To → CXI. To
+- [letters-07.typ] water side → waterside
+- [letters-07.typ] it self → itself
+- [letters-07.typ] in - come → income
+- [letters-07.typ] my self → myself
+- [letters-07.typ] To → CXII. To
+- [letters-07.typ] then it self → than itself
+- [letters-07.typ] To → CXIII. To
+- [letters-07.typ] it self → itself
+- [letters-07.typ] To → CXIV. To
+- [letters-07.typ] moon light → moonlight
+- [letters-07.typ] strong hold → stronghold
+- [letters-07.typ] To → CXV. To
+- [letters-07.typ] then it self → than itself
+- [letters-07.typ] To → CXVI. To
+- [letters-07.typ] To → CXVII. To
+- [letters-07.typ] mean time → meantime
+- [letters-07.typ] To → CXVIII. To
+- [letters-07.typ] husband man's → husbandman's
+- [letters-07.typ] day light → daylight
+- [letters-07.typ] To → CXIX. To
+- [letters-07.typ] my self → myself
+- [letters-07.typ] often times → oftentimes
+- [letters-07.typ] To → CXX. To
+- [letters-07.typ] my self → myself
+- [letters-07.typ] my self → myself
+- [letters-07.typ] short coming → shortcoming
+- [letters-08.typ] To → CXXI. To
+- [letters-08.typ] your self → yourself
+- [letters-08.typ] your self → yourself
+- [letters-08.typ] To → CXXII. To
+- [letters-08.typ] Gentle Woman → Gentlewoman
+- [letters-08.typ] your self → yourself
+- [letters-08.typ] him self → himself
+- [letters-08.typ] To → CXXIII. To
+- [letters-08.typ] To → CXXIV. To
+- [letters-08.typ] can not → cannot
+- [letters-08.typ] Act . 2 , → Acts 1:
+- [letters-08.typ] & Act . → and Acts
+- [letters-08.typ] . & → and
+- [letters-08.typ] To → CXXV. To
+- [letters-08.typ] hence forth → henceforth
+- [letters-08.typ] head strong & → headstrong and
+- [letters-08.typ] then it self → than itself
+- [letters-08.typ] For → CXXVI. For
+- [letters-08.typ] To → CXXVII. To
+- [letters-08.typ] in stead → instead
+- [letters-08.typ] marr → 
+- [letters-08.typ] To → CXXVIII. To
+- [letters-08.typ] my → 
+- [letters-08.typ] To → CXXIX. To
+- [letters-08.typ] To → CXXX. To
+- [letters-08.typ] asteep → a steep
+- [letters-08.typ] Colos . → Col
+- [letters-08.typ] a hamed → ashamed
+- [letters-08.typ] my self → myself
+- [letters-08.typ] To → CXXXI. To
+- [letters-08.typ] fire side → fireside
+- [letters-08.typ] over board → overboard
+- [letters-08.typ] To → CXXXII. To
+- [letters-08.typ] hair breadth → hairbreadth
+- [letters-08.typ] To → CXXXIII. To
+- [letters-08.typ] your self → yourself
+- [letters-08.typ] To → CXXXIV. To
+- [letters-08.typ] strong hold → stronghold
+- [letters-08.typ] your → 
+- [letters-08.typ] nowafflicted → now afflicted
+- [letters-08.typ] To → CXXXV. To
+- [letters-08.typ] To → CXXXVI. To
+- [letters-08.typ] water side → waterside
+- [letters-08.typ] To → CXXXVII. To
+- [letters-08.typ] our selves → ourselves
+- [letters-08.typ] To → CXXXVIII. To
+- [letters-08.typ] for → sort
+- [letters-08.typ] my self → myself
+- [letters-08.typ] To → CXXXIX. To
+- [letters-08.typ] i → 
+- [letters-08.typ] To → CXL. To
+- [letters-08.typ] 1367 → 1637
+- [letters-08.typ] To → CXLI. To
+- [letters-08.typ] & worthyfriend → and worthy friend
+- [letters-08.typ] Psal . → Ps
+- [letters-08.typ] my self → myself
+- [letters-08.typ] To → CXLII. To
+- [letters-08.typ] where ever → wherever
+- [letters-08.typ] my self → myself
+- [letters-08.typ] To → CXLIII. To
+- [letters-08.typ] fearsin → fears in
+- [letters-08.typ] gold smith → goldsmith
+- [letters-08.typ] To → CXLIV. To
+- [letters-08.typ] To → CXLV. To
+- [letters-08.typ] To → CXLVI. To
+- [letters-08.typ] new - borne → newborn
+- [letters-08.typ] & longdesired → and long-desired
+- [letters-08.typ] To → CXLVII. To
+- [letters-08.typ] your self → yourself
+- [letters-08.typ] Act . → Acts
+- [letters-08.typ] Act . → Acts
+- [letters-09.typ] To → CXLVIII. To
+- [letters-09.typ] To → CXLIX. To
+- [letters-09.typ] lie → he
+- [letters-09.typ] with red → withered
+- [letters-09.typ] lethis → let his
+- [letters-09.typ] hair breadth → hairbreadth
+- [letters-09.typ] it self → itself
+- [letters-09.typ] To → CL. To
+- [letters-09.typ] is → in
+- [letters-09.typ] To → CLI. To
+- [letters-09.typ] meto → me to
+- [letters-09.typ] To → CLII. To
+- [letters-09.typ] de → he
+- [letters-09.typ] it → is
+- [letters-09.typ] my self → myself
+- [letters-09.typ] To → CLIII. To
+- [letters-09.typ] my self → myself
+- [letters-09.typ] a → 
+- [letters-09.typ] To → CLIV. To
+- [letters-09.typ] To → CLV. To
+- [letters-09.typ] hath → 
+- [letters-09.typ] To → CLVI. To
+- [letters-09.typ] 1636 → 1637
+- [letters-09.typ] To → CLVII. To
+- [letters-09.typ] how ever → however
+- [letters-09.typ] it self → itself
+- [letters-09.typ] nick name → nickname
+- [letters-09.typ] my self → myself
+- [letters-09.typ] temptationoutofhell → temptation out of hell
+- [letters-09.typ] To → CLVIII. To
+- [letters-09.typ] my self → myself
+- [letters-09.typ] my self → myself
+- [letters-09.typ] our selves → ourselves
+- [letters-09.typ] hea en → heaven
+- [letters-09.typ] ofhis → of his
+- [letters-09.typ] To → CLIX. To
+- [letters-09.typ] not withstanding → notwithstanding
+- [letters-09.typ] my self → myself
+- [letters-09.typ] I → 
+- [letters-09.typ] wild fire → wildfire
+- [letters-09.typ] somethings → some things
+- [letters-09.typ] my self → myself
+- [letters-09.typ] 1367 → 1637
+- [letters-09.typ] To → CLX. To
+- [letters-09.typ] my self → myself
+- [letters-09.typ] hundred fold → hundredfold
+- [letters-09.typ] To → CLXI. To
+- [letters-09.typ] is → in
+- [letters-09.typ] my self → myself
+- [letters-09.typ] Isa → Isa 28
+- [letters-09.typ] 28 . → 
+- [letters-09.typ] out side → outside
+- [letters-09.typ] thoulyest → thou liest
+- [letters-09.typ] work men → workmen
+- [letters-09.typ] ot → or
+- [letters-09.typ] your self → yourself
+- [letters-09.typ] : 31 → 51
+- [letters-09.typ] my self → myself
+- [letters-09.typ] confine ment → confinement
+- [letters-09.typ] To → CLXII. To
+- [letters-09.typ] . ] → )
+- [letters-09.typ] pot - shards → potsherds
+- [letters-09.typ] To → CLXIII. To
+- [letters-09.typ] my self & → myself and
+- [letters-09.typ] my self → myself
+- [letters-09.typ] honey combs → honeycombs
+- [letters-09.typ] side → side of
+- [letters-09.typ] of → 
+- [letters-09.typ] To → CLXIV. To
+- [letters-09.typ] To → CLXV. To
+- [letters-09.typ] bal → bed
+- [letters-10.typ] To → CLXVI. To
+- [letters-10.typ] it self & → itself and
+- [letters-10.typ] Rev → Rev 10
+- [letters-10.typ] 10 → 
+- [letters-10.typ] Philip . → Phil
+- [letters-10.typ] withfeathers → with feathers
+- [letters-10.typ] Eccles . → Eccl
+- [letters-10.typ] To → CLXVII. To
+- [letters-10.typ] in → 
+- [letters-10.typ] then my self → than myself
+- [letters-10.typ] a far → afar
+- [letters-10.typ] heart broken → heartbroken
+- [letters-10.typ] it self → itself
+- [letters-10.typ] my self → myself
+- [letters-10.typ] what ever → whatever
+- [letters-10.typ] To → CLXVIII. To
+- [letters-10.typ] him self → himself
+- [letters-10.typ] your self → yourself
+- [letters-10.typ] To → CLXIX. To
+- [letters-10.typ] my self → myself
+- [letters-10.typ] To → CLXX. To
+- [letters-10.typ] to → 
+- [letters-10.typ] it self → itself
+- [letters-10.typ] & longedfor → and longed-for
+- [letters-10.typ] To → CLXXI. To
+- [letters-10.typ] my self → myself
+- [letters-10.typ] my self → myself
+- [letters-10.typ] my self → myself
+- [letters-10.typ] To → CLXXII. To
+- [letters-10.typ] your self → yourself
+- [letters-10.typ] your self → yourself
+- [letters-10.typ] & thank giving → and thanksgiving
+- [letters-10.typ] your self → yourself
+- [letters-10.typ] To → CLXXIII. To
+- [letters-10.typ] To → CLXXIV. To
+- [letters-10.typ] your self → yourself
+- [letters-10.typ] To morrow → Tomorrow
+- [letters-10.typ] afeast → a feast
+- [letters-10.typ] my self → myself
+- [letters-10.typ] veshall → ye shall
+- [letters-10.typ] your self → yourself
+- [letters-10.typ] your self → yourself
+- [letters-10.typ] yefinde → ye find
+- [letters-10.typ] hundred fold → hundredfold
+- [letters-10.typ] a hamed → ashamed
+- [letters-10.typ] To → CLXXV. To
+- [letters-10.typ] To → CLXXVI. To
+- [letters-10.typ] my self → myself
+- [letters-10.typ] fair st → fairest
+- [letters-10.typ] & whiteskin'd → and white-skinned
+- [letters-10.typ] it self → itself
+- [letters-10.typ] top sail → topsail
+- [letters-10.typ] your self → yourself
+- [letters-10.typ] is → in
+- [letters-10.typ] To → CLXXVII. To
+- [letters-10.typ] him self → himself
+- [letters-10.typ] strong hold → stronghold
+- [letters-10.typ] hathcoffers → hath coffers
+- [letters-10.typ] hemaketh → he maketh
+- [letters-10.typ] as Iknow → as I know
+- [letters-11.typ] To → CLXXVIII. To
+- [letters-11.typ] to → no
+- [letters-11.typ] my self → myself
+- [letters-11.typ] our selves → ourselves
+- [letters-11.typ] To → CLXXIX. To
+- [letters-11.typ] it self → itself
+- [letters-11.typ] our selves → ourselves
+- [letters-11.typ] our selves → ourselves
+- [letters-11.typ] my self → myself
+- [letters-11.typ] whom → whom I
+- [letters-11.typ] over beard → overboard
+- [letters-11.typ] wo thy → worthy
+- [letters-11.typ] thanks giving → thanksgiving
+- [letters-11.typ] To → CLXXX. To
+- [letters-11.typ] them selves → themselves
+- [letters-11.typ] your self → yourself
+- [letters-11.typ] what ever → whatever
+- [letters-11.typ] your self → yourself
+- [letters-11.typ] Jam . → Jas
+- [letters-11.typ] your self → yourself
+- [letters-11.typ] broken hearted → brokenhearted
+- [letters-11.typ] 1367 → 1637
+- [letters-11.typ] To → CLXXXI. To
+- [letters-11.typ] Joh . → John
+- [letters-11.typ] ironlocks → iron locks
+- [letters-11.typ] be moan → bemoan
+- [letters-11.typ] natur's il → nature's ill-
+- [letters-11.typ] who ever → whoever
+- [letters-11.typ] my self → myself
+- [letters-11.typ] lillyfekless → silly feckless
+- [letters-11.typ] overgrownwithweeds, corruption is ranck & fat in me! O if I were answerableto this holy cause, & to that honourable Prince's love, for → overgrown with weeds, corruption is rank and fat in me! Oh, if I were answerable to this holy cause, and to that honorable Prince's love, for
+- [letters-11.typ] Iknowsuffer! → I now suffer!
+- [letters-11.typ] Isink → I sink
+- [letters-11.typ] my self → myself
+- [letters-11.typ] To → CLXXXII. To
+- [letters-11.typ] . 51 → 41
+- [letters-11.typ] before hand → beforehand
+- [letters-11.typ] & hingingdown → and hinging-down
+- [letters-11.typ] Psal . → Ps
+- [letters-11.typ] well → leal
+- [letters-11.typ] a sleep → asleep
+- [letters-11.typ] is → it
+- [letters-11.typ] To → CLXXXIII. To
+- [letters-11.typ] Mydear → My dear
+- [letters-11.typ] watch tower & → watchtower and
+- [letters-11.typ] To → CLXXXIV. To
+- [letters-11.typ] my self → myself
+- [letters-11.typ] it self & → itself and
+- [letters-11.typ] my self → myself
+- [letters-11.typ] it self → itself
+- [letters-12.typ] To → CLXXXV. To
+- [letters-12.typ] How beit → Howbeit
+- [letters-12.typ] my self → myself
+- [letters-12.typ] short sighted → shortsighted
+- [letters-12.typ] To → CLXXXVI. To
+- [letters-12.typ] your self & → yourself and
+- [letters-12.typ] bed → bode
+- [letters-12.typ] Psal . → Ps
+- [letters-12.typ] 35 → 36
+- [letters-12.typ] your self → yourself
+- [letters-12.typ] to → 
+- [letters-12.typ] it self → itself
+- [letters-12.typ] cros , → cross
+- [letters-12.typ] who ever → whoever
+- [letters-12.typ] To → CLXXXVII. To
+- [letters-12.typ] your self → yourself
+- [letters-12.typ] your self → yourself
+- [letters-12.typ] To → CLXXXVIII. To
+- [letters-12.typ] when ever → whenever
+- [letters-12.typ] Ch → Oh
+- [letters-12.typ] my self → myself
+- [letters-12.typ] my → 
+- [letters-12.typ] my self → myself
+- [letters-12.typ] my self → myself
+- [letters-12.typ] my self → myself
+- [letters-12.typ] my self → myself
+- [letters-12.typ] my self → myself
+- [letters-12.typ] To → CLXXXIX. To
+- [letters-12.typ] . & → and
+- [letters-12.typ] Psal . 130 → Ps 131:2
+- [letters-12.typ] Jon . → Jonah
+- [letters-12.typ] our selves → ourselves
+- [letters-12.typ] my self → myself
+- [letters-12.typ] my self → myself
+- [letters-12.typ] To → CXC. To
+- [letters-12.typ] To → CXCI. To
+- [letters-12.typ] To → CXCII. To
+- [letters-12.typ] To → CXCIII. To
+- [letters-12.typ] To → CXCIV. To
+- [letters-12.typ] To → CXCV. To
+- [letters-12.typ] . ] → )
+- [letters-12.typ] an other → another
+- [letters-12.typ] our selves → ourselves
+- [letters-12.typ] our selves → ourselves
+- [letters-12.typ] To → CXCVI. To
+- [letters-12.typ] To → CXCVII. To
+- [letters-12.typ] To → CXCVIII. To
+- [letters-12.typ] in stead → instead
+- [letters-12.typ] your self → yourself
+- [letters-12.typ] your self → yourself
+- [letters-12.typ] my self → myself
+- [letters-12.typ] my self → myself
+- [letters-12.typ] her self → herself
+- [letters-12.typ] my self → myself
+- [letters-13.typ] To → CXCIX. To
+- [letters-13.typ] your self → yourself
+- [letters-13.typ] new born → newborn
+- [letters-13.typ] th is → this
+- [letters-13.typ] your self → yourself
+- [letters-13.typ] your self → yourself
+- [letters-13.typ] To → CC. To
+- [letters-13.typ] our selves & → ourselves and
+- [letters-13.typ] of → 
+- [letters-13.typ] To → CCI. To
+- [letters-13.typ] to → to lay
+- [letters-13.typ] my self → myself
+- [letters-13.typ] our selves → ourselves
+- [letters-13.typ] my self → myself
+- [letters-13.typ] To → CCII. To
+- [letters-13.typ] To → CCIII. To
+- [letters-13.typ] mean time → meantime
+- [letters-13.typ] To → CCIV. To
+- [letters-13.typ] For → CCV. For
+- [letters-13.typ] up - on → upon
+- [letters-13.typ] my self → myself
+- [letters-13.typ] strong hold → stronghold
+- [letters-13.typ] an other → another
+- [letters-13.typ] For → CCVI. For
+- [letters-13.typ] quier → choir
+- [letters-13.typ] my self → myself
+- [letters-13.typ] jea ouse → jealous
+- [letters-13.typ] Yourown → Your own
+- [letters-13.typ] To → CCVII. To
+- [letters-13.typ] also → as well
+- [letters-13.typ] your self → yourself
+- [letters-13.typ] To → CCVIII. To
+- [letters-13.typ] mean time → meantime
+- [letters-13.typ] To → CCIX. To
+- [letters-13.typ] Iwrite → I write
+- [letters-13.typ] be → he
+- [letters-13.typ] prisoneri → prisoner is
+- [letters-13.typ] my self → myself
+- [letters-13.typ] To → CCX. To
+- [letters-13.typ] . ] → )
+- [letters-13.typ] Cant , → Song
+- [letters-13.typ] To → CCXI. To
+- [letters-13.typ] Psal . → Ps
+- [letters-13.typ] Cant . → Song
+- [letters-13.typ] To → CCXII. To
+- [letters-13.typ] your self → yourself
+- [letters-13.typ] it self → itself
+- [letters-13.typ] To → CCXIII. To
+- [letters-13.typ] it self → itself
+- [letters-13.typ] your self → yourself
+- [letters-14.typ] To → CCXIV. To
+- [letters-14.typ] on → 
+- [letters-14.typ] & strong hold → and stronghold
+- [letters-14.typ] my self → myself
+- [letters-14.typ] my self → myself
+- [letters-14.typ] To → CCXV. To
+- [letters-14.typ] my self & → myself and
+- [letters-14.typ] the → 
+- [letters-14.typ] if → if we
+- [letters-14.typ] & my self → and myself
+- [letters-14.typ] To → CCXVI. To
+- [letters-14.typ] other wise → otherwise
+- [letters-14.typ] my self & → myself and
+- [letters-14.typ] it self → itself
+- [letters-14.typ] & in stead → and instead
+- [letters-14.typ] becontent → be content
+- [letters-14.typ] To → CCXVII. To
+- [letters-14.typ] and → 
+- [letters-14.typ] To → CCXVIII. To
+- [letters-14.typ] your self → yourself
+- [letters-14.typ] your self → yourself
+- [letters-14.typ] our selves → ourselves
+- [letters-14.typ] our selves & → ourselves and
+- [letters-14.typ] To → CCXIX. To
+- [letters-14.typ] To → CCXX. To
+- [letters-14.typ] my self → myself
+- [letters-14.typ] your self → yourself
+- [letters-14.typ] my self → myself
+- [letters-14.typ] your self → yourself
+- [letters-14.typ] my self → myself
+- [letters-14.typ] For → CCXXI. For
+- [letters-14.typ] To → CCXXII. To
+- [letters-14.typ] your self → yourself
+- [letters-14.typ] my self → myself
+- [letters-14.typ] my self → myself
+- [letters-14.typ] inhis → in
+- [letters-14.typ] s → his
+- [letters-14.typ] To → CCXXIII. To
+- [letters-14.typ] ▪ hall → shall
+- [letters-14.typ] our selves → ourselves
+- [letters-14.typ] is → 
+- [letters-14.typ] half penny → halfpenny
+- [letters-14.typ] To → CCXXIV. To
+- [letters-14.typ] my self → myself
+- [letters-14.typ] it self → itself
+- [letters-14.typ] To → CCXXV. To
+- [letters-14.typ] & day light → and daylight
+- [letters-14.typ] your selves → yourselves
+- [letters-14.typ] Chap . → Chapter
+- [letters-14.typ] earth worm → earthworm
+- [letters-14.typ] offanning → of fanning
+- [letters-14.typ] Zechar . → Zech
+- [letters-14.typ] ver → 2
+- [letters-14.typ] 23 → 3
+- [letters-14.typ] viledogs → vile dogs
+- [letters-14.typ] well → leal
+- [letters-14.typ] broken hearted → brokenhearted
+- [letters-14.typ] my self → myself
+- [letters-14.typ] first borne → firstborn
+- [letters-14.typ] eye holes → eyeholes
+- [letters-14.typ] haththe → hath the
+- [letters-14.typ] your selves → yourselves
+- [letters-14.typ] worldly → world, lie
+- [letters-14.typ] strong hold → stronghold
+- [letters-14.typ] To → CCXXVI. To
+- [letters-14.typ] Cant → Song
+- [letters-14.typ] v . → 
+- [letters-14.typ] our selves → ourselves
+- [letters-14.typ] loved & → love, and
+- [letters-14.typ] honey comb → honeycomb
+- [letters-14.typ] Agust . → August
+- [letters-15.typ] To → CCXXVII. To
+- [letters-15.typ] your self → yourself
+- [letters-15.typ] your self → yourself
+- [letters-15.typ] my self → myself
+- [letters-15.typ] Psal : → Ps
+- [letters-15.typ] your self → yourself
+- [letters-15.typ] hundred fold → hundredfold
+- [letters-15.typ] my self → myself
+- [letters-15.typ] your self → yourself
+- [letters-15.typ] To → CCXXVIII. To
+- [letters-15.typ] my self → myself
+- [letters-15.typ] my self → myself
+- [letters-15.typ] your self → yourself
+- [letters-15.typ] To → CCXXIX. To
+- [letters-15.typ] our selves → ourselves
+- [letters-15.typ] To → CCXXX. To
+- [letters-15.typ] To → CCXXXI. To
+- [letters-15.typ] my self → myself
+- [letters-15.typ] & tender hearted → and tenderhearted
+- [letters-15.typ] Cant . → Song
+- [letters-15.typ] . & → and
+- [letters-15.typ] . & → and
+- [letters-15.typ] To → CCXXXII. To
+- [letters-15.typ] your self → yourself
+- [letters-15.typ] it self → itself
+- [letters-15.typ] your self → yourself
+- [letters-15.typ] what ever → whatever
+- [letters-15.typ] To → CCXXXIII. To
+- [letters-15.typ] my self → myself
+- [letters-15.typ] my self → myself
+- [letters-15.typ] To → CCXXXIV. To
+- [letters-15.typ] moon light → moonlight
+- [letters-15.typ] it self → itself
+- [letters-15.typ] loath some → loathsome
+- [letters-15.typ] Reprobatsare → Reprobates are
+- [letters-15.typ] To → CCXXXV. To
+- [letters-15.typ] To → CCXXXVI. To
+- [letters-15.typ] To → CCXXXVII. To
+- [letters-15.typ] & stormin → and storm in
+- [letters-15.typ] To → CCXXXVIII. To
+- [letters-15.typ] Psal . → Ps
+- [letters-15.typ] threeapples → three apples
+- [letters-15.typ] To → CCXXXIX. To
+- [letters-15.typ] my self → myself
+- [letters-15.typ] my self → myself
+- [letters-15.typ] my self → myself
+- [letters-15.typ] how beit → howbeit
+- [letters-15.typ] my self → myself
+- [letters-15.typ] my self → myself
+- [letters-15.typ] v . → 
+- [letters-16.typ] To → CCXL. To
+- [letters-16.typ] To → CCXLI. To
+- [letters-16.typ] my self → myself
+- [letters-16.typ] To → CCXLII. To
+- [letters-16.typ] Halfmine → Half mine
+- [letters-16.typ] For → CCXLIII. For
+- [letters-16.typ] To → CCXLIV. To
+- [letters-16.typ] Zach . → Zech
+- [letters-16.typ] bur : densome → burdensome
+- [letters-16.typ] Psalms → 2. Psalm
+- [letters-16.typ] your self → yourself
+- [letters-16.typ] Ver . → Verse
+- [letters-16.typ] Ver . → Verse
+- [letters-16.typ] To → CCXLV. To
+- [letters-16.typ] some what → somewhat
+- [letters-16.typ] it self → itself
+- [letters-16.typ] a far → afar
+- [letters-16.typ] mean time → meantime
+- [letters-16.typ] my self → myself
+- [letters-16.typ] Your → MADAM. Your
+- [letters-16.typ] To → CCXLVI. To
+- [letters-16.typ] your self → yourself
+- [letters-16.typ] To → CCXLVII. To
+- [letters-16.typ] my self → myself
+- [letters-16.typ] mean time → meantime
+- [letters-16.typ] To → CCXLVIII. To
+- [letters-16.typ] To → CCXLIX. To
+- [letters-16.typ] your self → yourself
+- [letters-16.typ] tender hearted → tenderhearted
+- [letters-16.typ] bea → be a
+- [letters-16.typ] your self → yourself
+- [letters-16.typ] two fold → twofold
+- [letters-16.typ] 7 → 6
+- [letters-16.typ] can not → cannot
+- [letters-16.typ] . King . → Kgs
+- [letters-16.typ] v . → 
+- [letters-16.typ] her → 
+- [letters-16.typ] who rish → whorish
+- [letters-16.typ] To → CCL. To
+- [letters-16.typ] your self → yourself
+- [letters-16.typ] To → CCLI. To
+- [letters-16.typ] our selves → ourselves
+- [letters-16.typ] To → CCLII. To
+- [letters-16.typ] your self → yourself
+- [letters-16.typ] To → CCLIII. To
+- [letters-16.typ] To → CCLIV. To
+- [letters-16.typ] my self → myself
+- [letters-16.typ] my self → myself
+- [letters-16.typ] tender hearted → tenderhearted
+- [letters-16.typ] in → is
+- [letters-16.typ] my self → myself
+- [letters-16.typ] To → CCLV. To
+- [letters-16.typ] work - manship → workmanship
+- [letters-16.typ] & . Heart → and heart
+- [letters-16.typ] To → CCLVI. To
+- [letters-16.typ] your self → yourself
+- [letters-16.typ] what ever → whatever
+- [letters-16.typ] how beit → howbeit
+- [letters-16.typ] my self & → myself and
+- [letters-16.typ] my self → myself
+- [letters-16.typ] To → CCLVII. To
+- [letters-16.typ] my self → myself
+- [letters-16.typ] i ▪ → his
+- [letters-16.typ] a far → afar
+- [letters-17.typ] To → CCLVIII. To
+- [letters-17.typ] co cur → concur
+- [letters-17.typ] ow your sel → owe yourself
+- [letters-17.typ] anhoof → an
+- [letters-17.typ] matt → hoof
+- [letters-17.typ] h ad → head
+- [letters-17.typ] strav - berries → strawberries
+- [letters-17.typ] or ple & → cripple and
+- [letters-17.typ] my self → myself
+- [letters-17.typ] my self → myself
+- [letters-17.typ] & effectu at → and effectuate
+- [letters-17.typ] To → CCLIX. To
+- [letters-17.typ] To → CCLX. To
+- [letters-17.typ] your self & → yourself and
+- [letters-17.typ] bare footed → barefooted
+- [letters-17.typ] my self → myself
+- [letters-17.typ] be ore → before
+- [letters-17.typ] my self → myself
+- [letters-17.typ] To → CCLXI. To
+- [letters-17.typ] Luk . 21 . → Luke 22:
+- [letters-17.typ] Joh . → John
+- [letters-17.typ] our selves → ourselves
+- [letters-17.typ] To → CCLXII. To
+- [letters-17.typ] or → of
+- [letters-17.typ] your self → yourself
+- [letters-17.typ] your self → yourself
+- [letters-17.typ] To → CCLXIII. To
+- [letters-17.typ] my self → myself
+- [letters-17.typ] To → CCLXIV. To
+- [letters-17.typ] your self → yourself
+- [letters-17.typ] To → CCLXV. To
+- [letters-17.typ] fireln → fire in
+- [letters-17.typ] han → hair
+- [letters-17.typ] power fully → powerfully
+- [letters-17.typ] To → CCLXVI. To
+- [letters-17.typ] To → CCLXVII. To
+- [letters-17.typ] cet → .
+- [letters-17.typ] To → CCLXVIII. To
+- [letters-17.typ] bare footed → barefooted
+- [letters-17.typ] To → CCLXIX. To
+- [letters-17.typ] my self → myself
+- [letters-17.typ] have → 
+- [letters-17.typ] To → CCLXX. To
+- [letters-17.typ] To → CCLXXI. To
+- [letters-17.typ] our selves → ourselves
+- [letters-17.typ] with in → within
+- [letters-17.typ] To → CCLXXII. To
+- [letters-17.typ] ligh lie & → lightly and
+- [letters-17.typ] your self & → yourself and
+- [letters-17.typ] my self → myself
+- [letters-17.typ] To → CCLXXIII. To
+- [letters-17.typ] our selves → ourselves
+- [letters-17.typ] & it self → and itself
+- [letters-17.typ] To → CCLXXIV. To
+- [letters-17.typ] eu r → ever
+- [letters-17.typ] To → CCLXXV. To
+- [letters-17.typ] mean time → meantime
+- [letters-17.typ] it → is
+- [letters-17.typ] wit out → without
+- [letters-17.typ] my self → myself
+- [letters-17.typ] his → 
+- [letters-17.typ] Isa → Isa 55
+- [letters-17.typ] 55 . → 
+- [letters-17.typ] it → is
+- [letters-17.typ] my self → myself
+- [letters-17.typ] it → it be
+- [letters-17.typ] be → 
+- [letters-17.typ] Isa → Isa 42
+- [letters-17.typ] 42 . 3 → 23
+- [letters-17.typ] ifi → if I
+- [letters-17.typ] welbeloved' , → well-beloved's
+- [letters-17.typ] your self → yourself
+- [letters-18.typ] To → CCLXXVI. To
+- [letters-18.typ] my self → myself
+- [letters-18.typ] with → 
+- [letters-18.typ] mean time → meantime
+- [letters-18.typ] To → CCLXXVII. To
+- [letters-18.typ] my self → myself
+- [letters-18.typ] To → CCLXXVIII. To
+- [letters-18.typ] it self → itself
+- [letters-18.typ] your self & → yourself and
+- [letters-18.typ] For → CCLXXIX. For
+- [letters-18.typ] vile → wild
+- [letters-18.typ] To → CCLXXX. To
+- [letters-18.typ] whither soever → whithersoever
+- [letters-18.typ] Math . → Matt
+- [letters-18.typ] . & → and
+- [letters-18.typ] . & → and
+- [letters-18.typ] our selves & → ourselves and
+- [letters-18.typ] To → CCLXXXI. To
+- [letters-18.typ] your self & → yourself and
+- [letters-18.typ] hundred fold → hundredfold
+- [letters-18.typ] To → CCLXXXII. To
+- [letters-18.typ] . ] → )
+- [letters-18.typ] my self → myself
+- [letters-18.typ] under foot → underfoot
+- [letters-18.typ] my self → myself
+- [letters-18.typ] To → CCLXXXIII. To
+- [letters-18.typ] To → CCLXXXIV. To
+- [letters-18.typ] them selves → themselves
+- [letters-18.typ] god father → godfather
+- [letters-18.typ] . & → and
+- [letters-18.typ] Psal . → Ps
+- [letters-18.typ] Is . 39 . 10 → Isa 31:9
+- [letters-18.typ] my self → myself
+- [letters-18.typ] our selves → ourselves
+- [letters-18.typ] your selves → yourselves
+- [letters-18.typ] your selves → yourselves
+- [letters-18.typ] my self → myself
+- [letters-18.typ] our selves → ourselves
+- [letters-18.typ] my self → myself
+- [letters-18.typ] my self → myself
+- [letters-18.typ] my self → myself
+- [letters-18.typ] can not → cannot
+- [letters-18.typ] my self → myself
+- [letters-18.typ] my self → myself
+- [letters-18.typ] my self → myself
+- [letters-18.typ] he → 
+- [letters-18.typ] To → CCLXXXV. To
+- [letters-18.typ] my self → myself
+- [letters-18.typ] honey combs → honeycombs
+- [letters-18.typ] it self → itself
+- [letters-18.typ] how beit → howbeit
+- [letters-18.typ] it self → itself
+- [letters-18.typ] your self → yourself
+- [letters-18.typ] Act . → Acts
+- [letters-18.typ] your self → yourself
+- [letters-18.typ] hard hearted & → hardhearted and
+- [letters-18.typ] our selves → ourselves
+- [letters-19.typ] To → CCLXXXVI. To
+- [letters-19.typ] piece → piece of
+- [letters-19.typ] it self → itself
+- [letters-19.typ] Cant . → Song
+- [letters-19.typ] Psal . → Ps
+- [letters-19.typ] Matth . → Matt
+- [letters-19.typ] my self → myself
+- [letters-19.typ] my self → myself
+- [letters-19.typ] ve → ye
+- [letters-19.typ] your self → yourself
+- [letters-19.typ] your self → yourself
+- [letters-19.typ] my self → myself
+- [letters-19.typ] your selves → yourselves
+- [letters-19.typ] back biting & → backbiting and
+- [letters-19.typ] sweet meat → sweetmeat
+- [letters-19.typ] often times → oftentimes
+- [letters-19.typ] not → not have
+- [letters-19.typ] your self → yourself
+- [letters-19.typ] our selves → ourselves
+- [letters-19.typ] Ier . → Jer
+- [letters-19.typ] 2 → 2:1
+- [letters-19.typ] 1 → 
+- [letters-19.typ] Ezech . → Zech
+- [letters-19.typ] Luk . → Luke
+- [letters-19.typ] Ioh . → John
+- [letters-19.typ] Act . → Acts
+- [letters-19.typ] . & → ;
+- [letters-19.typ] To → CCLXXXVII. To
+- [letters-19.typ] my self → myself
+- [letters-19.typ] & worm wood → and wormwood
+- [letters-19.typ] 29 → 24
+- [letters-19.typ] 28 → 26
+- [letters-19.typ] lob . → Job
+- [letters-19.typ] your self → yourself
+- [letters-19.typ] your self → yourself
+- [letters-19.typ] To → CCLXXXVIII. To
+- [letters-19.typ] Joh . → John
+- [letters-19.typ] 35 → 33
+- [letters-19.typ] strangething → strange thing
+- [letters-19.typ] v . → 
+- [letters-19.typ] Cant . → Song
+- [letters-19.typ] high way → highway
+- [letters-19.typ] Numb . → Num
+- [letters-19.typ] & & → and
+- [letters-19.typ] Psal . → Ps
+- [letters-19.typ] Philip . → Phil
+- [letters-19.typ] . 2 → 1
+- [letters-19.typ] Psal . → Ps
+- [letters-19.typ] . Is → is
+- [letters-19.typ] 38 → 58
+- [letters-19.typ] a → 
+- [letters-19.typ] & prophanelife → and profane life
+- [letters-19.typ] my self & → myself and
+- [letters-19.typ] of → 
+- [letters-19.typ] To → CCLXXXIX. To
+- [letters-19.typ] hen he → ; than he
+- [letters-19.typ] rain drops → raindrops
+- [letters-19.typ] my self → myself
+- [letters-19.typ] To → CCXC. To
+- [letters-19.typ] To → CCXCI. To
+- [letters-19.typ] piece → piece of
+- [letters-19.typ] your selves → yourselves
+- [letters-19.typ] 8 → 9
+- [letters-19.typ] Luk . → Luke
+- [letters-19.typ] Joh . → John
+- [letters-19.typ] thy self → thyself
+- [letters-19.typ] thy self → thyself
+- [letters-19.typ] thy self → thyself
+- [letters-19.typ] to morrow → tomorrow
+- [letters-19.typ] . & → and
+- [letters-19.typ] Psal . → Ps
+- [letters-19.typ] is → it
+- [letters-19.typ] . v . → :
+- [letters-19.typ] yet → 
+- [letters-19.typ] For → CCXCII. For
+- [letters-19.typ] my self → myself
+- [letters-19.typ] Psal . → Ps
+- [letters-19.typ] 51 → 56
+- [letters-19.typ] Psal . → Ps
+- [letters-19.typ] . & → ;
+- [letters-19.typ] Psal . → Ps
+- [letters-19.typ] Psal . → Ps
+- [letters-19.typ] . & → and
+- [letters-19.typ] Cant . → Song
+- [letters-19.typ] eternitie's half penny → eternity's halfpenny
+- [letters-20.typ] To → CCXCIII. To
+- [letters-20.typ] Chirurgians → Surgeons
+- [letters-20.typ] my self → myself
+- [letters-20.typ] . Whether → whether
+- [letters-20.typ] your self → yourself
+- [letters-20.typ] your self → yourself
+- [letters-20.typ] your self → yourself
+- [letters-20.typ] your self → yourself
+- [letters-20.typ] Matth . → Matt
+- [letters-20.typ] your self → yourself
+- [letters-20.typ] Cant . → Song
+- [letters-20.typ] Joh . → John
+- [letters-20.typ] Eam . → Lam
+- [letters-20.typ] 36 → 56
+- [letters-20.typ] . Telleth → telleth
+- [letters-20.typ] To → CCXCIV. To
+- [letters-20.typ] your self → yourself
+- [letters-20.typ] To → CCXCV. To
+- [letters-20.typ] ve → ye
+- [letters-20.typ] your self → yourself
+- [letters-20.typ] year → ye are
+- [letters-20.typ] strong hold → stronghold
+- [letters-20.typ] Cant . → Song
+- [letters-20.typ] it self → itself
+- [letters-20.typ] To → CCXCVI. To
+- [letters-20.typ] my self → myself
+- [letters-20.typ] Cant . → Song
+- [letters-20.typ] To → CCXCVII. To
+- [letters-20.typ] If → If I
+- [letters-20.typ] To → CCXCVIII. To
+- [letters-20.typ] bold → Lord
+- [letters-20.typ] my self → myself
+- [letters-20.typ] To → CCXCIX. To
+- [letters-20.typ] whom → whom the
+- [letters-20.typ] how beit → howbeit
+- [letters-20.typ] Psal . → Ps
+- [letters-20.typ] . & → and
+- [letters-20.typ] . 46 → 48
+- [letters-20.typ] my self → myself
+- [letters-20.typ] To → CCC. To
+- [letters-20.typ] To → CCCI. To
+- [letters-20.typ] To → CCCII. To
+- [letters-20.typ] For → CCCIII. For
+- [letters-20.typ] . Timo . → Tim
+- [letters-20.typ] ver . → 
+- [letters-20.typ] . These . → Thess
+- [letters-20.typ] ver . → 
+- [letters-20.typ] King . → Kgs
+- [letters-20.typ] ver . → 
+- [letters-20.typ] ver . → 
+- [letters-20.typ] ver . → 
+- [letters-20.typ] ver . → 
+- [letters-20.typ] To → CCCIV. To
+- [letters-20.typ] issas → is as
+- [letters-20.typ] thou - sand → thousand
+- [letters-20.typ] For → CCCV. For
+- [letters-20.typ] my self → myself
+- [letters-20.typ] To → CCCVI. To
+- [letters-20.typ] To → CCCVII. To
+- [letters-21.typ] For → CCCVIII. For
+- [letters-21.typ] For → CCCIX. For
+- [letters-21.typ] Timo . → Tim
+- [letters-21.typ] ver . → 
+- [letters-21.typ] ver . → 
+- [letters-21.typ] ver . → 
+- [letters-21.typ] . 8 → 6
+- [letters-21.typ] Ver . → 
+- [letters-21.typ] are → are of
+- [letters-21.typ] my self → myself
+- [letters-21.typ] To → CCCX. To
+- [letters-21.typ] Joh . → John
+- [letters-21.typ] an other → another
+- [letters-21.typ] my self → myself
+- [letters-21.typ] . To → to
+- [letters-21.typ] To → CCCXI. To
+- [letters-21.typ] . 13 → 10
+- [letters-21.typ] 13 → 3
+- [letters-21.typ] Micah . → Mic
+- [letters-21.typ] To → CCCXII. To
+- [letters-21.typ] Micah . → Mic
+- [letters-21.typ] my self → myself
+- [letters-21.typ] Joh . → John
+- [letters-21.typ] he → he that
+- [letters-21.typ] sympath Zing → sympathizing
+- [letters-21.typ] To → CCCXIII. To
+- [letters-21.typ] Joh . → John
+- [letters-21.typ] Joh . → John
+- [letters-21.typ] Joh . → John
+- [letters-21.typ] To → CCCXIV. To
+- [letters-21.typ] To → CCCXV. To
+- [letters-21.typ] our selves → ourselves
+- [letters-21.typ] To → CCCXVI. To
+- [letters-21.typ] your self & → yourself and
+- [letters-21.typ] To → CCCXVII. To
+- [letters-21.typ] it self → itself
+- [letters-21.typ] Luk . → Luke
+- [letters-21.typ] Joh , → John
+- [letters-21.typ] Church → Sun
+- [letters-21.typ] Sun → Church
+- [letters-21.typ] To → CCCXVIII. To
+- [letters-21.typ] hundred fold → hundredfold
+- [letters-21.typ] hundred fold → hundredfold
+- [letters-21.typ] your self → yourself
+- [letters-21.typ] first born → firstborn
+- [letters-21.typ] To → CCCXIX. To
+- [letters-21.typ] my self → myself
+- [letters-21.typ] your self & → yourself and
+- [letters-21.typ] To → CCCXX. To
+- [letters-21.typ] Psal . → Ps
+- [letters-21.typ] a → 
+- [letters-21.typ] To → CCCXXI. To
+- [letters-21.typ] your self → yourself
+- [letters-21.typ] Your → MADAM. Your
+- [letters-21.typ] To → CCCXXII. To
+- [letters-21.typ] what ever → whatever
+- [letters-21.typ] Joh . → John
+- [letters-21.typ] our selves → ourselves
+- [letters-21.typ] To → CCCXXIII. To
+- [letters-21.typ] so rre → sour
+- [letters-21.typ] To → CCCXXIV. To
+- [letters-21.typ] v . → 
+- [letters-21.typ] your self → yourself
+- [letters-21.typ] your self → yourself
+- [letters-21.typ] To → CCCXXV. To
+- [letters-21.typ] contraversy , → contraversie
+- [letters-22.typ] To → CCCXXVI. To
+- [letters-22.typ] To → CCCXXVII. To
+- [letters-22.typ] To → CCCXXVIII. To
+- [letters-22.typ] your self → yourself
+- [letters-22.typ] watch tower & → watchtower and
+- [letters-22.typ] To → CCCXXIX. To
+- [letters-22.typ] hinderth → hundred
+- [letters-22.typ] A → CCCXXX. A
+- [letters-22.typ] hopeis → hope is
+- [letters-22.typ] To → CCCXXXI. To
+- [letters-22.typ] evil doers → evildoers
+- [letters-22.typ] your selves → yourselves
+- [letters-22.typ] asweel → as well
+- [letters-22.typ] shedafter → shed after
+- [letters-22.typ] your self → yourself
+- [letters-22.typ] Act . → Acts
+- [letters-22.typ] your self → yourself
+- [letters-22.typ] with → 
+- [letters-22.typ] To → CCCXXXIII. To
+- [letters-22.typ] K E R → KER
+- [letters-22.typ] fid → side
+- [letters-22.typ] Isai . 44 → Isa 43
+- [letters-22.typ] v . → 
+- [letters-22.typ] sinfulmen → sinful men
+- [letters-22.typ] Isai . → Isa
+- [letters-22.typ] be → be a
+- [letters-22.typ] & di honor → and dishonor
+- [letters-22.typ] Chap . → Chapter
+- [letters-22.typ] Joh . → John
+- [letters-22.typ] 15 → 13
+- [letters-22.typ] so ▪ → for
+- [letters-22.typ] trustupon → trust upon
+- [letters-22.typ] . & → and
+- [letters-22.typ] Act . → Acts
+- [letters-22.typ] To → CCCXXXIV. To
+- [letters-22.typ] your self → yourself
+- [letters-22.typ] your self → yourself
+- [letters-22.typ] , ] → )
+- [letters-22.typ] my self → myself
+- [letters-22.typ] To → CCCXXXV. To
+- [letters-22.typ] it self → itself
+- [letters-22.typ] strong holds → strongholds
+- [letters-22.typ] To → CCCXXXVI. To
+- [letters-22.typ] To → CCCXXXVII. To
+- [letters-22.typ] Union → And union
+- [letters-22.typ] For → CCCXXXVIII. For
+- [letters-22.typ] out - bide → outbid
+- [letters-22.typ] be spoken → bespoken
+- [letters-22.typ] For → CCCXXXIX. For
+- [letters-22.typ] To → CCCXL. To
+- [letters-22.typ] MR → MR THOMAS WYLIE
+- [letters-22.typ] THOMAS WYLY . → 
+- [letters-22.typ] To → CCCXLI. To
+- [letters-22.typ] For → CCCXLII. For
+- [letters-22.typ] out → out of
+- [letters-22.typ] Utr . → Verse
+- [letters-22.typ] Ver . → Verse
+- [letters-22.typ] Ver . → Verse
+- [letters-22.typ] Ver . → Verse
+- [letters-22.typ] Ezech . → Ezek
+- [letters-22.typ] ver . → 
+- [letters-22.typ] ver . → 
+- [letters-22.typ] Ver . → Verse
+- [letters-22.typ] Isay . → Isa
+- [letters-22.typ] In stead → Instead
+- [letters-22.typ] in stead → instead
+- [letters-22.typ] ver . → 
+- [letters-22.typ] ver . → 
+- [letters-22.typ] Ver . 6 → Verse 4
+- [letters-22.typ] water courses → watercourses
+- [letters-22.typ] our selves → ourselves
+- [letters-22.typ] Psalm . → Ps
+- [letters-22.typ] God head → Godhead
+- [letters-22.typ] v . → 
+- [letters-22.typ] 29 → 20
+- [letters-22.typ] grass hoppers → grasshoppers
+- [letters-22.typ] ver . → 
+- [letters-22.typ] ver . → 
+- [letters-22.typ] ver . → 
+- [letters-22.typ] joy - fulness → joyfulness
+- [letters-23.typ] For → CCCXLIII. For
+- [letters-23.typ] For → CCCXLIV. For
+- [letters-23.typ] To → CCCXLV. To
+- [letters-23.typ] your self → yourself
+- [letters-23.typ] he → be
+- [letters-23.typ] To → CCCXLVI. To
+- [letters-23.typ] To → CCCXLVII. To
+- [letters-23.typ] To → CCCXLVIII. To
+- [letters-23.typ] . ] → )
+- [letters-23.typ] in quities → iniquities
+- [letters-23.typ] merc , → mercy
+- [letters-23.typ] For → CCCXLIX. For
+- [letters-23.typ] For → CCCL. For
+- [letters-23.typ] my self → myself
+- [letters-23.typ] de sirable → desirable
+- [letters-23.typ] for M → CCCLI. For Mr
+- [letters-23.typ] an other → another
+- [letters-23.typ] For → CCCLII. For
+- [letters-23.typ] To → CCCLIII. To
+- [letters-23.typ] Math . → Matt
+- [letters-23.typ] Math . → Matt
+- [letters-23.typ] my self → myself
+- [letters-23.typ] my self → myself
+- [letters-23.typ] To → CCCLIV. To
+- [letters-23.typ] To → CCCLV. To
+- [letters-23.typ] St → St Andrew's
+- [letters-23.typ] Andrews . → 
+- [letters-23.typ] . Andrews → Andrew's
+- [letters-23.typ] . Andrews → Andrew's
+- [letters-23.typ] . Andrews → Andrew's
+- [letters-23.typ] To → CCCLVI. To
+- [letters-23.typ] To → CCCLVII. To
+- [letters-23.typ] Judgment → CCCLVIII. Mr Rutherfoord's Judgment
+- [letters-23.typ] Lords kingdoms with out → Lord's kingdom without
+- [letters-23.typ] What ever → Whatever
+- [letters-23.typ] His → CCCLIX. Mr Rutherfoord His
+- [letters-23.typ] what ever → whatever
+- [letters-23.typ] who ever → whoever
+- [letters-23.typ] po - wers → powers
+- [letters-23.typ] expres - sed → expressed
+- [letters-23.typ] Who ever → Whoever
+- [letters-23.typ] For → CCCLX. For
+- [letters-23.typ] fly → flee
+- [letters-23.typ] ver . → 
+- [letters-23.typ] Lament . → Lam
+- [letters-23.typ] ver . → 
+- [letters-23.typ] For → CCCLXI. For
+- [letters-23.typ] . 69 → 79
+- [letters-23.typ] ver . → 
+- [letters-23.typ] safe → safe to
+- [letters-23.typ] non sense → nonsense
+- [letters-23.typ] For → CCCLXII. For
+- [letters-23.typ] To → CCCLXIII. To
+- [letters-23.typ] stmy → duty
+- [letters-23.typ] To → CCCLXIV. To
+- [letters-23.typ] alswel → as well
+- [letters-23.typ] your selves → yourselves
+- [letters-23.typ] your selves → yourselves
+- [letters-23.typ] what ever → whatever
+- [letters-23.typ] your selves → yourselves
+- [letters-23.typ] our selves → ourselves
+- [letters-23.typ] your selves → yourselves
+- [letters-23.typ] To → CCCLXV. To
+
+## grammar
+
+- Provest → Provost (×10)
+- cryeth → crieth (×5)
+- flyeth → flieth (×4)
+- hast → haste (×4)
+- lest → least (×4)
+- begineth → beginneth (×3)
+- forrest → forest (×3)
+- forgeteth → forgetteth (×2)
+- puteth → putteth (×2)
+- siteth → sitteth (×2)
+- stireth → stirreth (×2)
+- sweetneth → sweeteneth (×2)
+- Devil'shonest → Devil's-honest
+- admiteth → admitteth
+- berest → bereft
+- blest → blessed
+- choisest → choicest
+- cuteth → cutteth
+- dazleth → dazzleth
+- defereth → deferreth
+- dryeth → drieth
+- encreaseth → increaseth
+- estemeeth → esteemeth
+- floorisheth → flourisheth
+- greaest → greatest
+- hartiest → heartiest
+- higest → highest
+- hotest → hottest
+- hundreth → hundred
+- lovliest → loveliest
+- lyeth → lieth
+- pourtraieth → portrayeth
+- quickneth → quickeneth
+- remembreth → remembereth
+- rest → reft
+- ruineth → runneth
+- sadest → saddest
+- shuteth → shutteth
+- sieth → seeth
+- skipeth → skippeth
+- slipeth → slippeth
+- sowreth → soureth
+- staveth → stayeth
+- suteth → suiteth
+- thy → thyself
+- waineth → waneth
+- wast → waste
+- ye → yet
+
+## punctuation
+
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] ] → )
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] ▪ → !
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] , → 
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] ! → 
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] [ → (
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] [ → (
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] ] → )
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] . → 
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] - → —
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] . → 
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] - → 
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] . → 
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [ad-lectorem.typ] & → et
+- [ad-lectorem.typ] & → et
+- [ad-lectorem.typ] & → et
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] . → 
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] . → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] . → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] , → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] . → :
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] . → :
+- [letters-01.typ] . → 
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] , → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] , → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] . → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] . → 
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] , → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] , → :
+- [letters-01.typ] & → and
+- [letters-01.typ] , → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] , → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] . → 
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] , → :
+- [letters-01.typ] . → 
+- [letters-01.typ] . → 
+- [letters-01.typ] , → :
+- [letters-01.typ] & → and
+- [letters-01.typ] , → 
+- [letters-01.typ] , → :
+- [letters-01.typ] , → 
+- [letters-01.typ] , → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] , → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] , → 
+- [letters-01.typ] , → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] . → 
+- [letters-01.typ] & → and
+- [letters-01.typ] , → 
+- [letters-01.typ] . → :
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] ! → ?
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] . → 
+- [letters-01.typ] . → 
+- [letters-01.typ] . → 
+- [letters-01.typ] . → 
+- [letters-01.typ] . → 
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] : → ,
+- [letters-01.typ] & → and
+- [letters-01.typ] . → 
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-01.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] . → 
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] . → 
+- [letters-02.typ] . → 
+- [letters-02.typ] . → 
+- [letters-02.typ] . → 
+- [letters-02.typ] . → 
+- [letters-02.typ] . → 
+- [letters-02.typ] . → 
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] . → :
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] . → :
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] , → :
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] , → 
+- [letters-02.typ] , → :
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → :
+- [letters-02.typ] . → 
+- [letters-02.typ] . → :
+- [letters-02.typ] . → 
+- [letters-02.typ] , → :
+- [letters-02.typ] . → 
+- [letters-02.typ] . → :
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] , → :
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] . → :
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] . → :
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] , → :
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] , → :
+- [letters-02.typ] , → 
+- [letters-02.typ] , → :
+- [letters-02.typ] , → 
+- [letters-02.typ] . → 
+- [letters-02.typ] , → :
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] . → :
+- [letters-02.typ] . → 
+- [letters-02.typ] . → :
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] . → :
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] . → 
+- [letters-02.typ] . → 
+- [letters-02.typ] . → 
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] . → :
+- [letters-02.typ] . → 
+- [letters-02.typ] . → :
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] . → :
+- [letters-02.typ] & → and
+- [letters-02.typ] . → 
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-02.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → 
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] , → :
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] : → 
+- [letters-03.typ] . → 
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → 
+- [letters-03.typ] . → :
+- [letters-03.typ] . → 
+- [letters-03.typ] . → 
+- [letters-03.typ] . → :
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → 
+- [letters-03.typ] , → :
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → 
+- [letters-03.typ] . → :
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → 
+- [letters-03.typ] . → :
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] , → :
+- [letters-03.typ] . → :
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → 
+- [letters-03.typ] . → :
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → ,
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → 
+- [letters-03.typ] . → 
+- [letters-03.typ] . → 
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → 
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → 
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → 
+- [letters-03.typ] . → :
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → 
+- [letters-03.typ] . → :
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → 
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] , → :
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] , → g
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] & → and
+- [letters-03.typ] . → 
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] . → 
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] . → 
+- [letters-04.typ] & → and
+- [letters-04.typ] . → ,
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] . → 
+- [letters-04.typ] . → 
+- [letters-04.typ] : → 
+- [letters-04.typ] . → 
+- [letters-04.typ] . → 
+- [letters-04.typ] & → and
+- [letters-04.typ] ? → !
+- [letters-04.typ] & → and
+- [letters-04.typ] . → 
+- [letters-04.typ] . → 
+- [letters-04.typ] . → 
+- [letters-04.typ] & → and
+- [letters-04.typ] . → 
+- [letters-04.typ] & → and
+- [letters-04.typ] . → 
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] ] → )
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] . → 
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] . → 
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] . → :
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] . → 
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] . → 
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] . → :
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] , → .
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] ; → 
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] ▪ → ,
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] . → ,
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] . → 
+- [letters-04.typ] , → :
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] . → 
+- [letters-04.typ] & → and
+- [letters-04.typ] ▪ → ,
+- [letters-04.typ] & → and
+- [letters-04.typ] ▪ → ,
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] , → , S.
+- [letters-04.typ] ] → )
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] , → 
+- [letters-04.typ] , → :
+- [letters-04.typ] . → :
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-04.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] . → 
+- [letters-05.typ] . → :
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] . → 
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] ? → .
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] . → 
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] . → 
+- [letters-05.typ] . → :
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] . → 
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] [ → (
+- [letters-05.typ] ] → )
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] ] → )
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] [ → (
+- [letters-05.typ] ] → )
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] ] → )
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] : → 
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] : → 
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-05.typ] & → and
+- [letters-06.typ] : → 
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] [ → (
+- [letters-06.typ] ] → )
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] . → 
+- [letters-06.typ] . → :
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] , → .
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] , → 
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] . → 
+- [letters-06.typ] & → and
+- [letters-06.typ] [ → (
+- [letters-06.typ] ] → )
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] . → 
+- [letters-06.typ] . → 
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] . → 
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → et
+- [letters-06.typ] & → et
+- [letters-06.typ] & → et
+- [letters-06.typ] & → et
+- [letters-06.typ] & → et
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] . → ,
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] . → 
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] . → 
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-06.typ] & → and
+- [letters-07.typ] [ → (
+- [letters-07.typ] ] → )
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] . → 
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] . → 
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] . → 
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] [ → (
+- [letters-07.typ] ] → )
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] , → 
+- [letters-07.typ] , → 
+- [letters-07.typ] & → and
+- [letters-07.typ] & → 
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] . → 
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] . → 
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] [ → (
+- [letters-07.typ] ] → )
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] [ → (
+- [letters-07.typ] ] → )
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] . → 
+- [letters-07.typ] & → and
+- [letters-07.typ] [ → (
+- [letters-07.typ] ] → )
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] , → .
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] . → 
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] , → 
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → 
+- [letters-07.typ] , → , and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-07.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] . → :
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] . → :
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] [ → (
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] . → 
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → And
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] [ → (
+- [letters-08.typ] ] → )
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] [ → (
+- [letters-08.typ] ] → )
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] [ → (
+- [letters-08.typ] ] → )
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] . → 
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] . → 
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] [ → (
+- [letters-08.typ] ] → )
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] & → and
+- [letters-08.typ] , → :
+- [letters-08.typ] , → :
+- [letters-08.typ] & → and
+- [letters-09.typ] . → 
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] . → 
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] . → 
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] , → 
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] [ → (
+- [letters-09.typ] ] → )
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] ▪ → :
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] ▪ → 
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] [ → (
+- [letters-09.typ] ] → )
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] [ → 
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] . → 
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] . → 
+- [letters-09.typ] , → :
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] [ → (
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] , → , 5.
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] [ → (
+- [letters-09.typ] ] → )
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] , → 
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] . → 
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-09.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] , → :
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] . → 
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] ▪ → ,
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] ▪ → :
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] ▪ → ,
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] . → 
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] . → 
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] - → 
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] . → 
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] . → 
+- [letters-10.typ] . → :
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-10.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → et
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] . → 
+- [letters-11.typ] . → :
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] , → 
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] . → :
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] ] → )
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] . → 
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] . → 
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-11.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] . → 
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] . → 
+- [letters-12.typ] , → :
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] . → :
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] . → 
+- [letters-12.typ] . → :
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] . → 
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] . → 
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] . → 
+- [letters-12.typ] , → :
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] . → 
+- [letters-12.typ] . → :
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] . → 
+- [letters-12.typ] . → :
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] ] → )
+- [letters-12.typ] & → and
+- [letters-12.typ] ] → )
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] . → 
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] [ → (
+- [letters-12.typ] ] → )
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] . → 
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] . → ,
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] [ → (
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] [ → (
+- [letters-12.typ] ] → )
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] : → 
+- [letters-12.typ] & → and
+- [letters-12.typ] . → :
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] [ → (
+- [letters-12.typ] ] → )
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] . → 
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-12.typ] & → and
+- [letters-13.typ] . → 
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] , → 
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] . → 
+- [letters-13.typ] . → n
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] . → 
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] [ → (
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] , → :
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] . → 
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] . → :
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] . → 
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] . → 
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] . → 
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-13.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] [ → (
+- [letters-14.typ] ] → )
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → 
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] . → 
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] . → 
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] . → 
+- [letters-14.typ] , → :
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] ▪ → !
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] . → 
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] . → ,
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] . → ,
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] . → -
+- [letters-14.typ] . → 
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] . → 
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-14.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] , → .
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] , → .
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] ] → )
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] . → 
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] ] → )
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] . → 
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] . → 
+- [letters-15.typ] . → 
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] . → ,
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] . → 
+- [letters-15.typ] . → 
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-15.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] : → 
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] [ → (
+- [letters-16.typ] ] → )
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] , → 
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] , → 
+- [letters-16.typ] . → 
+- [letters-16.typ] . → 
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] . → 
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] ▪ → .
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] , → 
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] [ → (
+- [letters-16.typ] ] → )
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] - → 
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] . → 
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] , → 
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] . → 
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-16.typ] & → and
+- [letters-17.typ] . → 
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] . → 
+- [letters-17.typ] , → :
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] . → 
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] ( → [
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] . → 
+- [letters-17.typ] [ → (
+- [letters-17.typ] . → 
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] : → : 1.
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] . → :
+- [letters-17.typ] . → 
+- [letters-17.typ] . → :
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] [ → (
+- [letters-17.typ] ] → )
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] [ → (
+- [letters-17.typ] ] → )
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] . → 
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] [ → (
+- [letters-17.typ] ] → )
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] [ → (
+- [letters-17.typ] ] → )
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → etc
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] , → .
+- [letters-17.typ] . → 
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] . → . (
+- [letters-17.typ] . → )
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] [ → (
+- [letters-17.typ] ] → )
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] . → 
+- [letters-17.typ] . → :
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-17.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] [ → (
+- [letters-18.typ] ] → )
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] [ → (
+- [letters-18.typ] ] → )
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] : → 
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] [ → (
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] . → 
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] . → 
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] . → 
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-18.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → :
+- [letters-19.typ] . → :
+- [letters-19.typ] . → 
+- [letters-19.typ] . → :
+- [letters-19.typ] . → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] , → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] , → :
+- [letters-19.typ] , → :
+- [letters-19.typ] . → 
+- [letters-19.typ] , → :
+- [letters-19.typ] . → 
+- [letters-19.typ] , → :
+- [letters-19.typ] , → :
+- [letters-19.typ] , → :
+- [letters-19.typ] . → :
+- [letters-19.typ] . → 
+- [letters-19.typ] , → :
+- [letters-19.typ] . → :
+- [letters-19.typ] . → 
+- [letters-19.typ] , → :
+- [letters-19.typ] . → 
+- [letters-19.typ] , → :
+- [letters-19.typ] . → 
+- [letters-19.typ] , → :
+- [letters-19.typ] . → 
+- [letters-19.typ] , → :
+- [letters-19.typ] & → and
+- [letters-19.typ] , → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] . → :
+- [letters-19.typ] . → 
+- [letters-19.typ] . → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] . → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] . → :
+- [letters-19.typ] . → 
+- [letters-19.typ] . → :
+- [letters-19.typ] . → 
+- [letters-19.typ] . → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] . → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] , → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] , → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] , → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] , → 
+- [letters-19.typ] ; → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] . → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] . → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → :
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] - → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → :
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → :
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] . → :
+- [letters-19.typ] . → :
+- [letters-19.typ] . → :
+- [letters-19.typ] & → and
+- [letters-19.typ] . → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → 
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] . → :
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-19.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] . → 
+- [letters-20.typ] . → 
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] . → :
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] . → 
+- [letters-20.typ] . → :
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] . → 
+- [letters-20.typ] . → :
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] . → :
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] . → :
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] . → 
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] . → 
+- [letters-20.typ] , → :
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] . → 
+- [letters-20.typ] . → 
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] . → 
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] . → 
+- [letters-20.typ] . → :
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] & → and
+- [letters-20.typ] , → .
+- [letters-20.typ] . → 
+- [letters-20.typ] . → 
+- [letters-20.typ] . → 
+- [letters-20.typ] . → 
+- [letters-21.typ] : → 
+- [letters-21.typ] . → ,
+- [letters-21.typ] & → and
+- [letters-21.typ] . → ,
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → 
+- [letters-21.typ] . → 
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] ] → )
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → 
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → 
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → :
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → 
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → :
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → :
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → 
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → 
+- [letters-21.typ] . → :
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → 
+- [letters-21.typ] . → :
+- [letters-21.typ] & → and
+- [letters-21.typ] . → 
+- [letters-21.typ] . → :
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → 
+- [letters-21.typ] . → 
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → 
+- [letters-21.typ] . → 
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] [ → (
+- [letters-21.typ] ] → )
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] ) → ]
+- [letters-21.typ] & → and
+- [letters-21.typ] . → ,
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → 
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] . → 
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-21.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → 
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] [ → CCCXXXII.
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] : → 
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] : → 
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] , → 
+- [letters-22.typ] . → 
+- [letters-22.typ] . → 
+- [letters-22.typ] . → 
+- [letters-22.typ] & → and
+- [letters-22.typ] & → and
+- [letters-22.typ] . → 
+- [letters-22.typ] . → 
+- [letters-22.typ] . → 
+- [letters-22.typ] . → 
+- [letters-22.typ] . → 
+- [letters-23.typ] . → 
+- [letters-23.typ] . → 
+- [letters-23.typ] . → 
+- [letters-23.typ] . → 
+- [letters-23.typ] , → 
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] . → 
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] . → 
+- [letters-23.typ] . → 
+- [letters-23.typ] . → 
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] [ → (
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] . → :
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] [ → (
+- [letters-23.typ] ] → )
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] . → 
+- [letters-23.typ] . → 
+- [letters-23.typ] . → 
+- [letters-23.typ] . → 
+- [letters-23.typ] . → 
+- [letters-23.typ] & → and
+- [letters-23.typ] . → 
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] ( → 
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] . → 
+- [letters-23.typ] & → and
+- [letters-23.typ] . → 
+- [letters-23.typ] . → . 6.
+- [letters-23.typ] , → .
+- [letters-23.typ] & → and
+- [letters-23.typ] . → 
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] & → and
+- [letters-23.typ] ▪ → 
+- [letters-23.typ] ; → 
+- [letters-23.typ] & → and
+- [letters-23.typ] . → 
+- [letters-23.typ] . → 
+- [letters-23.typ] . → 
+- [letters-23.typ] . → 
+
+## case
+
+- holy → Holy (×11)
+- For → for (×4)
+- Hath → hath (×4)
+- In → in (×4)
+- W → w (×4)
+- Will → will (×4)
+- Is → is (×3)
+- That → that (×3)
+- To → to (×3)
+- And → and (×2)
+- He → he (×2)
+- Kirk → kirk (×2)
+- My → my (×2)
+- Son → son (×2)
+- The → the (×2)
+- A → a
+- Against → against
+- Anent → anent
+- Are → are
+- As → as
+- Assembly → assembly
+- But → but
+- Desire → desire
+- Doctor → doctor
+- Doeth → doeth
+- Exercise → exercise
+- Fair → fair
+- Highest → highest
+- How → how
+- Jailer → jailer
+- Knoweth → knoweth
+- Laboreth → laboreth
+- Late → late
+- Now → now
+- Of → of
+- Or → or
+- Prelates → prelates
+- Says → says
+- Sent → sent
+- Speak → speak
+- Therefore → therefore
+- Think → think
+- Thinketh → thinketh
+- Try → try
+- Two → two
+- Was → was
+- Wherein → wherein
+- Who → who
+- With → with
+- Withal → withal
+- Write → write
+- Ye → ye
+- Yea → yea
+- Years → years
+- You → you
+- Your → your
+- am → Am
+- assembly → Assembly
+- bride → Bride
+- church → Church
+- college → College
+- france → France
+- god → God
+- he → He
+- his → His
+- lebanon → Lebanon
+- lord → Lord
+- perth → Perth
+- satan → Satan
+- son → Son
+
+## spelling
+
+- then → than (×585)
+- Christs → Christ's (×153)
+- Lords → Lord's (×94)
+- Gods → God's (×83)
+- it's → its (×61)
+- mens → men's (×41)
+- Kings → King's (×36)
+- lye → lie (×35)
+- ballance → balance (×31)
+- quite → quit (×26)
+- ow → owe (×21)
+- Aberden → Aberdeen (×20)
+- vail → veil (×20)
+- born → borne (×19)
+- breath → breathe (×18)
+- payed → paid (×18)
+- past → passed (×16)
+- alace → alas (×11)
+- blowen → blown (×11)
+- mans → man's (×11)
+- their → there (×10)
+- Fathers → Father's (×8)
+- VICOUNTESSE → VISCOUNTESS (×8)
+- dâted → dawted (×7)
+- labourer → laborer (×7)
+- Alace → Alas (×6)
+- aw → awe (×6)
+- borne → born (×6)
+- honourably → honorably (×6)
+- stile → style (×6)
+- tentations → temptations (×6)
+- the → thee (×6)
+- Counsel → Council (×5)
+- compassionat → compassionate (×5)
+- glade → glad (×5)
+- holly → holey (×5)
+- hungred → hungered (×5)
+- lustred → lustered (×5)
+- most → must (×5)
+- moveables → movables (×5)
+- GILLESPY → GILLESPIE (×4)
+- KAIL → KAILL (×4)
+- Vicountesse → Viscountess (×4)
+- Zions → Zion's (×4)
+- extoll → extol (×4)
+- mowen → mown (×4)
+- plea's → pleas (×4)
+- tentation → temptation (×4)
+- there → their (×4)
+- whether → whither (×4)
+- whither → whether (×4)
+- Childrens → Children's (×3)
+- Jacobs → Jacob's (×3)
+- Prelates → Prelates' (×3)
+- RIG → RIGGE (×3)
+- Scotlands → Scotland's (×3)
+- black's → blacks (×3)
+- bliered → bleared (×3)
+- bussiness → business (×3)
+- case → ease (×3)
+- fathers → Father's (×3)
+- fathers → father's (×3)
+- gardiner → gardener (×3)
+- gloomes → glooms (×3)
+- guilded → gilded (×3)
+- hight → height (×3)
+- labourers → laborers (×3)
+- lecking → leaking (×3)
+- lilly → lily (×3)
+- loose → lose (×3)
+- marchant → merchant (×3)
+- pawned → pawn (×3)
+- peoples → people's (×3)
+- persecut → persecute (×3)
+- serjeants → sergeants (×3)
+- shall → shalt (×3)
+- sharpe → sharp (×3)
+- showen → shown (×3)
+- skin'd → skinned (×3)
+- souls → soul's (×3)
+- sowen → sown (×3)
+- suite → suit (×3)
+- summoned → summon (×3)
+- too → to (×3)
+- waves → ways (×3)
+- wer → were (×3)
+- wordly → worldly (×3)
+- Almightie's → Almighty's (×2)
+- Argyl → Argyll (×2)
+- Atherny → Athernie (×2)
+- Busby → Busbie (×2)
+- Carletown → Carletoun (×2)
+- Cur → Our (×2)
+- Davids → David's (×2)
+- Devils → Devil's (×2)
+- Earledom → Earldom (×2)
+- Husbands → Husband's (×2)
+- Jess → Jesse (×2)
+- Lord → Lord's (×2)
+- Lorn → Lorne (×2)
+- Mar → Marre (×2)
+- Pasior → Pastor (×2)
+- Satans → Satan's (×2)
+- Sathan → Satan (×2)
+- Sions → Sion's (×2)
+- Vicountess → Viscountess (×2)
+- Your → Yours (×2)
+- also → as (×2)
+- ane → an (×2)
+- bels → belts (×2)
+- brooke → brook (×2)
+- cary → carry (×2)
+- coloured → colored (×2)
+- colours → colors (×2)
+- died → dyed (×2)
+- don → done (×2)
+- dy → dye (×2)
+- eternitie's → eternity's (×2)
+- fourty → forty (×2)
+- guid → guide (×2)
+- hall → shall (×2)
+- heart → heart- (×2)
+- heartsomly → heartsomely (×2)
+- hew → hue (×2)
+- hi → his (×2)
+- hungring → hungering (×2)
+- i → is (×2)
+- irresponsall → irresponsal (×2)
+- jewell → jewel (×2)
+- lek → leak (×2)
+- loosed → lost (×2)
+- lyon → lion (×2)
+- no → not (×2)
+- nothing's → nothings (×2)
+- ods → odds (×2)
+- on → one (×2)
+- our → out (×2)
+- out → but (×2)
+- out → our (×2)
+- paine → pain (×2)
+- pusled → puzzled (×2)
+- refreshfull → refreshful (×2)
+- responsall → responsal (×2)
+- rouze → rouse (×2)
+- savation → salvation (×2)
+- savor → favor (×2)
+- savoury → savory (×2)
+- skined → skinned (×2)
+- sow → sew (×2)
+- strick → strike (×2)
+- th → the (×2)
+- to → too (×2)
+- wa → was (×2)
+- well → will (×2)
+- white's → whites (×2)
+- wich → which (×2)
+- wifes → wife's (×2)
+- woful → woeful (×2)
+- wrapt → wrapped (×2)
+- writs → writes (×2)
+- your → you (×2)
+- 153 → 153)
+- 23rd → 23d
+- 3 → 3.
+- 5 → 5:
+- 7 → 7:
+- Abed → Aberd
+- Abord → Aberd
+- Agust → August
+- Aloens → Aloes
+- Anabapsists → Anabaptists
+- Arestotle → Aristotle
+- Assembly → Assemblie
+- BAUTY → BAUTIE
+- BUSBY → BUSBIE
+- Babylons → Babylon's
+- Bishops → Bishops:
+- Britan → Britain
+- Brother → Brother.
+- CASSINCARRY → CASSINCARRIE
+- Cajapcas → Caiaphas
+- Carlestoun → Carletoun
+- Carpenters → Carpenter's
+- Chathedral → Cathedral
+- Chist's → Christ's
+- Christ → Christ.
+- Christs' → Christ's
+- Chrssts → Christ's
+- Chrst → Christ
+- Churches → Church's
+- City → Citie
+- Clasgow → Glasgow
+- Counsel's → Council's
+- Counsellor → Counselor
+- Counselors → Counsellers
+- Cousiner → Cozener
+- Crave → Grave
+- Crhist's → Christ's
+- Daer → Dear
+- Davy → Davie
+- Dâted → Dawted
+- ELIS → ELIES
+- Edinbrugh → Edinburgh
+- Exhorr → Exhort
+- GUTHRY → GUTHRIE
+- Galily → Galilee
+- General → Generall
+- Gentil → Gentile
+- Gentils → Gentiles
+- Gods → God
+- Governours → governors
+- Halt → Half
+- Haven → Heaven
+- Hebr → Heb
+- Hes → Has
+- I'le → I'll
+- If → I
+- Indy → Indie
+- Jaylour → Jailer
+- Jehova → Jehovah
+- Judgement → Judgment
+- Kedars → Kedar's
+- Kenmures → Kenmure's
+- Kinreds → Kindreds
+- Kirkcudbrights → Kirkcudbright's
+- LARGIRY → LARGIRIE
+- LAWRY → LAWRIE
+- Lambs → Lamb's
+- Largiry → Largirie
+- Leys → Leyes
+- Lod → Lord
+- Lord's → Lords
+- Lordprisoner → Lord-prisoner
+- Lotd → Lord
+- Luk → Luke
+- MAR → MARRE
+- MARIOM → MARION
+- Marriagerobe → Marriage-robe
+- Masters → Master's
+- Matter → Master
+- Micah → Mic
+- Minister → Ministers
+- Misters → Mistress
+- Newcasile → Newcastle
+- Noahs → Noah's
+- O → O!
+- Oxbridge → Uxbridge
+- P'rophets → Prophets
+- Pharasees → Pharisees
+- Phinehas → Phinehas'
+- Pop's → Pope's
+- Prelaus → Prelates
+- Princes → Prince's
+- Queensberries → Queensberry's
+- R → R.
+- ROVVALAND → ROWALAND
+- Remenber → Remember
+- Rouze → Rouse
+- Runing → Running
+- S → S.
+- Saphires → Sapphires
+- Saviors → Savior's
+- Scosland → Scotland
+- Serjeants → Sergeants
+- Sodoms → Sodom's
+- Stevart → Steuart
+- Sure → Sure,
+- Surtie's → Surety's
+- Then → than
+- Treasurers → Treasurer's
+- WYLY → WYLIE
+- Wedensday → Wednesday
+- Wellwiskers → Wellwishers
+- Whitsorday → Whitsunday
+- a → as
+- abait → abate
+- accorcording → according
+- acers → acres
+- advantagious → advantageous
+- advertisment → advertisement
+- aedifying → edifying
+- affaris → affairs
+- again → against
+- aganst → against
+- aide → aid
+- allegiance → allegeance
+- alley → allay
+- aloose → aloof
+- als → as
+- ambitous → ambitious
+- amdist → amidst
+- another → another's
+- anothers → another's
+- areers → arrears
+- argells → angels
+- assignayes → assignees
+- ast → last
+- ature → nature
+- avaritions → avaricious
+- awak → awake
+- bable → babble
+- backslding → backsliding
+- balmeing → balming
+- band → hand
+- banishmet → banishment
+- barr → bar
+- bastardlovers → bastard-lovers
+- beacuse → because
+- bearth → beareth
+- beavens → heavens
+- behall → behalf
+- being → beeing
+- beit → best
+- berried → herried
+- betwitched → bewitched
+- bid → hid
+- bill → hill
+- blad → blade
+- blake → black
+- bleired → bleared
+- blenke → blenk
+- blew → blue
+- blinced → blinded
+- bnt → but
+- bosh → both
+- bottomeless → bottomless
+- braclets → bracelets
+- braise → brass
+- brenches → branches
+- bridegrooms → bridegroom's
+- bridgroom's → bridegroom's
+- bridgroomes → bridegroom's
+- brokē → broken
+- bue → but
+- bundel → bundle
+- burdens → burdened
+- business → bussines
+- butiness → business
+- butte → butt
+- cait → cast
+- call's → calls
+- cannonicall → canonical
+- cap → cup
+- carriyng → carrying
+- casualities → casualties
+- catechism → catechisms
+- caust → canst
+- checks → cheeks
+- chiefily → chiefly
+- childrens → children
+- childrens → children's
+- chimærd → chimæra
+- clayshadows → clay-shadows
+- clayy → clayey
+- clos → close
+- clusion → conclusion
+- coerernal → coeternal
+- com't → come
+- communionfeasts → communion-feasts
+- compassianat → compassionate
+- complements → compliments
+- comtempt → contempt
+- comtroversy → controversy
+- concionall → concional
+- contentim → contention
+- contian → contain
+- contrait → contrary
+- conveener → convener
+- coosen → cozen
+- coosening → cozening
+- counsel → council
+- countreymen → countrymen
+- course → coarse
+- couscience → conscience
+- cousener → cozener
+- coutradicting → contradicting
+- covit → court
+- crcoked → crooked
+- creatur → creature
+- cricle → circle
+- croslet → corslet
+- cunce → ounce
+- curruption → corruption
+- cut → out
+- dated → dawted
+- daves → days
+- dceeive → deceive
+- dcreed → decreed
+- deaths → death's
+- defaite → defeat
+- defenders → defender's
+- delicats → delicates
+- denred → desired
+- desiderats → desiderates
+- desirous → desyrous
+- devils → devil's
+- dikefide → dikeside
+- dililigent → diligent
+- dime → dim
+- disert → dessert
+- dishonouring → dishonoring
+- dismaid → dismayed
+- dissemble → dissemblee
+- dit → dite
+- divours → dyvours
+- do → doe
+- doings → doings.
+- dot → dote
+- doune → down
+- drousy → drowsy
+- drowping → drooping
+- drving → drying
+- dye → die
+- dyed → died
+- dâting → dawting
+- easten → casten
+- eek → seek
+- effectualy → effectually
+- ehilde → child
+- eight → eighth
+- enamle → enamel
+- enemies → enemy
+- enimies → enemies
+- enoughprized → enough-prized
+- entreat → intreat
+- estemed → esteemed
+- estrangment → estrangement
+- esus → Jesus
+- eveing → eyeing
+- ever → never
+- exautorat → exauctorate
+- excelency → excellency
+- excuting → executing
+- execedingly → exceedingly
+- exprctation → expectation
+- exspatiat → expatiate
+- exspect → expect
+- exspected → expected
+- extremittes → extremities
+- ezcellent → excellent
+- failing → sailing
+- faino → fain
+- faith → saith
+- fall's → falls
+- fat → fate
+- favor → favour
+- fearsull → fearful
+- festiness → festinet
+- feverravings → fever-ravings
+- fevising → revising
+- fick → sick
+- fickelness → fickleness
+- fillen → fallen
+- fin → sin
+- fince → since
+- first → frist
+- flitring → flitting
+- floorishes → flourishes
+- fluctuaring → fluctuating
+- foolslaughter → fools-laughter
+- fordward → forward
+- foreborn → forborne
+- foresaken → forsaken
+- foretuner → forerunner
+- forms → former
+- foul → fowl
+- foundamentall → fundamental
+- fourbished → furbished
+- fourhours → four-hours
+- fours → four
+- fourtains → fountains
+- fram'd → framed
+- frequenency → frequency
+- freshed → refreshed
+- froget → forget
+- fruits → faults
+- frye → fry
+- fulfiling → fulfilling
+- fulious → furious
+- furnance → furnace
+- gading → gadding
+- gail → gale
+- gardner → gardener
+- gift → gifts
+- give → given
+- glob → globe
+- gloria → gloriae
+- glorions → glorious
+- goes → go
+- goings → outgoings
+- gons → -gones
+- grac'd → graced
+- grace → grave
+- graps → grapes
+- greaf → great
+- griefs → grief
+- guileded → gilded
+- guiltivess → guiltiness
+- gust → guest
+- gâdes → gauds
+- halfes → halves
+- hand → band
+- hand → hands
+- hansel'd → handseled
+- harbry → harbor
+- harden → Garden
+- harlotsister → harlot-sister
+- hasards → hazards
+- hats → hates
+- having → haveing
+- he → the
+- hearry → hearty
+- heartfull → heartful
+- hearts → heart's
+- heat → heart
+- heaven'd → heavened
+- heavens → heaven's
+- heavniesse → heaviness
+- heayen → heaven
+- hel → hell
+- hel's → hell's
+- held → field
+- heresees → heresies
+- hes → has
+- higly → highly
+- honorable → honorablee
+- honors → honor's
+- hops → hopes
+- hors'd → horsed
+- hs → his
+- humane → human
+- humble → humblee
+- humlity → humility
+- hunded → hounded
+- hundredth → hundred
+- hungery → hungry
+- hungredly → hungeredly
+- hyprocrite → hypocrite
+- háth → hath
+- ighteousness → righteousness
+- immoveable → immovable
+- imperswasion → impersuasion
+- impety → impiety
+- in → kin
+- inc → since
+- infested → infefted
+- infestment → infeftment
+- infimity → infirmity
+- instrumet → instrument
+- interdited → interdicted
+- inticeings → enticings
+- intreat → entreat
+- intreaty → entreaty
+- inuit → invite
+- inuits → invites
+- invy → envy
+- it' → it's
+- ith → with
+- jor → for
+- justling → jostling
+- justs → lusts
+- kalendar → calendar
+- kindess → kindness
+- knce → knee
+- la → last
+- lake → lack
+- lanching → launching
+- langerous → dangerous
+- latter → later
+- lattes → lattice
+- launce → lance
+- least → lest
+- leks → leaks
+- leprousy → leprosy
+- lettet → letter
+- lies → lilies
+- lifes → lives
+- lik → like
+- likness → likeness
+- linning → linen
+- listed → lifted
+- loath → loathe
+- logicke → logic
+- lords → Lord's
+- lorify → glorify
+- los → loss
+- lose → loss
+- loses → losses
+- loss → less
+- loss → lose
+- lou's → love's
+- lovekisses → love-kisses
+- loves → love's
+- lovileness → loveliness
+- lowness → lowns
+- lucks → luck's
+- lustres → lusters
+- lyes' → lies
+- mad → made
+- magistrates → magistrats
+- mak → make
+- malitions → malicious
+- manchilde → man-child
+- marker → market
+- marvell → marvel
+- masters → master's
+- maters → matters
+- may → my
+- me → men
+- me,e → me,
+- meerings → meetings
+- menaceing → menacing
+- merchand → merchant
+- mil → mill
+- mindefull → mindful
+- miniching → minching
+- minute → minutes
+- miserably → miserable
+- misiearned → mislearned
+- mislead → misled
+- monitor → monitore
+- more → moe
+- most → midst
+- mothers → mother's
+- mouth'd → mouthed
+- multipied → multiplied
+- mumber → number
+- my → may
+- n → in
+- neisher → neither
+- nes → lines
+- nex → next
+- ney → new
+- niceness → niceness,
+- nights → night's
+- ninteen → nineteen
+- nnderstanding → understanding
+- noe → no
+- non → none
+- nor → not
+- not → nor
+- nothing → nothings
+- nowledge → knowledge
+- nowsilent → now-silent
+- o → of
+- oack → back
+- obedcince → obedience
+- obodience → obedience
+- oftenbroken → often-broken
+- ogod → God
+- ond → one
+- one → on
+- onsolation → consolation
+- ontrun → outrun
+- opperssor → oppressor
+- oppornity → opportunity
+- ordinarly → ordinarily
+- otherwise → otherways
+- our → your
+- our's → ours
+- overlustred → overlustered
+- overpayed → overpaid
+- overtakè → overtake
+- pafacing → passing
+- paired → pared
+- parcicularly → particularly
+- parcular → particular
+- parr → part
+- pastors → pastures
+- paved → paid
+- per → pen
+- persecurers → persecutors
+- perserves → preserves
+- peswaded → persuaded
+- plaid → played
+- plaint → plant
+- play'd → played
+- pleasure → pleasures
+- plus'd → plussed
+- posfession → possession
+- pravers → prayers
+- prefaning → profaning
+- prejudicat → prejudicate
+- prisoners → prisoner's
+- procedor → procedure
+- procurment → procurement
+- prophecy → prophesy
+- providence → providence,
+- publict → public
+- publikly → publicly
+- puttingh → putting
+- quarrellous → quarrelous
+- quit → quite
+- recommed → recommend
+- reconcilation → reconciliation
+- reeompence → recompense
+- refresing → refreshing
+- regularites → regularities
+- religiosa → religiosae
+- religiosae → religiosa
+- remant → remnant
+- render → tender
+- reockened → reckoned
+- reparing → repairing
+- reporoaches → reproaches
+- rerror → terror
+- restament → testament
+- revend → reverend
+- rial → material
+- right → night
+- righteonsness → righteousness
+- ritness → fitness
+- rob → robe
+- robe → rob
+- roberoyal → robe-royal
+- runningout → running-out
+- saiah → Isaiah
+- sailer → sailor
+- sain → fain
+- saints → saints'
+- salated → saluted
+- sale → sail
+- sallen → fallen
+- sandblinde → sandblind
+- saphires → sapphires
+- scarcily → scarcely
+- se → see
+- seen → seem
+- self → myself
+- selfart → art
+- send → fend
+- sent → scent
+- sepulehre → sepulchre
+- serions → serious
+- serve → served
+- shail → shall
+- sham'd → shamed
+- shamefasteness → shamefastness
+- share → snare
+- sheard → shard
+- sheepherd → shepherd
+- sheir → their
+- shepherds → shepherds'
+- shephered → shepherd
+- shorthly → shortly
+- shortliving → short-living
+- shovle → shovel
+- shufle → shuffle
+- sicles → sickles
+- sighhing → sighing
+- sighting → fighting
+- sind → find
+- sius → ipsius
+- skaile → skail
+- smeling: → smelling:
+- smit → smite
+- snn → sun
+- society → societie
+- solistation → solicitation
+- solisting → soliciting
+- solves → selves
+- sore → soar
+- soul → souls
+- sould → should
+- soulders → soldiers
+- soulrefreshing → soul-refreshing
+- souls → souls'
+- specy → specie
+- spil → spoil
+- spiting → spitting
+- spitings → spittings
+- splen → spleen
+- spouses → spouse's
+- squising → squeezing
+- staggar → stagger
+- staim → stains
+- stain → slain
+- stanger → stranger
+- starr → star
+- sted → stead
+- steel → steal
+- strairs → straits
+- strentgh → strength
+- striped → stripped
+- strips → stripes
+- stroke → struck
+- stupify → stupefy
+- submissivily → submissively
+- subtile → subtle
+- suffering → suffereing
+- suffet → suffer
+- suggard → sugared
+- suggared → sugared
+- summerdew → summer-dew
+- summertroubles → summer-troubles
+- summmer → summer
+- summonds → summons
+- superfluites → superfluities
+- suretiship → suretyship
+- surffet → surfeit
+- surposse → surpass
+- surty → surety
+- suters → suitors
+- sutes → suits
+- suting → suiting
+- sware → swear
+- swe → sweet
+- sweet → sweat
+- sweet → sweetest
+- sweetning → sweetening
+- sweter → sweeter
+- swine → swim
+- swooned → swoon
+- swèet → sweet
+- syllabe → syllable
+- syllabes → syllables
+- taires → tares
+- tak → take
+- talling → tasting
+- tellng → telling
+- tempeations → temptations
+- temptatations → temptations
+- temptation → temptations
+- termeday → term-day
+- tern → term
+- terrovis → terrors
+- than → then
+- that → what
+- the → he
+- the → they
+- their's → theirs
+- then → them
+- thi → this
+- thiiven → thrive
+- this → his
+- tho → the
+- though → through
+- thrifing → thriving
+- through → thorough
+- tick → sick
+- time' → time's
+- tinckling → tinkling
+- tinterpret → interpret
+- to → to.
+- too's → to's
+- tooth'd → toothed
+- tope → top
+- toward's → towards
+- towns' → towns,
+- trafficquers → traffickers
+- travel → travail
+- trimmph → triumph
+- truly → truely
+- tryel → trial
+- unbeseemeing → vnbeseemeing
+- unheartsom → unheartsome
+- unintelligble → unintelligible
+- unit → unite
+- upon → vpon
+- use → us
+- vailed → veiled
+- vails → veils
+- vainities → vanities
+- vainity → vanity
+- vainty → vanity
+- vary → varie
+- very → every
+- vet → yet
+- vicountesse → Viscountess
+- vineyeards → vineyards
+- wail → wale
+- wakled → walked
+- wantoness → wantonness
+- watters → waters
+- we → woe
+- welcome → welcomer
+- well-beloveds → well-beloved's
+- were → where
+- whath → what
+- where → were
+- wherherto → whitherto
+- wherto → whereto
+- whit's → white's
+- whit's → whites
+- whith → with
+- who → whoe
+- widowwife → widow-wife
+- wieghty → weighty
+- wil't → wilt
+- will → wilt
+- windeings → windings
+- windingsheet → winding-sheet
+- wisking → wishing
+- wite → with
+- withont → without
+- witlesly → witlessly
+- witten → written
+- woife → wolf
+- wolfe → wolf
+- wombfull → wombful
+- worshipping → worshiping
+- worthy → worthie
+- woul → would
+- wresle → wrestle
+- wretcheduesse → wretchedness
+- writers → writer's
+- wype → wipe
+- y → ye
+- yce → ice
+- yed → ye
+- yeildes → yields
+- yern → yearn
+- you → you;
+- you → your
+- yow → you
+
