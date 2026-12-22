@@ -1,6 +1,6 @@
-== Letters CCCXLIII–CCCLXV
+== Letters 343–365
 
-=== CCCXLIII. For the truly honorable COLONEL GILBERT KER.
+=== 343. For the truly honorable COLONEL GILBERT KER.
 
 MUCH HONORED
 
@@ -14,7 +14,7 @@ St Andrews, #emph[April 2, 1654].
 
 Remember my love in Christ to Mr. Livingstone.#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), from a copy among the Wodrow manuscripts (vol. lix, folio, no. 5).]
 
-=== CCCXLIV. For Mr. JOHN SCOT, at Oxnam.
+=== 344. For Mr. JOHN SCOT, at Oxnam.
 
 Reverend and dear Brother
 
@@ -24,9 +24,9 @@ No man owes more to the Church of God among you#super[+] than poor and wretched 
 
 #align(right)[Your own Brother in the Lord, S. R.]
 
-St Andrews, June 15, 1655.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 60.]
+St Andrews, June 15, 1655.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 60.]
 
-=== CCCXLV. To my Lady #emph[KENMURE.] (65)
+=== 345. To my Lady #emph[KENMURE.] (65)
 
 MADAM.
 
@@ -36,9 +36,9 @@ I have been silent so long that I am almost ashamed to speak now. I hear of your
 
 #align(right)[Yours in the Lord, in all observance, S. R.]
 
-St Andrews.#footnote[‡ In the first printing of the letters (1664), Part II, letter 65.]
+St Andrews.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 65.]
 
-=== CCCXLVI. To SIMEON ASHE.
+=== 346. To SIMEON ASHE.
 
 REVEREND WORTHY SIR
 
@@ -50,7 +50,7 @@ I would commend to you the bearer, Mr. James Simpson, a faithful preacher of the
 
 1656.#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), which does not say where he found it.]
 
-=== CCCXLVII. To my Lady #emph[KENMURE.] (66)
+=== 347. To my Lady #emph[KENMURE.] (66)
 
 MADAM.
 
@@ -60,9 +60,9 @@ I confess I have cause to be grieved at my long silence, or laziness in writing.
 
 #align(right)[Yours in all observance in God, S. R.]
 
-St Andrews, June 1657.#footnote[‡ In the first printing of the letters (1664), Part II, letter 66.]
+St Andrews, June 1657.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 66.]
 
-=== CCCXLVIII. To my Lady #emph[KENMURE.] (67)
+=== 348. To my Lady #emph[KENMURE.] (67)
 
 MADAM.
 
@@ -72,9 +72,9 @@ I should not forget you; but my deadness under a threatened stroke, of a failing
 
 #align(right)[Your Ladyship’s, in all obedience in the Lord, S. R.]
 
-St Andrews, 20 November 1657.#footnote[‡ In the first printing of the letters (1664), Part II, letter 67.]
+St Andrews, 20 November 1657.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 67.]
 
-=== CCCXLIX. For Mr. JOHN SCOT, at Oxnam.
+=== 349. For Mr. JOHN SCOT, at Oxnam.
 
 Reverend and dear Brother.
 
@@ -84,9 +84,9 @@ I saw from C. K. a testimony of your presbytery against toleration, in which you
 
 #align(right)[Your own brother in the Lord, S. R.]
 
-St Andrews, April 2, 1658.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 57.]
+St Andrews, April 2, 1658.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 57.]
 
-=== CCCL. For Mr. JOHN SCOT, at Oxnam.
+=== 350. For Mr. JOHN SCOT, at Oxnam.
 
 Dear Brother,
 
@@ -96,9 +96,9 @@ Do not faint, but be strong in the Lord and in the power of his might. I look on
 
 #align(right)[Your loving Brother, S. R.]
 
-St Andrews.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 58.]
+St Andrews.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 58.]
 
-=== CCCLI. For Master JAMES DURHAM, Minister of the Gospel at Glasgow, some few days before his death.
+=== 351. For Master JAMES DURHAM, Minister of the Gospel at Glasgow, some few days before his death.
 
 Sir.
 
@@ -108,9 +108,9 @@ I would have written to you before now, had I not known that your health, weaker
 
 #align(right)[Yours in the Lord, S. R.]
 
-St Andrews, 15 June 1658.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 61.]
+St Andrews, 15 June 1658.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 61.]
 
-=== CCCLII. For Mr. JOHN SCOT, at Oxnam.
+=== 352. For Mr. JOHN SCOT, at Oxnam.
 
 Reverend and dear Brother.
 
@@ -120,9 +120,9 @@ Your letter that came to me, of August 2, asking me to be at Edinburgh on August
 
 #align(right)[Your own brother, S. R.]
 
-St Andrews, August 8, 1658.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 59.]
+St Andrews, August 8, 1658.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 59.]
 
-=== CCCLIII. To my Lady #emph[KENMURE.] (68)
+=== 353. To my Lady #emph[KENMURE.] (68)
 
 MADAM.
 
@@ -132,9 +132,9 @@ I am ashamed of my long silence to your Ladyship. Your tossings and wanderings a
 
 #align(right)[Yours in all obedience in Christ, S. R.]
 
-St Andrews, May 26, 1659.#footnote[‡ In the first printing of the letters (1664), Part II, letter 68.]
+St Andrews, May 26, 1659.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 68.]
 
-=== CCCLIV. To my Lady #emph[KENMURE.] (69)
+=== 354. To my Lady #emph[KENMURE.] (69)
 
 MADAM.
 
@@ -144,9 +144,9 @@ I should be glad if the Lord would be pleased to lengthen out more time to you, 
 
 #align(right)[Yours in all obliged observance in Christ, S. R.]
 
-St Andrews, 12 September 1655.#footnote[‡ In the first printing of the letters (1664), Part II, letter 69.]
+St Andrews, 12 September 1655.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 69.]
 
-=== CCCLV. To the PRESBYTERY OF KIRKCUDBRIGHT, about Union, with a desire to have Mr. William Rait Professor at St Andrews.
+=== 355. To the PRESBYTERY OF KIRKCUDBRIGHT, about Union, with a desire to have Mr. William Rait Professor at St Andrews.
 
 REVEREND
 
@@ -158,7 +158,7 @@ The desire of your#super[+] Wisdoms for union, made to me, who am beneath such a
 
 St Andrews, #emph[23 October 1659].#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), from the original among the Wodrow manuscripts (vol. xxix, 4to, no. 88).]
 
-=== CCCLVI. To MR. JOHN MURRAY, Minister at Methven.
+=== 356. To MR. JOHN MURRAY, Minister at Methven.
 
 REVEREND AND DEAR BROTHER
 
@@ -172,7 +172,7 @@ My wife sends you her greetings. Remember me to your own wife. Grace be with you
 
 St Andrews, #emph[January 25, 1660].#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), from the original among the Wodrow manuscripts (vol. xxvii, folio, no. 42).]
 
-=== CCCLVII. To his reverend and dear Brethren. #emph[MR. GUTHRIE, MR. TRAILL,] And the rest of their Brethren imprisoned in the Castle of Edinburgh. (70)
+=== 357. To his reverend and dear Brethren. #emph[MR. GUTHRIE, MR. TRAILL,] And the rest of their Brethren imprisoned in the Castle of Edinburgh. (70)
 
 Reverend, Very Dear, and now much honored Prisoners for Christ.
 
@@ -182,9 +182,9 @@ I am, as to the point of light, at the utmost of persuasion in that kind, that t
 
 #align(right)[Your#super[+] loving Brother and companion in the Kingdom and patience of Jesus Christ, S. R.]
 
-St Andrews, 1660.#footnote[‡ In the first printing of the letters (1664), Part II, letter 70.]
+St Andrews, 1660.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 70.]
 
-=== CCCLVIII. Mr. Rutherford’s Judgment, sent to some Brethren, about petitioning his Majesty after his return; And for standing by those who were censured while about that so necessary duty.
+=== 358. Mr. Rutherford’s Judgment, sent to some Brethren, about petitioning his Majesty after his return; And for standing by those who were censured while about that so necessary duty.
 
 Reverend and dear Brethren.
 
@@ -194,9 +194,9 @@ It is a difficult matter for me to write at this distance, not having heard your
 
 #align(right)[Your#super[+] loving Brother, S. R.]
 
-St Andrews, 1660.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 62.]
+St Andrews, 1660.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 62.]
 
-=== CCCLIX. Mr. Rutherford: His judgment of a draft or minute of a petition, to have been presented to the Committee of Estates by those ministers who were then prisoners in the castle of Edinburgh for that other well-known petition to his Majesty, on which they were at work when they were seized and made prisoners.
+=== 359. Mr. Rutherford: His judgment of a draft or minute of a petition, to have been presented to the Committee of Estates by those ministers who were then prisoners in the castle of Edinburgh for that other well-known petition to his Majesty, on which they were at work when they were seized and made prisoners.
 
 But so that no man may mistake or misjudge persons so steadfast in the cause and faithful in their generation, know that this draft was not sent to Mr. Rutherford as a paper concluded and agreed upon among these brethren, whose love for the truth made them so tender in all things that they were always found to abstain from every appearance of evil. It was more like the suggestion of some other men (in which was laid before them what kind of address would most probably please, setting aside the just measure of what was simply their duty in their circumstances) than anything flowing from themselves as the product of mature deliberation. And secondly, know (which confirms what is said) that whatever it was, or whoever gave rise to it, it was never used, nor presented to the Committee of Estates, by any of these faithful men, whose praise for their faithfulness, steadfastness, and real and untainted integrity is in the churches of Christ. Dear Brother, I am (as you#super[+] know) hard pressed like any other suffering man, but I dare not petition this Committee. 1. Because it draws us into negotiating terms with those who have the advantage of the high ground, the Lord so ordering it for the present; and to bring the matters of Christ to a bargain of yes and no (you#super[+] being prisoners and they the powers) is a hazard. 2. Speaking to them in writing and passing over in silence the sworn Covenant and the cause of God, which is the very controversy of the present, is contrary to the practice of Christ and the apostles, who, whether accused or not accused, declared Christ to be the Son of God and the Messiah, and that the dead must rise again, even when the adversary misstated the question. Indeed, silence about the cause of God, which adversaries persecute, seems a tacit deserting of the cause when the state of the question is known to onlookers; and I know the brethren do not intend to leave the cause. 3. I know of no offense you#super[+] have given (I will not say what offense may be taken), either as to the matter or the manner of your#super[+] petition. For if what you#super[+] have done is a necessary duty, laid aside by others, a duty can never give offense to Christ, and so none to men. But Christians will look upon a pious, harmless and innocent petition to the Prince, in the matters of the Lord’s honor and the good of his Church, though offered by one or two when those whose place it is to speak and act are silent, as a timely duty. 4. The draft of that petition which you#super[+] sent me does not speak one word of the Covenant of God, for adhering to which you#super[+] now suffer, which is the object of men’s hatred, and whose destruction is the great work of the times. Your#super[+] silence at this critical moment appears to be a failure to confess Christ before men; and you#super[+] lack nothing to bring about an unclean deliverance but a promise of silence. 5. There is a promise and real purpose (as the petition says) to live peaceably under the King’s authority. But: 1. You#super[+] do not answer the mind of the rulers candidly and frankly, who to your#super[+] knowledge mean a far different thing by authority than you#super[+] do. For you#super[+] mean his just authority, his authority in the Lord, and his just greatness in the maintenance of true religion, as is expressed in the Covenant, the Confession of Faith and the Catechisms, from the word of God. They mean his supreme authority and absolute prerogative above laws, as their acts make clear and as their practice is; for they refused to allow those who were unwilling to sign their bond to add “authority in the Lord,” or “just and lawful authority,” or “authority as it is expressed in the Covenant.” But this draft of a petition, under your#super[+] own hand, yields to them the sense and meaning that they crave. 2. That authority for which they contend excludes the sworn Covenant; so unless you#super[+] had said that you#super[+] would be subject to the King’s authority in the Lord, or according to the sworn Covenant, you#super[+] say nothing to the point in hand; and that surely is not your#super[+] meaning. 3. Whoever promises so much peaceable living under his Majesty’s authority, leaving out the explanation of the fifth commandment, as your#super[+] petition does, may on the very same ground sign the bond refused by the godly; and so you#super[+] withdraw from the Covenant, and make all these past actings of this Kirk and State, these past years, to be horrid rebellion. And consider how deep that guilt goes. 6. A condemning of the Remonstrance simply, without any limitation and distinction, is a condemning of many precious ones in the land, and a withdrawing from the causes of God’s wrath, which is the chief matter of the Remonstrance. 7. That nothing is before your#super[+] eyes but the discharge of your#super[+] conscience is indeed believed by the godly who know you#super[+]\; but passing over in silence the honorable contents of your#super[+] former petition to his Majesty seems to be a deserting of it, since in all your#super[+] petition you#super[+] do not once say that you#super[+] cannot but adhere to that pious petition as your#super[+] necessary duty. And that you#super[+] intend the happiness of his Majesty in the petition is also believed. Dear Brother, show our brethren that the Lord Christ, in your#super[+] persons, has stated a question between himself and the powers on earth. May the only wise God lead you#super[+] now, when he has brought you#super[+] forth in public, to act as if you#super[+] saw Jesus Christ beside you#super[+] and beholding you#super[+]. It is easy for those who are on the shore to throw advice to those who are tossed at sea. But only by living by faith, and by fetching strength and comfort from Christ, can you#super[+] be victorious and have a right to the precious promises of the tree of life, of the hidden manna, of the morning star given as a gift, and the like, made to those who overcome. To Christ’s strength and grace the brethren who desire with me to remember you#super[+] commend you#super[+]. I am, dear Brother,
 
@@ -204,9 +204,9 @@ But so that no man may mistake or misjudge persons so steadfast in the cause and
 
 #align(right)[Yours in the Lord, S. R.]
 
-St Andrews, 1660.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 63.]
+St Andrews, 1660.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 63.]
 
-=== CCCLX. For the right honorable, My Lady Viscountess of Kenmure.
+=== 360. For the right honorable, My Lady Viscountess of Kenmure.
 
 MADAM.
 
@@ -216,9 +216,9 @@ It is not my part to be unmindful of you. Do not be distressed for your brother,
 
 #align(right)[Yours in all respectful observance in the Lord, S. R.]
 
-St Andrews, 24 July 1660.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 64.]
+St Andrews, 24 July 1660.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 64.]
 
-=== CCCLXI. For Mistress CRAIG. Upon the death of her hopeful son, who was drowned while bathing in a river in France.
+=== 361. For Mistress CRAIG. Upon the death of her hopeful son, who was drowned while bathing in a river in France.
 
 Madam.
 
@@ -228,9 +228,9 @@ You have so learned Christ that now, in the furnace, what dross and what shining
 
 #align(right)[Yours in the Lord, S. R.]
 
-St Andrews, 4 August 1660.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 65.]
+St Andrews, 4 August 1660.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 65.]
 
-=== CCCLXII. For my reverend Brother, Christ’s soldier in bonds, Mr. JAMES GUTHRIE. Minister of the Gospel at Stirling
+=== 362. For my reverend Brother, Christ’s soldier in bonds, Mr. JAMES GUTHRIE. Minister of the Gospel at Stirling
 
 Dear Brother.
 
@@ -240,9 +240,9 @@ We are very often comforted by the word of promise, though we stumble not a litt
 
 #align(right)[Your own Brother, S. R.]
 
-St Andrews, February 15, 1661.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 67.]
+St Andrews, February 15, 1661.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 67.]
 
-=== CCCLXIII. #emph[To Mr.] ROBERT CAMPBELL. (71)
+=== 363. #emph[To Mr.] ROBERT CAMPBELL. (71)
 
 Reverend and dear Brother.
 
@@ -252,9 +252,9 @@ You know this is a time in which almost all men seek their own things and not th
 
 #align(right)[Your affectionate Brother in Christ.]
 
-St Andrews, 1661.#footnote[‡ In the first printing of the letters (1664), Part II, letter 71.]
+St Andrews, 1661.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 71.]
 
-=== CCCLXIV. To Aberdeen
+=== 364. To Aberdeen
 
 Reverend and dearly beloved in the Lord
 
@@ -264,9 +264,9 @@ Grace be to you#super[+] and peace from God our Father and from the Lord Jesus C
 
 #align(right)[Your#super[+] affectionate Brother in the Lord, S. R.]
 
-St Andrews.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 68.]
+St Andrews.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 68.]
 
-=== CCCLXV. To MR. JOHN MURRAY, Minister at Methven.
+=== 365. To MR. JOHN MURRAY, Minister at Methven.
 
 REVEREND AND DEAR BROTHER
 

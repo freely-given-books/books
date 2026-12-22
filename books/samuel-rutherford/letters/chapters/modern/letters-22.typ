@@ -1,6 +1,6 @@
-== Letters CCCXXVI–CCCXLII
+== Letters 326–342
 
-=== CCCXXVI. To Mistress #emph[GILLESPIE.] (56)
+=== 326. To Mistress #emph[GILLESPIE.] (56)
 
 Dear Sister.
 
@@ -10,9 +10,9 @@ I have heard how the Lord has afflicted you in removing the child #emph[Archibal
 
 #align(right)[Your brother in Christ, S. R.]
 
-St Andrews, August 14, 1649.#footnote[‡ In the first printing of the letters (1664), Part II, letter 56.]
+St Andrews, August 14, 1649.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 56.]
 
-=== CCCXXVII. To the EARL OF BALCARRAS.
+=== 327. To the EARL OF BALCARRAS.
 
 MY VERY HONORABLE LORD
 
@@ -24,7 +24,7 @@ I am sorry that your Lordship should be offended at any sinister misinformation 
 
 St Andrews, #emph[December 24, 1649].#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), from the original among the Balcarras Papers (vol. ix, no. 135, Advocates’ Library).]
 
-=== CCCXXVIII. To the worthy and much honored Colonel #emph[G. KER.] (57)
+=== 328. To the worthy and much honored Colonel #emph[G. KER.] (57)
 
 Much honored and truly worthy.
 
@@ -34,9 +34,9 @@ I hope I shall not need to show you that you are in greater danger from yourself
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-St Andrews, August 10, 1650.#footnote[‡ In the first printing of the letters (1664), Part II, letter 57.]
+St Andrews, August 10, 1650.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 57.]
 
-=== CCCXXIX. To the worthy and much honored, Colonel #emph[G. KER.] (58)
+=== 329. To the worthy and much honored, Colonel #emph[G. KER.] (58)
 
 Much honored and worthy Sir.
 
@@ -46,9 +46,9 @@ What I wrote to you before I did not speak on any private warrant. I am where I 
 
 #align(right)[Your friend and servant in his sweet Lord Jesus, S. R.]
 
-St Andrews, September 5, 1650.#footnote[‡ In the first printing of the letters (1664), Part II, letter 58.]
+St Andrews, September 5, 1650.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 58.]
 
-=== CCCXXX. A letter from Mr. SAMUEL RUTHERFORD To Mr. WILLIAM GUTHRIE. When the army was at Stirling, after the defeat at Dunbar, and the godly in the west were falsely branded with intended compliance with the usurpers: about the time when those debates, and that difference concerning the public resolutions, arose.
+=== 330. A letter from Mr. SAMUEL RUTHERFORD To Mr. WILLIAM GUTHRIE. When the army was at Stirling, after the defeat at Dunbar, and the godly in the west were falsely branded with intended compliance with the usurpers: about the time when those debates, and that difference concerning the public resolutions, arose.
 
 Reverend Brother.
 
@@ -58,9 +58,9 @@ I did not dream of such shortness of breath, and fainting in the way toward our 
 
 #align(right)[Your own Brother in our common Lord and Savior, S. R.]
 
-St Andrews.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 66.]
+St Andrews.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 66.]
 
-=== CCCXXXI. To the worthy and much honored Colonel #emph[G. KER.] (59)
+=== 331. To the worthy and much honored Colonel #emph[G. KER.] (59)
 
 Much honored and worthy Sir.
 
@@ -70,9 +70,9 @@ It is worth considering that the Lord may, and often does, call to a work and ye
 
 #align(right)[Your servant in his sweet Lord Jesus, S. R.]
 
-Perth, 23 November 1650.#footnote[‡ In the first printing of the letters (1664), Part II, letter 59.]
+Perth, 23 November 1650.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 59.]
 
-=== CCCXXXII. To the much honored and truly worthy, Colonel #emph[G. KER.] Hab 2:3-4. (61)
+=== 332. To the much honored and truly worthy, Colonel #emph[G. KER.] Hab 2:3-4. (61)
 
 Much honored and worthy Sir.
 
@@ -82,9 +82,9 @@ Your chains now shine as much for Christ, the cause being his, as your sword was
 
 #align(right)[Yours in Jesus Christ, S. R.]
 
-St Andrews, January 7, 1651.#footnote[‡ In the first printing of the letters (1664), Part II, letter 61.]
+St Andrews, January 7, 1651.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 61.]
 
-=== CCCXXXIII. To the much honored and truly worthy, Colonel #emph[G. KER.] (62)
+=== 333. To the much honored and truly worthy, Colonel #emph[G. KER.] (62)
 
 Much honored and worthy Sir.
 
@@ -94,9 +94,9 @@ I have heard of your continued captivity in #emph[England] as well as in this af
 
 #align(right)[Yours in his only, only Lord Jesus, S. R.]
 
-St Andrews, May 14, 1651.#footnote[‡ In the first printing of the letters (1664), Part II, letter 62.]
+St Andrews, May 14, 1651.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 62.]
 
-=== CCCXXXIV. To the worthy and much honored, Colonel #emph[G. KER.] (60)
+=== 334. To the worthy and much honored, Colonel #emph[G. KER.] (60)
 
 Much honored and worthy Sir.
 
@@ -106,9 +106,9 @@ I do not know why the people of God should not take notice of the bonds of anyon
 
 #align(right)[Your servant in his own Lord Jesus, S. R.]
 
-Edinburgh, May 18, 1651.#footnote[‡ In the first printing of the letters (1664), Part II, letter 60.]
+Edinburgh, May 18, 1651.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 60.]
 
-=== CCCXXXV. To my Lady #emph[KENMURE.] (63)
+=== 335. To my Lady #emph[KENMURE.] (63)
 
 MADAM.
 
@@ -118,9 +118,9 @@ Grace, mercy and peace be to you. We have fallen into winnowing and testing time
 
 #align(right)[Your Ladyship’s, in all observance in the Lord Jesus, S. R.]
 
-Glasgow, September 28, 1651.#footnote[‡ In the first printing of the letters (1664), Part II, letter 63.]
+Glasgow, September 28, 1651.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 63.]
 
-=== CCCXXXVI. To LADY RALSTON.
+=== 336. To LADY RALSTON.
 
 RIGHT WORTHY ESTEEMED IN YOUR EXCELLENT LORD JESUS
 
@@ -134,7 +134,7 @@ With much desire I have longed to hear how you were, since I heard of your being
 
 Give my respects to your dear husband, who is indeed precious in the esteem of the honorable here, for his faithfulness in the hour of temptation.#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), from a copy among the Wodrow manuscripts (vol. xlv, 8vo, no. 13).]
 
-=== CCCXXXVII. To a Minister of Glasgow.
+=== 337. To a Minister of Glasgow.
 
 SIR
 
@@ -142,7 +142,7 @@ I long to see you, since you gave a public testimony for your Master and have be
 
 Because I am not able to see you yet, and fear that when I come to Glasgow I shall not find you there, I thought it good to write.#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), from a copy among the Wodrow manuscripts (vol. xlv, 8vo, no. 14).]
 
-=== CCCXXXVIII. For the right honorable and Christian Lady, the Lady KENMURE
+=== 338. For the right honorable and Christian Lady, the Lady KENMURE
 
 MADAM.
 
@@ -152,9 +152,9 @@ Grace, mercy and peace be to you. The Lord is gracious, who keeps your Ladyship 
 
 #align(right)[Yours in his own Lord Jesus Christ, S. R.]
 
-St Andrews, 28 January 1653.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 55.]
+St Andrews, 28 January 1653.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 55.]
 
-=== CCCXXXIX. For GRIZZEL FULLERTON.
+=== 339. For GRIZZEL FULLERTON.
 
 Madam.
 
@@ -164,9 +164,9 @@ Remembering well what relation I had to your (now blessed and perfected with glo
 
 #align(right)[Your Brother in the Lord, S. R.]
 
-Edinburgh, March 14, 1653.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 44.]
+Edinburgh, March 14, 1653.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 44.]
 
-=== CCCXL. To MR. THOMAS WYLIE.
+=== 340. To MR. THOMAS WYLIE.
 
 RIGHT REVEREND
 
@@ -180,7 +180,7 @@ The Lord be with your#super[+] spirit.
 
 St Andrews, #emph[March 23, 1653].#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), from the original among the Wodrow manuscripts (vol. xxix, 4to, no. 66).]
 
-=== CCCXLI. To my Lady #emph[KENMURE.] (64)
+=== 341. To my Lady #emph[KENMURE.] (64)
 
 MADAM.
 
@@ -190,9 +190,9 @@ Grace, mercy and peace be to you. I know you think of a going out, and that your
 
 #align(right)[Yours in the Lord Jesus, S. R.]
 
-Edinburgh, May 27, 1653.#footnote[‡ In the first printing of the letters (1664), Part II, letter 64.]
+Edinburgh, May 27, 1653.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 64.]
 
-=== CCCXLII. For the honorable and truly worthy Colonel Gilbert Ker.
+=== 342. For the honorable and truly worthy Colonel Gilbert Ker.
 
 Much honored in the Lord.
 
@@ -202,4 +202,4 @@ How it is with you may appear by your letters to some of us. But it is the compl
 
 #align(right)[Yours in all observance in the Lord Jesus, S. R.]
 
-St Andrews, July 1653.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 56.]
+St Andrews, July 1653.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 56.]

@@ -1193,3 +1193,17 @@ check = ""
 back_apply = "none"
 pending = []
 note = "Measured 12-19 on the stage 2 text: Vol. I ~361 pp, Vol. II ~343 pp (one volume 701; 7x10 515). Both editions (Classic and Modern) follow the same split; each volume is its own Lulu book and sign-off unit. Covers (editor 2026-12-19): the two volumes' covers are identical (same image, colours and layout), the volume number the only difference (unlike Morning and Evening, whose two covers are a pair of different pictures)."
+
+[[decision]]
+id = "D-130"
+date = 2026-12-22
+by = "editor"
+scope = "samuel-rutherford/letters"
+edition = "modern"
+rule = "The Modern English edition numbers the letters in plain figures (134, not CXXXIV): headings, file titles, contents, running heads, the ‡ notes' Part and letter numbers, and the back cover's source line. Volume I and II stay on the covers and title pages. The Classic keeps Bonar's Roman numerals."
+source = "Chat, the editor 2026-12-22: 'for the modern Letters, I think we should change the Roman numerals for regular numbers. Most people can't do Roman numerals passed 10'"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "Same numbers in both editions, so letter 134 is CXXXIV. The site's volume descriptions, shared by both editions, use figures too."

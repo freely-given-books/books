@@ -1,6 +1,6 @@
-== Letters CCLXXVI–CCLXXXV
+== Letters 276–285
 
-=== CCLXXVI. #emph[To] WILLIAM GLENDINNING. (167)
+=== 276. #emph[To] WILLIAM GLENDINNING. (167)
 
 Dear Brother.
 
@@ -10,9 +10,9 @@ Grace, mercy and peace be to you. Your condition is unknown to me, whether you a
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 167.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 167.]
 
-=== CCLXXVII. To my Lady #emph[BOYD.] (179)
+=== 277. To my Lady #emph[BOYD.] (179)
 
 MADAM.
 
@@ -22,9 +22,9 @@ I would have written to your Ladyship before now, but people’s believing that 
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 179.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 179.]
 
-=== CCLXXVIII. To the Earl of Cassillis. (106)
+=== 278. To the Earl of Cassillis. (106)
 
 Right honorable and my very good Lord.
 
@@ -34,9 +34,9 @@ Grace, mercy and peace be to your Lordship. I hope your Lordship will be pleased
 
 #align(right)[Your Lordship’s, in all command and obedience in Christ, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 106.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 106.]
 
-=== CCLXXIX. For MARION M’NAUGHT.
+=== 279. For MARION M’NAUGHT.
 
 My dear and well-beloved Sister.
 
@@ -46,9 +46,9 @@ Grace, mercy and peace be to you. I am well, honor to God. I have been before a 
 
 #align(right)[Your friend and Christ’s prisoner, S. R.]
 
-Aberdeen, November 22.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 41.]
+Aberdeen, November 22.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 41.]
 
-=== CCLXXX. To #emph[JOHN GORDON.] At Rusco. (127)
+=== 280. To #emph[JOHN GORDON.] At Rusco. (127)
 
 Dear Brother.
 
@@ -58,9 +58,9 @@ I earnestly desire to know the state of your soul, and to understand that you ha
 
 #align(right)[Your lawful and loving Pastor, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 127.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 127.]
 
-=== CCLXXXI. To my Lord #emph[LOUDOUN.] (214)
+=== 281. To my Lord #emph[LOUDOUN.] (214)
 
 Right honorable and my very worthy Lord.
 
@@ -70,9 +70,9 @@ Grace, mercy and peace be to you. Hearing of your Lordship’s zeal and courage 
 
 #align(right)[Your Lordship’s, in all obedience in Christ, S. R.]
 
-Aberdeen, January 4, 1638.#footnote[‡ In the first printing of the letters (1664), Part I, letter 214.]
+Aberdeen, January 4, 1638.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 214.]
 
-=== CCLXXXII. To the Lady #emph[ROBERTLAND.] (105)
+=== 282. To the Lady #emph[ROBERTLAND.] (105)
 
 MADAM.
 
@@ -82,9 +82,9 @@ Grace, mercy and peace be to you. I shall be glad to hear that your soul prosper
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, January 4, 1638.#footnote[‡ In the first printing of the letters (1664), Part I, letter 105.]
+Aberdeen, January 4, 1638.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 105.]
 
-=== CCLXXXIII. To his Revered and Respected Friend, THOMAS MACCULLOCH of Nether Ardwell.
+=== 283. To his Revered and Respected Friend, THOMAS MACCULLOCH of Nether Ardwell.
 
 REVERED AND MUCH RESPECTED
 
@@ -100,7 +100,7 @@ Grace be with you.
 
 Aberdeen, #emph[January 5, 1638].#footnote[‡ Not in the 1664 or 1675 printings; first printed in the Christian Instructor of January 1839, from the manuscript; our text from Bonar’s first edition (1863).]
 
-=== CCLXXXIV. To the Honorable, Reverend, and Well-beloved Who Profess Christ and his Truth in sincerity in Ireland. (3)
+=== 284. To the Honorable, Reverend, and Well-beloved Who Profess Christ and his Truth in sincerity in Ireland. (3)
 
 Dearly beloved in our Lord, and partakers of the heavenly calling: grace, mercy and peace be to you#super[+] from God our Father, and from our Lord Jesus Christ. I always, but most of all now in my bonds (most sweet bonds for Christ my Lord), rejoice to hear of your#super[+] faith and love, and to hear that our King, our well-beloved, our Bridegroom, without tiring, still stays to woo you#super[+] as his wife, and that persecutions and the mockings of sinners have not chased the wooer away from the house. I assure you#super[+] in the Lord that the men of God, now scattered and driven from you#super[+], put you#super[+] on the right scent and pursuit of Christ. I stake my salvation on it (if ten heavens were mine) that this way, this way that I now suffer for, this way that the world calls by scornful names and reproaches, and no other way, is the King’s road to heaven; and I shall never see God’s face (and alas, I would be a deceived wretch if it were so) if this is not the only saving way to heaven. Oh, that you#super[+] would take the word of a prisoner of Christ for it! No, I know you#super[+] have the greatest King’s word for it, that it will not be your#super[+] wisdom to search out another Christ, another way of worshiping him, than is now savingly revealed to you#super[+]. Therefore, though I never saw your#super[+] faces, let me be pardoned for writing to you#super[+], you#super[+] honorable persons, you#super[+] faithful pastors still among the flocks, and you#super[+] who sincerely profess Christ’s truth, or any weak, tired wanderers who cast only half an eye after the Bridegroom, if perhaps I could, by any weak experience, confirm and strengthen you#super[+] in this good way that is everywhere spoken against. I can assert with the greatest assurance (to the honor of our highest and greatest and dearest Lord let it be spoken), though I am only a child in Christ, and scarcely able to walk except by holding on, and the meanest, and less than the least of saints, that we do not come near, by twenty degrees, to the love and esteem due to that fairest among the sons of men. For if it were possible that heaven, indeed ten heavens, were laid in the balance with Christ, I would think the smell of his breath above them all. Surely he is by far the best half of heaven; indeed, he is all heaven, and more than all heaven. And my testimony of him is that ten lives of black sorrow, ten deaths, ten hells of pain, ten furnaces of brimstone, and all exquisite torments would all be too little for Christ, if our suffering could be a payment to buy him. And therefore do not faint in your#super[+] sufferings and hazards for him. I proclaim and cry hell, sorrow, and shame upon all lusts, upon all rival lovers that would take Christ’s place over his head in this little inch of love of these narrow souls of ours, which is due to sweetest Jesus. O highest, O fairest, O dearest Lord Jesus, take your own from all bastard lovers! Oh, that we could mortgage and sell all our share of time’s glory and time’s good things for a lease and tenancy of Christ for all eternity! Oh, how we are lost in a mist and mired with the love of things that are on this side of time, and on this side of death’s water! Where can we find a match to Christ, or an equal, or a better than he, among created things? Oh, this world is out of all favor and all love with our well-beloved! Oh, that I could sell my laughter, joy, ease, and all for him, and be content with a straw bed, and bread by weight, and water by measure, in the camp of our weeping Christ! I know his sackcloth and ashes are better than the fool’s laughter, which is like the crackling of thorns under a pot. But alas, we do not harden our faces against the cold north storms that blow upon Christ’s fair face. We love summer religion well, and to be what sin has made us, that is, as thin-skinned as if we were made of white paper; and we would gladly be carried to heaven in a closed, covered chariot, wishing from our hearts that Christ would give us a guarantee, and his handwriting, and his seal, of nothing but a fair summer until we are landed in at heaven’s gates. How many of us have been deceived here, and fainted in the day of trial! Among you#super[+] there are some of this stamp. I shall be sorry if my acquaintance A. T. has left you#super[+]\; I will not believe he dares stay away from Christ’s side. I desire that you#super[+] show him this from me, for I once loved him in Christ, and I cannot suddenly change my mind about him. But the truth is that many of you#super[+], and too many also of your#super[+] neighbor Church of Scotland, have been like a tenant who sits rent-free and does not know his holding until his title deeds are questioned. And now I am persuaded that every one of us will be asked on what terms we enjoy Christ, for we have sat long rent-free. We found Christ without a wet foot, and he and his gospel came to our doors at small charges; but now we must wet our feet to seek him. Our evil manners, and the bad fashions of a people at ease from our youth, and, like Moab, not poured from vessel to vessel, Jer 48:11, have made us like standing waters that gather a foul scum; and when we are stirred up, our dregs come up and are seen. Many take only half a grip of Christ, and the wind blows them and Christ apart. Indeed, when the mast is broken and blown into the sea, it is an art then to swim upon Christ to dry land. It is quite possible that the children of God in a hard trial lay themselves down, as if hidden on the lee side of a bush, until Christ their Master is taken, as Peter did, and lurk there until the storm is past. All of us know the way to a whole skin, and the most single heart there is has a secret purse that will hold the denial of Christ and a fearful backsliding. Oh, how rare a thing it is to be loyal and faithful to Christ when he has a controversy with the shields of the earth! I wish all of you#super[+] would consider that this trial is from Christ; it has come upon you#super[+] unbought. (Indeed, when we buy a temptation with our own money, no wonder that we are not easily free of it, and that God is not at our elbow to take it off our hands.) This is Christ’s ordinary house-fire, which he uses to test all the vessels of his house; and Christ is now about to bring his treasure out before sun and moon, and to count his money, and in the counting to test what weight of gold and what weight of plated copper is in his house. Do not now duck, or bow, or yield to your#super[+] adversaries by a hairbreadth. Christ and his truth will not be divided, and his truth has no latitude and breadth, that you#super[+] may take some of it and leave the rest of it. No, the gospel is like a small hair, which has no breadth and will not split in two. It is not possible to arrange terms and compromise a matter between Christ and Antichrist; and therefore you#super[+] must either be for Christ, or you#super[+] must be against him. It was only man’s wit, and the wit of prelates and their godfather the Pope #emph[(that man without law)], to put Christ and his royal prerogatives, and his truth, or the smallest nail-breadth of his last will, in the new calendar of #emph[Indifferences,] and to make a blank of uninked paper in Christ’s testament that men may fill up, and so to shuffle the truth and the matters they call #emph[optional] in among each other, and spin both together, so that Antichrist’s wares may sell the better. This is only the device and forged dream of men whose consciences are made of stubbornness, and who have a throat that a graven image, greater than the bounds of the church door, would get free passage through. I am sure that when Christ brings us all out in our blacks and whites, on that day when he will cry down time and the world, and when its glory will lie in white ashes, like a May flower cut down that has lost its blossom, there will be few, indeed none, who dare make any point that touches the worship and honor of our King and Lawgiver to be optional. Oh, that this misled and blindfolded world would see that Christ does not rise and fall, stand or lie, by men’s perceptions! What, is Christ the lighter because men deal with him by open proclamation as men deal with clipped and light money? They are now crying Christ down by some grain-weights, and some pounds or shillings, and they will have him pass for a penny or a pound, for one or for a hundred, according as the wind blows from the east or from the west. But the Lord has weighed him and balanced him already: “This is My beloved Son, in whom I am well pleased. Listen to Him!” His worth and his weight stand fast. It is our part to cry up, up with Christ, and down, down with all created glory before him. Oh, that I could heighten him, and heighten his name, and heighten his throne! I know, and am persuaded, that Christ will again be high and great in this poor, withered, and sunburnt Kirk of Scotland, and that the sparks of our fire will fly over the sea, and round about, to warm you#super[+] and other sister churches; and that this fallen tabernacle of David’s house, that is, the waste places of the Son of David, will be built again. And I know that the prison, crosses, persecutions, and trials of the two slain witnesses, who are now dead and buried, Rev 11, and of the faithful professing Christians, have a back door and back entry of escape; and that death and hell, and the world and tortures, will all split and break in two, and give us free passage and liberty to go through them toll-free; and we will bring all God’s good metal out of the furnace again, and leave behind us only our dross and our scum. We may then proclaim Christ victorious beforehand. He is crowned King on Mount Zion; God put the crown upon his head, Ps 2. And who dares take it off again? Beyond question he has sore and grievous quarrels against his church, and therefore he is called, Isa 31:9, “He whose fire is in Zion, whose furnace is in Jerusalem.” But when he has performed his work on Mount Zion, all Zion’s haters will be like the hungry and thirsty man who dreams he is eating and drinking, and behold, when he awakes he is faint, and his soul is empty. And we have this advantage also, that he will not bring all the infirmities of his wife before sun and moon. It is the modesty of marriage-anger, or husband-wrath, that our sweet Lord Jesus will not come chiding into the streets, to let all the world hear what is between him and us. His sweet frowns stay under the roof, and that because he is God. There are two special things you#super[+] are to keep in mind. 1. Test and make sure your#super[+] profession of faith, that you#super[+] do not carry empty lamps. Alas, complacency, complacency is the bane and the ruin of most of the world! Oh, how many professing Christians go with a golden luster, and look like gold before men (who are only witnesses to our white skin), and yet are only bastard and base metal! Consider how fairly before the wind some sail, with sails up, and white, even to the notch of illumination, Heb 6:5, and to have “tasted the heavenly gift,” “shared in the Holy Spirit,” and “tasted the goodness of the word of God and the powers of the coming age”; and yet this is only a false notch of renewal, and in a short time such are quickly broken upon the rocks, and never reach the harbor, but run aground in the bottom of hell. Oh, make your#super[+] heaven sure, and test how you#super[+] come by conversion, that it is not stolen goods in a white and well-polished profession! A white skin over old wounds makes a conscience festering under the skin. False water below, not seen, is dangerous; and that is a leak and rift in the bottom of an enlightened conscience: often falling, and sinning against light. Woe, woe is me, that the holy profession of Christ is made a stage costume by many, to bring home a vain fame, and Christ is made to serve men’s ends! This is, as it were, to stop up an oven with a king’s robes. Know this, 2. Unless men martyr and slay the body of sin in sanctified self-denial, they will never be Christ’s martyrs and faithful witnesses. Oh, if I could be master of that house-idol, #emph[myself, my own, mine, my own will, understanding, reputation, and ease!] How blessed I would be! Oh, but we need to be redeemed from ourselves rather than from the devil and the world! Learn to put yourselves#super[+] out, and to put Christ in for yourselves#super[+]. I would make a sweet bartering and trading, and give old for new, if I could shuffle out self and substitute Christ my Lord in place of #emph[myself,] to say, #emph[not I, but Christ; not my will, but Christ’s; not my ease, not my lust, not my worthless reputation, but Christ, Christ.] But alas, in leaving ourselves, in setting Christ before our idol, self, we still have a foolish backward look to our old idol. O wretched idol, #emph[myself,] when shall I see you wholly dismissed from court, and Christ wholly put in your place? Oh, if Christ, Christ had the full place and room of myself, so that all my aims, purposes, thoughts, and desires would coast and land upon Christ, and not upon myself! And yet, although we cannot attain to this denial #emph[of me and mine,] so that we can say, #emph[I am not myself, myself is not myself, my own is no longer my own; yet] our aiming at this in all we do will be accepted. For alas, I think I shall die only attempting and aiming to be a Christian. Is it not our comfort that Christ, the Mediator of the new covenant, has come between us and God in the business, so that green and young heirs, such as sinners, now have a Guardian who is God? And now, God be thanked, our salvation is bottomed on Christ; I am sure the bottom will never fall out of heaven and happiness for us. I would give up the bargain a thousand times, were it not that Christ’s free grace has taken our salvation in hand. Pray, pray, and contend with the Lord for your#super[+] sister church; for it would appear that the Lord is about to search for his scattered sheep in the dark and cloudy day. Oh, that it would please our Lord to set up again David’s old, wasted, and fallen tabernacle in Scotland, that we might see the glory of the second temple in this land! Oh, that my little heaven were mortgaged to redeem the honor of my Lord Jesus among Jews and Gentiles! Let dew never lie upon my branches, and let my poor flower wither at the root, provided Christ were enthroned and his glory advanced in all the world, and especially in these three kingdoms. But I know he has no need of me; what can #emph[I] add to him? But oh, that he would make his high and pure glory run through such a foul channel as I am! And although he has caused the blossom to fall off my one poor joy that was on this side of heaven, that is, my liberty to preach Christ to his people, yet I am dead to that now, provided he would hew and carve glory, glory forevermore, to my royal King out of my silence and sufferings. Oh, that I had my fill of his love! But I know bad manners make an unfamiliar and strange bridegroom. I earnestly ask you#super[+] for the aid of your#super[+] prayers, for I do not forget you#super[+]\; and I salute with my soul in Christ the faithful pastors, and the honorable and worthy professing Christians, in that land. Now may the God of peace, who brought again our Lord Jesus from the dead, the great Shepherd of the sheep, by the blood of the everlasting covenant, make you#super[+] perfect in every good work to do his will, working in you#super[+] what is well pleasing in his sight. Grace, grace be with you#super[+].
 
@@ -108,9 +108,9 @@ Dearly beloved in our Lord, and partakers of the heavenly calling: grace, mercy 
 
 #align(right)[Yours#super[+] in his sweetest Lord Jesus, S. R.]
 
-Aberdeen, February 4, 1638.#footnote[‡ In the first printing of the letters (1664), Part I, letter 3.]
+Aberdeen, February 4, 1638.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 3.]
 
-=== CCLXXXV. #emph[To] ROBERT GORDON #emph[of Knockbrex.] (121)
+=== 285. #emph[To] ROBERT GORDON #emph[of Knockbrex.] (121)
 
 My very dear Brother.
 
@@ -120,4 +120,4 @@ Grace, mercy and peace be to you. I meant to answer your two letters by this opp
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, June 11, 1638.#footnote[‡ In the first printing of the letters (1664), Part I, letter 121.]
+Aberdeen, June 11, 1638.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 121.]

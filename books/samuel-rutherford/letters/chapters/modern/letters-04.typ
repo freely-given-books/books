@@ -1,6 +1,6 @@
-== Letters XLVIII–LXVIII
+== Letters 48–68
 
-=== XLVIII. For MARION M’NAUGHT
+=== 48. For MARION M’NAUGHT
 
 Well-beloved Sister.
 
@@ -10,9 +10,9 @@ I know you have heard of the outcome of our business in Edinburgh. Every presbyt
 
 #align(right)[Your own in his dearest Lord Jesus, S. R.]
 
-Edinburgh.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 35.]
+Edinburgh.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 35.]
 
-=== XLIX. To MARION M’NAUGHT
+=== 49. To MARION M’NAUGHT
 
 Well-beloved and dear Sister.
 
@@ -24,7 +24,7 @@ My love in Christ remembered. God has brought me home from a place where I have 
 
 Anwoth
 
-=== Postscript to XLIX. For MARION M’NAUGHT.
+=== Postscript to 49. For MARION M’NAUGHT.
 
 Dear Madam.
 
@@ -34,9 +34,9 @@ I have no time this day to write to you, but God, knowing my present state and t
 
 #align(right)[Yours ever in Christ, S. R.]
 
-Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 12. The postscript is Epist. 7 there, a letter of its own in that printing; Bonar joins it to this letter, and so do we.]
+Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 12. The postscript is Epist. 7 there, a letter of its own in that printing; Bonar joins it to this letter, and so do we.]
 
-=== L. For MARION M’NAUGHT.
+=== 50. For MARION M’NAUGHT.
 
 Well-beloved and Dear Sister.
 
@@ -46,9 +46,9 @@ I know your heart is cast down because of the desolation likely to come upon thi
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Anwoth, April 22, 1635.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 13.]
+Anwoth, April 22, 1635.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 13.]
 
-=== LI. To MARION M’NAUGHT
+=== 51. To MARION M’NAUGHT
 
 Loving and dear sister
 
@@ -58,9 +58,9 @@ For Zion’s sake do not hold your peace, and do not be discouraged because this
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Anwoth, 1635.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 14.]
+Anwoth, 1635.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 14.]
 
-=== LII. For MARION M’NAUGHT
+=== 52. For MARION M’NAUGHT
 
 Well-beloved Madam
 
@@ -70,9 +70,9 @@ I charge you in the name of the Son of God to rest upon your rock, which is high
 
 #align(right)[Yours ever in his sweet Lord Jesus, S. R.]
 
-Anwoth, July 8, 1635.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 33.]
+Anwoth, July 8, 1635.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 33.]
 
-=== LIII. For MARION M’NAUGHT.
+=== 53. For MARION M’NAUGHT.
 
 Madam.
 
@@ -82,9 +82,9 @@ My love in Christ remembered. Having arranged a meeting with Master D. D., and k
 
 #align(right)[Yours in Christ, S. R.]
 
-Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 15.]
+Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 15.]
 
-=== LIV. For MARION M’NAUGHT
+=== 54. For MARION M’NAUGHT
 
 Loving and dear Sister.
 
@@ -94,9 +94,9 @@ I fear that you are shaken and cast down because of the recent wrong your husban
 
 #align(right)[Your Brother in the Lord, S. R.]
 
-Anwoth#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 16.]
+Anwoth#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 16.]
 
-=== LV. To MARION M’NAUGHT
+=== 55. To MARION M’NAUGHT
 
 Worthy and well-beloved Madam
 
@@ -106,9 +106,9 @@ My love in Christ remembered. I know you have heard of the plan of my adversarie
 
 #align(right)[Yours in his only, only Lord Jesus, S. R.]
 
-Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 25.]
+Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 25.]
 
-=== LVI. To my Lady #emph[KENMURE.] (23)
+=== 56. To my Lady #emph[KENMURE.] (23)
 
 MADAM.
 
@@ -118,9 +118,9 @@ I received your #emph[Ladyship’s] letter from I. G. I thank our Lord you are a
 
 #align(right)[Your Ladyship’s, in all obedience in Christ, S. R.]
 
-Anwoth, January 18, 1636.#footnote[‡ In the first printing of the letters (1664), Part II, letter 23.]
+Anwoth, January 18, 1636.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 23.]
 
-=== LVII. For MARION M’NAUGHT
+=== 57. For MARION M’NAUGHT
 
 Honored and dearest in the Lord.
 
@@ -132,9 +132,9 @@ A Postscript. My charge to you is to believe, rejoice, sing and triumph. Christ 
 
 #align(right)[Yours in his only, only Lord Jesus, S. R.]
 
-Edinburgh, April 5, 1636.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 37.]
+Edinburgh, April 5, 1636.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 37.]
 
-=== LVIII. To my Lady #emph[KENMURE.] (24)
+=== 58. To my Lady #emph[KENMURE.] (24)
 
 Right Honorable.
 
@@ -144,9 +144,9 @@ I cannot find time for writing some things I intended on #emph[Job;] I have been
 
 #align(right)[Your Ladyship’s, in his sweet Lord Jesus, S. R.]
 
-Anwoth, June 8, 1636.#footnote[‡ In the first printing of the letters (1664), Part II, letter 24.]
+Anwoth, June 8, 1636.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 24.]
 
-=== LIX. #emph[To] EARLSTOUN #emph[Elder.] (25)
+=== 59. #emph[To] EARLSTOUN #emph[Elder.] (25)
 
 Much honored Sir.
 
@@ -156,9 +156,9 @@ I have heard of the mind and malice of your adversaries against you. It is likel
 
 #align(right)[Yours ever in his sweet Lord Jesus, S. R.]
 
-Anwoth, July 6, 1636.#footnote[‡ In the first printing of the letters (1664), Part II, letter 25.]
+Anwoth, July 6, 1636.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 25.]
 
-=== LX. To MARION M’NAUGHT
+=== 60. To MARION M’NAUGHT
 
 My dear and well-beloved in Christ
 
@@ -168,9 +168,9 @@ I am still under trial, and have appeared before Christ’s forbidden Lords, for
 
 #align(right)[Yours in Christ, S. R.]
 
-Edinburgh.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 36.]
+Edinburgh.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 36.]
 
-=== LXI. To the truly noble and elect lady my lady #emph[VISCOUNTESS of KENMURE.] (4)
+=== 61. To the truly noble and elect lady my lady #emph[VISCOUNTESS of KENMURE.] (4)
 
 Noble and elect Lady.
 
@@ -180,9 +180,9 @@ That honor that I have prayed for these sixteen years, with submission to my Lor
 
 #align(right)[Yours in his own sweetest Lord Jesus, S. R.]
 
-Edinburgh, July 28, 1636.#footnote[‡ In the first printing of the letters (1664), Part I, letter 4.]
+Edinburgh, July 28, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 4.]
 
-=== LXII. To the Lady #emph[CULROSS.] (211)
+=== 62. To the Lady #emph[CULROSS.] (211)
 
 MADAM.
 
@@ -192,9 +192,9 @@ Your letter came to me in due time, now a prisoner of Christ and in bonds for th
 
 #align(right)[Your Ladyship’s, in his sweet Lord Jesus, S. R.]
 
-Edinburgh, July 30, 1636.#footnote[‡ In the first printing of the letters (1664), Part I, letter 211.]
+Edinburgh, July 30, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 211.]
 
-=== LXIII. To Mr. #emph[ROBERT CUNNINGHAM,] Minister of the Gospel at Holywood in Ireland. (Epist. 1.)
+=== 63. To Mr. #emph[ROBERT CUNNINGHAM,] Minister of the Gospel at Holywood in Ireland. (Epist. 1.)
 
 Well-beloved and reverend Brother, grace, mercy and peace be to you. On acquaintance in Christ, I thought good to take the opportunity of writing to you, seeing it has seemed good to the Lord of the harvest to take the sickles out of our hands for a time, and to lay upon us a more honorable service, that is, to suffer for his name. It would be good to comfort one another in writing. I have had a desire to see you face to face, yet now, being the prisoner of Christ, that is taken away. I am greatly comforted to hear of your soldier’s stately spirit for your princely and royal Captain, Jesus our Lord, and of the grace of God in the rest of our dear brethren with you. You have heard of my trouble, I suppose. It has pleased our sweet Lord Jesus to let loose the malice of these interdicted Lords in his house, to deprive me of my ministry at Anwoth and to confine me to Aberdeen, eight score miles from there; and also (which was not done to anyone before) to forbid me to speak at all in Jesus’ name within this Kingdom, on pain of rebellion. The cause that ripened their hatred was my book against the Arminians, of which they accused me on these three days I appeared before them. But let our crowned king in Zion reign! By his grace the loss is theirs; the advantage is Christ’s and truth’s. Although this honorable cross gained some ground on me by my heaviness, and the inward accusations of conscience were sharp for a time, yet now, for the encouragement of you#super[+] all, I dare say it and write it under my hand: welcome, welcome, sweet, sweet cross of Christ! I truly think the chains of my Lord Jesus are all overlaid with pure gold, and that his cross is perfumed, and that it smells of Christ; and that the victory shall be by the blood of the Lamb and by the word of his truth; and that Christ, lying on his back in his weak servants and his oppressed truth, shall ride over his enemies’ bellies, and shall “crush kings in the day of His wrath.” It is time for us to laugh when he laughs; and seeing he is now pleased to bear wrongs in silence for a time, it becomes us to be silent until the Lord has let the enemies enjoy their hungry, lean and worthless paradise. Blessed are they who are content to take strokes with weeping Christ. Faith will trust the Lord, and is not hasty or headstrong; nor is faith so timid as to flatter a temptation, or to buy off and bribe the cross. It matters little, up or down, that the Lamb and his followers can get no legal surety, and no truce, with crosses; it must be so until we are up in our Father’s house. My heart is sorrowful indeed for my mother Church, which has played the harlot with many lovers. Her husband has a mind to sell her for her horrible transgressions, and heavy will the hand of the Lord be upon this backsliding nation. The ways of our Zion mourn; her gold has become dim; her white Nazirites are black as coal. How shall the children not weep, when the husband and the mother cannot agree? Yet I believe Scotland’s sky will clear again, and that Christ will build again the old waste places of Jacob, and that our dead and dry bones will become an army of living men, and that our Beloved may yet feed among the lilies, until the day breaks and the shadows flee away. My dear brother, let us help one another with our prayers. Our king will mow down his enemies, and will come from Bozrah with his garments all dyed in blood; and for our consolation he will appear, and call his wife Hephzibah and his land Beulah; for he will rejoice over us and marry us, and Scotland will say, What more have I to do with idols? Only let us be faithful to him who can ride through hell and death upon a blade of straw, and his horse never stumble; and let him make of me a bridge over a river, so that his high and holy name may be glorified in me. Strokes from the sweet Mediator’s hand are very sweet. He was always sweet to my soul, but since I suffered for him his breath has a sweeter smell than before. Oh, that every hair of my head, and every member and every bone in my body, were a man to witness a fair confession for him! I would think all too little for him. When I look over beyond the line, and beyond death, to the laughing side of the world, I triumph and ride upon the high places of Jacob, although otherwise I am a faint, dead-hearted, cowardly man, often borne down, and hungry in waiting for the marriage supper of the Lamb. Nevertheless I think it is the Lord’s wise love that feeds us with hunger, and makes us fat with needs and desertions. I do not know, my dear brother, whether our worthy brethren have gone to sea or not. They are on my heart and in my prayers. If they are still with you, greet my dear friend John Stuart, my well-beloved brethren in the Lord, Mr. Blair, Mr. Hamilton, Mr. Livingston and Mr. M’Clelland, and acquaint them with my troubles, and entreat them to pray for the poor afflicted prisoner of Christ. They are dear to my soul. I seek your prayers and theirs for my flock; the remembrance of them breaks my heart. I desire to love that people, and others of my dear acquaintance in Christ, with love in God, and as God loves them. I know that he who sent me to the west and south sends me also to the north. I will charge my soul to believe and to wait for him, and will follow his providence, and not go before it nor stay behind it. Now, my dear brother, taking farewell on paper, I commend you#super[+] all to the word of his grace, and to the work of his spirit, to him who holds the seven stars in his right hand, that you#super[+] may be kept spotless until the day of Jesus our Lord. I am,
 
@@ -202,9 +202,9 @@ Well-beloved and reverend Brother, grace, mercy and peace be to you. On acquaint
 
 #align(right)[Your Brother in affliction in our sweet Lord Jesus, S. R.]
 
-From Irvine, being on my journey to Christ’s palace in Aberdeen, #emph[August] 4, 1636.#footnote[‡ In the first printing of the letters (1664), Part I, letter 1.]
+From Irvine, being on my journey to Christ’s palace in Aberdeen, #emph[August] 4, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 1.]
 
-=== LXIV. To #emph[ALEXANDER GORDON] of Earlstoun. (212)
+=== 64. To #emph[ALEXANDER GORDON] of Earlstoun. (212)
 
 Much honored Sir.
 
@@ -214,9 +214,9 @@ I find small hopes of Q.’s business. I intend to go on to #emph[Aberdeen] afte
 
 #align(right)[Yours in his only, only Lord Jesus, S. R.]
 
-Edinburgh, September 5, 1636.#footnote[‡ In the first printing of the letters (1664), Part I, letter 212.]
+Edinburgh, September 5, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 212.]
 
-=== LXV. To #emph[ROBERT GORDON] of Knockbrex. (213)
+=== 65. To #emph[ROBERT GORDON] of Knockbrex. (213)
 
 My dearest Brother.
 
@@ -226,9 +226,9 @@ I see Christ is ashamed (if I may speak so) to be in debt to such a poor man as 
 
 #align(right)[Yours in his only, only Lord Jesus, S. R.]
 
-Edinburgh, September 5, 1636.#footnote[‡ In the first printing of the letters (1664), Part I, letter 213.]
+Edinburgh, September 5, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 213.]
 
-=== LXVI. To #emph[ROBERT GORDON] of Knockbrex. (159)
+=== 66. To #emph[ROBERT GORDON] of Knockbrex. (159)
 
 Dear Brother.
 
@@ -238,9 +238,9 @@ Grace, mercy and peace be to you. By God’s mercy I have now come to #emph[Aber
 
 #align(right)[Yours in his only, only Lord Jesus, S. R.]
 
-Aberdeen, September 20, 1636.#footnote[‡ In the first printing of the letters (1664), Part I, letter 159.]
+Aberdeen, September 20, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 159.]
 
-=== LXVII. For WILLIAM FULLERTON, Provost of Kirkcudbright
+=== 67. For WILLIAM FULLERTON, Provost of Kirkcudbright
 
 Much honored and very dear friend.
 
@@ -250,9 +250,9 @@ Grace, mercy and peace be to you. I am in good condition, blessed be the Lord, r
 
 #align(right)[Your very loving and affectionate Brother, S. R.]
 
-Aberdeen, September 21, 1636.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 46.]
+Aberdeen, September 21, 1636.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 46.]
 
-=== LXVIII. To #emph[JOHN FLEMING,] Bailie of Leith. (164)
+=== 68. To #emph[JOHN FLEMING,] Bailie of Leith. (164)
 
 My very worthy friend.
 
@@ -262,4 +262,4 @@ Grace, mercy and peace be to you. I received your letter. I bless my Lord throug
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, November 23, 1636.#footnote[‡ In the first printing of the letters (1664), Part I, letter 164.]
+Aberdeen, November 23, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 164.]

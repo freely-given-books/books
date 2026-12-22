@@ -1,6 +1,6 @@
-== Letters CLXVI–CLXXVII
+== Letters 166–177
 
-=== CLXVI. To #emph[CARDONESS] Elder. (191)
+=== 166. To #emph[CARDONESS] Elder. (191)
 
 Much honored Sir.
 
@@ -10,9 +10,9 @@ I long to hear how your soul prospers. I wonder that you do not write to me, for
 
 #align(right)[Your affectionate and lawful Pastor, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 191.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 191.]
 
-=== CLXVII. To my Lady #emph[BOYD.] (187)
+=== 167. To my Lady #emph[BOYD.] (187)
 
 MADAM.
 
@@ -22,9 +22,9 @@ Grace, mercy and peace from God our Father and from our Lord Jesus Christ be mul
 
 #align(right)[Your Ladyship’s, in all obedience in Christ, S. R.]
 
-Aberdeen, May 1, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 187.]
+Aberdeen, May 1, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 187.]
 
-=== CLXVIII. To his Reverend and Dear Brother Mr. #emph[DAVID DICKSON.] (197)
+=== 168. To his Reverend and Dear Brother Mr. #emph[DAVID DICKSON.] (197)
 
 My Reverend and Dear Brother.
 
@@ -34,9 +34,9 @@ I fear you have never known me well. If you saw my inner side, it is possible yo
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, May 1, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 197.]
+Aberdeen, May 1, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 197.]
 
-=== CLXIX. To the Laird of #emph[CARLETON.] (207)
+=== 169. To the Laird of #emph[CARLETON.] (207)
 
 Worthy Sir.
 
@@ -46,9 +46,9 @@ Grace, mercy and peace be to you. I received your letter, and am heartily glad t
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, May 1, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 207.]
+Aberdeen, May 1, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 207.]
 
-=== CLXX. To #emph[ROBERT GORDON.] Of Knockbrex. (208)
+=== 170. To #emph[ROBERT GORDON.] Of Knockbrex. (208)
 
 Dear Brother.
 
@@ -58,9 +58,9 @@ Grace, mercy and peace be to you. I received your letter from #emph[Edinburgh.] 
 
 #align(right)[Yours in his lovely and longed-for Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 208.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 208.]
 
-=== CLXXI. To the Laird of #emph[MONCRIEFF.] (189)
+=== 171. To the Laird of #emph[MONCRIEFF.] (189)
 
 Much honored Sir.
 
@@ -70,9 +70,9 @@ Grace, mercy and peace be to you. Although we are not acquainted, yet at the des
 
 #align(right)[Yours in all obedience in Christ, S. R.]
 
-Aberdeen, May 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 189.]
+Aberdeen, May 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 189.]
 
-=== CLXXII. #emph[To] JOHN CLARK. (190)
+=== 172. #emph[To] JOHN CLARK. (190)
 
 Loving Brother.
 
@@ -82,9 +82,9 @@ Hold fast Christ without wavering, and contend for the faith, because Christ is 
 
 #align(right)[Your soul’s Well-wisher, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 190.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 190.]
 
-=== CLXXIII. To #emph[CARDONESS] Younger. (192)
+=== 173. To #emph[CARDONESS] Younger. (192)
 
 Much honored Sir.
 
@@ -94,9 +94,9 @@ I long to hear whether or not your soul is betrothed to Christ. Lose your time n
 
 #align(right)[Your affectionate and loving Pastor, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 192.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 192.]
 
-=== CLXXIV. To my Lord #emph[CRAIGHALL.] (210)
+=== 174. To my Lord #emph[CRAIGHALL.] (210)
 
 My Lord.
 
@@ -106,9 +106,9 @@ Grace, mercy and peace be to you. I am not only content, but I exceedingly rejoi
 
 #align(right)[Yours in all respectful obedience in Christ, S. R.]
 
-Aberdeen, June 8, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 210.]
+Aberdeen, June 8, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 210.]
 
-=== CLXXV. #emph[To] JOHN LAURIE. (137)
+=== 175. #emph[To] JOHN LAURIE. (137)
 
 Dear Brother.
 
@@ -118,9 +118,9 @@ I am sorry that you, or so many in this kingdom, should expect so much of me, an
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, June 10, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 137.]
+Aberdeen, June 10, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 137.]
 
-=== CLXXVI. #emph[To] CARLETON. (34)
+=== 176. #emph[To] CARLETON. (34)
 
 Worthy and much honored.
 
@@ -130,9 +130,9 @@ Grace, mercy and peace be to you. I received your letter from my brother, which 
 
 #align(right)[Your unworthy brother in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 15 June 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 34.]
+Aberdeen, 15 June 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 34.]
 
-=== CLXXVII. #emph[To] MARION M’NAUGHT. (35)
+=== 177. #emph[To] MARION M’NAUGHT. (35)
 
 Worthy and dearest in the Lord.
 
@@ -142,4 +142,4 @@ I have always loved (since I knew you) that little vineyard of the Lord’s plan
 
 #align(right)[Your brother in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 15 June 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 35.]
+Aberdeen, 15 June 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 35.]

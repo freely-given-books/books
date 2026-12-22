@@ -1,6 +1,6 @@
-== Letters CCXXVII–CCXXXIX
+== Letters 227–239
 
-=== CCXXVII. To my Lord #emph[CRAIGHALL.] (174)
+=== 227. To my Lord #emph[CRAIGHALL.] (174)
 
 My Lord.
 
@@ -10,9 +10,9 @@ I received one letter from your Lordship from C., and another lately from A. B.,
 
 #align(right)[Your Lordship’s, in all obliged obedience in his sweet Lord Jesus, S. R.]
 
-Aberdeen, August 10, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 174.]
+Aberdeen, August 10, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 174.]
 
-=== CCXXVIII. #emph[To Mr.] JAMES FLEMING. (138)
+=== 228. #emph[To Mr.] JAMES FLEMING. (138)
 
 Reverend and well-beloved in our Lord.
 
@@ -22,9 +22,9 @@ Grace, mercy and peace be to you. I received your letter, which has refreshed me
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, August 15, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 138.]
+Aberdeen, August 15, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 138.]
 
-=== CCXXIX. #emph[To Mr.] HUGH MACKAIL. (196)
+=== 229. #emph[To Mr.] HUGH MACKAIL. (196)
 
 My very dear Brother.
 
@@ -34,9 +34,9 @@ You know that men may take their sweet fill of the sour #emph[Law] in #emph[Grac
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 5, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 196.]
+Aberdeen, September 5, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 196.]
 
-=== CCXXX. To the right honorable and Christian Lady, my Lady #emph[KENMURE.] (13)
+=== 230. To the right honorable and Christian Lady, my Lady #emph[KENMURE.] (13)
 
 MADAM.
 
@@ -46,9 +46,9 @@ Grace, mercy and peace be to your Ladyship. God be thanked, you are still in pos
 
 #align(right)[Your Honor’s, in all obedience in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 13.]
+Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 13.]
 
-=== CCXXXI. To the right honorable my Lord #emph[LINDSAY.] (38)
+=== 231. To the right honorable my Lord #emph[LINDSAY.] (38)
 
 Right honorable and my very good Lord.
 
@@ -58,9 +58,9 @@ Grace, mercy and peace be to your Lordship. Pardon my boldness in expressing mys
 
 #align(right)[Your Lordship’s obliged servant in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 38.]
+Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 38.]
 
-=== CCXXXII. To my Lord Boyd. (39)
+=== 232. To my Lord Boyd. (39)
 
 My very honorable and good Lord.
 
@@ -70,9 +70,9 @@ Grace, mercy and peace be to you. I am glad to hear that you, in the morning of 
 
 #align(right)[Your Lordship’s, in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 39.]
+Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 39.]
 
-=== CCXXXIII. To his worthy and much honored friend #emph[FULK ELLIS.] (61)
+=== 233. To his worthy and much honored friend #emph[FULK ELLIS.] (61)
 
 Worthy and much honored in our Lord.
 
@@ -82,9 +82,9 @@ Grace, mercy and peace be to you. I am glad of our more than paper acquaintance.
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 7 September 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 61.]
+Aberdeen, 7 September 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 61.]
 
-=== CCXXXIV. #emph[To] JAMES LINDSAY. (62)
+=== 234. #emph[To] JAMES LINDSAY. (62)
 
 Dear Brother.
 
@@ -94,9 +94,9 @@ The constant and daily observing of God’s going along with you, in his coming,
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 62.]
+Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 62.]
 
-=== CCXXXV. To my Lord #emph[CRAIGHALL.] (67)
+=== 235. To my Lord #emph[CRAIGHALL.] (67)
 
 My Lord.
 
@@ -106,9 +106,9 @@ I cannot interpret your #emph[Lordship’s] contrary tides, and these temptation
 
 #align(right)[Your Lordship’s, in his sweet Master and Lord Jesus, S. R.]
 
-Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 67.]
+Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 67.]
 
-=== CCXXXVI. #emph[To Mr.] JAMES HAMILTON. (71)
+=== 236. #emph[To Mr.] JAMES HAMILTON. (71)
 
 Reverend and dear Brother.
 
@@ -118,9 +118,9 @@ Peace be to you from God our Father and from our Lord Jesus. I am laid low when 
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 71.]
+Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 71.]
 
-=== CCXXXVII. To the Laird of #emph[GAITGIRTH.] (76)
+=== 237. To the Laird of #emph[GAITGIRTH.] (76)
 
 Much honored Sir.
 
@@ -130,9 +130,9 @@ Grace, mercy and peace be to you. I can do no more than thank you on paper, and 
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 76.]
+Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 76.]
 
-=== CCXXXVIII. To the Lady #emph[GAITGIRTH.] (77)
+=== 238. To the Lady #emph[GAITGIRTH.] (77)
 
 Much honored and Christian Lady.
 
@@ -142,9 +142,9 @@ Grace, mercy and peace be to you. I long to hear how it goes with you and your c
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 7 September 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 77.]
+Aberdeen, 7 September 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 77.]
 
-=== CCXXXIX. #emph[To] Mr. MATTHEW MOWAT. (79)
+=== 239. #emph[To] Mr. MATTHEW MOWAT. (79)
 
 Reverend and Dear Brother.
 
@@ -154,4 +154,4 @@ I am refreshed by your letters. I would take well at my Lord’s hands all that 
 
 #align(right)[Your brother in Christ, S. R.]
 
-Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 79.]
+Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 79.]

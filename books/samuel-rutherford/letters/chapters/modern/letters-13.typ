@@ -1,6 +1,6 @@
-== Letters CXCIX–CCXIII
+== Letters 199–213
 
-=== CXCIX. To #emph[JOHN GORDON] Of Cardoness, younger. (133)
+=== 199. To #emph[JOHN GORDON] Of Cardoness, younger. (133)
 
 Dearly beloved in our Lord.
 
@@ -10,9 +10,9 @@ Grace, mercy and peace be to you. I long exceedingly to hear of the state of you
 
 #align(right)[Your lawful and loving Pastor, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 133.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 133.]
 
-=== CC. To #emph[ROBERT GORDON,] Bailie of Ayr. (135)
+=== 200. To #emph[ROBERT GORDON,] Bailie of Ayr. (135)
 
 Worthy Sir.
 
@@ -22,9 +22,9 @@ Grace, mercy and peace be to you. I long to hear from you. Our Lord is with his 
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 135.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 135.]
 
-=== CCI. To #emph[ALEXANDER GORDON,] Of Earlstoun. (136)
+=== 201. To #emph[ALEXANDER GORDON,] Of Earlstoun. (136)
 
 Much honored Sir.
 
@@ -34,9 +34,9 @@ Grace, mercy and peace be to you. It is likely that if you#super[+], the gentry 
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 136.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 136.]
 
-=== CCII. To the Laird of #emph[CALLY.] (152)
+=== 202. To the Laird of #emph[CALLY.] (152)
 
 Worthy Sir.
 
@@ -46,9 +46,9 @@ Grace, mercy and peace be to you. I confess I have been too long in writing to y
 
 #align(right)[Your soul’s well-wisher and Christ’s prisoner, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 152.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 152.]
 
-=== CCIII. To #emph[WILLIAM GORDON,] At Kenmure. (153)
+=== 203. To #emph[WILLIAM GORDON,] At Kenmure. (153)
 
 Dear Brother.
 
@@ -58,9 +58,9 @@ Grace, mercy and peace be to you. I have been long in answering your letter, whi
 
 #align(right)[Yours in his sweet Lord and Master, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 153.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 153.]
 
-=== CCIV. #emph[To] MARGARET FULLERTON. (154)
+=== 204. #emph[To] MARGARET FULLERTON. (154)
 
 MADAM.
 
@@ -70,9 +70,9 @@ Grace, mercy and peace be to you. I am glad that you ever cast your love on Chri
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 154.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 154.]
 
-=== CCV. For the right honorable, My Lady Viscountess of Kenmure
+=== 205. For the right honorable, My Lady Viscountess of Kenmure
 
 My very noble and dear Lady, grace, mercy and peace be to you. The Lord has brought me safely to Aberdeen. I have found lodging in the hearts of all I meet; there is no face that has not smiled upon me. Only the inhabitants of this town are dry, cold and noncommittal: they are made up of Papists and men of Gallio’s mettle, firm in no religion; and it is counted no wisdom here to show favor to a confined and silenced minister. But the shame of Christ’s cross shall not be my shame. Queensberry’s attempt seems to sleep, because the Bishop of Galloway was pleased to say to the Treasurer that I had committed treason, which word blunted the Treasurer’s borrowed zeal. So I thank God, who will not have me anchor my soul upon false ground, or upon flesh and blood; it is better that it be fastened within the veil. I find my old accusations of conscience reviving again, and my love often suspicious of Christ’s love, when I look upon my own guilt. And I truly think the world has too soft an opinion of the way to heaven, and that many will meet a blind and grievous disappointment over heaven; for there is more to be done than a cold and frozen “Lord, Lord.” It must be a way narrower and tighter than we imagine; for the righteous will scarcely be saved. It would be good to take a more judicious view of Christianity; for I have been in doubt whether I ever knew any more of Christianity than the letters of the name. I will not lie about my Lord: I often find much joy and inexpressible comfort in his sweet presence, who sent me here; and I trust this house of my pilgrimage will be my palace, my garden of delights, and that Christ will be kind to poor sold Joseph, who is separated from his brothers. I would sometimes be too hot and too joyful, if heartbreak at the remembrance of sin, and fair, fair feast days with King Jesus, did not cool me and sour my sweet joys. Oh, how sweet is the love of Christ! And how wise is that love! But let faith give credit and trust a while. It is no reason for sons to take offense that the Father does not give them hire twice a year, as he does to hired servants: better that God’s heirs live upon hope than upon hire. Madam, your Ladyship knows what Christ has done to have all your love, and that he does not allow his love to be laid out upon your dear child: keep on good terms with Christ in your love. I truly think Christ has said, “I must of necessity have Jean Campbell for myself”; and he has laid many oars in the water to fish and hunt your heart home to heaven. Let him have his prey: he will think you well won when he has gotten you. It is good to have recourse often, and to have the door open to our stronghold; for the sword of the Lord, the sword of the Lord, is for Scotland; and yet two or three berries will be left in the top of the olive tree. If a word can do my brother good in his distress, I know your Ladyship will be willing and ready to speak it, and more also. Now the only wise God, and your only, only One, he who dwelt in the bush, be with you. I write many kisses and many blessings in Christ to your dear child: the blessings of his father’s God, the blessings due to the fatherless and the widow, be yours and his.
 
@@ -82,9 +82,9 @@ Postscript. MADAM, be pleased at a fit time to sound out my Lord of Lorne’s mi
 
 #align(right)[Your Ladyship’s in his only, only Lord Jesus, S. R.]
 
-Aberdeen.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 48.]
+Aberdeen.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 48.]
 
-=== CCVI. For the right honorable my Lady Viscountess of Kenmure
+=== 206. For the right honorable my Lady Viscountess of Kenmure
 
 MADAM.
 
@@ -92,9 +92,9 @@ Grace, mercy and peace be to your Ladyship. I long to hear from you and from tha
 
 #v(1em)
 
-#align(right)[Your own, in his sweet Lord Jesus, in all obedience, S. R.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 47.]]
+#align(right)[Your own, in his sweet Lord Jesus, in all obedience, S. R.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 47.]]
 
-=== CCVII. To JOHN HENDERSON in Rusco.
+=== 207. To JOHN HENDERSON in Rusco.
 
 Loving Friend.
 
@@ -104,9 +104,9 @@ I earnestly desire your salvation. Know the Lord, and seek Christ. You have a so
 
 #align(right)[Your loving Pastor, S. R.]
 
-Aberdeen.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 50.]
+Aberdeen.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 50.]
 
-=== CCVIII. To Mr. #emph[ALEXANDER COLVILLE] of Blair. (203)
+=== 208. To Mr. #emph[ALEXANDER COLVILLE] of Blair. (203)
 
 Much honored Sir.
 
@@ -116,9 +116,9 @@ Grace, mercy and peace be to you. I would like to know how my Lord took the lett
 
 #align(right)[Yours in all obliged obedience in Christ, S. R.]
 
-Aberdeen, June 23, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 203.]
+Aberdeen, June 23, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 203.]
 
-=== CCIX. #emph[To his reverend and dear Brother Mr.] JOHN NEVAY. (201)
+=== 209. #emph[To his reverend and dear Brother Mr.] JOHN NEVAY. (201)
 
 My reverend and dear Brother.
 
@@ -128,9 +128,9 @@ Grace, mercy and peace be to you. I have exceedingly many whom I write to; other
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, July 5, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 201.]
+Aberdeen, July 5, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 201.]
 
-=== CCX. To my Lady #emph[BOYD.] (202)
+=== 210. To my Lady #emph[BOYD.] (202)
 
 Grace, mercy and peace be to you. Few (I believe) know the pain and torment of Christ’s love deferred; to have Christ’s presence deferred is a matter of torment. I know a poor soul that would lay all oars in the water for a banquet or feast of Christ’s love. I cannot think but it must be exhilarating and sweet to see the white and red of Christ’s fair face; for he is “white and ruddy, the chief among ten thousand.” Song 5:10. I am sure that must be a well-made face of his; heaven must be in his visage; glory, glory for evermore must sit on his countenance. I dare not curse the mask and covering that is on his face, but oh, if there were a hole in it! Oh, if God would tear the mask! Shame, shame on us! We were never put to shame until now, that we do not proclaim our pining and languishing for him. I am sure no tongue ever spoke of Christ as he is. I am still of that mind, and always will be, that we wrong and undervalue that holy, holy One in having such short and shallow thoughts of his weight and worth. Oh, if I could only have leave to stand beside and see the Father weigh Christ the Son, if it were possible! But how each of them comprehends the other, we who have eyes of clay cannot comprehend. But it is a pity for evermore, and more than shame, that such a one as Christ should sit alone in heaven for us. To go up there on that one errand, and on purpose to see him, would be no small glory. Oh, that he would strike out windows, and fair and great lights, in this old house, this fallen-down soul, and then set the soul close to Christ, that the rays and beams of light and the soul-delighting glances of the fair, fair Godhead might shine in at the windows and fill the house! A fairer and nearer and more direct sight of Christ would make room for his love, for we are only pinched and cramped in his love. Alas, it would be easy to measure and weigh all the love that we have for Christ by inches and ounces! Alas that we should love by measure and weight, and not rather have floods and feasts of Christ’s love! Oh, that Christ would break down the old narrow vessels of these narrow and shallow souls, and make fair, deep, wide and broad souls, to hold a sea and a full tide of Christ’s love, flowing over all its banks! Oh, that the Almighty would give me my request! That I might see Christ come to his temple again (as he is attempting, and it is likely intending, to do)! And if the land were humbled, the judgments threatened are, I know, with this reservation: #emph[if we will turn and repent.] Oh, what heaven would we lack on earth, to see #emph[Scotland’s] moon like the light of the sun, and #emph[Scotland’s] sunlight sevenfold, like the light of seven days, in the day that the Lord binds up the breach of his people and heals the stroke of their wounds! Isa 30:26. Alas that we will not pull and draw Christ to his old tents again, to come and feed among the lilies until the day breaks and the shadows flee away! Oh, that the nobles would go on in the strength and courage of the Lord to bring our lawful King Jesus home again! I am persuaded he shall return again in glory to this land; but happy would they be who could help to escort him to his sanctuary, and set him up again upon the mercy seat between the cherubim. O Sun, return to darkened #emph[Britain!] O fairest among all the sons of men! O most excellent One, come home again, come home, and win the praises and blessings of the mourners in #emph[Zion,] the prisoners of hope who wait for you! I know he can also triumph in suffering, and weep and reign, and die and triumph, and remain in prison and yet subdue his enemies. But how happy I would be to see the coronation day of Christ, to see his mother who bore him put the crown upon his head again, and cry with shouting till the earth rang, #emph[Let Jesus our King live and reign for evermore!] Grace, grace be with your #emph[Ladyship.]
 
@@ -138,9 +138,9 @@ Grace, mercy and peace be to you. Few (I believe) know the pain and torment of C
 
 #align(right)[Your Ladyship’s, in all obedience in Christ, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 202.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 202.]
 
-=== CCXI. To a Christian Gentlewoman. (215)
+=== 211. To a Christian Gentlewoman. (215)
 
 MADAM.
 
@@ -150,9 +150,9 @@ Grace, mercy and peace be to you. Though we are not acquainted, yet at the desir
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, January 6, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 215.]
+Aberdeen, January 6, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 215.]
 
-=== CCXII. #emph[To] WILLIAM GLENDINNING. (155)
+=== 212. #emph[To] WILLIAM GLENDINNING. (155)
 
 Dear Brother.
 
@@ -162,9 +162,9 @@ You are heartily welcome to that honor that Christ has made common to us both, w
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, July 6, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 155.]
+Aberdeen, July 6, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 155.]
 
-=== CCXIII. #emph[To] ROBERT LENNOX #emph[of Disdove.] (156)
+=== 213. #emph[To] ROBERT LENNOX #emph[of Disdove.] (156)
 
 Dear Brother.
 
@@ -174,4 +174,4 @@ Grace, mercy and peace be to you. I beseech you in the Lord Jesus, make firm and
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 156.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 156.]

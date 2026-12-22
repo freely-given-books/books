@@ -1,6 +1,6 @@
-== Letters CLXXVIII–CLXXXIV
+== Letters 178–184
 
-=== CLXXVIII. To the Lady Culross. (41)
+=== 178. To the Lady Culross. (41)
 
 MADAM.
 
@@ -10,9 +10,9 @@ Grace, mercy and peace be to you. I dare not say I wonder that you have never wr
 
 #align(right)[Your own in his sweet Lord Jesus, S. R.]
 
-Aberdeen, June 15, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 41.]
+Aberdeen, June 15, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 41.]
 
-=== CLXXIX. To his Reverend and loving Brother. Mr. #emph[JOHN NEVAY.] (123)
+=== 179. To his Reverend and loving Brother. Mr. #emph[JOHN NEVAY.] (123)
 
 Reverend and Dear Brother.
 
@@ -22,9 +22,9 @@ Grace, mercy and peace be to you. I received yours of #emph[April] 11, as I did 
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, June 15, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 123.]
+Aberdeen, June 15, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 123.]
 
-=== CLXXX. To the much honored #emph[JOHN GORDON,] Of Cardoness elder. (14)
+=== 180. To the much honored #emph[JOHN GORDON,] Of Cardoness elder. (14)
 
 Much honored and dearest in my Lord, grace, mercy and peace be to you. My soul longs exceedingly to hear how matters go between you and Christ, and whether or not there is any work of Christ in that parish that will stand the test of fire and water. Let me be weighed by my Lord in a just balance, if your#super[+] souls do not lie heavy upon me. You go to bed and you rise with me; thoughts of your soul (my dearest in our Lord) do not leave me in my sleep. You have a great part of my tears, sighs, supplications and prayers. Oh, if I could buy your soul’s salvation with any suffering whatever, so that you and I might meet with joy up in the rainbow, when we shall stand before our Judge! O my Lord, forbid that I should have any hard thing to testify against you in that day! Oh, that he who makes the dead alive would give life to my sowing among you#super[+]! What joy is there (next to Christ), standing on this side of death, that would comfort me more than that the souls of that poor people were in safety, and beyond all risk of being lost? Sir, show the people this; for when I write to you, I think I write to you#super[+] all, old and young. Fulfill my joy, and seek the Lord. Sure I am that I once revealed my lovely, royal, princely Lord Jesus to you#super[+] all. Woe, woe, woe shall be your#super[+] portion forevermore if the gospel is not the savor of life to life to you#super[+]. As many sermons as I preached, as many sentences as I uttered, so many counts of the indictment shall they be, when the Lord shall plead with the world for the evil of their doings. Believe me, I find heaven a city hard to be won; the righteous will scarcely be saved. Oh, what violence of crowding heaven will take! Alas, I see many deceiving themselves, for we all insist on going to heaven. Now every foul dog with his foul feet will push in by the nearest way to the new and clean Jerusalem. All say they have faith, and the greatest part of the world does not know, and will not consider, that a slip in the matter of their salvation is the most pitiful slip there can be, and that no loss is comparable to this loss. Oh, then, see that there is not a loose pin in the work of your#super[+] salvation! For you#super[+] will not believe how quickly the Judge will come. And as for yourself, I know that death is waiting and hovering and lingering at God’s command, so that you may be prepared. Then you need to stir yourself in time, and to take eternity and death into your more mature consideration. A wrong step or a wrong bound in going out of this life is, in one respect, like the sin against the Holy Spirit, and can never be forgiven, because you cannot come back again through the last water to mourn for it. I know your accounts are many, and will take counting, and setting down, and reckoning between you and your Lord. Settle your accounts, and put them in order. Do not lose the last game, whatever you do; for in that game with death your precious soul is the prize. For the Lord’s sake, do not spoil the game, and do not lose such a treasure. You know that out of the love I had for your soul, and out of the desire I had to give an honest account of you, I testified my displeasure and dislike of your ways very often, both in private and in public. I am not now a witness of your doings, but your Judge is always your witness. I beseech you by the mercies of God, by the salvation of your soul, by your comforts when your eye-strings break, and your face grows pale, and your soul trembles to be out of the lodging of clay, and by your appearance before your awe-inspiring Judge: after you see this letter, take a new course with your ways, and now, at the end of your day, make sure of heaven. Examine yourself whether you are in good earnest in Christ; for some, Heb 6:4, “have shared in the Holy Spirit” and “have tasted the goodness of the word of God and the powers of the coming age,” and yet have no part in Christ at all. Many think they believe, but never tremble: the devils are further on than these, Jas 2:19. Make sure for yourself that you are above ordinary professing Christians. The sixth part of your span-length and handbreadth of days is scarcely before you. Haste, haste, for the tide will not wait! Put Christ upon all your accounts and your secrets. It is better that you give him your accounts in this life, out of your own hand, than that after this life he take them from you. I never knew so well what sin was as I have since I came to Aberdeen, although I was preaching about it to you. To feel the smoke of hell’s fire in the throat for half an hour; to stand beside a river of fire and brimstone broader than the earth; and to think of being bound hand and foot and cast into the midst of it alive, and then to have God locking the prison door, never to be opened for all eternity: oh, how it will shake a conscience that has any life in it! I find that the fruit of my labors to have Christ and that people once fairly met now meets my soul in my sad hours; and I rejoice that I gave fair warning of all the corruptions now entering Christ’s house. And now many a sweet, sweet, soft kiss, many perfumed, sweet-smelling kisses and embraces have I received from my royal Master. He and I have had much love together. I have at present a sick, pining life, with much pain and much lovesickness for Christ. Oh, what I would give to have a bed made for my wearied soul in his arms! I would put off heaven on credit for many years, to have my fill of Jesus in this life, and to have occasion to offer Christ to my people, and to woo many people to Christ. I cannot tell you what sweet pain and delightful torments there are in Christ’s love! I often accuse time, which holds us apart. I declare to you, I have no rest, I have no ease, until I am over head and ears in love’s ocean. If Christ’s love #emph[(that fountain of delight)] were laid as open to me as I would wish, oh, how I would drink, and drink abundantly! Oh, how drunken this soul of mine would be! I half call his absence cruel, and the mask and veil on Christ’s face a cruel covering, which hides such a fair, fair face from a sick soul. I dare not accuse him himself, but his absence is a mountain of iron upon my heavy heart. Oh, when will we meet? Oh, how long it is to the dawning of the marriage day! O sweet Lord Jesus, take wide steps! O my Lord, come over mountains at one stride! O my Beloved, flee like a roe or a young hart upon the mountains of separation! Oh, if he would fold the heavens together like an old cloak, and shovel time and days out of the way, and make the Lamb’s wife ready in haste for her husband! Since he looked upon me, my heart is not my own; he has run away to heaven with it. I know it was not for nothing that I spoke so much good of Christ to you in public. Oh, if the heaven and the heaven of heavens were paper, and the sea ink, and the multitude of mountains pens of brass, and I were able to write that paper full, inside and out, of the praises of my fairest, my dearest, my loveliest, my sweetest, my matchless, and my most peerless and marvelous Well-beloved! Woe is me, I cannot set him out to men and angels! Oh, there are few tongues to sing love-songs of his incomparable excellence! What can I, a poor prisoner, do to exalt him? Or what course can #emph[I] take to extol my lofty and lovely Lord Jesus? I am at my wits’ end how to get his name made great. Blessed are those who would help me in this! How sweet is Christ’s back! Oh, what then is in his face! Those who see his face, how can they ever pull their eyes off him again! Look up to him and love him. Oh, love and live! It would be life to me if you would read this letter to that people, and if they profited by it. Oh, if I could make them die of love for Jesus! I charge them, by the salvation of their souls, to hang about Christ’s neck and take their fill of his love, and follow him as I taught them. By no means part with Christ. Hold fast what you have received. Keep the truth once delivered. If you or that people give it up by a hair or by a hoof, you break your conscience in two; and who then can mend it, and tie a knot in it? My dearest in the Lord, stand fast in Christ; keep the faith; contend for Christ; wrestle for him, and accept men’s enmity for God’s favor; there is no comparison between these. Oh, that my Lord would fulfill my joy, and keep the young bride that is at #emph[Anwoth] for Christ! And now, whoever they are who have returned to the old vomit since my departure, I bind upon their back, in my Master’s name and authority, the long-lasting, weighty vengeance and curse of God. In my Lord’s name I pronounce on them a sentence of black, unmixed, pure wrath, which my Master shall ratify and make good when we stand together before him, unless they repent in good time and turn to the Lord. And I write to you, poor mourning and brokenhearted believer, whoever you are, of the free salvation: Christ’s sweet balm for your wounds, O poor humble believer! Christ’s kisses for your watery cheeks! Christ’s blood of atonement for your guilty soul! Christ’s heaven for your poor soul, though it was once banished out of paradise! And my Master shall make good my word before long. Oh, that people were wise! Oh, that people were wise! Oh, that people would search out Christ, and never rest until they find him! Oh, how my soul will mourn in secret if my nine years’ aching head, and sore chest, and aching back, and grieved heart, and private and public prayers to God, shall all be for nothing among that people! Did my Lord Jesus send me only to summon you#super[+] before your#super[+] Judge, and to leave your#super[+] summons at your#super[+] houses? Was I sent as a witness only to gather the counts of your#super[+] indictment? O my God, forbid! Often I told you#super[+] of a winnowing fan of God’s word to come among you#super[+] for the contempt of it. I often told you#super[+] of wrath, wrath from the Lord, to come upon Scotland; and I still stand by my Master’s word: it is quickly coming, desolation for Scotland, because of the quarrel of a broken covenant. Now, worthy Sir, now my dear people, my joy and my crown in the Lord, let him be your#super[+] fear. Seek the Lord and his face; save your#super[+] souls. Doves, flee to Christ’s windows! Pray for me, and praise for me. The blessing of my God, the prayers and blessing of a poor prisoner and your#super[+] lawful pastor, be upon you#super[+].
 
@@ -32,9 +32,9 @@ Much honored and dearest in my Lord, grace, mercy and peace be to you. My soul l
 
 #align(right)[Your Lawful and Loving Pastor, S. R.]
 
-Aberdeen, #emph[June] 16, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 14.]
+Aberdeen, #emph[June] 16, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 14.]
 
-=== CLXXXI. #emph[To] EARLSTOUN YOUNGER. (27)
+=== 181. #emph[To] EARLSTOUN YOUNGER. (27)
 
 Much honored and well-beloved in the Lord.
 
@@ -44,9 +44,9 @@ Grace, mercy and peace be to you. Your letters put my laziness in writing to sha
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, June 16, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 27.]
+Aberdeen, June 16, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 27.]
 
-=== CLXXXII. #emph[To his Honored and Dear Brother,] ALEXANDER GORDON of KNOCKGRAY. (28)
+=== 182. #emph[To his Honored and Dear Brother,] ALEXANDER GORDON of KNOCKGRAY. (28)
 
 Dearest and truly honored Brother,
 
@@ -56,9 +56,9 @@ Grace, mercy and peace be to you. I have seen no letter from you since I came to
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, June 16, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 28.]
+Aberdeen, June 16, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 28.]
 
-=== CLXXXIII. #emph[To Mr.] J. R. (124)
+=== 183. #emph[To Mr.] J. R. (124)
 
 Dear Brother.
 
@@ -68,9 +68,9 @@ Grace, mercy and peace be to you. Upon the report I hear of you (without any fur
 
 #align(right)[Your very loving Brother in his sweet Lord Jesus, S. R.]
 
-Aberdeen, June 16, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 124.]
+Aberdeen, June 16, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 124.]
 
-=== CLXXXIV. #emph[To Mr.] WILLIAM DALGLEISH. (125)
+=== 184. #emph[To Mr.] WILLIAM DALGLEISH. (125)
 
 Reverend and well-beloved Brother.
 
@@ -80,4 +80,4 @@ Grace, mercy and peace be to you. I have heard something of your trials in #emph
 
 #align(right)[Your brother in his sweet Lord Jesus, S. R.]
 
-Aberdeen, June 17, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 125.]
+Aberdeen, June 17, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 125.]

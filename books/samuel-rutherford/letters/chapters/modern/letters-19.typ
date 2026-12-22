@@ -1,6 +1,6 @@
-== Letters CCLXXXVI–CCXCII
+== Letters 286–292
 
-=== CCLXXXVI. To the Parishioners of #emph[KILMALCOLM.] (2)
+=== 286. To the Parishioners of #emph[KILMALCOLM.] (2)
 
 Worthy and well-beloved in Christ Jesus our Lord.
 
@@ -12,9 +12,9 @@ Grace, mercy and peace be to you#super[+]. Your#super[+] letters could not have 
 
 #align(right)[Yours#super[+] in his sweet Lord Jesus, S. R.]
 
-Anwoth, August 5, 1639.#footnote[‡ In the first printing of the letters (1664), Part II, letter 2.]
+Anwoth, August 5, 1639.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 2.]
 
-=== CCLXXXVII. To the Viscountess of #emph[KENMURE.] (26)
+=== 287. To the Viscountess of #emph[KENMURE.] (26)
 
 MADAM.
 
@@ -24,9 +24,9 @@ Grace, mercy and peace be to you. I know you are near many comforters, and that 
 
 #align(right)[Your Ladyship’s, in all obedience in Christ, S. R.]
 
-Kirkcudbright, October 1, 1639.#footnote[‡ In the first printing of the letters (1664), Part II, letter 26.]
+Kirkcudbright, October 1, 1639.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 26.]
 
-=== CCLXXXVIII. To the persecuted Church in Ireland. (27)
+=== 288. To the persecuted Church in Ireland. (27)
 
 Much honored, reverend and dearly beloved in our Lord.
 
@@ -36,9 +36,9 @@ Grace, mercy and peace be to you#super[+] all. I know there are many in this nat
 
 #align(right)[Your#super[+] brother and companion in the Kingdom and patience of Jesus Christ, S. R.]
 
-Anwoth, 1639.#footnote[‡ In the first printing of the letters (1664), Part II, letter 27.]
+Anwoth, 1639.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 27.]
 
-=== CCLXXXIX. To his reverend and much honored Brother, #emph[Dr. WILLIAM LEIGHTON,] Christ’s prisoner in bonds at London. (28)
+=== 289. To his reverend and much honored Brother, #emph[Dr. WILLIAM LEIGHTON,] Christ’s prisoner in bonds at London. (28)
 
 Reverend and much honored prisoner of hope.
 
@@ -48,9 +48,9 @@ Grace, mercy and peace be to you. It was not my part, whom our Lord has set free
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-St Andrews, November 22, 1639.#footnote[‡ In the first printing of the letters (1664), Part II, letter 28.]
+St Andrews, November 22, 1639.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 28.]
 
-=== CCXC. To a Person unknown, about Private Worship in the time and place of public.
+=== 290. To a Person unknown, about Private Worship in the time and place of public.
 
 REVEREND AND DEAR BROTHER
 
@@ -62,7 +62,7 @@ I do not know a private worship, set and intended, compatible with a public wors
 
 #emph[January 16, 1640.]#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), from a copy among the Wodrow manuscripts (vol. xxix, 4to, no. 13).]
 
-=== CCXCI. To Mr. #emph[HENRY STUART,] his #emph[Wife,] and two #emph[Daughters,] all Prisoners of Christ at #emph[Dublin.]
+=== 291. To Mr. #emph[HENRY STUART,] his #emph[Wife,] and two #emph[Daughters,] all Prisoners of Christ at #emph[Dublin.]
 
 #align(center)[
   #block(width: 85%, breakable: false)[
@@ -81,9 +81,9 @@ Grace, mercy and peace be to you#super[+], from God our Father and our Lord Jesu
 
 #align(right)[Your brother and companion in the patience and Kingdom of Jesus Christ, S. R.]
 
-St Andrews, 1640.#footnote[‡ In the first printing of the letters (1664), Part II, letter 29.]
+St Andrews, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 29.]
 
-=== CCXCII. For Mistress #emph[PONT,] prisoner at #emph[Dublin.] (30)
+=== 292. For Mistress #emph[PONT,] prisoner at #emph[Dublin.] (30)
 
 Worthy and dear Madam.
 
@@ -93,4 +93,4 @@ Grace, mercy and peace be to you. The cause you suffer for, and your willingness
 
 #align(right)[Your brother in the patience and Kingdom of Jesus Christ, S. R.]
 
-St Andrews, 1640.#footnote[‡ In the first printing of the letters (1664), Part II, letter 30.]
+St Andrews, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 30.]

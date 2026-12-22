@@ -1,6 +1,6 @@
-== Letters CCXL–CCLVII
+== Letters 240–257
 
-=== CCXL. #emph[To Mr.] JOHN MEINE. (80)
+=== 240. #emph[To Mr.] JOHN MEINE. (80)
 
 Dear Brother.
 
@@ -10,9 +10,9 @@ I received your letter. I cannot but testify under my own hand that Christ is al
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 7 September 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 80.]
+Aberdeen, 7 September 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 80.]
 
-=== CCXLI. #emph[To] JOHN FLEMING. #emph[Bailie of Leith.] (81)
+=== 241. #emph[To] JOHN FLEMING. #emph[Bailie of Leith.] (81)
 
 Much honored in the Lord.
 
@@ -22,9 +22,9 @@ Grace, mercy and peace be to you. I am still on good terms with Christ. However 
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 81.]
+Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 81.]
 
-=== CCXLII. To the Lady #emph[ROWALLAN.] (107)
+=== 242. To the Lady #emph[ROWALLAN.] (107)
 
 MADAM.
 
@@ -34,9 +34,9 @@ Though I am not acquainted with you, I am bold in Christ to speak to your Ladysh
 
 #align(right)[Your Ladyship’s, in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 107.]
+Aberdeen, September 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 107.]
 
-=== CCXLIII. For MARION M’NAUGHT
+=== 243. For MARION M’NAUGHT
 
 Much honored and dearest in our sweet Lord Jesus
 
@@ -46,9 +46,9 @@ Grace, mercy and peace from God our Father and from our Lord Jesus. I know the L
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 7, 1637.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 39.]
+Aberdeen, September 7, 1637.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 39.]
 
-=== CCXLIV. To MARION M’NAUGHT
+=== 244. To MARION M’NAUGHT
 
 Zech 12:3. “On that day, when all the nations of the earth gather against her, I will make Jerusalem a heavy stone for all the peoples; all who would heave it away will be severely injured.” Well-beloved Sister, I have been slow to write to you, because I was heavy over the proceedings of our late Parliament, where law should have been. They would not give our Lord Jesus fair law and justice, nor the benefit of the house, to hear either the just grievances or the humble petitions of the servants of God. Nothing remains but that we lay our grievances before our crowned King Jesus, who reigns in Zion. And although it is true that the Acts of the Perth Assembly for conformity are established, and the King’s power to impose the surplice and other mass apparel upon ministers is confirmed, yet what men conclude is not Scripture. Kings have short arms to overturn Christ’s throne. And our Lord has been awake and standing upon his feet at this Parliament, when fifteen earls and lords, and forty-four commissioners for burghs, with some barons, have voted for our Kirk, in the face of a king who, with much awe and terror, with his own hand wrote down the voters for or against himself. Long before this Kirk, in the second Psalm, the ends of the earth, Scotland and England, were given by the Father to his Son Christ; and that is an old Act of Parliament, decreed by our Lord and printed four thousand years ago. Their Acts are only now being printed. The first Act shall stand, let the potentates of the world, who love Christ’s place better than himself, rage as they please. Though the mountains are carried into the midst of the sea, yet there is a river that comes out of the sanctuary, and its streams refresh the city of God. That well is not yet decried in Scotland, nor can it dry up; therefore keep on believing, and trust in God’s salvation. If you knew the whole proceedings, it is the Lord’s mercy that matters have gone at our Parliament as they have gone. The Lord Jesus, in our King’s ears, to his great provocation and grief, has gotten many witnesses; and we saw in it all the Son of God overturning their scheming, and making the world know how well he loves his poor sunburnt bride in Scotland. The Lord lives, and blessed be the God of our salvation! As for the matter between your husband and C., I trust in God it shall be removed; it has grieved me exceedingly. I have dealt with Carleton, and shall deal with him. Put it off yourself onto the Lord, so that it does not burden you. I have heard of your daughter’s marriage. I pray the Lord Jesus to sign the contract and be at the banquet, as he was at the marriage in Cana of Galilee. Tell her from me that, though it is true that God’s children have prayed for her, yet the promise of God is made to her prayers and faith especially; and therefore I would entreat her to seek the Lord to be at the wedding. Let her give Christ the love of her virginity and betrothal, and choose him first as her Husband, and that match shall bless the other. It is a new world she is entering, and therefore she needs a new acquaintance with the Son of God, and a renewing of her love for him whose love is better than wine. 1 Cor 7:29. “The time is short; let the married be as though they were not married.” Verse 30. “Those who weep, as if they did not; those who are joyful, as if they were not; those who make a purchase, as if they had nothing.” Verse 31. “Those who use the things of this world, as if not dependent on them. For this world in its present form is passing away.” Grace, grace be her portion from the Lord. I know you carry a care for it, that all may be right; but let Christ bear all. You need not pity him (if I may say so); put him to it, he is strong enough. The Spirit of the Lord Jesus be with you.
 
@@ -56,9 +56,9 @@ Zech 12:3. “On that day, when all the nations of the earth gather against her,
 
 #align(right)[Your friend in his dearest friend Christ Jesus, S. R.]
 
-Aberdeen.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 40.]
+Aberdeen.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 40.]
 
-=== CCXLV. To my Lady Boyd. (40)
+=== 245. To my Lady Boyd. (40)
 
 My Very Honorable and Christian Lady.
 
@@ -68,9 +68,9 @@ Grace, mercy and peace be to you. I received your letter, and am well pleased th
 
 #align(right)[MADAM. Your Ladyship’s in Christ, S. R.]
 
-Aberdeen, September 8, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 40.]
+Aberdeen, September 8, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 40.]
 
-=== CCXLVI. #emph[To Mr.] THOMAS GARVEN. (188)
+=== 246. #emph[To Mr.] THOMAS GARVEN. (188)
 
 Dear Brother.
 
@@ -80,9 +80,9 @@ Grace, mercy and peace be to you. I rejoice that you cannot be rid of Christ (if
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 8, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 188.]
+Aberdeen, September 8, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 188.]
 
-=== CCXLVII. #emph[To] JANET KENNEDY. (48)
+=== 247. #emph[To] JANET KENNEDY. (48)
 
 Loving and Dear Sister.
 
@@ -92,9 +92,9 @@ Grace, mercy and peace be to you. I received your letter. I know that the savor 
 
 #align(right)[Yours in his only Lord Jesus, S. R.]
 
-Aberdeen, September 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 48.]
+Aberdeen, September 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 48.]
 
-=== CCXLVIII. #emph[To] MARGARET REID. (49)
+=== 248. #emph[To] MARGARET REID. (49)
 
 My very Dear and worthy Sister,
 
@@ -104,9 +104,9 @@ Grace, mercy and peace be to you. You are truly blessed of the Lord, however a s
 
 #align(right)[Yours in his dearest Lord Jesus, S. R.]
 
-Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part I, letter 49.]
+Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 49.]
 
-=== CCXLIX. #emph[To] JAMES BAUTIE. (50)
+=== 249. #emph[To] JAMES BAUTIE. (50)
 
 Loving Brother.
 
@@ -116,9 +116,9 @@ Grace, mercy and peace be to you. I received your letter, and thank you for it; 
 
 #align(right)[Yours in his dearest Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 50.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 50.]
 
-=== CCL. To the Lady Largirie. (64)
+=== 250. To the Lady Largirie. (64)
 
 MADAM.
 
@@ -128,9 +128,9 @@ Grace, mercy and peace be to you. I hope you know what conditions passed between
 
 #align(right)[Yours in Christ Jesus his Lord, S. R.]
 
-Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part I, letter 64.]
+Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 64.]
 
-=== CCLI. To the Lady #emph[DUNGUEICH.] (65)
+=== 251. To the Lady #emph[DUNGUEICH.] (65)
 
 MADAM.
 
@@ -140,9 +140,9 @@ I long to hear from you, and how you go on with Christ. I am sure that Christ an
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 65.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 65.]
 
-=== CCLII. #emph[To] JONET MACCULLOCH. (66)
+=== 252. #emph[To] JONET MACCULLOCH. (66)
 
 Loving Sister.
 
@@ -152,9 +152,9 @@ Grace, mercy, and peace be to you. Hold on your course, for it may be I will not
 
 #align(right)[Your Loving Pastor, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 66.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 66.]
 
-=== CCLIII. To his reverend and very dear brother Mr. #emph[GEORGE GILLESPIE.] (78)
+=== 253. To his reverend and very dear brother Mr. #emph[GEORGE GILLESPIE.] (78)
 
 My very Dear Brother.
 
@@ -164,9 +164,9 @@ I received yours. I am still with the Lord. His cross has done what I once thoug
 
 #align(right)[Your Brother in Christ, S. R.]
 
-Aberdeen, 9 September 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 78.]
+Aberdeen, 9 September 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 78.]
 
-=== CCLIV. To his Reverend and dear Brother Mr. #emph[ROBERT BLAIR.] (172)
+=== 254. To his Reverend and dear Brother Mr. #emph[ROBERT BLAIR.] (172)
 
 Reverend and dear Brother.
 
@@ -176,9 +176,9 @@ The reason you gave for not writing to me affects me much and dashes me, when su
 
 #align(right)[Yours in his lovely and sweet Lord Jesus, S. R.]
 
-Aberdeen, September 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 172.]
+Aberdeen, September 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 172.]
 
-=== CCLV. To the Lady #emph[CARLETON.] (173)
+=== 255. To the Lady #emph[CARLETON.] (173)
 
 MADAM.
 
@@ -188,9 +188,9 @@ Grace, mercy and peace be to you. My soul longs once again to be among you#super
 
 #align(right)[Yours in his only Lord and Master, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 173.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 173.]
 
-=== CCLVI. To #emph[WILLIAM RIGG] of Athernie. (60)
+=== 256. To #emph[WILLIAM RIGG] of Athernie. (60)
 
 Much honored and worthy Sir.
 
@@ -200,9 +200,9 @@ Your letter full of complaints, bemoaning your guiltiness, has humbled me. But g
 
 #align(right)[Your own in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 10 September 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 60.]
+Aberdeen, 10 September 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 60.]
 
-=== CCLVII. To the Lady #emph[CRAIGHALL.] (70)
+=== 257. To the Lady #emph[CRAIGHALL.] (70)
 
 Honorable and Christian Lady.
 
@@ -212,4 +212,4 @@ Grace, mercy and peace be to you. I cannot but write to your Ladyship of the swe
 
 #align(right)[Your Ladyship’s, in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 10, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 70.]
+Aberdeen, September 10, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 70.]

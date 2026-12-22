@@ -1,6 +1,6 @@
-== Letters CCXCIII–CCCVII
+== Letters 293–307
 
-=== CCXCIII. #emph[To Mr.] JAMES WILSON. (31)
+=== 293. #emph[To Mr.] JAMES WILSON. (31)
 
 Dear Brother
 
@@ -10,9 +10,9 @@ Grace, mercy and peace be multiplied upon you. I bless our rich and only wise Lo
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-St Andrews, January 8, 1640.#footnote[‡ In the first printing of the letters (1664), Part II, letter 31.]
+St Andrews, January 8, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 31.]
 
-=== CCXCIV. To my Lady #emph[BOYD.] (32)
+=== 294. To my Lady #emph[BOYD.] (32)
 
 MADAM.
 
@@ -22,9 +22,9 @@ I received your Ladyship’s letter, but because I was continually going through
 
 #align(right)[Your Ladyship’s, in all obedience in his sweet Lord and Master, S. R.]
 
-St Andrews.#footnote[‡ In the first printing of the letters (1664), Part II, letter 32.]
+St Andrews.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 32.]
 
-=== CCXCV. To his very dear friend #emph[JOHN FENWICK.] (33)
+=== 295. To his very dear friend #emph[JOHN FENWICK.] (33)
 
 Much honored and dear friend.
 
@@ -34,9 +34,9 @@ Grace, mercy and peace be to you. The necessary hindrances of my calling have ke
 
 #align(right)[Yours in Christ Jesus, S. R.]
 
-St Andrews, February 13, 1640.#footnote[‡ In the first printing of the letters (1664), Part II, letter 33.]
+St Andrews, February 13, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 33.]
 
-=== CCXCVI. To the much honored #emph[PETER STIRLING.] (34)
+=== 296. To the much honored #emph[PETER STIRLING.] (34)
 
 Much honored and worthy Sir.
 
@@ -46,9 +46,9 @@ I received yours, and cannot but be ashamed that mistaken love has brought me in
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-St Andrews, March 6, 1640.#footnote[‡ In the first printing of the letters (1664), Part II, letter 34.]
+St Andrews, March 6, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 34.]
 
-=== CCXCVII. To the Lady #emph[FINGASK.] (35)
+=== 297. To the Lady #emph[FINGASK.] (35)
 
 MADAM.
 
@@ -58,9 +58,9 @@ Grace, mercy and peace be to you. Though we are not acquainted, yet at the desir
 
 #align(right)[Your Ladyship’s, in Christ Jesus, S. R.]
 
-St Andrews, March 27, 1640.#footnote[‡ In the first printing of the letters (1664), Part II, letter 35.]
+St Andrews, March 27, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 35.]
 
-=== CCXCVIII. To his reverend and dear Brother Mr. #emph[DAVID DICKSON.] (36)
+=== 298. To his reverend and dear Brother Mr. #emph[DAVID DICKSON.] (36)
 
 Reverend and dear Brother.
 
@@ -70,9 +70,9 @@ You look like the house of which you are a branch: the Cross is a part of the li
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-St Andrews, May 28, 1640.#footnote[‡ In the first printing of the letters (1664), Part II, letter 36.]
+St Andrews, May 28, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 36.]
 
-=== CCXCIX. To my Lady BOYD. (37)
+=== 299. To my Lady BOYD. (37)
 
 MADAM.
 
@@ -82,9 +82,9 @@ Grace, mercy and peace be to you. Do not impute it to a disrespectful forgetfuln
 
 #align(right)[Yours in all obedience in Christ Jesus, S. R.]
 
-St Andrews, October 15, 1640.#footnote[‡ In the first printing of the letters (1664), Part II, letter 37.]
+St Andrews, October 15, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 37.]
 
-=== CCC. #emph[To] AGNES MACMATH. (38)
+=== 300. #emph[To] AGNES MACMATH. (38)
 
 Dear Sister.
 
@@ -94,9 +94,9 @@ If our Lord has taken away your child, your lease of him has expired; and seeing
 
 #align(right)[Your brother in his sweet Lord Jesus, S. R.]
 
-St Andrews, October 15, 1640.#footnote[‡ In the first printing of the letters (1664), Part II, letter 38.]
+St Andrews, October 15, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 38.]
 
-=== CCCI. #emph[To Mr.] MATTHEW MOWAT. (39)
+=== 301. #emph[To Mr.] MATTHEW MOWAT. (39)
 
 Reverend and dear Brother.
 
@@ -106,9 +106,9 @@ What am I to answer you? Alas! my books are all bare and show me little of God. 
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-St Andrews, 1640.#footnote[‡ In the first printing of the letters (1664), Part II, letter 39.]
+St Andrews, 1640.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 39.]
 
-=== CCCII. To my Lady #emph[KENMURE.] (40)
+=== 302. To my Lady #emph[KENMURE.] (40)
 
 MADAM.
 
@@ -118,9 +118,9 @@ Grace, mercy and peace be to your #emph[Ladyship.] I am heartily sorry that your
 
 #align(right)[Your Ladyship’s, in all respectful observance in Christ Jesus, S. R.]
 
-St Andrews#footnote[‡ In the first printing of the letters (1664), Part II, letter 40.]
+St Andrews#footnote[‡ In the first printing of the letters (1664), Part 2, letter 40.]
 
-=== CCCIII. For the right honorable My Lady BOYD
+=== 303. For the right honorable My Lady BOYD
 
 MADAM
 
@@ -130,9 +130,9 @@ I do not doubt that the debt of many more than ordinary favors to his Land lays 
 
 #align(right)[Yours in all respectful observance in Christ, S. R.]
 
-St Andrews.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 49.]
+St Andrews.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 49.]
 
-=== CCCIV. To JAMES MURRAY’S Wife
+=== 304. To JAMES MURRAY’S Wife
 
 My very dear and worthy Sister.
 
@@ -140,9 +140,9 @@ You are truly blessed in the Lord, however a sour World may frown and scowl on y
 
 #v(1em)
 
-#align(right)[Yours, S. R.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 51.]]
+#align(right)[Yours, S. R.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 51.]]
 
-=== CCCV. For the right honorable Lady, my Lady KENMURE.
+=== 305. For the right honorable Lady, my Lady KENMURE.
 
 MADAM.
 
@@ -152,9 +152,9 @@ I am a little troubled at your infirmity of body and health; I hope it is a real
 
 #align(right)[Yours in the Lord Jesus, S. R.]
 
-St Andrews, 24 July.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 54.]
+St Andrews, 24 July.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 54.]
 
-=== CCCVI. To MR. THOMAS WYLIE, Minister of Borgue.
+=== 306. To MR. THOMAS WYLIE, Minister of Borgue.
 
 REVEREND AND DEAR BROTHER
 
@@ -168,7 +168,7 @@ Grace be with you.
 
 St Andrews, #emph[20 October 1643].#footnote[‡ Not in the 1664 or 1675 printings; first printed in Bonar’s first edition (1863), which does not say where he found it.]
 
-=== CCCVII. To a Young Man in Anwoth.
+=== 307. To a Young Man in Anwoth.
 
 WORTHY SIR
 

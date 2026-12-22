@@ -1,6 +1,6 @@
-== Letters LXXXV–C
+== Letters 85–100
 
-=== LXXXV. To #emph[JOHN KENNEDY,] Bailie of Ayr. (89)
+=== 85. To #emph[JOHN KENNEDY,] Bailie of Ayr. (89)
 
 Worthy and well-beloved Brother.
 
@@ -10,9 +10,9 @@ Grace, mercy and peace be to you. I am still waiting to see what our Lord will d
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, January 6, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 89.]
+Aberdeen, January 6, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 89.]
 
-=== LXXXVI. To my Lord #emph[CRAIGHALL.] (171)
+=== 86. To my Lord #emph[CRAIGHALL.] (171)
 
 My Lord.
 
@@ -22,9 +22,9 @@ I received Mr. L.’s letter with your Lordship’s, and his learned thoughts on
 
 #align(right)[Yours in all obedience in Christ, S. R.]
 
-Aberdeen, January 24, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 171.]
+Aberdeen, January 24, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 171.]
 
-=== LXXXVII. #emph[To] ELIZABETH KENNEDY. (90)
+=== 87. #emph[To] ELIZABETH KENNEDY. (90)
 
 MADAM.
 
@@ -34,9 +34,9 @@ Grace, mercy and peace be to you. I have long had a purpose of writing to you, b
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 90.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 90.]
 
-=== LXXXVIII. #emph[To] JANET KENNEDY. (91)
+=== 88. #emph[To] JANET KENNEDY. (91)
 
 MADAM.
 
@@ -46,9 +46,9 @@ Grace, mercy and peace be to you. You are not a little obliged to his rich grace
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 91.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 91.]
 
-=== LXXXIX. To my well-beloved and reverend brother Mr. #emph[ROBERT BLAIR.] (88)
+=== 89. To my well-beloved and reverend brother Mr. #emph[ROBERT BLAIR.] (88)
 
 Reverend and dearly beloved Brother.
 
@@ -58,9 +58,9 @@ Grace, mercy and peace from God our father and from our Lord Jesus Christ be to 
 
 #align(right)[Your Brother and fellow prisoner, S. R.]
 
-Aberdeen, February 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 88.]
+Aberdeen, February 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 88.]
 
-=== XC. To his Reverend and dear Brother Mr. #emph[JOHN LIVINGSTONE.] (198)
+=== 90. To his Reverend and dear Brother Mr. #emph[JOHN LIVINGSTONE.] (198)
 
 My Reverend and dear Brother.
 
@@ -70,9 +70,9 @@ Grace, mercy and peace be to you. I long to hear from you, and to be refreshed w
 
 #align(right)[Your brother and fellow sufferer, S. R.]
 
-Aberdeen, February 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 198.]
+Aberdeen, February 7, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 198.]
 
-=== XCI. #emph[To Mr.] EPHRAIM MELVIN. (199)
+=== 91. #emph[To Mr.] EPHRAIM MELVIN. (199)
 
 Reverend and dear Brother.
 
@@ -82,9 +82,9 @@ I received your letter, and I am content with all my heart that our acquaintance
 
 #align(right)[Your Brother in Christ Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 199.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 199.]
 
-=== XCII. #emph[To] ROBERT GORDON #emph[of Knockbrex.] (108)
+=== 92. #emph[To] ROBERT GORDON #emph[of Knockbrex.] (108)
 
 My very worthy and dear Friend.
 
@@ -94,9 +94,9 @@ Grace, mercy and peace be to you. Though all Galloway should have forgotten me, 
 
 #align(right)[Your Brother in the Lord Jesus, S. R.]
 
-Aberdeen, February 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 108.]
+Aberdeen, February 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 108.]
 
-=== XCIII. To the honorable and truly noble lady, the #emph[VISCOUNTESS of KENMURE.] (7)
+=== 93. To the honorable and truly noble lady, the #emph[VISCOUNTESS of KENMURE.] (7)
 
 MADAM.
 
@@ -106,9 +106,9 @@ Grace, mercy and peace be to your Ladyship. I long to hear from you. I am here w
 
 #align(right)[Your Ladyship’s, in all obliged obedience in Christ, S. R.]
 
-Aberdeen, February 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 7.]
+Aberdeen, February 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 7.]
 
-=== XCIV. To the noble and Christian lady the #emph[VISCOUNTESS of KENMURE.] (8)
+=== 94. To the noble and Christian lady the #emph[VISCOUNTESS of KENMURE.] (8)
 
 MADAM.
 
@@ -118,9 +118,9 @@ Grace, mercy and peace be to you. I would not miss the opportunity to write to y
 
 #align(right)[Your Ladyship’s, in all duty in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 8.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 8.]
 
-=== XCV. To the right honorable and Christian Lady the #emph[VISCOUNTESS of KENMURE.] (9)
+=== 95. To the right honorable and Christian Lady the #emph[VISCOUNTESS of KENMURE.] (9)
 
 MADAM.
 
@@ -130,9 +130,9 @@ Grace, mercy and peace be to your Ladyship. I would not miss writing a line with
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 9.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 9.]
 
-=== XCVI. To the noble and Christian lady the #emph[VISCOUNTESS of KENMURE.] (10)
+=== 96. To the noble and Christian lady the #emph[VISCOUNTESS of KENMURE.] (10)
 
 MADAM.
 
@@ -142,9 +142,9 @@ Notwithstanding the great haste of the bearer, I would bless your Ladyship on pa
 
 #align(right)[Your Ladyship’s, in all obedience in Christ, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 10.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 10.]
 
-=== XCVII. #emph[To] ALEXANDER GORDON #emph[of Earlstoun.] (86)
+=== 97. #emph[To] ALEXANDER GORDON #emph[of Earlstoun.] (86)
 
 Much honored Sir.
 
@@ -154,9 +154,9 @@ Grace, mercy and peace be to you. I received your letter, which refreshed me. Ex
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 16 February 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 86.]
+Aberdeen, 16 February 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 86.]
 
-=== XCVIII. To the worthy and much honored Mr. #emph[ALEXANDER COLVILLE,] Of Blair. (96)
+=== 98. To the worthy and much honored Mr. #emph[ALEXANDER COLVILLE,] Of Blair. (96)
 
 Much honored Sir.
 
@@ -166,9 +166,9 @@ Grace, mercy and peace be to you. The bearer of this, Master R. F., is most kind
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 19 February 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 96.]
+Aberdeen, 19 February 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 96.]
 
-=== XCIX. To #emph[EARLSTOUN] Younger. (97)
+=== 99. To #emph[EARLSTOUN] Younger. (97)
 
 Honored and Dear Brother.
 
@@ -178,9 +178,9 @@ Grace, mercy and peace be to you. I received your letter, which refreshed my sou
 
 #align(right)[Yours and Christ’s prisoner, S. R.]
 
-Aberdeen, February 20, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 97.]
+Aberdeen, February 20, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 97.]
 
-=== C. To the Lady #emph[CARDONESS.] (169)
+=== 100. To the Lady #emph[CARDONESS.] (169)
 
 My dearly beloved and longed-for in the Lord.
 
@@ -190,4 +190,4 @@ Grace, mercy and peace be to you. I long to hear how your soul prospers, and how
 
 #align(right)[Your lawful and loving Pastor in his only, only Lord, S. R.]
 
-Aberdeen, February 20, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 169.]
+Aberdeen, February 20, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 169.]

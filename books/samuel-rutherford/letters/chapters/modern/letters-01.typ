@@ -1,6 +1,6 @@
-== Letters I–XV
+== Letters 1–15
 
-=== I. For MARION M’NAUGHT
+=== 1. For MARION M’NAUGHT
 
 Well-beloved and dear Sister
 
@@ -10,9 +10,9 @@ My love in Christ remembered. I have sent to you your daughter Grizel with Rober
 
 #align(right)[Yours in all power in the Lord Jesus, S. R.]
 
-Anwoth, June 6, 1624.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 1.]
+Anwoth, June 6, 1624.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 1.]
 
-=== II. To a Christian Gentlewoman. (3)
+=== 2. To a Christian Gentlewoman. (3)
 
 MADAM.
 
@@ -22,9 +22,9 @@ My love in Christ remembered to you. I was indeed sorrowful at my departure from
 
 #align(right)[Your loving and affectionate friend in the Lord Jesus, S. R.]
 
-Anwoth, April 23, 1628.#footnote[‡ In the first printing of the letters (1664), Part II, letter 3.]
+Anwoth, April 23, 1628.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 3.]
 
-=== III. To the Viscountess of Kenmure. (1)
+=== 3. To the Viscountess of Kenmure. (1)
 
 MADAM.
 
@@ -34,9 +34,9 @@ All dutiful obedience in the Lord remembered. I have heard of your Ladyship’s 
 
 #align(right)[Your Ladyship’s servant, in all dutiful obedience in Christ, S. R.]
 
-Anwoth, July 27, 1628.#footnote[‡ In the first printing of the letters (1664), Part II, letter 1.]
+Anwoth, July 27, 1628.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 1.]
 
-=== IV. To the elect and noble Lady my Lady Kenmure. (4)
+=== 4. To the elect and noble Lady my Lady Kenmure. (4)
 
 MADAM.
 
@@ -46,9 +46,9 @@ Saluting your #emph[Ladyship] with grace and mercy from God our Father and from 
 
 #align(right)[Yours in the Lord Jesus, in all dutiful obedience, S. R.]
 
-Anwoth, January 15, 1629.#footnote[‡ In the first printing of the letters (1664), Part II, letter 4.]
+Anwoth, January 15, 1629.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 4.]
 
-=== V. To my Lady #emph[KENMURE.] (5)
+=== 5. To my Lady #emph[KENMURE.] (5)
 
 MADAM.
 
@@ -58,9 +58,9 @@ Saluting you in Jesus Christ: to my grief I must bid you (it may be) farewell fo
 
 #align(right)[Your Ladyship’s, in all dutiful obedience in Christ, S. R.]
 
-Anwoth, September 14, 1629.#footnote[‡ In the first printing of the letters (1664), Part II, letter 5.]
+Anwoth, September 14, 1629.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 5.]
 
-=== VI. For MARION M’NAUGHT.
+=== 6. For MARION M’NAUGHT.
 
 Loving and dear Sister.
 
@@ -70,9 +70,9 @@ If ever you would do me a kindness, entreat the Lord for me now, when I am so co
 
 #align(right)[Yours in the Lord, S. R.]
 
-Anwoth, November 17, 1629.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 2.]
+Anwoth, November 17, 1629.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 2.]
 
-=== VII. To my Lady #emph[KENMURE.] (7)
+=== 7. To my Lady #emph[KENMURE.] (7)
 
 MADAM.
 
@@ -82,9 +82,9 @@ I have longed exceedingly to hear of your life and health, and growth in the gra
 
 #align(right)[Yours in the Lord, S. R.]
 
-Anwoth, February 1, 1630.#footnote[‡ In the first printing of the letters (1664), Part II, letter 7.]
+Anwoth, February 1, 1630.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 7.]
 
-=== VIII. For MARION M’NAUGHT.
+=== 8. For MARION M’NAUGHT.
 
 Madam.
 
@@ -94,9 +94,9 @@ My love in Jesus Christ remembered. I am in good health, honor to my Lord; but m
 
 #align(right)[Yours in his Lord, S. R.]
 
-Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 24.]
+Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 24.]
 
-=== IX. For MARION M’NAUGHT
+=== 9. For MARION M’NAUGHT
 
 Madam.
 
@@ -106,9 +106,9 @@ My love in Christ remembered. At the request of this bearer, whom I love, I thou
 
 #align(right)[Yours in our Christ, S. R.]
 
-Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 26.]
+Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 26.]
 
-=== X. For MARION M’NAUGHT
+=== 10. For MARION M’NAUGHT
 
 Well-beloved and dear Sister in Christ
 
@@ -118,9 +118,9 @@ I could not get an answer written to your letter until now, because of my wife�
 
 #align(right)[Yours in all power in Christ, S. R.]
 
-Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 19.]
+Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 19.]
 
-=== XI. To my Lady #emph[KENMURE.] (8)
+=== 11. To my Lady #emph[KENMURE.] (8)
 
 MADAM.
 
@@ -130,9 +130,9 @@ Grace, mercy and peace be multiplied upon you. I received your #emph[Ladyship’
 
 #align(right)[Your Ladyship’s, in all obedience, S. R.]
 
-Anwoth, 26 June 1630.#footnote[‡ In the first printing of the letters (1664), Part II, letter 8.]
+Anwoth, 26 June 1630.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 8.]
 
-=== XII. For MARION M’NAUGHT
+=== 12. For MARION M’NAUGHT
 
 Well-beloved and dear Sister
 
@@ -142,9 +142,9 @@ My love in the Lord Jesus remembered. I understand that you are still under the 
 
 #align(right)[Your Brother in Christ, S. R.]
 
-Anwoth, July 21, 1630.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 3.]
+Anwoth, July 21, 1630.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 3.]
 
-=== XIII. For MARION M’NAUGHT
+=== 13. For MARION M’NAUGHT
 
 Well-beloved Sister
 
@@ -154,9 +154,9 @@ I have been thinking, since my departure from you, of the pride and malice of yo
 
 #align(right)[Yours in Christ, S. R.]
 
-Anwoth, February 11, 1631.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 4.]
+Anwoth, February 11, 1631.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 4.]
 
-=== XIV. For MARION M’NAUGHT
+=== 14. For MARION M’NAUGHT
 
 Well-beloved in the Lord
 
@@ -166,9 +166,9 @@ You are not unacquainted with the day of our Communion. I therefore entreat the 
 
 #align(right)[Yours in the Lord forever, S. R.]
 
-Anwoth, May 7, 1631.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 5.]
+Anwoth, May 7, 1631.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 5.]
 
-=== XV. For MARION M’NAUGHT.
+=== 15. For MARION M’NAUGHT.
 
 Well-beloved Sister.
 
@@ -178,4 +178,4 @@ My love in Christ remembered. I have received a letter from Edinburgh, informing
 
 #align(right)[Yours in the Lord, S. R.]
 
-Anwoth, June 2, 1631.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 6.]
+Anwoth, June 2, 1631.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 6.]

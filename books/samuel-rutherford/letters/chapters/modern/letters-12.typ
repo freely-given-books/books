@@ -1,6 +1,6 @@
-== Letters CLXXXV–CXCVIII
+== Letters 185–198
 
-=== CLXXXV. #emph[To] MARION M’NAUGHT. (126)
+=== 185. #emph[To] MARION M’NAUGHT. (126)
 
 Dearly beloved in our Lord Jesus Christ.
 
@@ -10,9 +10,9 @@ Grace, mercy and peace be to you. Few know the heart of a stranger and prisoner.
 
 #align(right)[Yours in his sweet Lord and Master, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 126.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 126.]
 
-=== CLXXXVI. #emph[To] ROBERT STUART. (143)
+=== 186. #emph[To] ROBERT STUART. (143)
 
 My Very dear Brother.
 
@@ -22,9 +22,9 @@ Grace, mercy and peace be to you. You are heartily welcome to my world of suffer
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, June 17, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 143.]
+Aberdeen, June 17, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 143.]
 
-=== CLXXXVII. To the Lady #emph[GAITGIRTH.] (144)
+=== 187. To the Lady #emph[GAITGIRTH.] (144)
 
 MADAM.
 
@@ -34,9 +34,9 @@ Grace, mercy and peace be to you. I long to know how matters stand between Chris
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 144.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 144.]
 
-=== CLXXXVIII. #emph[To Mr.] JOHN FERGUSHILL. (145)
+=== 188. #emph[To Mr.] JOHN FERGUSHILL. (145)
 
 Reverend and Dear Brother.
 
@@ -46,9 +46,9 @@ Grace, mercy and peace be to you. My longings and desires for a sight of the new
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 145.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 145.]
 
-=== CLXXXIX. To #emph[JOHN STUART.] Provost of Ayr. (146)
+=== 189. To #emph[JOHN STUART.] Provost of Ayr. (146)
 
 Worthy Sir.
 
@@ -58,9 +58,9 @@ Grace, mercy and peace be to you. I long for the time when I shall see the beaut
 
 #align(right)[Yours in his sweetest Lord and Master, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 146.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 146.]
 
-=== CXC. #emph[To] CARSLUITH. (147)
+=== 190. #emph[To] CARSLUITH. (147)
 
 Much honored Sir.
 
@@ -70,9 +70,9 @@ I long to hear how your soul prospers. I earnestly desire you to examine how mat
 
 #align(right)[Your soul’s eternal well-wisher, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 147.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 147.]
 
-=== CXCI. #emph[To] CASSENCARIE. (148)
+=== 191. #emph[To] CASSENCARIE. (148)
 
 Much honored Sir.
 
@@ -82,9 +82,9 @@ Grace, mercy and peace be to you. I have been too long in writing to you. I am c
 
 #align(right)[Yours in his only Lord and Master, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 148.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 148.]
 
-=== CXCII. To the Lady #emph[CARDONESS.] (150)
+=== 192. To the Lady #emph[CARDONESS.] (150)
 
 MADAM.
 
@@ -94,9 +94,9 @@ I beseech you in the Lord Jesus, make more and more of Christ every day, and tes
 
 #align(right)[Your lawful and loving Pastor, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 150.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 150.]
 
-=== CXCIII. #emph[To] SIBYLLA MACADAM. (151)
+=== 193. #emph[To] SIBYLLA MACADAM. (151)
 
 MADAM.
 
@@ -106,9 +106,9 @@ Grace, mercy and peace be to you. I can bear witness in my bonds that Christ is 
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 151.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 151.]
 
-=== CXCIV. #emph[To Mr.] HUGH HENDERSON. (128)
+=== 194. #emph[To Mr.] HUGH HENDERSON. (128)
 
 Reverend and dear Brother.
 
@@ -118,9 +118,9 @@ Who knows but the wind may turn into the west again upon Christ and his desolate
 
 #align(right)[Yours in our Master and Lord, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 128.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 128.]
 
-=== CXCV. #emph[To the Lady] LARGIRIE. (129)
+=== 195. #emph[To the Lady] LARGIRIE. (129)
 
 MADAM.
 
@@ -130,9 +130,9 @@ Grace, mercy and peace be to you. I exhort you in the Lord to go on in your jour
 
 #align(right)[Yours in his only Lord and Master, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 129.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 129.]
 
-=== CXCVI. To #emph[EARLSTOUN] Younger (130)
+=== 196. To #emph[EARLSTOUN] Younger (130)
 
 Worthy and dearly beloved in the Lord.
 
@@ -142,9 +142,9 @@ Grace, mercy and peace be to you. I long to hear from you. I remain still a pris
 
 #align(right)[Yours in his and your Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 130.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 130.]
 
-=== CXCVII. #emph[To Mr.] WILLIAM DALGLEISH. (131)
+=== 197. #emph[To Mr.] WILLIAM DALGLEISH. (131)
 
 Reverend and dear Brother.
 
@@ -154,9 +154,9 @@ Grace, mercy and peace be to you. I received your letter. I bless our high and o
 
 #align(right)[Your affectionate Brother and Christ’s prisoner, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 131.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 131.]
 
-=== CXCVIII. To the Laird of #emph[CALLY.] (132)
+=== 198. To the Laird of #emph[CALLY.] (132)
 
 Much honored Sir.
 
@@ -166,4 +166,4 @@ Grace, mercy and peace be to you. I long to hear how your soul prospers. I have 
 
 #align(right)[Yours in his sweetest Lord and Master, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 132.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 132.]

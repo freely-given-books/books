@@ -1,6 +1,6 @@
-== Letters LXIX–LXXXIV
+== Letters 69–84
 
-=== LXIX. To the Noble and Christian Lady the #emph[VISCOUNTESS of KENMURE.] (5)
+=== 69. To the Noble and Christian Lady the #emph[VISCOUNTESS of KENMURE.] (5)
 
 My very Honorable and dear Lady
 
@@ -10,9 +10,9 @@ Grace, mercy and peace be to you. I cannot forget your Ladyship and that sweet c
 
 #align(right)[Yours in all dutiful obedience in his only Lord Jesus, S. R.]
 
-Aberdeen, November 22, 1636.#footnote[‡ In the first printing of the letters (1664), Part I, letter 5.]
+Aberdeen, November 22, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 5.]
 
-=== LXX. To the right honorable and Christian Lady, my Lady #emph[VISCOUNTESS of KENMURE.] (6)
+=== 70. To the right honorable and Christian Lady, my Lady #emph[VISCOUNTESS of KENMURE.] (6)
 
 MADAM.
 
@@ -20,9 +20,9 @@ Grace, mercy and peace be to you. I received your Ladyship’s letter; it refres
 
 #v(1em)
 
-#align(right)[Yours, at Aberdeen, the prisoner of Christ, S. R.#footnote[‡ In the first printing of the letters (1664), Part I, letter 6.]]
+#align(right)[Yours, at Aberdeen, the prisoner of Christ, S. R.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 6.]]
 
-=== LXXI. To Mr. #emph[HUGH MACKAIL.] (162)
+=== 71. To Mr. #emph[HUGH MACKAIL.] (162)
 
 Reverend and dear Brother.
 
@@ -32,9 +32,9 @@ I thank you for your letter. I cannot but show you that, as I never expected any
 
 #align(right)[Your Brother and Christ’s prisoner, S. R.]
 
-Aberdeen, November 22, 1636.#footnote[‡ In the first printing of the letters (1664), Part I, letter 162.]
+Aberdeen, November 22, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 162.]
 
-=== LXXII. To #emph[WILLIAM GORDON] of Roberton. (186)
+=== 72. To #emph[WILLIAM GORDON] of Roberton. (186)
 
 Dear Brother.
 
@@ -44,9 +44,9 @@ Grace, mercy and peace be to you. As often as I think of our case in our soldier
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1636.#footnote[‡ In the first printing of the letters (1664), Part I, letter 186.]
+Aberdeen, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 186.]
 
-=== LXXIII. To #emph[EARLSTOUN ELDER.] Rev 12:11. “They have conquered the Dragon by the blood of the Lamb and by the word of their testimony. And they did not love their lives so as to shy away from death.” (165)
+=== 73. To #emph[EARLSTOUN ELDER.] Rev 12:11. “They have conquered the Dragon by the blood of the Lamb and by the word of their testimony. And they did not love their lives so as to shy away from death.” (165)
 
 Much honored Sir.
 
@@ -56,9 +56,9 @@ Grace, mercy and peace be to you. I long to see you on paper and to be refreshed
 
 #align(right)[Yours in his only, only Lord Jesus, S. R.]
 
-Aberdeen, December 30, 1636.#footnote[‡ In the first printing of the letters (1664), Part I, letter 165.]
+Aberdeen, December 30, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 165.]
 
-=== LXXIV. To the Lady #emph[CULROSS.] Rev 7:14. “These are the ones who have come out of the great tribulation; they have washed their robes and made them white in the blood of the Lamb.” (168)
+=== 74. To the Lady #emph[CULROSS.] Rev 7:14. “These are the ones who have come out of the great tribulation; they have washed their robes and made them white in the blood of the Lamb.” (168)
 
 MADAM.
 
@@ -68,9 +68,9 @@ Grace, mercy and peace be multiplied to you. I greatly long to be refreshed with
 
 #align(right)[Yours in his dearest and only, only Lord Jesus, S. R.]
 
-Aberdeen, December 30, 1636.#footnote[‡ In the first printing of the letters (1664), Part I, letter 168.]
+Aberdeen, December 30, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 168.]
 
-=== LXXV. To #emph[JOHN KENNEDY] Bailie of Ayr. (46)
+=== 75. To #emph[JOHN KENNEDY] Bailie of Ayr. (46)
 
 Worthy and Dear Brother.
 
@@ -80,9 +80,9 @@ Grace, mercy and peace be to you. I long to see you on paper in this northern wo
 
 #align(right)[Yours in his only #emph[Lord] Jesus, S. R.]
 
-Aberdeen, January 1, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 46.]
+Aberdeen, January 1, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 46.]
 
-=== LXXVI. To #emph[ROBERT GORDON] of Knockbrex. (87)
+=== 76. To #emph[ROBERT GORDON] of Knockbrex. (87)
 
 My Dear Brother.
 
@@ -92,9 +92,9 @@ Grace, mercy and peace be multiplied to you. I am almost growing weary, indeed w
 
 #align(right)[Your own Brother and Christ’s Prisoner, S. R.]
 
-Aberdeen, January 1, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 87.]
+Aberdeen, January 1, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 87.]
 
-=== LXXVII. To my Lady Boyd. (20)
+=== 77. To my Lady Boyd. (20)
 
 MADAM.
 
@@ -104,9 +104,9 @@ Grace, mercy and peace be to you. The Lord has brought me to Aberdeen, where I s
 
 #align(right)[Your Ladyship’s, in his sweetest Lord Jesus, S. R.]
 
-Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part I, letter 20.]
+Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 20.]
 
-=== LXXVIII. To my Lord #emph[BOYD.] (134)
+=== 78. To my Lord #emph[BOYD.] (134)
 
 My very honorable and good Lord.
 
@@ -116,9 +116,9 @@ Grace, mercy and peace be to your #emph[Lordship.] Out of the worthy report that
 
 #align(right)[Your Lordship’s, in all respectful obedience in Christ, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 134.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 134.]
 
-=== LXXIX. #emph[To] MARGARET BALLANTINE. (47)
+=== 79. #emph[To] MARGARET BALLANTINE. (47)
 
 MADAM.
 
@@ -128,9 +128,9 @@ Grace, mercy and peace be to you. It is more than time that I should have writte
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 47.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 47.]
 
-=== LXXX. For MARION M’NAUGHT.
+=== 80. For MARION M’NAUGHT.
 
 My dearly beloved Sister.
 
@@ -140,9 +140,9 @@ Grace, mercy and peace to you. I complain that Galloway is not kind to me in pap
 
 #align(right)[Yours in the Lord, S. R.]
 
-Aberdeen, January 3, 1637.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 42.]
+Aberdeen, January 3, 1637.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 42.]
 
-=== LXXXI. #emph[To Mr.] JOHN MEINE. (139)
+=== 81. #emph[To Mr.] JOHN MEINE. (139)
 
 Worthy and dear Brother.
 
@@ -152,9 +152,9 @@ Grace, mercy and peace be to you. I have been too long in answering your letter,
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, January 5, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 139.]
+Aberdeen, January 5, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 139.]
 
-=== LXXXII. To #emph[CARDONESS] Elder. (140)
+=== 82. To #emph[CARDONESS] Elder. (140)
 
 Much honored Sir.
 
@@ -164,9 +164,9 @@ Grace, mercy and peace be to you. I have longed to hear from you, and to know th
 
 #align(right)[Your lawful and loving Pastor, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 140.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 140.]
 
-=== LXXXIII. To the Earl of #emph[LOTHIAN.] (141)
+=== 83. To the Earl of #emph[LOTHIAN.] (141)
 
 Right honorable and my very worthy and Noble Lord.
 
@@ -176,9 +176,9 @@ Out of the honorable and good report that I hear of your #emph[Lordship’s] goo
 
 #align(right)[Your Lordship’s, in all respectful obedience in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 141.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 141.]
 
-=== LXXXIV. #emph[To] JEAN BROWN. (142)
+=== 84. #emph[To] JEAN BROWN. (142)
 
 MADAM.
 
@@ -188,4 +188,4 @@ Grace, mercy and peace be to you. I long to hear how your soul prospers. I earne
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 142.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 142.]

@@ -8,5 +8,5 @@
   edition: [Modern English],
   volume: "I",
   epigraph-text: [His cross is the sweetest burden that I ever bore. It is such a burden as wings are to a bird, or sails to a ship, to carry me forward to my harbor.],
-  epigraph-source: [Letter CXXXIV, Aberdeen, 1637],
+  epigraph-source: [Letter 134, Aberdeen, 1637],
 )

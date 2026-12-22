@@ -1,6 +1,6 @@
-== Letters CCCVIII–CCCXXV
+== Letters 308–325
 
-=== CCCVIII. For the right honorable, my Lady Viscountess of Kenmure
+=== 308. For the right honorable, my Lady Viscountess of Kenmure
 
 MADAM.
 
@@ -10,9 +10,9 @@ Grace, mercy and peace to you. I am glad to hear that your Ladyship is in any to
 
 #align(right)[Your Ladyship’s, in all obedience in Christ, S. R.]
 
-London, March 4, 1644.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 52.]
+London, March 4, 1644.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 52.]
 
-=== CCCIX. For the right honorable, my Lady BOYD
+=== 309. For the right honorable, my Lady BOYD
 
 MADAM.
 
@@ -22,9 +22,9 @@ Grace, mercy and peace to you. I received your letter on May 19. We are here deb
 
 #align(right)[Yours in all obedience in God, S. R.]
 
-London, 25 May.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 53.]
+London, 25 May.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 53.]
 
-=== CCCX. To Mistress #emph[TAYLOR.] (41)
+=== 310. To Mistress #emph[TAYLOR.] (41)
 
 MADAM.
 
@@ -34,9 +34,9 @@ Grace, mercy and peace be to you. Though I have no worldly relation to you or ac
 
 #align(right)[Your Brother and Well-wisher, S. R.]
 
-London, 1645.#footnote[‡ In the first printing of the letters (1664), Part II, letter 41.]
+London, 1645.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 41.]
 
-=== CCCXI. #emph[To] BARBARA HAMILTON. (42)
+=== 311. #emph[To] BARBARA HAMILTON. (42)
 
 Worthy Friend.
 
@@ -46,9 +46,9 @@ Grace be to you. I write to you unwillingly of what God has done concerning your
 
 #align(right)[Yours in his Lord and Master, S. R.]
 
-London, October 15, 1645.#footnote[‡ In the first printing of the letters (1664), Part II, letter 42.]
+London, October 15, 1645.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 42.]
 
-=== CCCXII. To Mistress #emph[HUME.] (43)
+=== 312. To Mistress #emph[HUME.] (43)
 
 Loving Sister.
 
@@ -58,9 +58,9 @@ Grace, mercy and peace be to you. If you have anything better than the husband o
 
 #align(right)[Your sympathizing Brother, S. R.]
 
-London, October 15, 1645.#footnote[‡ In the first printing of the letters (1664), Part II, letter 43.]
+London, October 15, 1645.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 43.]
 
-=== CCCXIII. To the Viscountess of #emph[KENMURE.] (45)
+=== 313. To the Viscountess of #emph[KENMURE.] (45)
 
 MADAM.
 
@@ -70,9 +70,9 @@ Grace, mercy and peace be to your #emph[Ladyship.] Though Christ loses no time, 
 
 #align(right)[Your Ladyship’s, in all obedience in Christ, S. R.]
 
-London, October 16, 1645.#footnote[‡ In the first printing of the letters (1664), Part II, letter 45.]
+London, October 16, 1645.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 45.]
 
-=== CCCXIV. #emph[To] BARBARA HAMILTON. (44)
+=== 314. #emph[To] BARBARA HAMILTON. (44)
 
 Loving Sister.
 
@@ -82,9 +82,9 @@ Grace, mercy and peace be to you. I have heard with grief that #emph[Newcastle] 
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-London, November 15, 1645.#footnote[‡ In the first printing of the letters (1664), Part II, letter 44.]
+London, November 15, 1645.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 44.]
 
-=== CCCXV. To a Christian friend upon the death of his wife. (46)
+=== 315. To a Christian friend upon the death of his wife. (46)
 
 Worthy friend.
 
@@ -94,9 +94,9 @@ I desire to suffer with you in the loss of a loving and good wife, now gone befo
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-London, 1645.#footnote[‡ In the first printing of the letters (1664), Part II, letter 46.]
+London, 1645.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 46.]
 
-=== CCCXVI. To a Christian Brother. (47)
+=== 316. To a Christian Brother. (47)
 
 Reverend and beloved in the Lord.
 
@@ -106,9 +106,9 @@ It may be that I have been too long silent, but I hope you will not put it down 
 
 #align(right)[Yours in Christ Jesus, S. R.]
 
-London, January 6, 1646.#footnote[‡ In the first printing of the letters (1664), Part II, letter 47.]
+London, January 6, 1646.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 47.]
 
-=== CCCXVII. To a Christian Gentlewoman. (48)
+=== 317. To a Christian Gentlewoman. (48)
 
 MADAM.
 
@@ -118,9 +118,9 @@ Grace, mercy and peace be to you. If Death, which is before you and us all, were
 
 #align(right)[Your Brother in his own Lord Jesus, S. R.]
 
-London, January 9, 1646.#footnote[‡ In the first printing of the letters (1664), Part II, letter 48.]
+London, January 9, 1646.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 48.]
 
-=== CCCXVIII. To my Lady #emph[KENMURE.] (49)
+=== 318. To my Lady #emph[KENMURE.] (49)
 
 MADAM.
 
@@ -130,9 +130,9 @@ Grace, mercy and peace be to you. It is the least of the princely and royal boun
 
 #align(right)[Your Ladyship’s, in Jesus Christ, S. R.]
 
-London, January 26, 1646#footnote[‡ In the first printing of the letters (1664), Part II, letter 49.]
+London, January 26, 1646#footnote[‡ In the first printing of the letters (1664), Part 2, letter 49.]
 
-=== CCCXIX. To Mr. #emph[J. G.] (50)
+=== 319. To Mr. #emph[J. G.] (50)
 
 Reverend and dear Brother
 
@@ -142,9 +142,9 @@ I shall with my soul desire the peace of these kingdoms, and I do believe it wil
 
 #align(right)[Your Brother in Jesus Christ, S. R.]
 
-London, January 30, 1646.#footnote[‡ In the first printing of the letters (1664), Part II, letter 50.]
+London, January 30, 1646.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 50.]
 
-=== CCCXX. To my Lady #emph[KENMURE.] (51)
+=== 320. To my Lady #emph[KENMURE.] (51)
 
 MADAM.
 
@@ -154,9 +154,9 @@ It is too likely that the Lord’s controversy with these two nations is only no
 
 #align(right)[Your Ladyship’s, in his sweet Lord, S. R.]
 
-London, February 16, 1646.#footnote[‡ In the first printing of the letters (1664), Part II, letter 51.]
+London, February 16, 1646.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 51.]
 
-=== CCCXXI. To the Lady #emph[ARDROSS.] (52)
+=== 321. To the Lady #emph[ARDROSS.] (52)
 
 MADAM.
 
@@ -166,9 +166,9 @@ Grace, mercy and peace be to you. It has seemed good (as I hear) to him who has 
 
 #align(right)[MADAM. Your Ladyship’s, in all respectful obedience in the Lord, S. R.]
 
-London, February 24, 1646.#footnote[‡ In the first printing of the letters (1664), Part II, letter 52.]
+London, February 24, 1646.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 52.]
 
-=== CCCXXII. #emph[To] M. O. (53)
+=== 322. #emph[To] M. O. (53)
 
 Sir.
 
@@ -178,9 +178,9 @@ I can write nothing for the present concerning these times (whatever others may 
 
 #align(right)[Your friend in the Lord Jesus, S. R.]
 
-London, April 17, 1646.#footnote[‡ In the first printing of the letters (1664), Part II, letter 53.]
+London, April 17, 1646.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 53.]
 
-=== CCCXXIII. To #emph[EARLSTOUN] Elder. (54)
+=== 323. To #emph[EARLSTOUN] Elder. (54)
 
 Sir.
 
@@ -190,9 +190,9 @@ I know you learned long ago, before I knew anything of Christ, that if we had th
 
 #align(right)[Your friend and servant in Christ Jesus, S. R.]
 
-London, May 15, 1646.#footnote[‡ In the first printing of the letters (1664), Part II, letter 54.]
+London, May 15, 1646.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 54.]
 
-=== CCCXXIV. To his reverend and worthy Brother Mr. #emph[G. GILLESPIE.] (55)
+=== 324. To his reverend and worthy Brother Mr. #emph[G. GILLESPIE.] (55)
 
 Reverend and dear Brother.
 
@@ -202,9 +202,9 @@ I cannot speak to you. The way you know; the passage is free and not stopped; th
 
 #align(right)[Your loving and afflicted Brother, S. R.]
 
-St Andrews, September 27, 1648.#footnote[‡ In the first printing of the letters (1664), Part II, letter 55.]
+St Andrews, September 27, 1648.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 55.]
 
-=== CCCXXV. To SIR JAMES STEWART, Lord Provost of Edinburgh.
+=== 325. To SIR JAMES STEWART, Lord Provost of Edinburgh.
 
 Right honorable
 

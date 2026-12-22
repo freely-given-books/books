@@ -1,6 +1,6 @@
-== Letters CXXI–CXLVII
+== Letters 121–147
 
-=== CXXI. #emph[To] WILLIAM HALLIDAY. (23)
+=== 121. #emph[To] WILLIAM HALLIDAY. (23)
 
 Loving friend.
 
@@ -10,9 +10,9 @@ I received your letter. I wish you would take pains for salvation. Mistaken grac
 
 #align(right)[Yours in Christ Jesus, S. R.]
 
-Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part I, letter 23.]
+Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 23.]
 
-=== CXXII. To a Gentlewoman after the Death of her Husband. (24)
+=== 122. To a Gentlewoman after the Death of her Husband. (24)
 
 Dear and loving sister, I know you are setting your mind on your sweet country, and not taking your inn (the place of your banishment) for your home. This life is not worthy to be the thatch or outer wall of your Lord Jesus’ paradise, which he sweated for on your behalf, and which he keeps for you. Short, and frail, and half-blind would our hope be, if it could not look over the water to our best heritage, and if it stayed only at home about the doors of our clay house. I do not marvel, my dear sister, that you complain that you come short of your old wrestlings which you had for a blessing, and that now you do not find it so. Children are paid to learn their lesson only when they first go to school; and it is enough that those who run a race see the gold only at the starting place. Possibly they see little more of it, or nothing at all, until they reach the end of the course and get the gold in the palm of their hand. Our Lord makes delicacies and dainties of his sweet presence and love-visits to his own; but Christ’s love under a veil is love. If you get Christ, although not in the sweet and pleasant way you would have him, it is enough; for the well-beloved does not come our way, he must choose his own way himself. As for worldly things, seeing they are meadows and fair flowers in your way to heaven, a smell in passing is enough. He who would reckon and count all the stones in his way, in a journey of three or four hundred miles, and write up in his account book all the herbs and flowers growing in his way, might come short of his journey. You cannot stop, in your inch of time, to lose your day (seeing you are in haste, and the night and your afternoon will not wait for you) in setting your heart on this vain world. It would be your wisdom to read your account book, and to have your business ready for the time you come to death’s water-side. I know your lodging is taken; your forerunner, Christ, has not forgotten that; and therefore you must set yourself to your #emph[one thing,] which you cannot well do without. In that our Lord took your husband to himself, I know it was so that he might make room for himself. He cuts off your love for created things, that you might learn that God only is the rightful owner of your love. Sorrow, loss, sadness, death are the worst things that are, except sin; but Christ knows well what to make of them, and can put his own in debt to the cross, so that we shall be obliged to affliction, and thank God who taught us to make our acquaintance with such a rough companion, who can haul us to Christ. You must learn to make evils your great good, and to spin out comforts, peace, joy and communion with Christ out of your troubles, which are Christ’s wooers sent to speak for you to himself. It is easy to get good words and a comforting message from our Lord, even from such rough sergeants as various trials. Thanks to God for crosses! When we count and reckon our losses in seeking God, we find godliness is great gain. Great partners in a shipful of gold are glad to see the ship come to the harbor: surely we and our Lord Jesus together have a shipful of gold coming home, and our gold is in that ship. Some are so in love (or rather in lust) with this life that they sell their share of the ship for a little thing. I would counsel you to buy hope, but not to sell it, and do not give away your crosses for nothing. The inside of Christ’s cross is white and joyful, and the far end of the black cross is a fair and glorious heaven of ease. And seeing Christ has fastened heaven to the far end of the cross, and he will not loose the knot himself, and no one else can (for when Christ ties a knot, all the world cannot loose it), let us then count it exceeding joy when we fall into various trials. Thus, commending you to the tender mercy and grace of our Lord, I remain.
 
@@ -20,9 +20,9 @@ Dear and loving sister, I know you are setting your mind on your sweet country, 
 
 #align(right)[Your Loving Brother, S. R.]
 
-Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part I, letter 24.]
+Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 24.]
 
-=== CXXIII. To #emph[JOHN GORDON] Of Cardoness, Younger. (25)
+=== 123. To #emph[JOHN GORDON] Of Cardoness, Younger. (25)
 
 Honored and Dear Brother.
 
@@ -32,9 +32,9 @@ I wrote to you lately; multitudes of letters burden me now. I am refreshed by yo
 
 #align(right)[Your Loving Pastor, S. R.]
 
-Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part I, letter 25.]
+Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 25.]
 
-=== CXXIV. To #emph[JOHN GORDON,] Of Cardoness, elder. (26)
+=== 124. To #emph[JOHN GORDON,] Of Cardoness, elder. (26)
 
 Honorable and dearest in the Lord. Your letter has refreshed my soul. My joy is fulfilled if Christ and you are fast together: you are my joy and my crown. You know I have recommended his love to you. I defy the world, Satan, and sin. His love has neither brim nor bottom in it. My dearest in Christ, I write my soul’s desire to you: heaven is not at the next door. I find Christianity a hard task; set to it in your evening. We would all keep both Christ and our right eye, our right hand and foot; but it will not be so with us. I beseech you, by the mercies of God and by your appearing before Christ, look over Christ’s account book and your own together, and compare them. Give the remnant of your time to your soul. This great idol-god, the world, will be lying in white ashes in the day of your appearing; and why should night-dreams and day-shadows and water-froth and May-flowers run away with your heart? When we come to the water-side, and black death’s river brink, and put our foot in the boat, we shall laugh at our folly. Sir, I recommend you to the thoughts of death, and how you would wish your soul to be when you shall lie cold, blue, ill-smelling clay. As for any hireling being intruded, I, being the King’s prisoner, cannot say much; but as God’s minister I desire you to read Acts 1:15, 16, to the end, and Acts 6:2, 3, 4, 5, and you shall find that God’s people should have a voice in choosing church rulers and teachers. I shall be sorry if you willingly give way to his unlawful intrusion upon my labors. The only wise God direct you. God’s grace be with you.
 
@@ -42,9 +42,9 @@ Honorable and dearest in the Lord. Your letter has refreshed my soul. My joy is 
 
 #align(right)[Your loving Pastor, S. R.]
 
-Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part I, letter 26.]
+Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 26.]
 
-=== CXXV. To the Lady Forret (30)
+=== 125. To the Lady Forret (30)
 
 Worthy Madam.
 
@@ -54,9 +54,9 @@ Grace, mercy and peace be to you. I long to hear from you. I hear Christ has bee
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, March 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 30.]
+Aberdeen, March 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 30.]
 
-=== CXXVI. For MARION M’NAUGHT.
+=== 126. For MARION M’NAUGHT.
 
 Loving and dear Sister
 
@@ -66,9 +66,9 @@ Grace, mercy and peace be to you. Your letter has refreshed my soul. You shall n
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, March 11, 1637.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 43.]
+Aberdeen, March 11, 1637.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 43.]
 
-=== CXXVII. #emph[To] JOHN CARSEN. (178)
+=== 127. #emph[To] JOHN CARSEN. (178)
 
 My well-beloved and dear friend.
 
@@ -78,9 +78,9 @@ Not everyone seeks God, and far fewer find him, because they seek amiss. He is t
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, March 11, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 178.]
+Aberdeen, March 11, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 178.]
 
-=== CXXVIII. To the Earl of Cassillis. (42)
+=== 128. To the Earl of Cassillis. (42)
 
 My very Noble and honorable Lord.
 
@@ -90,9 +90,9 @@ I make bold (out of the honorable and Christian report I hear of your Lordship, 
 
 #align(right)[Your Lordship’s obliged servant, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 42.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 42.]
 
-=== CXXIX. To #emph[ROBERT GORDON] Bailie of Ayr. (44)
+=== 129. To #emph[ROBERT GORDON] Bailie of Ayr. (44)
 
 Worthy Sir.
 
@@ -102,9 +102,9 @@ Grace, mercy and peace be to you. I long to hear from you on paper. Remember you
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 44.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 44.]
 
-=== CXXX. To #emph[JOHN KENNEDY,] Bailie of Ayr. (45)
+=== 130. To #emph[JOHN KENNEDY,] Bailie of Ayr. (45)
 
 Grace, mercy and peace be to you. Your not writing to me cannot hold me back from remembering you now and then, so that at least you may be a witness and a third man, to behold on paper what is between Christ and me. I was in his eyes like a young orphan, lacking known parents, cast out in the open fields; either Christ had to take me up and bring me home to his house and fireside, or else I would have died in the fields. And now I am so at home with Christ’s love that I think the house mine, and the master of the house mine also. Christ did not ask, when he began to love me, whether I was fair, or black and sunburnt. Love takes what it may have. He loved me before this time, I know; but now I have the flower of his love. His love has come to a fair bloom, like a young rose opened up out of the green leaves, and it casts a strong and fragrant smell. I lack nothing but ways of expressing Christ’s love. A full vessel must have a vent. O if I could smoke out and cast out coals to make a fire in many breasts of this land! Oh, it is a pity that there were not many imprisoned for Christ, for no other purpose but to write books and love-songs of the love of Christ. This love would keep all the created tongues of men and angels at work, and busy night and day, speaking of it. Alas, I can speak nothing of it, but only wonder at three things in his love. First, #emph[Freedom.] O that lumps of sin should get such love for nothing! Secondly, the #emph[Sweetness] of his love. I give up trying either to speak or write of it, but those who feel it may better bear witness what it is. But it is so sweet that, next to Christ himself, nothing can match it. Indeed, I think a soul could live eternally blessed only on Christ’s love, and feed on no other thing. Yes, when Christ in love gives a blow, it does a soul good, and it is a kind of comfort and joy to it to get a cuff from the lovely, sweet and soft hand of Jesus. And thirdly, what power and strength is in his love! I am persuaded it can climb a steep hill with hell upon its back, and swim through the water and not drown, and sing in the fire and find no pain, and triumph in losses, prisons, sorrows, exile, disgrace, and laugh and rejoice in death. O for a year’s lease of the sense of his love without a cloud, to test what Christ is! O for the coming of the bridegroom! Oh, when will I see the bridegroom and the bride meet in the clouds and kiss each other! Oh, when will we get our day, and our hearts full of that love! Oh, if it were lawful to complain of the famine and lack of that love, of the immediate vision of God! O time, time, how you torment the souls of those who would be swallowed up by Christ’s love, because you move so slowly! Oh, if he would pity a poor prisoner, and blow love upon me, and give a prisoner a taste or draught of that surpassing sweetness (which is glory, as it were, begun), to be a confirmation that Christ and I shall have our fill of each other forever! Come here, O love of Christ, that I may once kiss you before I die! What would I not give to have the time that lies between Christ and me taken out of the way, that we might once meet! I cannot think but that at the first sight I shall have of that most lovely and fairest face, love will come out of his two eyes and fill me with astonishment. I would only desire to stand at the outer side of the gates of the new Jerusalem, and look through a hole in the door and see Christ’s face. A borrowed vision in this life would be my borrowed and begun heaven, until the long, long-looked-for day dawns. It is not for nothing that it is said, Col 1:27, “Christ in you#super[+], the hope of glory.” I will be content with no pledge of heaven but Christ himself; for Christ possessed by faith here is young heaven, and glory in the bud. If I had that pledge, I would endure being outlawed for debt and hell both before I gave it back. All we have here is scarcely the picture of glory. Should not we young children long and look for the expiring of our minority? It would be good to be daily begging presents and love-gifts, and the bridegroom’s favors; and if we can do no more, to seek crumbs and hungry dinners of Christ’s love, to keep the taste of heaven in our mouths until supper time. I know it is far into the afternoon, and near the marriage supper of the Lamb; the table is already laid. O well-beloved, run, run fast! O fair day, when will you dawn! O shadows, flee away! I think hope and love, woven through each other, make our absence from Christ a spiritual torment. It is a pain to wait; but hope that does not put us to shame swallows up that pain. It is not unkindness that keeps Christ and us so long apart. What can I say to Christ’s love? I think more than I can say. To consider that when my Lord Jesus may take the air (if I may so speak) and go out, yet he will be confined and keep the prison with me! But in all this sweet communion with him, what am I to be thanked for? For I am only a sufferer. Whether I will or not, he will be kind to me, as if he had defied my guiltiness to make him unkind; so he bears his love in upon me. Here I die with wondering that justice does not hinder love; for there are none in hell or out of hell more unworthy of Christ’s love. Shame may confound me and frighten me from ever holding up my black mouth to receive one of Christ’s undeserved kisses. If my inner side were turned out, and all men saw my vileness, they would say to me, “It is a shame for you to stand still while Christ kisses you and embraces you.” It would seem more fitting for me to run away from his love, as ashamed at my own unworthiness. No, I may be ashamed to take heaven, who have so highly provoked my Lord Jesus. But seeing Christ’s love will shame me, I am content to be shamed. My desire is that my Lord would give me broader and deeper thoughts, to feed myself with wondering at his love. I wish I could weigh it, but I have no balance for it. When I have worn my tongue to the stump in praising Christ, I have done nothing to him. I must let him alone, for my withered arms will not go around his high, wide, long and broad love. What remains then, but that my debt to the love of Christ lie unpaid for all eternity? All who are in heaven are black-shamed by his love as well as I; we must all be bankrupts together, and the blessing of that houseful, or heavenful, of bankrupts shall rest forever upon him. Oh, if this land and nation would come and stand beside his inconceivable and glorious perfections, and look in, and love, and wonder, and adore! Would to God I could bring in many lovers to Christ’s house! But this nation has forsaken the fountain of living waters. Lord, do not cast water on Scotland’s coal. Woe, woe will be to this land, because of the day of the Lord’s fierce anger that is coming so fast. Grace be with you.
 
@@ -112,9 +112,9 @@ Grace, mercy and peace be to you. Your not writing to me cannot hold me back fro
 
 #align(right)[Your affectionate Brother in our Lord Jesus, S. R.]
 
-Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part I, letter 45.]
+Aberdeen.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 45.]
 
-=== CXXXI. #emph[To] JEAN BROWN. (57)
+=== 131. #emph[To] JEAN BROWN. (57)
 
 MADAM.
 
@@ -124,9 +124,9 @@ Grace, mercy and peace be to you. I am glad that you go on at Christ’s back in
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 57.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 57.]
 
-=== CXXXII. #emph[To] JEAN MACMILLAN. (58)
+=== 132. #emph[To] JEAN MACMILLAN. (58)
 
 Loving Sister.
 
@@ -136,9 +136,9 @@ Grace, mercy and peace be to you. I cannot come to you to give you my counsel, a
 
 #align(right)[Your loving Pastor, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 58.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 58.]
 
-=== CXXXIII. To the Lady Busbie. (59)
+=== 133. To the Lady Busbie. (59)
 
 MADAM.
 
@@ -148,9 +148,9 @@ Grace, mercy and peace be to you. I am glad to hear that Christ and you are one,
 
 #align(right)[Yours in our Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 59.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 59.]
 
-=== CXXXIV. To #emph[JOHN EWART] Bailie of Kirkcudbright. (94)
+=== 134. To #emph[JOHN EWART] Bailie of Kirkcudbright. (94)
 
 My very worthy and dear Friend.
 
@@ -160,9 +160,9 @@ I cannot but most kindly thank you for the expressions of your love: your love a
 
 #align(right)[Yours in his only Lord Jesus, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 94.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 94.]
 
-=== CXXXV. To #emph[WILLIAM FULLERTON.] Provost of Kirkcudbright. (95)
+=== 135. To #emph[WILLIAM FULLERTON.] Provost of Kirkcudbright. (95)
 
 Much honored Sir.
 
@@ -172,9 +172,9 @@ Grace, mercy and peace be to you. I am obliged to your love in God. I beseech yo
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 95.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 95.]
 
-=== CXXXVI. #emph[To] ROBERT GLENDINNING (98)
+=== 136. #emph[To] ROBERT GLENDINNING (98)
 
 My Dear Friend
 
@@ -184,9 +184,9 @@ Grace, mercy and peace be to you. I thank you most kindly for your care of me, a
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 98.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 98.]
 
-=== CXXXVII. #emph[To] WILLIAM GLENDINNING. (99)
+=== 137. #emph[To] WILLIAM GLENDINNING. (99)
 
 Well-beloved and dear Brother.
 
@@ -196,9 +196,9 @@ Grace, mercy and peace be to you. I thank you most kindly for your care and love
 
 #align(right)[Yours in his only Lord Jesus, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 99.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 99.]
 
-=== CXXXVIII. #emph[To Mr.] HUGH HENDERSON. (104)
+=== 138. #emph[To Mr.] HUGH HENDERSON. (104)
 
 My reverend and dear Brother.
 
@@ -208,9 +208,9 @@ I hear that you bear about with you the marks of Christ’s dying, and that your
 
 #align(right)[Your Brother in his sweet Lord Jesus, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 104.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 104.]
 
-=== CXXXIX. To my Lord #emph[BALMERINO.] (109)
+=== 139. To my Lord #emph[BALMERINO.] (109)
 
 My very Noble and truly honorable Lord.
 
@@ -220,9 +220,9 @@ I make bold to write news to your Lordship from my prison, though your Lordship 
 
 #align(right)[Your Lordship’s obliged servant, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 109.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 109.]
 
-=== CXL. To my Lady #emph[MAR] Younger. (111)
+=== 140. To my Lady #emph[MAR] Younger. (111)
 
 My very noble and dear Lady.
 
@@ -232,9 +232,9 @@ Grace, mercy and peace be to you. I received your #emph[Ladyship’s] letter, wh
 
 #align(right)[Your Ladyship’s, in all obedience in Christ, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 111.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 111.]
 
-=== CXLI. #emph[To] JAMES MACADAM. (112)
+=== 141. #emph[To] JAMES MACADAM. (112)
 
 My very dear and worthy friend.
 
@@ -244,9 +244,9 @@ Grace, mercy and peace be to you. I long to hear of your growing in grace, and o
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 112.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 112.]
 
-=== CXLII. To my very dear Brother #emph[WILLIAM LIVINGSTONE.] (113)
+=== 142. To my very dear Brother #emph[WILLIAM LIVINGSTONE.] (113)
 
 My very dear Brother.
 
@@ -256,9 +256,9 @@ I rejoice to hear that Christ has run away with your young love, and that you ar
 
 #align(right)[Your brother in Christ, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 113.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 113.]
 
-=== CXLIII. To #emph[WILLIAM GORDON.] of Whitepark. (114)
+=== 143. To #emph[WILLIAM GORDON.] of Whitepark. (114)
 
 Worthy Sir.
 
@@ -268,9 +268,9 @@ Grace, mercy and peace be to you. I long to hear from you. I am here the Lord’
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 114.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 114.]
 
-=== CXLIV. #emph[To Mr.] GEORGE GILLESPIE. (115)
+=== 144. #emph[To Mr.] GEORGE GILLESPIE. (115)
 
 Reverend and dear Brother.
 
@@ -280,9 +280,9 @@ I received your letter. As for my case, #emph[Brother,] I bless his glorious nam
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 115.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 115.]
 
-=== CXLV. #emph[To] JEAN GORDON. (175)
+=== 145. #emph[To] JEAN GORDON. (175)
 
 My very dear and loving Sister.
 
@@ -292,9 +292,9 @@ Grace, mercy and peace be to you. I long to hear from you. I exhort you to set o
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 175.]
+Aberdeen, March 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 175.]
 
-=== CXLVI. To Mr. #emph[JAMES BRUCE.] Minister of the Gospel. (32)
+=== 146. To Mr. #emph[JAMES BRUCE.] Minister of the Gospel. (32)
 
 Reverend and well-beloved Brother.
 
@@ -304,9 +304,9 @@ Grace, mercy and peace be to you. On the ground of the nearest acquaintance, tha
 
 #align(right)[Yours in our Lord Jesus, S. R.]
 
-Aberdeen, March 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 32.]
+Aberdeen, March 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 32.]
 
-=== CXLVII. To #emph[JOHN GORDON] At Rusco in Galloway. (36)
+=== 147. To #emph[JOHN GORDON] At Rusco in Galloway. (36)
 
 My worthy and dear Brother.
 
@@ -316,4 +316,4 @@ Do not misspend your short hourglass, which runs very fast; seek your Lord in ti
 
 #align(right)[Your loving Pastor, S. R.]
 
-Aberdeen, March 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 36.]
+Aberdeen, March 14, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 36.]

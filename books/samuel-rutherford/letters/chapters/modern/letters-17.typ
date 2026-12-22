@@ -1,6 +1,6 @@
-== Letters CCLVIII–CCLXXV
+== Letters 258–275
 
-=== CCLVIII. To the right honorable, my Lord #emph[LOUDOUN.] (75)
+=== 258. To the right honorable, my Lord #emph[LOUDOUN.] (75)
 
 Right Honorable.
 
@@ -10,9 +10,9 @@ Grace, mercy and peace be to your Lordship. I rejoice exceedingly to hear that y
 
 #align(right)[Your Lordship’s, in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 10, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 75.]
+Aberdeen, September 10, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 75.]
 
-=== CCLIX. #emph[To Mr.] DAVID DICKSON. (73)
+=== 259. #emph[To Mr.] DAVID DICKSON. (73)
 
 Reverend and well-beloved brother in the Lord.
 
@@ -22,9 +22,9 @@ I bless the Lord, who has so wonderfully stopped the progress of that lawless pr
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 11, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 73.]
+Aberdeen, September 11, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 73.]
 
-=== CCLX. #emph[To] ALEXANDER GORDON #emph[of Earlstoun.] (82)
+=== 260. #emph[To] ALEXANDER GORDON #emph[of Earlstoun.] (82)
 
 Much honored Sir.
 
@@ -34,9 +34,9 @@ Although I would have been glad to see you, yet seeing our Lord has been pleased
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 12, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 82.]
+Aberdeen, September 12, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 82.]
 
-=== CCLXI. To the Lady #emph[KILCONQUHAR.] (69)
+=== 261. To the Lady #emph[KILCONQUHAR.] (69)
 
 MADAM.
 
@@ -46,9 +46,9 @@ Grace, mercy and peace be to you. I received your letter. I am heartily glad tha
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 69.]
+Aberdeen, September 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 69.]
 
-=== CCLXII. #emph[To] ROBERT LENNOX #emph[of Disdove.] (83)
+=== 262. #emph[To] ROBERT LENNOX #emph[of Disdove.] (83)
 
 Worthy and dear Brother.
 
@@ -58,9 +58,9 @@ I do not forget you in my bonds. I know you are looking to Christ, and I beseech
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 83.]
+Aberdeen, September 13, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 83.]
 
-=== CCLXIII. #emph[To] MARION M’NAUGHT. (84)
+=== 263. #emph[To] MARION M’NAUGHT. (84)
 
 Dearest in our Lord Jesus.
 
@@ -70,9 +70,9 @@ Count it your honor that Christ has begun with you, to refine you first. “Do n
 
 #align(right)[Yours in Christ Jesus his Lord, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 84.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 84.]
 
-=== CCLXIV. #emph[To] THOMAS CORBET. (85)
+=== 264. #emph[To] THOMAS CORBET. (85)
 
 Dear friend.
 
@@ -82,9 +82,9 @@ I do not forget you. It shall be my joy that you follow after Christ until you f
 
 #align(right)[Your affectionate Brother in our Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 85.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 85.]
 
-=== CCLXV. #emph[To] Mr. GEORGE DUNBAR. (72)
+=== 265. #emph[To] Mr. GEORGE DUNBAR. (72)
 
 Reverend and Dearly beloved in the Lord.
 
@@ -94,9 +94,9 @@ Grace, mercy and peace be to you. Because your words have strengthened many, I w
 
 #align(right)[Your brother and fellow sufferer in and for Christ, S. R.]
 
-Aberdeen, September 17, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 72.]
+Aberdeen, September 17, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 72.]
 
-=== CCLXVI. To #emph[JOHN FLEMING] Bailie of Leith. (157)
+=== 266. To #emph[JOHN FLEMING] Bailie of Leith. (157)
 
 Worthy Sir.
 
@@ -106,9 +106,9 @@ Grace, mercy and peace be to you. The Lord has brought me safe to this strange t
 
 #align(right)[Yours in his only, only Lord Jesus, S. R.]
 
-Aberdeen, September 20, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 157.]
+Aberdeen, September 20, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 157.]
 
-=== CCLXVII. To #emph[WILLIAM GLENDINNING.] Bailie of Kirkcudbright. (158)
+=== 267. To #emph[WILLIAM GLENDINNING.] Bailie of Kirkcudbright. (158)
 
 Worthy Sir.
 
@@ -118,9 +118,9 @@ Grace, mercy and peace be to you. I am well, honor be to God, and as well as a r
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 21, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 158.]
+Aberdeen, September 21, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 158.]
 
-=== CCLXVIII. To the Earl of Cassillis. (63)
+=== 268. To the Earl of Cassillis. (63)
 
 My very honorable and Noble Lord.
 
@@ -130,9 +130,9 @@ Grace, mercy and peace be to your Lordship. Pardon me for expressing my earnest 
 
 #align(right)[Your Lordship’s, in all obedience, S. R.]
 
-Aberdeen, September 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 63.]
+Aberdeen, September 9, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 63.]
 
-=== CCLXIX. To his Parishioners at Anwoth. (149)
+=== 269. To his Parishioners at Anwoth. (149)
 
 Dearly beloved in our Lord.
 
@@ -142,9 +142,9 @@ Grace, mercy and peace from God our Father and from our Lord Jesus Christ be mul
 
 #align(right)[Your#super[+] lawful and loving Pastor, S. R.]
 
-Aberdeen, September 23, 1636.#footnote[‡ In the first printing of the letters (1664), Part I, letter 149.]
+Aberdeen, September 23, 1636.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 149.]
 
-=== CCLXX. To the Lady Busbie. (54)
+=== 270. To the Lady Busbie. (54)
 
 MADAM.
 
@@ -154,9 +154,9 @@ Although we are not acquainted, yet because we are the Father’s children, I th
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 54.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 54.]
 
-=== CCLXXI. To #emph[EARLSTOUN] Younger. (160)
+=== 271. To #emph[EARLSTOUN] Younger. (160)
 
 Much Honored Sir.
 
@@ -166,9 +166,9 @@ Grace, mercy and peace be to you. I am well; Christ triumphs in me, blessed be h
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 22, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 160.]
+Aberdeen, September 22, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 160.]
 
-=== CCLXXII. #emph[To] JOHN GORDON. (161)
+=== 272. #emph[To] JOHN GORDON. (161)
 
 Worthy and dear Brother.
 
@@ -178,9 +178,9 @@ Grace, mercy and peace be to you. I have been too long in writing to you, but a 
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 161.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 161.]
 
-=== CCLXXIII. To #emph[WILLIAM RIGG] of Athernie. (68)
+=== 273. To #emph[WILLIAM RIGG] of Athernie. (68)
 
 Worthy and much honored Sir.
 
@@ -190,9 +190,9 @@ Grace, mercy and peace be to you. How sad a prisoner I would be, if I did not kn
 
 #align(right)[Yours in his sweet Lord Jesus, S. R.]
 
-Aberdeen, September 30, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 68.]
+Aberdeen, September 30, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 68.]
 
-=== CCLXXIV. #emph[To] JAMES MURRAY. (163)
+=== 274. #emph[To] JAMES MURRAY. (163)
 
 Dear Brother.
 
@@ -202,9 +202,9 @@ I received your letter. I am in good health of body, but far better in my soul. 
 
 #align(right)[Yours in the Lord Jesus, S. R.]
 
-Aberdeen, November 21, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 163.]
+Aberdeen, November 21, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 163.]
 
-=== CCLXXV. #emph[To Mr.] JOHN FERGUSHILL. (166)
+=== 275. #emph[To Mr.] JOHN FERGUSHILL. (166)
 
 Reverend and well-beloved in our Lord Jesus.
 
@@ -214,4 +214,4 @@ I must keep provoking you to write by my letters, at which you need not wonder; 
 
 #align(right)[Yours in Christ Jesus his Lord, S. R.]
 
-Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part I, letter 166.]
+Aberdeen, 1637.#footnote[‡ In the first printing of the letters (1664), Part 1, letter 166.]

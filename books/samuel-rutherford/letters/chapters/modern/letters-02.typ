@@ -1,6 +1,6 @@
-== Letters XVI–XXVIII
+== Letters 16–28
 
-=== XVI. For MARION M’NAUGHT.
+=== 16. For MARION M’NAUGHT.
 
 Worthy and Dear Madam.
 
@@ -10,9 +10,9 @@ My dearest love in Christ remembered. As to that business, which I know you woul
 
 #align(right)[Yours, S. R.]
 
-Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 17.]
+Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 17.]
 
-=== XVII. For MARION M’NAUGHT
+=== 17. For MARION M’NAUGHT
 
 Well-beloved Sister.
 
@@ -22,9 +22,9 @@ My dearest love in Christ remembered to you. Know that I am in great heaviness f
 
 #align(right)[Yours in the Lord, S. R.]
 
-Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 18.]
+Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 18.]
 
-=== XVIII. For MARION M’NAUGHT
+=== 18. For MARION M’NAUGHT
 
 Madam.
 
@@ -34,9 +34,9 @@ My love in Christ remembered. Our Communion is on the Sabbath eight days from no
 
 #align(right)[Your friend in his well-beloved Lord Jesus, S. R.]
 
-Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 20.]
+Anwoth.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 20.]
 
-=== XIX. To my Lady #emph[KENMURE] (9)
+=== 19. To my Lady #emph[KENMURE] (9)
 
 MADAM.
 
@@ -46,9 +46,9 @@ Having greeted you in the Lord Jesus, I thought it my duty, having the opportuni
 
 #align(right)[Your Ladyship’s, to be commanded always in the Lord Jesus, S. R.]
 
-Anwoth, November 26, 1631.#footnote[‡ In the first printing of the letters (1664), Part II, letter 9.]
+Anwoth, November 26, 1631.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 9.]
 
-=== XX. To my Lady #emph[KENMURE.] (10)
+=== 20. To my Lady #emph[KENMURE.] (10)
 
 MADAM.
 
@@ -58,9 +58,9 @@ I am exceedingly grieved that your #emph[Ladyship] should think, or have cause t
 
 #align(right)[Your Ladyship’s, in all obedience in Christ, S. R.]
 
-Anwoth, January 4, 1632.#footnote[‡ In the first printing of the letters (1664), Part II, letter 10.]
+Anwoth, January 4, 1632.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 10.]
 
-=== XXI. To my Lady #emph[KENMURE.] (11)
+=== 21. To my Lady #emph[KENMURE.] (11)
 
 MADAM.
 
@@ -70,9 +70,9 @@ Learning, a little after the writing of my last letter, of the going of this bea
 
 #align(right)[Your Ladyship’s, in all dutiful obedience, S. R.]
 
-Anwoth, 14 January 1632.#footnote[‡ In the first printing of the letters (1664), Part II, letter 11.]
+Anwoth, 14 January 1632.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 11.]
 
-=== XXII. #emph[To] JOHN KENNEDY. (6)
+=== 22. #emph[To] JOHN KENNEDY. (6)
 
 My loving and most affectionate brother in Christ.
 
@@ -82,9 +82,9 @@ I greet you with grace, mercy and peace from God our Father and from our Lord Je
 
 #align(right)[Your loving Brother in our Lord Jesus, S. R.]
 
-Anwoth, February 2, 1637.#footnote[‡ In the first printing of the letters (1664), Part II, letter 6.]
+Anwoth, February 2, 1637.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 6.]
 
-=== XXIII. To my Lady #emph[KENMURE.] (12)
+=== 23. To my Lady #emph[KENMURE.] (12)
 
 MADAM.
 
@@ -94,9 +94,9 @@ Your #emph[Ladyship] will not (I know) grow weary or be offended, though I troub
 
 #align(right)[Your Ladyship’s, in your sweet Lord Jesus and mine, S. R.]
 
-Anwoth, #emph[February] 13, 1632.#footnote[‡ In the first printing of the letters (1664), Part II, letter 12.]
+Anwoth, #emph[February] 13, 1632.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 12.]
 
-=== XXIV. For MARION M’NAUGHT
+=== 24. For MARION M’NAUGHT
 
 Beloved Madam
 
@@ -106,9 +106,9 @@ My dearest love in Christ remembered to you. Know that Mr. Abraham told me there
 
 #align(right)[Yours in my sweet Master Jesus Christ, S. R.]
 
-Anwoth, March 9, 1632.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 8.]
+Anwoth, March 9, 1632.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 8.]
 
-=== XXV. To a Gentlewoman
+=== 25. To a Gentlewoman
 
 Madam
 
@@ -116,9 +116,9 @@ I beg you to excuse me if the daily work of my calling keeps me from seeing you 
 
 #v(1em)
 
-#align(right)[Your affectionate friend, S. R.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 45.]]
+#align(right)[Your affectionate friend, S. R.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 45.]]
 
-=== XXVI. For MARION M’NAUGHT
+=== 26. For MARION M’NAUGHT
 
 Dearly beloved Madam
 
@@ -128,9 +128,9 @@ My love in Christ remembered. You are not ignorant of what our Lord, in his visi
 
 #align(right)[Yours ever in Christ, S. R.]
 
-Anwoth, September 19, 1632.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part III, Epist. 9.]
+Anwoth, September 19, 1632.#footnote[‡ Not in the 1664 printing; first printed in 1675, Part 3, Epist. 9.]
 
-=== XXVII. To my Lady #emph[KENMURE.] (15)
+=== 27. To my Lady #emph[KENMURE.] (15)
 
 MADAM.
 
@@ -140,9 +140,9 @@ Having greeted you with grace and mercy from God our Father and from our Lord Je
 
 #align(right)[Yours in the Lord Jesus, S. R.]
 
-Anwoth.#footnote[‡ In the first printing of the letters (1664), Part II, letter 15.]
+Anwoth.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 15.]
 
-=== XXVIII. To my Lady #emph[KENMURE.] (16)
+=== 28. To my Lady #emph[KENMURE.] (16)
 
 MADAM.
 
@@ -152,4 +152,4 @@ I am afraid now (as many others are) that at the sitting down of our Parliament,
 
 #align(right)[Your Ladyship’s, in his sweetest Lord Jesus, S. R.]
 
-Anwoth, April 1, 1633.#footnote[‡ In the first printing of the letters (1664), Part II, letter 16.]
+Anwoth, April 1, 1633.#footnote[‡ In the first printing of the letters (1664), Part 2, letter 16.]

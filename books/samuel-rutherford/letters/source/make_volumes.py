@@ -65,29 +65,29 @@ PAGEFIT = {
         "letters-23.typ": {"file": ("102%", "0em"), "letters": {"CCCXLV": ("115%", "0.015em"), "CCCXLVI": ("115%", "0.015em"), "CCCXLVII": ("115%", "0.015em"), "CCCXLIX": ("110%", "0.01em"), "CCCL": ("110%", "0.01em"), "CCCLI": ("110%", "0.01em"), "CCCLIII": ("120%", "0.02em", {"linebreaks": "simple"}), "CCCLIX": ("120%", "0.01em"), "TITLE": ("102%", "0em", {"above": "84pt"}), "CCCXLIII": ("120%", "0.02em"), "CCCXLVIII": ("102%", "0em", {"linebreaks": "simple"}), "CCCLIV": ("102%", "0em", {"hyphenation": "0%"}), "CCCLXIII": ("130%", "0.02em")}},
     },
     (1, True): {
-        "letters-01.typ": {"file": None, "letters": {"IV": ("100%", "-0.01em"), "VII": ("116%", "0em"), "XIV": ("100%", "-0.015em")}},
-        "letters-02.typ": {"file": None, "letters": {"XVI": ("120%", "0.01em")}},
-        "letters-03.typ": {"file": None, "letters": {"XXXII": ("120%", "0.01em"), "XXXIX": ("120%", "0em")}},
-        "letters-04.typ": {"file": ("105%", "0em"), "letters": {"LII": ("120%", "0.015em"), "LIX": ("120%", "0.02em"), "LXIII": ("124%", "0em", {"linebreaks": "simple"}), "LXVI": ("120%", "0.02em"), "LXII": ("120%", "0.02em"), "LXV": ("120%", "0.02em"), "LXVII": ("120%", "0.02em")}},
-        "letters-06.typ": {"file": ("115%", "0em"), "letters": {"LXXXVI": ("100%", "-0.005em"), "XCII": ("120%", "0.005em"), "XCIV": ("120%", "0.015em", {"linebreaks": "simple"})}},
-        "letters-07.typ": {"file": ("110%", "0.005em"), "letters": {"CVI": ("100%", "-0.01em"), "CXV": ("120%", "0.01em"), "CXVIII": ("100%", "-0.015em"), "CXIX": ("100%", "-0.015em"), "CXX": ("100%", "-0.015em")}},
-        "letters-08.typ": {"file": ("110%", "0em"), "letters": {"CXXVI": ("100%", "-0.005em"), "CXXXI": ("100%", "-0.01em")}},
-        "letters-09.typ": {"file": None, "letters": {"CLIV": ("110%", "0.005em"), "CLXII": ("120%", "0.015em"), "CLXIII": ("120%", "0.005em")}},
-        "letters-10.typ": {"file": ("100%", "-0.005em"), "letters": {"CLXVII": ("120%", "0.005em"), "CLXXIV": ("120%", "0.01em"), "CLXXVI": ("104%", "0em")}},
+        "letters-01.typ": {"file": None, "letters": {"4": ("100%", "-0.01em"), "7": ("116%", "0em"), "14": ("100%", "-0.015em")}},
+        "letters-02.typ": {"file": None, "letters": {"16": ("120%", "0.01em")}},
+        "letters-03.typ": {"file": None, "letters": {"32": ("120%", "0.01em"), "39": ("120%", "0em")}},
+        "letters-04.typ": {"file": ("105%", "0em"), "letters": {"52": ("120%", "0.015em"), "59": ("120%", "0.02em"), "63": ("124%", "0em", {"linebreaks": "simple"}), "66": ("120%", "0.02em"), "62": ("120%", "0.02em"), "65": ("120%", "0.02em"), "67": ("120%", "0.02em")}},
+        "letters-06.typ": {"file": ("115%", "0em"), "letters": {"86": ("100%", "-0.005em"), "92": ("120%", "0.005em"), "94": ("120%", "0.015em", {"linebreaks": "simple"})}},
+        "letters-07.typ": {"file": ("110%", "0.005em"), "letters": {"106": ("100%", "-0.01em"), "115": ("120%", "0.01em"), "118": ("100%", "-0.015em"), "119": ("100%", "-0.015em"), "120": ("100%", "-0.015em")}},
+        "letters-08.typ": {"file": ("110%", "0em"), "letters": {"126": ("100%", "-0.005em"), "131": ("100%", "-0.01em"), "141": ("110%", "0em", {"linebreaks": "simple"})}},
+        "letters-09.typ": {"file": None, "letters": {"154": ("110%", "0.005em"), "162": ("120%", "0.015em"), "163": ("120%", "0.005em")}},
+        "letters-10.typ": {"file": ("100%", "-0.005em"), "letters": {"167": ("120%", "0.005em"), "174": ("120%", "0.01em"), "176": ("104%", "0em")}},
     },
     (2, True): {
-        "letters-12.typ": {"file": None, "letters": {"CLXXXV": ("100%", "-0.01em"), "CLXXXVI": ("120%", "0.015em"), "CLXXXVIII": ("120%", "0em"), "CXC": ("100%", "-0.005em"), "CXCVI": ("104%", "0em")}},
-        "letters-13.typ": {"file": ("105%", "0em"), "letters": {"CCI": ("100%", "-0.005em")}},
-        "letters-14.typ": {"file": None, "letters": {"CCXIV": ("112%", "0em"), "CCXXIV": ("100%", "-0.005em")}},
-        "letters-15.typ": {"file": None, "letters": {"CCXXXI": ("108%", "0em", {"linebreaks": "simple"}), "CCXXXV": ("120%", "0.005em"), "CCXXXVIII": ("120%", "0.005em")}},
-        "letters-16.typ": {"file": None, "letters": {"CCXL": ("100%", "-0.01em"), "CCXLV": ("130%", "0.02em"), "CCXLIX": ("110%", "0.01em"), "CCLIII": ("115%", "0.015em"), "CCLIV": ("124%", "0em"), "CCLV": ("124%", "0em"), "CCLVI": ("120%", "0.01em"), "CCLVII": ("120%", "0.01em"), "CCXLVI": ("130%", "0.02em"), "CCLI": ("120%", "0.02em")}},
-        "letters-17.typ": {"file": None, "letters": {"CCLXV": ("120%", "0.02em"), "CCLXVII": ("120%", "0em", {"linebreaks": "simple"}), "CCLXX": ("110%", "0.01em"), "CCLVIII": ("120%", "0.02em", {"linebreaks": "simple"}), "CCLIX": ("124%", "0em"), "CCLXVI": ("120%", "0.02em", {"linebreaks": "simple"}), "CCLXVIII": ("120%", "0.02em", {"linebreaks": "simple"}), "CCLXIX": ("120%", "0.02em", {"linebreaks": "simple"})}},
-        "letters-18.typ": {"file": ("115%", "0em"), "letters": {"CCLXXVIII": ("120%", "0.01em")}},
-        "letters-19.typ": {"file": None, "letters": {"CCLXXXVIII": ("120%", "0.015em"), "CCLXXXIX": ("116%", "0em"), "CCXCI": ("120%", "0em"), "CCXCII": ("108%", "0em")}},
-        "letters-20.typ": {"file": ("110%", "0.005em"), "letters": {"CCXCVIII": ("120%", "0.015em"), "CCC": ("104%", "0em"), "CCXCIX": ("100%", "-0.015em"), "CCCVII": ("120%", "0.01em")}},
-        "letters-21.typ": {"file": ("115%", "0em"), "letters": {"CCCXI": ("130%", "0.02em"), "CCCXII": ("115%", "0.015em"), "CCCXIII": ("124%", "0em"), "CCCXIV": ("115%", "0.015em"), "CCCXV": ("120%", "0.02em"), "CCCXVI": ("105%", "0em"), "CCCXVII": ("115%", "0.015em"), "CCCXIX": ("100%", "-0.01em"), "CCCXXIV": ("110%", "0.01em"), "CCCVIII": ("130%", "0.02em", {"linebreaks": "simple"}), "CCCX": ("130%", "0.02em")}},
-        "letters-22.typ": {"file": ("105%", "0em"), "letters": {"CCCXXIX": ("120%", "0.015em"), "CCCXXXVII": ("110%", "0.01em"), "CCCXXXVI": ("120%", "0.015em"), "CCCXXXIX": ("110%", "0.005em")}},
-        "letters-23.typ": {"file": ("112%", "0.015em"), "letters": {"CCCXLVI": ("105%", "0em"), "CCCXLVII": ("105%", "0em"), "CCCXLVIII": ("120%", "0.02em"), "CCCL": ("112%", "0.015em", {"linebreaks": "simple"}), "CCCLIV": ("112%", "0.015em", {"linebreaks": "simple"}), "CCCLXI": ("124%", "0em"), "CCCLXII": ("124%", "0em"), "CCCLXIV": ("130%", "0.02em"), "TITLE": ("112%", "0.015em", {"above": "68pt"}), "CCCLIII": ("120%", "0.02em", {"above": "-2pt"}), "CCCLII": ("120%", "0.02em"), "CCCLVI": ("124%", "0em")}},
+        "letters-12.typ": {"file": None, "letters": {"185": ("100%", "-0.01em"), "186": ("120%", "0.015em"), "188": ("120%", "0em"), "190": ("100%", "-0.005em"), "196": ("104%", "0em")}},
+        "letters-13.typ": {"file": ("105%", "0em"), "letters": {"201": ("100%", "-0.005em")}},
+        "letters-14.typ": {"file": None, "letters": {"214": ("112%", "0em"), "224": ("100%", "-0.005em")}},
+        "letters-15.typ": {"file": None, "letters": {"231": ("124%", "0em", {"linebreaks": "simple"}), "235": ("120%", "0.005em"), "238": ("120%", "0.005em")}},
+        "letters-16.typ": {"file": None, "letters": {"240": ("100%", "-0.01em"), "245": ("130%", "0.02em"), "249": ("110%", "0.01em"), "253": ("115%", "0.015em"), "254": ("124%", "0em"), "255": ("124%", "0em"), "256": ("120%", "0.01em"), "257": ("120%", "0.01em"), "246": ("130%", "0.02em"), "251": ("120%", "0.02em")}},
+        "letters-17.typ": {"file": None, "letters": {"265": ("120%", "0.02em"), "267": ("120%", "0em", {"linebreaks": "simple"}), "270": ("110%", "0.01em"), "258": ("120%", "0.02em", {"linebreaks": "simple"}), "259": ("124%", "0em"), "266": ("120%", "0.02em", {"linebreaks": "simple"}), "268": ("120%", "0.02em", {"linebreaks": "simple"}), "269": ("120%", "0.02em", {"linebreaks": "simple"})}},
+        "letters-18.typ": {"file": ("115%", "0em"), "letters": {"278": ("120%", "0.01em")}},
+        "letters-19.typ": {"file": None, "letters": {"288": ("120%", "0.015em"), "289": ("116%", "0em", {"linebreaks": "simple"}), "291": ("120%", "0em"), "292": ("108%", "0em")}},
+        "letters-20.typ": {"file": ("110%", "0.005em"), "letters": {"298": ("120%", "0.015em"), "300": ("104%", "0em"), "299": ("100%", "-0.015em"), "307": ("120%", "0.01em"), "305": ("110%", "0.005em", {"linebreaks": "simple"})}},
+        "letters-21.typ": {"file": ("115%", "0em"), "letters": {"311": ("130%", "0.02em"), "312": ("115%", "0.015em"), "313": ("124%", "0em"), "314": ("115%", "0.015em"), "315": ("120%", "0.02em"), "316": ("105%", "0em"), "317": ("115%", "0.015em"), "319": ("100%", "-0.01em"), "324": ("110%", "0.01em"), "308": ("130%", "0.02em", {"linebreaks": "simple"}), "310": ("130%", "0.02em")}},
+        "letters-22.typ": {"file": ("105%", "0em"), "letters": {"329": ("120%", "0.015em"), "337": ("110%", "0.01em"), "336": ("120%", "0.015em"), "339": ("110%", "0.005em"), "338": ("105%", "0em", {"linebreaks": "simple"})}},
+        "letters-23.typ": {"file": ("112%", "0.015em"), "letters": {"346": ("105%", "0em"), "347": ("105%", "0em"), "348": ("120%", "0.02em"), "350": ("112%", "0.015em", {"linebreaks": "simple"}), "354": ("112%", "0.015em", {"linebreaks": "simple"}), "361": ("124%", "0em"), "362": ("124%", "0em"), "364": ("130%", "0.02em"), "TITLE": ("112%", "0.015em", {"above": "68pt"}), "353": ("120%", "0.02em", {"above": "-2pt"}), "352": ("120%", "0.02em"), "356": ("124%", "0em")}},
     },
 }
 
@@ -103,6 +103,12 @@ LABEL = " \\ #v(0.4em) #text(size: 0.85em, tracking: 0.12em)[MODERN ENGLISH]"
 NOTE = ("Set from the 1664 printing of Joshua Redivivus (EEBO-TCP A57970), the Third Part of the 1675\n"
         "    edition (our own transcription), and Andrew A. Bonar's Edinburgh edition of 1863, with the\n"
         "    spelling modernized.")
+
+
+def arabic(r):
+    """CXXXIV -> 134: the Modern English edition numbers the letters in plain figures (D-130)."""
+    v = {"I": 1, "V": 5, "X": 10, "L": 50, "C": 100}
+    return str(sum(-v[c] if i + 1 < len(r) and v[r[i + 1]] > v[c] else v[c] for i, c in enumerate(r)))
 
 
 def label(f, d=TYP):
@@ -237,6 +243,7 @@ def main():
     # paragraph with chapters/typ), the MODERN ENGLISH label under the subtitle, the Modern's note
     m1 = [(f, label(f, MOD)) for f, _ in v1]
     m2 = [(f, label(f, MOD)) for f, _ in v2]
+    first, last, first2, last2 = map(arabic, (first, last, first2, last2))
     out["letters-vol-1-modern.typ"] = header(
         f"Volume I: Letters {first}–{last}{LABEL}", vol_margin, "Volume 1 of two.",
         f"The Modern English edition (MODERN-ENGLISH-RULES.md) of print Volume I: Letters {first}–{last}.",
