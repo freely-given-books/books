@@ -168,5 +168,9 @@ EPUB = {"title": "Letters", "author": "Samuel Rutherford",
 # Volume II = CLXXXV-CCCLXV; the ebook and web edition one book of all 365 (EPUB above, cover.typ), as
 # Morning and Evening. source/make_volumes.py writes the volume files (and letters.typ, the whole book
 # as one print file, a working proof only, not built here).
-PRINT = ["letters-vol-1.typ", "letters-vol-2.typ"]
-COVERS = ["cover-vol-1.typ", "cover-vol-2.typ"]
+PRINT = ["letters-vol-1.typ", "letters-vol-2.typ", "letters-vol-1-modern.typ", "letters-vol-2-modern.typ"]
+COVERS = ["cover-vol-1.typ", "cover-vol-2.typ", "cover-vol-1-modern.typ", "cover-vol-2-modern.typ"]
+# The Modern English edition: the same shape (two paperbacks, one ebook of all 365 from chapters/modern,
+# cover-modern.typ, ebook-front-modern.html), as Morning and Evening.
+EPUB["modern"] = {"chapters": "chapters/modern", "title": "Letters", "file": "letters-modern.epub",
+                  "cover": "cover-modern.typ", "front": "ebook-front-modern.html", "toc_short": True}
