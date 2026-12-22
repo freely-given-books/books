@@ -14,7 +14,7 @@ sha256 = "e50c2db06405b49ba387b9cc0080c6fc107f67834034386e99a8134b7d84160d"
 file = "source/A57970.supplied.xml"
 description = "The supplement: the TCP's keying slips corrected to the 1664 page images, and the two other transcriptions added after the 1664 text (<add src>); the TCP file untouched, its illegible places read in source/gaps.py"
 url = "https://archive.org/details/bim_early-english-books-1641-1700_joshua-redivivus_rutherford-samuel_1664"
-sha256 = "4e7d32c67bef100429494adccaaf5731029236c5fc65b267282e6e271589fea6"
+sha256 = "983cedeb9d3a4bc9758ee558d94e30b0010daf8a6054a4908644291776456b84"
 
 [[source]]
 file = "source/R1675-part3.xml"
