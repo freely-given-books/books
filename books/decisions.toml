@@ -1151,3 +1151,17 @@ check = ""
 back_apply = "none"
 pending = []
 note = "So far the editor has read Christian Economy Modern in full and found nothing."
+
+[[decision]]
+id = "D-129"
+date = 2026-12-21
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Church fathers and other ancient writers: three texts. The original from a public-domain critical edition (site); the Classic = the best old English translation in the translator's own words, not rebased; the Modern = our new translation from the original. The Didache trial is the pattern for level of English and for notes."
+source = "The editor 2026-12-21: 'Okay that sounds good' to the three-text plan (Vikunja FATHERS-1, FATHERS-2); on the Didache trial: 'Yes it's a good level', 'Footnotes are good'"
+doc = "EDITION-RULES.md#8-translated-books"
+check = ""
+back_apply = "none"
+pending = []
+note = "Differs from D-056, where the original itself is the Classic. No book started; the editor asked on 12-21 to prepare only."

@@ -313,3 +313,15 @@ editor, 2026-12-13, card #273, Wyclif *On Simony*; Hus *On Simony* follows the s
 6. **Witnesses:** an earlier translation or transcription is a cross-check, never the base. One in
    copyright is not consulted (McVeigh 1992 for Wyclif). The Simony Reading Room (Conley Owens) is
    used freely and credited in RELEASE.toml and the front matter (the editor, 2026-12-13).
+
+**Church fathers and other ancient writers** (the editor, 2026-12-21, D-129) have three texts, because a
+good old English translation usually exists and readers want it:
+
+1. **The original** (Greek, Latin) from a critical edition in the public domain, on the site beside the English.
+2. **The Classic is the best old translation, in the translator's own words** (Lightfoot 1891 for the
+   Apostolic Fathers). It is corrected to its own print like any Classic and is not rebased on the critical text.
+3. **The Modern is a new translation from the original**, not a revision of the Classic. Scripture is
+   translated as the author quotes it, with the reference in a note.
+
+The Didache is the approved pattern for level of English and for the number and style of notes. Method:
+the `church-father` skill.
