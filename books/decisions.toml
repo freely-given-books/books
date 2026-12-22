@@ -1151,3 +1151,59 @@ check = ""
 back_apply = "none"
 pending = []
 note = "So far the editor has read Christian Economy Modern in full and found nothing."
+
+[[decision]]
+id = "D-125"
+date = 2026-12-18
+by = "editor"
+scope = "samuel-rutherford/letters"
+edition = "both"
+rule = "The complete letters, all 365 as Bonar 1891 (Banner's reprint): each letter's text from its earliest print we hold: 1664 Joshua Redivivus (Parts I-II, TCP A57970), the 1675 Third Part (our own transcription), Bonar 1863 for the 14 later finds."
+source = "Vikunja card #285, the editor 2026-12-18: 'Let's have the complete letters'"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "The 1675 Postscript 'By another Author' (a tract against the separatists) is not a letter and is left out (README)."
+
+[[decision]]
+id = "D-126"
+date = 2026-12-18
+by = "editor"
+scope = "samuel-rutherford/letters"
+edition = "both"
+rule = "Bonar's date order and numbers I-CCCLXV; the addressee line as printed; under each letter a ‡ note giving its place in the old printing (or, for the later letters, where Bonar found it)."
+source = "Vikunja card #286, the editor 2026-12-18: 'Let's go by date'"
+doc = ""
+check = "work/rutherford-letters/order/letters.tsv (all 365, each once, in order)"
+back_apply = "none"
+pending = []
+note = "1675 Third Part letter 7 joins XLIX as its postscript, as Bonar prints it."
+
+[[decision]]
+id = "D-127"
+date = 2026-12-19
+by = "editor"
+scope = "samuel-rutherford/letters"
+edition = "both"
+rule = "Print: two 6x9 paperbacks, Volume I = Letters I-CLXXXIV, Volume II = CLXXXV-CCCLXV (near Bonar 1863's own split); ebook and web: one book of all 365 letters (as Morning and Evening)."
+source = "Chat, the editor 2026-12-19: 'Yes. 2 books for print and 1 ebook for the Letters' (one volume would be ~701 pp at 6x9, hard to hold; 7x10 costs more)"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "Measured 12-19 on the stage 2 text: Vol. I ~361 pp, Vol. II ~343 pp (one volume 701; 7x10 515). Both editions (Classic and Modern) follow the same split; each volume is its own Lulu book and sign-off unit. Covers (editor 2026-12-19): the two volumes' covers are identical (same image, colours and layout), the volume number the only difference (unlike Morning and Evening, whose two covers are a pair of different pictures)."
+
+[[decision]]
+id = "D-130"
+date = 2026-12-22
+by = "editor"
+scope = "samuel-rutherford/letters"
+edition = "modern"
+rule = "The Modern English edition numbers the letters in plain figures (134, not CXXXIV): headings, file titles, contents, running heads, the ‡ notes' Part and letter numbers, and the back cover's source line. Volume I and II stay on the covers and title pages. The printed number of the 1664 book in brackets after the heading ("(94)") is left out: the ‡ note gives it. The Classic keeps Bonar's Roman numerals and the bracketed numbers."
+source = "Chat, the editor 2026-12-22: 'for the modern Letters, I think we should change the Roman numerals for regular numbers. Most people can't do Roman numerals passed 10'; and 'Yes please' to dropping the bracketed old numbers"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "Same numbers in both editions, so letter 134 is CXXXIV. The site's volume descriptions, shared by both editions, use figures too."

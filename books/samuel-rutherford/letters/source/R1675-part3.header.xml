@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title>Mr Rutherfoord's letters, the third part</title>
+<author>Rutherford, Samuel, 1600?-1661.</author>
+</titleStmt>
+<editionStmt><edition>The Third Part of the third edition ([Edinburgh?], 1675), transcribed for Freely Given Books</edition></editionStmt>
+<publicationStmt>
+<publisher>Freely Given Books</publisher>
+<availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0: this transcription of a public-domain print is dedicated to the public domain.</licence></availability>
+</publicationStmt>
+<sourceDesc>
+<biblFull>
+<titleStmt><title>Joshua redivivus, or Mr Rutherfoord's letters, divided in three parts</title><author>Rutherford, Samuel, 1600?-1661.</author></titleStmt>
+<editionStmt><edition>The third edition, now divided in three parts.</edition></editionStmt>
+<publicationStmt><date>1675</date></publicationStmt>
+<notesStmt><note>Transcribed from the archive.org scan bim_early-english-books-1641-1700_rutherfoords-letters-_rutherford-samuel-r_1675 (microfilm, 726 frames), Part III = frames 583-688 (pp. 1-104 of the Part, 68 letters). facs="r1675:N" is the frame number. The Postscript that follows (frames 689-705) is not a letter and is not transcribed here.</note></notesStmt>
+</biblFull>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<projectDesc><p>Read by three OCR engines (PaddleOCR-VL, PaddleOCR PP-OCRv6, Kraken CATMuS-Print) and collated word by word by script (work/rutherford-letters/tools/collate3.py): a word stands where two engines agree, or by the 1664 printing's vocabulary; the rest were read by eye on crops of the frame. Two frames (645, 677) where the base engine failed were read by eye whole. The long s is transcribed as s; line-end hyphens as &lt;g ref="char:EOLhyphen"/&gt; where the line ends are known; italics are not marked (the OCR does not see them); paragraphs within a letter are not marked except before a postscript.</p></projectDesc>
+</encodingDesc>
+</teiHeader>

@@ -1,6 +1,6 @@
 {
-  "release": "2026.12.18",
-  "colophon": "0.87.0",
+  "release": "2026.12.22",
+  "colophon": "0.88.0",
   "books": [
     {
       "book": "1689-baptist-confession/1689-baptist-confession",
@@ -112,54 +112,54 @@
       ]
     },
     {
-      "book": "anonymous/the-anatomy-of-simon-magus",
-      "unit": "anonymous/the-anatomy-of-simon-magus",
-      "edition": "classic",
-      "folder": "the-anatomy-of-simon-magus",
-      "title": "The Anatomy of Simon Magus",
       "author": "Anonymous",
-      "version": "v7",
-      "lulu_revision": 7,
-      "summary": "The 1700 printing in modern spelling and grammar, with translations of the Latin, a foreword and an abbreviations guide; two slips of the author's corrected (Jehu the Seer, Apollos).",
-      "signed_off": {
-        "tag": "anonymous/the-anatomy-of-simon-magus/v7",
-        "commit": "69b5ce857d4ca05644e8694c539e54561ca3bb92",
-        "date": "2026-11-03",
-        "signer": "Courtney",
-        "note": "",
-        "signature_verified": true
-      },
+      "book": "anonymous/the-anatomy-of-simon-magus",
+      "built_with": "adopted from R2",
       "carried": true,
-      "template": "fgbooks 0.14.0",
-      "sources": [
-        {
-          "file": "source/A25330.tcp.xml",
-          "description": "EEBO-TCP A25330: The Anatomy of Simon Magus, or, The Sin of Simony Laid Open (London, Charles Brome, 1700)",
-          "url": "https://github.com/textcreationpartnership/A25330",
-          "sha256": "3a437401c8512841d57ac1a02b2b76d781c833e5604bcf4417c770fa1ef8d0f8"
-        }
-      ],
-      "witnesses": [],
       "coverage": {
-        "words": 30558,
-        "form": 8763,
-        "grammar": 404,
-        "wording": 383,
         "added": 43,
-        "removed": 89,
         "by_editor": 6401,
         "by_machine": 2733,
+        "form": 8763,
+        "form_pct": 28.7,
         "gaps": 11,
-        "restored": 11,
-        "open": 0,
+        "grammar": 404,
+        "grammar_pct": 1.3,
         "notes_added": 4,
         "notes_dropped": 1,
+        "open": 0,
+        "removed": 89,
+        "restored": 11,
         "unchanged": 68.7,
-        "form_pct": 28.7,
-        "grammar_pct": 1.3,
-        "wording_pct": 1.3
+        "wording": 383,
+        "wording_pct": 1.3,
+        "words": 30558
       },
-      "built_with": "adopted from R2",
+      "edition": "classic",
+      "folder": "the-anatomy-of-simon-magus",
+      "lulu_revision": 7,
+      "signed_off": {
+        "commit": "69b5ce857d4ca05644e8694c539e54561ca3bb92",
+        "date": "2026-11-03",
+        "note": "",
+        "signature_verified": true,
+        "signer": "Courtney",
+        "tag": "anonymous/the-anatomy-of-simon-magus/v7"
+      },
+      "sources": [
+        {
+          "description": "EEBO-TCP A25330: The Anatomy of Simon Magus, or, The Sin of Simony Laid Open (London, Charles Brome, 1700)",
+          "file": "source/A25330.tcp.xml",
+          "sha256": "3a437401c8512841d57ac1a02b2b76d781c833e5604bcf4417c770fa1ef8d0f8",
+          "url": "https://github.com/textcreationpartnership/A25330"
+        }
+      ],
+      "summary": "The 1700 printing in modern spelling and grammar, with translations of the Latin, a foreword and an abbreviations guide; two slips of the author's corrected (Jehu the Seer, Apollos).",
+      "template": "fgbooks 0.14.0",
+      "title": "The Anatomy of Simon Magus",
+      "unit": "anonymous/the-anatomy-of-simon-magus",
+      "version": "v7",
+      "witnesses": [],
       "files": [
         {
           "name": "the-anatomy-of-simon-magus-v7.pdf",
@@ -1978,33 +1978,56 @@
       ]
     },
     {
-      "book": "john-calvin/institutes-of-the-christian-religion",
-      "unit": "john-calvin/institutes-of-the-christian-religion",
-      "edition": "classic",
-      "folder": "institutes-of-the-christian-religion",
-      "title": "Institutes of the Christian Religion",
       "author": "John Calvin",
-      "version": "v1.2",
-      "lulu_revision": 1,
-      "summary": "Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (Calvin Translation Society, Edinburgh, 1845), in six volumes: the CCEL text checked word for word against the 1845 printing and restored to it where CCEL departs.",
-      "signed_off": {
-        "tag": "john-calvin/institutes-of-the-christian-religion/v1.2",
-        "commit": "be202f99f1d8f5bd7ba40b212dbb565f6f3ef772",
-        "date": "2026-12-05",
-        "signer": "Courtney",
-        "note": "Print: changed since v1.1 (institutes-vol-2.pdf: 26 page(s) differ: 23, 24, 30, 32, 33, 34, 48, 53, 54, 89, 105, 108 ...; institutes-vol-4.pdf: 19 page(s) differ: 134, 172, 173, 178, 180, 237, 247, 253, 258, 260, 261, 262 ...; institutes-vol-5.pdf: 19 page(s) differ: 27, 36, 41, 44, 48, 73, 108, 123, 156, 169, 172, 180 ...; institutes-vol-6.pdf: 12 page(s) differ: 24, 51, 57, 91, 121, 157, 167, 173, 192, 197, 208, 223); not a Lulu revision.",
-        "signature_verified": true
+      "book": "john-calvin/institutes-of-the-christian-religion",
+      "built_with": {
+        "downloads": "adopted from R2",
+        "print": "adopted from R2"
       },
       "carried": true,
-      "template": "fgbooks 0.14.0",
+      "coverage": {
+        "added": 158,
+        "by_editor": 6811,
+        "by_machine": 10,
+        "form": 3548,
+        "form_pct": 0.5,
+        "gaps": 0,
+        "grammar": 11,
+        "grammar_pct": 0.0,
+        "notes_added": 4,
+        "notes_dropped": 35,
+        "open": 0,
+        "removed": 191,
+        "restored": 0,
+        "unchanged": 99.4,
+        "wording": 838,
+        "wording_pct": 0.1,
+        "words": 691660
+      },
+      "edition": "classic",
+      "folder": "institutes-of-the-christian-religion",
+      "lulu_revision": 1,
+      "signed_off": {
+        "commit": "be202f99f1d8f5bd7ba40b212dbb565f6f3ef772",
+        "date": "2026-12-05",
+        "note": "Print: changed since v1.1 (institutes-vol-2.pdf: 26 page(s) differ: 23, 24, 30, 32, 33, 34, 48, 53, 54, 89, 105, 108 ...; institutes-vol-4.pdf: 19 page(s) differ: 134, 172, 173, 178, 180, 237, 247, 253, 258, 260, 261, 262 ...; institutes-vol-5.pdf: 19 page(s) differ: 27, 36, 41, 44, 48, 73, 108, 123, 156, 169, 172, 180 ...; institutes-vol-6.pdf: 12 page(s) differ: 24, 51, 57, 91, 121, 157, 167, 173, 192, 197, 208, 223); not a Lulu revision.",
+        "signature_verified": true,
+        "signer": "Courtney",
+        "tag": "john-calvin/institutes-of-the-christian-religion/v1.2"
+      },
       "sources": [
         {
-          "file": "source/institutes.thml.xml",
           "description": "CCEL ThML: John Calvin, Institutes of the Christian Religion, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845): the text",
-          "url": "https://www.ccel.org/ccel/c/calvin/institutes.xml",
-          "sha256": "d7995178c1fe1723d1124126010e430f12d0444239ad7f9a7c8c818aa9766717"
+          "file": "source/institutes.thml.xml",
+          "sha256": "d7995178c1fe1723d1124126010e430f12d0444239ad7f9a7c8c818aa9766717",
+          "url": "https://www.ccel.org/ccel/c/calvin/institutes.xml"
         }
       ],
+      "summary": "Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (Calvin Translation Society, Edinburgh, 1845), in six volumes: the CCEL text checked word for word against the 1845 printing and restored to it where CCEL departs.",
+      "template": "fgbooks 0.14.0",
+      "title": "Institutes of the Christian Religion",
+      "unit": "john-calvin/institutes-of-the-christian-religion",
+      "version": "v1.2",
       "witnesses": [
         {
           "description": "The 1845 printing, vol. 1 (archive.org scan, University of Toronto copy), read with Kraken and Tesseract and collated with the CCEL text: every difference checked on the page image",
@@ -2019,29 +2042,6 @@
           "url": "https://archive.org/details/institutesofthec03calvuoft"
         }
       ],
-      "coverage": {
-        "words": 691660,
-        "form": 3548,
-        "grammar": 11,
-        "wording": 838,
-        "added": 158,
-        "removed": 191,
-        "by_editor": 6811,
-        "by_machine": 10,
-        "gaps": 0,
-        "restored": 0,
-        "open": 0,
-        "notes_added": 4,
-        "notes_dropped": 35,
-        "unchanged": 99.4,
-        "form_pct": 0.5,
-        "grammar_pct": 0.0,
-        "wording_pct": 0.1
-      },
-      "built_with": {
-        "downloads": "adopted from R2",
-        "print": "adopted from R2"
-      },
       "files": [
         {
           "name": "institutes-of-the-christian-religion-v1-cover-vol-1-front.png",
@@ -2418,30 +2418,30 @@
       ]
     },
     {
+      "author": "John Calvin",
+      "based_on": "v1.2",
       "book": "john-calvin/institutes-of-the-christian-religion",
-      "unit": "john-calvin/institutes-of-the-christian-religion/modern",
+      "built_with": "adopted from R2",
+      "carried": true,
+      "coverage": null,
       "edition": "modern",
       "folder": "institutes-of-the-christian-religion",
-      "title": "Institutes of the Christian Religion (Modern English)",
-      "author": "John Calvin",
-      "version": "v1",
       "lulu_revision": 1,
-      "summary": "Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (Calvin Translation Society, Edinburgh, 1845), in six volumes: the CCEL text checked word for word against the 1845 printing and restored to it where CCEL departs.",
-      "based_on": "v1.2",
       "signed_off": {
-        "tag": "john-calvin/institutes-of-the-christian-religion/modern/v1",
         "commit": "125454e80bbc1c503700580f5ebe912fa542dca4",
         "date": "2026-12-05",
-        "signer": "Courtney",
         "note": "Based on: the Classic v1.2 (john-calvin/institutes-of-the-christian-religion/v1.2).",
-        "signature_verified": true
+        "signature_verified": true,
+        "signer": "Courtney",
+        "tag": "john-calvin/institutes-of-the-christian-religion/modern/v1"
       },
-      "carried": true,
-      "template": "fgbooks 0.14.0",
       "sources": [],
+      "summary": "Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (Calvin Translation Society, Edinburgh, 1845), in six volumes: the CCEL text checked word for word against the 1845 printing and restored to it where CCEL departs.",
+      "template": "fgbooks 0.14.0",
+      "title": "Institutes of the Christian Religion (Modern English)",
+      "unit": "john-calvin/institutes-of-the-christian-religion/modern",
+      "version": "v1",
       "witnesses": [],
-      "coverage": null,
-      "built_with": "adopted from R2",
       "files": [
         {
           "name": "institutes-of-the-christian-religion-v1-institutes-vol-1-modern.pdf",
@@ -5273,6 +5273,306 @@
           "name": "the-glorious-feast-of-the-gospel-v1-cover-modern-front.webp",
           "bytes": 36096,
           "sha256": "a6174c6dd362f340d8a98fc5bfaf373142ba91429f3afe9e63cbcc65bb0be50f"
+        }
+      ]
+    },
+    {
+      "book": "samuel-rutherford/letters",
+      "unit": "samuel-rutherford/letters",
+      "edition": "classic",
+      "folder": "letters",
+      "title": "Letters",
+      "author": "Samuel Rutherford",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Samuel Rutherford's Letters, all 365 in Andrew Bonar's order by date: Parts I and II from the EEBO-TCP transcription of Joshua Redivivus (1664), Part III from our own transcription of the 1675 edition, and the fourteen letters first printed by Bonar from his 1863 edition; in modern spelling.",
+      "signed_off": {
+        "tag": "samuel-rutherford/letters/v1",
+        "commit": "e63e7c1123dcfa00665114dfc1a27c7d14c25770",
+        "date": "2026-12-22",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [
+        {
+          "file": "source/A57970.tcp.xml",
+          "description": "EEBO-TCP A57970: Joshua Redivivus, or Mr Rutherfoord's Letters (Rotterdam?, 1664; Wing R2381), Parts I and II",
+          "url": "https://github.com/textcreationpartnership/A57970",
+          "sha256": "e50c2db06405b49ba387b9cc0080c6fc107f67834034386e99a8134b7d84160d"
+        },
+        {
+          "file": "source/A57970.supplied.xml",
+          "description": "The supplement: the TCP's keying slips corrected to the 1664 page images, and the two other transcriptions added after the 1664 text (<add src>); the TCP file untouched, its illegible places read in source/gaps.py",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_joshua-redivivus_rutherford-samuel_1664",
+          "sha256": "983cedeb9d3a4bc9758ee558d94e30b0010daf8a6054a4908644291776456b84"
+        },
+        {
+          "file": "source/R1675-part3.xml",
+          "description": "Our transcription of the Third Part of Mr Rutherfoord's Letters, the third edition (1675), 68 letters: three local OCRs (Kraken, PaddleOCR, PaddleOCR-VL) collated word by word, the disagreements read on the page images (README.md)",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_rutherfoords-letters-_rutherford-samuel-r_1675",
+          "sha256": "ee1f628dc7f4dc18c81cc09876dac38c3ed64d333f463864f345ba9f294b7ed8"
+        },
+        {
+          "file": "source/B1863-later.xml",
+          "description": "The fourteen letters first printed after 1675, from Andrew A. Bonar's first edition (Edinburgh, 1863, vol. II): the Project Gutenberg text of his 1891 edition, checked word by word against the 1863 page images' OCR and set to the 1863 readings",
+          "url": "https://archive.org/details/letsamuelr02ruth",
+          "sha256": "53ef0b6e50977fc16dffdf5267a20b03efac2acae0652ddf37b31a2856b6e9d9"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The 1664 printing, page images: local OCR (Kraken, PaddleOCR, PaddleOCR-VL); every gap of the TCP read on the page",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_joshua-redivivus_rutherford-samuel_1664"
+        },
+        {
+          "description": "Bonar's edition of 1891 (Project Gutenberg 42557): the order and numbers of the letters, and the check of doubtful Part III readings",
+          "url": "https://www.gutenberg.org/ebooks/42557"
+        },
+        {
+          "description": "Bonar's first edition (Edinburgh, 1863), vol. I",
+          "url": "https://archive.org/details/letsamr01ruth"
+        }
+      ],
+      "coverage": {
+        "words": 285690,
+        "form": 12238,
+        "grammar": 84,
+        "wording": 2284,
+        "added": 495,
+        "removed": 804,
+        "by_editor": 15193,
+        "by_machine": 8846,
+        "gaps": 1076,
+        "restored": 1076,
+        "open": 0,
+        "notes_added": 366,
+        "notes_dropped": 0,
+        "unchanged": 94.9,
+        "form_pct": 4.3,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.8
+      },
+      "built_with": {
+        "colophon": "0.88.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "letters-v1-cover-front.png",
+          "bytes": 392070,
+          "sha256": "7c2b93af6d144d22e74d3a0c5719ae789d3ce9f35a309092d4557487043cb98a"
+        },
+        {
+          "name": "letters-v1-cover-vol-1.pdf",
+          "bytes": 1745776,
+          "sha256": "1b886d1fcb2abe6c3f46728fda66ab1a4167370b8426a253009bb65a1d886beb",
+          "wrap": {
+            "spine": 0.851,
+            "color": "#2f2821",
+            "back": "letters-v1-cover-vol-1-back.webp",
+            "spine_image": "letters-v1-cover-vol-1-spine.webp",
+            "front": "letters-v1-cover-vol-1-front.webp"
+          }
+        },
+        {
+          "name": "letters-v1-cover-vol-2.pdf",
+          "bytes": 1745618,
+          "sha256": "6de1f56a777eeca820bd43d8480434e96bb033ce043967ae0513c2b0af690291",
+          "wrap": {
+            "spine": 0.828,
+            "color": "#302822",
+            "back": "letters-v1-cover-vol-2-back.webp",
+            "spine_image": "letters-v1-cover-vol-2-spine.webp",
+            "front": "letters-v1-cover-vol-2-front.webp"
+          }
+        },
+        {
+          "name": "letters-v1-vol-1.pdf",
+          "bytes": 2752667,
+          "sha256": "04f99885984d462b3eb102a42698230bff8ae6ca63567a709ffcb68ecbd3c7b7",
+          "print": {
+            "pages": 351,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "letters-v1-vol-2.pdf",
+          "bytes": 2641867,
+          "sha256": "3135136fbe6dcd056423f551087311d37fbdb5fb1622cd6fc84e48bb3ea4c46b",
+          "print": {
+            "pages": 341,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "letters-v1.epub",
+          "bytes": 1213470,
+          "sha256": "76c662751f56048da8484cba9785964a0d6eb64d206b1c5829061edc3742df13"
+        },
+        {
+          "name": "letters-v1-reader.html",
+          "bytes": 2480824,
+          "sha256": "524b3d32ac8fb7428e9d5c4a9898ff55ecfce491556a87e480014977b92babb3"
+        },
+        {
+          "name": "letters-v1-compare.html",
+          "bytes": 9054141,
+          "sha256": "037b8e94b92e42569da5436cfd3bd8e2867eafadd2b3a9302eaba5dc7729c0d2"
+        },
+        {
+          "name": "letters-v1-cover-vol-1-back.webp",
+          "bytes": 15818,
+          "sha256": "82edb74a5287a5bf043618257cf909f32d18729cc2a0c31b854b9a5c944aa1e6"
+        },
+        {
+          "name": "letters-v1-cover-vol-1-spine.webp",
+          "bytes": 4802,
+          "sha256": "de30b53e044855ee26c2e07d494771b2d1fc4e6a96e7b415c771b78f521d6073"
+        },
+        {
+          "name": "letters-v1-cover-vol-1-front.webp",
+          "bytes": 24284,
+          "sha256": "67efcfb854543ea4fa094edb848a8084eae33985276464f31d015feb96627b5d"
+        },
+        {
+          "name": "letters-v1-cover-vol-2-back.webp",
+          "bytes": 15818,
+          "sha256": "82edb74a5287a5bf043618257cf909f32d18729cc2a0c31b854b9a5c944aa1e6"
+        },
+        {
+          "name": "letters-v1-cover-vol-2-spine.webp",
+          "bytes": 4996,
+          "sha256": "36ea0fd2f8f2c45605f2f062bf3ef0d6d527969927c1e23b83b59cbc33893072"
+        },
+        {
+          "name": "letters-v1-cover-vol-2-front.webp",
+          "bytes": 24262,
+          "sha256": "94692e6bf321daabdb681606ad84c958fa38688c64d83d30e77e37b14e63efda"
+        }
+      ]
+    },
+    {
+      "book": "samuel-rutherford/letters",
+      "unit": "samuel-rutherford/letters/modern",
+      "edition": "modern",
+      "folder": "letters",
+      "title": "Letters",
+      "author": "Samuel Rutherford",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Samuel Rutherford's Letters, all 365 in Andrew Bonar's order by date: Parts I and II from the EEBO-TCP transcription of Joshua Redivivus (1664), Part III from our own transcription of the 1675 edition, and the fourteen letters first printed by Bonar from his 1863 edition; in modern spelling.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "samuel-rutherford/letters/modern/v1",
+        "commit": "e63e7c1123dcfa00665114dfc1a27c7d14c25770",
+        "date": "2026-12-22",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (samuel-rutherford/letters/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.88.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "letters-v1-cover-modern-front.png",
+          "bytes": 395960,
+          "sha256": "41fb0e42127cfbb3099ebe15a31ef984a8f89d3dff88054a409256036b975500"
+        },
+        {
+          "name": "letters-v1-cover-vol-1-modern.pdf",
+          "bytes": 1758083,
+          "sha256": "7f363868d380fdd17561f19d20187533cb6933277fa321e727e00557f852f0cc",
+          "wrap": {
+            "spine": 0.864,
+            "color": "#302822",
+            "back": "letters-v1-cover-vol-1-modern-back.webp",
+            "spine_image": "letters-v1-cover-vol-1-modern-spine.webp",
+            "front": "letters-v1-cover-vol-1-modern-front.webp"
+          }
+        },
+        {
+          "name": "letters-v1-cover-vol-2-modern.pdf",
+          "bytes": 1774229,
+          "sha256": "1adfeecc69b1b7dbc99a8634f36d1089eded748248af120ca24e9da2df260bf8",
+          "wrap": {
+            "spine": 0.839,
+            "color": "#302922",
+            "back": "letters-v1-cover-vol-2-modern-back.webp",
+            "spine_image": "letters-v1-cover-vol-2-modern-spine.webp",
+            "front": "letters-v1-cover-vol-2-modern-front.webp"
+          }
+        },
+        {
+          "name": "letters-v1-modern.epub",
+          "bytes": 1218129,
+          "sha256": "a50d69316d89ec897838a6cce972c514be6f8d00d9f2864ff25437d730c6e670"
+        },
+        {
+          "name": "letters-v1-vol-1-modern.pdf",
+          "bytes": 2703057,
+          "sha256": "b7ba4cf35f1f67cc6e2946c157a26604fe5b9b94235486e56cdd1a60816931cc",
+          "print": {
+            "pages": 357,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "letters-v1-vol-2-modern.pdf",
+          "bytes": 2758535,
+          "sha256": "3aa74c3041d8e79dcd27d401559041090332d9640a64848c04602345aa552580",
+          "print": {
+            "pages": 346,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "letters-v1-modern-reader.html",
+          "bytes": 2515379,
+          "sha256": "6ff72ed6525a7f7d0814dab40b1f2f176115b5466e697881ca127f598d555f94"
+        },
+        {
+          "name": "letters-v1-cover-vol-1-modern-back.webp",
+          "bytes": 15510,
+          "sha256": "115063325da0f3c82a878fe130d147698deaca4df597c3843d2251793b7792cd"
+        },
+        {
+          "name": "letters-v1-cover-vol-1-modern-spine.webp",
+          "bytes": 6240,
+          "sha256": "3ef2f2e86163ce2d547ba38e2ffc126999e2de3ec072abdbbfe6a7821577db5d"
+        },
+        {
+          "name": "letters-v1-cover-vol-1-modern-front.webp",
+          "bytes": 25394,
+          "sha256": "d12dd45f14e5684917afdf9a2c400dcc8c62d4ea95b19e912b47d9648f935089"
+        },
+        {
+          "name": "letters-v1-cover-vol-2-modern-back.webp",
+          "bytes": 15510,
+          "sha256": "115063325da0f3c82a878fe130d147698deaca4df597c3843d2251793b7792cd"
+        },
+        {
+          "name": "letters-v1-cover-vol-2-modern-spine.webp",
+          "bytes": 6318,
+          "sha256": "3c090a32b02dc947790b59a319ac2a972a696f32645fc8d48423a440ffe049bf"
+        },
+        {
+          "name": "letters-v1-cover-vol-2-modern-front.webp",
+          "bytes": 25506,
+          "sha256": "d380d41481c555997cbf86ae4cd1b600ff607fec044cb48f8ba17fc833b7c8f9"
         }
       ]
     },

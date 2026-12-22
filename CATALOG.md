@@ -1,4 +1,4 @@
-# Freely Given Books: release 2026.12.18
+# Freely Given Books: release 2026.12.22
 
 Get it: `git clone --recursive -b stable https://github.com/freely-given-books/books.git`, then `./fgb build`.
 
@@ -22,7 +22,7 @@ git diff --stat <author>/<book>/vN stable -- books/<author>/<book>   # that edit
 sha256sum -c SHA256SUMS                                         # the downloads
 ```
 
-Built with colophon 0.87.0.
+Built with colophon 0.88.0.
 
 | Book | Author | Edition | Version | Signed off |
 | --- | --- | --- | --- | --- |
@@ -70,6 +70,8 @@ Built with colophon 0.87.0.
 | [The Bruised Reed and Smoking Flax (Modern English)](#the-bruised-reed-and-smoking-flax-modern-english) | Richard Sibbes | Modern English | v1 | 2026-12-05 |
 | [The Glorious Feast of the Gospel](#the-glorious-feast-of-the-gospel) | Richard Sibbes | Classic | v16.1 (between Lulu revisions) | 2026-12-11 |
 | [The Glorious Feast of the Gospel (Modern English)](#the-glorious-feast-of-the-gospel-modern-english) | Richard Sibbes | Modern English | v1 | 2026-11-22 |
+| [Letters](#letters) | Samuel Rutherford | Classic | v1 | 2026-12-22 |
+| [Letters](#letters) | Samuel Rutherford | Modern English | v1 | 2026-12-22 |
 | [Lex, Rex](#lex-rex) | Samuel Rutherford | Classic | v1 | 2026-12-18 |
 | [Lex, Rex (Modern English)](#lex-rex-modern-english) | Samuel Rutherford | Modern English | v1 | 2026-12-18 |
 | [The Crook in the Lot](#the-crook-in-the-lot) | Thomas Boston | Classic | v3 | 2026-11-27 |
@@ -910,6 +912,44 @@ Sibbes's sermons on Isaiah 25:6-9 from the first edition (1650), in modern spell
 - its text follows the Classic v16
 - sign-off note: Based on: the Classic v16 (richard-sibbes/the-glorious-feast-of-the-gospel/v16).
 - files: `the-glorious-feast-of-the-gospel-v1-modern.pdf`, `the-glorious-feast-of-the-gospel-v1-cover-modern.pdf`, `the-glorious-feast-of-the-gospel-v1-cover-modern-front.png`, `the-glorious-feast-of-the-gospel-v1-modern.epub`, `the-glorious-feast-of-the-gospel-v1-modern-reader.html`, `the-glorious-feast-of-the-gospel-v1-cover-modern-back.webp`, `the-glorious-feast-of-the-gospel-v1-cover-modern-spine.webp`, `the-glorious-feast-of-the-gospel-v1-cover-modern-front.webp`
+
+## Letters
+
+Samuel Rutherford's Letters, all 365 in Andrew Bonar's order by date: Parts I and II from the EEBO-TCP transcription of Joshua Redivivus (1664), Part III from our own transcription of the 1675 edition, and the fourteen letters first printed by Bonar from his 1863 edition; in modern spelling.
+
+- folder: `books/samuel-rutherford/letters`
+- version v1: tag `samuel-rutherford/letters/v1`, signed off 2026-12-22 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- source: EEBO-TCP A57970: Joshua Redivivus, or Mr Rutherfoord's Letters (Rotterdam?, 1664; Wing R2381), Parts I and II <https://github.com/textcreationpartnership/A57970>, `source/A57970.tcp.xml` (sha256 `e50c2db06405b49b…`)
+- source: The supplement: the TCP's keying slips corrected to the 1664 page images, and the two other transcriptions added after the 1664 text (<add src>); the TCP file untouched, its illegible places read in source/gaps.py <https://archive.org/details/bim_early-english-books-1641-1700_joshua-redivivus_rutherford-samuel_1664>, `source/A57970.supplied.xml` (sha256 `983cedeb9d3a4bc9…`)
+- source: Our transcription of the Third Part of Mr Rutherfoord's Letters, the third edition (1675), 68 letters: three local OCRs (Kraken, PaddleOCR, PaddleOCR-VL) collated word by word, the disagreements read on the page images (README.md) <https://archive.org/details/bim_early-english-books-1641-1700_rutherfoords-letters-_rutherford-samuel-r_1675>, `source/R1675-part3.xml` (sha256 `ee1f628dc7f4dc18…`)
+- source: The fourteen letters first printed after 1675, from Andrew A. Bonar's first edition (Edinburgh, 1863, vol. II): the Project Gutenberg text of his 1891 edition, checked word by word against the 1863 page images' OCR and set to the 1863 readings <https://archive.org/details/letsamuelr02ruth>, `source/B1863-later.xml` (sha256 `53ef0b6e50977fc1…`)
+- witness: The 1664 printing, page images: local OCR (Kraken, PaddleOCR, PaddleOCR-VL); every gap of the TCP read on the page <https://archive.org/details/bim_early-english-books-1641-1700_joshua-redivivus_rutherford-samuel_1664>
+- witness: Bonar's edition of 1891 (Project Gutenberg 42557): the order and numbers of the letters, and the check of doubtful Part III readings <https://www.gutenberg.org/ebooks/42557>
+- witness: Bonar's first edition (Edinburgh, 1863), vol. I <https://archive.org/details/letsamr01ruth>
+- files: `letters-v1-cover-front.png`, `letters-v1-cover-vol-1.pdf`, `letters-v1-cover-vol-2.pdf`, `letters-v1-vol-1.pdf`, `letters-v1-vol-2.pdf`, `letters-v1.epub`, `letters-v1-reader.html`, `letters-v1-compare.html`, `letters-v1-cover-vol-1-back.webp`, `letters-v1-cover-vol-1-spine.webp`, `letters-v1-cover-vol-1-front.webp`, `letters-v1-cover-vol-2-back.webp`, `letters-v1-cover-vol-2-spine.webp`, `letters-v1-cover-vol-2-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 285,690 printed words; 94.9% as printed
+- changed in form only (spelling, case, punctuation): 12,238 words (4.3%)
+- grammar modernized (hath -> has, thou -> you): 84 words (0.0%)
+- changed in wording (emendations): 2,284 words (0.8%); 495 words added, 804 removed
+- gaps in the transcription: 1076, 1076 restored, 0 left open
+- notes: 366 added by the editor, 0 printed notes left out
+
+## Letters
+
+Samuel Rutherford's Letters, all 365 in Andrew Bonar's order by date: Parts I and II from the EEBO-TCP transcription of Joshua Redivivus (1664), Part III from our own transcription of the 1675 edition, and the fourteen letters first printed by Bonar from his 1863 edition; in modern spelling.
+
+- folder: `books/samuel-rutherford/letters`
+- version v1: tag `samuel-rutherford/letters/modern/v1`, signed off 2026-12-22 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (samuel-rutherford/letters/v1).
+- files: `letters-v1-cover-modern-front.png`, `letters-v1-cover-vol-1-modern.pdf`, `letters-v1-cover-vol-2-modern.pdf`, `letters-v1-modern.epub`, `letters-v1-vol-1-modern.pdf`, `letters-v1-vol-2-modern.pdf`, `letters-v1-modern-reader.html`, `letters-v1-cover-vol-1-modern-back.webp`, `letters-v1-cover-vol-1-modern-spine.webp`, `letters-v1-cover-vol-1-modern-front.webp`, `letters-v1-cover-vol-2-modern-back.webp`, `letters-v1-cover-vol-2-modern-spine.webp`, `letters-v1-cover-vol-2-modern-front.webp`
 
 ## Lex, Rex
 
