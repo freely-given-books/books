@@ -21,22 +21,18 @@
 #let ink = rgb("#E8DCC4")
 #let gold = rgb("#B99A62")
 
-// letterspaced type is set with a blank after its last letter too, which puts centred lines a little to
-// the left (seen on the Modern English label, 2026-12-22): take that blank off again
-#let spaced(t, body, ..style) = text(tracking: t, ..style, { body; h(-t) })
-
 #let front(volume, edition) = box(width: 6in, height: 9in, {
-  place(top + center, dy: 0.62in, spaced(0.32em, font: "EB Garamond", size: 12pt, fill: gold,
+  place(top + center, dy: 0.62in, text(font: "EB Garamond", size: 12pt, tracking: 0.32em, fill: gold,
     upper[Samuel Rutherford]))
   place(top + center, dy: 5.22in, align(center, stack(dir: ttb,
-    spaced(0.06em, font: "Cinzel", weight: "bold", size: 56pt, fill: ink)[Letters],
+    text(font: "Cinzel", weight: "bold", size: 56pt, tracking: 0.06em, fill: ink)[Letters],
     v(0.2in),
     diamond-rule(gold, width: 1.5in, drawn: true),
     v(0.2in),
     if volume == none { text(font: "EB Garamond", style: "italic", size: 15pt, fill: ink)[Joshua Redivivus] }
-    else { spaced(0.24em, font: "Cinzel", size: 13pt, fill: ink)[Volume #volume] },
+    else { text(font: "Cinzel", size: 13pt, tracking: 0.24em, fill: ink)[Volume #volume] },
     ..if edition != none { (v(0.2in), box(stroke: (top: 0.6pt + gold, bottom: 0.6pt + gold),
-      inset: (x: 0.05in, y: 0.07in), spaced(0.3em, font: "EB Garamond", size: 9pt, fill: gold,
+      inset: (x: 0.05in, y: 0.07in), text(font: "EB Garamond", size: 9pt, tracking: 0.3em, fill: gold,
       upper(edition)))) } else { () },
   )))
 })
