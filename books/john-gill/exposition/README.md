@@ -7,6 +7,7 @@ released or for sale yet.
 | Book | Chapters | Verses | Notes | First edition |
 | --- | --- | --- | --- | --- |
 | Ruth | 4 | 85 | 84 | 1763-66, vol. 2 (the 1765 volume), pp. 365-382 |
+| Isaiah | 66 | 1,292 | 1,319 | 1757-58, vol. 1 (the 1757 volume), pp. 1-374 |
 | Malachi | 4 | 55 | 115 | 1757-58, vol. 2 (the 1758 volume), pp. 718-741 |
 | Matthew | 28 | 1,071 | 1,744 | 1746-48 (London: Aaron Ward and others), vol. 1, pp. 1-338 |
 | Mark | 16 | 678 | 290 | 1746-48 (London: Aaron Ward and others), vol. 1, pp. 339-447 |
