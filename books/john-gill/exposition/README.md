@@ -25,6 +25,7 @@ released or for sale yet.
 | 1 Timothy | 6 | 113 | 93 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 255-297 |
 | 2 Timothy | 4 | 83 | 38 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 298-325 |
 | Titus | 3 | 46 | 30 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 326-343 |
+| Philemon | 1 | 25 | 5 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 344-350 |
 | Jude | 1 | 25 | 37 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 626-638 |
 
 ## What is in a folder
