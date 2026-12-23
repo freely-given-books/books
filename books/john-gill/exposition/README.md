@@ -16,6 +16,7 @@ released or for sale yet.
 | Romans | 16 | 433 | 295 | 1746-48 (London: Aaron Ward and others), vol. 2, pp. 378-546 |
 | 1 Corinthians | 16 | 437 | 369 | 1746-48 (London: Aaron Ward and others), vol. 2, pp. 547-695 |
 | 2 Corinthians | 13 | 257 | 154 | 1746-48 (London: Aaron Ward and others), vol. 2, pp. 696-785 |
+| Galatians | 6 | 149 | 123 | 1746-48 (London: Aaron Ward and others), vol. 2, pp. 787-799, and vol. 3, pp. 3-56 |
 | Ephesians | 6 | 155 | 92 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 57-107 |
 | 1 Timothy | 6 | 113 | 93 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 255-297 |
 | 2 Timothy | 4 | 83 | 38 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 298-325 |
