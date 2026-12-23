@@ -40,3 +40,6 @@ SPELLING.update({w: w.capitalize() for w in "acte argonautes briges cale catarac
 SPELLING.update({"cv": "cv", "carcases": "carcases"})  # P9: names of Acts; Psalm cv.
 SPELLING.update({"bee": "bee"})   # P11: the insect, not "be"
 KEEP_DOUBLED_ETH = True   # committeth, untie, Joses stay (colophon, 12-21); on for every new book
+
+# P20 (12-22): the second half of a word divided over a page break ("communica-/tive", "thank-/ful") is not an old spelling of its own
+SPELLING.update({"tive": "tive", "ful": "ful"})
