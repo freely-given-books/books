@@ -2,8 +2,9 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 14 |
+| spelling | 15 |
 | emendation | 4 |
+| note moved | 1 |
 | grammar | 1 |
 
 ## emendation
@@ -31,6 +32,7 @@
 - innundation → inundation
 - referr’d → referred
 - rhetotic → rhetoric
+- rul’d → ruled
 - vith → with
 - whatsoveer → whatsoever
 
