@@ -34,6 +34,7 @@ released or for sale yet.
 | 2 John | 1 | 13 | 9 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 619-622 |
 | 3 John | 1 | 14 | 1 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 622-626 |
 | Jude | 1 | 25 | 37 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 626-638 |
+| Revelation | 22 | 404 | 495 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 639-813 |
 
 ## What is in a folder
 
