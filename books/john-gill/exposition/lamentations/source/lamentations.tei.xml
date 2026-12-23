@@ -6,7 +6,7 @@
 <title>An Exposition of the Books of the Prophets of the Old Testament: Lamentations</title>
 <author>Gill, John, 1697-1771.</author>
 <respStmt><resp>review of modernized spelling, emendations, list structure</resp><name xml:id="editor">Freely Given Books</name></respStmt><respStmt><resp>automatic spelling modernization, abbreviation expansion and reconstruction of illegible letters (build_tei.py)</resp><name xml:id="auto">Machine pass</name></respStmt></titleStmt>
-<editionStmt><edition>The first edition, 1757-58, vol. 1, pp. 658-690, transcribed for Freely Given Books</edition></editionStmt>
+<editionStmt><edition>The first edition, 1757-58, vol. 1 (the 1757 volume), pp. 658-690, transcribed for Freely Given Books</edition></editionStmt>
 <publicationStmt>
 <publisher>Freely Given Books</publisher>
 <availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0: this transcription of a public-domain print is dedicated to the public domain.</licence></availability>
@@ -14,7 +14,7 @@
 <sourceDesc>
 <biblFull>
 <titleStmt><title>An Exposition of the Books of the Prophets of the Old Testament</title><author>Gill, John, 1697-1771.</author></titleStmt>
-<editionStmt><edition>The first edition, 1757-58, vol. 1.</edition></editionStmt>
+<editionStmt><edition>The first edition, 1757-58, vol. 1 (the 1757 volume).</edition></editionStmt>
 <publicationStmt><publisher>London</publisher><date>1757</date></publicationStmt>
 <notesStmt><note>Transcribed from the colour scan of vol. 1 (Internet Archive expositionofbook0001gill, images 0684-0716 = pp. 658-690). Every page typed cold from the image, the notes twice, every Hebrew and Greek run and every place where two readings differed settled on the image, and the whole compared with a later electronic text. The long s is kept as printed (ſ); line-end hyphens are &lt;g ref="char:EOLhyphen"/&gt;; Gill's drop capitals are marked &lt;hi rend="dropcap"&gt;.</note></notesStmt>
 </biblFull>
