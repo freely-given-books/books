@@ -1,0 +1,2580 @@
+# Ruth, John Gill’s Exposition. The first edition, 1763-66, vol. 2 (the 1765 volume), pp. 365-382. As printed.
+# #page <printed page> <image>; #head, #sig, #catch = running head, signature, catchword; #block h|a|b = heading, left column, right column; one printed line per line;
+# {x} = note letter; #notes = one note per line "x | text"; long s as printed (ſ); <i> = italics; #dropcap X before the line a drop cap begins; ꝟ. = verse sign; {he:..} {grc:..} {syr:..} {ar:..} = foreign words.
+
+#page - f371
+#head -
+#block h
+R U T H.
+#block a
+THIS book is called Ruth, not
+becauſe ſhe was the author of it,
+but becauſe ſhe is the principal
+ſubject of it. In the Syriac and
+Arabic verſions, it is called the
+book of Ruth the Moabiteſs,
+which deſcribes her by the coun-
+try of which ſhe was. Her name, according to
+Hillerus{l} ſignifies beautiful, of a good aſpect, the
+ſame with Calliope in Greek. As to the author of
+this book, ſome attribute it to Eli the prieſt, who
+ſeems to have been too ſoon to give an account of
+the birth of David; others to Gad or Nathan;
+ſome to Hezekiah, and others to Ezra; but what
+the Talmudiſts aſſert, which is moſt generally re-
+ceived, and moſt probable, is, that it was written
+by Samuel; ſo they ſay Samuel{m} wrote his own
+book, Judges, and Ruth; and it is commonly ſaid
+that this book is an appendix to that of the judges,
+and an introduction to Samuel, and is fitly placed
+between them both. According to Euſebius{n}, with
+the Hebrews, Judges and Ruth make one book
+#block b
+they call Shophetim or Judges; the prineipal deſign
+of it is to give the genealogy of David, whom
+Samuel had anointed to be king of Iſrael, and
+from whom the Meſſiah was to come, and who
+therefore may be ſaid to be the aim and ſcope of it,
+as he is of all ſcripture; and whereby it appears
+that he ſprung both from Jews and Gentiles, and
+is the ſaviour of both, and there is a good founda-
+tion for both to hope in him; and the call and
+converſion of Ruth the Moabiteſs, may be con-
+ſidered as a ſhadow, emblem, and pledge of the
+converſion of the Gentiles. Many things beſides
+may be learnt from this little book, as the diffe-
+rent circumſtances of good people in this life, and
+the particular providence of God reſpecting them.
+It furniſhes out examples of bearing afflictions pa-
+tiently, of induſtry, courteouſneſs, kindneſs to
+ſtrangers, and young converts; and none can
+doubt of the divine authority of this book, that
+conſiders the uſe made of it in the genealogies of
+Chriſt by the evangeliſts Matthew and Luke.
+#block h
+C H A P. I.
+#block a
+THIS chapter treats of a family that removed
+from the land of Canaan to the land of Moab
+on account of a famine, where the father of it
+and his two ſons died, and each of them left a wi-
+dow, ꝟ. 1—5. the mother-in-law propoſed to re-
+turn to her own country, and ſet forward with her
+two daughters in law, whom, when they had gone
+a little way with her, ſhe intreated to go back, and
+expoſtulated with them about it, ꝟ. 6—13. upon
+which one of them did, but the other, Ruth, the
+ſubject of this book, reſolved to go the journey
+with her, ꝟ. 14—18. and they both came to Beth-
+lehem, the former reſidence of her mother-in-law
+Naomi, who was greatly taken notice of by her
+old friends and acquaintance, to whom ſhe related
+her preſent circumſtances, ꝟ. 19—22.
+ꝟ. 1. Now it came to paſs, in the days when the
+judges ruled, &c.] So that it appears that this
+hiſtory is of time and things after the affair of Mi-
+cah, and of the concubine of the Levite, and of
+the war between Iſrael and Benjamin; for in thoſe
+times there was no king nor judge in Iſrael; but to
+what time of the judges, and which government
+#block b
+of theirs it belongs to, is not agreed on. Jo-
+ſephus{o} places it in the government of Eli, but
+that is too late for Boaz, the grandfather of Jeſſe,
+the father of David, to live. Some Jewiſh writers,
+as Jarchi, ſay it was in the times of Ibzan, who
+they ſay{p} is the ſame with Boaz, but without
+proof, and which times are too late alſo for this
+hiſtory. The Jewiſh chronology{q} comes nearer
+the truth, which carries it up as high as the times
+of Eglon, king of Moab, when Ehud was judge;
+and with which Dr. Lightfoot{r} pretty much agrees,
+who puts this hiſtory between the third and fourth
+chapters of Judges, and ſo muſt belong to the
+times of Ehud or Shamgar. Junius refers it to
+the times of Deborah and Barak; and others{s} on
+account of the famine, think it began in the times
+when the Midianites oppreſſed Iſrael, and carried
+off the fruits of the earth, which cauſed it, when
+Gideon was raiſed up to be their judge; Alting{t}
+places it in the times of Jephthah; ſuch is the
+uncertainty about the time referred to: that there
+was a famine in the land; the land of Canaan,
+that very fruitful country. The Targum ſays this
+was the ſixth famine that had been in the world,
+#catch and
+#notes
+l | Onomaſtic. Sacr. p. 211.
+m | T. Bab. Bava Bathra, fol. 13. 2.
+n | Eccl. Hiſt. l. 6. c. 25.
+| Antiqu. l. 5. c. 9. §. 1.
+p | T. Bab. Bava Bathra, fol. 91. 1. Tzemach David, par. 1. fol. 8. 2. Jarchi & Abendana in loc
+q | Seder Olam Rabba, c. 12. p. 33.
+r | Works, vol. I. p. 48.
+s | Rambachius in loc. & Majus in ib. ſo Bp. Patrick. Lampe Hiſt. Eccl. l. 1. c. 5. p. 22.
+t | Theolog. Hiſt. loc. 2. p. 84.
+
+#page 366 f372
+#head R U T H. Ch. i. ꝟ. 2—6.
+#block a
+and it was in the days of Boaz, who is called Ib-
+zan the juſt, and who was of Bethlehem Judah;
+but it is more probable that it was in the days of
+Gideon, as before obſerved, than in the days of Ib-
+zan: and a certain man of Bethlehem-Judah; ſo
+called to diſtinguiſh it from another Bethlehem in
+the tribe of Zebulun, Joſh. xix. 15. which had its
+name from the fruitfulneſs of the place, and the
+plenty of bread in it, and yet the famine was here;
+hence this man with his family removed from it:
+and went to ſojourn in the country of Moab; where
+there was plenty; not to dwell there, but to ſo-
+journ for a time, until the famine was over: he
+and his wife, and his two ſons; the names of each
+of them are next given.
+ꝟ. 2. And the name of the man was Elimelech,
+&c.] Which ſignifies my God is king, as he was
+king over Iſrael. In the times of the judges, the
+government was a theocracy; the judges were
+raiſed up immediately by the Lord, and ruled un-
+der him; the Targum calls him a great man, and
+ſo Jarchi; and it is very likely he was, eſpecially
+if it be true what is ſaid in the Jewiſh chronology{u},
+that he was the brother of Salmon, prince of the
+tribe of Judah; and it is certain that Boaz the
+ſon of Salmon was a kinſman of his, ch. ii. 1. and
+the name of his wife Naomi; which ſignifies ſweet,
+pleaſant, very likely a comely perſon, and of a
+ſweet diſpoſition; a name of the ſame ſignification
+with Naamah, the ſiſter of Tubal Cain, Gen. iv.
+22. and according to the Talmudiſts ſhe was Eli-
+melech’s brother’s daughter; for they ſay{w}, that
+Elimelech, Salmon, and the kinſman, (ſpoken of in
+this book) and the father of Naomi, were all of
+them the ſons of Nahſhon, prince of the tribe of
+Judah; the ſame Jarchi obſerves on ꝟ. 22. and the
+name of his two ſons Mahlon and Chilion; which
+ſeem to have their names from weakneſs and con-
+ſumption, being perhaps weakly and conſumptive
+perſons; and it appears they both died young. It
+is a tradition of the Jews, mentioned by Aben
+Ezra, that theſe are the ſame with Joaſh and Sa-
+raph, who are ſaid to have dominion in Moab,
+1 Chron. iv. 22. which is not likely: Ephrathites of
+Bethlehem-Judah; Jarchi interprets Ephrathites by
+men of worth and eſteem; and the Targum is,
+Ephrathites, great men of Bethlehem-Judah; but no
+doubt they were called ſo, becauſe Ephratah was
+one of the names of Bethlehem, Gen. xxxv. 19.
+Mic. v. 2. ſo called from its fruitfulneſs; though
+Aben Ezra thinks it had its name from Ephratah
+the wife of Caleb; but it was ſo called in the time
+of Moſes, as in the paſſage referred to: and they
+came into the country of Moab, and continued there;
+unto their death; all excepting Naomi, who re-
+turned when ſhe heard the famine was over.
+ꝟ. 3. And Elimelech Naomi’s huſband died, &c.]
+According to Joſephus{x}, after he had dwelt in the
+land ten years, and had married his two ſons to
+Moabitiſh women; but, as Alſhech obſerves, the
+text ſhews that whilſt he was living they were not
+married to them, but after his death; and it is
+ſaid of them only that they dwelt there about ten
+years; ſo that it is moſt probable that their father
+died quickly after he came into the land of Moab:
+and ſhe was left and her two ſons; in a ſtrange land,
+ſhe without a huſband, and they without a fa-
+ther.
+#block b
+ꝟ. 4. And they took them wives of the women of
+Moab, &c.] Not before they were proſelyted to the
+Jewiſh religion, as Aben Ezra thinks, and which
+ſeems plainly to be the caſe of Ruth; at leaſt ſhe
+was ſo afterwards, if not before; and alſo of Or-
+pah, as the ſame writer concludes from ꝟ. 15.
+though others are of a different opinion, and ſome
+excuſe their marriage, and others condemn it as
+unlawful, among whom is the Targumiſt, who
+paraphraſes the words, “ and they tranſgreſſed
+the decree of the Word of the Lord, and took to
+them ſtrange wives of the daughters of Moab;”
+however it was ſo permitted by the Lord, and or-
+dered in providence, that from one of them the
+Meſſiah might ſpring: and the name of the one was
+Orpah; ſhe was married to Chilion; and Alſhech
+gathers from hence, that the youngeſt was mar-
+ried firſt before his brother: and the name of the
+other Ruth; the Targum adds, “ the daughter of
+Eglon, king of Moab;” and that ſhe was his daugh-
+ter, or the daughter of his ſon, is a notion com-
+monly received with the Jews{y}, though without
+any juſt foundation; ſhe was married to Mahlon,
+ch. iv. 10. one Philo{z} aſſerts theſe two women to
+be own ſiſters, for what reaſon does not appear;
+and a Jewiſh writer{a} ſays they were both daughters
+of Eglon, king of Moab: and they dwelt there
+about ten years; that is, Mahlon and Chilion, who
+married theſe women; which is to be reckoned
+either from the time they came into the land, or
+from the time of their marriage; the latter ſeems
+to be the caſe from the connexion of the words.
+ꝟ. 5. And Mahlon and Chilion died alſo both of
+them, &c.] As well as their father in the land of
+Moab, after they had lived with their wives
+in it about ten years; the Targum is, “ becauſe
+they tranſgreſſed the decree of the Word of the
+Lord, and joined in affinity with ſtrange people,
+their days were cut off;” or ſhortened: and the
+woman was left of her two ſons and her huſband;
+deprived both of her huſband and her ſons, which
+was a great affliction, aggravated by her being in a
+ſtrange country; many are the afflictions of the
+righteous.
+ꝟ. 6. Then ſhe aroſe with her daughters-in-law
+that ſhe might return from the country of Moab,
+&c.] After the death of her two ſons, and having
+heard of the ceaſing of the famine in Iſrael, ſhe
+had a deſire to go into her own country, where ſhe
+would have better opportunities of ſerving the
+Lord; and having no heart to ſtay in Moab, an
+idolatrous country, where ſhe had loſt her huſ-
+band, and her two ſons; and therefore prepared
+for her journey, and ſet forward, and her two daugh-
+ters-in-law with her, to accompany her ſome part
+of the way; for it does not appear to be their in-
+tention, at leaſt at firſt ſetting out, to go with her
+into the land of Canaan; and therefore it is only
+ſaid, that they aroſe that ſhe might return, &c. for
+ſhe had heard in the country of Moab; which was
+near the land of Iſrael, the borders of it reaching
+to the ſalt-ſea; the Targum ſays, ſhe heard it by
+the mouth of an angel, but it is highly probable
+it was by common fame: that the Lord had viſited
+his people in giving them bread; that he had been
+kind and gracious to the people of Iſrael, by grant-
+ing them plenty of proviſions; which might be
+their happy caſe after Gideon had vanquiſhed the
+#catch Midianites,
+#notes
+u | Seder Olam Rabba, c. 12. p. 34. Shalſhalet Hakabala, fol. 8. 1.
+w | T. Bab. Bava Bathra, fol. 91. 1. Sanhedrin, fol. 105. 2. Horayot, fol. 10. 2.
+x | Ut ſupra. Zohar in Deut. fol. 109. 2.
+y | T. Bab. Nazir, fol. 23. 2. Sotah, fol. 47. 1.
+z | Apud Druſium in loc.
+a | Shalſhalet Hakabala, fol. 8, 1.
+
+#page 367 f373
+#head Ch. i. ꝟ. 7—13. R U T H.
+#block a
+Midianites, who came yearly, and deſtroyed and
+carried off the fruits of the earth, which had
+cauſed a famine; ſee Judg. vi. 3, 4, 5, 6. and viii.
+28. It ſeems as if the famine had continued 10
+years, ſee ꝟ. 4. nor need this be thought incredi-
+ble, ſince there was a famine in Lydia, which laſted
+18 years{b}.
+ꝟ. 7. Wherefore ſhe went forth out of the place
+where ſhe was, &c.] What part of Moab ſhe had
+dwelt in, and now removed from, is not ſaid; it
+is called the country or field of Moab, ſhe returned
+from; hence ſome have thought, that ſhe and her
+huſband, and her ſons, did not live in any of the
+cities of Moab, but in a field; either becauſe the
+Moabites would not ſuffer them to dwell in their ci-
+ties, only allowed them to pitch their tents in
+their fields; or they choſe to dwell there, that
+they might as much as poſſible avoid converſation
+with them, and be preſerved from their idolatry,
+and other corruptions: and her two daughters-in-law
+with her; who out of reſpect to her, accompanied
+her ſome part of the way, as relations and friends
+uſually did: and they went on the way to return un-
+to the land of Judah; they went along with her to
+the border of the land of Judah, in her return
+thither; for returning can only be ſaid of her with
+any propriety, becauſe her two daughters had
+never been there; that was not the country from
+whence they came, and therefore could not be ſaid
+to return thither.
+ꝟ. 8. And Naomi ſaid to her two daughters-in-law,
+&c.] When they were come, as it is very probable,
+to the utmoſt limits of the land of Moab, and to
+the borders of the land of Iſrael: go return each
+unto her mother’s houſe; the mother’s houſe is men-
+tioned, and not the father’s, not becauſe they had
+no father living; for it is certain Ruth had a fa-
+ther as well as a mother, ch. ii. 11. but becauſe
+mothers are moſt affectionate to their daughters,
+and they moſt converſant together; and becauſe
+women in thoſe times had apartments to themſelves,
+and who uſed to take their daughters to them when
+become widows; though ſuch was the ſtrong love
+of thoſe young widows to their mother-in-law,
+that they choſe rather to dwell with her, whilſt ſhe
+lived in Moab, than with their own mothers: the
+Lord deal kindly with you, as ye have dealt with the
+dead, and with me; that is, with their huſbands,
+who were dead; as the Targum is, that they re-
+fuſed to marry men after their death; or rather it
+reſpects their affectionate care of their huſbands,
+and behaviour towards them when living, as well
+as the reſpect they ſhewed to their memory, at and
+ſince their death; and alſo their filial duty to her,
+both before and ſince; and particularly, as the
+Targum expreſſes it, in that they had fed and ſup-
+ported her.
+ꝟ. 9. The Lord grant you, &c.] Some make a
+ſupplement here, the Targum a perfect reward,
+Aben Ezra an huſband; and ſo Joſephus ſays{c}, ſhe
+wiſhed them happier marriages, than they had
+with her ſons, who were ſo ſoon taken from them;
+but a ſupplement ſeems needleſs, for what follows
+is connected with the wiſh, and contains the ſum of
+it: that you may find reſt; each of you: in the
+houſe of her huſband; that is, that they might each
+of them be bleſſed with a good huſband, with
+whom they might live free from brawls and con-
+tentions, as well as from the diſtreſſing cares of
+life, having huſbands to provide all things neceſ-
+ſary for them, and ſo from all the ſorrows and di-
+#block b
+ſtreſſes of a widowhood-eſtate: then ſhe kiſſed
+them; in token of her affection for them, and in
+order to part with them; it being uſual then as now
+for relations and friends to kiſs at parting: and
+they lift up their voice and wept; to think they muſt
+part, and never ſee one another more; their paſ-
+ſions worked vehemently, and broke out in ſobs,
+and ſighs, and tears, and loud crying.
+ꝟ. 10. And they ſaid unto her, &c.] When they
+had vented themſelves in cries and tears, and had
+recovered their ſpeech: ſurely we will return with
+thee unto thy people; to be proſelyted, as the Tar-
+gum; not only to dwell with them, but to worſhip
+with them.
+ꝟ. 11. And Naomi ſaid, turn again my daughters,
+&c.] Suppoſing this reſolution of theirs only aroſe
+from a natural affection, and not from any love to
+the God or people of Iſrael; at leaſt doubting
+whether it was ſo or no, and willing to try whether
+any one, or both of them, were really from a prin-
+ciple of religion inclined to go with her; and deſi-
+rous that they would thoroughly conſider what
+they did, leſt they ſhould repent and apoſtatize,
+and bring a reproach upon the true religion: why
+will ye go with me? what reaſon can you give? this
+ſhe ſaid in order to get out of them, if there was
+any real inclination in them to the true worſhip
+and ſervice of God; though ſhe keeps out that
+from her own queſtions put to them as follows,
+that it might come purely from themſelves: are
+there yet any more ſons in my womb, that they may
+be your huſbands? is there any likelihood that I
+ſhould ever have any ſons to be inſtead of huſ-
+bands, or really huſbands to you? can it be thought
+that at my age, ſuppoſing I had an huſband, or an
+huſband’s brother to marry me, that there is in me
+a natural power of conceiving and bearing chil-
+dren? this therefore can ſurely be no inducement
+to you to go along with me; for ſome, as Jarchi,
+think ſhe refers to the law of a huſband’s brother
+marrying his widow, and raiſing up ſeed to him,
+which was known among the Gentiles before it was
+given to Iſrael; ſee Gen. xxxviii. 8. Deut. xxv. 5.
+to which Aben Ezra rightly objects, that that law
+reſpects a brother by the father’s ſide, and not by
+the mother’s only; to which may be added, that
+this law was not binding on a brother unborn, but
+on one that was living before the death of his bro-
+ther; beſides if this law had been in her mind, it
+would rather have furniſhed out an encouraging
+reaſon for them to go with her, ſince there were
+kinſmen of her ſons, to whom they might be mar-
+ried, as one of them afterwards was.
+ꝟ. 12. Turn again my daughters, go your way,
+&c.] This ſhe repeated ſtill to try their affections
+to her, and eſpecially whether there was any real
+love to the God of Iſrael, his people, and worſhip,
+but ſtill proceeds upon the ſame topick: for I am
+too old to have an huſband; and can never think of
+marrying again on account of age, nor can you
+ſurely ever think I ſhould, at theſe years I am now
+arrived to: if I ſhould ſay I have hope; of marry-
+ing, and bearing children; ſuppoſe that: if I
+ſhould have a huſband alſo to-night; be married to a
+man directly, ſuppoſe that: and ſhould alſo bear
+ſons; conceive and bear, not female but male chil-
+dren, allow that; all which are mere ſuppoſitions,
+and could they be admitted, would not furniſh out
+any reaſon why you ſhould be deſirous of going
+with me.
+ꝟ. 13. Would you tarry for them till they were
+#catch grown?
+#notes
+b | Herodot. Clio, ſive, l. 1. c. 94.
+c | Antiqu. l. 5. c. 9. §. 1.
+
+#page 368 f374
+#head R U T H. Ch. i. ꝟ. 14—17.
+#block a
+grown? &c.] It is not to be thought that they
+would tarry till ſhe was married and had children,
+and then till theſe infants were grown up to mens
+eſtate, and be marriageable; for though Tamar
+tarried for Shelah, yet he was born, and of ſome
+years of age, tho’ not a grown man, Gen. xxxviii.
+11,14. would ye ſtay for them from having huſbands?
+they were young widows, and it was fit they ſhould
+marry again; and it could not be imagined, that
+they would deny themſelves having huſbands, in
+expectation of any ſons of her’s: nay, my daugh-
+ters; I am well ſatisfied you will never tarry for
+them, nor deprive yourſelves of ſuch a benefit; it is
+unreaſonable to ſuppoſe it: for it grieveth me much
+for your ſakes; that ſhe could be of no manner of
+ſervice to them, either to give them huſbands, or to
+ſupport and maintain them, ſhould they go with
+her; or I have exceedingly more bitterneſs than you{d};
+her condition and circumſtances were much worſe
+than theirs; for though they had loſt their huſ-
+bands, ſhe had loſt both huſband and children:
+or it was more bitter and grievous to her to be ſe-
+parated from them, than it was for them to be ſe-
+parated from her; her affection to them was as
+ſtrong, or ſtronger than theirs to her; or they had
+friends in their own country that would be kind to
+them, but as for her, ſhe was in deep poverty and
+diſtreſs, and when ſhe came into her own country,
+knew not that ſhe had any friends left to take any
+notice of her: that the hand of the Lord is gone
+out againſt me; in taking away her huſband and
+children, and reducing her to a low eſtate, penny-
+leſs and friendleſs; ſo poor, as it appears, that her
+daughter-in-law, when come to the land of Ca-
+naan, was obliged to glean for the livelihood of
+them both, as in the next chapter.
+ꝟ. 14. And they lift up their voice, and wept
+again, &c.] Not being able to bear the thought
+of parting, or that they muſt be obliged to it: and
+Orpah kiſſed her mother-in-law; gave her the part-
+ing kiſs, as the Jews{e} call it; and which was uſed
+by other people{f}; but not without affection to her,
+and took her leave of her, as her kiſs teſtified,
+ſince it muſt be ſo; and being moved by her rea-
+ſons, and having a greater inclination to her own
+country than Ruth had; of the kiſs at parting, ſee
+Gen. xxxi. 28. 1 Kings xix. 20. but Ruth clave unto
+her; hung about her, would not part from her,
+but cleaved unto her in body and mind; forſak-
+ing her own people, and her father’s houſe; nei-
+ther the thought of them, nor of her native coun-
+try, nor of not having an huſband, or any likeli-
+hood of it, nor of poverty and diſtreſs, had any
+manner of influence upon her, but determined ſhe
+was to go and abide with her.
+ꝟ. 15. And ſhe ſaid, &c.] That is, Naomi to
+Ruth, after Orpah was gone: behold, thy ſiſter-in-
+law is gone back unto her people, and unto her gods;
+meaning Orpah, who was the wife of her huſband’s
+brother, as the word uſed ſignifies; ſhe was not
+only on the road turning back to her own coun-
+try and people, but to the gods thereof, Baal peor
+or Priapus, and Chemoſh, Numb. xxi. 29. and xxv.
+3. from whence Aben Ezra concludes, that ſhe had
+been a proſelyte to the true religion, and had re-
+nounced the gods of her nation, and retained the
+ſame profeſſion whilſt her huſband lived, and unto
+#block b
+this time, and now apoſtatized, ſince ſhe is ſaid
+to go back to her gods; and in this he is followed
+by ſome chriſtian interpreters{g}, and not without
+reaſon: return thou after thy ſiſter-in-law; this ſhe
+ſaid, not that in good earneſt ſhe deſired her to
+return, at leaſt to her former religion, only relates,
+though not as approving of, the conduct of her
+ſiſter, rather as upbraiding it; but to try her ſin-
+cerity and ſtedfaſtneſs, when ſuch an inſtance and
+example was before her.
+ꝟ. 16. And Ruth ſaid, intreat me not to leave
+thee, or to return from following after thee, &c.]
+Don’t make uſe of any arguments to perſuade me
+to go back: or do not meet me, or be againſt me{h};
+don’t meet me with objections, or be in my way,
+or an hindrance to me, in going along with thee;
+don’t be againſt it, for to be againſt that was to
+be againſt her inclination, deſires and reſolutions,
+and againſt her intereſt: for whither thou goeſt I
+will go; let the country ſhe was going to, be what
+it would, though unknown to her, and though ſhe
+ſhould never ſee her own country any more: and
+where thou lodgeſt, I will lodge; though in ever ſo
+mean a cottage, or under the open air: thy people
+ſhall be my people; whom I ſhall chuſe to dwell
+among, and converſe with; whoſe religion, laws
+and cuſtoms ſhe ſhould readily comply with, hav-
+ing heard much of them, their wiſdom, goodneſs
+and piety, of which ſhe had a ſpecimen and an ex-
+ample in Naomi, and by whom ſhe judged of the
+reſt: and thy God my God; not Chemoſh, nor Baal-
+peor, nor other gods of the Moabites, be they what
+they will, but Jehovah, the God of Naomi, and of
+the people of Iſrael. So a ſoul that is truly brought to
+Chriſt affectionately loves him, and heartily cleaves
+unto him, reſolves in the ſtrength of divine grace to
+follow him, the Lamb, whitherſoever he goes or
+directs; and is deſirous to have communion with
+none but him, and that he alſo would not be as a
+wayfaring man, that tarries but a night; his peo-
+ple are the excellent of the earth, whom to con-
+verſe with is all his delight and pleaſure; and
+Chriſt’s God is his God, and his Father is his fa-
+ther: and, in a word, he determines to have no
+other Saviour but him, and to walk in all his com-
+mands and ordinances.
+ꝟ. 17. Where thou dieſt, will I die, and there will
+I be buried, &c.] She was determined to abide
+with her unto death, and not only was deſirous to
+die as ſhe did, but where ſhe ſhould die; in the
+ſame country, cottage and bed, and be laid in the
+ſame grave, in hope of riſing together at the re-
+ſurrection of the juſt; having no regard at all to
+the ſepulchres of her fathers, which people in all
+ages and countries have been fond of being laid in,
+as an honour and happineſs. So with the Greeks
+and Romans, not only relations, but intimate friends,
+and ſuch as had a ſtrong affection for each other,
+were ſometimes buried in the ſame grave, as Crates
+and Polemon{i}, Paris and Œnome{k}, and others{l};
+ſee Gal. ii. 20. Col. ii. 12. and iii. 1. the Lord do
+ſo to me, and more alſo, if ought but death part
+thee and me; this is the form of oath ſhe uſed for
+confirmation of what ſhe had ſaid, and to put an
+end to the debate on this ſubject; what ſhe im-
+precates upon herſelf is not expreſſed, ſhould ſhe
+otherwiſe do than what ſhe ſwears to; leaving
+#catch Naomi
+#notes
+d | {he:מר לי מאד מכם} amaritudo mihi (eſt) valde præ nobis, Montanus, Rambachius; ſo Pagninus, Junius & Tremellius, Piſcator, Druſius.
+e | Bereſhit Rabba, §. 70. fol. 62. 4. Shemot, §. 5. fol. 94. 4.
+f | ———— diſcedens oſcula nulla dedi. Ovid. ep. 3. ꝟ. 14.
+g | Clericus & Rambachius.
+h | {he:אל תפגעי בי} ne occurras mihi, Vatablus, Rambachius; ne obſtes me, Tigurine verſion; ne adverſeris mihi, V. L. Druſius; ſo Junius & Tremellius, Piſcator.
+i | Laërt. in vita Cratet.
+k | Strabo. Geograph. l. 13, p. 410.
+l | Vid. Kirchman. de funer. Roman. l. 3. c. 14. p. 433.
+
+#page 369 f375
+#head Ch. i. ꝟ. 18—22. R U T H.
+#block a
+Naomi to ſupply it in her own mind, and as being
+what was not fit to be named, and the greateſt
+evil that could be thought to befal a perjured
+perſon.
+ꝟ. 18. When ſhe ſaw that ſhe was ſtedfaſtly
+minded to go with her, &c.] That ſhe was ſtrong
+in her reſolutions, and ſtedfaſt in her determina-
+tions not to go back to her own country, but to
+go forward with her; and nothing could move her
+from the firm purpoſe of her mind, which was
+what Naomi wanted to make trial of: then ſhe left
+ſpeaking unto her; that is, upon that head of re-
+turning home; otherwiſe, no doubt upon this a
+cloſe, comfortable, religious converſation enſued,
+which made their journey the more pleaſant and
+agreeable.
+ꝟ. 19. So they two went until they came to Beth-
+lehem, &c.] Went on their way directly till they
+came to it, without lingering or ſtaying by the
+way, at leaſt not unneceſſarily, and not for any
+time; and they kept together, though Ruth was
+a younger woman, and could have gone faſter,
+yet ſhe kept company with her ancient mother, and
+was no doubt very much edified and inſtructed by
+her pious converſation; and it ſeems that they
+were alone, only they two; for as they had no
+camels nor aſſes to ride on, but were obliged to
+travel on foot, ſo they had no ſervants to wait
+upon them, and aſſiſt them in their journey, ſuch
+were their mean circumſtances: and it came to paſs,
+when they were come to Bethlehem; had entered the
+city, and were ſeen by ſome that formerly had
+known Naomi, or at leaſt to whom ſhe made
+herſelf known: that all the city was moved about
+them; the news of their arrival was ſoon ſpread
+throughout the place, and the whole city rang of
+it; ſo the Septuagint verſion, all the city ſounded;
+it was all the talk every where, it was in every
+body’s mouth, that Naomi, who had been ſo long
+out of the land, and thought to be dead, and it
+was not expected ſhe would ever return more, was
+now come; and this drew a great concourſe of peo-
+ple in a tumultuous manner, as the word ſignifies,
+to ſee her; and as it may denote a corporal mo-
+tion of them, ſo the inward moving and working
+of their paſſions about her; ſome having pity and
+compaſſion on her to ſee ſuch a change in her per-
+ſon and circumſtances; others treating her with
+ſcorn and contempt, and upbraiding her for leav-
+ing her native place, and not content to ſhare the
+common affliction of her people, intimating that
+ſhe was rightly treated for going out of the land
+at ſuch a time into a ſtrange country; and others
+were glad to ſee their old neighbour again, who
+had always behaved well among them; ſo the Sy-
+riac and Arabic verſions, all the city rejoiced; many
+no doubt knew her not, and would be aſking queſ-
+tions about her, and others anſwering them, which
+is commonly the caſe of a croud of people on ſuch
+an occaſion: and they ſaid, is this Naomi? that is,
+the women of the place ſaid ſo, for the word is
+feminine; and perhaps they were chiefly women
+that gathered about her, and put this queſtion in
+a way of admiration; is this Naomi that was ſo
+beautiful, and uſed to look ſo pleaſant and comely,
+and now ſo wrinkled and ſorrowful! who uſed to
+dreſs ſo well, and now in ſo mean an habit! that
+uſed to be attended with maidens to wait on her,
+and now alone! for, as Aben Ezra obſerves, this
+ſhews that Elimelech and Naomi were great perſon-
+#block b
+ages in Bethlehem formerly, people of rank and
+figure, or otherwiſe there would not have been ſuch
+a concourſe of people upon her coming, and ſuch
+enquiries made and queſtions put, had ſhe been
+formerly a poor woman.
+ꝟ. 20. And ſhe ſaid, call me not Naomi, call
+me Mara, &c.] The one ſignifying proſperity,
+according to Joſephus{m}, and the other grief; but
+he is not always happy in his interpretation of He-
+brew words, or to be depended on; by this indeed
+her different ſtates are well enough expreſſed, and
+he rightly obſerves, that ſhe might more juſtly be
+called the one than the other; but the words ſig-
+nify, the one ſweet and pleaſant, and the other
+bitter, ſee Exod. xv. 23. and the reaſon ſhe gives
+confirms it: for the almighty hath dealt very bit-
+terly with me; had wrote bitter things againſt her,
+brought bitter afflictions on her, which were very
+diſagreeable to the fleſh, as the loſs of her huſ-
+band, her children, and her ſubſtance; ſee Lam.
+iii. 15, 19.
+ꝟ. 21. I went out full, &c.] Of my huſband
+and children, as the Targum; of children and riches,
+as Aben Ezra and Jarchi; wherefore ſome Jewiſh
+writers blame her and her huſband for going abroad
+at ſuch a time, and aſcribe it to a covetous diſpo-
+ſition, and an unwillingneſs to relieve the poor that
+came to them in their diſtreſs, and therefore got
+out of the way of them, on account of which they
+were puniſhed, ſo Jarchi on ꝟ. 1. ſee Judg. ii. 15.
+but this is ſaid without any juſt cauſe or reaſon that
+appears: and the Lord hath brought me home again
+empty; deprived of her huſband, children and ſub-
+ſtance; ſhe acknowledges the hand of God in it,
+and ſeems not to murmur at it, but to ſubmit to
+it quietly, and bear it patiently: why then call ye
+me Naomi; when there is nothing pleaſant and
+agreeable in me, nor in my circumſtances: ſeeing the
+Almighty hath teſtified againſt me, and the Almighty
+hath afflicted me? had bore witneſs that that was
+not a name ſuitable for her; or that ſhe had ſinned,
+and had not done what was well-pleaſing in his
+ſight, as appeared by his afflicting her; ſhe ſeemed
+therefore to be humbled under a ſenſe of ſin, and
+to conſider afflictions as coming from the Lord on
+account of it, and ſubmitted to his ſovereign will;
+the affliction ſhe means, was the loſs of her huſband,
+children and ſubſtance; ſee Job x. 17. and xvi. 8.
+ꝟ. 22. So Naomi returned, &c.] Aben Ezra
+thinks, this is to be underſtood of her returning
+at another time; but it is only an obſervation of
+the writer of this hiſtory, to excite the attention of
+the reader to this remarkable event, and particu-
+larly to what follows: and Ruth the Moabiteſs her
+daughter-in-law with her, which returned out of the
+country of Moab; to Bethlehem, the birth-place of
+the Meſſiah, and who was to ſpring from her a
+Gentile; and which, that it might be the more
+carefully remarked, ſhe is called a Moabiteſs, and
+ſaid to return out of the country of Moab: and
+they came to Bethlehem in the beginning of barley-
+harveſt; which began on the ſecond day of the
+feaſt of unleavened bread, on the ſixteenth of Ni-
+ſan, which anſwers to part of our March, and part
+of April, when they offered the ſheaf of the firſt-
+fruits to the Lord, and then, and not till then,
+might they begin their harveſt, ſee Lev. xxiii. 10,
+14. and the notes there: hence the Targum here is,
+“ they came to Bethlehem at the beginning of the
+day of the paſſover, and on that day the children
+#catch of
+#notes
+m | Antiq. l. 5. c. 9. §. 2.
+
+#page 370 f376
+#head R U T H. Ch. ii. ꝟ. 1—3.
+#block a
+of Iſrael began to reap the wave-ſheaf, which was
+of barley.” So the Egyptians and Phœnicians, near
+neighbours of the Jews, went about cutting down
+their barley, as ſoon as the cuckow was heard,
+#block b
+which was the ſame time of the year; hence the
+comedian{n} calls that bird the king of Egypt and
+Phœnicia. This circumſtance is obſerved for the
+ſake of the following account in the next chapter.
+#block h
+C H A P. II.
+#block a
+IN this chapter we have an account of Ruth’s
+gleaning corn in the fields of Boaz, a relation
+of Naomi, ꝟ. 1—3. and of Boaz coming to his
+reapers, whom he ſaluted in a very kind manner;
+and obſerving a woman gleaning after them, en-
+quired of them who ſhe was, and they informed
+him, ꝟ. 4—9. upon which he addreſſed himſelf to
+her, and gave her leave to glean in his field, and
+deſired her to go no where elſe, and bid her eat
+and drink with his ſervants, ꝟ. 8—14. and gave
+directions to his ſervants to let her glean, and to
+let fall ſome of the handfuls on purpoſe, that ſhe
+might gather them up, ꝟ. 15—17. and then an
+account is given of her returning to her mother-
+in-law with her gleanings, to whom ſhe related
+where ſhe had gleaned, who was owner of the field,
+and what he had ſaid to her, upon which Naomi
+gave her her advice, ꝟ. 18—23.
+ꝟ. 1. And Naomi had a kinſman of her huſband’s,
+&c.] That was her kinſman by her huſband’s
+ſide, who now lived at Bethlehem; and yet it does
+not appear, that Naomi made any application to
+him for aſſiſtance in her circumſtances, tho’ well
+known to her, as the word uſed ſignifies; which
+might ariſe from her modeſty, and being loth to
+be troubleſome to him, eſpecially as he was a rela-
+tion, not of her own family, but of her huſband’s;
+but what is more ſtrange, that this kinſman had
+taken no notice of her, nor ſent to her, who yet
+was a very generous and liberal man, and had
+knowledge of her coming, for he had heard of the
+character of Ruth, ꝟ. 11, 12. but perhaps he was
+not acquainted with their indigent circumſtances:
+a mighty man of wealth; a man of great wealth
+and riches, and of great power and authority,
+which riches give and raiſe a man to, and alſo of
+great virtue and honour, all which the word for
+wealth ſignifies; to which may be added the para-
+phraſe the Targumiſt gives, that he was mighty
+in the law; in the ſcriptures, in the word of God,
+a truly religious man, which completes his cha-
+racter: of the family of Elimelech; the huſband of
+Naomi; ſome ſay that his father was Elimelech’s
+brother, ſee the note on ꝟ. 2. and his name was
+Boaz; which ſignifies, in him is ſtrength, ſtrength
+of riches, power, virtue and grace; it is the name
+of one of the pillars in Solomon’s temple, ſo called
+from its ſtrength. This man is commonly ſaid
+by the Jews to be the ſame with Ibzan, a judge of
+Iſrael, Judg. xii. 8. ſee the note on ꝟ. 1. he was
+the grandſon of Nahſhon, prince of the tribe of
+Judah, who firſt offered at the dedication of the
+altar, Numb. vii. 12. his father’s name was Salmon,
+and his mother was Rahab, the harlot of Jericho,
+Matt. i. 5. A particular account is given of this
+man, becauſe he, with Ruth, makes the principal
+part of the following hiſtory.
+ꝟ. 2. And Ruth the Moabiteſs ſaid to Naomi, &c.]
+After they had been ſome little time at Bethlehem,
+and not long; for they came at the beginning of
+#block b
+barley-harveſt, and as yet it was not over, nor per-
+haps for ſome time after this; and knowing and
+conſidering the circumſtances they were in, and un-
+willing to live an idle life, and ready to do any
+thing for the ſupport of her life, and of her an-
+cient mother-in-law; which was very commend-
+able, and ſhewed her to be an induſtrious, virtu-
+ous woman: ſhe addreſſed her, and ſaid: let me
+now go to the field; ſhe did not chuſe to go any
+where, nor do any thing without her advice and
+conſent; ſo dutiful and obedient was ſhe to her,
+and ſo high an opinion had ſhe of her wiſdom and
+goodneſs; ſhe deſired to go to the field which be-
+longed to Bethlehem, which ſeems to have been an
+open field, not encloſed, where each inhabitant
+had his part, as Boaz, ꝟ. 3. though Jarchi inter-
+prets it of one of the fields of the men of the
+city; hither ſhe aſked leave to go, not with any
+ill intent, nor was ſhe in any danger of being ex-
+poſed, ſince it being harveſt-time the field was full
+of people: her end in going thither is expreſſed in
+the next clauſe, and glean ears of corn after him,
+in whoſe ſight I ſhall find grace; or in or among the
+ears of corn{o}; between the ears of corn bound up
+into ſheaves, and there pick up the looſe ears that
+were dropt and left. This ſhe propoſed to do
+with the leave of the owner of the field, or of
+the reapers, whom ſhe followed; ſhe might be ig-
+norant that it was allowed by the law of God,
+that widows and ſtrangers might glean in the field,
+Lev. xix. 9, 10. Deut. xxiv. 19. or if ſhe had
+been acquainted with it by Naomi, which is not
+improbable, ſuch was her modeſty and humility,
+that ſhe did not chuſe to make uſe of this privi-
+lege without leave; leſt, as Jarchi ſays, ſhe ſhould
+be chid or reproved, and it is certain ſhe did in-
+treat the favour to glean, ꝟ. 7. and ſhe ſaid unto
+her, go, my daughter; which ſhews the neceſſitous
+circumſtances Naomi was in; though perhaps ſhe
+might give this leave and direction under an impulſe
+of the Spirit of God, in order to bring about an event
+of the greateſt moment and importance, whereby
+ſhe became the anceſtor of our bleſſed Lord.
+ꝟ. 3. And ſhe went, and came, &c.] That is,
+ſhe went out of the houſe where ſhe was, and out
+of the city, and came into the field; though, ac-
+cording to the Midraſh{p}, ſhe marked the ways as
+ſhe went, before ſhe entered into the field, and then
+came back to the city to obſerve the marks and
+ſigns ſhe made, that ſhe might not miſtake the
+way, and might know how to come back again:
+and gleaned in the field after the reapers; when they
+had cut down and bound up the corn, what fell
+and was left, ſhe picked up, having firſt aſked
+leave ſo to do: and her hap was to light on a part
+of the field belonging unto Boaz, who was of the
+kindred of Elimelech; the providence of God ſo or-
+dering and directing it; for though it was hap and
+chance to her, and what ſome people call good-
+luck, it was according to the purpoſe, and by the
+providence and direction of God, that ſhe came
+#catch to
+#notes
+n | Ariſtoph. in Avibus, p. 565.
+o | {he:בשבלים} {grc:ἐν τοῖς σταχυσι}, Sept. in ſpicis, Montanus, Druſius, Piſcator; inter ſpicas, De Dieu, Rambachius.
+p | Midraſh Ruth, fol. 31. 4. Vid. Jarchi & Alſhech in loc.
+
+#page 371 f377
+#head Ch. ii. ꝟ. 4—8. R U T H.
+#block a
+to the reapers in that part of the field, Boaz, a
+near kinſman of her father-in-law was owner of,
+and aſked leave of them to glean and follow them.
+ꝟ. 4. And behold, Boaz came from Bethlehem,
+&c.] Into the field, to ſee how his workmen went
+on, and performed their ſervice, and to encourage
+them in it by his preſence, and by his courteous
+language and behaviour, and to ſee what provi-
+ſions were wanting, that he might take care and
+give orders for the ſending of them, it being now
+near noon, as it may be ſuppoſed; and though he
+was a man of great wealth, he did not think it
+below him to go into his field, and look after his
+ſervants, which was highly commendable in him,
+and which ſhowed his diligence and induſtry, as
+well as his humility. So a king in Homer{q} is re-
+preſented as among his reapers, with his ſceptre in
+his hand, and chearful. Pliny{r} relates it, as a
+ſaying of the ancients, that the eye of the maſter
+is the moſt fruitful thing in the field; and Ari-
+ſtotle{s} reports, that a Perſian being aſked what fat-
+tened a horſe moſt? replied, the eye of the maſter;
+and an African being aſked, what was the beſt dung
+for land? anſwered, the ſteps of his maſter: and
+ſaid unto the reapers, the Lord be with you; to give
+them health, and ſtrength, and induſtry in their
+work; the Targum is, “may the Word of the
+Lord be your help:” and they anſwered him, the
+Lord bleſs you; with a good harveſt, and good
+weather to gather it in; and though theſe ſaluta-
+tions were of a civil kind, yet they breathe the true
+ſpirit of ſincere and undiſſembled piety, and ſhew
+the ſenſe that both maſter and ſervants had of the
+providence of God attending the civil affairs of
+life, without whoſe help, aſſiſtance, and bleſſing,
+nothing ſucceeds well.
+ꝟ. 5. Then ſaid Boaz unto his ſervant that was
+ſet over the reapers, &c.] To direct them their
+work, what part each was to do, and to ſee that
+they did it well; to take care for proviſions for
+them, and to pay them their wages when their
+work was done. Joſephus{t} calls him {grc:αγροκομος}, that
+had the care of the field, and all things relative to
+it; the Jews{u} ſay, he was ſet over two and forty
+perſons, whom he had the command of: whoſe
+damſel is this? to whom does ſhe belong? of what
+family is ſhe? whoſe daughter is ſhe? or whoſe
+wife? for he thought, as Aben Ezra notes, that
+ſhe was another man’s wife; the Targum is, of
+what nation is ſhe? perhaps her dreſs might be
+ſomewhat different from that of the Iſraelitiſh wo-
+men.
+ꝟ. 6. And the ſervant that was ſet over the reapers,
+anſwered and ſaid, &c.] Who had taken a great
+deal of notice of Ruth, and had converſed with her,
+and ſo was capable of giving anſwers to his maſ-
+ter’s queſtion: it is the Moabitiſh damſel that came
+back with Naomi, out of the country of Moab; per-
+haps he had not got knowledge of her name, and
+therefore only deſcribes her by the country from
+whence ſhe came; and by her coming from thence
+along with Naomi, when ſhe returned from Moab, with
+whoſe name Boaz was well acquainted, and of
+whoſe return he had been informed; and perhaps
+had ſeen her in perſon, and even Ruth alſo, tho’
+he might have forgot her; the Targum makes the
+ſervant to add, that ſhe was become a proſely-
+teſs.
+ꝟ. 7. And ſhe ſaid, &c.] Theſe are the words
+of the ſervant continued, who goes on with the
+#block b
+account of Ruth, and her conduct, ſince ſhe had
+been in the field: I pray you, let me glean, and ga-
+ther after the reapers among the ſheaves; for though
+by the law of Iſrael ſhe had a right, as a poor wi-
+dow and ſtranger to glean, yet as the owner of the
+field, and his ſervants, by his appointment, under
+him, might have power of fixing the time when
+ſuch might glean, and of judging who were the
+proper perſons to be admitted, Ruth in her great
+modeſty and meekneſs did not chuſe to enter on
+this work without leave: ſo ſhe came; into the
+field and gleaned, having obtained leave: and hath
+continued even from the morning until now; had been
+very diligent and induſtrious in gathering up the
+looſe ears of corn among the ſheaves, as ſhe fol-
+lowed the reapers cutting down and binding up
+the corn in ſheaves; ſhe began pretty early in the
+morning, and had ſtuck cloſe to it till that time,
+which may be ſuppoſed to be about noon, or pretty
+near it, for as yet it was not meal-time, ꝟ. 14. The
+Septuagint verſion is therefore very wrong, which
+reads “from the morning until the evening,” for
+that was not yet come, ſee ꝟ. 17. but ſhe tarried a
+little in the houſe; not that ſhe went home to the
+city, and ſtayed a little in the houſe of Naomi her
+mother, and then returned again, for ſhe went not
+home until the evening, ꝟ. 17, 18. but the mean-
+ing of the ſervant is, that ſhe had been conſtant
+and diligent in gleaning all the morning, only a
+very little time that ſhe was in the houſe, which
+was in the field; either a farm-houſe of Boaz ad-
+joining to the field; or rather a cottage or booth,
+as Aben Ezra interprets it, which was in the field,
+whither the reapers betook themſelves when they
+ate their meals; or to ſhelter themſelves under the
+ſhade of it, as Abendana, from the heat of the ſun
+at noon-day; and here Ruth ſet herſelf down a
+while for a little reſt, and eaſe, and refreſhment;
+and ſome think ſhe was here when Boaz came, and
+therefore took the more notice of her.
+ꝟ. 8. Then ſaid Boaz unto Ruth, &c.] Having
+heard what the ſervant ſaid concerning her, he
+turned himſelf to her, and addreſſed her in the fol-
+lowing manner: heareſt thou not, my daughter?
+meaning not what the ſervant had ſaid, but hereby
+exciting her to hearken to what he was about to
+ſay to her. Noldius{w} takes the particle to ſignify
+beſeeching and intreating, and renders the words,
+hear, I pray thee, my daughter. Some from hence
+conclude, that Boaz was a man in years, and Ruth
+much younger than he, and therefore calls her his
+daughter: go not to glean in another field, neither
+go from hence; which ſhe might be inclined to,
+leſt ſhe ſhould be thought to be too troubleſome
+to be always in one man’s field; but Boaz taking
+a liking to her, and willing to do her ſome favour,
+choſe ſhe ſhould not go elſewhere: but abide here faſt
+by my maidens; not maidens that gleaned alſo as ſhe
+did, poor maidens he permitted to glean; or that
+gleaned for the poor, and much leſs that gleaned
+for him; a perſon ſo rich and liberal as he was,
+would never employ ſuch for his advantage, and
+to the detriment of the poor; nor would it be
+admitted of, it being contrary to the law as it
+ſhould ſeem, and certain it is to the later traditions
+of the elders; for it is ſaid{x}, “a man may not
+hire a workman on this condition, that his ſon
+ſhould glean after him; he who does not ſuffer
+the poor to glean, or who ſuffers one and not an-
+other, or who helps any one of them, robs the
+#catch poor.”
+#notes
+q | Iliad. 18. ꝟ. 556, 557.
+r | Nat. Hiſt. l. 18. c. 6.
+s | De adminiſtrat. domeſtic. l. 1. c. 6.
+t | Antiq. l. 5. c. 9. §. 2.
+u | Midraſh Ruth, fol. 32. 2.
+w | Ebr. Concord. part. p. 257. No. 1150.
+x | Miſnah, Peah, c. 5. §. 6.
+
+#page 372 f378
+#head 372 R U T H. Ch. ii. ꝟ. 9—14.
+#block a
+poor.” But theſe maidens were ſuch, who either
+gathered the handfuls, cut and laid down by the
+reapers, and bound them up in ſheaves, or elſe
+they alſo reaped, as it ſeems from the following
+verſe; and it was very probably cuſtomary in thoſe
+times for women to reap, as it is now with us.
+ꝟ. 9. Let thine eyes be upon the field that they
+do reap, and go thou after them, &c.] And ga-
+ther up the looſe ears of corn dropt and left by
+them: have I not charged the young men, that they
+ſhall not touch thee? do her no hurt, or offer any
+incivility or rudeneſs to her, or even play any wan-
+ton tricks with her, as is too common with young
+perſons in the fields at harveſt-time. This charge
+he now gave in her hearing, or however ſuggeſts
+that he would, and therefore ſhe might depend
+upon it ſhe ſhould have no moleſtation nor any af-
+front given her: and when thou art athirſt; as at
+ſuch a ſeaſon of the year, and in the field at ſuch
+work, and in thoſe hot countries was frequently
+the caſe: go unto the veſſels and drink of that which
+the young men have drawn; which they had fetched
+from wells and fountains in or near the city, and
+had put into bottles, pitchers, &c. for the uſe of
+the reapers and gatherers; we read of the well of
+Bethlehem, 2 Sam. xxiii. 15. now ſhe is ordered to
+go to theſe veſſels, and drink when ſhe pleaſed,
+without aſking leave of any; and Boaz no doubt
+gave it in charge to his young men, not to hin-
+der her.
+ꝟ. 10. Then ſhe fell on her face, and bowed her-
+ſelf to the ground, &c.] In great humility, and
+under a deep ſenſe of the favour done her, and as
+ſhewing the greateſt reſpect, in a civil manner, ſhe
+was capable of: and ſaid unto him, why have I
+found grace in thine eyes; how is it that one ſo
+mean and unworthy, ſhould have ſuch favour
+ſhown? that thou ſhouldeſt take knowledge of me;
+take ſuch notice of her, ſhew ſuch affection to her,
+and beſtow ſuch kindneſs on her: ſeeing I am a
+ſtranger? not a citizen of Bethlehem, nor indeed
+one of the commonwealth of Iſrael; but, as the
+Targum, “of a ſtrange people, of the daughters of
+Moab, and of a people who were not fit and wor-
+thy to enter into the congregation of the Lord.”
+ꝟ. 11. And Boaz anſwered and ſaid unto her, &c.]
+Alſhech thinks, that he lift up his voice that all that
+ſtood by might hear: it hath fully been ſhewed me;
+either by Naomi, or rather by ſome perſons of Boaz’s
+acquaintance, that had converſed with Naomi, and
+related to Boaz what paſſed between them, by which
+he was fully informed of the following things men-
+tioned by him; though the above writer ſuppoſes,
+that it was ſhewed him by the Holy Ghoſt: all
+that thou haſt done to thy mother-in-law ſince the
+death of thine huſband; how that inſtead of going
+home to her father and mother, ſhe continued with
+her; how tenderly ſhe uſed her; what ſtrong ex-
+preſſions of love ſhe had made unto her; what
+care ſhe had taken of her, and how ſhe had fed
+and nouriſhed her, as the Targum, and now was
+gleaning for her ſupport, as well as her own: and
+how thou haſt left thy father and mother; in a literal
+ſenſe, to go along with her mother-in-law, to aſſiſt
+her in her journey, and ſee her ſafe to the end of
+it; and in a figurative ſenſe her idol-gods, as in
+Jer. ii. 27. ſo the Midraſh{y}: and the land of thy
+nativity; the land of Moab, where ſhe was born,
+and where her kindred, relations and friends lived,
+dear and engaging to her: and art come unto a peo-
+#block b
+ple which thou kneweſt not heretofore; but by hear-
+ſay, and what ſhe learned of them from her huſ-
+band and mother-in-law, even the people of Iſrael;
+to whom ſhe was come to be a proſelyte, and dwell
+among them, as the Targum.
+ꝟ. 12. The Lord recompenſe thy work, &c.] The
+Targum adds, in this world; meaning the kind of-
+fices ſhe had performed, and the good ſervice ſhe
+had done to her mother-in-law; nor is God un-
+righteous to forget the work and labour of love,
+which is ſhewn by children to their parents; and
+though ſuch works are not in themſelves meritori-
+ous of any bleſſing from God here or hereafter,
+yet he is pleaſed of his own grace to recompenſe
+them, and return the good into their boſom mani-
+fold, it being acceptable in his ſight: and a full
+reward be given thee of the Lord God of Iſrael; the
+Targum adds, in the world to come; which is called
+the reward of the inheritance, Col. iii. 24. a reward
+not of debt, but of grace; and that will be a full
+one indeed, fulneſs of joy, peace and happineſs,
+an abundance of good things not to conceived of,
+ſee 2 John 8. under whoſe wings thou art come to
+truſt; whom ſhe profeſſed to be her God, and
+whom ſhe determined to ſerve and worſhip; whoſe
+grace and favour ſhe expected, and to whoſe care
+and protection ſhe committed herſelf: the alluſion
+is either to fowls, which cover their young with
+their wings, and thereby keep them warm and com-
+fortable, and ſhelter and protect them, ſee Pſ. xxxvi.
+7. and lvii. 1. or to the wings of the cherubim over-
+ſhadowing the mercy-ſeat, Exod. xxv. 20. and the
+phraſe is now adopted by the Jews to expreſs pro-
+ſelytiſm; and ſo the Targum here, “thou art come
+to be proſelyted, and to be hid under the wings of
+the Shekinah of his glory,” or his glorious She-
+kinah.
+ꝟ. 13. Then ſhe ſaid, let me find favour in thy
+ſight, my lord, &c.] Or rather, ſince ſhe had found
+favour in his ſight already: the words are to be
+conſidered, not as a wiſh for it, but as acknow-
+ledging it, and expreſſing her faith and confidence,
+that ſhe ſhould for time to come find favour in
+his ſight, and have other inſtances of it; for ſo the
+words may be rendered, I ſhall find favour{z}, for
+which ſhe gives the following reaſons: for that
+thou haſt comforted me, and for that thou haſt ſpoken
+friendly unto thine handmaid; had ſpoke in her com-
+mendation, and wiſhed her all happineſs here and
+hereafter; ſaid kind and comfortable words to her,
+to her very heart, as in Iſ. xl. 2. which were chear-
+ing, refreſhing, and reviving to her: though I be
+not like unto one of thine handmaidens; not worthy
+to be one of them, or to be ranked with them,
+being meaner than the meaneſt of them, a poor
+widow, and a Moabitiſh woman: the Septuagint
+and Syriac verſions leave out the negative particle,
+and read, I ſhall be as one of thine handmaids.
+ꝟ. 14. And Boaz ſaid, at meal-time come thou hi-
+ther, &c.] This looks as if ſhe was now in the
+booth, or houſe in the field, where the reapers uſed
+to retire to eat their food, or reſt themſelves, or
+take ſhelter from the heat of the ſun. This meal
+was very likely dinner, the time of which was not
+yet come, but would ſoon, and to which Boaz in-
+vited Ruth: and eat of the bread; his ſervants did,
+that is, partake of the proviſions they ſhould have;
+bread being put for all. So Homer{aa} ſpeaks of a
+large ox ſlain for ſuch a meal for the reapers, be-
+ſides the polenta afterwards mentioned, which the
+#catch women
+#notes
+y | Midraſh Ruth, fol. 32. 3.
+z | {he:אמצא חן} inveniam gratiam, Pagninus, Montanus.
+aa | Iliad. 18. ꝟ. 559, 560.
+
+#page 373 f379
+#head Ch. ii. ꝟ. 15—18. R U T H. 373
+#block a
+women prepared, and who uſes the ſame word for it
+the Septuagint does here: to dip thy morſel in the vine-
+gar; which was uſed becauſe of the heat of the
+ſeaſon, as Jarchi and Aben Ezra remark, for cooling
+and refreſhment; and ſuch virtues Pliny{z} aſcribes
+to vinegar, as being refreſhing to the ſpirits, bind-
+ing and bracing the nerves, and very corroborat-
+ing and ſtrengthening; and it is at this day uſed in
+Italy, it is ſaid, in harveſt-time, when it is hot;
+where they alſo uſe wine mixed with vinegar and
+water, as Lavater ſays{a}; and who from a learned
+phyſician{b} obſerves, that reapers, inſtead of wine,
+uſe vinegar mixed with a great deal of water, which
+they call houſhold-wine, allayed with water; to
+which if oil and bread be put, it makes a cooling
+meal, good for workmen and travellers in the heat
+of the ſun; and the Targum calls it pottage boiled
+in vinegar. The Romans had an embamma, or
+ſauce, made of vinegar, in which they dipped their
+food{c}; and Theocritus{d} makes mention of vinegar
+as uſed by reapers: in the Syriac verſion it is bread
+dipped in milk; and in the Arabic verſion milk
+poured upon it. The Midraſh{e} gives an allegori-
+cal ſenſe of theſe words, and applies them to the
+Meſſiah and his kingdom, and interprets the bread
+of the bread of the kingdom, and the vinegar of
+the chaſtiſements and afflictions of the Meſſiah, as
+it is ſaid, he was wounded for our tranſgreſſions, &c.
+Iſ. liii. 5. which, by the way, is a conceſſion that
+the prophecy in that chapter relates to him: and
+ſhe ſat beſide the reapers; the women-reapers; ſhe
+did not ſit along with them, or in the midſt of
+them, in the row with them, as ranking with them,
+but on one ſide of them, which was an inſtance of
+her great modeſty: and he reached her parched
+corn; either Boaz himſelf, or he that was ſet over
+the reapers. This parched corn ſeems to be the
+new barley they were reaping, which they fried in
+a pan and ate. Galen ſays{f}, the parched corn which
+is beſt, is made of new barley moderately dried
+and parched; and that it was the cuſtom of ſome
+to drink the ſame with new ſweet wine, or wine
+mixed with honey, in the ſummer-time, before
+they went into the bath, who ſay they feel them-
+ſelves by this drink freed from thirſt. But this
+ſeems to be a kind of food, what is ſometimes cal-
+led polenta, which is barley-flour dried at the fire,
+and fried after it hath been ſoaking in water one
+night; ſo Lavater ſays, they dry the barley, having
+been ſoaked one night in water, the next day they
+dry it, and then grind it in mills; ſome dreſs new
+barley beaten out of green ears, and make it whilſt
+moiſt into balls, and being cleanſed, grind it; and
+thus dreſſed with twenty pound of barley, they put
+three pound of lintſeed, half a pound of coriander
+ſeed, and of ſalt, all being dried before, are min-
+gled in a mill; and if to be kept, are put into
+new earthern veſſels with the meal and bran: but
+a later writer{g} takes this kali, rendered parched
+corn, not to be any one certain ſpecies, but ſome-
+thing made of corn and pulſe, as lentiles, beans,
+&c. and eſpecially fried or parched vetches, of all
+which together was this kali or pulſe; and he re-
+futes the notion of ſome, who take it to be coffee,
+ſince that has only been in uſe ſince the beginning
+of the 16th century, and at firſt in Arabia; and
+is not of the kind of pulſe, but is the fruit of a
+#block b
+certain tree, of which a liquor is made, ſomething to
+drink; whereas this was food, and was ate, as fol-
+lows, ſee 2 Sam. xvii. 28. and ſhe did eat, and was
+ſufficed, and left; ſhe had ſuch a plentiful ſhare
+given her, that ſhe had more than ſhe could eat,
+and was obliged to leave ſome, and which it ſeems
+ſhe carried home to her mother-in-law, ꝟ. 18.
+ꝟ. 15. And when ſhe was riſen up to glean, &c.]
+After ſhe had ate ſufficiently, and refreſhed her-
+ſelf, ſhe roſe up from her ſeat to go into the field
+and glean again; which ſhows her induſtry: Boaz
+commanded his young men; the reapers, or who ga-
+thered the handfuls, and bound them up in ſheaves:
+ſaying, let her glean even among the ſheaves; this
+ſhe had requeſted of the reapers when ſhe firſt came
+into the field, and it was granted her, ꝟ. 7. but this,
+as it was granted by Boaz himſelf, ſo was ſtill a
+greater favour; and there is ſome difference in the
+expreſſion, for it may be rendered here, among
+thoſe ſheaves{h}, pointing to a particular ſpot where
+might be the beſt ears of corn, and where more of
+them had fallen: and reproach her not; as, not
+with her being a poor woman, a widow, a Moabi-
+tiſh woman, ſo neither with being a thief, or tak-
+ing ſuch corn ſhe ſhould not, or gleaning where
+ſhe ought not.
+ꝟ. 16. And let fall ſome of the handfuls on pur-
+poſe for her, &c.] That is, when they had reap-
+ed an handful, inſtead of laying it in its proper
+order, to be taken up by thoſe that gathered after
+them, or by themſelves, in order to be bound up
+in ſheaves, ſcatter it about, or let it fall where they
+reaped it: and leave them, that ſhe may glean them,
+and rebuke her not; for taking them, as if ſhe did
+a wrong thing.
+ꝟ. 17. So ſhe gleaned in the field until even, &c.]
+An inſtance of her great diligence and induſtry at-
+tending to this mean employment conſtantly from
+morning to night: and beat out that ſhe had gleaned;
+ſhe did not bind up her gleanings in a bundle, and
+carry it home on her head, as gleaners with us do,
+but ſhe beat it out with a ſtaff in the field, where ſhe
+gleaned it, and winnowed it, very probably in the
+threſhing-floor of Boaz; by which means, what
+ſhe had gleaned was brought into a leſſer compaſs,
+and was a lighter burden to carry home: and it
+was an ephah of barley; or three ſeahs of barley, as
+the Targum; which, according to biſhop Cumber-
+land{i}, was ſix gallons, and three pints, and three
+ſolid inches: an omer is ſaid to be the tenth part
+of an ephah, and made into bread, was as much
+as a man could eat in one day, Exod. xvi. 16, 36.
+ſo that Ruth got enough in one day for herſelf,
+and her mother-in-law, which would laſt five days
+at leaſt. This was a great deal for one woman to
+pick up, ear by ear, in one day; and muſt be ac-
+counted for, not only by her diligence and induſtry,
+but by the favour ſhown her by the reapers, under
+the direction of Boaz, who ſuffered her to glean
+among the ſheaves, and let fall handfuls for her
+to pick up.
+ꝟ. 18. And ſhe took it up, &c.] The ephah of
+barley, into her arms, or on her ſhoulders: and
+went into the city; the city of Bethlehem: and her
+mother-in-law ſaw what ſhe had gleaned; ſhe ſet it
+down before her, and ſhe looked at it with admi-
+ration, that ſhe ſhould glean ſo much in one day:
+#catch and
+#notes
+z | Nat. Hiſt. l. 23. c. 1. l. 2. apud ib.
+a | In loc.
+b | Chriſtophor. a Vega de arte Medendi,
+c | Salmuth. in Pancirol. par. 2. tit. 2. p. 83.
+d | Idyll. 10. ꝟ. 13.
+e | Midraſh Ruth, fol. 33. 2.
+f | De aliment. facult. l. 1. apud Lavater. in loc.
+g | Neumann. apud Rambachium in loc
+h | {he:בין העמרים} inter ipſos manipulos, Tigurine verſion, Rambachius.
+i | Of Scripture-weights and meaſures, ch. 3. p. 64.
+
+#page 374 f380
+#head 374 R U T H. Ch. ii. ꝟ. 19—23.
+#block a
+and ſhe brought forth; not Naomi, as Joſephus{k} re-
+preſents it, who underſtood it, as if ſhe brought
+forth ſome food, her neighbours had brought her,
+part of which ſhe kept for Ruth, though he takes
+it in the other ſenſe alſo; but the meaning is, that
+Ruth brought forth out of a ſcrip, as the Targum
+adds; beſides the ephah of barley ſhe ſet before
+her, ſhe brought ſome victuals out of a bag: and
+gave to her, that ſhe had reſerved after ſhe was ſuf-
+ficed; not that ſhe eat of the barley, and her mo-
+ther-in-law alſo; and then ſhe gave her the reſt to
+lay up againſt another time, as ſome interpret it;
+but the remainder of the food which Boaz gave
+her at dinner-time, which ſhe could not eat, ꝟ. 14.
+ſhe reſerved for her mother, and now gave it to
+her; an inſtance of that piety commended by the
+apoſtle, 1 Tim. v. 4.
+ꝟ. 19. And her mother-in-law ſaid unto her, where
+haſt thou gleaned to-day? &c.] In what part of
+the field of Bethlehem? or on whoſe land, that ſhe
+had gleaned ſo much? not that ſhe ſuſpected that
+ſhe had got it in an illicit manner, but ſuppoſed
+ſhe had been directed by the providence of God
+to a ſpot of ground where there was good glean-
+ing; or that ſhe had met with ſome hand, that had
+dropped ears of corn plentifully in her favour:
+and where wroughteſt thou? which is the ſame queſ-
+tion repeated in other words, and ſhews that glean-
+ing is a work, and a hard work too, cloſely fol-
+lowed, to be ſtooping and picking up ears of corn
+a whole day together: bleſſed be he that did take
+knowledge of thee; ſhe knew by the quantity of
+corn ſhe brought home, that ſhe muſt have had
+kindneſs ſhewn her by ſome body; and eſpecially
+ſhe knew it by the food ſhe brought home, and
+therefore pronounced the man bleſſed, or wiſhed
+him happineſs, before ſhe knew who he was; tho’
+perhaps ſhe might gueſs at him, or conjecture in
+her mind who it was that had taken notice of
+her: and ſhe ſhewed her mother-in-law with whom
+ſhe had wrought; that is, with whoſe reapers, men
+and maidens ſhe had wrought, whom ſhe follow-
+ed in gleaning, they working in one ſort of work,
+and ſhe in another, yet in the ſame field: the
+man’s name with whom I wrought to-day is Boaz;
+that is, in whoſe field, and with whoſe ſervants,
+ſhe wrought; for Boaz wrought not himſelf, un-
+leſs this can be underſtood of her eating and drink-
+ing with him; but the other ſenſe is beſt.
+ꝟ. 20. And Naomi ſaid unto her daughter-in law,
+bleſſed be he of the Lord, &c.] Or the Lord bleſs
+him with all kind of bleſſings, temporal and ſpi-
+ritual; and as he has bleſſed him already, may
+he be bleſſed more and more: who hath not left
+off his kindneſs to the living and to the dead; he had
+been kind to Elimelech and to his ſons, who were
+now dead, and he continued his kindneſs to the
+relicts of them, Naomi and Ruth, who were liv-
+ing, and was kind to them for the ſake of the
+dead; and ſhewing kindneſs to them, expreſſed his
+reſpect to the memory of the dead: and Naomi
+ſaid unto her; continued her ſpeech to her, and
+added to what ſhe had ſaid: the man is near of kin
+unto us; a near relation of ours, meaning by her
+huſband’s ſide: yea, one of our next kinſmen; the
+neareſt we have, there was but one nearer than he:
+the word for kinſman here is Goel, a redeemer; for
+#block b
+to ſuch who were in the degree of kindred, as Boaz
+was, and he that was nearer ſtill than he to them,
+belonged the right of redemption, and therefore
+were called by the name of Goel, a redeemer, as
+Ben Melech obſerves; they had a right to avenge
+the blood of the ſlain, to redeem their houſes and
+poſſeſſions, if ſold or mortgaged, and their perſons
+by marrying them, and raiſing up ſeed to a de-
+ceaſed brother, or kinſman.
+ꝟ. 21. And Ruth the Moabiteſs ſaid, he ſaid unto
+me alſo, &c.] Beſides the favours he has ſhown
+me already, he has given me reaſon to expect more,
+for he has given me this ſtrict order: thou ſhalt
+keep faſt by my young men, until they have ended all
+my harveſt; both barley-harveſt and wheat-harveſt;
+his will was, that ſhe kept following them, and
+gleaned after them, as long as both harveſts laſted.
+The Septuagint verſion is, with my maidens, and
+which agrees with ꝟ. 8. where the order of Boaz
+is expreſſed, and with the inſtructions of Naomi in
+the next verſe, who ſo underſtood it; but if we
+underſtand it of young men here, there is no con-
+tradiction; for both young men and maidens
+wrought together in the ſame field, either in reap-
+ing or binding up; ſo that if ſhe kept faſt by the
+one, ſhe alſo would do the ſame by the other.
+ꝟ. 22. And Naomi ſaid unto Ruth her daughter-
+in-law, &c.] Obſerving the charge Boaz had given
+her, ſhe thought fit to adviſe her upon it: it is
+good, my daughter, that thou go out with his maidens;
+that is, go out in the morning with them, ſet out
+from Bethlehem when they went to work, and ſo
+continue with them all the day: that they meet
+thee not in any other field; the meaning is, either
+that men might not meet her in another field alone,
+or ruſh upon her at once and unawares, and re-
+proach her, or beat her, or indeed force her; or
+elſe that the ſervants of Boaz might not meet her,
+or ſee her in another field, and report it to their
+maſter, who would be offended at her, and take it
+as a ſlight of his kindneſs to her; which latter
+ſeems rather to be the ſenſe.
+ꝟ. 23. So ſhe kept faſt by the maidens of Boaz to
+glean, &c.] Accepting the kindneſs of Boaz, and
+attending to the advice of her mother-in-law, as
+well as uſing all diligence to get a livelihood for
+her mother and herſelf; in which ſhe was a won-
+derful inſtance of dutiful affection, humility and
+induſtry: and ſo ſhe continued unto the end of bar-
+ley-harveſt, and of wheat-harveſt; which latter be-
+gan at pentecoſt, as the former did at the paſſover;
+and, according to the Midraſh{l}, from the begin-
+ning of the one, to the end of the other, were
+three months; tho’ it may be, they were gathered in
+ſooner: indeed from the paſſover to pentecoſt were
+ſeven weeks, which was the difference between the
+beginning of one harveſt, and the beginning of
+the other: and dwelt with her mother-in-law; which
+is to be underſtood either of her coming home at
+night, after ſhe had been gleaning all day, and
+lodging with her mother-in-law, which was her
+conſtant cuſtom during both harveſts; or that af-
+ter the harveſts were ended, ſhe continued to dwell
+with her mother-in-law; which ſeems to be added
+for the ſake of carrying on the hiſtory in the fol-
+lowing chapter.
+#catch CHAP.
+#notes
+k | Antiq. l. 5. c. 9. §. 2.
+l | Midraſh Ruth, fol. 33. ſo Alſhech in loc.
+
+#page 375 f381
+#head Ch. iii. ꝟ. 1—4. R U T H.
+#block h
+C H A P. III.
+#block a
+IN this chapter we have a propoſal of Naomi to
+Ruth, with advice and directions to get Boaz
+for her huſband, ꝟ. 1—5. Ruth’s obedience to the
+inſtructions ſhe gave her, ꝟ. 5—7. the notice Boaz
+took of her, and the converſation that paſſed be-
+tween them, ꝟ. 8—13. the diſmiſſion of her in
+the morning to her mother-in-law with a gift, to
+whom ſhe returned, and acquainted her with what
+had paſſed, ꝟ. 14—18.
+ꝟ. 1. Then Naomi her mother-in-law ſaid unto
+her, &c.] After the harveſts were over, and ſo
+gleaning likewiſe ; when Naomi and Ruth were to-
+gether alone in their apartment, the mother ad-
+dreſſed the daughter after this manner: my daugh-
+ter, ſhall I not ſeek for thee, that it may be well with
+thee? that is, in the houſe of an huſband, as in
+ch. i. 9. her meaning is, to ſeek out for an huſ-
+band for her, that ſhe might have an houſe of
+her own to reſt in, and a huſband to provide for
+her; that ſo ſhe might be free from ſuch toil and
+labour ſhe had been lately exerciſed in, and enjoy
+much eaſe and comfort, and all outward happi-
+neſs and proſperity in a marriage ſtate with a good
+huſband. This interrogation carries in it the force
+of a ſtrong affirmation, may ſuggeſt that ſhe
+judged it to be her duty, and that ſhe was deter-
+mined to ſeek out ſuch a reſt for her; and the
+Targum makes her way of ſpeaking ſtronger ſtill,
+for that is, “by an oath I will not reſt, until the
+time that I have ſought a reſt for thee.”
+ꝟ. 2. And now is not Boaz of our kindred, with
+whoſe maidens thou waſt ? &c.] He was, and her
+queſtion ſuppoſes and concludes it, and which ſhe
+obſerves, that Ruth might take notice of it, and
+encouragement from it; and the rather, ſince ſhe
+had been admitted into the company and conver-
+ſation of his maidens ; and which was more, tho’
+not mentioned, into the company and converſa-
+tion of himſelf, and whom Ruth knew full well ;
+and who being, as Naomi thought, the next near
+kinſman, and obliged by the law in Deut. xxv. 5.
+to marry Ruth, with which view his relation is
+mentioned: behold, he winnoweth barley to-night in
+the threſhing-floor ; which afforded a fit opportunity
+of meeting with him, being at night, and out of
+the city, from his own houſe, and alone, and after
+a feaſt for his reapers and threſhers of corn, as
+ſeems from ꝟ. 7. as it was uſual to have threſhing-
+floors in an open place without the city, ſo to win-
+now at them, whereby the chaff was more eaſily
+ſeparated from the corn, and that in the evening,
+when in thoſe countries there were the ſtrongeſt
+breezes of wind to carry it off; hence the Targum
+here has it, “behold, he is winnowing the barley-
+floor with the wind, which is in the night.” For
+before the invention and uſe of fans in winnowing,
+it was only done by the wind carrying off the chaff,
+as the oxen trod the corn, for it was done in the
+threſhing-floor, as here: hence Heſiod{m} adviſes,
+that the threſhing-floors ſhould be {grc:χωρω εν ευαει}, in
+a place expoſed to wind ; and ſo Varro{n} obſerves,
+the floor ſhould be in the higher part of the field,
+that the wind might blow through it ; to this man-
+ner of winnowing Virgil{o} has reſpect. Nor was it
+#block b
+unuſual for great perſonages, owners of farms and
+fields, to attend and overlook ſuch ſervice. Pliny{p}
+reports, that Sextus Pomponius, father of the præ-
+tor, and prince of the hither Spain, preſided over
+the winnowing of his reapers ; ſo Gideon, another
+judge of Iſrael, was found threſhing wheat, Judg.
+vi. 11.
+ꝟ. 3. Waſh thyſelf therefore, &c.] Thy fleſh,
+as Ben Melech, that ſhe might appear clean and
+neat, and free from all ſpots, and every thing that
+might occaſion a diſagreeable aſpect, or an ill
+ſcent, and ſo be acceptable to the man propoſed :
+and anoint thee ; not with aromatic ointments, as
+great perſonages, both men and women uſed, as
+Aben Ezra notes, but with common oil, Ruth be-
+ing a poor widow, that ſhe might look ſleek and
+ſmooth : and put thy raiment upon thee ; that is,
+her beſt raiment; for it can’t be ſuppoſed that ſhe
+was now without clothes ; or elſe her ornaments,
+as the Targum ; her mother-in-law adviſes her to
+put off her widow’s weed, the time of mourning
+for her huſband being perhaps at an end, and put
+on her ornamental dreſs ſhe uſed to wear in her
+own country, and in her huſband’s life-time. Jar-
+chi interprets it of her ſabbath-day clothes : and
+get thee down to the floor ; to the threſhing-floor
+where Boaz was winnowing, and which it ſeems lay
+lower than the city of Bethlehem : but make not thy-
+ſelf known unto the man ; ſome underſtand it, that
+ſhe ſhould not make herſelf known to any man;
+not to any of the ſervants of Boaz ; who, though
+they knew her before, when in the habit of a
+gleaner, would not know her now in her beſt and
+fineſt clothes, unleſs ſhe made herſelf known to
+them ; but rather Boaz is meant, to whom it was
+not adviſeable to make herſelf known ; and who
+alſo, for the ſame reaſon, though he might ſee
+her at ſupper-time, might not know her, becauſe
+of her different dreſs : and the rather he is parti-
+cularly intended, ſince it follows, until he ſhall
+have done eating and drinking ; when Naomi thought
+it would be the fitteſt time to make herſelf known
+unto him, in order to gain the point in view, mar-
+riage with him.
+ꝟ. 4. And it ſhall be when he lieth down, &c.]
+On the threſhing-floor, under the open air, in or-
+der to get ſleep, and take reſt : that thou ſhall mark
+the place where he ſhall lie ; the ſpot he ſhall lie on,
+and the direction in which he ſhall lie, whether eaſt,
+weſt, &c. that when the light ſhall be taken away,
+and the darkneſs of the night come on, ſhe might
+pretty eaſily find the place where he lay : and thou
+ſhalt go in and uncover his feet, and lay thee down ;
+go into the threſhing-floor, or to the place where he
+lay down, and gently lay aſide the covering upon
+his feet, whether a blanket, or rug, or his own
+long clothes, with which his feet were wrapt, and
+then lay herſelf down at his feet ; this ſeems to be
+adviſed to, in order to give him a hint, that there
+was ſomebody at his feet. This may ſeem to us
+to be ſtrange advice, and not conſiſtent with the
+character of pious and virtuous women, which they
+both bore, and with that modeſty they otherwiſe
+ſeem to be poſſeſſed of ; to clear this, let it be ob-
+ſerved, that this man was, as Naomi thought, the
+#catch next
+#notes
+m | Opera & Dies, l. 2. ꝟ. 221.
+n | De re Ruſtica, l. 1. c. 41.
+o | Cum graviter tunſis, &c. Georgic. l. 3. Vid. Homer. Iliad. 5. ꝟ. 499. & Iliad. 13. ꝟ. 588, &c.
+p | Nat. Hiſt. l. 22. c. 25.
+
+#page 376 f382
+#head R U T H. Ch. iii. ꝟ. 5—9.
+#block a
+next kinſman; and ſo in right of the law in Deut.
+xxv. 5. was the huſband of Ruth, and therefore
+might take ſuch a freedom with him as ſhe did; and
+it ſeems by the ſame law, as if the woman was to
+make the demand of marriage, which may ſerve
+to reconcile the carriage of Ruth to her character:
+beſides, what things in one age, and in one nation,
+are reckoned immodeſt, are not ſo accounted in
+another age, and in another nation; add to this
+the age and gravity of Boaz, and the well-known
+virtue of Ruth to Naomi, ſhe might think herſelf
+quite ſafe in the advice ſhe gave; and yet after all,
+it muſt be owned, it is ſomewhat difficult to ac-
+count for her ſimplicity and wiſdom in it; ſince ſhe
+could not be ſure that ſin and folly would not be
+committed, conſidering the infirmity of human
+nature; or that ſuch a behaviour in Ruth would
+not alienate the affection of Boaz from her, and
+cauſe him to conſider her as a light and looſe wo-
+man, and unfit to be his wife: and he will tell
+thee what thou ſhalt do; being a judge of Iſrael,
+and expert in the law, he would inform her whe-
+ther he was the next kinſman, and had the right of
+redemption or not, and what methods muſt be
+taken, and what rites uſed in order to her marriage
+with him, or another perſon.
+ꝟ. 5. And ſhe ſaid unto her, &c.] Having the
+higheſt opinion of her piety and prudence, and be-
+ing confident ſhe would never adviſe her to what
+was contrary to true religion and virtue: all that
+thou ſayeſt unto me I will do; obſerve every inſtruc-
+tion and direction ſhe gave her, and attend ſtrictly
+to every circumſtance pointed out to her, as ſhe
+did; the word for unto me, is one of thoſe in-
+ſtances the Maſora obſerves, is not written but read;
+the letters of the word are not in the text, only
+the vowel points, the reaſon of which cannot well
+be ſaid; what the Midraſh{q} gives, can never ſa-
+tisfy.
+ꝟ. 6. And ſhe went down unto the floor, &c.]
+From the city of Bethlehem, from her mother-in-
+law’s houſe there, to the threſhing-floor of Boaz,
+which was at ſome diſtance from it, and lower:
+and did according to all that her mother-in-law bade
+her; both before ſhe went, and after; ſhe waſhed
+and anointed herſelf, and put on her beſt clothes
+before ſhe went down, and when ſhe was there
+took care not to make herſelf known to any, eſpe-
+cially to Boaz, and marked the place where he lay
+down after he had ſupped.
+ꝟ. 7. And when Boaz had eaten and drunk, and
+his heart was merry, &c.] Having eat and drank
+freely, though not to exceſs; and innocent mirth
+was always allowed in the time of harveſt, and
+of the vintage, and of gathering the fruits of the
+earth, ſee Judg. ix. 27. Iſ. ix. 3. or his heart was
+good; he was in a good frame and diſpoſition of
+mind, praiſing God for his goodneſs to him, and
+to his people; ſo the Targum, “and his heart was
+good, and he bleſſed the name of the Lord who
+had received his prayer, and removed the famine
+from the land of Iſrael:” he went to lie down
+at the heap of corn; in the threſhing-floor, which
+had either been threſhed out, or lay in ſheaves to
+be threſhed out: however, it ſeems probable, that
+he had laid himſelf down on ſome of the ſtraw of
+the corn threſhed out, with his clothes on, cover-
+ing his feet with the lower part of his garment; it
+being uſual in thoſe countries to wear long gar-
+ments, which ſerved to ſleep in by nights, as well
+#block b
+as to cover them by day; nor was it thought mean
+and unworthy of perſons of note to ſleep in ſuch
+a place, and in ſuch a manner as this{r}. And it
+might be choſen for coolneſs in thoſe hot countries.
+Jarchi thinks it was to preſerve his corn from
+thieves; though it might be, becauſe it was late
+ere the feſtival was over, and too late to go home,
+and beſides he was ready for his buſineſs the next
+morning: and ſhe came ſoftly; with ſtilneſs and
+quietneſs, as Jarchi, making as little noiſe as poſ-
+ſible; or ſecretly, as the Targum, that no one
+might ſee her, and have knowledge of what ſhe did:
+and uncovered his feet; turned up the ſkirt of the
+garment that was upon his feet, or removed what-
+ever covering was laid on them: and laid her
+down; not on the ſide of him, which would have
+ſeemed immodeſt, but at his feet, perhaps acroſs
+them.
+ꝟ. 8. And it came to paſs at midnight, &c.] So
+long Boaz ſlept without knowledge of any perſon
+being at his feet, and ſo long Ruth had lain there;
+but awaking, and perceiving ſomething at his feet,
+which preſſed them, it made him look about and
+feel, and ſo affected him, that the man was afraid;
+though a man, and a man of ſpirit, he was afraid,
+a panic ſeized him, not knowing but it might be
+a ſpectre, a ſpirit, or a dæmon, as Jarchi; and
+ſuch an inſtance we have in hiſtory{s} of an ap-
+parition, which ſeemed to put off clothes, and
+place itſelf in a bed where a man lay, &c. and
+turned himſelf; to ſee who it was: and behold, a
+woman lay at his feet; which he knew by putting
+his hand upon her head, as Jarchi thinks, and ſo
+knew her by her head-dreſs or vail; or rather by
+her voice, as Aben Ezra, and who ſuppoſes the
+moon might ſhine, and he might be able to diſ-
+cern ſhe had no beard, as well as alſo diſcover her
+by her clothes.
+ꝟ. 9. And he ſaid, who art thou? &c.] He
+ſpoke quick and ſhort, as one diſpleaſed, or how-
+ever ſurprized and frightened, juſt coming out of
+ſleep, and in the night: and ſhe anſwered, I am
+Ruth thine handmaid; that had gleaned in his fields
+with his maidens, and with whom he had converſed
+there, and knew her by name: ſpread therefore thy
+ſkirt over thy handmaid; which ſeems to account
+for the reaſon of her uncovering his feet, or turn-
+ing up the ſkirt of his garment that was upon them;
+not through wantonneſs and immodeſty, but to di-
+rect him, when opportunity offered, to ſpread it
+over her as a token of his taking her in marriage,
+and of her being under his care and protection,
+and of her ſubjection to him; ſo the Targum, “let
+thy name be called upon me to take me for a wife.”
+Whether the cuſtom now uſed with the Jews at
+marriage, for a man to caſt the ſkirt of his Talith,
+or outward garment, over the head of his ſpouſe,
+and cover it, was in uſe ſo early, is queſtionable;
+and yet ſomething like it ſeems to have been done,
+as this phraſe intimates, and to which there is an al-
+luſion in Ezek. xvi. 8. So Jarchi, “ſpread the ſkirt
+of thy garments to cover me with thy Talith, and
+this is expreſſive of marriage;” and Aben Ezra ſays,
+it intimates taking her to him for wife; though as
+the word ſignifies a wing, the alluſion may be to
+the wings of birds ſpread over their young, to che-
+riſh and protect them, which are acts to be done
+by a man to his wife: for thou art a near kinſman;
+as ſhe had been informed by Naomi, to whom the
+right of redemption of her huſband’s eſtate belong-
+#catch ed,
+#notes
+q | Midraſh Ruth, ut ſupra.
+r | Nec pudor in ſtipula, &c. Ovid. Faſt. l. 1.
+s | Alex. ab Alex. Genial. Dier. l. 2. c. 9.
+
+#page 377 f383
+#head Ch. iii. ꝟ. 10—14. R U T H. 377
+#block a
+ed, and on whom it lay to marry her, and raiſe
+up ſeed to his kinſman, her former huſband.
+ꝟ. 10. And he ſaid, bleſſed be thou of the Lord,
+my daughter, &c.] Inſtead of calling her an im-
+modeſt woman for laying herſelf down at his feet,
+and a bold impudent woman, ſhe being poor, to
+aſk marriage of him; and inſtead of being angry
+with her, and chiding and reproving her for di-
+ſturbing and frightening him in the night, he bleſſes
+her, and prays to God to bleſs her, and proſper
+her in what ſhe had engaged, and in a kind and
+loving manner calls her his daughter: for thou haſt
+ſhewed more kindneſs in the latter end, than at the
+beginning; that is, to her huſband’s family; ſhe had
+ſhown much love to her huſband living and dying,
+and to her mother-in-law, in leaving her country and
+kindred to come with her into a ſtrange country,
+and in labour to ſupport her, as ſhe had done, all
+which was great kindneſs; to which the Targum
+adds, her being proſelyted; but the kindneſs ſhe
+now ſhewed, exceeded all the former, in that ſhe
+was deſirous, according to the law of God, to build
+up her huſband’s family, to marry the next near
+kinſman, even though an old man, to raiſe up ſeed
+to the name and memory of her huſband: inaſ-
+much as thou followedſt not the young men, whether
+poor or rich; the phraſe of following young men
+is not to be underſtood of committing fornication
+with them, as the Targum explains it, but of mar-
+riage to them; ſhe ſhunned their company and
+converſation, and did not put herſelf in the way
+of being careſſed and addreſſed by them, and re-
+fuſed every thing of that ſort; and did not chuſe
+to follow any young man, rich or poor, as a bride
+follows her huſband when married to him. Now
+Boaz mentions this as an inſtance of her virtue,
+and of her great reſpect to her huſband’s family,
+that a woman of ſuch amiable qualities, virtuous,
+young and beautiful, who doubtleſs might have
+been married to a young man in her own country,
+or in Iſrael, but choſe to marry the neareſt of kin
+in her huſband’s family, to perpetuate his name
+and memory; the Jews ſay{t}, Boaz was now 80
+years of age, and Ruth 40.
+ꝟ. 11. And now, my daughter, fear not, &c.]
+Either of being forced and defiled, to which ſhe
+had expoſed herſelf by lying down at a man’s feet,
+or of being reproached as an immodeſt woman for
+ſo doing, or of being deſpiſed as a poor woman,
+and of not ſucceeding in her ſuit and enterprize:
+and I will do to thee all that thou requireſt; which
+could be done according to the law of God, and
+without injury to another perſon after mentioned:
+for all the city of my people doth know that thou art
+a virtuous woman; or righteous, as the Targum; a
+good woman poſſeſſed of grace and virtue, hav-
+ing every agreeable qualification to recommend to
+the marriage-ſtate; and therefore ſhould they come
+to the knowledge of the ſtep taken to obtain it,
+will never reproach thee for it, nor blame me for
+marrying a perſon, though poor, of ſuch an excel-
+lent character, which by her conduct and behavi-
+our was univerſally eſtabliſhed. It is in the origi-
+nal text, all the gate of my people{u}; meaning either
+all the people that paſs through the gate of the
+city, that is, all the inhabitants of it, or the whole
+court of judicature, the elders of the city that ſit in
+judgment there, as was uſual in gates of cities, ſee
+#block b
+ch. iv. 1, 9. So the Targum, “it is manifeſt be-
+fore all that ſit in the gate of the great Sanhedrim
+of my people, that thou art a righteous wo-
+man.”
+ꝟ. 12. And now it is true, that I am thy near
+kinſman, &c.] Her huſband and he being bro-
+thers ſons, ſo own couſins: howbeit, there is a kinſ-
+man nearer than I; who was, the Jews ſay{w}, the
+brother of her huſband’s father, and ſo his uncle;
+which was a nearer relation than an own couſin.
+ꝟ. 13. Tarry this day, &c.] Or lodge here to-
+night, where ſhe was; this he ſaid not from any
+ill deſign upon her, but for her own ſafety and ho-
+nour, that ſhe might not be expoſed to danger or
+diſgrace, by returning home at ſuch an unſeaſon-
+able time of night. The firſt letter in the word
+for tarry is larger than uſual in the Hebrew text;
+which may be done to raiſe the attention of the
+reader, to obſerve it as a thing very ſingular, that
+a widow ſhould lodge with a man without any di-
+minution of her chaſtity; ſo Buxtorf{x} ſays, that
+hereby attention is noted, even the honeſty of Boaz
+ordering Ruth to lodge without a man, and wait
+until a nearer kinſman, according to the law, ſhould
+come, and promiſing that on failure thereof he
+would be the lawful redeemer; but Dr. Lightfoot{y}
+obſerves, that as there is a ſpecial mark over a
+word in the ſtory of Lot’s eldeſt daughter lying
+with her father, Gen. xix. 34. and a ſpecial mark
+on this word here, in the ſtory of Ruth going to
+Boaz his bed, ſeems to relate one to the other, and
+both together to point at the great providence of
+God in bringing light out of darkneſs, Ruth, a
+mother of Chriſt, out of the inceſt of Lot: and it
+ſhall be in the morning, that if he will perform
+unto thee the part of a kinſman, well, let him do the
+kinſman’s part; by marrying Ruth, and redeeming
+her huſband’s eſtate, which if he did, it would be
+all very well and right according to law; and it
+would be very well for Ruth, as Aben Ezra and
+Abendana interpret it; ſeeing, as they obſerve, that
+kinſman was a very reſpectable man, a man of
+great eſteem and worth, a man of wealth and au-
+thority, and ſhe would be well matched to him.
+Some think, as the ſame writers obſerve, that the
+word Tob, tranſlated well, is the name of the kinſ-
+man, the ſame with Tobias; ſo R. Joſhuah ſays{z},
+that Salmon (who was the father of Boaz), and Eli-
+melech (the father of Ruth’s huſband), and Tob (this
+near kinſman) were brethren: but if he will not do
+the part of a kinſman to thee, then will I do the
+part of a kinſman to thee, as the Lord liveth; that
+is, he ſwore he would marry her, and redeem the
+inheritance, if the other would not; for the phraſe,
+as the Lord liveth, is the form of an oath, it is
+ſwearing by the living God; ſo the Targum, “I
+ſay with an oath before the Lord, that as I have
+ſpoken unto thee, ſo will I do:” lie down until the
+morning; and take ſome ſleep and reſt, and be at
+eaſe in mind, depending upon the performance of
+what I have promiſed.
+ꝟ. 14. And ſhe lay at his feet until the morning,
+&c.] In the ſame place where ſhe firſt laid her-
+ſelf down: and ſhe roſe up before one could know an-
+other; becauſe of the darkneſs, as the Targum, it
+not being yet break of day: and he ſaid, let it not
+be known that a woman came into the floor; to whom
+he ſpoke theſe words is not ſaid, perhaps to Ruth,
+#catch whom
+#notes
+t | Midraſh Ruth, fol. 31. 4. & 34. 2.
+u | {he:כל־שער עמי} tota porta populi mei, Montanus; ſo Vatablus, Tigurine verſion.
+w | Midraſh Ruth, ut ſupra. Jarchi in loc.
+x | Tiberias, c. 14. p. 38.
+y | Works, vol. 1. p. 48.
+z | In Midraſh Ruth. ut ſupra.
+
+#page 378 f384
+#head 378 R U T H. Ch. iii. ꝟ. 15—18.
+#block a
+whom he might call to ariſe ſo early as ſhe did,
+before one could know another, and diſtinguiſh a
+man from a woman; and ſo ſent her away, and
+bid her be cautious as much as in her lay, that
+it might not be known ſhe had been there; for
+though they were both conſcious of their purity
+and chaſtity, yet it became them to be careful of
+their good name, and to prevent ſcandal upon
+them, or hinder the nearer kinſman from doing
+his part, who might refuſe upon hearing that Boaz
+and Ruth had been together; or this was ſaid to
+his young men, as the Targum adds, charging
+them to let no one know of it; which is not ſo
+likely: it is the ſenſe of ſome Jewiſh writers{a}, that
+Boaz ſaid this in this heart, in an ejaculatory
+prayer to God, entreating that affair might be a
+ſecret, that it might not be known that a woman
+had been in the floor that night, leſt the name of
+God ſhould be blaſphemed, and he and Ruth be
+wrongfully reproached.
+ꝟ. 15. Alſo he ſaid, &c.] Which ſeems to confirm
+the firſt ſenſe, that what he had ſaid before was to
+Ruth, beſide which he alſo ſaid to her what follows:
+bring the vail which thou haſt upon thee, and hold it;
+by which it appears that he roſe alſo thus early,
+ſince he ordered her to bring her vail to him, and
+hold it with both her hands, whilſt he filled it from
+the heap of corn: this vail was either what ſhe
+wore on her head, as women uſed to do, or a co-
+verlet ſhe brought with her to cover herſelf with,
+when ſhe lay down; the Septuagint renders it a
+girdle, that is, an apron ſhe tied or girt about her;
+which is as likely as any thing: and when ſhe held
+it, he meaſured ſix meaſures of barley; what theſe
+meaſures were, is not expreſſed; the Targum is ſix
+ſeahs or buſhels, as the Vulgate Latin verſion; but
+that is too much, and more than a woman could
+carry; unleſs we ſuppoſe, with the Targum, that
+ſhe had ſtrength from the Lord to carry it, and
+was extraordinarily aſſiſted by him in it, which is
+not very probable; rather ſix omers, an omer be-
+ing the tenth part of an ephah, and ſo was a quan-
+tity ſhe might be able to carry: and laid it upon
+her; upon her ſhoulder, or put it on her head, it
+being no doubt as much as ſhe could well bear,
+and which required ſome aſſiſtance to help her up
+with it: and ſhe went into the city; of Bethlehem,
+with her burden; or rather he went{b}; for the word
+is maſculine, and to be underſtood of Boaz, who
+accompanied her to the city, leſt ſhe ſhould meet
+with any that ſhould abuſe her; and ſo the Targum
+expreſſes it, “Boaz went into the city.”
+ꝟ. 16. And when ſhe came to her mother-in-law,
+#block b
+To Naomi, in Bethlehem: ſhe ſaid, who art thou, &c.]
+my daughter; it being duſkiſh, ſhe could not diſ-
+cern her, or perhaps ſhe put the queſtion before
+ſhe opened the door and ſaw her; tho' one would
+think, if Ruth had called to her, ſhe would have
+known her voice: rather therefore the particle may
+be rendered, what or how{c}, inſtead of who; and the
+ſenſe be, what had befallen her? what ſucceſs had
+ſhe had? how had things gone with her? was ſhe
+married or no? or rather, had ſhe got a promiſe of
+it? or was it likely that ſhe ſhould be married? with
+which the anſwer agrees: and ſhe told her all that the
+man had done to her; what kindneſs he had ſhown
+her, what promiſes he had made to her, that either
+he, or a nearer kinſman, would marry her, and
+redeem her huſband's eſtate.
+ꝟ. 17. And ſhe ſaid, theſe ſix meaſures of barley
+gave he me, &c.] Which ſhe laid down before
+her, which was a proof of his kindneſs to her,
+that ſhe was acceptable to him, and had well ſped;
+of theſe ſix meaſures, ſee ꝟ. 15. which by ſome
+are allegorically interpreted of ſix bleſſings that
+ſhould be beſtowed upon her, as the ſpirit of wiſ-
+dom, underſtanding, &c. as Iſ. xi. 2. ſo Jarchi;
+or of ſix perſons that ſhould ſpring from her, as
+David, Daniel, and his companions, and the king
+Meſſiah, as the Targum: for he ſaid unto me, go not
+empty unto thy mother-in-law; which, as it expreſſed
+a regard to Naomi, and a compaſſionate concern
+for her ſupport, ſo would give her aſſurance of the
+ſucceſs Ruth met with, ſhe would relate to her.
+ꝟ. 18. Then ſaid ſhe, ſit ſtill, my daughter, &c.]
+Keep at home, ſay nothing of this affair to any
+perſon, be eaſy about it, take no other ſteps in it,
+wait the iſſue of it: until thou know how the mat-
+ter will fall; not that ſhe thought it was a chance
+matter, a fortuitous and contingent event with reſpect
+to God; for all decrees come from heaven, as Aben
+Ezra on the text ſays, and particularly marriages
+are decreed in heaven, and come about according
+to ſuch decrees; ſo the Targum, “ſit, my daugh-
+ter, with me in the houſe, until the time thou
+ſhall know how it is decreed from heaven:” for the
+man will not be at reſt, until he have finiſhed the thing
+this day; which ſhe concluded, partly from his
+known integrity and faithfulneſs, diligence and in-
+duſtry, and partly from his affection to Ruth, and
+her intereſt in it; for ſhe perceived ſhe had got his
+heart, both by what he had ſaid to her, and by
+the preſent he had ſent by her, and ſhe was ſatiſ-
+fied he would not be eaſy until he knew whether
+he ſhould have her or no.
+#block h
+C H A P. IV.
+#block a
+THIS chapter relates, how an offer was made
+to the the neareſt kinſman of Ruth to re-
+deem her, and the field her huſband left, which he
+refuſed to do, ꝟ. 1—8. upon which Boaz redeemed
+both, and married Ruth before the elders of the
+city as witneſſes, and who congratulated him and
+her on that occaſion, ꝟ. 9—12. to whom a ſon
+was born, called Obed by the neighbours, ꝟ. 13—17.
+and the chapter is concluded with the genealogy of
+David, who ſprung from him, ꝟ. 18—22.
+#block b
+ꝟ. 1. Then went Boaz up to the gate, &c.] In
+the middle of the day, as Joſephus{d} ſays, to the gate
+of the city, where people were continually paſſing
+and repaſſing to and from the country, and where
+he was moſt likely to meet with the perſon he want-
+ed to ſee and converſe with, and where courts of
+judicature were uſually held, and where it was
+proper to call one to determine the affair he had in
+hand; ſo the Targum, “and Boaz went up to the
+gate of the houſe of judgment of the Sanhedrim:”
+#catch and
+#notes
+a | Midraſh Ruth, fol. 34. 14. ſo ſome in Abendana in Miclol Yophi in loc.
+b | {he:ויבא} & ingreſſus eſt, Tigurine verſion, Druſius, Junius & Tremellius, Piſcator.
+c | {he:מי את} quid egiſti? V. L. quid tibi? Tigurine verſion; ſo R. Jonah in Aben Ezra, & Abendana in loc. quomodo tu filia mea? Nold. p. 602. N°. 1626.
+d | Antiq. l. 5.
+
+#page 379 f385
+#head Ch. iv. ꝟ. 2—7. R U T H. 379
+#block a
+and ſet him down there; waiting for the perſon or
+perſons paſſing by, with whom he choſe to ſpeak:
+and behold, the kinſman of whom Boaz ſpake, came by;
+the kinſman that was nearer than he, of whom he
+had ſpoke to Ruth, that if he would not redeem
+her, he would; a behold is prefixed to this, to ob-
+ſerve the providence of God that ordered it ſo, that
+he ſhould come that way juſt at the time Boaz was
+ſitting there, and waiting for him; who perhaps
+was going into his field to look after his threſhers
+and winnowers, as Boaz had been: unto whom he
+ſaid, ho, ſuch an one; calling him by his name,
+though it is not expreſſed; which the writer of this
+hiſtory might not know, or if he did, thought it
+not material to give it: ſome have been of opi-
+nion, that it is purpoſely concealed, as a juſt re-
+taliation to him, that as he choſe not to raiſe up
+ſeed to his kinſman, to perpetuate his name, ſo his
+own is buried in oblivion; though it might be
+done in his favour, that his name might not be
+known, and lie under diſgrace, for refuſing to act
+the part he ought according to the law to have
+done; hence the plucking off the ſhoe, and ſpitting
+in his face, were done to ſuch an one by way of
+contempt and reproach. The words are peloni al-
+moni, words uſed by the Hebrews of perſons and
+places, whoſe names they either could not, or did
+not chuſe to mention, which two words are con-
+tracted into palmoni in Dan. viii. 13. The name
+of this man was Tob or Tobias, according to ſome
+Jewiſh writers, ſee the note on ch. iii. 13. to him
+Boaz ſaid, turn aſide, and ſit down here; and he
+turned aſide, and ſat down; inſtead of going right
+forward, as he intended, about his buſineſs, he
+turned on one ſide as he was deſired, and ſat down
+by Boaz.
+ꝟ. 2. And he took ten men of the elders of the city,
+&c.] Who were ſuch, not merely in age but in
+office, who were the heads of thouſands, fifties and
+tens; ten of whom were a quorum to do buſineſs
+in judiciary affairs, to determine ſuch matters as
+Boaz had to propoſe, as to whom the right of re-
+demption of a brother and kinſman’s widow, and
+her eſtate, belonged, and who were the proper wit-
+neſſes of the refuſal of the one to do it, and of the
+other’s doing it; and from hence the Jews{e} gather,
+that the bleſſing of the bride and bridegroom at
+their marriage, is not to be done by leſs than ten
+perſons: and ſaid, ſit ye down here, and they ſat
+down; and ſo made a full court.
+ꝟ. 3. And he ſaid unto the kinſman, &c.] That
+is, Boaz ſaid to the kinſman he called to, and who
+ſat down by him before the ten elders that were
+preſent: Naomi, that is come again out of the land
+of Moab, ſelleth a parcel of land; meaning, that
+ſhe was determined upon it, and was about to do
+it, and would do it quickly, and he had it in com-
+miſſion to propoſe it to a purchaſer: which was our
+brother Elimelech’s; not in a ſtrict ſenſe, but being
+akin to the kinſman and himſelf, and having been
+a neighbour of them all, and an inhabitant of the
+place, he is called their brother; though ſome
+Jewiſh writers{f} ſay, that he was in a ſtrict ſenſe
+a brother of Boaz and this kinſman, and that Tob,
+Elimelech and Boaz were brethren, and ſo Tob was
+reckoned the neareſt kinſman, and had the firſt
+right to redeem, becauſe he was the elder brother;
+but this does not ſeem likely; ſee the note on ch.
+iii. 13.
+ꝟ. 4. And I thought to advertiſe thee, &c.] To
+#block b
+give him notice of it; or I ſaid{g}; he ſaid in his
+heart and mind, purpoſing to do it; or he ſaid it
+to Ruth, promiſing her that he would do it: ſay-
+ing, buy it before the inhabitants, and before the
+elders of my people; or before thoſe that ſat there,
+even the elders, as witneſſes of the purchaſe: if
+thou wilt redeem it, redeem it; for it was redeem-
+able by a near kinſman according to the law, even
+when ſold to another, in Lev. xxv. 25. but if thou
+wilt not redeem it, then tell me that I may know;
+what to do in this affair, whether to redeem it or
+not: for there is none to redeem it beſides thee, and
+I am after thee; he was the firſt, and Boaz was
+the next near kinſman, to whom the right of re-
+demption belonged: and he ſaid, I will redeem it;
+he choſe to make the purchaſe, he liked the land,
+which he probably full well knew, and it might
+lie near his own, and make a good addition to it;
+and as the widow was determined, and under a ne-
+ceſſity to ſell, he might expect to have it at a cheap
+rate; all which might induce him at once to agree
+to be the purchaſer.
+ꝟ. 5. Then ſaid Boaz, &c.] In order to try the
+kinſman, whether he would abide by his reſolu-
+tion he acquaints him with what he had as yet
+concealed: what day thou buyeſt the field of Naomi,
+thou muſt buy it alſo of Ruth the Moabiteſs, the wife
+of the dead; the wife of Mahlon who was dead, the
+eldeſt ſon of Naomi, and ſo his widow, Ruth the
+Moabiteſs, had the reverſion of the eſtate; where-
+fore the purchaſe muſt be made of her as well as
+of Naomi, and the purchaſe could not be made of
+her without marrying her; which though no law
+obliged to, yet it ſeems to be a condition of the
+purchaſe annexed to it by Naomi, that ſhe would
+ſell it to no man, unleſs he would conſent to marry
+Ruth, for whoſe ſettlement ſhe had a great con-
+cern, having been very dutiful and affectionate to
+her; which is clearly intimated in the next clauſe:
+to raiſe up the name of the dead upon his inheri-
+tance; and ſo Naomi had another end to anſwer
+thereby, not only to provide a good huſband for
+her daughter-in-law, but to perpetuate the name
+of her ſon, agreeable to the deſign of the law in
+Deut. xxv. 5.
+ꝟ. 6. And the kinſman ſaid, I cannot redeem it for
+myſelf, &c.] On ſuch a condition, becauſe he had
+a wife, as the Targum ſuggeſts; and to take an-
+other, would, as that intimates, tend to introduce
+contention into his family, and make him uncom-
+fortable; ſo Joſephus ſays{h}, he had a wife and
+children, for that reaſon it was not convenient for
+him to take the purchaſe on ſuch a condition: leſt
+I mar my own inheritance; he conſidered, that as
+he had a wife and children already, and as he might
+have more by marrying Ruth, his family-expences
+would be increaſed, and his eſtate diminiſhed; and
+what would remain muſt be divided among many,
+and this eſtate in particular go to Ruth’s firſt-
+born, whereby his own inheritance would be ſcat-
+tered and crumbled, and come to little or nothing;
+add to all which, he might ſuppoſe that her ancient
+mother Naomi would be upon his hands to main-
+tain alſo: redeem thou my right for thyſelf; which
+I am ready to give up to thee, for thou haſt no
+wife, as the Targum expreſſes it: for I cannot re-
+deem it; in the circumſtances I am, and upon the
+condition annexed to the purchaſe.
+ꝟ. 7. Now this was the manner in former time
+in Iſrael concerning redeeming, &c.] It is a cuſtom,
+#catch and
+#notes
+e | Miſnah, Megillah, c. 4. §. 3. T. Bab. Cetubot, fol. 7. 1. Midraſh. Ruth, fol. 35. 1.
+f | Midraſh Ruth, fol. 34. 2.
+g | {he:ואני אמרתי} & ego dixi, Pagninus, Montanus, &c.
+h | Antiq. l. 5. c. 9. §. 4.
+
+#page 380 f386
+#head R U T H. Ch. iv. ꝟ. 8—11.
+#block a
+and not a law, that ſeems here referred to, when
+an eſtate was bought and ſold; not the law in Lev.
+xxv. 25. for though that reſpects the redemption
+of an eſtate by a near kinſman, yet no ſuch man-
+ner was enjoined, as here practiſed afterwards, made
+mention of; nor the law in Deut. xxv. 5. which
+does not concern the redemption of eſtates, nor a
+kinſman's marrying the widow of a deceaſed kinſ-
+man, but a brother's marrying the widow of a de-
+ceaſed brother, and the rites and ceremonies there
+enjoined upon refuſal, are different from thoſe here
+uſed; though Joſephus{i} is expreſs for it, that the
+law is here referred to; but this is not only con-
+cerning purchaſe of eſtates, but concerning chan-
+ging alſo, one field for another, as Aben Ezra in-
+terprets it: for to confirm all things; the follow-
+ing cuſtom was obſerved for the confirmation of
+any bargain whatever, whether by ſale or barter,
+and where there was no marriage in the caſe: a
+man plucked off his ſhoe, and gave it to his neighbour;
+ſignifying thereby, that he yielded his right to him
+in the thing ſold or bartered; the Targum ſays,
+he plucked off the glove of his right-hand, which
+perhaps was then in uſe, when the Targumiſt wrote,
+and anſwered the ſame purpoſe; and, according to
+Jarchi, it was a linen cloth, veil or handerchief
+that was uſed, and delivered by the one to the
+other; and of this way of buying, writes Elias{k};
+at this day, ſays he, we purchaſe by a linen cloth or
+handkerchief, called ſudar, which is a garment;
+and this two witneſſes take and explain before
+them the words of their agreement, and each of the
+witneſſes ſtretches out the ſkirt of the garment, and
+thoſe that take upon them to confirm every mat-
+ter, touch the ſkirt of their garments; and this is
+called purchaſing by ſudar, or the linen cloth:
+and this was a teſtimony in Iſrael; a witneſs to, or
+a confirmation of the bargain made; but who gave
+the ſhoe, whether the kinſman or Boaz, is not cer-
+tain from the text; and about which the Jewiſh
+writers are divided, as Jarchi obſerves.
+ꝟ. 8. And therefore the kinſman ſaid unto Boaz,
+buy it for me, &c.] Which is repeated to ſhew he
+gave his full conſent to it, that he ſhould make
+the purchaſe of it if he pleaſed, and which he con-
+firmed by the following rite: ſo he drew off his
+ſhoe; thereby ſignifying that he relinquiſhed his
+right to the purchaſe of the eſtate, and ceded it to
+him; the Targum has it, “ and Boaz drew off the
+glove off his right-hand, and bought it of him;”
+and ſo Aben Ezra, “ and Boaz drew off his ſhoe,
+and gave it to his kinſman,” as if this was ſome
+acknowledgment for yielding his right unto him;
+and about this there is a great diſſenſion among the
+Jewiſh writers{l}; one ſays it was the ſhoe of Boaz
+that was plucked off; another ſays it was the ſhoe
+of the kinſman; which latter ſeems righteſt: and
+it may be obſerved, that this cuſtom is different
+from what is enjoined, Deut. xxv. there the wo-
+man was to pluck off the ſhoe of him that refuſed
+to marry her, but here the man plucked off his
+own ſhoe who choſe not to redeem; nor is there
+mention of ſpitting in his face; nor does it appear
+that Ruth did the one or the other; though Joſe-
+phus{m} affirms it, and ſays, that ſhe both plucked
+off his ſhoe, and ſpit in his face; neither of which
+are mentioned.
+ꝟ. 9. And Boaz ſaid unto the elders, and unto all
+the people, &c.] Who were preſent at the gate of
+the city, or in court: ye are witneſſes this day that
+#block b
+I have bought all that was Elimelech's; all the land
+which belonged to him, who was the huſband of
+Naomi, and the father of Ruth's huſband, whoſe
+eſtate Boaz now bought, paying the value for it
+to Naomi: and all that was Chilion's and Mahlon's;
+the two ſons of Elimelech, who, had they been liv-
+ing, would have enjoyed their father's eſtate; but
+they being dead, it devolved on the mother, and
+after her on the widows, who muſt therefore agree
+to the ſale of the eſtate, as Ruth did, ſee ꝟ. 5.
+Of Orpah no notice is taken, becauſe ſhe returned
+to her own land; and beſides Mahlon, the huſ-
+band of Ruth, was the elder brother, and there-
+fore had the firſt right to the inheritance; but as
+it was in the hands of Naomi now, the purchaſe
+was made of her principally, and therefore Boaz is
+ſaid to purchaſe it of the hand of Naomi; to whom
+the money was paid, and who delivered the eſtate
+to him.
+ꝟ. 10. Moreover, Ruth the Moabiteſs, the wife
+of Mahlon, have I purchaſed to be my wife, &c.]
+Which was the condition on which the purchaſe
+of the land was, that whoever bought that ſhould
+take her for his wife; nor did Boaz do evil in mar-
+rying her, though a Moabiteſs. Moab was not one
+of the nations with whom marriage was forbidden;
+and though it was a heatheniſh and idolatrous na-
+tion, and ſo on that account it was not fit and pro-
+per to marry with ſuch, yet Ruth was become a
+proſelyteſs; nor was this contrary to the law in
+Deut. xxiii. 3. ſince, according to the ſenſe the
+Jews give of it, it reſpects men, and not women,
+and ſuch men who otherwiſe were capable of bear-
+ing offices in the congregation; “ an Ammonite,
+and a Moabite, they ſay{n}, are forbidden, and their
+prohibition is a perpetual one, but their women are
+free immediately:” to raiſe up the name of the
+dead, upon his inheritance; the name of Mahlon,
+Ruth's former huſband, to whom the inheritance
+would have come had he lived; the raiſing up of
+his name is not upon a ſon of her's by Boaz, for
+her firſt-born was called Obed, and not Mahlon, and
+is always ſpoken of as the ſon of Boaz, and not of
+Mahlon, but upon his inheritance, having bought
+his wife along with it, which the regiſter of the
+purchaſe would ſhew, and ſo cauſe his name to be
+remembered; and, as Jarchi ſays, when Ruth went
+in and out upon the eſtate or inheritance, they
+would ſay this was the wife of Mahlon, and ſo thro'
+her his name would be made mention of: that the
+name of the dead be not cut off from among his bre-
+thren, and from the gate of this place; might not
+be quite forgotten both in the city and in the court,
+and be remembered no more: ye are witneſſes this
+day; this is repeated, that they might anſwer to it,
+as they do in the next verſe.
+ꝟ. 11. And all the people that were in the gate,
+and the elders, ſaid, we are witneſſes, &c.] Both of
+the purchaſe of the eſtate by Boaz, being legally
+made, and of the marriage of Ruth to him, the
+condition of the bargain: the Lord make the woman
+that is come into thine houſe; not into his houſe
+ſtrictly and literally taken, the place of his habi-
+tation; for both he and ſhe were now at the gate
+of the city, and as yet ſhe was not introduced into
+his houſe; but by his marriage of her ſhe was
+brought into his family, and was become a prin-
+cipal part of it, being his wife. This is a wiſh,
+prayer or benediction of the elders, of one in the
+name of the reſt, congratulating the married cou-
+#catch ple,
+#notes
+i | Antiq. l. 5. c. 9. §. 4.
+k | Tiſhbi, p. 207. See Leo Modena's Hiſtory of the Rites, &c. of the preſent Jews, part 2. c. 6.
+l | Midraſh Ruth, fol. 35. 2.
+m | Ut ſupra.
+n | Miſn. Yebamot, c. 8.§. 3.
+
+#page 381 f387
+#head Ch. iv. ꝟ. 12—17. R U T H. 381
+#block a
+ple, and wiſhing them well: and particularly that
+the woman, Boaz had married before them as wit-
+neſſes, might be like Rachel and like Leah, which
+two did build the houſe of Iſrael; the two wives of
+Jacob; the Targum adds, with twelve tribes; for
+though ſome of the tribes ſprung from their maids,
+which they gave to Jacob, yet the children born
+of them were reckoned theirs by a moral eſtima-
+tion, as ſome expreſs it. Rachel is ſet before Leah,
+though the youngeſt, and had the feweſt children,
+becauſe ſhe was his firſt wife in his intention, and
+according to the covenant made with her father,
+though impoſed upon and deceived; and ſhe was
+his more lawful wife, and his moſt beloved one.
+By the children of theſe two, and their maidens,
+the houſe or family of Iſrael was built up, and be-
+came a great nation, conſiſting of twelve tribes,
+very numerous: and do thou worthily in Ephratah,
+and be famous in Bethlehem; two names of one and
+the ſame place, Gen. xxxv. 19. Mic. v. 2. Theſe
+words ſeem to be directed to Boaz, particularly
+praying, that he might cotinue to do worthy and
+virtuous actions, as well as increaſe in wealth and
+riches, power and authority, and retain his name and
+fame, and grow in credit and reputation among his
+fellow-citizens.
+ꝟ. 12. And let thy houſe be like the houſe of Pha-
+rez, whom Tamar bare unto Judah, &c.] Of whoſe
+tribe the Bethlehemites were, and were alſo of the
+houſe or family of Pharez, as appears from ꝟ. 18,
+&c. who was born to Judah of Tamar, one of an-
+other nation, as Ruth was, and from whom ſprung
+a very numerous family, one of the five families
+of Judah; and they wiſh that the family of Boaz,
+by Ruth, might be as numerous; and if Boaz was
+the ſame with Ibzan, as the Jews ſay, though that
+wants proof, he had a very numerous offſpring,
+thirty ſons and thirty daughters, Judg. xii 8, 9.
+of the ſeed which the Lord ſhall give thee of this
+young woman; by which it is plain Ruth was pre-
+ſent, for they do, as it were, point to her, and
+that ſhe was a young woman, though a widow:
+the Jews ſay, ſhe was forty years of age, as ob-
+ſerved in ch. iii. 10. and the elders wiſh and pray,
+he might have a numerous family of the children
+the Lord would give him by her; and this might
+be the rather expected of her, as being a young
+woman, yet only as the gift of God, as children
+are, Pſ. cxxvii. 3.
+ꝟ. 13. So Boaz took Ruth, and ſhe was his wife,
+&c.] Without any other rites or ceremonies than
+what are here expreſſed; for as yet the rites and
+ceremonies, now in uſe with the Jews{o}, in mar-
+riages, had not obtained: and when he went in unto
+her; which is a modeſt expreſſion of the conjugal
+duty performed by him: the Lord gave her con-
+ception; for this is of God, let the circumſtance
+of the perſon, as to age, be as it may: and ſhe
+bare a ſon; at the year’s end, as Joſephus{p} re-
+lates.
+ꝟ. 14. And the women ſaid unto Naomi, &c.]
+The inhabitants of Bethlehem, as they fell into her
+company; or perhaps theſe were the women that
+were called to the labour of Ruth, and attended
+the birth of the child: bleſſed be the Lord, which
+hath not left thee this day without a kinſman; a
+grand-child born to her that day. In Moab ſhe
+was bereaved of her huſband and of two ſons; but
+now ſhe is not left without a relation, a kinſman,
+#block b
+and a redeemer, for which the women bleſſed God,
+and ſtirred her up to do the ſame. Alſhech obſerves,
+that the women ſaid, bleſſed be the Lord, becauſe
+from him would ſpring the Meſſiah of the Lord,
+as did. Some refer this to Boaz, to whom the
+name of kinſman, or redeemer, more properly be-
+longed; and who appeared to have done the office
+and duty of ſuch an one, by redeeming the eſtate
+of his kinſman, and marrying his widow, the ef-
+fect of which was, that a ſon was born, who would
+be heir of the eſtate; but the text ſpeaks of what
+was done that day, and what is after ſaid in the
+next verſe, all relates to the child born: that his
+name may be famous in Iſrael; ſome refer this to
+the name of God, by whoſe providence this was
+brought about; others, to Boaz, who was well
+ſpoken of for his charity, integrity, and humility
+ſhewn, in redeeming the eſtate, and taking Ruth
+to wife; or rather it refers to the new-born child,
+of whom they expreſs their hope and confidence,
+that when he came to man’s eſtate would be very
+famous and honourable in Iſrael, being a worthy
+and virtuous man himſelf, and the progenitor of
+ſuch illuſtrious perſons, as Jeſſe, David, &c. and
+even of the Meſſiah.
+ꝟ. 15. And he ſhall be unto thee a reſtorer of thy
+life, &c.] Of the joys, pleaſures and comforts of
+it, which ſhe had been deprived of through the
+death of her huſband and her two ſons, ever ſince
+which ſhe had lived a ſorrowful life; all the com-
+fort ſhe had was from her daughter-in-law, and now
+a grand-child being born to her of her, would be a
+means of reſtoring comfort to her mourning, ſorrow-
+ful ſpirit, and give her pleaſure in thoſe years in
+which ſhe did not expect any: and a nouriſher of thine
+old age; that would when grown up feed her, ſup-
+port her, and ſupply her with all neceſſaries of life,
+being heir to a large and rich eſtate: for thy daugh-
+ter-in-law which loveth thee; Ruth, the wife of
+Boaz, who had ſhown her love, in leaving her own
+country and kindred, to come along with her into
+a ſtrange land, and who had laboured for her ſup-
+port in it, and ſtill retained the ſame affection for
+her: which is better to thee than ſeven ſons, hath
+borne him; either which had been ſo in the time of
+her widowhood, as the Targum; or rather, which
+was ſo now, being the wife of ſo rich a perſon,
+and having now brought forth a ſon, heir to the
+eſtate, who would be more capable of doing for
+her, than if ſhe had ſeven ſons living, having no
+other than their paternal eſtate.
+ꝟ. 16. And Naomi took the child, and laid it in
+her boſom, &c.] As a token of her moſt tender
+love and affection for it; this it is probable ſhe did
+quickly after the birth of it: and became a nurſe
+unto it; that is, after the mother had ſuckled and
+weaned it, then ſhe took it from her, and brought
+it up.
+ꝟ. 17. And the women her neighbours gave it a
+name, &c.] Joſephus ſays{q}, Naomi gave it by the
+advice of her neighbours; very probably on the
+eighth day when he was circumciſed, and the neigh-
+bours were invited on that occaſion, at which time
+it ſeems it was uſual to give names to children,
+ſee Luke i. 59. The Romans gave names to females
+on the 8th day, to the males on the 9th, hence the
+goddeſs Nundina had her name{r}; the Greeks ge-
+nerally on the 10th, ſometimes on the 7th{s}: it was
+commonly the province of the father to give the
+#catch name,
+#notes
+o | Vid. Buxtorf. Synagog. Jud. c. 39. Leo Modena’s Hiſtory of the Rites of the preſent Jews, part 4. c. 3.
+p | Ut ſupra.
+q | Ibid.
+r | Alex. ab Alex. Genial. Dier. l. 2. c. 25.
+s | Harpocration & Suidas in voce {grc:Ἑβδομευομένην}, Scholiaſt. in Ariſtoph. Aves, p. 565. & Euripid. & Ariſtot in Ib.
+
+#page 382 f388
+#head R U T H. Ch. iv. ꝟ. 18—22.
+#block a
+name, and ſometimes his neighbours and neareſt
+friends were called, and in their preſence the name
+was given, and by any of them he ſhould chuſe in
+his ſtead{t}: ſaying, there is a ſon born to Naomi; to
+her family, and even to herſelf, being born of her
+who had been wife to her eldeſt ſon; and this was
+to her as inſtead of him, and was as he to her;
+ſo Aben Ezra compares this with Exod. ii. 10. and
+moreover, this child was born, as the neighbours
+preſaged, for the great comfort and advantage of
+Naomi, to be her ſupporter and nouriſher in her
+old age, ꝟ. 15. and they called his name Obed;
+which ſignifies ſerving, as Joſephus{u} rightly ob-
+ſerves, though he does not always give the true
+ſenſe of Hebrew words: this name was given, not in
+remembrance of the ſervice his mother was obliged
+to, before marriage with Boaz; but rather on the
+account of the ſervice that he would be of to Naomi,
+as they hoped and believed; though the reaſon of
+it, as given by the Targum, is not to be overlook-
+ed, which interprets it, “ who ſerved the Lord of
+the world with a perfect heart;” and ſo they might
+have ſome reſpect to his being hereafter a ſervant
+of the Lord: he is the father of Jeſſe; and the fa-
+ther of David; ſo Jeſſe is called the Bethlehemite,
+1 Sam. xvi. 1. being of the city of Bethlehem, of
+which city Boaz was when his ſon Obed was born,
+who was the father of Jeſſe; of whom was David
+king of Iſrael, and from whom ſprung the Meſ-
+ſiah, for whoſe ſake this book was written, that his
+genealogy might clearly appear; and of which uſe
+it is made by the evangeliſts Matthew and Luke.
+ꝟ. 18. Now theſe are the generations of Pharez,
+&c.] The ſon of Judah, by Tamar before-men-
+tioned, ꝟ. 12. ſee Gen. xxxviii. 29. for the inten-
+tion of this genealogy is to confirm the truth of
+Jacob's prophecy, of Shiloh the Meſſiah coming
+from the tribe of Judah, Gen. xlix. 10. and there-
+fore it begins with Pharez, well known to be the
+ſon of Judah, and ends with David, whoſe ſon the
+Meſſiah was to be, as is owned by all Jews and
+Gentiles that believe the divine revelation: Pharez
+begat Hezron; who was one of thoſe that went
+#block b
+down with Jacob into Egypt, being born in the land
+of Canaan, Gen. xlvi. 12. called Eſrom in Matt. i.
+3. Luke iii. 33.
+ꝟ. 19. And Hezron begat Ram, &c.] Called
+Aram by the Septuagint, and ſo in Matt. i. 3. Luke
+iii. 33. and Ram begat Amminadab; in whoſe name
+there is no variation, neither in the book of Chro-
+nicles nor in the Evangeliſts; both theſe, as well as
+the next, were born in Egypt.
+ꝟ. 20. And Amminadab begat Naſhhon, &c.] The
+prince of the tribe of Judah, as the Targum adds;
+and ſo he was when the Iſraelites were come out of
+Egypt, and were in the wilderneſs at the time of the
+dedication of the altar, Numb. vii. 12. called Na-
+aſſon, Matt. i. 4. Luke iii. 32. and Nahſhon begat
+Salmon; or, as in the Hebrew text, Salmah, and
+in 1 Chron. ii. 11. Salma; and yet in the verſe fol-
+lowing Salmon, as we read it.
+ꝟ. 21. And Salmon begat Boaz, &c.] Of Rahab
+the harlot, whom he married, Matt. i. 5. the very
+ſame perſon that makes a principal part of this
+book, and whom the Targum here takes to be the
+judge Ibzan, as in ch. i. 1. ſee the note there:
+and Boaz begat Obed; of Ruth; of whom ſee the
+preceding verſes.
+ꝟ. 22. And Obed begat Jeſſe, &c.] The Beth-
+lehemite, the father of David: and Jeſſe begat Da-
+vid; the Targum adds, the king of Iſrael; and ſo
+the Syriac and Arabic verſions add, the king; from
+whence it is by ſome concluded, that this book
+was written by Samuel, not only after the birth of
+David, but after he had been anointed king by
+him: here being but four generations mentioned,
+from the coming of the Iſraelites into Canaan, to
+the birth of David, which was 360 years, each of
+the four perſons, Salmon, Boaz, Obed and Jeſſe,
+muſt beget a ſon when 100 years old and upwards;
+and which is not at all incredible, as appears by
+inſtances in later times, and therefore not at all
+improbable, that in thoſe ancient times men of
+ſobriety and good conſtitutions ſhould have chil-
+dren at ſuch an age.
+#notes
+t | Vid. Sperling. de baptiſm. Ethnic. c. 14, & 15.
+u | Ib.
+

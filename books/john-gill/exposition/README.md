@@ -1,0 +1,46 @@
+# John Gill, *An Exposition of the Old and New Testaments*
+
+The masters of Gill's commentary, one folder for each book of the Bible, transcribed from the first edition (the New Testament
+1746-48, the Prophets 1757-58, the rest of the Old Testament 1763-66). These are texts in store: nothing here is signed,
+released or for sale yet.
+
+| Book | Chapters | Verses | Notes | First edition |
+| --- | --- | --- | --- | --- |
+| Ruth | 4 | 85 | 84 | 1763-66, vol. 2 (the 1765 volume), pp. 365-382 |
+| Malachi | 4 | 55 | 115 | 1757-58, vol. 2 (the 1758 volume), pp. 718-741 |
+| Matthew | 28 | 1,071 | 1,744 | 1746-48 (London: Aaron Ward and others), vol. 1, pp. 1-338 |
+| Mark | 16 | 678 | 290 | 1746-48 (London: Aaron Ward and others), vol. 1, pp. 339-447 |
+| Luke | 24 | 1,151 | 721 | 1746-48 (London: Aaron Ward and others), vol. 1, pp. 448-666 |
+| John | 21 | 879 | 809 | 1746-48 (London: Aaron Ward and others), vol. 1, pp. 667-776, and vol. 2, pp. 3-126 |
+| Acts | 28 | 1,007 | 1,392 | 1746-48 (London: Aaron Ward and others), vol. 2, pp. 127-377 |
+| Romans | 16 | 433 | 295 | 1746-48 (London: Aaron Ward and others), vol. 2, pp. 378-546 |
+| 1 Corinthians | 16 | 437 | 369 | 1746-48 (London: Aaron Ward and others), vol. 2, pp. 547-695 |
+| 2 Corinthians | 13 | 257 | 154 | 1746-48 (London: Aaron Ward and others), vol. 2, pp. 696-785 |
+| Galatians | 6 | 149 | 123 | 1746-48 (London: Aaron Ward and others), vol. 2, pp. 787-799, and vol. 3, pp. 3-56 |
+| Ephesians | 6 | 155 | 92 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 57-107 |
+| 1 Timothy | 6 | 113 | 93 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 255-297 |
+| 2 Timothy | 4 | 83 | 38 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 298-325 |
+| Titus | 3 | 46 | 30 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 326-343 |
+| Jude | 1 | 25 | 37 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 626-638 |
+
+## What is in a folder
+
+- `source/transcription.txt`: the pages as printed, line for line, with long s, italics, note letters, catchwords and signatures.
+- `source/<book>-<year>.tcp.xml`: the same text as XML, made from the transcription.
+- `source/<book>.tei.xml`: **the master**, with both layers: as printed, and the Classic (modern spelling, the wording kept).
+- `source/review-report.md`: every correction made in the Classic, and its kind.
+- `source/editorial.py`, `source/header.xml`: the settings and the edition's details.
+- `chapters/typ/`: the Classic, one file for each chapter. Corrections are made here and folded into the master.
+
+`errata/` holds Gill's own lists of printer's errors, volume by volume.
+
+## How it will be used
+
+- **Online**: on the commentary site. There is no web reader or ebook of Gill on the main site.
+- **Print**: volumes of several Bible books, PDF and paperback only, in two columns with the introductions in one. A volume is
+  signed when all its Bible books are done. The two-column layout and volumes made of many books are still to be built in
+  colophon, as are modern verse references for the print.
+
+The folders lie one level deeper than a book for release (`books/<author>/<work>/source`), so `./fgb release` passes over them.
+
+The older edition of 1 and 2 Timothy is in `../commentary/1-and-2-timothy/`.
