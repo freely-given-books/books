@@ -30,6 +30,7 @@ released or for sale yet.
 | James | 5 | 108 | 58 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 463-493 |
 | 1 Peter | 5 | 105 | 110 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 494-547 |
 | 2 Peter | 3 | 61 | 60 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 548-577 |
+| 1 John | 5 | 105 | 65 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 578-618 |
 | Jude | 1 | 25 | 37 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 626-638 |
 
 ## What is in a folder
