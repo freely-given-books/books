@@ -18,6 +18,7 @@ released or for sale yet.
 | 2 Corinthians | 13 | 257 | 154 | 1746-48 (London: Aaron Ward and others), vol. 2, pp. 696-785 |
 | Galatians | 6 | 149 | 123 | 1746-48 (London: Aaron Ward and others), vol. 2, pp. 787-799, and vol. 3, pp. 3-56 |
 | Ephesians | 6 | 155 | 92 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 57-107 |
+| Philippians | 4 | 104 | 31 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 108-153 |
 | 1 Timothy | 6 | 113 | 93 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 255-297 |
 | 2 Timothy | 4 | 83 | 38 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 298-325 |
 | Titus | 3 | 46 | 30 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 326-343 |
