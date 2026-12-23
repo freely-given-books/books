@@ -20,6 +20,7 @@ released or for sale yet.
 | Ephesians | 6 | 155 | 92 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 57-107 |
 | Philippians | 4 | 104 | 31 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 108-153 |
 | Colossians | 4 | 95 | 65 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 154-199 |
+| 1 Thessalonians | 5 | 89 | 44 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 200-233 |
 | 1 Timothy | 6 | 113 | 93 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 255-297 |
 | 2 Timothy | 4 | 83 | 38 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 298-325 |
 | Titus | 3 | 46 | 30 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 326-343 |
