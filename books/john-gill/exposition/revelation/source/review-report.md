@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 50 |
+| spelling | 90 |
 | emendation | 18 |
 | spacing | 1 |
 
@@ -29,6 +29,9 @@
 
 ## spelling
 
+- hereticks → heretics (×13)
+- publick → public (×11)
+- cloaths → clothes (×6)
 - pubblic → public (×2)
 - referr’d → referred (×2)
 - streets → street (×2)
@@ -46,32 +49,42 @@
 - abominaable → abominable
 - absolver → absolvere
 - accquainted → acquainted
+- avaritious → avaricious
 - babarous → barbarous
 - bcok → book
+- centinels → sentinels
 - christanity → christianity
 - churthes → churches
+- embassador → ambassador
 - exampy → example
 - excercise → exercise
 - famimiliarly → familiarly
 - fatisfaction → satisfaction
 - fortelling → foretelling
 - goverment → government
+- grashoppers → grasshoppers
 - his → is
 - hononourable → honourable
+- inclose → enclose
 - incorparated → incorporated
 - indeeed → indeed
 - inhabitents → inhabitants
 - lighthing → lightning
+- lightned → lightened
 - mueh → much
+- musick → music
 - nor → not
+- plaister → plaster
 - prophets → prophet
 - reformaton → reformation
 - righteouness → righteousness
+- schismaticks → schismatics
 - siggnified → signified
 - sovereignity → sovereignty
 - ther → other
 - tother → together
 - wantoness → wantonness
+- watry → watery
 - witho → with
 - worldy → worldly
 - הקדמיני → הקדמוני

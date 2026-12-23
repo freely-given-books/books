@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 10 |
+| spelling | 14 |
 | emendation | 1 |
 
 ## emendation
@@ -11,12 +11,15 @@
 
 ## spelling
 
+- publick → public (×2)
 - belived → believed
 - call’d → called
 - cannnot → cannot
 - carring → carrying
 - churchstate → church-state
+- cloaths → clothes
 - exemplied → exemplified
+- hereticks → heretics
 - ordinaces → ordinances
 - referr’d → referred
 - unncessary → unnecessary

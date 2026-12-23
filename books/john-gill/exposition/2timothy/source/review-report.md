@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 7 |
+| spelling | 11 |
 | spacing | 3 |
 | emendation | 2 |
 | note | 2 |
@@ -14,9 +14,11 @@
 
 ## spelling
 
+- hereticks → heretics (×3)
 - grangrene → gangrene
 - mercernary → mercenary
 - microscrope → microscope
+- publick → public
 - slight → sleight
 - sufficently → sufficiently
 - weight → wait

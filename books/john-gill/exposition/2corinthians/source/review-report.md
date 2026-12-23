@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 33 |
+| spelling | 50 |
 | emendation | 8 |
 | grammar | 1 |
 | case | 1 |
@@ -28,22 +28,31 @@
 
 ## spelling
 
+- publick → public (×8)
 - tis → ’tis (×3)
+- embassadors → ambassadors (×2)
 - unpinn’d → unpinned (×2)
 - abhorence → abhorrence
+- avaritious → avaricious
 - barr’d → barred
+- battel → battle
 - bless’d → blessed
+- burthen → burden
 - call’d → called
+- cholic → colic
 - destroy’d → destroyed
 - dropp’d → dropped
 - empower’d → empowered
 - encumber’d → encumbered
 - engagments → engagements
+- falshoods → falsehoods
 - howewever → however
+- incircled → encircled
 - intepreted → interpreted
 - judg’d → judged
 - mark’d → marked
 - mention’d → mentioned
+- musick → music
 - nad → had
 - nor → not
 - patiarchs → patriarchs

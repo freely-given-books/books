@@ -3,9 +3,9 @@
 | kind | count |
 | --- | --- |
 | spelling | 70 |
-| emendation | 26 |
-| punctuation | 4 |
+| emendation | 27 |
 | spacing | 2 |
+| punctuation | 2 |
 
 ## emendation
 
@@ -30,6 +30,7 @@
 - [isaiah-53.typ] ex alted → exalted
 - [isaiah-53.typ] mul tiply → multiply
 - [isaiah-53.typ] , as → is
+- [isaiah-53.typ] And → And he bore the sin of many; every one of their sins, even the sins of all those whose iniquity was laid upon him, of the many chosen in him, and justified by him; see the note on v. 11, where this is given as a reason of their justification; and here repeated as if done, to show the certainty of it; to raise the attention to it, as being a matter of great importance; see 1 Pet 2:24. And
 - [isaiah-54.typ] 5 → 4
 - [isaiah-64.typ] 3 → 2
 - [isaiah-64.typ] trem bling → trembling
@@ -38,8 +39,6 @@
 
 ## punctuation
 
-- [isaiah-40.typ] , → .
-- [isaiah-53.typ] . → . and he bore the sin of many; every one of their sins, even the sins of all those whose iniquity was laid upon him, of the many chosen in him, and justified by him; see the note on ꝟ. 11. where this is given as a reason of their justification; and here repeated as if done, to show the certainty of it; to raise the attention to it, as being a matter of great importance; see 1 Pet. ii. 24.
 - [isaiah-60.typ] ; → ;”
 - [isaiah-65.typ] , → , and treading
 

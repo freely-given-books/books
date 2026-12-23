@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 21 |
+| spelling | 25 |
 | emendation | 4 |
 
 ## emendation
@@ -14,6 +14,7 @@
 
 ## spelling
 
+- hereticks → heretics (×2)
 - preferr’d → preferred (×2)
 - Hanmor → Hammor
 - abhorr’d → abhorred
@@ -22,10 +23,12 @@
 - confifidence → confidence
 - enmies → enemies
 - ever → never
+- indearing → endearing
 - instamp’d → instamped
 - isa → is
 - nother → another
 - perform’d → performed
+- publick → public
 - rdemption → redemption
 - shuned → shunned
 - succeded → succeeded

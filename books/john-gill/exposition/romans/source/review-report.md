@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 50 |
+| spelling | 81 |
 | emendation | 11 |
 | case | 3 |
 | note moved | 1 |
@@ -29,7 +29,10 @@
 
 ## spelling
 
+- publick → public (×16)
+- hereticks → heretics (×9)
 - belong’d → belonged (×3)
+- cloaths → clothes (×3)
 - Chrst → Christ (×2)
 - unparallel’d → unparalleled (×2)
 - Excd → Exod
@@ -45,6 +48,7 @@
 - eatign → eating
 - enjoy’d → enjoyed
 - from → form
+- incircled → encircled
 - inferr’d → inferred
 - inseperably → inseparably
 - object → objects
@@ -64,7 +68,9 @@
 - requitement → requirement
 - rigteousness → righteousness
 - robb’d → robbed
+- schismaticks → schismatics
 - spitual → spiritual
+- streights → straits
 - ther → their
 - togther → together
 - umercifulness → unmercifulness

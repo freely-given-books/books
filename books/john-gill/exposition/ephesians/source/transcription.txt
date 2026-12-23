@@ -1,6 +1,6 @@
 # Ephesians, John Gill’s Exposition. The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 57-107. As printed.
-# #page <printed page> <image>; #head, #sig, #catch = running head, signature, catchword; #block h|a|b = heading, left column, right column; one printed line per line;
-# {x} = note letter; #notes = one note per line "x | text"; long s as printed (ſ); <i> = italics; #dropcap X before the line a drop cap begins; ꝟ. = verse sign; {he:..} {grc:..} {syr:..} {ar:..} = foreign words.
+# Format as jude/orig.final.txt: #page <printed> <frame>; #head/#sig/#catch = furniture; #block h|a|b; printed lines; {x} = note marker;
+# #notes = one note per line 'x | text'; long s as printed (ſ); italics marked <i>..</i>; #dropcap X before the line a drop cap begins;
 
 #page 57 f57
 #head [ 57 ]

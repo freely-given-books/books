@@ -1,6 +1,6 @@
 # Malachi, John Gill’s Exposition. The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 718-741. As printed.
-# #page <printed page> <image>; #head, #sig, #catch = running head, signature, catchword; #block h|a|b = heading, left column, right column; one printed line per line;
-# {x} = note letter; #notes = one note per line "x | text"; long s as printed (ſ); <i> = italics; #dropcap X before the line a drop cap begins; ꝟ. = verse sign; {he:..} {grc:..} {syr:..} {ar:..} = foreign words.
+# Format as jude/orig.final.txt: #page <printed> <frame>; #head/#sig/#catch = furniture; #block h|a|b; printed lines; {x} = note marker;
+# #notes = one note per line 'x | text'; long s as printed (ſ); italics marked <i>..</i>; #dropcap X before the line a drop cap begins;
 
 #page 718 f722
 #head [ 718 ]

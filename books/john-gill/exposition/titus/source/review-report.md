@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 4 |
+| spelling | 8 |
 | emendation | 3 |
 | case | 1 |
 
@@ -18,7 +18,9 @@
 
 ## spelling
 
+- hereticks → heretics (×3)
 - disbeliving → disbelieving
+- publick → public
 - whomsover → whomsoever
 - wordly → worldly
 - yeilding → yielding

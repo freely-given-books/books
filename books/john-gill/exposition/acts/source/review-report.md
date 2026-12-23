@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 50 |
+| spelling | 116 |
 | emendation | 24 |
 | note moved | 3 |
 | grammar | 2 |
@@ -47,7 +47,14 @@
 
 ## spelling
 
+- publick → public (×18)
+- hereticks → heretics (×16)
+- cloaths → clothes (×11)
+- bishoprick → bishopric (×4)
+- embassadors → ambassadors (×2)
+- lightned → lightened (×2)
 - referr’d → referred (×2)
+- streights → straits (×2)
 - Isralites → Israelites
 - Jerusasalem → Jerusalem
 - Mageburg → Magdeburg
@@ -58,24 +65,34 @@
 - ablities → abilities
 - acccording → according
 - aftewards → afterwards
+- avaritious → avaricious
 - ay → lay
 - beart → bear
+- beckning → beckoning
 - biship → bishop
+- burthen → burden
 - call → calls
 - carrried → carried
+- cloke → cloak
 - condemed → condemned
 - contitinued → continued
 - discourged → discouraged
 - dont → don’t
+- embassador → ambassador
 - endavouring → endeavouring
+- enflamed → inflamed
+- grashopper → grasshopper
+- grashoppers → grasshoppers
 - he → the
 - himsef → himself
 - hmself → himself
+- inclosure → enclosure
 - inlaw → in-law
 - lasd → laid
 - lso → also
 - martydom → martyrdom
 - mght → might
+- musick → music
 - opposion → opposition
 - possess’d → possessed
 - prejudical → prejudicial
@@ -90,6 +107,7 @@
 - say → says
 - selfreflexions → self-reflexions
 - stripp’d → stripped
+- waggons → wagons
 - week → weeks
 - whatsover → whatsoever
 - whenere → whenever

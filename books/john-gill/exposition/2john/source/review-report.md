@@ -2,9 +2,10 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 1 |
+| spelling | 2 |
 
 ## spelling
 
 - chiidren → children
+- hereticks → heretics
 

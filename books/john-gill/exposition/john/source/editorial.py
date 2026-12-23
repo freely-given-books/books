@@ -37,3 +37,6 @@ SPELLING = {"sleight": "sleight", "vates": "vates", "unrighteousnesses": "unrigh
             "nagge": "Nagge", "nachor": "Nachor", "elisaie": "Elisaie", "eliseus": "Eliseus", "similie": "simile", "risee": "risee", "grie": "grie", "al": "al",
             "hese": "hese", "rege": "rege", "righteousnesses": "righteousnesses", "uncleannesses": "uncleannesses", "sampson": "Sampson", "polyglott": "polyglott"}  # names, P5; P7: names of John 3 and 4:27
 KEEP_DOUBLED_ETH = True   # committeth, untie, Joses stay (colophon, 12-21); on for every new book
+
+# the house style for Scripture references ("Rom. x. 16." -> "Rom 10:16"), put on as the last step of the build
+REFSTYLE = {"chains": True, "here": "John"}

@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 19 |
+| spelling | 25 |
 | emendation | 10 |
 | grammar | 1 |
 
@@ -25,6 +25,7 @@
 
 ## spelling
 
+- hereticks → heretics (×4)
 - wordly → worldly (×2)
 - Eustochius → Eustochium
 - agian → again
@@ -38,7 +39,9 @@
 - inctruction → instruction
 - mighter → mightier
 - powet → power
+- publick → public
 - rerelation → relation
+- schismaticks → schismatics
 - sins → sin
 - weild → wield
 - wishly → wistly

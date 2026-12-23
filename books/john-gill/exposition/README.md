@@ -44,7 +44,9 @@ released or for sale yet.
 - `source/<book>.tei.xml`: **the master**, with both layers: as printed, and the Classic (modern spelling, the wording kept).
 - `source/review-report.md`: every correction made in the Classic, and its kind.
 - `source/editorial.py`, `source/header.xml`: the settings and the edition's details.
-- `chapters/typ/`: the Classic, one file for each chapter. Corrections are made here and folded into the master.
+- `chapters/typ/`: the Classic, one file for each chapter. Corrections are made here and folded into the master. Scripture
+  references stand here as Gill prints them ("Rom. x. 16."); the build puts them into the house style ("Rom 10:16") as its last
+  step (`REFSTYLE` in `source/editorial.py`), so the master and everything made from it have the modern form.
 
 `errata/` holds Gill's own lists of printer's errors, volume by volume.
 
@@ -53,7 +55,7 @@ released or for sale yet.
 - **Online**: on the commentary site. There is no web reader or ebook of Gill on the main site.
 - **Print**: volumes of several Bible books, PDF and paperback only, in two columns with the introductions in one. A volume is
   signed when all its Bible books are done. The two-column layout and volumes made of many books are still to be built in
-  colophon, as are modern verse references for the print.
+  colophon.
 
 The folders lie one level deeper than a book for release (`books/<author>/<work>/source`), so `./fgb release` passes over them.
 

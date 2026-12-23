@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 22 |
+| spelling | 39 |
 | emendation | 7 |
 
 ## emendation
@@ -17,6 +17,10 @@
 
 ## spelling
 
+- publick → public (×7)
+- cloaths → clothes (×4)
+- embassador → ambassador (×2)
+- embassadors → ambassadors (×2)
 - Beraoot → Beracoot
 - Cæle → Cœle
 - Eclcesiast → Ecclesiast
@@ -24,11 +28,13 @@
 - Hæræs → Hæres
 - begining → beginning
 - blindess → blindness
+- cloke → cloak
 - concern’d → concerned
 - conferr’d → conferred
 - disanul → disannul
 - excercise → exercise
 - fasten’d → fastened
+- hereticks → heretics
 - ing → doing
 - jeer’d → jeered
 - notices → notice

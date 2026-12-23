@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 48 |
+| spelling | 94 |
 | emendation | 6 |
 | case | 1 |
 
@@ -21,6 +21,8 @@
 
 ## spelling
 
+- publick → public (×36)
+- cloaths → clothes (×6)
 - referr’d → referred (×5)
 - sacrified → sacrificed (×2)
 - Apolios → Apollos
@@ -31,11 +33,15 @@
 - applicacation → application
 - belong’d → belonged
 - broider’d → broidered
+- burthen → burden
 - chastly → chastely
 - debarr’d → debarred
 - decry’d → decried
 - dipp’d → dipped
 - discipllne → discipline
+- enflamed → inflamed
+- hereticks → heretics
+- ideots → idiots
 - instamp’d → instamped
 - intepretations → interpretations
 - it → its

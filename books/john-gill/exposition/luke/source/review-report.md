@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 49 |
+| spelling | 82 |
 | emendation | 15 |
 | punctuation | 6 |
 | case | 2 |
@@ -47,8 +47,14 @@
 
 ## spelling
 
+- publick → public (×13)
+- sycomore → sycamore (×5)
+- hereticks → heretics (×4)
+- cloaths → clothes (×3)
 - conferr’d → conferred (×3)
 - preferr’d → preferred (×3)
+- burthens → burdens (×2)
+- watry → watery (×2)
 - 15 → 15.
 - Catolog → Catalog
 - Josesph → Joseph
@@ -58,11 +64,15 @@
 - acacquainted → acquainted
 - aggravagation → aggravation
 - basphemy → blasphemy
+- becken → beckon
 - came → come
 - clamours → clamorous
+- cloke → cloak
+- embassadors → ambassadors
 - every → ever
 - ews → ewes
 - excuted → executed
+- fixt → fixed
 - flambleaus → flambeaus
 - his → him
 - involvates → involves
@@ -76,7 +86,7 @@
 - referr’d → referred
 - retire → retired
 - stubornness → stubbornness
-- sycomoretrees → sycomore-trees
+- sycomoretrees → sycamore-trees
 - synagues → synagogues
 - tbe → the
 - them → the

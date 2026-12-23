@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 13 |
+| spelling | 17 |
 | emendation | 1 |
 
 ## emendation
@@ -11,9 +11,11 @@
 
 ## spelling
 
+- publick → public (×3)
 - Shebnot → Shebuot
 - accomodations → accommodations
 - accquainting → acquainting
+- cloaths → clothes
 - communicacations → communications
 - destoy → destroy
 - empy → empty
