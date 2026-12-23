@@ -1,0 +1,3007 @@
+# 2 Thessalonians, John Gill’s Exposition. The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 234-254. As printed.
+# #page <printed page> <image>; #head, #sig, #catch = running head, signature, catchword; #block h|a|b = heading, left column, right column; one printed line per line;
+# {x} = note letter; #notes = one note per line "x | text"; long s as printed (ſ); <i> = italics; #dropcap X before the line a drop cap begins; ꝟ. = verse sign; {he:..} {grc:..} {syr:..} {ar:..} = foreign words.
+
+#page 234 f234
+#head [ 234 ]
+#block h
+A N
+E X P O S I T I O N, &c.
+The Second Epiſtle of PAUL the Apoſtle to
+the <i>THESSALONIANS.</i>
+#block a
+#dropcap T
+THIS ſecond Epiſtle was written, not
+from <i>Athens</i>, as the ſubſcription teſtifies,
+nor from <i>Rome</i>, as <i>Athanaſius</i>{a} ſuppoſes;
+but from <i>Corinth</i>, from whence was ſent
+the former, and where the Apoſtle and <i>Timothy</i>, and
+<i>Sylvanus</i> met; and which was ſent about half a year
+after the other. The deſign of which is to com-
+fort and ſupport the <i>Theſſalonians</i> under the afflic-
+tions and perſecutions they endured for the ſake of
+the Goſpel; and to rectify a miſtake they had gone
+into, and which might be occaſioned by what the
+#block b
+Apoſtle had ſaid in his former Epiſtle, concerning
+the ſecond coming of Chriſt, as though it was juſt
+at hand; which might lead them to neglect their
+worldly buſineſs, and duties of civil life, and give
+the enemies of the Goſpel an advantage againſt the
+whole of it as falſe, ſhould not this prove true; as
+alſo to exhort this church to take notice of diſorderly
+perſons, ſuch as were idle and buſy bodies, and
+withdraw from them, and remove them from their
+communion, as being not only burdenſome to
+them, but a reproach to their profeſſion.
+#block h
+C H A P. I.
+#block a
+#dropcap T
+THIS chapter, beſides the inſcription and ſa-
+lutation, contains a thankſgiving for the
+flouriſhing condition in which the graces of the
+Spirit were in theſe ſaints, and conſolation for them
+under their ſuffering circumſtances. The inſcrip-
+tion and ſalutation are in ver. 1, 2. and are as uſual:
+the thankſgiving is in ver: 3. for the growth of their
+faith, the abounding of their love, and their con-
+ſtant patience under perſecutions and afflictions, in-
+ſomuch that the Apoſtle alſo gloried of them for
+theſe things among other churches, ver. 4. and as
+an encouragement to them to continue patient un-
+der ſufferings, he obſerves that this was a token of
+the righteous judgment of God, and that they were
+reckoned worthy of his kingdom for which they
+ſuffered, ver. 5. and of which righteous judgment
+they might be aſſured, from the nature of God
+himſelf, whoſe juſtice required a retribution of ven-
+geance to their perſecutors, and reſt to them with
+the Apoſtles, ver. 6, 7. the time of which reſt and
+eaſe is pointed at, as that it will be at the coming
+of Chriſt; which is deſcribed by the place from
+whence he comes, heaven; by his retinue, his
+mighty angels; by the manner in which he ſhall
+come, in flaming fire; and by the vengeance he
+will execute: the objects of which are alſo deſcribed,
+by their ignorance of God, and by their diſobedi-
+ence to the Goſpel of Chriſt; and by the nature of
+the puniſhment inflicted on them, which will lie in
+an expulſion from the preſence, power, and glory
+of God, and in an everlaſting deſtruction of ſoul
+#block b
+and body, ver. 7, 8, 9. but as for them, the per-
+ſecuted ſaints, and which is mentioned for their
+comfort, Chriſt ſhall at this day be glorified and ad-
+mired in them, and by them, ver. 10. wherefore
+the Apoſtle prays for the perſeverance of them, that
+the good work of faith might be performed in them,
+and they enjoy the glory they were called unto;
+and that Chriſt might be glorified in them, and they
+in him; not according to their works, but accord-
+ing to the grace of God through him, ver. 11, 12.
+Ver. 1. <i>Paul, and Sylvanus, and Timotheus</i>, &c.]
+See the note on 1 <i>Theſſ.</i> i. 1.
+Ver. 2. <i>Grace</i> be <i>unto you, and peace</i>, &c.] See
+the note on <i>Rom.</i> i. 7.
+Ver. 3. <i>We are bound to thank God</i>, &c.] Since
+all bleſſings temporal and ſpiritual, come from him:
+and that <i>always</i>; ſeeing he is ever giving out freſh
+favours, or continuing former ones; and becauſe
+thoſe, eſpecially which are of a ſpiritual nature, al-
+ways abide, ſuch as faith and love; which the
+Apoſtle particularly takes notice of, the members
+of this church had, and were increaſing in them:
+for it is not for himſelf, but for them he gives
+thanks, <i>for you brethren</i>; who were ſo, not in a
+natural or civil relation, but in a ſpiritual one, being
+the children of God, and brethren of Chriſt; and
+to do this for them, he looked upon himſelf with
+others under an obligation: <i>as it is meet</i>; juſt, pro-
+per, and fitting; it not only becomes the perſons
+who have received mercies from God to be thank-
+#catch ful
+#notes
+a | Synopſis Sacr. Script. Tom. II. p. 129.
+
+#page 235 f235
+#head Ch.i.ꝟ.4,5. II. <i>THESSALONIANS.</i> 235
+#block a
+ful for them; but it is very right for others to join
+with them in it, and eſpecially the miniſters of the
+Goſpel, who are bound, and whom it becomes:
+’tis agreeable to their office and profeſſion to give
+God the praiſe and glory of all the grace, and the
+increaſe of it, which thoſe, who attend their la-
+bours, are favoured with, ſince this is not of them,
+but of God; and it was for an increaſe of grace
+the Apoſtle here gives thanks, as he judged he was
+obliged to do, and it was fit he ſhould. <i>Becauſe</i>
+<i>that your faith groweth exceedingly.</i> Their faith was
+not a faith of miracles, nor a mere hiſtorical faith,
+or a counterfeit and temporary one, but the faith
+of God’s elect; which is the evidence of things not
+ſeen, of an unſeen Chriſt, and the glories of an-
+other world; that grace by which a man goes out
+of himſelf to Chriſt for righteouſneſs, life, and ſal-
+vation; by which he is juſtified, and by which he
+lives on Chriſt, and walks on in him as he has re-
+ceived him. This was theirs; it was not of them-
+ſelves, the produce of nature, or the fruit of their
+natural power and free-will; but it was the gift of
+God, and of his operation; a fruit of the Spirit of
+God, and of which Chriſt was the author and
+finiſher; and was only theirs, as being given unto
+them, implanted in them, and exerciſed by them
+under the influence of the Spirit of God, and for
+their uſe, comfort, and advantage. This was at
+firſt, but like a grain of muſtard-ſeed very ſmall,
+but gradually increaſed, and grew exceedingly;
+and from ſeeing of Chriſt, and looking at him,
+and which at firſt might be very dim and obſcure,
+it proceeded to going or coming to him; and
+which might be in a very feeble manner, and was
+not without being drawn and led, and great en-
+couragements, many invitations, and large aſſu-
+rances; and from thence to a laying hold upon him,
+tho’ it may be but in a trembling way, and not
+without being called to ſtretch forth the hand of
+faith, and be no more faithleſs, but believing; and
+from thence to a leaning and relying on him, truſt-
+ing in him with all, and for all; and from thence
+to claiming an intereſt in him, ſaying, my Lord,
+and my God, which is the full aſſurance of faith;
+and when it is come to this, it is grown exceeding-
+ly, which might be the caſe of theſe <i>Theſſalonians</i>;
+which the Apoſtle knew by the aboundings of their
+love, for faith works by love; and by their pa-
+tience, firmneſs, and reſolution in ſuffering for
+Chriſt; all which are in proportion to faith, and
+the growth of it; and for this he gives thanks to
+God, for faith is a precious thing; and as that itſelf,
+ſo the increaſe of it is from God, and therefore to
+him the praiſe belongs: <i>and the charity of every one</i>
+<i>of you towards each other aboundeth</i>; as their faith
+in Chriſt, ſo their love to one another was increaſing,
+and ſhowed itſelf in ſerving one another both in
+temporals and ſpirituals; and this was not the caſe
+of a few only, or of the greater part, but of every
+one of them; which made their communion with
+one another very comfortable and delightful. For
+what is more pleaſant than for brethren to dwell
+together in unity?
+Ver. 4. <i>So that we ourſelves glory in you</i>, &c.]
+Or <i>of you</i>; for tho’ they were the ſubject, con-
+cerning which, yet not the object in which they
+gloried; the Apoſtle elſewhere adviſes not to glory
+in men, but only in the Lord; nor was this his
+practice contrary to his advice, for he did not boaſt
+of theſe perſons with reſpect to their carnal things;
+he did not glory in their fleſh, nor in their riches,
+nor wiſdom, nor ſtrength, nor any external gift;
+he gloried indeed of their graces, and of the ex-
+#block b
+erciſe and increaſe of them; but of theſe not as
+of themſelves, or as owing to him, and his fellow-
+miniſters, but as inſtances of the grace of God, and
+for which he gives thanks to him: and beſides, he
+did not glory of theſe in the preſence of God, in
+whoſe preſence none ſhould glory, but <i>in the churches</i>
+<i>of God</i>; the other churches in <i>Macedonia</i> and <i>Achaia</i>,
+as <i>Philippi, Beræa, Corinth</i>, &c. he gave thanks
+to God for them, and gloried of them before men,
+or among the ſaints, to the glory of the grace of
+God in them, and in order to ſtir up other churches
+to an emulation and imitation of them. And the
+particulars he gloried of them for, were as follow,
+<i>for your patience and faith in all your perſecutions and</i>
+<i>tribulations that ye endure</i>; many and ſore were the
+reproaches, the afflictions, and perſecutions that be-
+fel them for the ſake of Chriſt, and their profeſſion
+of him, and his Goſpel; and which is more or leſs
+the caſe of every one that will live godly in Chriſt
+Jeſus: and theſe they endured, they bore and ſtood
+up under, they were not ſhocked, and ſtaggered,
+and moved from the hope of the Goſpel by them;
+which ſhows that the truth of grace was in them;
+for where there is not the root of the matter, when
+tribulation and affliction ariſe becauſe of the pro-
+feſſion of the word, ſuch are offended, ſtumbled,
+and quickly gone; but theſe ſaints endured their
+afflictions, and with great patience, without mur-
+muring and repining, and with great conſtancy,
+firmneſs, and reſolution of mind. They ſtood faſt
+in the grace and doctrine of faith, and in the pro-
+feſſion of both, which they held without wavering,
+and none of the things they met with could move
+them from it. The Apoſtle had mentioned their
+faith before, and he takes notice of it again, be-
+cauſe their patience, conſtancy, and perſeverance in
+ſufferings aroſe from it; for the trying of faith
+works patience, <i>Jam.</i> i. 3. The <i>Ethiopic</i> verſion
+leaves out the word <i>faith</i>, but very wrongly.
+Ver. 5. Which is <i>a manifeſt token of the righteous</i>
+<i>judgment of God</i>, &c.] That is, according as ſome
+think, that God ſhould glorify thoſe that are per-
+ſecuted, and puniſh their perſecutors: this ſenſe in-
+deed may ſeem to agree with what follows; but
+the Apoſtle is ſpeaking not of ſomething future,
+but of ſomething preſent; not of what God will
+do hereafter, but of the preſent ſufferings of the
+ſaints. According to others the ſenſe is, that God’s
+ſuffering affliction and perſecution to befal his own
+people, as a chaſtiſement of them, that they may not
+be condemned with the world, is an evidence of his
+ſtrict juſtice, that he will not ſuffer ſin in any to go
+unobſerved by him; and is a manifeſt token how
+ſeverely and righteouſly he will puniſh the wicked
+hereafter, ſee 1 <i>Pet.</i> iv. 17, 18. But rather the
+meaning of the words is this, that whereas good
+men are afflicted and perſecuted in this life, they
+have now their evil things, and bad men proſper
+and flouriſh, and have their good things, ſo that
+juſtice does not ſeem to take place; which ſeeming
+inequality in providence has been ſometimes the
+hardening of wicked men, and the ſtaggering of
+the righteous, which ſhould not be; this is now a
+manifeſt token, and a clear caſe, that there will be
+a righteous judgment, in which things will be ſet
+aright, and juſtice will take place; for God is nei-
+ther unrighteous nor careleſs, or negligent; and this
+is obſerved to ſupport the ſaints under their ſuffer-
+ings, and to animate them to bear them patiently:
+<i>that ye may be counted worthy of the kingdom of God</i>,
+<i>for which ye alſo ſuffer</i>; either of the Goſpel, which
+is ſometimes ſo called, and for which they ſuffered,
+and ſo judged themſelves worthy of it; as thoſe
+#catch that
+#sig 6
+#notes
+
+#page 236 f236
+#head 236 II. <i>THESSALONIANS.</i> Ch.i.ꝟ.6—8.
+#block a
+that put it away from them, and care not to ſuffer
+the leaſt reproach for it, ſhew themſelves to be un-
+worthy of it, and of eternal life alſo: or of a Go-
+ſpel church-ſtate, and a name, and a place in it,
+for which the people of God likewiſe ſuffer; and
+thoſe who ſhun reproach and ſufferings for it, are
+not worthy to have a place, or their names there: or
+rather of the heavenly glory; for the hope of which
+ſaints ſuffer much here, whereby their graces are
+tried, and ſo they are counted worthy, not by way
+of merit of it, but meetneſs for it; many tribulations
+are the way, or at leaſt lie in the way to this king-
+dom. In the ſchool of afflictions the ſaints are
+trained up for it; and tho’ theſe are not worthy to
+be compared with their future happineſs, yet they
+work for them an eternal weight of glory; by the
+means of theſe the graces of the Spirit of God are
+exerciſed and increaſed, their hearts are weaned
+from the world; and coming up out of great tri-
+bulations, they waſh their garments, and make
+them white in the blood of the lamb, and are made
+meet to be partakers of the inheritance with the
+ſaints in light.
+Ver. 6. <i>Seeing it is a righteous thing with God</i>,
+&c.] That which is righteous in itſelf, is righteous
+in the ſight of God, but it is not always ſo with
+men; men may think it a righteous thing that they
+ſhould be rewarded for perſecuting the followers of
+Chriſt, ſuppoſing they hereby do God good ſer-
+vice; but on the contrary with God, and in his
+ſight and account, ’tis a righteous thing, or a point
+of juſtice, <i>to recompenſe tribulation to them that trou-</i>
+<i>ble you</i>: perſecution is an affliction, or a trouble to
+the ſaints; perſecutors trouble them in their minds
+and bodies, in their perſons and property; they
+trouble their minds by caſting reflections and re-
+proaches upon them, by ſevere revilings, and cruel
+mockings, which all are not alike able to bear;
+and they trouble and afflict their bodies by impri-
+ſonment and bonds, by ſcourging and beating, and
+various cruel and torturing deaths; and they di-
+ſturb them in the poſſeſſion of their eſtates, by ſpoil-
+ing their goods, and confiſcating them to their
+own uſe; and it is but according to <i>lex talionis</i>, the
+law of retaliation, to render tribulation to ſuch
+troublers of God’s <i>Iſrael</i>; and to them it is recom-
+penſed, either in this world, or in the world to
+come: ſometimes in this world perſecutors are ma-
+nifeſt inſtances of God’s judgments and wrath upon
+them, as <i>Herod</i>, who ſtretched out his hands to vex
+certain of the church, killed <i>James</i> the brother of
+<i>John</i>, and impriſoned <i>Peter</i>, and was ſmitten by
+the angel of the Lord, and was eaten of worms;
+and the <i>Jews</i>, who were now the only and the im-
+placable perſecutors of the ſaints, in a ſhort time
+had the wrath of God come upon them to the ut-
+termoſt, even upon their nation, city, and temple,
+upon their perſons and property. And if not in
+this life, ’tis a certain thing that hereafter ſuch ſhall
+have indignation and wrath, tribulation and an-
+guiſh; they ſhall be caſt into outward darkneſs,
+into the lake of fire; and the hotteſt place in hell
+will be their portion, even devouring flames, and
+everlaſting burnings; and are what is deſigned by
+tribulations here.
+Ver. 7. <i>And to you who are troubled, reſt with us</i>,
+&c.] This is another branch of the juſtice of God,
+in rendering to them who are afflicted and perſe-
+cuted for righteouſneſs ſake, <i>reſt</i>; a relaxation or
+reſt from perſecutions, for a while at leaſt; as the
+churches of <i>Judea, Galilee</i>, and <i>Samaria</i> had, from
+that perſecution raiſed at the death of <i>Stephen, Acts</i>
+#block b
+ix. 31. and as the chriſtians had at the deſtruction
+of <i>Jeruſalem</i>; which tho’ it was a day of vengeance
+to the unbelieving <i>Jews</i>, were times of refreſhing
+to the ſaints, who were now delivered from their
+perſecutors: or rather this deſigns a reſt which re-
+mains for the ſaints after death in the grave, and at
+the coming of the Lord, and to all eternity; when
+they ſhall reſt from all their toil and labour, and
+be freed from ſin, and all diſquietude by it, and
+from the temptations of ſatan, and likewiſe from
+the perſecutions of men; ſee <i>Job</i> iii. 17. And this
+will be enjoyed in company with the Apoſtles, and
+other believers; and as it is ſome alleviation to the
+ſufferings and afflictions of ſaints now, that the ſame
+are accompliſhed in others, ſo it will enhance the
+heavenly glory, reſt, and felicity, that they will be
+partners and ſharers in it with the Apoſtles of Chriſt
+Jeſus, and have the ſame crown of glory they have;
+and indeed their company and converſation will be
+a part of their happineſs. <i>When the Lord Jeſus</i>
+<i>ſhall be revealed from heaven</i>; then will the juſtice
+of God take place in both the above branches and
+inſtances of it, rendering tribulation to perſecutors,
+and reſt to the perſecuted. Chriſt, ever ſince a
+cloud received him out of the ſight of the Apo-
+ſtles up to heaven, has been, as it were, hid, and
+has not been ſeen with corporeal eyes by men on
+earth ever ſince, but by a very few, as <i>Stephen</i>, and
+the Apoſtle <i>Paul</i>; he has only been ſeen by an eye
+of faith; at his ſecond coming there will be a re-
+velation of him, and every eye ſhall ſee him: and
+this revelation of him will be <i>from heaven</i>; thither
+he was received at his aſcenſion, and there he now
+is; and here he is received, and will be retained
+until the end of all things; and from hence the
+ſaints expect him, and from hence will he deſcend
+in perſon, and then he’ll be revealed, and appear
+to the view of every one: and that <i>with his mighty</i>
+<i>angels</i>; which will add to the glory, majeſty, and
+ſolemnity of that appearance: theſe are called <i>his</i>
+angels, becauſe he is the creator of them, and the
+object of their worſhip and adoration, and he is
+the Lord and head of them, and they are mini-
+ſtring ſpirits to him and his; and <i>mighty</i> angels,
+becauſe they excel all other creatures in ſtrength;
+a remarkable inſtance of the might and ſtrength of
+angels is in 2 <i>Kings</i> xix. 35. The words from the
+original text may be rendered, <i>with the angels of</i>
+<i>his power</i>; as they are by the <i>Vulgate Latin, Arabic</i>,
+and <i>Ethiopic</i> verſions; for they will be the mini-
+ſters of the power of Chriſt in gathering the elect
+from the four winds, and all nations, before Chriſt;
+and in taking out of his kingdom all that offend,
+and do iniquity; and in ſevering the righteous from
+the wicked; and in caſting the latter into the fur-
+nace of fire. The <i>Syriac</i> verſion reads the words,
+<i>with the power of his angels.</i>
+Ver. 8. <i>In flaming fire</i>, &c.] Which may either
+refer to Chriſt, who will be revealed from heaven
+in ſuch a manner; and whoſe coming will be as the
+lightning, not only ſudden, but glorious, illuſtri-
+ous, and viſible; he will be ſeen and eaſily diſ-
+cerned; there will be ſuch a light and flaming fire
+about him, which as it will ſerve to make him viſi-
+ble, will greatly add to the majeſty of his appear-
+ance, and ſtrike terror to his enemies, and burn
+them up round about; ſee <i>Dan.</i> vii. 7, 9, 10. <i>Pſ.</i>
+xcvii. 3, 4. or elſe it may refer to the angels, who
+ſhall deſcend in fiery forms, which is agreeable to
+their nature, <i>Pſ.</i> civ. 4. and ſo they appeared in
+the forms of horſes of fire, and chariots of fire,
+when <i>Elijah</i> was carried up to heaven. And it is a
+#catch tradition
+#notes
+
+#page 237 f237
+#head Ch.i.ꝟ.9,10. II. <i>THESSALONIANS.</i> 237
+#block a
+tradition of the <i>Jews</i>{z}, that the angel <i>Gabriel</i> de-
+ſcended, {he:בשלהובא דאשא}, <i>in a flame of fire</i> to
+burn <i>Moſes</i>, as he was in the inn, when upon his
+journey from <i>Midian</i> to <i>Egypt</i>: or this clauſe may
+be read in conſtruction with the following, as it is in
+the <i>Vulgate Latin</i> and <i>Syriac</i> verſions, <i>in flaming fire</i>
+<i>taking vengeance</i>; and ſo expreſſes the manner in
+which vengeance will be taken on the wicked by
+Chriſt, the judge of all, to whom it belongs: and
+the puniſhment of ungodly men is often ſignified
+by fire, and flames of fire, by the fire of hell, and
+a lake which burns with fire and brimſtone, by a
+furnace of fire, everlaſting fire, and fire that can-
+not be quenched, to ſet forth the endleſs torture,
+and inconceivable miſery of the damned; and it
+may be, ſome regard is had to the general conflagra-
+tion, which will be at the coming of Chriſt, when
+the heavens, being on fire, ſhall be diſſolved, the
+elements ſhall melt with fervent heat, and the earth,
+and all that is in it, ſhall be burnt up, when the
+bodies of the wicked, then living, will be conſumed
+in flames of fire, and their ſouls feel the wrath of
+the Almighty. The perſons who will then be pu-
+niſhed, and on whom vengeance will be taken, are
+deſcribed as follows, <i>on them that know not God</i>;
+which is a periphraſis, or common character of the
+<i>Gentiles</i>, 1 <i>Ep.</i> iv. 5. who know not the one, true,
+and living God; or know him not ſo as to glorify
+him as God, and be thankful to him for the mer-
+cies they receive from him, and ſtill leſs know him
+in Chriſt Jeſus; which ignorance of theirs is not
+without ſin, nor will it excuſe from puniſhment;
+for tho’ vengeance will not be taken on them, be-
+cauſe they have not a ſpiritual, ſaving knowledge
+of God, in the mediator Jeſus Chriſt, who never
+was revealed to them; yet foraſmuch as they had
+the light and law of nature, by which the being of
+God, and the inviſible perfections of his nature
+might be ſeen and underſtood, and much of his
+will, with reſpect to moral good and evil, be
+known, againſt both which they have rebelled, and
+having ſinned, will periſh without law: tho’ it may
+alſo include all ſuch perſons, who having been fa-
+voured with an external revelation, have profeſſed
+to know God, and yet in works have denied him:
+<i>and that obey not the Goſpel of our Lord Jeſus Chriſt</i>;
+of which Chriſt is the author, was the preacher,
+and is the ſum and ſubſtance; which is good news
+and glad tidings of the grace of God, of peace,
+pardon, righteouſneſs, life, and ſalvation by Chriſt;
+which may be ſaid to be obeyed, when it is received
+and embraced by faith, with and from the heart,
+and confeſſion is made of it with the mouth, and
+the ordinances of it are ſubmitted to; and which
+is called the obedience of faith, becauſe faith with-
+out obedience is not right, and obedience without
+faith is of no avail: but all that hear the Goſpel do
+not obey it; there are ſome that diſbelieve and re-
+ject the doctrines and ordinances of it, and others
+that do profeſs it, and do not yield a cordial and
+chearful obedience to it; both may be reckoned
+among the diſobeyers of it: and tho’ the unbe-
+lieving <i>Jews</i> may be chiefly deſigned here, yet
+deiſts of every age and place, where the Goſpel-
+revelation has come, and carnal profeſſors, and pro-
+phane deſpiſers every where, may be included;
+whoſe condemnation will be aggravated by the ex-
+ternal light which has ſhone around them, and they
+have hated; the ſevereſt puniſhment will be inflicted
+on them; it will be more tolerable for <i>Tyre</i> and
+#block b
+<i>Sidon, Sodom</i> and <i>Gomorrha</i>, than for ſuch perſons;
+ſee 1 <i>Pet.</i> iv. 17.
+Ver. 9. <i>Who ſhall be puniſhed with everlaſting de-</i>
+<i>ſtruction</i>, &c.] With deſtruction both of ſoul and
+body, though not with the annihilation of either;
+their gnawing worm of conſcience will never die,
+and the fire of divine wrath will never be quenched;
+the ſmoke of their torment will aſcend for ever.
+Sin being committed againſt an infinite and eternal
+being, will be infinite in its duration; nor will it
+ceaſe to be in the perſons puniſhed, who will not
+be in the leaſt reformed or purged from ſin by
+puniſhment; which will make the continuance of
+it juſt and neceſſary. And theſe will be driven
+<i>from the preſence of the Lord</i>; as the former clauſe
+may expreſs the puniſhment of ſenſe the wicked
+will feel in their own breaſts, this may intend the
+puniſhment of loſs; or what they will be deprived
+of, the preſence of the Lord, in which the happi-
+neſs of angels, and of glorified ſaints lies; and
+may alſo ſignify how ſudden and terrible their de-
+ſtruction will be. As ſoon as the Lord appears,
+they’ll periſh at his preſence like wax before the
+fire; and ſo awful will be his appearance, they’ll
+flee from it with the utmoſt terror, and call to the
+rocks and mountains to hide them from the face of
+the Lord, and to ſkreen them from his wrath: <i>and</i>
+<i>from the glory of his power</i>; or his glorious power, in
+which he ſhall come, and which will be exerted, and
+ſhewn in raiſing the dead, and gathering all nations
+before him, in paſſing ſentence on them, and in
+executing it. For he has power, as to ſave, ſo
+to deſtroy, as to glorify the bodies and ſouls of
+his ſaints, ſo to deſtroy the wicked, both body and
+ſoul, in hell; and the glory of his power will be
+ſeen in the one, as well as in the other. And now
+it will be, that tribulation will be rendered to the
+troublers of the Lord’s people.
+Ver. 10. <i>When he ſhall come to be glorified in his</i>
+<i>ſaints</i>, &c.] Or by them who are ſet apart for
+holineſs and happineſs by God the Father; whoſe
+ſins are expiated by the blood and ſacrifice of Chriſt;
+to whom he is made ſanctification; and who are
+ſanctified by the Spirit and grace of God; and in
+whom Chriſt has a peculiar intereſt, thro’ his Fa-
+ther’s gift, his own purchaſe, and the power of his
+grace: and when he comes a ſecond time he’ll be
+glorified in theſe perſons; he’ll appear glorious to
+them; he’ll come in his own glory both as God and
+man; and in his Father’s glory, authority, and
+majeſty, conferred on him as the judge of the
+whole earth; and with the glory of his angels, who
+will accompany him. And he will alſo beſtow a
+glory on them; their ſouls will be endowed with
+perfect knowledge and holineſs; and their bodies
+will be made like to his glorious body; and both
+will ſhine like the ſun in the kingdom of their Fa-
+ther; and this glory on the members of Chriſt will
+redound to the glory of him their head. And as
+he will then, in the moſt full and clear manner,
+diſplay the glory of his perſon and perfections, of
+his wiſdom, power, faithfulneſs, and goodneſs, ſet
+off the glory of his offices, and the adminiſtration
+of them, and open the riches both of his grace and
+glory to them; ſo they will in return aſcribe ho-
+nour, praiſe, and glory to him, and give him the
+glory of their ſalvation to all eternity: <i>and to be</i>
+<i>admired in all them that believe</i>; who are the ſame
+with the ſaints; theſe are convertible terms;
+for no man can be a ſaint, unleſs he is a believer
+#catch in
+#sig Vol. III. 58. O o o
+#notes
+z | Zohar in Gen. fol. 63. 2.
+
+#page 238 f238
+#head 238 II. <i>THESSALONIANS.</i> Ch.i.ꝟ.11.
+#block a
+in Chriſt, let him make what pretenſions to holineſs
+he will; and no man can be a true believer in Chriſt,
+unleſs he is a ſaint; for true faith works by love,
+and in a way of holineſs; and in thoſe, or by thoſe
+that are ſanctified by faith in him, will he be ad-
+mired when he appears a ſecond time. He is ad-
+mired by them now; he is with them the chiefeſt
+among ten thouſands, and altogether lovely: they
+wonder at the glory and beauty of his perſon, and
+the fulneſs of his grace; and are amazed that ſuch
+as they are, ſhould be admitted to communion with
+him; and how much more will they wonder, when
+they ſhall ſee him as he is? and he’ll be admired
+by others on the account of them, when they ſhall
+ſee thoſe that they have deſpiſed, and perſecuted,
+and accounted as the filth of the world, and the
+offscouring of all things, received into the arms of
+Jeſus with all the expreſſions of tenderneſs and love;
+placed at his right hand, and ſet down with him on
+his throne, clothed with white robes, and crowns
+on their head, and palms in their hands: and he
+himſelf will be admired with them, when they ſhall
+ſee him whom they took to be a mere man, and
+who was a man of ſorrows, and acquainted with
+griefs, and was loaded with reproach and ignominy,
+and at laſt ſuffered a ſhameful death, coming in the
+clouds of heaven in power and great glory as the
+judge of quick and dead; thus will he be admired
+by them, in them, and with them. <i>(Becauſe our</i>
+<i>teſtimony among you was believed) in that day</i>; the
+phraſe, <i>in that day</i>, belongs to all that goes before,
+as that Chriſt ſhall take vengeance on wicked men,
+and they ſhall be puniſhed by him, and he ſhall
+be glorified and admired in and by his people in
+that day, when he ſhall be revealed from heaven,
+and come to judge both quick and dead. Though
+ſome verſions read it in conſtruction with the clauſe
+immediately preceding, <i>becauſe our teſtimony among</i>
+<i>you was believed in that day</i>; or concerning that day;
+that is, you gave credit to the teſtimony we bore,
+when among you, concerning this illuſtrious day of
+the Lord; or our teſtimony, the miniſtry of the
+word by us, in which we bore a teſtimony to the
+perſon and grace of Chriſt, to his firſt, and to his
+ſecond coming, was received and embraced by you
+with a view to this day, and to the enjoyment of
+the glory of it. The <i>Arabic</i> verſion renders it, <i>for</i>
+<i>our teſtimony will be true in that day</i>; that is, it will
+appear to be ſo, every thing we have ſaid will be
+accompliſhed then. The <i>Syriac</i> verſion is very re-
+mote, <i>that our teſtimony concerning you may be be-</i>
+<i>lieved in that day</i>: but it is beſt to read this clauſe
+in a parentheſis, as in our verſion; which is an ap-
+plication of what is ſaid to the <i>Theſſalonians</i>, who
+might conclude, that ſince they had embraced the
+teſtimony of the Lord Jeſus, born unto him by his
+Apoſtles, they would be found among the number
+of the ſaints and believers, in whom Chriſt would
+be glorified and admired; the conſideration of
+which might animate and encourage them to endure
+afflictions and perſecutions with patience, and to
+hold out to the end, and at laſt enjoy the heavenly
+glory, for which the Apoſtle next prays.
+Ver. 11. <i>Wherefore alſo we pray always for you</i>,
+&c.] Not only obſerve the above things to your
+comfort, to ſupport you under ſufferings, but we
+add our prayers, and not only now, but always,
+that you may be among them in whom Chriſt will
+be glorified and admired; in order to which we
+moſt ſincerely pray, <i>that our God would count you</i>
+<i>worthy of</i> this <i>calling.</i> The <i>Syriac</i> verſion reads,
+<i>your calling</i>, as in 1 <i>Cor.</i> i. 26. The <i>Vulgate Latin</i>
+reads, <i>his own calling</i>, meaning their effectual call-
+#block b
+ing. This is indeed of God, and not of man; and
+is owing, not to any previous worthineſs in man,
+as appears from the inſtances of <i>Matthew</i> the pub-
+lican, <i>Zaccheus</i>, the Apoſtle <i>Paul</i>, the <i>Corinthians</i>,
+and others, but entirely to the free grace of God,
+who counts them worthy, not for any worthineſs
+there is in them; but <i>vouchſafes</i>, as the word may
+be rendered, this bleſſing of grace, their effectual
+vocation, of his own good-will and pleaſure: but
+this cannot be meant here, becauſe theſe perſons
+were partakers of that grace, God had called them
+to his kingdom and glory; unleſs the ſenſe of the
+petition is, that God would cauſe them to walk
+worthy of the vocation with which they were call-
+ed, which becoming walk is owing to the grace of
+God: or elſe the meaning may be, that God would
+grant unto them perſeverance in the grace, by and
+to which they were called, that ſo they might en-
+joy eternal glory; which tho’ certain, ſhould be
+prayed for by ſaints, both for themſelves and others:
+the words may be rendered, <i>that our God would</i>
+<i>count you worthy of the call</i>; of the call of Chriſt
+when he ſhall be revealed from heaven, and come a
+ſecond time; for then will he firſt call the ſaints
+out of their graves, as he did <i>Lazarus</i>, and they
+ſhall hear his all-powerful voice, and come forth
+to the reſurrection of life, the firſt and better reſur-
+rection, which thoſe that have part in will be ſecure
+from the ſecond death; this the Apoſtle was de-
+ſirous of attaining to himſelf, and prays that God
+would vouchſafe it to others; of this <i>Job</i> ſpeaks in
+ch. xiv. 15. And next Chriſt will call the righ-
+teous, when raiſed and ſet at his right hand, to in-
+herit the kingdom and glory prepared by his Fa-
+ther for them; and happy are thoſe who by the
+grace of God will be counted worthy of this call!
+or rather by calling here is meant, the ultimate
+glory itſelf, which the ſaints are called unto; this
+God gives a right unto in the juſtifying righteouſ-
+neſs of his Son, and makes meet for by his own
+grace; and the thing itſelf is a free-grace gift of
+his thro’ Jeſus Chriſt. In this ſenſe calling ſeems
+to be uſed in <i>Eph.</i> iv. 4. and to this agrees the
+<i>Ethiopic</i> verſion here, <i>that God may impart unto you</i>
+<i>that to which he hath called you</i>; and that is eternal
+glory, which tho’ certainly and inſeparably con-
+nected with effectual vocation, may, and ſhould
+be prayed for: <i>and fulfil all the good pleaſure of his</i>
+<i>goodneſs</i>; not providential, but ſpecial goodneſs; not
+the good pleaſure of his ſtrict juſtice in the condemn-
+ing of the wicked, denying his grace to them, and
+hiding from them the myſteries of the kingdom of
+heaven, which is a part of his good pleaſure, even
+of the good pleaſure of his righteouſneſs; but this
+is the good pleaſure of his grace and kindneſs in
+Chriſt Jeſus, and intends the whole of his gracious
+deſigns towards his people: and to expreſs the free,
+rich, ſovereign grace of God in them, the Apoſtle
+uſes a variety of words, calling them <i>his pleaſure</i>,
+his <i>good pleaſure</i>; and, as if this was not enough,
+<i>the good pleaſure of his goodneſs</i>; and deſires that all
+of it might be fulfilled; it conſiſting of many
+things, ſome of which were fulfilled, and others
+remained to be fulfilled. It conſiſts of the choice
+of perſons in Chriſt, and the predeſtination of them
+to the adoption of children, which is according to
+the good pleaſure of the will of God; the re-
+demption of them by Chriſt, in which are diſplayed
+the exceeding riches of his grace; the free juſtifi-
+cation of them by the righteouſneſs of Chriſt; the
+full pardon of all their ſins, and their adoption into
+the houſhold of God, and their regeneration, of
+rich grace, and abundant mercy; all theſe inſtances
+#catch of
+#notes
+
+#page 239 f239
+#head Ch. i. ꝟ. 12. II. <i>THESSALONIANS.</i> 239
+#block a
+of the good pleaſure of divine goodneſs were ful-
+filled in theſe perſons; what remained were the
+carrying on and finiſhing the work of grace upon
+their ſouls, and their enjoyment of the heavenly
+glory: and for the former in order to the latter,
+the Apoſtle prays in the next clauſe, <i>and the work</i>
+<i>of faith with power</i>; faith is not only an operative
+grace, ſee the note on 1 <i>Ep.</i> i. 3. and is attended
+with good works; but it is a work itſelf, not of
+man’s, for he cannot produce it in himſelf, nor
+exerciſe it of himſelf; but it is the work of God,
+of his operation which he works in his people; it
+has not only God for its object, and therefore the
+<i>Arabic</i> verſion reads, <i>the work of faith on him</i>;
+but it has God for its author: and this now, tho’
+it had growed exceedingly in theſe believers, was
+not as yet fulfilled or perfect; ſomething was ſtill
+lacking in it; wherefore the Apoſtle prays that he
+who was the author would be the finiſher of it:
+and this will be done <i>with power</i>; not of man’s,
+for this work is neither begun, nor carried on, nor
+will it be finiſhed by the might and power of men;
+but the ſame hands which laid the foundation of it,
+raiſe it up, carry it on, and give the finiſhing ſtroke
+to it: it is done by the power of God, and ſo the
+<i>Arabic</i> and <i>Ethiopic</i> verſions read, <i>by his own power</i>;
+which is greatly diſplayed in the production of
+faith at firſt; for a poor ſenſible ſinner in a view
+of all his ſins, and the juſt deſerts of them to ven-
+ture his ſoul on Chriſt alone for ſalvation; for a
+man to go out of himſelf and renounce his own
+righteouſneſs, and truſt to the righteouſneſs of
+Chriſt for his juſtification before God, and accep-
+tance with him, is owing to the exceeding greatneſs
+of God’s power to them that believe; and the
+ſame power is ſeen in enabling faith to do the
+things it does; ſee <i>Heb.</i> xi. and in encouraging,
+ſupporting, and maintaining it under the moſt
+difficult circumſtances, as in the caſe of <i>Abraham</i>;
+and to make it ſtand faſt under the ſevereſt perſe-
+cutions, and at the hour of death, and in the view of
+an awful eternity, when it receives its full completion.
+#block b
+Ver. 12. <i>That the name of the Lord Jeſus Chriſt</i>
+<i>may be glorified in you</i>, &c.] This is the end of the
+Apoſtle’s prayer, and which is anſwered by the
+fulfilment of the things prayed for; as the name
+of Chriſt and his Goſpel are diſhonoured, by the
+unbelief, cowardice, and the unworthy walk of
+profeſſors; ſo they are glorified in and by the ſaints,
+by their faith, patience, and good works in this
+world; which not only themſelves adorn the doc-
+trine of God our Saviour, but cauſe others to
+glorify him likewiſe; and Chriſt will be glorified
+in them hereafter, by the glory which will be con-
+ferred upon them, and which will reflect glory
+upon him; when all the gracious deſigns of God
+are accompliſhed on them, and the work of faith
+is finiſhed in them; for ſhould not theſe be com-
+pleated, Chriſt would loſe the glory of redemption
+and ſalvation, which by means of theſe will be
+given by the ſaints to him to all eternity: <i>and ye</i>
+<i>in him</i>; that is, that ye may be glorified; the ſaints
+are now glorified in him as their head and repre-
+ſentative, being raiſed together and made to ſit to-
+gether in heavenly places in him; and when the
+work of grace is finiſhed upon their ſouls, they
+will be glorified together with him and by him;
+and in the reſurrection morn ſhall appear in glory
+with him both in ſoul and body, and ſhall be made
+like him, and everlaſtingly enjoy him and ſee him
+as he is; the <i>Alexandrian</i> copy reads, <i>and us in</i>
+<i>him</i>: and all this will be as it is wiſhed for, <i>ac-</i>
+<i>cording to the grace of our God, and the Lord Jeſus</i>
+<i>Chriſt</i>; according to the grace and free favour of
+God in election, and of Jeſus Chriſt in redemption,
+and of the bleſſed Spirit in ſanctification; for elec-
+tion, redemption, vocation, juſtification, pardon,
+adoption, and the whole of ſalvation from firſt to
+laſt are of grace and not of works; and according
+to this, all theſe things muſt be prayed for the ap-
+plication of, and muſt be expected only on ſuch a
+foot; and to this muſt all be aſcribed, the glory
+of which is the ultimate end of God, in all he has
+done, does, or will do for his people.
+#block h
+C H A P. II.
+#block a
+#dropcap I
+IN this chapter the Apoſtle guards againſt a
+notion, as if the ſecond coming of Chriſt was
+at hand; declares, that previous to it, there muſt
+be a great apoſtacy, and a revelation of anti-chriſt;
+comforts the ſaints againſt fears of being included
+in this defection; exhorts them to ſtand faſt in the
+faith, and cloſes this chapter with petitions for them.
+He intreats them in a moſt tender and ſolemn
+manner, not to imagine that the day of Chriſt was
+at hand, and that they would not be diſturbed and
+moved at it; and points unto the ſeveral ways and
+cautions againſt them, they might be impoſed
+upon and deceived by men with reſpect to it,
+ver. 1, 2. and aſſigns his reaſons why it could not
+be yet, becauſe before this time there was to be a
+general apoſtacy, and antichriſt muſt appear; whom
+from his character, he calls the man of ſin, and
+from his end, the ſon of perdition; and deſcribes
+him as an oppoſer of God, an exalter of himſelf
+above all that is called God, as ſitting in the temple
+of God and declaring himſelf to be God, ver. 3, 4.
+of which things he had told them before, ver. 5.
+nor were they ignorant of what at preſent hindered
+the revelation of the man of ſin, who was then in
+being, and was working and growing up apace;
+only there was ſomething (the <i>Roman</i> empire) which
+hindred, and would continue to do ſo, until the
+#block b
+fixed time of his revelation was up, ver. 6, 7. when
+he ſhould be manifeſt; tho’ he ſhould not always
+continue, being to be conſumed and deſtroyed by
+the breath of Chriſt’s mouth, and the ſplendor of
+his coming, ver. 8. and the appearance of anti-
+chriſt in the world, being a matter of conſiderable
+importance, it is deſcribed by being after the
+working of ſatan, and as attended with lying and falſe
+miracles, and with all deceitful and unrighteous
+doctrines and practices; which reprobate men would
+be left to give into, as a puniſhment of their not
+receiving cordially the truth of the Goſpel; upon
+which account God would give them to ſuch judi-
+cial blindneſs, as to give credit to a lye, which
+would bring on their final damnation, they not be-
+lieving the truth, but taking pleaſure in unrighte-
+ouſneſs, ver. 9, 10, 11, 12. but leſt this account
+of things ſhould be diſcouraging to the ſaints at
+<i>Theſſalonica</i>, the Apoſtle ſtiles them brethren; aſſerts
+them to be the beloved of the Lord; gives an
+inſtance of it, for which he gives thanks, namely,
+their election of God; the date of which was from
+everlaſting; the means ſanctification of the Spirit,
+and belief of the truth; the end ſalvation by Jeſus
+Chriſt; and the evidence of which was their
+effectual vocation by the Goſpel, to the obtain-
+ing of the glory of Chriſt, ver. 13, 14. and
+#catch then
+#sig 5
+#notes
+
+#page 240 f240
+#head 240 II. <i>THESSALONIANS.</i> Ch. ii. ꝟ. 1, 2.
+#block a
+then he exhorts them to ſtand faſt in the doctrines
+that had been taught them, either in an epiſtolary
+way, or by the miniſtry of the word, ver. 15. and
+concludes the chapter with petitions for them made
+to God the Father, and to Chriſt who had loved
+and comforted them, and given them good hope of
+everlaſting things; that they might be comforted
+more and more, and be eſtabliſhed in every good
+doctrine and practice, ver. 16, 17.
+Ver. 1. <i>Now we beſeech you, brethren</i>, &c.] The
+Apoſtle having finiſhed his firſt deſign in this
+epiſtle, which was to encourage the ſaints to pa-
+tience under ſufferings, proceeds to another view
+he had in writing it, and that is to ſet the doctrine
+of Chriſt’s coming, as to the time of it, in its
+proper light; and this is occaſioned by what he
+had ſaid concerning it in the former epiſtle, which
+was either miſunderſtood or miſrepreſented; and
+as he addreſſes the ſaints with a very affectionate
+appellation as his <i>brethren</i>, ſo by way of intreaty
+<i>beſeeching</i>, and yet in a very ſolemn manner: <i>by</i>
+<i>the coming of our Lord Jeſus</i>; which is to be under-
+ſtood not of the coming of Chriſt in the fleſh, to
+procure the ſalvation of his people; nor of his
+coming in his kingdom and power to take ven-
+geance on the <i>Jewiſh</i> nation, for their rejection of
+him as the Meſſiah; but of his coming to judge
+the quick and dead, than which nothing is more
+ſure and certain, being affirmed by angels and men,
+by prophets and Apoſtles, and by Chriſt himſelf,
+or more deſirable by the ſaints; wherefore the A-
+poſtle intreats them by it, that whereas they be-
+lieved it, expected it, and wiſhed for it, they would
+regard what he was about to ſay: ſo that the words
+tho’ an intreaty, are in the form of an adjuration;
+unleſs they ſhould be rendered as in the <i>Ethiopic</i>
+verſion, as they may, <i>concerning the coming of our</i>
+<i>Lord Jeſus Chriſt</i>; and ſo expreſs the ſubject matter
+of the diſcourſe now entring upon, with what
+follows: <i>and</i> by <i>our gathering together unto him</i>;
+which regards not the great gatherings of the peo-
+ple to Chriſt the true <i>Shiloh</i> upon his firſt coming,
+and the preaching of the Goſpel to both <i>Jews</i> and
+<i>Gentiles</i>, when there were not only great flockings
+to hear it, but multitudes were converted by it;
+nor the greater gatherings there will be in the latter
+day, at the time of the converſion of the <i>Jews</i>,
+and when the fulneſs of the <i>Gentiles</i> ſhall be brought
+in; nor the converſion of particular perſons, who
+are gathered in to Chriſt and received by him one
+by one; nor the aſſembling of the ſaints together
+for publick worſhip, in which ſenſe the word is
+uſed in <i>Heb.</i> x. 25. but the gathering together of
+all the ſaints at the laſt day, at the ſecond coming
+of Chriſt; for he will come with ten thouſand of
+his ſaints, yea, with all his ſaints, when their dead
+bodies ſhall be raiſed and re-united to their ſouls,
+and they with the living ſaints will be caught up
+into the air, to meet the Lord there and be ever
+with him; when they will make up, compleat and
+perfect, the general aſſembly and church of the
+firſt-born, whoſe names are written in heaven: this
+will be the gathering together of all the elect of
+God; and ſo the <i>Arabic</i> verſion reads, <i>the gathering</i>
+<i>of us all</i>; and which as it is certain, is greatly to
+be deſired; it will be a happy meeting and a glori-
+ous ſight; by this the Apoſtle intreats and adjures
+them to regard what follows,
+Ver. 2. <i>That ye be not ſoon ſhaken in mind</i>, &c.]
+Or <i>from your mind</i> or <i>ſenſe</i>, as the <i>Vulgate Latin</i>
+verſion; or <i>from the ſolidity of ſenſe</i>, as the <i>Arabic</i>
+verſion; that is, from what they had received in
+#block b
+their minds, and was their ſenſe and judgment,
+and which they had embraced as articles of faith;
+that they would not be like a wave of the ſea toſſed
+to and fro with every wind of doctrine; or be
+moved from the hope of the Goſpel, from any
+fundamental article of it, and from that which re-
+ſpects the ſecond coming of Chriſt particularly;
+and eſpecially, that they would not be quickly and
+eaſily moved from it; ſee <i>Gal.</i> i. 6. <i>or be troubled</i>;
+thrown into conſternation and ſurprize, for tho’
+the coming of Chriſt will not be terrible to ſaints,
+as it will be to ſinners; yet there is ſomething in it
+that is awful and ſolemn, and fills with concern;
+and to be told of it as at that inſtant might be
+ſurprizing and ſhocking: the ſeveral ways in which
+their minds might be troubled and diſtreſſed with
+ſuch an account, are enumerated by the Apoſtle
+that they might guard againſt them, and not be
+impoſed upon by them: <i>neither by ſpirit</i>; by a
+prophetic ſpirit, by pretenſions to a revelation from
+the Spirit, fixing the preciſe time of Chriſt’s coming,
+which ſhould not be heeded or attended to; ſince
+his coming will be as a thief in the night: <i>nor by</i>
+<i>word</i>; by reaſon and a ſhew of it, by arguments
+drawn from it, which may carry in them a ſhew
+of probability; by enticing words of man’s wiſdom;
+by arithmetical or aſtronomical calculations; or by
+pretenſions to a word, a tradition of Chriſt or his
+Apoſtles, as if they had received it <i>viva voce</i>, by
+word of mouth from any of them: <i>nor by letter</i>,
+<i>as from us</i>; by forging a letter and counterfeiting
+their hands, for ſuch practices began to be uſed
+very early; ſpurious epiſtles of the Apoſtle <i>Paul</i>
+were carried about, which obliged him to take a
+method whereby his genuine letters might be
+known; ſee chap. iii. 17, 18. or he may have re-
+ſpect in this clauſe to his former epiſtle, wherein
+he had ſaid ſome things concerning the coming of
+Chriſt, which had been either wrongly repreſented,
+or not underſtood; and as if his ſenſe was, that it
+would be whilſt he and others then living were alive
+and on the ſpot: wherefore he would not have
+them, neither give heed to any enthuſiaſtic ſpirits,
+nor to any plauſible reaſonings of men, or unwritten
+traditions; nor to any letters in his name, or in the
+name of any of the Apoſtles; nor even to his
+former letter to them, as tho’ it contained any ſuch
+thing in it, <i>as that the day of Chriſt is at hand</i>; or
+is at this inſtant juſt now coming on; as if it would
+be within that year, in ſome certain month, and on
+ſome certain day in it; which notion the Apoſtle
+would have them by no means give into, for theſe
+reaſons, becauſe ſhould Chriſt not come, as there was
+no reaſon to believe he would in ſo ſhort a time,
+they would be tempted to diſbelieve his coming at
+all, at leaſt, be very indifferent about it; and ſince
+if it did not prove true, they might be led to
+conclude there was nothing true in the chriſtian
+doctrine and religion; and beſides, ſuch a notion
+of the ſpeedy coming of Chriſt, would tend to in-
+dulge the idle and diſorderly perſons among them
+in their ſloth and negligence: and now for theſe,
+and for the weighty reaſons he gives in the next
+verſe, he diſſuades them from imbibing ſuch a
+tenet; for tho’ the coming of Chriſt is ſometimes
+ſaid to be drawing nigh, and to be quickly, yet ſo
+it might be, and not at that inſtant; beſides, ſuch
+expreſſions are uſed with reſpect to God, with
+whom a thouſand years are as one day, and one day
+as a thouſand years; and becauſe the Goſpel-times
+or times of the Meſſiah, are the laſt days, there
+will be no other diſpenſation of things until the
+ſecond coming of Chriſt; and chiefly they are uſed
+#catch to
+#sig 7
+#notes
+
+#page 241 f241
+#head Ch. ii. ꝟ. 3, 4. II. <i>THESSALONIANS.</i> 241
+#block a
+to keep up the faith, and awaken the hope and
+expectation of the ſaints with reſpect to it. The
+<i>Alexandrian</i> copy and ſome others, read, <i>the day of</i>
+<i>the Lord</i>; and ſo the <i>Vulgate Latin</i> verſion; and
+accordingly the <i>Syriac</i> and <i>Ethiopic</i> verſions, <i>the</i>
+<i>day of our Lord.</i>
+Ver. 3. <i>Let no man deceive you by any means</i>, &c.]
+By any of the above means; by pretending to a re-
+velation from the ſpirit; or to have had it from the
+mouth of any one of the Apoſtles; or to have a
+letter as from them, declaring the day of Chriſt to
+be inſtant; or by any other means whatever; don’t
+be impoſed upon by them for the following reaſons,
+for there were things to be done before the coming
+of Chriſt, which were not then done, and which
+required time: for that day ſhall not come, <i>except</i>
+<i>there come a falling away firſt</i>; either in a political
+ſenſe, of the nations from the <i>Roman</i> empire, which
+was divided into the eaſtern and weſtern empire;
+for which, way was made by tranſlating the ſeat of
+empire from <i>Rome</i> to <i>Byzantium</i> or <i>Conſtantinople</i>;
+the former of theſe empires was ſeized by <i>Mahomet</i>,
+and ſtill poſſeſſed by the <i>Turks</i>; and the latter was
+over-run by the <i>Goths</i>, <i>Huns</i>, and <i>Vandals</i>, and
+torn to pieces; <i>Italy</i> particularly was ravaged by
+them, and <i>Rome</i> itſelf was ſacked and taken: or
+rather in a religious ſenſe, of the falling of men
+from the faith of the Goſpel, from the purity of
+Goſpel-doctrines, diſcipline, worſhip, and ordinances;
+and this not of ſome <i>Jews</i> who profeſſed faith in
+Chriſt, and departed from it, or of ſome chriſtians
+who went off to the <i>Gnoſticks</i>; but is to be under-
+ſtood of a more general defection in the times of
+the papacy; when not only the eaſtern churches
+were perverted and corrupted by <i>Mahomet</i>, and
+drawn off to his religion, but the weſtern churches
+were moſt ſadly depraved by the man of ſin,
+by bringing in errors of all ſorts in doctrine,
+making innovations in every ordinance, and ap-
+pointing new ones, and introducing both ju-
+daiſm and paganiſm into the churches; which
+general defection continued until the times of the
+reformation, and is what the Apoſtle has reſpect
+to in 1 <i>Tim.</i> iv. 1, 2, 3. where he manifeſtly points
+out ſome of the popiſh tenets, as forbidding mar-
+riage to prieſts, and ordering abſtinence from meats
+on certain days, and at certain times of the year:
+this was one thing that was to precede the coming
+of Chriſt, another follows, which ſhould take place
+at the ſame time; <i>and that man of ſin be revealed</i>;
+who was now hid, tho’ ſecretly working; by whom
+is meant not any particular perſon or individual;
+not the devil, for tho’ he is the wicked one, a
+damned ſpirit, an oppoſer, an adverſary of God
+and Chriſt, and his people, and who has affected
+deity, and ſought to be worſhipped, and even by
+Chriſt himſelf; yet the man of ſin is here diſtin-
+guiſhed from ſatan, ver. 9. nor is any particular
+emperor of <i>Rome</i> intended, as <i>Caius Caligula</i>, or
+<i>Nero</i>, for tho’ theſe were monſters of iniquity, and
+ſet up themſelves as Gods, yet they ſat not in the
+temple of God; nor is <i>Simon Magus</i> deſigned, who
+was a very wicked man, a ſorcerer, and who gave
+out himſelf to be ſome great one, and was called
+the great power of God, before his profeſſion of
+faith in Chriſt; and afterwards affirmed that he
+was God, the father in <i>Samaria</i>, the ſon in <i>Judea</i>,
+and the ſpirit in the reſt of the nations of the world;
+and becauſe of his ſigns and lying wonders, had a
+ſtatue erected by the <i>Roman</i> emperor with this in-
+ſcription, <i>to Simon the holy God</i>; but then this
+wicked man was now already revealed: nor is this
+#block b
+to be underſtood of a certain <i>Jew</i>, that is to be
+begotten by the devil on a virgin of the tribe of
+<i>Dan</i>, and who is to reign three years and a half,
+and then to be deſtroyed by Chriſt, which is a fable
+of the <i>Papiſts</i>; but a ſucceſſion of men is here
+meant, as a king is uſed ſometimes for an order
+and ſucceſſion of kings, <i>Deut.</i> xvii. 18. and an
+high-prieſt, for that whole order from <i>Aaron</i>’s
+time to the diſſolution of it, <i>Heb.</i> ix. 7. ſo here it
+intends the whole hierarchy of <i>Rome</i>, monks, friars,
+prieſts, biſhops, archbiſhops, cardinals, and eſpe-
+cially popes, who may well be called <i>the man of ſin</i>,
+becauſe notoriouſly ſinful; not only ſinners, but ſin
+itſelf, a ſink of ſin, monſters of iniquity, ſpiritual
+wickedneſſes in high places: it is not eaſy to reckon
+up their impieties, their adulteries, inceſt, ſodomy,
+rapine, murder, avarice, ſimony, perjury, lying,
+necromancy, familiarity with the devil, idolatry,
+witchcraft, and what not; and not only have they
+been guilty of the moſt notorious crimes themſelves,
+but have been the patrons and encouragers of others
+in ſin; by diſpenſing with the laws of God and
+man, by making ſins to be venial, by granting in-
+dulgences and pardon for the worſt of crimes, by
+licenſing brothel-houſes, and countenancing all
+manner of wickedneſs; and therefore it is no
+wonder to hear of the following epithet, <i>the ſon of</i>
+<i>perdition</i>; ſince theſe are not only the <i>Apollyon</i>, the
+king of the bottomleſs pit, the deſtroyer, the cauſe
+of the perdition of thouſands of ſouls, for the
+ſouls of men are their wares; but becauſe they are
+by the righteous judgment of God appointed and
+conſigned to everlaſting deſtruction; the devil, the
+beaſt, and the falſe prophet will have their por-
+tion together in the lake that burns with fire,
+<i>Rev.</i> xx. 10. the ſame character as here is given
+of <i>Judas</i> the betrayer of Chriſt, <i>John</i> xvii. 12.
+Ver. 4. <i>Who oppoſeth</i>, &c.] Or is an oppoſer,
+an adverſary of Chriſt, the antichriſt; who oppoſes
+him in his kingly office, ſtiling himſelf the head
+and ſpouſe of the church, aſſuming to himſelf all
+power in heaven and in earth, taking upon him to
+diſpenſe with the laws of Chriſt, and to make new
+ones; who oppoſes him in his prieſtly office, by
+pretending to offer him up again in the ſacrifice of
+the maſs, and by making angels and ſaints de-
+parted, interceſſors and advocates; and alſo in his
+prophetic office, by teaching for doctrines the com-
+mandments of men, and ſetting up unwritten tra-
+ditions before the word of God, requiring the
+worſhipping of images, angels and ſaints, when
+Chriſt requires that the Lord God only ſhould be
+worſhipped and ſerved; and by introducing the
+doctrine of works and of merit inſtead of grace,
+and with a multitude of other things, in which he
+moſt manifeſtly appears to be diametrically oppoſite
+and contrary to Chriſt: <i>and exalteth himſelf above</i>
+<i>all that is called God, or that is worſhipped.</i> The
+<i>Syriac</i> verſion renders the laſt clauſe, {he:ודחלא}, <i>and</i>
+<i>religion</i>; and the <i>Greek</i> word does ſignify religion,
+worſhip, or devotion, as it is tranſlated in <i>Acts</i> xvii.
+23. but here the act of worſhip is put for the ob-
+ject, and is rightly rendred, <i>or that which is wor-</i>
+<i>ſhipped</i>; as it is in the <i>Vulgate Latin</i> verſion, and
+in the <i>Arabic</i> verſion, <i>or that which is to be wor-</i>
+<i>ſhipped</i>; and it was uſual with the <i>Jews</i> to call
+God the object of worſhip, by the name of wor-
+ſhip itſelf, and by which they uſed to ſwear: it is
+ſaid{c} of <i>R. Benjamin</i> the juſt, that he was appoint-
+ed over the alms cheſt; one time a woman came
+to him and ſaid, <i>Rabbi</i>, relieve me, he replied to
+her {he:העבודה}, <i>by the worſhip</i>; (that is by God who
+#catch is
+#sig Vol. III. 58. P p p
+#notes
+c | T. Bab. Bava Bathra, fol. 11. 1.
+
+#page 242 f242
+#head 242 II. <i>THESSALONIANS.</i> Ch. ii. ꝟ. 5, 6.
+#block a
+is worſhipped) there is nothing in the alms cheſt:
+and elſewhere{d} it is ſaid by one, concerning two
+that were fatherleſs, for whom the collectors of alms
+gathered, {he:העבודה}, <i>by the worſhip</i>, they go before
+my daughter: and a little after, {he:העבודה}, <i>by the</i>
+<i>worſhip</i>, theſe things are holy to thee; where the
+<i>Gloſs</i> ſays, it is an oath: and ſo here the word is to be
+underſtood of deity itſelf; and the meaning is, that
+antichriſt would exalt himſelf above all the Gods
+of the <i>Gentiles</i>, who are only nominally, and not
+by nature Gods; to theſe were aſcribed, ſome
+one thing, to ſome another; one had the govern-
+ment of heaven, another of hell, another of the
+ſeas, and another of the winds, <i>&c.</i> but this
+haughty creature antichriſt, aſſumes to himſelf all
+power, both in heaven, earth, and hell. Angels
+are ſometimes called Gods, <i>Pſal.</i> viii. 4. becauſe
+they are ſent of God, and ſometimes repreſent him;
+the popes of <i>Rome</i> have exalted themſelves above
+theſe; pope <i>Clement</i> the VIth proclaimed a <i>Jubilee</i>,
+and promiſed forgiveneſs of ſins to all that ſhould
+come to <i>Rome</i>; and in his bull for it ſays, that
+“if any that was confeſſed ſhould die by the way,
+“he ſhould be free from all his ſins; <i>and we do</i>
+“<i>command the angels</i>, that they take ſuch a ſoul
+“out of purgatory entirely abſolved, and intro-
+“duce it into the glory of paradiſe:” and in a
+manuſcript in the library at <i>Helmſted</i>, are theſe
+words, “we command the angels that they carry
+“ſuch a ſoul into <i>Abraham</i>’s boſom, as ſoon as it
+“has left the body:” kings and civil magiſtrates
+are called Gods, <i>Pſal.</i> lxxxii. 5. and this monſter
+of iniquity and firſt-born of ſatan, the popes of
+<i>Rome</i> have exalted themſelves above theſe; they
+have not only took upon them to excommunicate
+emperors and kings, but to depoſe them and take
+away their crowns from them, and give their king-
+doms to others, and abſolve their ſubjects from
+allegiance and fidelity to them; an emperor has
+held a pope’s ſtirrup whilſt he alighted from his
+horſe, and was ſeverely reprimanded for holding
+the left inſtead of the right ſtirrup; and the ſame
+emperor held another pope’s ſtirrup whilſt he got
+on his horſe, and who ſet his foot upon his neck
+when he abſolved him, being before excommuni-
+cated by him, uſing theſe words in <i>Pſal.</i> xci. 13.
+<i>thou ſhalt tread upon the lion</i>, &c. An emperor and
+an empreſs waited at a pope’s gates three days bare-
+foot; another emperor and empreſs were crowned
+by the pope with his feet; he took the crown with
+his feet, and they bowing down put it upon their
+heads, and then kicked it off; and one of our
+own kings reſigned his crown and the enſigns of
+his royalty to the pope’s legate, who kept them
+five days; and when he offered a ſum of money
+to the legate as an earneſt of his ſubjection, to
+ſhew his maſter’s grandeur, he ſpurned at it; a king
+was thrown under a pope’s table to lick the bones
+like a dog, whilſt he was eating; ſo truly has this
+paſſage had its accompliſhment in that impious and
+inſolent ſett of men. <i>Rome</i> is by the <i>Jewiſh</i>{e} writers
+called <i>Magdiel</i>, which ſignifies <i>magnifying itſelf</i>;
+the reaſon is becauſe, {he:שיתגדל}, <i>becauſe it magnifies</i>
+<i>itſelf</i> above all theſe{f}; that is, above all king-
+doms and ſtates: but what is worſe and moſt
+dreadfully blaſphemous, follows, <i>ſo that he as God</i>
+<i>ſitteth in the temple of God</i>; not in the temple of
+<i>Jeruſalem</i>, which was to be deſtroyed and never to
+be rebuilt more, and was deſtroyed before this man
+of ſin was revealed; but in the church of God, ſo
+called, 1 <i>Cor.</i> iii. 16. 2 <i>Cor.</i> vi. 16. the <i>Ethiopic</i>
+#block b
+verſion renders it, <i>in the houſe of God</i>; for anti-
+chriſt roſe up out of, and in the midſt of the church;
+and it was a true church in which he firſt appeared,
+and over which he uſurped power and authority;
+tho’ it has been ſo corrupted by him, as now to be
+only nominally ſo; here he ſits and has homage
+done him by his creatures, as if he was a God, and
+is not only ſtiled Chriſt’s vicar, but a God on earth,
+and our Lord God the pope; ſo in the triumphal
+arch at the entry of pope <i>Sixtus</i> the fourth, theſe
+lines were put, <i>oraculo vocis, mundi moderaris habe-</i>
+<i>nas, & meritò in terris crederis eſſe Deus</i>; the ſenſe is,
+that he governed the world by his word, and was
+deſervedly believed to be <i>God on earth</i>; and their
+canon law{g} ſays, “it is clearly enough ſhewn
+“that the pope cannot be looſed or bound by any
+“ſecular power; ſince it is evident that he is called
+“<i>God</i> by that pious prince <i>Conſtantine</i>, and it is
+“manifeſt that God cannot be judged by men:”
+and pope <i>John</i> the XXIId is expreſsly called{h},
+<i>our Lord God the pope</i>: the <i>Ethiopic</i> verſion
+reads, <i>he ſhall ſay to all I am the Lord God</i>; ſee
+<i>Ezek.</i> xxviii. 2. the <i>Alexandrian</i> copy, and ſome
+others, and the <i>Vulgate Latin</i> verſion leave out the
+phraſe, <i>as God</i>, but the <i>Syriac</i> retains it: however,
+the ſame blaſphemy is expreſſed in the next clauſe,
+<i>ſhewing himſelf that he is God</i>; by uſurping a power
+over the conſciences and ſouls of men; by diſ-
+penſing with the laws of God and man; by aſſum-
+ing to himſelf all power in heaven and in earth; by
+taking upon him to open and ſhut the gates of
+heaven at pleaſure; and by pardoning ſin, which
+none but God can do; this is the mouth ſpeaking
+blaſphemies, <i>Rev.</i> xiii. 5, 6.
+Ver. 5. <i>Remember ye not, that when I was yet</i>
+<i>with you</i>, &c.] At <i>Theſſalonica</i>, for the Apoſtle
+had been there in perſon, and had preached there
+with great boldneſs and ſucceſs; he had declar-
+ed the whole counſel of God, and the Goſpel
+came in power and worked effectually in them,
+and yet there was too great a forgetfulneſs of
+it; with which the Apoſtle tacitly charges them,
+and rebukes them gently for it; and as a faith-
+ful monitor, ſtirs up their pure minds by way of
+remembrance, and reminds them of former truths
+delivered to them: <i>I told you theſe things</i>; or
+<i>words</i>, as the <i>Arabic</i> verſion; concerning the com-
+ing of Chriſt, as that it would not be yet, that
+there muſt be a defection from the faith, and anti-
+chriſt muſt be revealed; which ſhows that theſe
+were things of moment and importance, and were
+uſeful and profitable to be inſiſted on; and there-
+fore the Apoſtle had told them of them, and ſpoke
+freely and largely about them, at his firſt preaching
+among them, and were what he inculcated every
+where; and alſo that his doctrine was all of a piece
+at one time as another; it was not yea and nay, or
+contradictory; what he now ſaid was no other than
+what he had ſaid before; and therefore it was the
+more inexcuſable in them, to be ſhaken or troubled
+by any means with another doctrine.
+Ver. 6. <i>And now ye know what withholdeth</i>, &c.]
+Or hinders the revelation of the man of ſin, or
+antichriſt; by which is meant not the Apoſtle
+<i>Paul</i>, tho’ he by his miniſtry was a very great
+hindrance of the growth of error, and the ſpread
+of evil practices in the churches, and ſo of the
+more open appearance of the man of ſin in his
+fore-runners; and after his departure from <i>Epheſus</i>,
+and impriſonment at <i>Rome</i>, and ſuffering death,
+there was a great falling off in the churches, and
+#catch among
+#notes
+d | T. Bab. Taanith, fol. 24. 1.
+e | Jarchi in Gen. xxxvi. 43.
+f | Abarbinel in Dan. fol. 42. 3.
+g | Gratian. Decret. diſt. 96. can. <i>ſatis.</i>
+h | Extravag. <i>cum inter.</i>
+
+#page 243 f243
+#head Ch. ii. ꝟ. 7, 8. II. <i>THESSALONIANS.</i> 243
+#block a
+among profeſſors of religion, which made way for
+the manifeſtation of antichriſt in due time: nor
+the preaching of the Goſpel, in its power and pu-
+rity, in the ſeveral parts of the world; tho’ ſo long
+as this obtained, got ground, and gained ſucceſs,
+the man of ſin could not ſhew his head; and there-
+fore it muſt, as it did, decline, and was gradually
+taken away that he might appear: nor the Spirit
+of God, as the Spirit of truth and holineſs, tho’
+as long as he continued in his gifts and operations
+of grace in the churches, they were preſerved from
+antichriſtian doctrine and worſhip; but when he
+removed from them, this enemy and adverſary of
+Chriſt and his Goſpel came in like a flood: nor the
+general defection in ver. 3. tho’ that was to be pre-
+vious to the revelation of antichriſt, and was to
+be what would uſher him in; nor could he appear
+until the wickedneſs of men was come to a pitch,
+that they would be ready to receive him, and pay
+homage and worſhip to him: nor is the decree of
+God meant, tho’ till the time came fixed by God
+for his appearance, the decree muſt be a bar in his
+way; ſince as there is a time for every purpoſe,
+nothing can come to paſs till that time comes: but
+by that which withheld, let or hindred the open
+appearance of antichriſt, were the <i>Roman</i> empire
+and emperors; theſe ſtood in his way, and whilſt
+this empire laſted, and the emperors wore the im-
+perial crown, and ſat on the throne, and held the
+government in their hands, the popes could not
+come at the height of their ambition, dignity and
+authority, nor ſhine in their glory; nor could the
+whore of <i>Babylon</i> take her ſeat, and ſit upon the
+ſeven hills of <i>Rome</i> until the <i>Roman</i> emperor was
+taken out of the way: this therefore hindered, <i>that</i>
+<i>he might be revealed in his time.</i> The <i>Ethiopic</i> ver-
+ſion renders it, <i>until his time appointed came</i>;
+wherefore till the time that God had fixed for the
+appearance of this monſter of iniquity, this ſon of
+perdition, the <i>Roman</i> empire muſt continue, and
+<i>Roman</i> emperors muſt keep their place and dignity
+to prevent his appearance ſooner: the reaſon why
+the Apoſtle expreſſes this not in plain words, but
+in an obſcure manner, and with ſo much caution
+was, that he might not offend <i>Roman</i> emperors,
+and provoke them to a ſevere perſecution of them
+as ſeditious perſons, that ſought the deſtruction of
+the empire: the word here uſed, which is rendered
+<i>withholdeth</i>, or <i>letteth</i>, as in the next verſe, ſigni-
+fies a ruler or governour, and anſwers to the <i>Hebrew</i>
+word {he:עצר}, to <i>keep back</i>, or <i>reſtrain</i>; and which is
+uſed of kings, who by their laws and government
+reſtrain and withhold people from doing what they
+would; ſee 1 <i>Sam.</i> ix. 17. 2 <i>Chron.</i> xiv. 11. to
+which the Apoſtle, who well underſtood the <i>Hebrew</i>
+language, doubtleſs had reference; ſo {he:יורש עצר}, is
+rendered, a <i>magiſtrate</i>, in <i>Judges</i> xviii. 7.
+Ver. 7. <i>For the myſtery of iniquity doth already</i>
+<i>work</i>, &c.] Or <i>the myſtery of that wicked one</i>, as
+the <i>Syriac</i>; meaning either antichriſt himſelf, and
+the ſpirit of antichriſt, which were already in the
+world, 1 <i>John</i> ii. 18. and iv. 2. <i>myſtery</i> being one
+of the names of antichriſt, <i>Rev.</i> xvii. 5. and an-
+tiently this word was engraven on the mitres of
+the popes of <i>Rome</i>: or the evil doctrines and
+practices of antichriſt may be intended; for as
+the doctrine of the Goſpel is called a myſtery, and
+the myſtery of godlineſs; ſo the doctrines and
+practices of antichriſt may be called the myſtery
+of iniquity, eſpecially as they were now ſecretly
+ſpread, imbibed and practiſed: the foundations of
+it were now laying in the church by falſe teachers;
+for errors and hereſies of every ſort, reſpecting
+#block b
+the perſon and offices of Chriſt, and in oppoſition
+to them were now broached; idolatry and holding
+communion with idolaters now obtained; worſhip-
+ping of angels was uſed by ſome; and ſuperſtition
+and will-worſhip, worſhip after the commandments
+of men were practiſed; days and months and years,
+diſtinguiſhed by <i>Jews</i> and <i>Pagans</i>, and difference
+of meats were obſerved; celibacy and virginity be-
+gan to be admired and commended; dominion
+and magiſtracy were deſpiſed, and church-authority
+contemned, and many, as <i>Diotrephes</i>, loved to
+have the pre-eminence; and the doctrine of juſtifi-
+cation by the works of the law was induſtriouſly
+ſpread, and zealouſly preached and received; all
+which laid the foundation, and are the life and ſoul
+of popery: <i>only he who now letteth</i>, will let, <i>until</i>
+<i>he be taken out of the way</i>; that is, the <i>Roman</i>
+empire and <i>Roman</i> emperors, and which were by
+degrees entirely removed, and ſo made way for the
+revelation of this wicked one: and which was done
+partly by <i>Conſtantine</i> the emperor receiving the
+chriſtian faith, whereby the <i>Roman</i> empire as pagan
+ceaſed; and by increaſing the riches of the church,
+and feeding the pride, ambition, and covetouſneſs
+of the biſhops, eſpecially the biſhop of <i>Rome</i>;
+and next by removing the ſeat of the empire from
+<i>Rome</i> to <i>Byzantium</i>, which he called <i>Conſtantinople</i>:
+here the <i>Greek</i> emperors continued in ſucceſſion,
+and neither they themſelves, nor even their exarchs,
+reſided at <i>Rome</i>, but at <i>Ravenna</i>; ſo that way was
+made for antichriſt to come to his ſeat, and there
+was nothing to rival and eclipſe the grandeur,
+power, and glory of the <i>Roman</i> popes: and that
+which let was alſo taken out of the way, by the
+diviſion of the empire, by <i>Theodoſius</i>, giving to his
+elder ſon <i>Arcadius</i>, the eaſtern, and to the younger,
+<i>Honorius</i>, the weſtern parts of it: the eaſtern em-
+pire was in proceſs of time ſeized upon and poſ-
+ſeſſed by <i>Mahomet</i>, and the <i>Saracens</i>; and the
+weſtern empire was over-run by the <i>Goths</i>, <i>Vandals</i>,
+and <i>Huns</i>, and became extinct about the year 476,
+in <i>Auguſtulus</i> the laſt of the <i>Roman</i> emperors, who
+was obliged to abdicate the government by <i>Odoacer</i>
+king of the <i>Heruli</i>; when the kingdom of the
+<i>Lombards</i> took place in <i>Italy</i>, and afterwards that
+was tranſlated to <i>Charles</i> the great, king of the
+<i>French</i>; ſo that there was nothing more of the <i>Roman</i>
+empire remaining than the bare name, as at this
+day; and by this means the popes of <i>Rome</i> got to
+the height of their power and glory, which is meant
+by the revelation of the man of ſin.
+Ver. 8. <i>And then ſhall that wicked be revealed</i>,
+&c.] That lawleſs one, who ſets himſelf above the
+laws of God and man, and diſpenſes with them at
+pleaſure, who judges all men, but is judged by no
+man; as he was in his eccleſiaſtical power, when
+<i>Phocas</i>, who murdered the emperor <i>Mauritius</i>,
+granted to <i>Boniface</i> the third to be called univerſal
+biſhop; and in his civil power in ſucceeding popes,
+who took upon them the power over kings and
+emperors, to crown, depoſe, and excommunicate
+at pleaſure: <i>whom the Lord ſhall conſume with the</i>
+<i>Spirit of his mouth</i>; that is, <i>the Lord Jeſus</i>, as the
+<i>Alexandrian</i> copy, and <i>Vulgate Latin</i> verſion read;
+and the <i>Syriac</i> verſion, <i>our Lord Jeſus</i>; who is
+Lord of lords, and God over all; and ſo able to
+do what he is here ſaid he ſhall do: and which he
+will do <i>with the Spirit of his mouth</i>; meaning
+either the holy Spirit, the third perſon which pro-
+ceeds from him, as in <i>Pſal.</i> xxxiii. 6. and ſo the
+<i>Ethiopic</i> verſion, <i>whom the Spirit of our Lord Jeſus</i>
+<i>ſhall caſt out</i>; Chriſt will by his Spirit blow a blaſt
+upon antichriſt and his kingdom, which he ſhall
+#catch never
+#sig 4
+#notes
+
+#page 244 f244
+#head 244 II. <i>THESSALONIANS.</i> Ch. ii. ꝟ. 9, 10.
+#block a
+never recover again, but ever after conſume and
+waſte away: or elſe by his Spirit is meant his Goſpel;
+the ſcriptures in general are the breath of God,
+being divinely inſpired by him, and are the ſword
+of the Spirit, the two-edged ſword of law and
+Goſpel, which proceeds out of Chriſt’s mouth;
+the Goſpel contains the words of Chriſt, which
+are ſpirit and life; theſe come out of his mouth,
+and are ſharper than any two-edged ſword; and
+as hereby ſinners are cut to the heart, hewn and
+ſlain, convicted and converted, ſo by this likewiſe
+antichriſt will be conſumed, and is conſuming; for
+this phraſe denotes the beginning of his deſtruction,
+which took place at the time of the reformation by
+the preaching of the Goſpel by <i>Luther</i> and others;
+by which this man of ſin received his deadly wound,
+and has been in a conſumption ever ſince, and is
+ſenſibly waſting in his power and glory every day,
+and will e’er long come to utter deſtruction: <i>and</i>
+<i>ſhall deſtroy with the brightneſs of his coming</i>; either
+in a ſpiritual way, when he ſhall come in his ſpiri-
+tual kingdom and glory, by the light of his Goſpel
+and the illuminations of his Spirit; when at even-
+tide it ſhall be light; when he the ſun of righte-
+ouſneſs ſhall ariſe; when latter day, light, and glory
+ſhall appear, and latter day darkneſs, the groſs
+darkneſs of popery, paganiſm, and judaiſm which
+cover the people ſhall be removed, and antichriſt
+in every form ſhall diſappear: or in a perſonal
+manner, when he ſhall come to judge the quick
+and dead, which will be in flaming fire and great
+glory; and then will antichriſt and his followers,
+the beaſt and thoſe that have worſhipped him, be
+caſt with the devil and the falſe prophet into the
+lake which burns with fire and brimſtone; and this
+will be the laſt and utter end of him. In this
+paſſage there is a manifeſt reference to <i>Iſ.</i> xi. 4.
+<i>with the breath of his mouth ſhall he ſlay the wicked</i>;
+which the <i>Targumiſt</i> paraphraſes, “with the word
+“of his lips he ſhall ſlay {he:ארמילום רשיעא}, <i>Armillus</i>
+“<i>the wicked</i>;” and which the <i>Jews</i> ſay will be
+done by the Meſſiah at his coming; “for ſo{i} ſay
+“they, that phraſe in <i>Deut.</i> xxii. 8. <i>if a man fall</i>
+“<i>from thence</i>, has reſpect to <i>Armillus</i> the wicked,
+“who at the coming of our Meſſiah will be ſlain,
+“as it is ſaid in <i>Iſ.</i> xi. 4.” This <i>Armillus</i> the <i>Jews</i>
+ſay{k}, is the head of all idolatry, the tenth king
+who ſhall reign at <i>Rome</i>, the city of ſatan; that he
+ſhall riſe up after <i>Gog</i> and <i>Magog</i>, and ſhall go up to
+<i>Jeruſalem</i> and ſlay <i>Meſſiah ben Joſeph</i>, and ſhall
+himſelf be ſlain by Meſſiah the ſon of <i>David</i>; yea,
+they ſay expreſsly{l}, it is the ſame whom the
+<i>Gentiles</i> call antichriſt: it is the ſame with <i>Romulus</i>
+the firſt king of the <i>Romans</i>, and deſigns a <i>Roman</i>,
+the <i>Roman</i> antichriſt; and it may be obſerved that
+the <i>Targumiſt</i> interprets <i>the breath of his mouth</i>,
+by his word; and ſo ſays another of their writers{m},
+“the meaning is by the word of his lips, for the word
+“goes out of the mouth with the vapour and
+“breath:” ſuch an expreſſion as this is ſaid{n} to
+be uſed by <i>Moſes</i>, when he was bid by God to
+anſwer the angels who objected to his having the
+law given him; “I am afraid, ſays he, they will <i>ſlay</i>
+“(or burn me) {he:בהבל שבפיהם}, <i>with the breath of</i>
+“<i>their mouth</i>:” much more may this be feared
+from the breath of Chriſt’s mouth.
+Ver. 9. Even him <i>whoſe coming is after the</i>
+<i>working of ſatan</i>, &c.] That is, as a deceiver, a
+liar, and a murderer; for ſuch was the working of
+ſatan with our firſt parents; he ſeduced <i>Eve</i>, not
+only by ſubtlety, but by lying; he abode not in
+#block b
+the truth, is the father of lyes, and a murderer from
+the beginning: and ſuch is the working of anti-
+chriſt his firſt-born; he comes in a deceitful way,
+under a profeſſion of Chriſt, and a pretenſion of
+faith in him, and love to him; but ſpeaks lies in
+hypocriſy, for ſuch are his doctrines and tenets;
+and is not only a murderer of the bodies of the
+ſaints, but of the ſouls of men; which are the
+wares the whore of <i>Babylon</i> deals in: <i>with all power</i>;
+not omnipotence, for that is peculiar to God, and
+is not in ſatan nor in antichriſt, tho’ the latter aſ-
+ſumes to himſelf all power in heaven and in earth,
+and claims a juriſdiction both temporal and ſpirtual
+over men; but rather this means great power, or
+all kind of power of doing miracles, as follows:
+<i>and ſigns, and lying wonders</i>; that is, ſuch ſigns
+and miracles as are not real, but feigned, only in
+appearance, not in truth, like thoſe that were done
+by the magicians of <i>Egypt</i>; and theſe were done
+to countenance lyes, and to induce perſons to be-
+lieve them; and how many miracles and lying
+wonders the church of <i>Rome</i> pretends to, every
+body knows.
+Ver. 10. <i>And with all deceivableneſs of unrighte-</i>
+<i>ouſneſs</i>, &c.] Not that he deceives or goes about
+to deceive, or thinks to deceive by open unrighte-
+ouſneſs; but by unrighteouſneſs, under a pretence
+of righteouſneſs and holineſs; as with the doctrines
+of juſtification and ſalvation by a man’s own
+righteouſneſs, with the doctrines of merit and of
+works of ſupererogation, which are taking to men,
+and by which they are deceived, and are no other
+than unrighteouſneſs with God, and betray igno-
+rance of his righteouſneſs, and a non-ſubmiſſion to
+it; as alſo with practices which carry a ſhew of
+holineſs, religion and devotion, when they are no
+other than acts of impiety, ſuperſtition, and will-
+worſhip; as their litanies and prayers, their worſhip
+of images, angels, and ſaints departed, their fre-
+quent faſts and feſtivals, their pilgrimages, pen-
+nance, and various acts of mortification and the
+like; but then theſe deceptions only have place,
+<i>in them that periſh</i>; whom the God of this world
+has blinded, from whom the Goſpel is hid, and to
+whom it is fooliſhneſs: all men indeed are in a loſt
+periſhing condition, thro’ original and actual ſin;
+but all ſhall not periſh, there are ſome that God
+will not have periſh, whom Chriſt is given for that
+they ſhould not periſh, and whom he has redeemed
+by his blood, and to whom he gives eternal life;
+but there are others that are veſſels of wrath a-
+fore ordained to condemnation, reprobate men left
+to themſelves, and given up to their hearts luſts;
+and theſe and only theſe are finally and totally de-
+ceived, by the ſigns and lying wonders, and falſe
+appearances of antichriſt; ſee <i>Matt.</i> xxiv. 24. <i>be-</i>
+<i>cauſe they received not the love of the truth that they</i>
+<i>might be ſaved</i>; by the <i>truth</i> is meant either Chriſt
+the truth of types, the ſum of promiſes, in whom
+the treaſures of wiſdom and knowledge are, and
+by whom grace and truth came; or the Goſpel
+often called truth, and the word of truth, it
+coming from the God of truth, has for its ſubject
+Chriſt the truth, is dictated and directed into by
+the Spirit of truth, and contains nothing but truth:
+and by <i>the love</i> of it is meant, either the lovelineſs
+of it, for truth is an amiable, lovely thing, in its
+nature and uſe; or an affection for it, which there
+is where true faith in it is, for faith works by love:
+there may be a flaſhy affection for the truths of the
+Goſpel, where there is no true faith in Chriſt, or
+#catch the
+#sig 4
+#notes
+i | Tzeror Hammor, fol. 148. 2.
+k | Apud Buxtorf. Lex. Talmud. col. 221, 222, 223.
+l | Abkath Rochel, par. 1; ſign. 7. p. 52.
+m | In Ohel Moed. fol. 19. 1.
+n | T. Bab. Sabbat, fol. 88. 2.
+
+#page 245 f245
+#head Ch. ii. ꝟ. 11—13. II. <i>THESSALONIANS.</i> 245
+#block a
+the root of the matter is not, as in the ſtony ground
+hearers; and there may be an hiſtorical faith in the
+doctrines of the Goſpel, where the power of them
+is denied, and there is no true hearty love for them;
+and in theſe perſons there is neither faith nor
+love; the truths of the Goſpel are neither be-
+lieved by them, nor are they affected with them,
+that ſo they might be ſaved; for where there is
+true faith in the Goſpel of Chriſt, and in Chriſt the
+ſubſtance of it, there is ſalvation; the reaſon there-
+fore of theſe mens periſhing is not the decree of
+God, nor even want of the means of grace, the
+revelation of the Goſpel, but their rejection and
+contempt of it.
+Ver. 11. <i>And for this cauſe God ſhall ſend them</i>
+<i>ſtrong deluſion</i>, &c.] Or <i>efficacy of error</i>, which
+God may be ſaid to ſend; and the <i>Alexandrian</i>
+copy reads, <i>does ſend</i>; becauſe it is not a bare per-
+miſſion, but a voluntary one; or it is his will that
+error ſhould be that truth may be tried, and be il-
+luſtrated by its contrary, and ſhine the more thro’
+the force of oppoſition to it; and that thoſe which
+are on the ſide of it, might be made manifeſt, as
+well as that the rejecters of the Goſpel might be
+puniſhed; for the efficacy of error is not to be
+conſidered as a ſin, of which God cannot be the
+author, but as a puniſhment for ſin, and to which
+men are given up, and fall under the power of, be-
+cauſe they receive not the love of the truth, which is
+the reaſon here given: and this comes to paſs partly
+thro’ God’s denying his grace, or withholding that
+light and knowledge, by which error may be diſ-
+covered and detected; and by taking from men
+the knowledge and conſcience of things they had,
+ſee <i>Rom.</i> i. 28. So that they call evil good, and
+good evil, and don’t appear to have the common
+ſenſe and reaſon of mankind, at leaſt do not act
+according to it; and by giving them up to judi-
+cial blindneſs and hardneſs of heart, and to the
+God of this world, to blind their minds; and with-
+out this it is not to be accounted for, that the
+followers of antichriſt ſhould give into ſuch ſenſe-
+leſs notions as thoſe of tranſubſtantiation, works of
+ſupererogation, &c. or into ſuch ſtupid practices as
+worſhipping of images, praying to ſaints departed,
+and paying ſuch a reſpect to the pretended relicks
+of ſaints, &c. as they do; but a ſpirit of ſlumber
+is given them, and eyes that they ſhould not ſee,
+and ears that they ſhould not hear, becauſe of
+their rejection of the Goſpel: and <i>that they ſhould</i>
+<i>believe a lye</i>; that the pope is Chriſt’s vicar on
+earth, and has power to forgive ſins; that the bread
+and wine in the Lord’s ſupper are tranſubſtantiated
+into the very body and blood of Chriſt; with other
+lying tenets ſpoken in hypocriſy concerning good
+works, merit, pardon, pennance, &c. with a mul-
+titude of lying wonders and falſe miracles, of which
+their legends are full; and this is the firſt and
+more near end of ſtrong deluſion or efficacious
+error being ſent them; the more remote and ulti-
+mate one follows.
+Ver. 12. <i>That they all might be damned</i>, &c.]
+Or <i>judged</i>, diſcerned and diſtinguiſhed from true
+chriſtians and real believers; or rather that they
+might be condemned and puniſhed with everlaſting
+deſtruction from the preſence of the Lord, and
+have their portion in the lake which burns with
+fire and brimſtone; where the devil, the falſe pro-
+phet, and the beaſt, whoſe followers they are, will
+be caſt; and it is but a righteous thing with God
+to give them up to ſuch deluſion, that they may
+be damned, ſince they received not the love of the
+#block b
+truth that they might be ſaved; and the following
+character of them juſtifies the divine procedure:
+<i>who believed not the truth</i>; neither the word of
+truth, the Goſpel of ſalvation, nor Chriſt, who is
+truth itſelf; and therefore were righteouſly given
+up to believe a lye; and whoſe damnation is juſt,
+according to the declaration of Chriſt, he that be-
+lieveth not ſhall be damned: <i>but had pleaſure in</i>
+<i>unrighteouſneſs</i>; in ſin, as all unrighteouſneſs is;
+in ſinful ways and works, and in unrighteous
+doctrines; as the doctrines of merit, of works of
+ſupererogation, and of juſtification by works, being
+derogatory to the juſtice of God, and to the righte-
+ouſneſs of Chriſt; and in the unrighteous perſecu-
+tion and bloodſhed of the ſaints, the martyrs of
+Jeſus; in which the followers of antichriſt take as
+much delight and pleaſure, as an intemperate man
+does in drinking wine or ſtrong drink to exceſs;
+and therefore the whore of <i>Babylon</i> is ſaid to be
+drunk with the blood of the ſaints; and it is but
+juſt ſhe ſhould have blood to drink, or be puniſhed
+both with temporal and eternal deſtruction.
+Ver. 13. <i>But we are bound to give thanks alway</i>
+<i>to God for you</i>, &c.] Leſt the ſaints ſhould be diſ-
+couraged by the above account of Antichriſt, and
+his followers, and fear they ſhould be left to the
+ſame deceptions, and damnation be their portion;
+the Apoſtle being perſuaded better things of them,
+gives their character, and repreſents their caſe in
+a quite different light; and ſignifies, that he and
+his fellow-miniſters were under obligation to be con-
+tinually thankful to God for what he had done for
+them; for as God is the Father of mercies, whe-
+ther ſpiritual or temporal, thanks are to be given
+to him; and ſaints are not only to bleſs his name
+for what they themſelves receive from him, but
+for what others enjoy alſo, and that continually;
+becauſe ſpiritual bleſſings, eſpecially ſuch as after-
+wards inſtanced in, are permanent and durable, yea
+everlaſting: the characters which ſhow them to be
+different from the followers of Antichriſt, are, <i>bre-</i>
+<i>thren, beloved of the Lord</i>; or <i>of God</i>, as the <i>Vul-</i>
+<i>gate Latin</i> and <i>Ethiopic</i> verſions read: they were
+the brethren of Chriſt, being the dear children of
+God, born of him, and belonging to his family,
+and of the Apoſtles, and of one another, being of
+the houſhold of faith; and they were beloved by
+God the Father, as the inſtances of their election to
+ſalvation by him, and their vocation to eternal glory
+ſhew; and by the Lord Jeſus Chriſt, who had wrought
+out for them the ſalvation they were choſen to; and
+and by the Lord the Spirit, by whom they were re-
+generated, called, ſanctified, and brought to the be-
+lief of the truth; and ſince they had intereſt in the
+everlaſting love of the three divine perſons, there
+was no danger of their falling away and periſhing.
+The reaſon of the Apoſtle’s thankſgiving for the
+perſons thus deſcribed, is, <i>becauſe God hath from</i>
+<i>the beginning choſen you to ſalvation</i>; which is to be
+underſtood, not of an election of them, as a na-
+tion, for they were not a nation, only a part of
+one; nor of them as a church, for they were not
+ſo from the beginning; nor to the outward means
+of grace, the miniſtry of the word and ordinances,
+for the choice is unto ſalvation; nor to any
+office, for they were not all officers in the church,
+only ſome; nor does it intend effectual vocation,
+for that is diſtinguiſhed from it in the following
+verſe; but an eternal appointment of perſons to
+grace and glory: and this is an act of God the Father,
+in Chriſt, from eternity; and which ariſes from
+his ſovereign good will and pleaſure, and is an in-
+#catch ſtance
+#sig Vol. III. 58. Q q q
+#notes
+
+#page 246 f246
+#head 246 II. <i>THESSALONIANS.</i> Ch. ii. ꝟ. 14, 15.
+#block a
+ſtance of his free grace and favour, for the glori-
+fying of himſelf; and is irreſpective of the faith,
+holineſs, and good works of men; all which are
+the fruits and effects, and not the motives, condi-
+tions, or cauſes of electing grace. This act is the
+leading one to all other bleſſings of grace, as juſti-
+fication, adoption, vocation, and glorification, and
+is certain and immutable in its ſelf, and in its effects.
+The date of it is <i>from the beginning</i>; not from the
+beginning of the preaching of the Goſpel to them,
+and the ſenſe be, that as ſoon as the Goſpel was
+preached, they believed, and God choſe them; for
+what was there remarkable in them that this ſhould
+be peculiarly obſerved of them? The <i>Bereans</i> are
+ſaid to be more noble than they were: not from
+the beginning of their vocation, for predeſtination
+or election precedes vocation; ſee <i>Rom.</i> viii. 30.
+nor from the beginning of time, or of the creation
+of the world, but before the world began, even
+from eternity; and in ſuch ſenſe the phraſe is uſed
+in <i>Prov.</i> viii. 23. and that it is the ſenſe of it here,
+is manifeſt from <i>Eph.</i> i. 4. where this choice is ſaid
+to be before the foundation of the world. The
+end to which men, by this act, are choſen, is <i>ſal-</i>
+<i>vation</i>; not temporal, though the elect of God are
+appointed to many temporal ſalvations and deliver-
+ances, and which they enjoy both before and after
+converſion; yet ſalvation here deſigns the ſalvation
+of the ſoul, though not excluſive of the body, a
+ſpiritual and an eternal ſalvation, ſalvation by Je-
+ſus Chriſt, as is expreſſed in 1 <i>Theſſ.</i> v. 9. and the
+ſame decree that appoints men to ſalvation, appoints
+Chriſt to be the ſaviour of them; and there is
+ſalvation in and by no other. The means thro’
+which this choice is made, are <i>thro’ ſanctification of</i>
+<i>the Spirit</i>, and <i>belief of the truth</i>; by <i>ſanctification</i>
+is meant, not any thing external, as reformation of
+life, obedience to the law, or outward ſubmiſſion
+to Goſpel ordinances; but internal holineſs, which
+lies in a principle of ſpiritual life in the ſoul, and
+in a principle of ſpiritual light in the underſtand-
+ing; in a flexion of the will to the will of God,
+and the way of ſalvation by Chriſt; in a ſettlement
+of the affections on divine and ſpiritual things, and
+in an implantation of all grace in the heart; and is
+called the ſanctification of <i>the Spirit</i>, partly from
+the ſpirit or ſoul of man being the principal ſeat of
+it, and chiefly from the Spirit of God being the
+author of it; and this being a means fixed in the
+decree of election to ſalvation, ſhows, that holineſs
+is not the cauſe of election, yet is certain by it,
+and is neceſſary to ſalvation; and that the doctrine
+of election is no licentious doctrine, ſince it pro-
+vides for, and ſecures true and real holineſs. <i>Truth</i>
+deſigns either the Lord Jeſus Chriſt, who is the
+truth of types and promiſes, and the ſubſtance of
+the truth of the Goſpel, in whom it lies, and by
+whom it comes; or the Goſpel itſelf, which comes
+from the God of truth, lies in the ſcriptures of
+truth, is dictated and directed into by the Spirit of
+truth; the ſum of it is Chriſt the truth, and has
+nothing in it but truth. The <i>belief</i> or <i>faith</i> of this
+intends, not an hiſtorical faith, or a mere aſſent to
+truth; but a cordial embracing of it, a receiving
+of the love of the truth, a feeling of the power of it
+unto ſalvation, and a believing in Chriſt, the ſubſtance
+of it; which is a ſeeing of him ſpiritually, and a
+going out of the ſoul to him in acts of hope, re-
+liance, truſt, and dependance: and this being alſo
+a means ſettled in the choice of men to ſalvation,
+makes it appear, that faith is no cauſe of election,
+but the effect of it; that it is neceſſary to ſalvation,
+#block b
+and therefore appointed as a means; that it is cer-
+tain to the elect by it, and that they therefore can-
+not be finally and totally deceived, or be carried
+away with the error of the wicked, or with the de-
+ceiveableneſs of unrighteouſneſs with which Anti-
+chriſt works.
+Ver. 14. <i>Whereunto he called you by our Goſpel</i>,
+&c.] Salvation being appointed as the end in the
+decree of election, and ſanctification of the Spirit,
+and belief of the truth, as means; the elect in ef-
+fectual vocation are called to the participation of
+each of theſe; firſt to the one, and then to the
+other; to grace here, and glory hereafter: and the
+means by which they are called is the Goſpel,
+which the Apoſtle calls <i>our Goſpel</i>, not becauſe they
+were the authors, or the ſubject of it; for with re-
+gard to theſe it is ſtiled the Goſpel of God, and
+the Goſpel of Chriſt; but becauſe they were en-
+truſted with it, and faithfully preached it, and in
+oppoſition to another Goſpel publiſhed by falſe
+teachers. And by this they were called <i>to the ob-</i>
+<i>taining of the glory of our Lord Jeſus Chriſt</i>; not
+his eſſential glory, tho’ he will be ſeen and known
+in the glory of his perſon as he is, ſo far as crea-
+tures in a ſtate of perfection will be capable of;
+nor his mediatorial glory, tho’ it will be one part
+of the ſaints happineſs in heaven to behold this
+glory of Chriſt; but rather, the glory which ſhall
+be perſonally put upon the ſaints, both in ſoul and
+body, in the reſurrection morn, is here intended:
+and which is called the glory of Chriſt, becauſe it
+is in his hands for them; and is what he is pre-
+paring for them, and for which he gives them both
+a right and a meetneſs; and which he at laſt will
+introduce them into; and it will lie greatly in con-
+formity to him, and in the everlaſting viſion and
+enjoyment of him: and now God’s elect are called
+by the miniſtry of the word to <i>the obtaining</i> of this,
+not by any merit of theirs, or by any works of
+righteouſneſs done by them, but to the <i>poſſeſſion</i> of
+it, as the word uſed properly ſignifies. The <i>Syriac</i>
+verſion renders it, <i>that ye may be a glory to our Lord</i>
+<i>Jeſus Chriſt</i>; as the ſaints will be at the laſt day,
+and to all eternity, when they ſhall be raiſed again,
+and have the glory of God upon them, and be for
+ever with the Lord.
+Ver. 15. <i>Therefore, brethren, ſtand faſt</i>, &c.] In
+the doctrine of the Goſpel in general, and in the
+article of Chriſt’s ſecond coming in particular, and
+not in the leaſt waver about the thing itſelf, nor be
+ſhaken in mind, and troubled as if it was juſt at
+hand; and the rather, it became them to be con-
+cerned that they ſtood faſt in the truth, and per-
+ſevered unto the end, ſince there was to be a fall-
+ing away, and the myſtery of iniquity was already
+working, and Antichriſt would ſhortly appear,
+whoſe coming would be with all deceivableneſs, of
+unrighteouſneſs; and they had the greater encou-
+ragement to continue firm and unmoved, ſeeing
+they were choſen from eternity unto ſalvation thro’
+ſanctification and belief of the truth, and were call-
+ed in time by the Goſpel to the enjoyment of the
+glory of Chriſt in another world. <i>And hold the</i>
+<i>traditions which ye have been taught</i>; meaning
+the truths of the Goſpel, which may be called tra-
+ditions, becauſe they are delivered from one to an-
+other; the Goſpel was firſt delivered by God the
+Father to Jeſus Chriſt, as mediator, and by him to
+his Apoſtles, and by them to the churches of Chriſt;
+whence it is called the form of doctrine delivered to
+them, and the faith once delivered to the ſaints:
+and alſo the ordinances of the Goſpel which the
+#catch Apoſtles
+#sig 2
+#notes
+
+#page 247 f247
+#head Ch. ii. ꝟ. 16, 17. II. <i>THESSALONIANS.</i> 247
+#block a
+Apoſtles received from Chriſt, and as they received
+them, faithfully delivered them, ſuch as baptiſm
+and the Lord’s ſupper; as well as rules of con-
+duct and behaviour, both in the church, and in the
+world, even all the commandments of Chriſt, which
+he ordered his Apoſtles to teach, and which they
+gave by him; ſee ch. iii. 6. and 1 <i>Ep.</i> iv. 2. And
+ſo the <i>Syriac</i> verſion here renders it, <i>the command-</i>
+<i>ments</i>; and theſe were ſuch as theſe ſaints had been
+taught by the Apoſtles, under the direction of
+Chriſt, and thro’ the guidance of his Spirit; and
+were not the traditions of men, or the rudiments
+of the world, but what they had received from
+Chriſt, thro’ the hands of the Apoſtles: <i>whether by</i>
+<i>word, or our epiſtle</i>, that is, by <i>our</i> word; as well as
+by our epiſtle, and ſo the <i>Arabic</i> verſion reads; theſe
+doctrines, ordinances, and rules of diſcipline were
+communicated to them, both by word of mouth,
+when the Apoſtles were in perſon among them,
+and by writing afterwards to them; for what the
+Apoſtles delivered in the miniſtry of the word to
+the churches, they ſent them in writing, that they
+might be a ſtanding rule of faith and practice; ſo
+that this does not in the leaſt countenance the un-
+written traditions of the <i>Papiſts</i>: and ſince theſe
+were what were taught them, <i>viva voce</i>, and
+they received them from the mouth of the Apo-
+ſtles, or by letters from them, or both, it be-
+came them to hold and retain them faſt, and not
+let them go, either with reſpect to doctrine or
+practice.
+Ver. 16. <i>Now our Lord Jeſus Chriſt himſelf</i>, &c.]
+The Apoſtle having exhorted the ſaints to perſeve-
+rance, cloſes this ſecond part of his Epiſtle, relating
+to the coming of Chriſt, with a prayer for the ſaints,
+that they might be comforted and eſtabliſhed. The
+objects addreſſed are Chriſt and the Father. And
+in each of their characters are reaſons contained, en-
+couraging to believe the petitions will be regarded;
+for it is <i>our Lord Jeſus Chriſt himſelf</i> who is prayed
+unto; who is our Lord, not by creation only, in
+which ſenſe he is Lord of all, but by redemption,
+and thro’ a marriage relation; and he is our Jeſus,
+our ſaviour, and redeemer; and our Chriſt, the
+anointed prophet, prieſt, and king; even he him-
+ſelf, who ſtands in theſe relations and offices; and
+what may not be expected from him? <i>and God</i>,
+<i>even our Father</i>; not by creation, but by adoption;
+and as it is in his power, he has a heart to give,
+and will give good things unto his children: and
+inaſmuch as Chriſt is equally addreſſed as the object
+of prayer, as the Father, and is indeed here ſet be-
+fore him, or firſt mentioned, it may be concluded,
+that there is an entire equality between them, and
+that Chriſt is truly and properly God; otherwiſe
+religious worſhip, of which prayer is a conſiderable
+branch, would not be given him, nor would he be
+ſet upon an equal foot with the Father, and much
+leſs before him. The <i>Arabic</i> verſion reads, <i>our</i>
+<i>Lord Jeſus Chriſt, our Father</i>; and the <i>Ethiopic</i>
+verſion alſo, <i>our Lord Jeſus Chriſt, God our Father</i>;
+as if the whole of this, or all theſe epithets and
+characters belong to Chriſt, and he was the only
+perſon addreſſed; but the common reading is beſt:
+<i>which hath loved us</i>; this refers both to the Father,
+and to Chriſt. The Father had loved them with
+an everlaſting and unchangeable love, as appeared
+by his chuſing them unto ſalvation by Chriſt, ſe-
+curing them in his hands, and making an everlaſting
+covenant with him, on their account; by ſending his
+ſon to be the ſaviour of them; by regenerating, quick-
+ening, and calling them by his grace, adopting them
+#block b
+into his family, pardoning all their ſins, juſtifying
+their perſons, and giving them both a meetneſs for,
+and a right unto eternal glory. And Chriſt, he
+had loved them with the ſame love; and which he
+ſhewed by undertaking their cauſe in the council of
+peace; by eſpouſing their perſons, in the covenant
+of grace; by aſſuming their nature in the fulneſs
+of time; by dying in their room and ſtead; and
+by his continued interceſſion and mediation for them,
+and by many other inſtances. And ſince they had
+ſuch a ſhare in the affection, both of the Father,
+and the Son, it need not to have been doubted but
+that what was prayed for would be granted: to
+which is added, <i>and hath given us everlaſting conſo-</i>
+<i>lation</i>; all true, ſolid conſolation is from God and
+Chriſt: God is called the God of all comfort; and
+if there be any real conſolation, it is in, by, and
+from Chriſt; and it is the gift of God, an inſtance
+of his grace and favour, and not a point of merit;
+the leaſt degree of conſolation is not deſerved, and
+ought not to be reckoned ſmall: and it is everlaſt-
+ing; it does not indeed always continue, as to the
+ſenſible enjoyment of it, in this life, being often in-
+terrupted by indwelling ſin, the hidings of God’s
+face, and the temptations of ſatan, yet the ground
+and foundation of it is everlaſting; ſuch as the
+everlaſting love of God, the everlaſting covenant of
+grace, the everlaſting righteouſneſs of Chriſt, and
+everlaſting ſalvation by him, and he himſelf, who
+is the conſolation of <i>Iſrael</i>, as well as the bleſſed
+Spirit, the comforter, who ever abides as the earneſt
+and pledge of future happineſs. And the preſent
+ſpiritual joy of the ſaints is what no man can take
+away from them, and what will eventually iſſue in
+everlaſting conſolation, without any interruption in
+the world to come, when ſorrow and ſighing ſhall
+flee away, and all tears be wiped from their eyes:
+<i>and good hope thro’ grace.</i> The <i>Syriac</i> verſion reads,
+<i>in his grace</i>; and the <i>Ethiopic</i> verſion, <i>a good hope</i>,
+<i>and his grace</i>; hope, as well as faith, is the gift of
+God, a free-grace gift of his: and it may be called
+a good one, becauſe God is the author of it; and
+it is built on a good foundation, the perſon, blood,
+and righteouſneſs of Chriſt; and is of good things
+to come, and therefore called the bleſſed hope;
+and is what is ſure and certain, and will never
+deceive, nor make aſhamed; and ſince conſola-
+tion is given here, and hope of happineſs here-
+after, it may be concluded, the following requeſts
+will be regarded.
+Ver. 17. <i>Comfort your hearts</i>, &c.] That is, ap-
+ply the comfort given, and cauſe it to be received,
+which unbelief is apt to refuſe; and increaſe it, by
+ſhedding abroad the love of Chriſt, and of the Fa-
+ther; by the diſcoveries of pardoning grace; by
+the application of Goſpel promiſes; by the word
+and ordinances, which are breaſts of conſolation;
+and by indulging with the gracious preſence, and
+comfortable communion of Father, Son, and Spi-
+rit. The <i>Arabic</i> verſion reads, <i>comfort your hearts</i>
+<i>by his grace</i>, joining the laſt clauſe of the preceding
+verſe to this. This petition ſtands oppoſed to a
+being troubled and diſtreſſed about the ſudden com-
+ing of Chriſt, as the following one does to a being
+ſhaken in mind on that account, ver. 2. <i>And ſtabliſh</i>
+<i>you in every good word and work</i>; that is, in every
+good word of God, or truth of the Goſpel, which
+contains good tidings of good things, ſo as not to
+waver about them, or ſtagger in them, or depart
+from them; in practice of every duty, ſo as to be
+ſtedfaſt, and immoveable, and always abounding
+therein: good words and good works, principles
+#catch and
+#notes
+
+#page 248 f248
+#head 248 II. <i>THESSALONIANS.</i> Ch. iii. ꝟ. 1, 2.
+#block a
+and practices, ſhould go together, and the ſaints
+ſtand in need of ſtability in both, For though, as
+to their ſtate and condition, they are eſtabliſhed in
+the love of God, in the covenant of grace, in the
+arms of Chriſt, and in him the foundation, ſo as
+#block b
+they can never be removed; yet they are often very
+unſtable, not only in their frames, and in the ex-
+erciſe of grace, but in their attachment and adhe-
+rence to the Goſpel and intereſt of Chriſt, and in
+the diſcharge of duty.
+#block h
+C H A P. III.
+#block a
+#dropcap I
+IN this chapter the Apoſtle requeſts of the <i>Theſ-</i>
+<i>ſalonians</i>, that they would pray for him, and
+other Goſpel miniſters; and he puts up prayers for
+them, gives them rules about dealing with diſor-
+derly perſons, and concludes the Epiſtle with his
+uſual ſalutation. The requeſt to pray for miniſters
+is in ver. 1. the petitions to be made for them are,
+that their miniſtry might be ſucceeded, and their
+perſons preſerved and delivered from evil-minded
+men, deſtitute of faith in Chriſt, ver. 1, 2. and for
+the conſolation of the ſaints, obſerves the faithful-
+neſs of God engaged in their behalf to eſtabliſh
+them in the faith they had, and to preſerve them
+from every thing and perſon that is evil, ver. 3.
+and expreſſes his confidence in them with reſpect to
+their walk and converſation, ver. 4. and then prays
+for them, that their hearts might be directed into
+the love of God, and patience of Chriſt, ver. 5.
+And next follows an order to withdraw from every
+diſorderly walker, particularly idle and ſlothful per-
+ſons, ver. 6. and from ſuch a lazy, idle life, the
+Apoſtle diſſuades by his own example, who behaved
+not diſorderly, nor eat the bread of others, but
+wrought with his own hands, tho’ he had a right
+to a maintenance without it, but did this to ſet an
+example to them, ver. 7, 8, 9. He puts them in
+mind of a precept of his when among them, that
+ſuch who would not work ſhould not eat, ver. 10. and
+the order he now gave, and the precept he reminds
+them of, were not without reaſon; ſeeing there were
+diſorderly, idle perſons, and buſy-bodies among
+them, whom the Apoſtle exhorts and beſeeches in
+the name of Chriſt, to be induſtrious, and eat their
+own bread, as the fruit of their labours, ver. 11, 12.
+and as for the other members of the church, he
+exhorts them to diligence and conſtancy in well-
+doing, and to mark thoſe that were incorrigible,
+and have no converſation with them, yet dealing
+with them, not as enemies, but admoniſhing them
+as brethren, ver. 13, 14, 15. And cloſes all with
+prayers, that the Lord would give them peace,
+and grant his preſence to them, and with his
+uſual ſalutation, written with his own hand, as a
+token of this being a genuine Epiſtle of his, and
+by which every Epiſtle of his might be known,
+ver. 16, 17, 18.
+Ver. 1. <i>Finally, brethren, pray for us</i>, &c.] The
+Apoſtle now proceeds to the laſt and cloſing part
+of the Epiſtle, which reſpects church diſcipline, and
+the removing of diſorderly perſons from their com-
+munion; and introduces it with a requeſt to pray
+for him, and the reſt of his fellow-miniſters, parti-
+cularly <i>Silvanus</i> and <i>Timotheus</i>, who joined with
+him in this Epiſtle: he ſignifies that nothing more
+remained; this was the laſt he had to ſay, that
+they, the <i>brethren</i>, not the preachers of the word
+only, but the members of the church, would be
+ſolicitous for them at the throne of grace; as it be-
+comes all the churches, and the ſeveral members of
+them to pray for their miniſters: with reſpect to
+their private ſtudies, that they might be directed to
+ſuitable ſubjects; that their underſtandings might be
+#block b
+opened to underſtand the ſcriptures; that their gifts
+might be increaſed, and they be more and more
+fitted for publick ſervice: and with reſpect to their
+public miniſtrations, that they be brought forth in
+the fulneſs of the bleſſing of the Goſpel of Chriſt;
+that they have a door of utterance given them to
+preach the Goſpel, freely and boldly as it ought to
+be ſpoken; and that their miniſtry be bleſſed to
+ſaints and ſinners: and with reſpect to the world,
+and their conduct in it, that they be kept from the
+evil of it, and ſo behave, as to give none offence;
+that the miniſtry be not blamed; and that they be
+not allured by the flatteries, nor intimidated by the
+frowns of the world, but endure hardneſs as good
+ſoldiers of Chriſt: and with reſpect to their per-
+ſons and ſtate, that their ſouls may proſper, and
+that they may have much of the preſence of God,
+and much ſpiritual joy, peace, comfort, and ſtrength
+of faith; and that they may enjoy bodily health,
+and their lives be ſpared for further uſefulneſs. This
+requeſt is frequently urged by the Apoſtle; which
+ſhows his ſenſe of the importance of the work of
+the miniſtry, the inſufficiency of men for it, the
+neceſſity of freſh ſupplies of grace, and the great
+uſefulneſs of prayer. The particular petitions he
+would have put up, follow, <i>that the word of the</i>
+<i>Lord may have</i> free <i>courſe.</i> By <i>the word of the</i>
+<i>Lord</i>, or <i>of God</i>, as the <i>Vulgate Latin</i> and <i>Ethiopic</i>
+verſions read, is meant the Goſpel; which is of
+God, and not of man, comes by the Lord Jeſus
+Chriſt, and is concerning him, his perſon and offi-
+ces, and concerning peace, pardon, righteouſneſs,
+life, and ſalvation by him, as the ſubject-matter of
+it: and the requeſt is, that this might <i>have free</i>
+<i>courſe</i>; or <i>might run</i>; be propagated and ſpread
+far and near: the miniſtry of the word is a courſe
+or race, and miniſters are runners in it, having
+their feet ſhod with the preparation of the Goſpel
+of peace; which is the meſſage they are ſent with,
+and the errand they run upon; which comes from
+heaven, and is to be carried into all the world, and
+ſpread: ſatan and his emiſſaries do all they can to
+hinder the progreſs of it; God only can remove
+all obſtructions and impediments; when he works
+none can lett; all mountains become a plain be-
+fore <i>Zerubbabel.</i> Wherefore the Apoſtle directs to
+pray to him for it, with what follows, <i>and be glo-</i>
+<i>rified, even as</i> it is <i>with you</i>; the Goſpel is glorified
+when it is attended upon by large numbers, and is
+heard with a becoming reverence; when it is re-
+ceived in the love of it, is greatly prized and
+highly eſteemed; when it is cordially embraced, and
+chearfully obeyed. It is glorified when ſinners are
+converted by it, and the lives of the profeſſors of
+it are agreeable to it; and thus it was glorified in
+theſe ſeveral inſtances at <i>Theſſalonica</i>; and therefore
+the Apoſtle puts them upon praying, that it might
+be ſo elſewhere, as there; even <i>every where</i>, as the
+<i>Syriac</i> verſion adds.
+Ver. 2. <i>And that we may be delivered from unrea-</i>
+<i>ſonable and wicked men</i>, &c.] Either from the un-
+believing <i>Jews</i>, ſee <i>Rom.</i> xv. 30, 31. who were the
+avowed enemies of the Goſpel, and did all they
+#catch could
+#sig 2
+#notes
+
+#page 249 f249
+#head Ch. iii. ꝟ. 3—5. II. <i>THESSALONIANS.</i> 249
+#block a
+could to hinder the ſpread of it; and who were the
+implacable and conſtant adverſaries of the Apoſtle;
+who often lay in wait for him; and oppoſed him,
+and gave him trouble in all places; ſtirring up the
+people againſt him: or from the falſe teachers, and
+thoſe of their party, who are the falſe brethren by
+whom he often was in perils; who were enemies of
+the croſs of Chriſt, and great hindrances to the
+ſpread of the Goſpel; being men of abſurd princi-
+ples, and of wicked lives and converſations, where-
+by they perverted the Goſpel of Chriſt, brought a
+reproach upon it, ſtumbled ſome, and overthrew
+the faith of others; and from theſe the Apoſtle de-
+ſires to be delivered: <i>for all men have not faith</i>; no
+man has faith of himſelf, it is the gift of God, and
+the operation of his Spirit; and it is only given to
+the elect of God, who are ordained unto eternal
+life, and therefore it is called the faith of God’s
+elect; all mankind have it not, none but Chriſt’s
+ſheep; and the reaſon why others have it not, is,
+becauſe they are not of his ſheep. This is a truth;
+but rather the true ſenſe of the words is, that all
+that are profeſſors of religion, and members of
+churches, and even all that are preachers of the
+word, have not faith. They may have an hiſtori-
+cal and temporary faith, and the faith of miracles,
+and even all faith but the true faith; they may
+profeſs to believe, and yet not believe, as <i>Simon</i>
+<i>Magus</i>, and his followers ſeem to be intended here;
+for this is given as a reaſon why the Apoſtle de-
+ſired to be delivered from the above men. The
+<i>Jews</i> ſay{o}, that “he that ſtudies not in the law,
+“{he:לאו ביה מהימנותא}, <i>there is no faith in him</i> —
+“and it is forbidden to come near him, or to trade
+“with him, or to walk with him, <i>becauſe there is</i>
+“<i>no faith in him.</i>” The Apoſtle ſeems to allude
+to this cuſtom.
+Ver. 3. <i>But the Lord is faithful</i>, &c.] Or <i>God</i>,
+as the <i>Vulgate Latin</i> and <i>Ethiopic</i> verſions read, as
+do alſo the <i>Alexandrian</i> and <i>Claromontane</i> copies.
+This is ſaid for the comfort of the ſaints, leſt they
+ſhould be diſcouraged upon hearing that all pro-
+feſſors of faith in Chriſt had it not, who might be
+ready to take it to themſelves, and fear, that either
+they had it not, or if they had, that they might
+loſe it, and fall from it. Wherefore the Apoſtle
+obſerves to them the comfortable attribute of God’s
+faithfulneſs, which he will not ſuffer to fail. He
+has promiſed many things, and he is faithful that
+has promiſed, who alſo will do them, nor will any
+good thing he has promiſed ever fail. <i>Who ſhall</i>
+<i>ſtabliſh you</i>; in the doctrines of the Goſpel, ſo as
+not to be moved away from them, or be finally and
+totally ſeduced by thoſe unreaſonable and wicked
+men; and alſo in the grace of faith, which tho’ it
+may be weakened, and there may be a falling from
+a degree of the ſtedfaſtneſs of it, as to its act and
+exerciſe, yet it ſhall never finally and totally fail,
+he who is the author will be the finiſher of it; and
+likewiſe in the profeſſion both of the doctrine and
+grace of faith, which true believers ſhall hold faſt
+unto the end; for God will not ſuffer the righteous
+to be moved, or to depart from him; he has pro-
+miſed them perſeverance, and he is faithful to give
+it to them. <i>And keep</i> you <i>from evil</i>; from the evil
+of ſin; not from the being and commiſſion of
+it entirely, which is not to be expected in this life;
+but from the dominion of it, at leaſt from its
+reigning unto death, and from the damning power
+of it: and alſo from that evil one ſatan; from his
+#block b
+ſnares and temptations, ſo as to be entangled and
+overcome by them; for God is faithful, who will not
+ſuffer his to be tempted beyond their ſtrength, but
+will enable them to bear it, and make way for their
+eſcape, and deliver out of it; and likewiſe from
+evil men, unreaſonable and wicked men, ſo as not
+to be drawn aſide by them, by their principles and
+practices, by their frowns or flatteries.
+Ver. 4. <i>And we have confidence in the Lord touch-</i>
+<i>ing you</i>, &c.] The ground of confidence concern-
+ing them was not in themſelves, in their grace, and
+ſtrength, and wiſdom, and conduct, and good be-
+haviour; but in the Lord, in his grace and ſtrength,
+and in the power of his might, without whom they
+could do nothing, but through him ſtrengthening
+them, could do all things. <i>That ye both do, and</i>
+<i>will do the things which we command you</i>; referring
+both to the commandments, which they had already
+given them by Chriſt, and they had ſhowed, and
+continued to ſhow a proper regard unto, ſee 1 <i>Ep.</i>
+iv. 1, 2. and alſo to what would be obſerved to
+them, as in ver. 6, 12.
+Ver. 5. <i>And the Lord direct your hearts into the</i>
+<i>love of God</i>, &c.] By which may be meant either
+the love with which God is loved. This is the ſum
+and ſubſtance of the firſt and chief commandment
+in the law, and is what every man in a ſtate of
+nature is deſtitute of; it is implanted in the heart
+in regeneration, and is a fruit of the Spirit of God;
+and where it is, it oftentimes grows cold, and needs
+to be ſtirred up and re-inflamed, by the Spirit of
+God, which may be intended, by a directing of the
+heart into it, that is, to a lively exerciſe of it: or
+elſe the love with which God loves his people is de-
+ſigned, which is free, ſovereign, unchangeable, and
+from everlaſting to everlaſting; and to have the
+heart directed into this, is to be led into it directly;
+or by a ſtrait line, as the word ſignifies, and not in a
+round-about way, by works and duties, as the
+cauſes or conditions of it; and to be led further into
+it, ſo as to wade into theſe waters of the ſanctuary,
+from the anckles to the knees, and from thence to
+the loins, and from thence till they become a broad
+river to ſwim in; or ſo as to comprehend the
+heighth, and depth, and length, and breadth of
+this love, and to be rooted and grounded in it, and
+firmly perſuaded of intereſt in it; and that nothing
+ſhall ſeparate from it; and ſo as to have the heart
+ſenſibly affected with it. The phraſe of directing
+the heart to God, and to ſeek him, is uſed in the <i>Sep-</i>
+<i>tuagint</i>, in 2 <i>Chron.</i> xix. 3. and xx. 33. And this
+is not be done by a believer himſelf, nor by the
+miniſters of the Goſpel: the Apoſtle could not do
+it, and therefore he prays <i>the Lord</i> to do it; by
+whom is meant the Spirit of God, ſince he is di-
+ſtinguiſhed from God the Father, into whoſe love
+the heart is to be directed, and from Chriſt, a pa-
+tient waiting for whom ’tis alſo deſired the heart
+may be directed into; and ſince it is his work to
+ſhed abroad the love of God in the heart, and to
+lead unto it, and make application of it; and which
+is a proof of his deity, for none has the direction,
+management, and government of the heart, but
+God, <i>Prov.</i> xxi. 1. and in this paſſage of ſcripture
+appear all the three perſons; for here is the love
+of the Father, patient waiting for Chriſt, and the
+Lord the Spirit. For it follows, as another branch
+of the petition, <i>and into the patient waiting for</i>
+<i>Chriſt</i>; or <i>patience of Chriſt</i>, as the <i>Vulgate Latin</i>
+and <i>Arabic</i> verſions render it; and may intend either
+#catch that
+#sig Vol. III. 58 R r r
+#notes
+o | Zohar in Lev. fol. 33. 2.
+
+#page 250 f250
+#head 250 II. <i>THESSALONIANS.</i> Ch. iii. ꝟ. 6.
+#block a
+that patience, of which Chriſt was the ſubject; and
+which appeared in his quiet ſubmiſſion to all that
+outward meanneſs he did in his ſtate of humi-
+liation; in bearing the inſults and reproaches of
+men, and the frowardneſs of his own diſciples, in
+ſuffering himſelf to be tempted by ſatan; and in
+bearing the ſins of his people, the wrath of God,
+and ſtrokes of juſtice in the manner he did: and for
+the ſaints to have their hearts directed into this pa-
+tience of Chriſt, is of great uſe unto them, to en-
+dear Chriſt unto them; to lead them into the great-
+neſs of his love, and alſo of his perſon; and to
+make them more patient under the croſs, when
+they conſider him, and have him for an example.
+Or elſe it may reſpect the grace of patience, which
+he is the author of, for all grace comes from him;
+and he from hence may be called the God of pa-
+tience, as his word, which is the means of it, is
+the word of his patience; and it is by his ſtrength
+that ſaints are ſtrengthened unto all patience, and
+long-ſuffering: and to be directed into this, or to
+the exerciſe of it, is of great uſe under afflictions
+from the hand of God, and under the reproaches
+and perſecutions of men, and under divine de-
+ſertions, and want of an anſwer of prayer, and un-
+der the temptations of ſatan, and in an expectation
+of the heavenly glory. And the heart is never
+more in the exerciſe of this, than when it is direct-
+ed into the love of God; ſee <i>Rom.</i> v. 2, 3, 4, 5.
+Or this may refer to that patience of which Chriſt
+is the object, and be underſtood, either of a patient
+bearing the croſs for his ſake; for every believer
+has a croſs to take up and bear for Chriſt, and
+which is to be born conſtantly, chearfully, and pa-
+tiently; and nothing more ſtrongly animates to
+ſuch a patient bearing of it, than a ſenſe of the
+love of God; ſo that a being directed into that,
+leads alſo to this: or as our verſion points out the
+ſenſe, it may be underſtood of a patient waiting
+for the ſecond coming of Chriſt. Chriſt will cer-
+tainly come a ſecond time, tho’ when he will come
+is uncertain; and his coming will be very glorious,
+in itſelf, and of great advantage to the ſaints:
+hence it becomes them, not only to believe it, hope
+for it, love it, and look for it, but to wait patient-
+ly for it; which being directed to by the Spirit of
+God, is of great uſe unto them in the preſent ſtate
+of things.
+Ver. 6. <i>Now we command you, brethren</i>, &c.]
+The Apoſtle is now come to the main thing itſelf,
+he has in view in this part of the Epiſtle, which is
+to encourage a regard to the diſcipline of God’s
+houſe; and to exhort this church, to excommunicate,
+or remove from communion all diſorderly perſons;
+and thoſe who are to do this, he points out, and
+calls upon, and even commands; and theſe are the
+fraternity, the <i>brethren</i>, the ſociety of believers, all
+the members of the church; for to them to whom
+belongs the power of receiving members, to them
+only belongs the power of excluding offenders: the
+executive power lies in the hands of the elders or
+paſtors of churches; they are the perſons by whom
+the church receives or caſts out members; but the
+power of judgment, or of determining who ſhall
+be received into, or who ſhall be removed from
+communion, lies in the church, and not in the
+paſtors and elders only; whoever therefore take
+upon them to receive, or refuſe, or caſt out mem-
+bers of themſelves, and at their own pleaſure, act
+the part of <i>Diotrephes</i>, 3 <i>John</i> 9, 10. The autho-
+rity for removing diſorderly perſons from commu-
+nion, is an apoſtolical command, <i>we command you</i>;
+#block b
+who are the Apoſtles of Chriſt, immediately ſent
+by him, who had their miſſion and commiſſion
+from him, and which were confirmed by miracles;
+theſe had a greater power and authority than the
+ordinary miniſters of the word; they were the am-
+baſſadors of Chriſt, ſtood in his ſtead, repreſented
+him, and acted in his name; what they ſaid, he
+ſpake by them; and it was all one, as if he had
+ſpoke it himſelf: and that this might appear not to
+be of them, but of him, ’tis added, <i>in the name of our</i>
+<i>Lord Jeſus Chriſt</i>; that is, by his power and autho-
+rity, if they had any regard to that, or to his ho-
+nour and glory: <i>that ye withdraw yourſelves from</i>
+<i>every brother that walketh diſorderly</i>; by a <i>brother</i>
+is meant, not one in a natural or civil ſenſe, who
+is ſo by blood, or by neighbourhood, by being of
+the ſame country, or of the ſame human ſpecies,
+ſince all are of one blood; but one in an eccleſi-
+aſtical ſenſe, a church member, who is called a
+brother, tho’ he may not be really a child of God,
+one of the brethren of Chriſt, or born of the Spi-
+rit; yet being a fellow-citizen with the ſaints, and
+of the houſhold of God externally, he bears this
+character; and ſuch an one only is cognizable by a
+church, who have nothing to do to judge them
+that are without, only them that are within: and
+<i>every brother</i> in this ſenſe falls under their notice;
+every one that is a member, whether male or female,
+for this word includes both; and as the ſiſters, as
+well as the brethren, ſtand in the ſame relation, are
+in the ſame church-ſtate, partake of the ſame or-
+dinances, and enjoy the ſame privileges, they are
+obliged to regard the ſame rules of the Goſpel, and
+duties of religion, and in caſe of diſorder, to be
+withdrawn from: and this alſo regards every bro-
+ther, of whatſoever ſtate or condition, bond or
+free, high or low, rich or poor; no partiality is to
+be uſed, no preference to be given to one above
+the other; a poor member in a diſorder is not to
+be bore hard upon, whilſt a rich one is winked and
+connived at: and it alſo reſpects the brethren, whe-
+ther private members, or officers of the church;
+for not only the former, but alſo the latter, when
+they walk diſorderly, whether in the diſcharge of
+their office, or in any other part of their conduct,
+are liable to the notice and cenſure of the church:
+and which is only to be done when any of them
+<i>walk diſorderly</i>; not for every diſorder they are
+guilty of; there’s no man lives without ſin; and
+church members have their infirmities, and will
+have, as long as they are in the fleſh, or in the
+body; and they are not to be made offenders for
+a word, or for a ſingle diſorder, or for the com-
+mon infirmities of life; nor are the juſt to be ſet
+aſide for a thing of nought, or a ſmall offence,
+and that not continued in: it is one thing to be
+guilty of a diſorder, and another thing to <i>walk</i>
+diſorderly; which denotes a way, a courſe, a ſeries
+of diſorder, and proceeding on in it, a going from
+evil to evil, an increaſing to more ungodlineſs; for
+walking is a progreſſive action, and diſorderly per-
+ſons don’t ſtop, but grow worſe and worſe; for
+they take pleaſure in their diſorders; they chuſe
+their own ways, and delight in their abominations;
+the paths of ſin are pleaſant paths to them: and they
+are diſorderly walkers, who pertinaciouſly and ſtub-
+bornly continue in their diſorders, notwithſtanding
+the admonitions of private perſons, and of the whole
+church; and of this ſort there are ſuch that walk diſ-
+orderly in the world, in the commiſſion of notorious
+and ſcandalous ſins, ſuch as uncleanneſs, intemperance,
+covetouſneſs, <i>&c.</i> and that walk diſorderly in fa-
+#catch milies;
+#sig 3
+#notes
+
+#page 251 f251
+#head Ch. iii. ꝟ. 7, 8. II. <i>THESSALONIANS.</i> 251
+#block a
+milies; as huſbands that are not affectionate to their
+wives, and provide not for their houſhold; and
+wives that are not in ſubjection to their huſbands;
+parents that provoke their children to wrath; and
+children that are diſobedient to their parents; maſ-
+ters who give not that which is fit and equal to
+their ſervants; and ſervants that deſpiſe their maſ-
+ters becauſe they are brethren, when they ſhould
+ſerve them the more chearfully, becauſe faithful
+and beloved: and alſo that walk diſorderly in
+churches, that fill not up their places, but neglect
+attendance with the church, on the word and ordi-
+nances; and who are contentious and quarrelſome,
+and will not ſubmit to the ſentiments of thoſe who
+are ſuperior to them in number and ſenſe; and
+likewiſe ſuch who entertain bad notions and princi-
+ples, derogatory to the grace of God, the perſon
+and offices of Chriſt, and the operations of the Spi-
+rit; who walk not in the truth, nor according to
+the ſtandard of the word of God; and eſpecially
+ſuch are deſigned here, who are buſy bodies, and
+idle perſons, who work not at all, but live at the
+tables, and upon the ſubſtance of others, as appears
+from ver. 11. Theſe act contrary to the order and
+decorum of nations, towns and families, and to
+that which God has fixed among mankind; and to
+the example of God, and Chriſt as God, who work
+hitherto and jointly together in providence, and in
+the government of the world; and to the example
+which Chriſt, as man, has ſet, and to the example
+of the Apoſtles, and to their commands: wherefore
+it follows, <i>and not after the tradition which he re-</i>
+<i>ceived of us</i>; meaning either the Goſpel of Chriſt,
+which being preached was received, but the walk
+and converſation of ſome was not agreeable to it;
+or the ordinances of the Goſpel, and the precepts
+of religion which the Apoſtles delivered, and were
+received, and yet due attendance to them was not
+given; ſee the note on ch. ii. 15. or rather that
+particular injunction concerning quietneſs, and do-
+ing their own buſineſs, and working with their own
+hands, 1 <i>Theſſ.</i> iv. 11. The <i>Vulgate Latin</i> verſion
+reads, <i>which they received of us</i>; the ſenſe is the
+ſame; and the <i>Ethiopic</i> verſion, <i>and not according</i>
+<i>to the conſtitution we appointed them.</i> Now what is
+commanded to be done to ſuch diſorderly perſons,
+by the church, even the whole fraternity, is to
+<i>withdraw</i> themſelves from them; by which is
+meant, not only to diſtinguiſh themſelves from
+them by an orderly and regular converſation, and a
+ſtrict obſervance of Goſpel-diſcipline, which to do
+is very right; nor barely to curb and reſtrain the
+affections towards ſuch perſons, leſt by carrying it
+as heretofore, in a kind, tender, and affectionate
+manner, they ſhould take encouragement from
+hence to continue in their diſorders, as tender
+parents keep in their affections, and from ſhowing
+them to their children, when in diſorder, and under
+their corrections, that they might not ſeem to coun-
+tenance them in that which is evil, tho’ this is alſo
+very proper; nor alſo merely to contract or ſhut up
+the hand to ſuch perſons, and refuſe to diſtribute to
+them, living ſuch an idle life, and in ſuch a diſor-
+derly way, tho’ this is what ought to be done; nor
+does this phraſe only intend a forbidding ſuch per-
+ſons their houſes and their tables, not ſuffering
+them to ſit at the one, nor even to come into the
+other, not allowing any company and converſation
+with them, that they may have no opportunity of
+indulging their lazineſs and tale-bearing, tho’ ſo to
+ſerve them is highly juſt and reaſonable; nor does it
+deſign only a ſuſpenſion, or a debarring of them from
+#block b
+the Lord’s table, which ought not to be done to
+any perſons, whilſt they continue in relation to the
+church, and members of it; but a removal of them
+from church communion, or an excommunication
+of them; which is ſometimes expreſſed by rejecting
+perſons, caſting them out of the church, and put-
+ting them away, and here by withdrawing from
+them; which are all ſynonymous phraſes, and in-
+tend excluſion from the communion of the church.
+And ſo the <i>Ethiopic</i> verſion here renders it, <i>that ye</i>
+<i>remove every brother</i>, &c. From this paſſage we
+learn who they are that are to be excommunicated
+or removed from the communion of churches; all
+diſorderly walkers; what the act of excommunica-
+tion is, it is a withdrawing from them, a ſeparat-
+ing them from the church, and its communion;
+and who they are that have the power to do it, the
+whole fraternity or body of the church; and alſo
+the authority for it, an apoſtolical command, in
+the name of Chriſt.
+Ver. 7. <i>For yourſelves know how ye ought to fol-</i>
+<i>low us</i>, &c.] The Apoſtle goes on to diſſuade
+from that which denominates perſons diſorderly
+walkers, and expoſes them to the cenſure of the
+church, and that partly by the example of the Apo-
+ſtles, and partly by their command. He appeals
+to them, to their knowledge and judgment, it be-
+ing a thing well known to them, that they ought
+to walk as they had the Apoſtles for enſamples;
+for who ſhould they follow but their ſpiritual fathers,
+ſhepherds, and guides? and eſpecially ſo far as they
+were followers of Chriſt, as they were, in the caſe re-
+ferred unto, working with their own hands: <i>for we</i>
+<i>behaved not ourſelves diſorderly among you</i>; they
+could appeal to them as witneſſes, and God alſo,
+how holily, juſtly, and unblameably they walked
+among them; ſee 1 <i>Ep.</i> ii. 10. and particularly,
+that they did not live an idle and inactive life among
+them.
+Ver. 8. <i>Neither did we eat any man’s bread for</i>
+<i>nought</i>, &c.] Or freely, at free coſt, without pay-
+ing for it; he ſignifies, that what they eat, they
+bought with their own money, and lived on no
+man, without giving him a valuable conſideration
+for what they had; tho’ if they had not paid in
+money for their food, they would not have eat it
+for nought, ſince they laboured among them in
+preaching the Goſpel to them; and ſuch labourers
+are worthy of their maintenance, <i>Luke</i> x. 7. tho’
+the former ſenſe is the Apoſtle’s here: <i>but wrought</i>
+<i>with labour and travel night and day</i>; not only labo-
+riouſly preaching the Goſpel to them, as often as
+they could have opportunity, but working very
+hard and inceſſantly with their hands, at the occu-
+pations and trades, they had been brought up to;
+and that of the Apoſtle <i>Paul</i>’s was a tent-maker,
+at which he ſometimes wrought, thereby miniſtring
+to his own, and the neceſſities of others, <i>Acts</i> xviii.
+3. and xx. 34. nor was this inconſiſtent with his
+learning and liberal education. It was uſual with
+the <i>Jewiſh</i> doctors to learn a trade, or follow ſome
+buſineſs and calling of life; ſee the note on <i>Mark</i>
+vi. 3. The Apoſtle’s end in this was, <i>that we</i>
+<i>might not be chargeable to any of you</i>; or burden-
+ſome to them, they being for the moſt part poor;
+and the Apoſtles being able partly by their own
+hand labour, and partly by what they received from
+<i>Philippi</i>, <i>Phil.</i> iv. 16. to ſupport themſelves, choſe
+to do it, that they might not lie heavy upon them,
+and any ways hinder the ſpread of the Goſpel among
+them, at its firſt coming to them. And ſo <i>Mai-</i>
+<i>monides</i> ſays the ancient <i>Jewiſh</i> doctors behaved,
+#catch and
+#sig 6
+#notes
+
+#page 252 f252
+#head 252 II. <i>THESSALONIANS.</i> Ch. iii. ꝟ. 9—13.
+#block a
+and with a like view: wherefore, ſays he{p}, “if a
+“man is a wiſe man, and an honourable man, and
+“poor, let him employ himſelf in ſome handicraft
+“buſineſs, even tho’ a mean one, and not diſtreſs
+“men (or be burdenſome to them); it is better to
+“ſtrip the ſkins of beaſts that have been torn, than
+“to ſay to the people, I am a conſiderable wiſe
+“(or learned) man, I am a prieſt, take care of
+“me, and maintain me; and ſo the wiſe men have
+“ordered: and ſome of the greateſt doctors have
+“been hewers of wood, and carriers of timber,
+“and drawers of water for the gardens, and have
+“wrought in iron and coals, and have not required
+“any thing of the congregation; nor would they
+“take any thing of them, when they would have
+“given to them.”
+Ver. 9. <i>Not becauſe we have not power</i>, &c.] To
+forbear working, or require a maintenance from
+the churches to whom we miniſter, ſince Chriſt
+has ordained, that they that preach the Goſpel
+ſhould live of the Goſpel; ſee 1 <i>Cor.</i> ix. 4, 5, 6,
+14. This the Apoſtle ſays to preſerve their right
+of claim, when and where they ſhould think fit to
+make uſe of it; and leſt other miniſters of the
+word, who could not ſupport themſelves as they
+did, ſhould be hurt by ſuch an example; and leſt
+covetous men ſhould make uſe of it to indulge
+their ſin, and improve it againſt the maintenance of
+Goſpel-miniſters: wherefore the Apoſtle obſerves
+to them, that they did not do this, as conſcious
+that they had no right to demand a ſupply from
+them, <i>but to make ourſelves an enſample unto you to</i>
+<i>follow us</i>; for it ſeems there were many idle, lazy
+perſons among them, who either had no callings
+or trades, or did not attend to them; wherefore
+the Apoſtles wrought with their own hands, to ſet
+an example, who could not for ſhame but work,
+when they ſaw perſons in ſo high an office, and of
+ſuch a character, working with labour and travel,
+night and day, among them.
+Ver. 10. <i>For even when we were with you</i>, &c.]
+At <i>Theſſalonica</i> in perſon, and firſt preached the
+Goſpel to them, <i>we commanded you, that if any</i>
+<i>would not work, neither ſhould he eat</i>; the <i>Ethiopic</i>
+verſion reads in the ſingular number, <i>when I was</i>
+<i>with you, I commanded you</i>; uſing the above
+words, which were a ſort of a proverb with the
+<i>Jews</i>, and is frequently uſed by them, {he:דאי לא}
+{he:אכיל}, or {he:לעי לא נגים}, <i>that if a man would not</i>
+<i>work, he ſhould not eat</i>{q}. And again{r}, “he that
+“labours on the evening of the ſabbath (or on
+“week days) he ſhall eat on the ſabbath-day;
+“and he who does not labour on the evening of
+“the ſabbath, from whence ſhall he eat (or what
+“right and authority has he to eat) on the ſab-
+“bath-day?” Not he that could not work thro’
+weakneſs, bodily diſeaſes, or old age, the neceſſi-
+ties of ſuch are to be diſtributed to, and they
+are to be taken care of, and provided with the
+neceſſaries of life by the officers of the church;
+but thoſe that can work, and will not, ought
+to ſtarve, for any aſſiſtance that ſhould be given
+them by the members of the church, or the offi-
+cers of it.
+Ver. 11. <i>For we hear that there are ſome</i>, &c.]
+This is the reaſon of the order or command given
+in ver. 6. for withdrawing from diſorderly perſons.
+When the Apoſtle was with them, he obſerved
+that there were idle perſons among them, and
+#block b
+therefore gave orders then, that if they would not
+work, they ſhould not eat; and in his former
+Epiſtle, having intelligence that there were ſtill
+ſuch perſons among them, he exhorts them to their
+duty, and puts the church upon admoniſhing them;
+and ſtill information is given him, that there were
+ſome ſuch perſons yet among them; for as the
+Apoſtle had the care of all the churches upon him,
+ſo he kept a correſpondence with them, and by
+one means or another, by ſending meſſengers to
+them, or by receiving letters from thoſe he corre-
+ſponded with, he learned the ſtate of them; and
+his information was generally good, and what might
+be depended upon; ſee 1 <i>Cor.</i> i. 11. as it was in
+this caſe relating to ſome perſons: <i>which walk</i>
+<i>among you diſorderly</i>; and who they were, and
+which alſo explains ver. 6. are immediately ob-
+ſerved: <i>working not at all</i>; at their callings, trades,
+and buſineſſes in which they were brought up, but
+lived an idle and lazy life: and this was walking
+diſorderly indeed, even contrary to the order of
+things before the fall, when man was in a ſtate of
+innocence; for before ſin entered into the world,
+<i>Adam</i> was put into the garden of <i>Eden</i> to keep and
+dreſs it; man was created an active creature, and
+made for work and buſineſs; and to live without,
+is contrary to the order of creation, as well to
+the order of civil ſocieties, and of religious ones, or
+churches, and even what irrational creatures do not.
+<i>But are buſy bodies</i>; tho’ they work not at all at their
+own buſineſs, yet are very buſy in other mens mat-
+ters, and have the affairs of kingdoms, and cities,
+and towns, and neighbourhoods, and churches, and
+families, upon their hands; which they thruſt them-
+ſelves into, and intermeddle with, tho’ they have
+no buſineſs at all with them: theſe wander from
+houſe to houſe, and curiouſly enquire into perſonal
+and family affairs, are tatlers, full of prate and
+talk, and, like the <i>Athenians</i>, ſpend all their time
+in telling or hearing new things; and they alſo ſpeak
+things which they ſhould not; they carry tales from
+one to another, and privately whiſper things to the
+diſadvantage of their fellow-creatures and chriſtians,
+and backbite and ſlander them. Theſe are the
+peſts of nations and neighbourhoods, the plagues of
+churches, and the ſcandal of human nature; ſee
+1 <i>Tim.</i> v. 13. 1 <i>Pet.</i> iv. 15.
+Ver. 12. <i>Now them that are ſuch</i>, &c.] For this
+was not the caſe and character of them all. Did
+ſuch practices generally obtain, no community,
+civil or religious, could ſubſiſt. And the Apoſtle
+wiſely diſtinguiſhes them from others, that the in-
+nocent might not be involved in the charge. <i>We</i>
+<i>command and exhort by our Lord Jeſus Chriſt</i>; uſing
+both authority and intreaty, taking every way to
+reclaim them, commanding in the name of Chriſt,
+and beſeeching for the ſake of Chriſt, <i>that with</i>
+<i>quietneſs they work</i>; with their own hands, at their
+proper callings, and ſo ſupport themſelves, provide
+for their families, and have ſomething to give to
+them that are in need; by which means they will
+live peaceable and quiet lives, in godlineſs and ho-
+neſty, and not diſturb the peace of neighbourhoods,
+churches, and families: <i>and eat their own bread</i>;
+got by their own labour, and bought with their
+money, and not the bread of others, or that of
+idleneſs.
+Ver. 13. <i>But ye, brethren</i>, &c.] The reſt of the
+members of the church, who were diligent and in-
+#catch duſtrious
+#sig 2
+#notes
+p | Hilchot Mattanot Anayim, c. 10. §. 18.
+q | Bereſhit Rabba, §. 14. fol. 13. 1. Echa Rabbati, fol. 48. 4. & Midraſh Kohelet, fol. 65. 4.
+r | T. Bab. Avoda Zara, fol. 3. 1.
+
+#page 253 f253
+#head Ch. iii. ꝟ. 14—17. II. <i>THESSALONIANS.</i> 253
+#block a
+duſtrious in their callings, minded their own buſi-
+neſs, and did not trouble themſelves with other
+mens matters, took care of themſelves, and their
+families, and were beneficent to others: <i>be not weary</i>
+<i>in well doing</i>; which may be underſtood generally
+of all well doing, or of doing of every good work;
+which is well done when done according to the will
+of God, in faith, and from a principle of love, and
+in the name and ſtrength of Chriſt, and with a
+view to the glory of God: or particularly of acts of
+beneficence to the poor; for tho’ the idle and lazy
+ſhould not be relieved, yet the helpleſs poor ſhould
+not be neglected. This the Apoſtle obſerves, leſt
+covetous perſons ſhould make a handle of this, and
+with-hold their hands from diſtributing to any, un-
+der a notion of their being idle and diſorderly; or
+leſt the ſaints ſhould be tired, and become weary
+of doing acts of charity thro’ the ingratitude, mo-
+roſeneſs, and ill manners of poor people; ſee <i>Gal.</i>
+vi. 9.
+Ver. 14. <i>And if any man obey not our word</i>, &c.]
+Of command, to work quietly, and eat his own
+bread, now ſignified <i>by this epiſtle</i>, particularly in
+ver. 12. <i>note that man</i>; ſome read this clauſe in
+connexion with the preceding phraſe, <i>by this epiſtle</i>,
+or by an epiſtle; and ſo the <i>Ethiopic</i> verſion, <i>ſhew</i>
+or <i>ſignify him by an epiſtle</i>; that is, give us notice
+of it by an epiſtle, that we may take him under
+our cognizance, and ſeverely chaſtiſe him, accord-
+ing to the power and authority given us by Chriſt;
+but that phraſe rather belongs to the preceding
+words: and the clauſe here reſpects the notice the
+church ſhould take of ſuch a perſon; not in a
+private way, or merely by way of admonition and
+reproof, ſuch as is given before rejection from
+communion; but by the black mark of excommu-
+nication; lay him under cenſure, exclude him your
+communion, put a brand upon him as a ſcabbed
+ſheep, and ſeparate him from the flock; and ſo
+the <i>Syriac</i> verſion renders it, {he:נתפרש}, <i>let him be</i>
+<i>ſeparated</i> from you; and this ſenſe is confirmed
+by what follows, <i>and have no company with him</i>;
+as little as can be in common and civil converſa-
+tion, leſt he ſhould take encouragement from thence
+to continue in his ſin, and leſt others ſhould think
+it is connived at; and much leſs at the Lord’s table,
+or in a ſacred and religious converſation, or in a
+way of church-fellowſhip and communion: <i>that</i>
+<i>he may be aſhamed</i>; that he may have his eyes
+turned in him, as the word ſignifies, and he may
+be brought to a ſight and ſenſe of his ſin, and be
+filled with ſhame for it, and loath it, and himſelf
+on the account of it, and truly repent of it, and
+forſake it; and this is the end of excommunication,
+at leaſt one end, and a principal end of it, to re-
+cover perſons out of the ſnare of the devil, and
+return them from the error of their ways: ſo the
+<i>Jews</i> ſay{s}, “in matters of heaven (of God or
+“religion) if a man does not return privately,
+“{he:מכלימין}, they <i>put him to ſhame</i> publickly; and
+“publiſh his ſin, and reproach him to his face,
+“and deſpiſe and ſet him at nought until he re-
+“turns to do well.”
+Ver. 15. <i>Yet count him not as an enemy</i>, &c.]
+As an enemy of Chriſt, and the chriſtian religion,
+as the <i>Jews</i> and pagans were; or as an enemy of all
+righteouſneſs, as <i>Elymas</i> the ſorcerer was; as one
+that has an implacable hatred to good men, and a
+perſecutor of them, and has an utter averſion to
+#block b
+them and their principles; nor deal with him in
+an hoſtile, fierce, furious, and paſſionate manner,
+as if you were ſeeking his deſtruction, and not his
+reſtoration. This ſeems to be levelled againſt the
+<i>Jews</i>, who allowed of hatred to incorrigible per-
+ſons: they ſay{t}, “an hater that is ſpoken of in
+“the law, is not of the nations of the world,
+“but of <i>Iſrael</i>; but how ſhall an <i>Iſraelite</i> hate an
+“<i>Iſraelite?</i> does not the ſcripture ſay, <i>thou ſhalt</i>
+“<i>not hate thy brother in thine heart?</i> the wiſe men
+“ſay, when a man ſees him alone, who has com-
+“mitted a tranſgreſſion, and he admoniſhes him,
+“and he does not return, lo, it is, {he:מצוה לשונאו},
+“<i>a commandment to hate him</i> until he repents and
+“turns from his wickedneſs.” <i>But admoniſh</i>, or
+<i>reprove</i> him <i>as a brother</i>; as one that has been call-
+ed a brother, and a member of the church, and who,
+tho’ criminal, has no bitterneſs in him againſt the
+church, or againſt the name of Chriſt, and the doc-
+trines of Chriſt; and therefore ſhould not be treat-
+ed in a virulent manner, but with a brotherly affec-
+tion, meekneſs, compaſſion, and tenderneſs; and
+who indeed is to be reckoned as a brother, whilſt
+the cenſure is paſſing, and the ſentence of excom-
+munication is executing on him; for till it is finiſh-
+ed, he ſtands in ſuch a relation: tho’ this alſo may
+have reſpect, as to the manner of excommunicating
+perſons, ſo to the conduct of the church to ſuch
+afterwards; who are not to neglect them, and much
+leſs to treat them as enemies, in a cruel and incom-
+paſſionate manner; but ſhould enquire, and diligently
+obſerve, what effect the ordinance of excommuni-
+cation has upon them, and renew their admoni-
+tions and friendly reproofs, if poſſible, to recover
+them.
+Ver. 16. <i>Now the Lord of peace himſelf</i>, &c.]
+The prince of peace, who is peaceable himſelf, and
+the author of peace in all his churches, and who
+requires peace, calls for it, and encourages it: <i>give</i>
+<i>you peace always by all means</i>; both a conſcience-
+peace, thro’ the blood, righteouſneſs, and ſacrifice
+of Chriſt, and faith in them, which paſſes all under-
+ſtanding, and which, when he gives, none can take
+away; and a church-peace, being freed from all
+ſuch diſorderly perſons, and their abetters, the di-
+ſturbers of it: and indeed, the way to have true
+peace and proſperity in churches, is to keep up the
+diſcipline of God’s houſe. The Apoſtle prays for
+it in faith, upon an obſervance of the rules he had
+given; he prays for conſtant and perpetual peace,
+which is greatly to be deſired; and that it might
+be had by all means, and in every way thro’ pray-
+ing, preaching, adminiſtring the ordinances, laying
+on cenſures, when neceſſary, and chriſtian conver-
+ſation. Some copies, and the <i>Vulgate Latin</i> verſion
+read, <i>in every place</i>; as well as at <i>Theſſalonica</i>. <i>The</i>
+<i>Lord</i> be <i>with you all</i>; by his preſence, to comfort
+and refreſh; by his power, to keep and preſerve;
+by his grace, to aſſiſt; and by his Spirit, to counſel,
+adviſe, and direct.
+Ver. 17. <i>The ſalutation of Paul with mine own</i>
+<i>hand</i>, &c.] In writing his Epiſtles, the body and
+ſubſtance of them, he uſed an Amanuenſis, but the
+ſalutation he wrote with his own hand: <i>which is</i>
+<i>the token in every Epiſtle</i>; by which they might be
+known to be true and genuine, and be diſtinguiſhed
+from counterfeit ones: and the rather he mentions
+this, that they might be troubled neither by word,
+nor by ſpirit, nor by epiſtle, as from them, as they
+#catch had
+#sig Vol. III. 58. S ſ ſ
+#notes
+s | Maimon. Hilch. Deyot, c. 6. §. 8.
+t | Ib. Hilchot Rotzeach, c. 13. §. 14.
+
+#page 254 f254
+#head 254 II. THESSALONIANS. Ch. iii. ꝟ. 18.
+#block a
+had been, ch. ii. 2. for it ſeems that this wicked
+practice of counterfeiting the Epiſtles of the Apo-
+ſtles, or carrying about ſpurious ones, under their
+name, began ſo early; to prevent which, the Apo-
+ſtle took this method, <i>ſo I write</i>, as follows:
+Ver. 18. <i>The grace of our Lord Jeſus Chriſt be</i>
+<i>with you all. Amen.</i>] This was the ſign or token;
+ſee the note on <i>Rom.</i> xvi. 20.
+#block b
+The ſubſcription to this Epiſtle is, <i>The ſecond</i> Epi-
+ſtle <i>to the Theſſalonians was written from Athens</i>;
+tho’ it ſeems rather to be written from <i>Corinth</i>.
+In the <i>Syriac</i> verſion it is ſaid, “the ſecond Epi-
+“ſtle to the <i>Theſſalonians</i> which is written from
+“<i>Laodicea</i> of <i>Piſidia</i>, and ſent by the hands of
+“<i>Tychicus</i>.”
+#catch A N
+#notes
