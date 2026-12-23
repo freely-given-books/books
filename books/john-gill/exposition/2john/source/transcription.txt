@@ -1,0 +1,546 @@
+# 2 John, John Gill’s Exposition. The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 619-622. As printed.
+# #page <printed page> <image>; #head, #sig, #catch = running head, signature, catchword; #block h|a|b = heading, left column, right column; one printed line per line;
+# {x} = note letter; #notes = one note per line "x | text"; long s as printed (ſ); <i> = italics; #dropcap X before the line a drop cap begins; ꝟ. = verse sign; {he:..} {grc:..} {syr:..} {ar:..} = foreign words.
+
+#page 619 f621
+#head ꝟ. 1. II. <i>J O H N.</i> 619
+#block h
+The Second Epiſtle of J O H N.
+#block a
+#dropcap T
+THOUGH this Epiſtle was called in
+queſtion and gainſaid by ſome as authentic,
+as <i>Euſebius</i> ſays{a}, yet there is no room to
+doubt of the authority of it; it was very early re-
+ceived into the canon of the ſcripture, and is cited
+as ſuch, and alſo as the Apoſtle <i>John</i>’s, by <i>Irenæus</i>{b},
+who was a diſciple of <i>Polycarp</i>, and an hearer of
+<i>Papias</i>, who were both diſciples of the Apoſtle
+<i>John</i>; nor need there be any queſtion as to his be-
+ing the author of it. <i>Euſebius</i> indeed does ſay{c},
+it was a doubt whether it was the Apoſtle <i>John</i>’s,
+or another of the ſame name; and ſome have ſince
+aſſerted, that it was written not by <i>John</i> the Evan-
+geliſt, but by <i>John</i> the preſbyter of <i>Epheſus</i>, after
+the Apoſtle; and this is thought to have ſome con-
+firmation from the author of it being called an
+#block b
+elder, or preſbyter, which is judged not ſo agree-
+able to the Apoſtle <i>John</i>; tho’ it ſhould be ob-
+ſerved, that <i>Peter</i> an Apoſtle ſtiles himſelf an elder,
+as <i>John</i> here does, 1 <i>Pet.</i> v. 1. moreover, the above
+antient writer <i>Irenæus</i>, expreſly aſcribes this Epiſtle
+to <i>John</i>, the diſciple of the Lord; and whoever
+compares ſome paſſages in this Epiſtle with the for-
+mer, particularly ver. 5, 6, 7, 9. with 1 <i>John</i> ii. 7,
+8. and iii. 23. and v. 3. and iv. 1, 2, 3. will eaſily
+conclude, from the likeneſs of ſtile and matter, that
+it is a genuine Epiſtle of the Apoſtle <i>John</i>: the de-
+ſign of which is to exhort and encourage the lady
+he writes to, to continue in the truth and faith of
+the Goſpel, and in love to God and his people, and
+to avoid falſe teachers and their doctrines.
+#block a
+#dropcap T
+THE writer of this Epiſtle deſcribes himſelf
+by his office, an <i>elder</i>, and inſcribes it to a
+certain matron, whom he ſtiles, on account of her
+honour and riches, a <i>lady</i>; and by reaſon of her
+grace, <i>elect</i>; and to her children, who, as well as
+herſelf, were the objects of the Apoſtle’s love, and
+of all that knew the truth, and that for the ſake of
+it, which was common to them all, ver. 1, 2. the
+ſalutation follows, ver. 3. and then a congratulation
+of the lady, that ſome of her chiidren walked in the
+ſame path of truth with herſelf, ver. 4. and next an ex-
+hortation to brotherly love, which is the command-
+ment from the beginning; the evidence of which
+love is walking according to that, and every other
+command of God, ver. 5, 6. and the rather this
+ſhould be cloſely attended to, ſince many deceivers,
+who were no other than antichriſt, had got into
+the world, who did not own that Chriſt was come
+in the fleſh; wherefore it became thoſe that were
+concerned for his name and glory, as well as their
+own intereſt, to take heed leſt what was wrought
+ſhould be loſt, and ſo a full reward be not received,
+ver. 7, 8. and then a deſcription of theſe deceivers
+and falſe teachers is given; that they are tranſgreſſors
+of the rule of God’s word, abide not in the doctrine
+of Chriſt, and ſo have not God, any intereſt in him;
+whereas he that abides in the doctrine of Chriſt, has
+an intereſt both in the Father and in the Son, ver. 9.
+wherefore the Apoſtle gives advice to the lady how
+to behave towards ſuch; not to receive them into
+her houſe, nor wiſh them ſucceſs, ſince ſo to do,
+would be to join with them in their evil deeds, ver.
+10, 11. and then he excuſes the ſhortneſs of his
+letter, tho’ he had many things to write unto her,
+yet would not, becauſe he hoped ſhortly to viſit her,
+and then would perſonally relate what he had to
+communicate to their mutual joy, ver. 12. and cloſes
+the Epiſtle with the ſalutation of her ſiſter’s children
+to her, ver. 13.
+Ver. 1. <i>The elder unto the elect lady and her chil-</i>
+<i>dren</i>, &c.] By the <i>elder</i> is meant the writer of this
+Epiſtle, the Apoſtle <i>John</i>, who ſo calls himſelf either
+on account of his age, he being now near an hun-
+dred years of age, having out-lived all the Apoſtles;
+or on account of his office, being a biſhop or over-
+ſeer, not only of the church at <i>Epheſus</i>, but of all
+the <i>Aſiatic</i> churches, which is the ſame with an elder;
+nor is this incompatible with his being an Apoſtle;
+#block b
+ſee 1 <i>Pet.</i> v. 1. <i>the elect lady</i> is the perſon he writes
+unto; by whom is deſigned not the church of
+Chriſt, ſince ſuch a way of ſpeaking is unuſual;
+and beſides, he ſpeaks of coming to ſee her face to
+face, and of the children of her elect ſiſter; but
+ſome particular perſon, ſome rich, as well as gra-
+cious woman of <i>John</i>’s acquaintance; and theſe
+words, <i>elect lady</i>, are neither of them proper names
+of the perſon: ſome think that the word <i>Kyria</i>,
+rendered <i>lady</i>, was the name of the perſon, as <i>Do-</i>
+<i>mina</i> with the <i>Romans</i>, and anſwers to the <i>Hebrew</i>
+word <i>Martha</i>; for as {he:מר}, <i>Mar</i>; ſignifies <i>lord</i>, ſo
+{he:מרתא}, <i>Martha, lady</i>; and then the inſcription
+runs, <i>to the choice</i> or <i>excellent Martha</i>; and the
+<i>Syriac</i> and <i>Arabic</i> verſions read, <i>to the elect Kyria</i>:
+and others think that the word rendered elect is a
+proper name, and that this perſon’s name was <i>Electa</i>,
+as <i>Electus</i>{d} is a man’s name; and then it muſt read
+thus, <i>to the lady Electa</i>; but her ſiſter alſo is ſo
+called, and it can hardly be thought that two ſiſters
+ſhould be both of a name; neither of them are pro-
+per names, but characters and titles of reſpect and
+honour: ſhe is called a <i>lady</i>, becauſe ſhe was a per-
+ſon of diſtinction and ſubſtance, which ſhows that
+God ſometimes calls by his grace ſome that are rich
+and noble; and alſo that titles of reſpect and honour,
+where flattery is avoided, may be lawfully given to
+perſons of dignity and wealth; ſo <i>Nazianzen</i>{e}
+calls his own mother by the ſame title; and it was
+uſual to call women by this name from fourteen
+years of age{f}: and this perſon alſo is ſaid to be <i>elect</i>;
+either becauſe ſhe was a choice, famous, and excel-
+lent perſon, not only for her birth, nobility, and
+riches, but for her virtue, grace, and good works;
+or becauſe ſhe was choſen unto eternal life and ſal-
+vation; and which the Apoſtle might know without
+a ſpecial and divine revelation, by the Goſpel com-
+ing with power to her; by the grace that was
+wrought in her; by the faith of God’s elect, which
+ſhe appeared to have, ſeeing it worked by love;
+and which may be, and ought to be concluded in a
+judgment of charity, of every one that profeſſes
+faith in Chriſt, and walks according to it; and this
+alſo makes it appear that election is of particular
+perſons, and not of nations, communities, and
+churches, as ſuch; nor is it unuſual to ſalute ſingle
+perſons under this character; ſee <i>Rom.</i> xvi. 13. this
+Epiſtle is inſcribed not only to this lady, but alſo to
+<i>her children</i>; who were not infants, but grown up, and
+#catch had
+#sig 1
+#notes
+a | Eccleſ. Hiſt. l. 3. c. 24.
+b | Adv. Hæreſ. l. 1. c. 13. & l. 3. c. 18.
+c | Ib c 25.
+d | Herodian. Hiſt. l. 1. c. 51, 52, 53, 54.
+e | Epiſt. ad Baſil. 4. p. 769. vol. 1.
+f | Epictet. Enchirid. c. 62.
+
+#page 620 f622
+#head 620 II. <i>J O H N.</i> ꝟ. 2—7.
+#block a
+had made a profeſſion of the truth, and walked in
+it, ver. 4. and both the mother and the children
+the Apoſtle repreſents as the objects of his love:
+<i>whom I love in the truth</i>; either as being in the
+truth and faith of the Goſpel; for tho’ all men are
+to be loved as men, and to be done well to, yet
+they that are of the houſhold of faith, or are in the
+faith, are in an eſpecial manner to be loved and re-
+ſpected; ſee <i>Gal.</i> vi. 10. <i>Tit.</i> iii. 15. or the ſenſe
+is, that the Apoſtle loved this lady and her chil-
+dren ſincerely and heartily, without diſſimulation;
+not in word and in tongue, but in deed and in
+truth: <i>and not I only, but alſo all they that have</i>
+<i>known the truth</i>; either the Lord Jeſus Chriſt,
+who is the truth; not with a notional knowledge,
+but with the knowledge of approbation and af-
+fection; with a fiducial and appropriating one:
+or the Goſpel, the word of truth; not with a ſpe-
+culative, but with a ſpiritual and experimental
+knowledge of it: and this is not to be underſtood
+of every individual perſon then living, which had
+ſuch a knowledge of the truth; for it can’t be rea-
+ſonably thought that every individual perſon ſhould
+know this lady and her children; but of all ſuch
+perſons who had any knowledge of them; for ſuch
+who are born again by the word of truth, love not
+only him that begat them, but all thoſe who are
+begotten of him; this ſhews in what ſenſe the word
+<i>all</i> is ſometimes taken.
+Ver. 2. <i>For the truth’s ſake which dwelleth in us</i>,
+&c.] Not for her high birth, nobility, or riches;
+but either for Chriſt’s ſake, who is the truth, and
+who dwells in the hearts of believers by faith, and
+who is the ſame that dwells in one as in another;
+and on his account it is that ſaints love one another,
+becauſe they belong to him, he is formed in them, and
+his image is enſtamped upon them; and every like
+loves its like: or for the Goſpel’s ſake, which has
+a place, and dwells in every ſaint, and is the ſame
+for matter and ſubſtance in one as in another; and
+unity of mind and judgment produces unity of af-
+fection: or for the ſake of the truth of grace, the
+inward principle of grace, which dwells in every
+regenerate perſon; a communication of the expe-
+rience of which, knits the ſaints one to another:
+<i>and ſhall be with us for ever</i>; where Chriſt enters
+and takes up his abode, from thence he never finally
+and totally departs, though he may ſometimes hide
+his face with reſpect to communion, or withdraw
+his gracious preſence; and where the Goſpel has
+once took place in the heart, and is become the en-
+grafted word, it can never be rooted out, or be re-
+moved; and where the truth of grace is, it will
+remain; it is an incorruptible ſeed, a well of living
+water, ſpringing up unto eternal life.
+Ver. 3. <i>Grace be with you, mercy and peace</i>, &c.]
+This form of ſalutation, or wiſh and prayer for the
+bleſſings mentioned, <i>from God the Father, and from</i>
+<i>the Lord Jeſus Chriſt</i>, is the ſame uſed by other
+Apoſtles; ſee 1 <i>Tim.</i> i. 2. <i>Jude</i> 2. and the note on
+<i>Rom.</i> i. 7. Only ’tis added here with reſpect to
+Chriſt, that he is <i>the Son of the Father in truth and</i>
+<i>love</i>; which is mentioned by the Apoſtle to con-
+firm the deity of Chriſt, which is plainly implied
+in wiſhing for the above things equally from him,
+as from the Father; and to oppoſe and confront
+ſome hereticks of thoſe times, who denied the true
+and proper Sonſhip of Chriſt; and therefore he
+calls him, <i>the Son of the Father</i>, the only-begotten
+of the Father; and that <i>in truth</i>, or truly and pro-
+perly, and not in a figurative and metaphorical
+ſenſe, as magiſtrates are called the Sons of God,
+and children of the moſt high, by reaſon of their
+#block b
+office; but ſo is not Chriſt, he is God’s own Son,
+in a true, proper, and natural ſenſe: and he is ſo
+<i>in love</i>; he is his well-beloved Son, his dear Son,
+the Son of his love, as he cannot otherwiſe be;
+ſince he is not only the image of him, but of the
+ſame nature, and has the ſame perfections with
+him.
+Ver. 4. <i>I rejoiced greatly that I found of thy chil-</i>
+<i>dren</i>, &c.] Not all, but ſome of them; for good
+parents have not always good children, or at leaſt
+not all of them; <i>Adam</i> had a <i>Cain, Abraham</i> an
+<i>Iſhmael</i>, and <i>Iſaac</i> an <i>Eſau</i>: God is pleaſed to ſhew
+his diſcriminating grace in tribes and families, by
+taking ſome, and leaving others: it is a great
+mercy when any are called by grace, and inſtead
+of the fathers are the children: and this was the
+caſe of ſome of the children of this elect lady, they
+were <i>walking in the truth</i>; in Chriſt, the truth, by
+faith, as they had received him; and in the truth
+of the Goſpel, as they had embraced and profeſſed
+it; they abode in it, and by it, and made a pro-
+ficiency in the knowledge of it, which may be ſig-
+nified by walking, that being a progreſſive action;
+as alſo they walked according to it, and as became
+it; and likewiſe they walked in the truth of Go-
+ſpel-worſhip, diſcipline, and ordinances: <i>as we have</i>
+<i>received a commandment from the Father</i>; and which
+has been made known by Jeſus Chriſt, as his mind
+and will. Now as it is matter of joy and gladneſs
+to godly parents, when their children walk in the
+paths of faith, truth, and holineſs, ſo it is alſo to
+miniſters of the Goſpel, as well as to the angels in
+heaven; it gives them an inward pleaſure and joy,
+and which is not only expreſſed by them, to ſuch
+children and their parents, but is alſo abundant by
+many thankſgivings unto God.
+Ver. 5. <i>And now I beſeech thee, lady</i>, &c.] Or
+<i>Kyria</i>, which word the <i>Syriac</i> and <i>Arabic</i> verſions
+retain, as if it was a proper name: the Apoſtle
+having finiſhed the inſcription, ſalutation, and con-
+gratulation in the preceding verſes, paſſes to an
+exhortation and entreaty to obſerve the command-
+ment of love to one another, which is not a new
+commandment, but what was from the beginning:
+<i>not as tho’ I wrote a new commandment</i>, &c. ſee the
+note on 1 <i>John</i> ii. 7, 8.
+Ver. 6. <i>And this is love, that we walk after his</i>
+<i>commandments</i>, &c.] By obſerving them as a rule
+of converſation, in ſo doing love is ſhown to God;
+and ſuch may expect the freſh diſcoveries of the
+love of God to them; ſee the note on 1 <i>John</i> v. 3.
+<i>this is the commandment, that as ye have heard from</i>
+<i>the beginning, ye ſhould walk in it</i>; that is, this is
+the will of God, that his people ſhould walk in the
+truth of the Goſpel, and abide by it, as they heard
+and received it at their firſt converſion, from the
+mouths of the Apoſtles, or other faithful miniſters
+of the word; a reaſon for which is given in the next
+verſe.
+Ver. 7. <i>For many deceivers are entred into the world</i>,
+&c.] By whom are meant falſe teachers, who are
+deſcribed by their quality, <i>deceivers</i>, deceitful work-
+ers, pretending to be miniſters of Chriſt, to have
+a value for truth, a love for ſouls, and a view
+to the glory of God, but lie in wait to deceive, and
+handle the word of God deceitfully; and by their
+quantity or number <i>many</i>, and ſo likely to do much
+miſchief; and by the place where they were, they
+were <i>entred into the world</i>; or <i>gone out into the world</i>,
+as the <i>Alexandrian</i> copy and ſome others, and the
+<i>Vulgate Latin</i> and <i>Syriac</i> verſions, read, as in 1 <i>John</i>
+iv. 1. ſee the note there; and by their tenet, <i>who</i>
+<i>confeſs not that Jeſus Chriſt is come in the fleſh</i>; theſe
+#catch were
+#sig 1
+#notes
+
+#page 621 f623
+#head ꝟ. 8, 9. II. <i>J O H N.</i> 621
+#block a
+were not the <i>Jews</i> who denied that Jeſus was the
+Chriſt, tho’ they would not allow that Chriſt was
+come in the fleſh; but theſe were ſome who bore the
+chriſtian name, and profeſſed to believe in Jeſus
+Chriſt, but would not own, that he was really in-
+carnate, or aſſumed a true human nature, only in
+appearance; and denied that he took true and real
+fleſh of the virgin, but only ſeemed to do ſo; and
+theſe are confuted by the Apoſtle, 1 <i>John</i> i. 1. and
+upon every one of theſe he juſtly fixes the following
+character. <i>This is a deceiver and an antichriſt</i>; one
+of the deceivers that were come into the world, and
+one of the antichriſts that were already in it; and who
+were the fore-runners of the man of ſin, and in
+whom the myſtery of iniquity already began to
+work; for antichriſt does not deſign any one parti-
+cular individual perſon, but a ſett of men, that are
+contrary to Chriſt and oppoſers of him.
+Ver. 8. <i>Look to yourſelves</i>, &c.] This is an ex-
+hortation to the elect lady, and her children, to look
+about them, and take care of themſelves, and be-
+ware of theſe deceivers, and their doctrines: <i>that</i>
+<i>we loſe not thoſe things which we have wrought</i>; or
+as the <i>Alexandrian</i> copy, and many other copies,
+and the <i>Vulgate Latin, Syriac</i>, and <i>Ethiopic</i> verſions
+read, <i>that ye loſe not thoſe things which ye have</i>
+<i>wrought</i>; in embracing the Goſpel, making a pro-
+feſſion of it, walking in it, ſhewing a zeal, and con-
+tending for it, expreſſing a love both by words and
+actions to the miniſters of it, and ſuffering much
+reproach on the account of it; all which would be
+loſt, and in vain, ſhould they at laſt drop the Goſ-
+pel, and embrace the errors of the wicked; ſee <i>Gal.</i>
+iii. 4. Moreover, ſuch who don’t go ſuch lengths,
+as to let go the head, Chriſt, but retain him as the
+foundation, and the fundamental doctrines of the
+Goſpel, yet, among many precious things, may
+lay much rubbiſh on this foundation; and there-
+fore ſhould take heed, what they build upon it,
+ſince, tho’ they themſelves may be ſaved, their
+works may be deſtroyed, and ſo they ſuffer loſs;
+ſee 1 <i>Cor.</i> iii. 11—15. and if we read the words,
+<i>that we loſe not—which we have wrought</i>; the ſenſe
+is the ſame, it being only a figure which <i>Rhetoricians</i>
+call communion, and it is frequently uſed when a
+common duty is exhorted to; ſee 1 <i>John</i> ii. 28.
+2 <i>John</i> 5. unleſs it ſhould be thought, that this has a
+peculiar reference to the miniſters of the Goſpel, as
+it may: for tho’ the Goſpel preached by them can
+never be loſt, being the everlaſting Goſpel, and the
+word which abides for ever; yet it may be received
+in vain, and perſons may fall from it, and imbibe
+error, and ſo the labour of Chriſt’s faithful miniſ-
+ters may be ſo far in vain, and loſt; and likewiſe,
+many ſouls whom they have thought they have gained
+to Chriſt, and that they have been inſtruments of
+working upon them for good, and have hoped they
+would be their joy and crown of rejoicing another
+day; when ſuch are carried away by deceivers,
+fall off from the truth, miniſters of the word loſe
+what they thought they had wrought, which muſt
+give them great concern; and this is improved
+by the Apoſtle into a reaſon and argument, why
+the perſons he wrote to, ſhould beware of ſeducers
+and their errors: <i>but that we receive a full reward</i>;
+in heaven, and which itſelf is called the recompence
+of reward, and the reward of the inheritance; not
+that this is a reward of debt due to the works of men,
+which are not rewardable in themſelves; for they
+are ſuch as are due to God before they are perform-
+ed; and when they are done, they are not profitable
+#block b
+to him, nothing is given to him, or received by
+him; when all is done, that can be done, men are
+unprofitable ſervants; but this is a reward of grace,
+God has of his own grace, promiſed it to thoſe who
+love and ſerve him; and becauſe it will be given
+them of his grace, after their work is over, as wages
+are given to a ſervant when he has done his work,
+it goes by this name: and whereas it is ſaid to be
+a <i>full</i> one, the meaning is not as if it was different
+to different perſons, for there is but one recompence
+of reward, or reward of the inheritance common to
+all the ſaints; or, as if it might be incompleat in
+ſome; it only ſignifies a large and exceeding great
+reward; ſee <i>Gen.</i> xv. 1. and <i>Ruth</i> ii. 12. in which
+laſt place the ſame phraſe is uſed, as here; and
+where the <i>Septuagint</i> interpreters uſe the ſame words
+as here; and which is thus paraphraſed by the <i>Tar-</i>
+<i>gumiſt</i>, “the Lord give thee a good recompence
+“in this world for thy good work, and let thy re-
+“ward be, {he:שלימא}, <i>full</i>, or <i>perfect</i>, in the world
+“to come.” And the <i>Jews</i>{g} often ſpeak of a full
+reward, and an equal one, to be received hereafter.
+Perhaps regard is here had particularly to the miniſ-
+ters of the Goſpel, who have their reward in part
+here, for the workman is worthy of his reward, and
+they will have it in full hereafter. Moreover, the
+Apoſtle might here be concerned, that he, and
+every faithful miniſter, might have their full num-
+ber, they expected, that none may be miſſing, and
+which he may call a full reward: tho’ the above co-
+pies and verſions read here, as before, <i>ye</i>, and not
+<i>we</i>.
+Ver. 9. <i>Whoſoever tranſgreſſeth</i>, &c.] Not the
+law of God, of which every one is a tranſgreſſor,
+and that daily, in thought, word, or deed; but who
+paſſes over the rule and ſtandard of doctrine, the
+word of God, and will not adhere to that, nor walk
+according to it, but rejects and deſpiſes that rule:
+<i>and abideth not in the doctrine of Chriſt</i>; which he re-
+ceived from his Father, and delivered to his Apoſ-
+tles, and of which he is the ſum and ſubſtance; the
+doctrine which is concerning his perſon as the Son of
+God, and as truly God, and the union of the two
+natures, divine and human, in his one perſon; and
+concerning his offices, as the mediator, ſurety, and
+meſſenger of the covenant, and as the prophet,
+prieſt, and king of his church; and concerning his
+incarnation, obedience, ſufferings, death, reſurrec-
+tion from the dead, aſcenſion to heaven, ſeſſion at
+God’s right hand, interceſſion for his people, and
+ſecond coming to judgment; concerning peace and
+pardon by his blood, atonement by his ſacrifice,
+juſtification by his righteouſneſs, and compleat ſal-
+vation by him: this is, {he:תלמודו של מלך המשיח},
+<i>the doctrine of the king Meſſiah</i>, or the <i>Meſſiah</i>’s <i>Tal-</i>
+<i>mud</i>{h}, to uſe the <i>Jewiſh</i> phraſe, and which agrees
+with <i>John</i>’s. Now, whoever has embraced and
+profeſſed this doctrine, but errs concerning it, and
+rejects it, and abides not in it, as ſatan abode not
+in the truth, appears to be of him: <i>hath not God</i>;
+for his father, but the devil, the father of lyes; he
+has no true knowledge of God, for there is none
+but in Chriſt, whoſe doctrine ſuch an one has denied;
+nor has he, nor can he, have communion with him,
+nor any intereſt in him. <i>He that abideth in the doc-</i>
+<i>trine of Chriſt</i>; as he hath received and profeſſed it;
+neither can any thing remove him from it, not the
+arguments of falſe teachers, nor the reproaches and
+perſecutions of men, or the ſnares and allurements
+of the world: <i>he hath both the Father and the Son</i>;
+he has an intereſt in them both, and has knowledge
+#catch of
+#sig Vol. III. 7Q. 7 S
+#sig 4
+#notes
+g | Targum on Eccl. i. 3. & ii. 11. & Midraſh Kohelet, fol. 72. 4.
+h | Bereſhit Rabba, §. 98. fol. 85. 3.
+
+#page 622 f624
+#head 622 III. <i>J O H N.</i> ꝟ. 1.
+#block a
+of each of them, and fellowſhip with them, The
+<i>Alexandrian</i> copy, and the <i>Vulgate Latin</i> verſion,
+leave out the phraſe, <i>of Chriſt</i>, in the preceding
+clauſe, and only read, <i>in the doctrine</i>; and the <i>Syriac</i>
+verſion, <i>in his doctrine</i>; the ſenſe is the ſame.
+Ver. 10. <i>If there come any unto you</i>, &c.] Under the
+character of a preacher: <i>and bring not this doctrine</i>;
+or does not preach the doctrine of Chriſt, as before
+explained, but deſpiſes it, and preaches a contrary
+one: <i>receive him not into</i> your <i>houſe</i>; neither into
+the houſe of God, ſuffer him not to preach there;
+nor into your own houſe, give him no entertain-
+ment there: falſe teachers always tried to creep into
+houſes, where they ſerved their own turn every way,
+both by feeding their bellies, and ſpreading their
+pernicious doctrines; and therefore ſuch ſhould
+be avoided, both publickly and privately; their
+miniſtry ſhould not be attended on in the church,
+or houſe of God; and they ſhould not be entertained
+in private houſes, and much leſs careſſed: <i>neither</i>
+<i>bid him God ſpeed</i>; or give him the uſual civil form
+of ſalutation, as a good day to you, all hail, all
+health, and proſperity attend you, the Lord be with
+you, and the like. The word uſed by the <i>Jews</i>
+was, {he:אישר}, which ſignifies <i>happineſs</i>; ſo it is ſaid{i},
+what do they ſalute with? {he:אישר}, <i>God ſpeed</i>; which
+was forbidden to ſay to one that was plowing in the
+ſeventh year. The meaning is, that with ſuch no
+familiar converſation ſhould be had, leſt any encou-
+ragement ſhould be given them; or it ſhould induce
+a ſuſpicion in the minds of other ſaints, that they
+are in the ſame ſentiments; or it ſhould tend to
+make others think favourably of them, and be a
+ſnare, and a ſtumbling-block to weak chriſtians.
+Ver. 11. <i>For he that biddeth him God ſpeed</i>, &c.]
+Wiſhes him well, and ſucceſs in his miniſtry, or in
+a friendly and familiar way, converſes with him:
+<i>is partaker of his evil deeds</i>; he has fellowſhip with
+him, inſtead of reproving or ſhunning him, as he
+ought; he is an abettor of him in his principles, and
+ſo far joins in the propagation of them, and helps
+#block b
+to ſpread them, and gives too much reaſon to think
+he is one with him in them.
+Ver. 12. <i>Having many things to write unto you</i>,
+&c.] Either on a civil, or on a religious account,
+concerning the ſtate of the churches of <i>Aſia</i>, and
+particularly <i>Epheſus</i>, and of private families and
+perſons, and concerning the truths and doctrines of
+the Goſpel; not that he had any new one, or any
+other than what they had heard from the beginning,
+to communicate to them, by word of mouth, for
+this he denies, ver. 5, 6. wherefore this makes no-
+thing for the unwritten traditions of the <i>Papiſts</i>, and
+as if the ſcriptures did not contain the whole of doc-
+trine and of the will of God. <i>I would not write with</i>
+<i>paper and ink</i>; any more than what was written: <i>but</i>
+<i>I truſt to come unto you</i>; where they were, but where
+that was is not known; very likely in ſome parts of
+<i>Aſia</i>, and it may be, not far from <i>Epheſus</i>, ſince any
+long journey would not have been fit for the Apoſtle
+to have taken in this his old age: <i>and ſpeak face to</i>
+<i>face</i>; that is, freely and familiarly converſe together
+about things omitted in this Epiſtle: <i>that our joy</i>
+<i>may be full</i>; in ſeeing one another’s faces, and thro’
+hearing the things that may be talked of; and ſince
+the converſation would doubtleſs turn on divine and
+evangelic things, ſo fulneſs, or a large meaſure of
+ſpiritual joy, may be here intended. Inſtead of <i>our</i>
+<i>joy</i>, the <i>Alexandrian</i> copy, and ſome others, and
+the <i>Vulgate Latin</i>, and the <i>Ethiopic</i> verſions, read,
+<i>your joy.</i>
+Ver. 13. <i>The children of thy elect ſiſter greet thee.</i>
+<i>Amen.</i>] Not the members of a ſiſter-church, as
+ſome think; but the children of one who was the
+ſiſter of this lady, according to the fleſh; and who,
+as ſhe, was either a very famous and excellent per-
+ſon, or rather one choſen of God likewiſe unto
+eternal life, and ſalvation; and whoſe children alſo
+were walking in the truth, and here ſend their chri-
+ſtian ſalutation to their aunt; very likely thoſe ſiſters
+children lived at <i>Epheſus</i>, where <i>John</i> reſided.
+#notes
+i | T. Hieroſ. Sheviith, fol. 35. 2. Vid. Taanith, fol. 64. 2.
