@@ -2,8 +2,8 @@
 
 | kind | count |
 | --- | --- |
+| spelling | 15 |
 | emendation | 5 |
-| spelling | 5 |
 | punctuation | 2 |
 | case | 1 |
 
@@ -26,6 +26,10 @@
 
 ## spelling
 
+- embassador → ambassador (×3)
+- hereticks → heretics (×3)
+- publick → public (×3)
+- cloaths → clothes
 - conferr’d → conferred
 - partion → partition
 - righteousuess → righteousness

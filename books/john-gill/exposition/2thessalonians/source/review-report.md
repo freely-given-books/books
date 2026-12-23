@@ -2,9 +2,9 @@
 
 | kind | count |
 | --- | --- |
+| spelling | 3 |
 | case | 2 |
 | emendation | 2 |
-| spelling | 1 |
 
 ## emendation
 
@@ -18,5 +18,6 @@
 
 ## spelling
 
+- publick → public (×2)
 - spirtual → spiritual
 

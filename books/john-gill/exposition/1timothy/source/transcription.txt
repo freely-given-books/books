@@ -1,6 +1,6 @@
 # 1 Timothy, John Gill’s Exposition. The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 255-297. As printed.
-# #page <printed page> <image>; #head, #sig, #catch = running head, signature, catchword; #block h|a|b = heading, left column, right column; one printed line per line;
-# {x} = note letter; #notes = one note per line "x | text"; long s as printed (ſ); <i> = italics; #dropcap X before the line a drop cap begins; ꝟ. = verse sign; {he:..} {grc:..} {syr:..} {ar:..} = foreign words.
+# Format as jude/orig.final.txt: #page <printed> <frame>; #head/#sig/#catch = furniture; #block h|a|b; printed lines; {x} = note marker;
+# #notes = one note per line 'x | text'; long s as printed (ſ); italics marked <i>..</i>; #dropcap X before the line a drop cap begins;
 
 #page 255 f255
 #head [ 255 ]
@@ -1881,7 +1881,7 @@ and ſtanding in the middle between the dead and
 the living, and between God and men. The <i>Ethi-</i>
 <i>opic</i> verſion here renders it, <i>there is one elect of</i>
 <i>God</i>; which is one of the characters of the Meſſiah,
-<i>If.</i> xlii. 1.
+<i>Iſ.</i> xlii. 1.
 Ver. 6. <i>Who gave himſelf a ranſom for all,</i> &c.]
 What the mediator gave as a ranſom for men is
 <i>himſelf,</i> his body and his ſoul, which were both
@@ -2032,7 +2032,7 @@ lifting up of hands without prayer. And theſe
 hands muſt be holy and pure; there muſt be purity
 of heart, and cleanneſs of hands, or a freedom
 from any governing ſin, which renders prayer un-
-acceptable unto God; ſee <i>If.</i> i. 15, 16. The Apo-
+acceptable unto God; ſee <i>Iſ.</i> i. 15, 16. The Apo-
 ſtle alludes to a cuſtom of the <i>Jews,</i> who always
 uſed to waſh their hands before prayer; ſee <i>Judith</i>
 xii. 7, 8. So it is ſaid{h} of the <i>Septuagint</i> interpre-
@@ -4219,7 +4219,7 @@ of long ſtanding in the church: this muſt be under-
 ſtood of leſſer crimes, and not of atrocious and fla-
 gitious ones, obſtinately continued in, to the great
 ſcandal of religion, and diſhonour of the Goſpel;
-for then ſeverer methods muſt be uſed; ſee <i>If.</i> lxv.
+for then ſeverer methods muſt be uſed; ſee <i>Iſ.</i> lxv.
 20. But tho' this is the ſenſe of the paſſage, yet
 the argument from hence is ſtrong, that if an elder
 in years, a private member, who is ancient, and in

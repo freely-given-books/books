@@ -54,3 +54,6 @@ SPELLING.update(dict(x.split(">") for x in """battel>battle battels>battles syco
  ministring>ministering incontestible>incontestable inlightened>enlightened matts>mats antedote>antidote oaker>ochre plaistered>plastered potsheard>potsherd potsheards>potsherds rhiming>rhyming
  rapin>rapine streighten>straiten streightened>straitened streightens>straitens streights>straits cloaths>clothes offsprey>osprey evenesses>evennesses extracter>extractor champain>champaign
  casia>cassia drinesses>drynesses denuntiations>denunciations burthens>burdens burthen>burden cloke>cloak beckning>beckoning becken>beckon avaritious>avaricious embassadors>ambassadors embassador>ambassador embassage>embassy enflamed>inflamed grashoppers>grasshoppers grashopper>grasshopper ideots>idiots incircled>encircled inclosure>enclosure indearing>endearing lightned>lightened musick>music plaister>plaster schismaticks>schismatics hereticks>heretics watry>watery physick>physic publick>public hobling>hobbling yern>yearn yerned>yearned yerning>yearning archbishoprick>archbishopric bishoprick>bishopric""".split()))
+
+# the house style for Scripture references ("Rom. x. 16." -> "Rom 10:16"), put on as the last step of the build
+REFSTYLE = {"chains": True, "here": "Isaiah"}

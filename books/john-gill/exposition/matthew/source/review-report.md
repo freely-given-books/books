@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 165 |
+| spelling | 264 |
 | emendation | 46 |
 | case | 8 |
 | note | 5 |
@@ -77,6 +77,9 @@
 
 ## spelling
 
+- publick → public (×66)
+- cloaths → clothes (×21)
+- hereticks → heretics (×11)
 - referr’d → referred (×11)
 - stripp’d → stripped (×4)
 - Pharoah → Pharaoh (×3)
@@ -103,6 +106,7 @@
 - Jerusulem → Jerusalem
 - Kokelet → Kohelet
 - Martanot → Mattanot
+- Musick → Music
 - Porphiry → Porphyry
 - Rhensurd → Rhenferd
 - Shylchan → Shulchan

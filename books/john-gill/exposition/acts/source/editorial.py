@@ -39,3 +39,6 @@ SPELLING = {"sleight": "sleight", "vates": "vates", "unrighteousnesses": "unrigh
 SPELLING.update({w: w.capitalize() for w in "acte argonautes briges cale cataractes chares danae doe dynastes euarestus gades iera ion isidore littorales orationes myrrhe saches salmone sandes hillell".split()})
 SPELLING.update({"cv": "cv", "carcases": "carcases"})  # P9: names of Acts; Psalm cv.
 KEEP_DOUBLED_ETH = True   # committeth, untie, Joses stay (colophon, 12-21); on for every new book
+
+# the house style for Scripture references ("Rom. x. 16." -> "Rom 10:16"), put on as the last step of the build
+REFSTYLE = {"chains": True, "here": "Acts"}

@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 9 |
+| spelling | 17 |
 | emendation | 3 |
 | note moved | 1 |
 | case | 1 |
@@ -19,11 +19,14 @@
 
 ## spelling
 
+- publick → public (×6)
 - Timcthy → Timothy
 - acceptble → acceptable
 - car → care
+- cloaths → clothes
 - depised → despised
 - eand → and
+- hereticks → heretics
 - incorrupness → incorruptness
 - ner → nor
 - qualilified → qualified

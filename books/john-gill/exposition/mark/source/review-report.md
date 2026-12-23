@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 20 |
+| spelling | 47 |
 | emendation | 6 |
 | spacing | 2 |
 | case | 2 |
@@ -23,6 +23,8 @@
 
 ## spelling
 
+- publick → public (×17)
+- cloaths → clothes (×9)
 - referr’d → referred (×2)
 - Tiberias → Tiberius
 - aobve → above
@@ -36,6 +38,7 @@
 - gracc → grace
 - mornning → morning
 - peforms → performs
+- physick → physic
 - posfession → possession
 - preferr’d → preferred
 - profess’d → professed

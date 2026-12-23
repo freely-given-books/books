@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 12 |
+| spelling | 18 |
 | emendation | 5 |
 | spacing | 2 |
 
@@ -16,7 +16,10 @@
 
 ## spelling
 
+- hereticks → heretics (×3)
+- publick → public (×2)
 - Gosspel → Gospel
+- cloaths → clothes
 - conder → consider
 - cur → our
 - goverment → government

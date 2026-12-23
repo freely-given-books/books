@@ -43,3 +43,6 @@ KEEP_DOUBLED_ETH = True   # committeth, untie, Joses stay (colophon, 12-21); on 
 
 # P20 (12-22): the second half of a word divided over a page break ("communica-/tive", "thank-/ful") is not an old spelling of its own
 SPELLING.update({"tive": "tive", "ful": "ful"})
+
+# the house style for Scripture references ("Rom. x. 16." -> "Rom 10:16"), put on as the last step of the build
+REFSTYLE = {"chains": True, "here": "1 Peter"}

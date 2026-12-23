@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 15 |
+| spelling | 23 |
 | emendation | 4 |
 
 ## emendation
@@ -14,9 +14,12 @@
 
 ## spelling
 
+- publick → public (×5)
+- hereticks → heretics (×2)
 - Abor → Abot
 - apparrel → apparel
 - bullwarks → bulwarks
+- cloke → cloak
 - contibute → contribute
 - discourged → discouraged
 - end → and

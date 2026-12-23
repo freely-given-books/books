@@ -3,7 +3,7 @@
 | kind | count |
 | --- | --- |
 | skipped | 85 |
-| spelling | 4 |
+| spelling | 5 |
 | italic | 1 |
 | emendation | 1 |
 
@@ -105,4 +105,5 @@
 - cotinue → continue
 - handerchief → handkerchief
 - prineipal → principal
+- stilness → stillness
 

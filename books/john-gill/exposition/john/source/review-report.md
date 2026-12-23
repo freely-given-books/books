@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 67 |
+| spelling | 120 |
 | emendation | 18 |
 | case | 3 |
 | punctuation | 2 |
@@ -46,13 +46,19 @@
 
 ## spelling
 
+- publick → public (×29)
+- cloaths → clothes (×6)
 - referr’d → referred (×5)
+- inclosure → enclosure (×4)
 - belong’d → belonged (×3)
+- plaister → plaster (×3)
 - whatsover → whatsoever (×3)
 - begining → beginning (×2)
+- embassador → ambassador (×2)
 - whosover → whosoever (×2)
 - Commment → Comment
 - Evaneglist → Evangelist
+- Hereticks → Heretics
 - Maimnon → Maimon
 - Messiah → Messiahship
 - Messiaship → Messiahship
@@ -64,16 +70,24 @@
 - an → and
 - appearances → appearance
 - be → been
+- becken → beckon
+- beckning → beckoning
 - beter → better
 - blindess → blindness
+- burthen → burden
 - call’d → called
+- cloke → cloak
 - cuting → cutting
 - damp’d → damped
 - display’d → displayed
 - disrepect → disrespect
 - dropp’d → dropped
+- enflamed → inflamed
 - excommunition → excommunication
 - explain’d → explained
+- hereticks → heretics
+- ideots → idiots
+- indearing → endearing
 - infirmites → infirmities
 - inlaw → in-law
 - inteprets → interprets

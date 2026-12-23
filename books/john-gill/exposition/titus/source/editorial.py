@@ -36,3 +36,6 @@ if not getattr(_m.auto_reg, "_gill_roman", False):
 # P4 (12-21): Latin "vates" is not "vats"; Gill's plural "unrighteousnesses" stays plural.
 SPELLING = {"sleight": "sleight", "vates": "vates", "unrighteousnesses": "unrighteousnesses"}
 KEEP_DOUBLED_ETH = True   # committeth, untie, Joses stay (colophon, 12-21); on for every new book
+
+# the house style for Scripture references ("Rom. x. 16." -> "Rom 10:16"), put on as the last step of the build
+REFSTYLE = {"chains": True, "here": "Titus"}

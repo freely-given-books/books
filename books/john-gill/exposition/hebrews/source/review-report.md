@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 48 |
+| spelling | 60 |
 | emendation | 13 |
 | note moved | 1 |
 | grammar | 1 |
@@ -29,6 +29,7 @@
 
 ## spelling
 
+- publick → public (×7)
 - Pharoah → Pharaoh (×5)
 - priestood → priesthood (×4)
 - preferr’d → preferred (×3)
@@ -44,13 +45,17 @@
 - accquainted → acquainted
 - baptsm → baptism
 - bid → hid
+- bishoprick → bishopric
 - book → books
+- burthen → burden
 - ccncerning → concerning
 - continne → continue
 - convicton → conviction
 - encouragemnt → encouragement
 - enunch → eunuch
+- faln → fallen
 - godly → goodly
+- hereticks → heretics
 - perfecty → perfectly
 - prejudical → prejudicial
 - proble → probable
@@ -63,6 +68,7 @@
 - then → than
 - they → he
 - viligance → vigilance
+- watry → watery
 - whatsover → whatsoever
 - wotks → works
 - Şahid → Sahid

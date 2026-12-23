@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 15 |
+| spelling | 18 |
 | emendation | 4 |
 | note moved | 1 |
 | grammar | 1 |
@@ -20,6 +20,7 @@
 
 ## spelling
 
+- hereticks → heretics (×2)
 - Rabbinnical → Rabbinical
 - Rellgione → Religione
 - Thaltis → Thaletis
@@ -30,6 +31,7 @@
 - genuiness → genuineness
 - gratiously → graciously
 - innundation → inundation
+- publick → public
 - referr’d → referred
 - rhetotic → rhetoric
 - rul’d → ruled
