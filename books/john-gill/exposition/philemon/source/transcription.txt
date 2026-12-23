@@ -1,0 +1,981 @@
+# Philemon, John Gill’s Exposition. The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 344-350. As printed.
+# #page <printed page> <image>; #head, #sig, #catch = running head, signature, catchword; #block h|a|b = heading, left column, right column; one printed line per line;
+# {x} = note letter; #notes = one note per line "x | text"; long s as printed (ſ); <i> = italics; #dropcap X before the line a drop cap begins; ꝟ. = verse sign; {he:..} {grc:..} {syr:..} {ar:..} = foreign words.
+
+#page 344 f344
+#head [ 344 ]
+#block h
+A N
+E X P O S I T I O N, &c.
+The Epiſtle of PAUL to PHILEMON.
+#block a
+#dropcap T
+THIS epiſtle was written by the Apoſtle
+<i>Paul</i>, when a priſoner at <i>Rome</i>, as ap-
+pears from its inſcription and ſubſcrip-
+tion; and ſeems to have been written at
+the ſame time, in the year 60, and ſent by the ſame
+hand as the epiſtle to the <i>Coloſſians</i>; ſeeing the ſame
+perſons were with the Apoſtle at the writing of
+both, and ſend their chriſtian ſalutations in the one,
+as in the other; compare ver. 23, 24. with <i>Col.</i> iv.
+10, 12, 14. and <i>Archippus</i>, the miniſter in <i>Coloſſe</i>,
+is made mention of in both, <i>Philem.</i> ver. 2. <i>Col.</i> iv.
+17. and it is very probable that <i>Philemon</i>, to whom
+it was written, was a <i>Coloſſian</i>, ſince <i>Oneſimus</i>, his
+ſervant, on whoſe account, and by whom it was ſent,
+is ſaid to be one of the <i>Coloſſians</i>, Col. iv. 9. <i>Philemon</i>
+is ſaid to be one of the ſeventy Diſciples, and after-
+wards biſhop of <i>Gaza</i>; ſee the note on <i>Luke</i> x. 1.
+The occaſion of the epiſtle was this; <i>Philemon</i>’s
+ſervant, <i>Oneſimus</i>, having either embezzled his ma-
+ſter’s goods, or robbed him, ran away from him,
+and fled to <i>Rome</i>, where the Apoſtle was a priſoner
+in chains, in his own hired houſe, under the cuſ-
+tody of a ſoldier, and where he received all that
+came, and preached the Goſpel to them, <i>Acts</i> xxviii.
+30. and among thoſe that went to hear him, this
+fugitive ſervant was one, and was converted under
+his miniſtry; and who not only received the grace
+of God, but had ſuch gifts beſtowed on him as qua-
+lified him to be a preacher of the word. Now the
+Deſign of this epiſtle is to reconcile <i>Philemon</i> to his
+#block b
+ſervant, and to intreat him to receive him again, not
+only as a ſervant, but as a brother in Chriſt; and the
+moſt proper and prudent methods and arguments are
+uſed to engage him to it. The epiſtle, tho’ it is a
+familiar one, and ſhort, is very inſtructive; it
+ſhews great humility in the Apoſtle, and that he
+did not think it below him to be concerned in doing
+ſuch an office as to reconcile a maſter to his ſervant,
+and which is worthy of imitation; as alſo it teaches
+the right that maſters have over their ſervants, which
+is not loſt by their becoming chriſtians, and even
+miniſters of the Goſpel; and that recompence ſhould
+be made unto them for injuries done by them;
+it likewiſe diſplays the riches of the grace of God,
+in the converſion of ſuch a vile creature; and the
+wonderful providence of God in over-ruling that
+which was ſinful in itſelf, running away from his
+maſter, to the greateſt good, even the converſion of
+him; and is an inſtance of ſurpriſing grace: and
+from hence may be learned, that there is ſalvation
+in Chriſt for the chief of ſinners; and that the con-
+verſion of them is not to be deſpaired of. The au-
+thority of this epiſtle was not queſtioned by the an-
+tient writers, and ſtands always in their catalogues
+of the canon of the ſcripture; and <i>Marcion</i> the he-
+retick, who either rejected, or changed, or muti-
+lated the reſt of the epiſtles, could not lay his hands
+on this, becauſe of the brevity of it, as <i>Tertullian</i>{a},
+and <i>Jerom</i>{b} obſerve.
+#block a
+#dropcap T
+THIS Epiſtle has an inſcription, ſalutation,
+and preface, the ſame with others, which are
+in ver. 1, 2, 3, 4. the principal view of it is to per-
+ſuade <i>Philemon</i> to receive his ſervant <i>Oneſimus</i>; the
+arguments uſed are taken from the general charac-
+ter he had for love to the ſaints, and people of
+God, and therefore it was hoped he would act up
+to it in this inſtance, ver. 5, 6, 7. from the conſide-
+ration of the perſon who made the ſuit to him, who
+could have uſed authority, but choſe rather to in-
+treat him in love; and alſo of his age, and the
+condition in which he was, a priſoner of Jeſus
+Chriſt, ver. 8, 9. from the ſpiritual relation <i>Oneſi-</i>
+<i>mus</i> was in to the Apoſtle, who had begotten him
+in his bonds, ver. 10. from the preſent uſefulneſs
+of him, both to <i>Philemon</i> and the Apoſtle, who
+before was uſeleſs, ver. 11. from the ſtrong affec-
+#block b
+tion the Apoſtle had for him, being as his own
+bowels, ver. 12. from his unwillingneſs to do any
+thing without his conſent, tho’ he could have de-
+tained him upon the foot of equity and juſtice, to
+have ſerved him in his ſtead, ver. 13, 14. from the
+over-ruling providence of God, which had ſo or-
+dered it, that he ſhould depart from him for a
+time, that he might be received for ever, ver. 15.
+from the character under which he could now be
+received, not as a ſervant, but as a beloved brother,
+ver. 16. from the partnerſhip and aſſociation in
+which the Apoſtle and <i>Philemon</i> were, ver. 17. from
+the aſſurance he gave him of repaying him what-
+ever his ſervant owed him, and making good what-
+ever he had injured him in, ver. 18, 19. and from
+that pleaſure, delight, and refreſhment he ſhould
+have, ſhould he receive him, ver. 20. And, upon
+#catch the
+#notes
+a | Adverſ. Marcion. l. 5. c. 21,
+b | Proœm. in Philem.
+
+#page 345 f345
+#head ꝟ. 1—4. <i>PHILEMON.</i> 345
+#block a
+the whole, the Apoſtle expreſſes his confidence that
+he would grant his requeſt, obey his commands,
+and even do more than he had mentioned to him,
+ver. 21. And then gives him ſome hope of his being
+delivered from priſon, thro’ the prayers of <i>Phile-</i>
+<i>mon</i>, and others, and of ſeeing him ſhortly; and
+therefore deſires he would prepare a lodging for
+him, ver. 22. and cloſes with the ſalutations of ſe-
+veral friends to him, mentioned by name, with their
+characters, ver. 23, 24. and with his own common
+ſalutation, ver. 25.
+Ver. 1. <i>Paul a priſoner of Jeſus Chriſt</i>, &c.] Not
+made a priſoner by Chriſt, tho’ he was apprehended,
+laid hold on, and detained by Chriſt as a priſoner
+of hope, at his converſion; but this is not intended
+here: but he was a priſoner at <i>Rome</i> for the ſake of
+Chriſt, on account of profeſſing him, and preaching
+in his name; his bonds were for the ſake of the
+Goſpel of Chriſt; and therefore they are in this
+epiſtle called, the bonds of the Goſpel. He was not
+a priſoner for any capital crime, and therefore had
+no reaſon to be aſhamed of his chain, nor was he;
+but rather gloried in it, as his taking this title and
+character to himſelf, and prefixing it to this epiſtle
+ſhews; and which he chuſes to make uſe of rather
+than that of a ſervant of God, or an Apoſtle of
+Chriſt, as he elſewhere does, that he might not
+by conſtraint, or authority, but by love, move the
+pity and compaſſion of <i>Philemon</i> to grant his requeſt,
+and receive his ſervant; which, ſhould he deny,
+would be to add affliction to his bonds: and that
+this is his view in the choice of this character, is
+manifeſt from ver. 8, 9. <i>and Timothy</i> our <i>brother</i>,
+not according to the fleſh, or as being of the ſame
+country, for he was the countryman of neither of
+them; nor only on account of his being a regene-
+rate man, born of God, a child of God, and of the
+ſame family; but chiefly becauſe he was of the ſame
+function, was a miniſter of the Goſpel: him the
+Apoſtle joins with himſelf in the epiſtle, and ſo in
+the requeſt, becauſe he might be well known to
+<i>Philemon</i>, and be much reſpected by him; and to
+ſhew that they were united in this affair, and both
+deſired this favour of him; hoping that by their
+joint application it would be obtained: <i>unto Phile-</i>
+<i>mon our dearly beloved and fellow labourer</i>; the name
+of <i>Philemon</i> is <i>Greek</i>; there was a <i>Greek</i> poet of this
+name, and a <i>Greek</i> hiſtorian that <i>Pliny</i> made uſe of
+in compiling his hiſtory: there is indeed mention
+made in the <i>Jewiſh</i> writings{a}, of a <i>Rabbi</i> whoſe
+name was {he:פלימו} <i>Philemo</i>; but this our <i>Philemon</i>
+ſeems to have been an inhabitant of <i>Coloſſe</i>, and ra-
+ther to have been a <i>Gentile</i> than a <i>Jew</i>; he was a
+rich and hoſpitable man, and greatly reſpected, and
+therefore here called, <i>our dearly beloved</i>; that is,
+dearly beloved by the Apoſtle and <i>Timothy</i>, not
+only as being a believer, but as being alſo generous
+and uſeful in his ſtation, and likewiſe as he was a
+miniſter of the Goſpel; for ſo the next phraſe, <i>and</i>
+<i>fellow labourer</i>, ſeems to import; for tho’ ſuch are
+ſometimes ſaid to be labourers and fellow helpers
+with the Apoſtle, who aſſiſted in carrying on the in-
+tereſt of Chriſt, with their purſes, and prayers, and
+private converſation; yet as it is uſed in this ſame
+epiſtle, of ſuch who were in the work of the mi-
+niſtry, ver. 24. it is very probable it is ſo to be un-
+derſtood here: and now tho’ theſe expreſſions of
+affection and reſpect were without diſſimulation;
+nor were they mere compliments; yet the inten-
+tion of them was to work upon the mind of <i>Phile-</i>
+<i>mon</i>, to reconcile him to his ſervant; ſuggeſting,
+#block b
+that as he had an intereſt in the affections of the
+Apoſtle and others, this would be a means of eſta-
+bliſhing it, and would be acting agreeable to his
+character, as a miniſter of the Goſpel.
+Ver. 2. <i>And to our beloved Apphia</i>, &c.] The
+<i>Alexandrian</i> copy reads, <i>to ſiſter Apphia</i>; and the
+<i>Vulgate Latin</i> verſion, <i>to the beloved ſiſter Apphia</i>;
+for this is a woman’s name; and it is thought that
+ſhe was the wife of <i>Philemon</i>, ſince ſhe is placed
+next to him, and before <i>Archippus</i>, a miniſter of
+the word; and very prudently is ſhe wrote to, and
+juſtly commended, in order to engage her to uſe
+her intereſt with her huſband to receive his ſervant
+again, who otherwiſe might have ſtood againſt it,
+and been a very great hindrance to a reconciliation:
+this clauſe is wanting in the <i>Ethiopic</i> verſion: <i>and</i>
+<i>Archippus our fellow ſoldier</i>; that this <i>Archippus</i> was
+a preacher of the Goſpel at <i>Coloſſe</i>, is manifeſt from
+<i>Col.</i> iv. 17. wherefore the Apoſtle ſtiles him a fel-
+low ſoldier; for tho’ this character belongs to pri-
+vate chriſtians, who are enliſted as voluntiers under
+Chriſt, the captain of ſalvation, and fight under
+his banners, againſt ſin, ſatan, and the world, be-
+ing accoutred with the whole armour of God, and
+are more than conquerors through Chriſt that has
+loved them; yet it very eminently belongs to the
+miniſters of the Goſpel, who are more eſpecially
+called upon, to endure hardneſs, as good ſoldiers of
+Chriſt; to war a good warfare, to fight the good
+fight of faith; and beſides the above enemies com-
+mon to all believers, to engage with falſe teachers,
+and earneſtly contend for the faith of the Goſpel,
+that ſo it may continue with the ſaints. Now this
+man was in the ſame company, and in the ſame ſer-
+vice, engaged in the ſame common cauſe, againſt
+the ſame enemies, and under the ſame captain, and
+was expecting the ſame crown of immortality and
+glory, and therefore he calls him his fellow ſoldier;
+and he wiſely inſcribes his epiſtle to him, that he
+might make uſe of the intereſt he had in <i>Philemon</i>,
+and his wife, to bring this matter to bear, the A-
+poſtle writes about: <i>and to the church in thy houſe</i>;
+not in the houſe of <i>Archippus</i>, but in the houſe of
+<i>Philemon</i>; and deſigns not the church at <i>Coloſſe</i>, as
+tho’ it met at his houſe; but his own family, which
+for the great piety and religion which were among
+them, and for the good order and decorum in
+which they were kept, were like a church of them-
+ſelves: and here again the Apoſtle acts the wiſe
+part, in order to gain his point, by taking notice of
+them, who might ſome of them have been injured
+or affronted by <i>Oneſimus</i>, when with them; and ſo
+entertained ſome reſentment againſt him, and might
+put a bar in the way of his reception into the family
+again.
+Ver. 3. <i>Grace to you and peace from God</i>, &c.]
+Which is the ſame form of ſalutation uſed in the
+other epiſtles; ſee the note on <i>Rom.</i> i. 7. for tho’
+this epiſtle is but a very ſmall one, yet it is intro-
+duced in the ſame form as the larger epiſtles are;
+and has an inſcription in the former verſe, a ſaluta-
+tion in this, and a preface in the three following.
+Ver. 4. <i>I thank my God</i>, &c.] Meaning on ac-
+count of <i>Philemon</i>, for the grace beſtowed upon
+him, heareafter mentioned; ſee the note on <i>Rom.</i> i.
+8. <i>making mention of thee always in my prayers</i>; as
+he did of other ſaints, <i>Rom.</i> i. 9. <i>Eph.</i> i. 16. <i>Phil.</i> i.
+3, 4. <i>Col.</i> i. 3. 1 <i>Theſſ.</i> i. 2. the Apoſtle was a man
+much in prayer, frequent at the throne of grace;
+and he prayed not for himſelf only, but for all the
+ſaints, for all the churches and miniſters of the Goſ-
+pel; whom he not only bore upon his mind and
+#catch heart,
+#sig Vol. III. 61. Sſſſ
+#notes
+a | T. Bab. Sota, fol. 4. 1. & Menachot. fol. 37. 1. & Juchaſin. fol. 101. 1. 108. 1. & 159. 2.
+
+#page 346 f346
+#head 346 <i>PHILEMON.</i> ꝟ. 5—7.
+#block a
+heart, but made mention of them, it may be by
+name; however, he remembred them, and put up
+petitions, with thankſgivings for them; and ſo he
+did for <i>Philemon</i>; and which he takes notice of with
+the ſame view as before: the word, <i>always</i>, is ſo
+placed in the original text, as to be put either to
+his thanks to God, or his prayers, and may be true
+of both; the <i>Syriac</i> and <i>Arabic</i> verſions join it to
+the former; and the <i>Vulgate Latin</i>, and the <i>Ethi-</i>
+<i>opic</i> verſions place it to the latter.
+Ver. 5. <i>Hearing of thy love and faith</i>, &c.] Thoſe
+two ſpring from the free favour and love of God,
+and are the pure gifts of his grace; and therefore
+thanks are to be given for them to God; nor are
+they to be aſcribed to the power and will of man;
+they are the fruits of the ſpirit of God; and are the
+principal ingredients in ſanctification, which is en-
+tirely his work; and they are in all regenerate per-
+ſons; and are the evidences of regeneration; by
+which it is known that men are paſſed from death
+to life; and they always go together, and are in-
+ſeparable from each other: there cannot be true
+faith where love is wanting, for faith works by
+love; and there cannot be real love, where there is
+not faith; they only love the ſaints aright, who
+love them in the faith, and becauſe of it; and theſe
+graces are viſible, and to be known by their fruits,
+whereby they come to be heard of, and talked of,
+as theſe in <i>Philemon</i> were. Faith in the heart is con-
+feſſed by the mouth; and love, both to Chriſt and
+to his people, ſhews itſelf, as well as faith, in
+works of righteouſneſs. Sometimes faith is put be-
+fore love, it being a leading grace, and the great
+receiver of all the bleſſings of grace; and here love
+is placed before faith, becauſe of its being more ex-
+cellent on account of its continuance and duration;
+or there may be no deſign at all in it; but rather,
+as ſometimes one, and ſometimes another is men-
+tioned firſt, it ſhows that they are upon an equal
+foot, and both have their proper place and uſeful-
+neſs; the objects of them follow: <i>which thou haſt to-</i>
+<i>ward the Lord Jeſus, and toward all ſaints</i>; which are
+either to be conſidered as equally objects of the ſame
+grace, or as diſtinct ones; that is, either that Chriſt
+is the object both of faith and love, and the ſaints
+are the object, both of faith and love; or elſe theſe
+graces are to be diſtinguiſhed by their reſpective
+objects; as that faith is toward Chriſt, and love
+toward all the ſaints: that Chriſt is both the object
+of faith and love, is certain; nor is there any dif-
+ficulty to conſider him as ſuch; faith is equally to
+be exerciſed on him, as on God the Father; and
+he is indeed the immediate object of faith, and by
+whom men believe in God; and he is to be loved,
+and is loved by his people above all things, and at
+all times, and in ſincerity: and that the ſaints are
+the objects of the love of all truly gracious ſouls,
+is a plain caſe; but the greater difficulty is, how
+they ſhould be the objects of their faith; and yet
+there are inſtances of this, <i>Exod.</i> xiv. 31. 2 <i>Chron.</i>
+xx. 20. and indeed, true love believes all things,
+and hopes all things, 1 <i>Cor.</i> xiii. 7. But it ſeems
+better to divide theſe objects according to the dif-
+ferent graces, and to conſider faith as being to-
+wards our Lord Jeſus; which is a looking towards
+Chriſt, a moving towards him, a laying hold upon
+him, and embracing him, a ſtaying and leaning on
+him, a living upon him, and walking in him; and
+which in <i>Philemon</i> might be a ſtrong one, as well
+as unfeigned, and operative: and love may be con-
+ſidered as being toward all ſaints; for tho’ all men
+are, in a ſenſe, to be loved, and kindneſs to be
+ſhown to them, and that even to enemies, yet
+#block b
+more eſpecially the ſaints; who are ſet apart by
+God the Father, whoſe ſins are expiated by the
+blood of Chriſt, and who are internally ſanctified
+by the Spirit, and are enabled to live ſoberly and
+righteouſly: and all of theſe are the objects of love,
+whether rich or poor, greater or leſſer believers,
+of meaner or larger abilities; for they are all equally
+loved by God, redeemed by Chriſt, and regenerated
+by his Spirit; are juſtified by his righteouſneſs, are all
+the children and heirs of God, and are called in one
+hope of their calling; and love to them ſhould be
+unfeigned, fervent, active, and laborious, and as
+Chriſt has loved us; and ſuch was <i>Philemon</i>’s love,
+as well as it was univerſal: and this diſtribution of
+theſe graces to their reſpective objects, may be
+confirmed from a parallel place in <i>Col.</i> i. 4. which
+Epiſtle was written and ſent at the ſame time with
+this.
+Ver. 6. <i>That the communication of thy faith</i>, &c.]
+The grace of faith itſelf can’t be communicated
+from one to another; a believing parent can’t com-
+municate it to his children, nor a maſter to his
+ſervants, nor a miniſter to his hearers; but an ac-
+count of it, of its actings and exerciſes, of the joy
+of it, and of the peace a ſoul is filled with thro’
+believing, may be given to the mutual comfort and
+edification of ſaints; and it may be ſhewn forth to
+others by the fruits of it, works of righteouſneſs:
+but here it ſeems to deſign acts of beneficence, com-
+municating to the neceſſities of others, as flowing
+from faith; and theſe words are to be connected
+with ver. 4. as a part of the Apoſtle’s prayers, as
+what is contained in the preceding verſe is the mat-
+ter of his thankſgiving. And his prayer is, that
+ſuch a communication of good things, which ſprings
+from faith, <i>may be effectual</i>; to anſwer ſome very
+good purpoſes, the good of others, and the ſervice
+of the intereſt of Chriſt, and the glory of God; or,
+as the <i>Vulgate Latin</i> verſion reads, only by the
+change of one letter, that it <i>may be evident</i>; to
+which the <i>Syriac</i> verſion ſeems to incline, rendering
+it, that it <i>may be fruitful in works</i>; or ſhew it-
+ſelf in fruits of righteouſneſs, in works of mercy
+and kindneſs; and the Apoſtle’s ſenſe is, that it
+might be more and more ſo: <i>by the acknowledging</i>
+<i>of every good thing that is in you in Chriſt Jeſus</i>;
+the meaning is, that every good thing that is in
+the ſaints, or among them, ſhould be acknowledged
+to come to them in and through Chriſt Jeſus, in
+whom all fulneſs of grace dwells, and from whom all
+is imparted; and that every good thing that is com-
+municated, or done in faith, which is effectual to
+any good purpoſe, ſhould be owned as done by the
+grace and ſtrength of Chriſt, and be done to his
+ſaints, as if done to himſelf, and be directed to his
+glory: the phraſe, <i>in you</i>, reſpects not <i>Philemon</i>
+only, but <i>Apphia</i>, <i>Archippus</i>, and the church in
+<i>Philemon</i>’s houſe; the <i>Arabic</i> verſion reads, <i>in us.</i>
+Ver. 7. <i>For we have great joy and conſolation in</i>
+<i>thy love</i>, &c.] In the expreſſions and acts of it to
+the poor ſaints; for which reaſon the Apoſtle gives
+thanks for it before; and it is a pleaſure and com-
+fort to an ingenuous mind, though it is not in his
+power to do good to the poor ſaints himſelf, to
+ſee that others have both abilities, and a heart to
+relieve them: <i>becauſe the bowels of the ſaints are</i>
+<i>refreſhed by thee, brother</i>; meaning, not only that
+their bellies were filled with food, for the phraſe is
+uſed in ver. 20. where that cannot be intended; but
+their hearts were filled with gladneſs, the load upon
+their ſpirits, the preſſures upon their minds were
+removed, and they had an inward pleaſure in their
+ſouls, and reſt, refreſhment, and comfort, thro’
+#catch the
+#sig 3
+#notes
+
+#page 347 f347
+#head ꝟ. 8—11. <i>PHILEMON.</i> 347
+#block a
+the liberal communications of <i>Philemon</i> to them;
+who did what he did chearfully, that ſo it did their
+ſouls good, as well as their bodies; and in doing
+which, he acted the part of a brother in Chriſt.
+Ver. 8. <i>Wherefore tho’ I might be much bold in</i>
+<i>Chriſt</i>, &c.] Or uſe much freedom of ſpeech in
+the name of Chriſt, as an ambaſſador of his, and
+great authority as his Apoſtle, which was given him
+for edification: <i>to enjoin thee that which is conve-</i>
+<i>nient</i>; which became him as a believer in Chriſt, and
+a miniſter of the Goſpel; which was his duty, and
+was obligatory upon him, agreeable to the doctrines
+of Chriſt; who taught men to love their enemies,
+to be reconciled to their brethren, that had offend-
+ed them, eſpecially when they repented; and there-
+fore it was fit and proper he ſhould receive his ſer-
+vant again, ſince God had called him by his grace,
+and had given him repentance for his ſins: upon
+this foot the Apoſtle could have commanded him,
+as he did in other caſes, 2 <i>Theſſ.</i> iii. 6, 12. but he
+choſe not to addreſs him in an authoritative way,
+but by way of intreaty, as follows.
+Ver. 9. <i>Yet for love’s ſake I rather beſeech</i> thee,
+&c.] Either for the ſake of the great love which
+the Apoſtle bore to <i>Philemon</i>, being, as he calls him,
+his dearly beloved, he took this method; or be-
+cauſe of <i>Philemon</i>’s great love to all the ſaints be-
+fore mentioned, he was encouraged to proceed in
+this manner, hoping on that account to have ſuc-
+ceſs; or it may be, it was for the ſake of that love
+with which God had loved him, and which he puts
+him in mind of, to engage him to grant his requeſt;
+that ſeeing God the Father had loved him, and
+choſen him in Chriſt; and Chriſt had loved him,
+and redeemed him by his blood; and the Holy
+Spirit had loved him, and ſanctified him by his
+grace, that therefore he would receive his ſervant
+again for the ſake of this love; who alſo was the
+object of it; ſee <i>Rom.</i> xv. 30. The <i>Alexandrian</i>
+copy reads, <i>for</i>, or <i>through neceſſity</i>, as if neceſſity
+obliged him to this requeſt. <i>Being ſuch an one as</i>
+<i>Paul the aged</i>; or <i>the elder</i>; meaning either in of-
+fice, which he might mention with this view, that
+his requeſt might have the greater weight and in-
+fluence; or elſe in years, and which he might ob-
+ſerve, partly to move compaſſion in <i>Philemon</i>, and
+that he might not grieve him in his old age, as he
+would, ſhould he deny his requeſt; and partly to
+ſuggeſt to him, that the advice he was about to
+give him, to receive his ſervant, did not come
+from a raw young man, but from one well ſtricken
+in years, with whom were wiſdom and underſtand-
+ing; and therefore not to be treated with neglect or
+contempt: how old the Apoſtle was at this time,
+is not certain; he could not be leſs than ſixty years
+of age, or he would not have called himſelf an old
+man; for no man was ſo called by the <i>Jews</i>, but
+he that was at the age of ſixty{b}. Some editions of
+the <i>Vulgate Latin</i> verſion, as that of the <i>London</i>
+<i>Polyglot</i> bible, read, <i>ſeeing thou art ſuch an one as</i>
+<i>Paul the aged</i>; as if <i>Philemon</i> was an old man, as
+the Apoſtle was, and therefore he would not lay
+his commands upon him, as an ancient man might
+upon a young man, but rather intreat him as equal
+to him in years: but then it follows, which does
+not appear to be true of <i>Philemon</i>, or that he was
+in the like caſe, <i>and now alſo a priſoner of Jeſus</i>
+<i>Chriſt</i>; which is obſerved with the ſame view as
+in ver. 1. ſee the note there.
+Ver. 10. <i>I beſeech thee for my ſon Oneſimus</i>, &c.]
+Now he comes to the requeſt itſelf, and mentions
+by name the perſon on whoſe account he makes it,
+#block b
+and whom he calls his ſon; not merely becauſe of
+his affection to him, but becauſe he really was his
+ſpiritual father; he had been the happy inſtrument
+of his converſion, and he was his ſon according to
+the common faith, or in a ſpiritual ſenſe: hence it
+follows, <i>whom I have begotten in my bonds</i>; which
+is to be underſtood of a begetting again, or of re-
+generation; not as if the Apoſtle was the efficient
+cauſe of it, as the nature of it ſhows, it being ex-
+preſſed by mens being born from above; by their
+being quickened, when dead in treſpaſſes and ſins;
+by being made new creatures, and transformed in
+the renewing of their minds; by Chriſt being formed
+in them, and by a partaking of the divine nature;
+and who is ſufficient for theſe things? beſides, it is
+expreſly denied to be of man, but is always aſcribed
+to God, Father, Son, and Spirit; but as being the
+inſtrument and means of it, thro’ the preaching of
+the Goſpel, the word of truth, by which God of
+his own will, and by the power of his grace, rege-
+nerated this perſon: and this is ſaid to be done
+<i>in</i> his <i>bonds</i>; by which it appears, that the word
+of God was not bound, but had a free courſe, and
+was glorified, and the bonds of the Apoſtle were
+the means of the ſpread of it; and that it was at-
+tended with great power, to the converſion of ſouls:
+and this circumſtance is mentioned to engage <i>Phi-</i>
+<i>lemon</i> to regard the intreaty of the Apoſtle; he
+had been the inſtrument of begetting many ſouls
+to Chriſt; but this man was begotten by him in
+his bonds, when he was a priſoner, and ſo was pe-
+culiarly dear to him.
+Ver. 11. <i>Which in time paſt was to thee unprofit-</i>
+<i>able</i>, &c.] Yea, injurious and hurtful; one that
+was an eye-ſervant, that loitered away his time,
+and ſet an ill example to fellow-ſervants; and not
+only ſo, but embezzled his maſter’s goods, and
+robbed him, and run away from him. So every
+man, in his ſtate of unregeneracy, is an unprofit-
+able man, <i>Rom.</i> iii. 12. unprofitable to God, to
+men, and to themſelves; their ſins will not profit
+them, tho’ they may promiſe them liberty and
+pleaſure; nor will their riches, ſhould they loſe
+their own ſouls; nor their own righteouſneſs, in
+the buſineſs of juſtification and ſalvation; nor even
+an outward profeſſion of religion: yea, they are
+not only ſaid to be unprofitable, but are repreſented
+as good for nothing; hence they are compared to
+diſhonourable and unſerviceable veſſels; to briars
+and thorns, and the earth which brings them; to
+the ſalt that has loſt its ſavour, and is fit neither
+for the land, nor for the dunghil; to rotten figs,
+to chaff, and droſs of metals: yea, they are hurt-
+ful and injurious, to themſelves, on whom they
+bring ruin and deſtruction; to others, to wicked
+men, whom they more and more corrupt, and
+harden in ſin; and to good men, whom they
+grieve; and alſo to the intereſt and glory of God,
+whoſe laws they tranſgreſs, and againſt whom they
+ſin, affront his juſtice, and provoke the eyes of his
+glory. <i>But now profitable to thee and to me</i>; that
+is, he was now likely to be ſo, to be profitable to
+<i>Philemon</i>, as a ſervant, and to the Apoſtle as a mi-
+niſtring brother. Some think there is in this an al-
+luſion to his name <i>Oneſimus</i>, which ſignifies <i>profit-</i>
+<i>able</i>; before he did not anſwer to his name, but
+now he was a true <i>Oneſimus</i>, really a profitable per-
+ſon; grace of an unprofitable man, makes a pro-
+fitable one. Such an one is profitable to himſelf;
+his godlineſs is gain unto him, it having both the
+promiſe of this life, and of that which is to come;
+and he is profitable to others, if he has gifts qua-
+#catch lifying
+#notes
+b | Pirke Abot, c. 5. §. 21.
+
+#page 348 f348
+#head 348 <i>PHILEMON.</i> ꝟ. 12—18.
+#block a
+lifying him for the public work of the miniſtry, as
+<i>Oneſimus</i> ſeems to have had; then he is made and
+becomes very uſeful to many for conviction, con-
+verſion, comfort, and edification; and if only a
+private believer, he is often profitable to others,
+by relating the work of God upon his ſoul; he is
+ſerviceable to the intereſt of Chriſt, for the ſupport
+of the miniſtry, and ſupply of the poor; he is uſe-
+ful by his good examples, and prayers, in the neigh-
+bourhood, town, city, or nation, in which he dwells.
+This argument from profit, the Apoſtle knew would
+be an engaging one.
+Ver. 12. <i>Whom I have ſent again</i>, &c.] From
+<i>Rome</i> to <i>Coloſſe</i>, or to <i>Philemon</i>, where-ever he was,
+along with this Epiſtle: <i>thou therefore receive him</i>
+<i>that is mine own bowels</i>; meaning his ſon, who, in
+a ſpiritual ſenſe, came out of his bowels, to whom
+he ſtood in the relation of a ſpiritual father; ſo the
+<i>Syriac</i> verſion renders it, <i>as my ſon, ſo receive him</i>;
+ſee <i>Gen.</i> xv. 4. 2 <i>Sam.</i> xvi. 11. and for whom he
+had a moſt ſtrong affection, and tender regard;
+his bowels earned for him, and he ſuggeſts by this
+expreſſion, that ſhould he reject him, it would
+give him the utmoſt pain and uneaſineſs; and he
+ſhould be obliged to cry out, as the prophet <i>Jeremy</i>
+did, <i>my bowels, my bowels, I am pained at the very</i>
+<i>heart</i>, <i>Jer.</i> iv. 19. wherefore he entreats him to
+receive him again into his houſe, and family, into
+his ſervice, and into his heart and affections, where
+the Apoſtle had received him.
+Ver. 13. <i>Whom I would have retained with me</i>,
+&c.] At <i>Rome</i>, where the Apoſtle was a priſoner:
+<i>that in thy ſtead he might have miniſtred unto me in</i>
+<i>the bonds of the Goſpel</i>; the Apoſtle was in bonds,
+not for any crime, for any immorality he had been
+guilty of, but for the ſake of the Goſpel, for pro-
+feſſing and preaching that; for this he was an am-
+baſſador in bonds, as he elſewhere ſays, <i>Eph.</i> vi.
+20. Now he would have kept <i>Oneſimus</i> with him,
+either to have waited upon him, in his bonds, and to
+have provided for him the neceſſaries of life; or to
+have aſſiſted him in the miniſtration of the word,
+in the room of <i>Philemon</i>, who had he been there,
+would have been employed in ſuch ſervice; ſo that
+if the Apoſtle had retained him, he would have been
+acting not for himſelf, but in the room of his maſter,
+and doing what he ſhould have done, had he been
+on the ſpot. This the Apoſtle obſerves to prevent
+an objection, that might have been made; that
+ſince <i>Oneſimus</i> was become ſo profitable to him,
+why did he ſend him back? why did he not keep
+him for his own ſervice? this he obviates and re-
+moves, by ſignifying he ſhould have done it, but
+for the following reaſon.
+Ver. 14. <i>But without thy mind would I do nothing</i>,
+&c.] Which ſhows great modeſty and humility in
+the Apoſtle, that tho’ as ſuch he had an authority,
+which he could have uſed, as well as had under-
+ſtanding and judgment how to have uſed it with-
+out conſulting <i>Philemon</i>, or having his ſenſe of this
+affair, yet choſe to conſult him: and it alſo ſhows
+the ſtrict regard the Apoſtle had to equity and juſ-
+tice, that he would do nothing with another man’s
+ſervant without his conſent; he would not ſeem to
+alienate, or engroſs another man’s right and pro-
+perty, whatever power he might have, as an Apo-
+ſtle, to have retained <i>Oneſimus</i> as a miniſter to him.
+<i>That thy benefit ſhould not be as it were of neceſſity</i>,
+<i>but willingly</i>; that is, that his goodneſs in forgiv-
+ing his ſervant, and renouncing all claim and pro-
+perty in him, and admitting him to continue in the
+ſervice of the Apoſtle, might not look like a forced
+thing; but that it might appear to be a voluntary
+#block b
+action, when he ſhould of himſelf return him, after
+he had been thus ſent to him, and received by him.
+Ver. 15. <i>For perhaps he therefore departed for a</i>
+<i>ſeaſon</i>, &c.] The Apoſtle in this clauſe ſeems to
+ſoften this buſineſs of <i>Oneſimus</i> in running away from
+his maſter; he calls it not a running away, but a
+departure, an abſence from him, and that but for a
+little while; and ſuggeſts, that the hand of God
+might be in it; that there was an over-ruling pro-
+vidence that attended it, ſuch as was in <i>Joſeph</i>’s
+going down into <i>Egypt</i>; and that this ſeparation of
+<i>Oneſimus</i> from his maſter, for a ſhort time, was in
+order that they ſhould come together again, and
+never part more, as follows: <i>that thou ſhouldſt receive</i>
+<i>him for ever</i>; or during life, referring to the law in
+<i>Exod.</i> xxi. 6. or to all eternity, ſince they were in
+the ſame ſpiritual relation, partakers of the ſame
+grace, and had a right to the ſame heavenly inhe-
+ritance, and ſhould be together with Chriſt for ever-
+more.
+Ver. 16. <i>Not now as a ſervant</i>, &c.] That is,
+not only as a ſervant, for a ſervant he was, and
+was to be received as ſuch; his call by grace had
+not diſſolved the civil relation that was between him
+and his maſter, tho’ it had added to it ſomething
+that was above it, and greater than it: <i>but above a</i>
+<i>ſervant</i>; in a higher condition, as the <i>Arabic</i> ver-
+ſion renders it, than a ſervant; not barely conſider-
+ed in that relation, but as being in one much pre-
+ferable to it: <i>a brother beloved, ſpecially to me</i>; a
+brother in Chriſt, and to be beloved on that ac-
+count, as he was eſpecially by the Apoſtle, who
+had been the inſtrument of his converſion; ſee <i>Col.</i>
+iv. 9. <i>But how much more unto thee, both in the</i>
+<i>fleſh and in the Lord</i>; both in a natural and civil
+ſenſe, as being of the ſame nation and country, and
+as being part of his family, his ſervant, and now
+become an uſeful and profitable one; and, in a ſpi-
+ritual ſenſe, being in the Lord, belonging to the
+Lord Jeſus, to that family which is named of him,
+being a fellow-citizen with the ſaints, and of the
+houſhold of God, and therefore muſt be doubly
+dear to him.
+Ver. 17. <i>If thou count me therefore a partner</i>, &c.]
+A companion and friend, who reckon each other’s
+affairs and intereſt their own: the word anſwers to
+{he:חבר}, a word often uſed in <i>Talmudic</i> writings, for
+an aſſociate of the doctors or wiſe men: here it may
+mean alſo a partner both in grace, and in the mi-
+niſtry; one that ſhared in the ſame gifts and graces
+of the Spirit of God, and one that was to be a
+partaker of the inheritance with the ſaints in light:
+now if <i>Philemon</i> reckoned the Apoſtle ſuch an one,
+as he doubtleſs did, as being engaged in the ſame
+common cauſe, and a partaker of the ſame com-
+mon faith, and intereſted in the ſame common ſal-
+vation; then he intreats him on account of <i>Oneſi-</i>
+<i>mus</i>, in the following manner, <i>receive him as my-</i>
+<i>ſelf</i>; intimating, that he was as dear to him as him-
+ſelf: that he loved him as his own ſoul; and that
+he ſhould take whatever reſpect and affection were
+ſhown to him, as done to himſelf; and that he
+would have him receive him into his houſe, his
+heart and affections, as he would receive him the
+Apoſtle himſelf, ſhould he come to him.
+Ver. 18. <i>If he hath wronged thee</i>, &c.] By
+ſquandring away his time, ſpoiling his work, or
+corrupting his fellow-ſervants: <i>or oweth</i> thee <i>ought</i>;
+by embezzling his maſter’s goods, robbing him of
+his money, and running away from his ſervice:
+<i>put that on mine account</i>; ſignifying that he would
+be anſwerable for all, and make good all debts and
+damages.
+#catch Ver.
+#sig 3
+#notes
+
+#page 349 f349
+#head ꝟ.19—22. <i>PHILEMON.</i> 349
+#block a
+Ver. 19. <i>I Paul have written</i> it, <i>with mine own</i>
+<i>hand</i>, &c.] Meaning either this Epiſtle, which
+being ſhort, he uſed no <i>amanuenſis</i>, but wrote it all
+himſelf, and which might be taken as an engagement
+to do what he promiſed; or elſe a bill, a promiſſory
+note, written with his own hand, which he ſent along
+with <i>Oneſimus</i>, by which he laid himſelf under obli-
+gation to give <i>Philemon</i> full ſatisfaction in every
+thing, in which he had been injured by his ſervant;
+adding, <i>I will repay it</i>: this was not an ironical ex-
+preſſion, nor a piece of vanity in the Apoſtle; he
+ſpoke ſeriouſly, and heartily, and meant what he
+ſaid; and though his circumſtances were often ſo
+mean, that he was forced to work with his own
+hands to miniſter to his neceſſities; yet ſuch was
+his intereſt in the churches, and ſuch their obliga-
+tion to him, on account of his perſonal and uſeful
+miniſtrations to them, that he could eaſily raiſe a
+ſum of money among them, upon any emergent
+occaſion; ſo that <i>Philemon</i> had a good ſurety, and
+paymaſter of the Apoſtle: and this ſhows his great
+humility to be a bondſman for a ſervant, and to
+make good damages and debts, brought on in a ſcan-
+dalous manner; as alſo that ſuretiſhip in ſome caſes
+is lawful, tho’ it ought to be cautiouſly, and for
+very good reaſons, entred into: and this engage-
+ment of the Apoſtle for <i>Oneſimus</i>, bears ſome reſem-
+blance with, and may ſerve to illuſtrate the ſureti-
+ſhip of Chriſt, for his people, they, and <i>Oneſimus</i>,
+being much in a like condition; as he was an unpro-
+fitable and run-away ſervant, ſo they are all gone
+out of the way, and together become unprofitable;
+and Chriſt engaged with his Father to bring them
+back again, and ſet them before him; and by his
+ſufferings and death has brought them nigh, which
+were afar off: as he had wronged his maſter and
+was indebted to him, ſo they have injured the law of
+God, affronted his juſtice, and incurred his diſplea-
+ſure; and having owed to him more than ten thouſand
+talents, and having nothing to pay, Chriſt engaged
+to ſatisfy law and juſtice, to make reconciliation for
+them, and pay all their debts; all which he has ac-
+cordingly done; their ſins have been placed to his
+account, imputed to him, and charged upon him;
+and he has bore them, and the puniſhment due to
+them, and ſo has ſatisfied for them, and reſtored
+that which he took not away. <i>Albeit I do not ſay to</i>
+<i>thee, how thou oweſt unto me, even thine own ſelf be-</i>
+<i>ſides</i>; having reſpect to his converſion, which he
+was the happy inſtrument of; the Apoſtle was his
+ſpiritual father, and he was his ſon, according to the
+common faith; he had been the inſtrument of ſav-
+ing his ſoul from death; he had been the means of
+that in the hand of God, which all his riches, and
+the riches of his friends and relations, could never
+have procured: the ſalvation of his ſoul, his better
+part, was inſtrumentally owing to him, and ſo his
+whole ſelf; and therefore, what favour might he
+not aſk of him? and what was it he could, or ſhould,
+deny him? this the Apoſtle introduces in a very ar-
+tificial manner, and does not inſiſt upon it, but ſug-
+geſts, that ſhould he forgive the injuries and debts,
+he had took upon him to make ſatisfaction for, it
+would not be an equivalent to the debt he owed to
+him. From hence may be obſerved, how greatly
+obliged regenerated perſons are to thoſe, who have
+been the means and inſtruments of their con-
+verſion.
+Ver. 20. <i>Yea, brother, let me have joy of thee in</i>
+<i>the Lord</i>, &c.] Tho’ the Apoſtle was his ſpiritual
+father, having been the inſtrument of his converſion,
+yet he calls him his brother, as being a partaker of
+the ſame grace, and a miniſter of the ſame Goſpel;
+#block b
+and intimates to him, that ſhould he grant his re-
+queſt, and receive his ſervant again, it would give
+him great joy and pleaſure, and that not of a carnal,
+but of a ſpiritual kind, even joy in the Lord; he
+ſhould rejoice in the preſence of the Lord, and be-
+fore him, concerning him; he ſhould rejoice in his
+faith in the Lord, and love for him, and obedience
+to him; all which would be diſcovered in ſuch a
+conduct: the <i>Syriac</i> verſion renders it, as an aſſu-
+rance to himſelf, <i>I ſhall be refreſhed by thee in our</i>
+<i>Lord</i>; not doubting, but that he would gratify him,
+in the thing he aſked of him, which would be a re-
+freſhment to him; the <i>Vulgate Latin</i> verſion renders
+it, <i>may I enjoy thee in the Lord</i>; meaning not his
+company and preſence, either in this world, or in
+the world to come; but that he might enjoy or re-
+ceive the favour from him he had petitioned him
+for, for the Lord’s ſake; the <i>Arabic</i> verſion ren-
+ders it, as a reaſon why he ſhould do it, <i>I have been</i>
+<i>profitable to thee in the Lord</i>; confirming what he
+had ſaid before, that he owed himſelf to him; he
+having been uſeful to him in bringing him to the
+knowledge of Chriſt, and faith in him; and the
+<i>Ethiopic</i> verſion refers it to a promiſe, <i>I will repay</i>
+<i>in our Lord</i>; in ſpiritual things in our Lord, if not
+in things temporal: <i>refreſh my bowels in the Lord</i>;
+or <i>in Chriſt</i>, as the <i>Alexandrian</i> copy, the <i>Syriac</i>
+and <i>Ethiopic</i> verſions read; and by his <i>bowels</i>, he
+either means <i>Oneſimus</i>, as in ver. 12. who, in a ſpi-
+ritual ſenſe, came forth out of his bowels; or elſe
+himſelf, his ſoul, his ſpirit, his inward parts; and
+ſo the <i>Ethiopic</i> verſion renders it, <i>refreſh my ſoul</i>;
+and the ſenſe is, that he deſired in the Lord, and
+for his ſake, that he would receive <i>Oneſimus</i> again,
+which would give him an inward pleaſure, and re-
+freſh his ſpirit; and indeed he intimates, that no-
+thing could be more chearing and reviving to
+him.
+Ver. 21. <i>Having confidence in thy obedience</i>, &c.]
+In his obedience of faith to Chriſt, and his Goſpel;
+he having been made willing in the day of his
+power to ſerve him, as well as to be ſaved by him;
+and being conſtrained by his love, and the Spirit of
+Chriſt having wrought in him both to will, and to do
+of his good pleaſure: <i>I wrote unto thee, knowing that</i>
+<i>thou wilt alſo do more than I ſay</i>; the knowledge the
+Apoſtle had of <i>Philemon</i>’s chearful obedience to
+Chriſt in all the parts of duty, encouraged him to
+write to him, on this head; believing that he would
+even do more than he had deſired of him.
+Ver. 22. <i>But withal prepare me alſo a lodging</i>, &c.]
+Not that the Apoſtle expected or deſired any grand
+apartment to be fitted up for him; a room with
+ſuch furniture as the <i>Shunamite</i> provided for the man
+of God, was ſufficient for him, and what he would
+have been entirely contented with; but his view in
+this was, to let <i>Philemon</i> know, that he hoped to be
+releaſed from his bonds, and that he might expect to
+ſee him; and this he hinted to him, in order to ſtir
+him up to receive his ſervant ſooner, and the more
+readily; who otherwiſe might have been indifferent
+to it, and negligent of it, thinking he ſhould never
+ſee the Apoſtle’s face any more. <i>For I truſt, that</i>
+<i>thro’ your prayers, I ſhall be given you</i>; to miniſter
+in the Goſpel again among them: the Apoſtle was
+a man of prayer himſelf, and he had a very great
+regard to the prayers of others, and often deſired an
+intereſt in them; that he might perform his miniſ-
+terial work as it ſhould be; that he might have
+ſucceſs in it; and that he might be delivered from
+the unbelieving <i>Jews</i>, and from wicked and unrea-
+ſonable men; and he had ſome ſecret hope and truſt
+in his own mind, that thro’ the prayers of the ſaints,
+#catch he
+#sig Vol. III. 61. T t t t
+#notes
+
+#page 350 f350
+#head 350 <i>PHILEMON.</i> ꝟ.23—25.
+#block a
+he ſhould be delivered from his bonds, and go up
+and down preaching the Goſpel as heretofore: he
+doubtleſs was accquainted with the caſe of <i>Peter</i>, for
+whom prayer was made inceſſantly by the church,
+when in priſon, and he had deliverance; however,
+he knew that the prayers of the ſaints availed much
+with God; but whether this hope and expectation
+of his were anſwered, is a matter of doubt and queſ-
+tion: ſome think he was releaſed, and went into ſe-
+veral parts, and preached the Goſpel, and then was
+taken up again, and committed to priſon, and ſuf-
+fered under <i>Nero</i>, ſome years after; and others think
+not.
+Ver. 23. <i>There ſalute thee Epaphras</i>, &c.] Who
+was a <i>Coloſſian</i>, and miniſter of the church at <i>Coloſſe</i>,
+and ſo might be well known to <i>Philemon</i>, who ſeems to
+to have been of the ſame place and church; ſee <i>Col.</i>
+i. 7. and iv. 12, 13. his name is omitted in the
+<i>Ethiopic</i> verſion: <i>my fellow priſoner in Chriſt Jeſus</i>;
+this good man, and miniſter of Chriſt, might have
+been ſent by the <i>Coloſſians</i>, as <i>Epaphroditus</i> was by
+the <i>Philippians</i>, to the Apoſtle at <i>Rome</i>, to pay him
+a viſit, and comfort and aſſiſt him under his afflic-
+tions; and ſtaying and preaching the Goſpel there,
+was committed to priſon, or was laid in bonds, as
+the Apoſtle was, and upon the ſame account; name-
+ly, for the ſake of Chriſt, and his Goſpel. For by
+this time <i>Nero</i> began to perſecute the chriſtians,
+which he did in the better and more moderate part
+of his reign; for among ſeveral things for which he
+is commended by the hiſtorian{b}, this is one;
+“<i>Afflicti ſuppliciis chriſtiani, genus hominum ſuperſti-</i>
+“<i>tionis novæ ac maleficæ</i>; the chriſtians were pu-
+“niſhed, a ſort of men of a new and bad religion:”
+and <i>Epaphras</i> being at <i>Rome</i>, when this perſecution
+broke out, was taken up and put in priſon, as were
+alſo <i>Ariſtarchus, Col.</i> iv. 10. and <i>Timothy, Heb.</i> xiii.
+23.
+Ver. 24. <i>Marcus, Ariſtarchus, Demas, Lucas</i>,
+&c.] <i>Marcus</i> was <i>Barnabas</i>’s ſiſter’s ſon, the ſon
+of that <i>Mary</i>, in whoſe houſe the church met, and
+prayed for <i>Peter</i> when in priſon; whoſe name was
+<i>John Mark</i>, whom <i>Saul</i> and <i>Barnabas</i> took along
+with them to <i>Antioch</i>, and from thence, in their
+travels, to other parts; but he leaving them at
+<i>Pamphylia</i>, was the occaſion of a contention between
+<i>Saul</i> and <i>Barnabas</i> afterwards, when returned to
+<i>Antioch</i>; the latter inſiſting on his going with them
+#block b
+again, and the former refuſing it on account of his de-
+parture from them; which contention roſe ſo high as
+to part upon it, <i>Acts</i> xii. 12, 25. and xiii. 5, 13. and
+xv. 37, 38, 39. tho’ after this the Apoſtle was re-
+conciled to him; he approving himſelf to be a
+faithful and uſeful miniſter of the Goſpel; and there-
+fore he deſires <i>Timothy</i> to bring him along with him,
+2 <i>Tim.</i> iv. 11. and if this Epiſtle was wrote after
+that, he was now come to him; however, he was now
+with him, whether before or after: <i>Ariſtarchus</i> was a
+<i>Macedonian</i> of <i>Theſſalonica</i>; or very likely the Apo-
+ſtle had been the inſtrument of converting him there,
+and who followed him from thence, and attended him
+wherever he went; he was with him in the uproar
+raiſed by <i>Demetrius</i> at <i>Epheſus</i>, and accompanied
+him into <i>Aſia</i>; went with him in his voyage to <i>Rome</i>,
+and was now a fellow-priſoner there, <i>Acts</i> xix. 29.
+and xx. 4. and xxvii. 2. <i>Col.</i> iv. 10. <i>Demas</i> is the
+ſame with him, who is mentioned in 2 <i>Tim.</i> iv. 10.
+and if this Epiſtle is later than that, it ſhould ſeem
+that he was reſtored from his fall, and was returned
+to the Apoſtle. <i>Lucas</i> is the ſame with <i>Luke</i> the
+Evangeliſt, the beloved phyſician, the brother whoſe
+praiſe was in all the churches, and a conſtant com-
+panion of the Apoſtle, in his travels; and who wrote
+the book called, <i>The Acts of the Apoſtles</i>: theſe the
+Apoſtle ſtiles, <i>my fellow-labourers</i>, being all mini-
+ſters of the Goſpel; and this ſhows the Apoſtle’s
+great humility, ſo to call them, when they were
+far from being on an equal foot with him in office,
+gifts, or uſefulneſs: and the chriſtian ſalutations of
+theſe perſons are ſent to <i>Philemon</i>, with this view,
+to engage him the more to attend to the Apoſtle’s
+requeſt, in which they all joined.
+Ver. 25. <i>The grace of our Lord Jeſus Chriſt</i> be <i>with</i>
+<i>your ſpirit. Amen.</i>] Not with his ſpirit only, but
+with the ſpirit of <i>Apphia</i> and <i>Archippus</i>, to whom
+alſo the Epiſtle was ſent; and therefore the word is in
+in the plural number; and the <i>Syriac</i> verſion adds
+pertinently enough, <i>my brethren</i>: the ſalutation is
+the ſame as in all the Epiſtles; the form of it agrees
+with <i>Gal.</i> vi. 18. the ſubſcription of the Epiſtle is,
+<i>written from Rome, to Philemon, by Oneſimus, a ſer-</i>
+<i>vant</i>; that is, it was written by the Apoſtle <i>Paul</i>,
+when at <i>Rome</i>, and ſent to <i>Philemon</i> by the hands
+of <i>Oneſimus</i>, who was his ſervant, and upon whoſe
+account the letter was written.
+#notes
+b | Suetonius in Vita Neronis, c. 16.
