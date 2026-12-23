@@ -28,6 +28,7 @@ released or for sale yet.
 | Philemon | 1 | 25 | 5 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 344-350 |
 | Hebrews | 13 | 303 | 321 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 351-462 |
 | James | 5 | 108 | 58 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 463-493 |
+| 1 Peter | 5 | 105 | 110 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 494-547 |
 | Jude | 1 | 25 | 37 | 1746-48 (London: Aaron Ward and others), vol. 3, pp. 626-638 |
 
 ## What is in a folder
