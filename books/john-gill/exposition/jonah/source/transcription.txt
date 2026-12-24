@@ -1,0 +1,2497 @@
+# Jonah, John Gill’s Exposition. The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 508-524. As printed.
+# Format as jude/orig.final.txt: #page <printed> <frame>; #head/#sig/#catch = furniture; #block h|a|b; printed lines; {x} = note marker;
+# #notes = one note per line 'x | text'; long s as printed (ſ); italics marked <i>..</i>; #dropcap X before the line a drop cap begins;
+
+#page 508 f512
+#head [ 508 ]
+#block h
+J O N A H.
+#block a
+#dropcap T
+THIS book in the <i>Hebrew</i> copies is called
+<i>Sepher Jonah</i>, the book of <i>Jonah</i>; by
+the <i>Vulgate Latin</i> verſion, <i>the prophecy of</i>
+<i>Jonah</i>; and in the <i>Syriac</i> verſion, <i>the prophecy of</i>
+<i>the prophet Jonah</i>. His name ſignifies <i>a dove</i>, de-
+rived from a root which ſignifies to oppreſs; be-
+cauſe it is a creature liable to oppreſſion, and to
+become the prey of others. <i>Hillerus</i>{a} derives the
+word from a root which ſignifies to be <i>fair</i> and
+<i>beautiful</i>, as this creature is. This name is very
+ſuitable to a prophet and miniſter of the Lord,
+who ought to be wiſe as ſerpents, and harmleſs as
+doves; and who mourn over their own ſins, and
+the ſins of others. <i>Jonah</i> did not always in his
+conduct anſwer to his name, particularly when he
+was ſo angry at the Lord’s ſparing the <i>Ninevites</i>,
+and ſo impatient for the loſs of his gourd. His
+father’s name was <i>Amittai</i>, as in ch. i. 1. and in
+2 <i>Kings</i> xiv. 25. from whence it alſo appears, that
+he was of <i>Geth-hepher</i>, a town in the tribe of <i>Ze-</i>
+<i>bulun</i>, <i>Joſh</i>. xix. 13. and was a part of <i>Galilee</i>,
+<i>Iſ</i>. ix. 1. and ſo <i>R. Jochanan</i> in <i>Abendana</i> affirms,
+that he was of the tribe of <i>Zebulun</i>, and of <i>Geth-</i>
+<i>hepher</i>, which was in that tribe; which confutes
+that notion of the <i>Phariſees</i> in the times of Chriſt,
+that no prophet came out of <i>Galilee</i>, <i>John</i> vii. 52.
+The <i>Jews</i>{b} have a tradition, that his mother was
+the widow of <i>Sarepta</i>, whoſe ſon <i>Elijah</i> raiſed from
+the dead, which was this prophet; and who is
+ſaid to be the ſon of <i>Amittai</i>, that is, <i>truth</i>; be-
+cauſe his mother thereby knew and believed that
+the word of the Lord in the mouth of <i>Elijah</i> was
+truth, 1 <i>Kings</i> xvii. 23, 24. but his being an <i>He-</i>
+<i>brew</i> contradicts this, ch. i. 9. for <i>Sarepta</i> was a
+city of <i>Sidon</i>, and he muſt have been a <i>Sidonian</i> if
+born of her, and not an <i>Hebrew</i>; but be this as it
+will, it is certain he was a prophet of the Lord;
+and this book, which bears his name, and very
+probably was written by him, its divine authority
+is confirmed by the teſtimony of Chriſt, of whom
+<i>Jonah</i> was a type; ſee <i>Matt</i>. xii. 39, 40, 41. and
+indeed the principal deſign of this book is to ſet
+forth in himſelf the type of the death and reſur-
+#block b
+rection of Chriſt, by his being three days in the
+whale’s belly, and then delivered from it; and to
+declare the grace and mercy of God to repenting
+ſinners, and to ſignify the calling of the <i>Gentiles</i>
+after the death and reſurrection of Chriſt; and is
+a very profitable book to inſtruct us about the
+power and goodneſs of God; the nature of re-
+pentance, and the effects of it; the imperfection
+and infirmities of the beſt of men in this life; and
+the call and miſſion of the miniſters of the word,
+and the neceſſity of their conformity and attend-
+ance to it. <i>Cyprian</i> the martyr was converted from
+idolatry by hearing this prophecy read and ex-
+plained by <i>Cæcilius</i>. If this prophet was the ſon
+of the widow of <i>Sarepta</i>; or the perſon <i>Eliſha</i> ſent
+to anoint <i>Jehu</i>, according to the tradition of the
+<i>Jews</i>{c}, he was born in the times of <i>Ahab</i>, and
+lived in the reigns of <i>Joram</i> and <i>Jehu</i>; and ac-
+cording to biſhop <i>Lloyd</i>{d}, he propheſied in the
+latter end of <i>Jehu</i>’s reign; where Mr. <i>Whiſton</i>{e}
+alſo places him, about 860 years before Chriſt;
+or in the beginning of the reign of <i>Jehoahaz</i>, when
+<i>Iſrael</i> was greatly oppreſſed by <i>Hazael</i> king of
+<i>Syria</i>, 2 <i>Kings</i> xiii. 22. at which time he might
+propheſy of the victories and ſucceſs of <i>Jeroboam</i>
+the ſecond, and grandſon of <i>Jehoahaz</i>, 2 <i>Kings</i>
+xiv. 25. and if ſo, he is more ancient than <i>Iſaiah</i>,
+<i>Hoſea</i>, <i>Amos</i>, <i>Joel</i> and <i>Micah</i>, whoſe cotemporary
+he is generally thought to be. <i>Pſeudo-Epiphanius</i>{f}
+as he gives a wrong account of the place of the
+birth of this prophet, ſo of the place of his burial;
+which he makes to be in the land of <i>Saar</i>, and in
+the cave of <i>Kenan</i>, the father of <i>Caleb</i> and <i>Oth-</i>
+<i>niel</i>; but it is more likely that he died and was
+buried at <i>Geth</i>, where he was born; and where,
+<i>Jerom</i>{g} ſays, his grave was ſhewn in his time,
+about two miles from <i>Zippore</i>, in the way to <i>Ti-</i>
+<i>berias</i>; with which account <i>Iſidore</i>{h} agrees; and
+ſo <i>Benjamin Tudelenſis</i>{i} ſays, his ſepulchre was on
+a hill near <i>Zippore</i>. Monſieur <i>Thevenot</i>{k} ſays, not
+far from <i>Nazareth</i> the tomb of <i>Jonas</i> is now to be
+ſeen, to which the <i>Turks</i> bear a great reſpect.
+#block h
+C H A P. I.
+#block a
+#dropcap T
+THIS chapter gives an account of the call
+and miſſion of <i>Jonah</i> to go to <i>Nineveh</i>, and
+propheſy there, and the reaſon of it, ꝟ. 1, 2. his
+diſobedience to it, ꝟ. 3. God’s reſentment of it,
+by ſending a ſtorm into the ſea where he was,
+which terrified the mariners, and put the ſhip in
+danger of being loſt, ꝟ. 4, 5. The diſcovery of
+<i>Jonah</i> and his diſobedience as the cauſe of the tem-
+peſt, and how it was made, ꝟ. 6, 7, 8, 9, 10.
+#block b
+The caſting of him into the ſea at his own mo-
+tion, and with his own conſent, tho’ with great
+reluctance in the mariners, ꝟ. 11—16. The pre-
+paration of a fiſh for him, which ſwallowed him
+up, and in which he lived three days and three
+nights, ꝟ. 17.
+ꝟ. 1. <i>Now the word of the Lord came unto Jonah</i>
+<i>the ſon of Amittai</i>, &c.] Or, <i>and the word of the</i>
+#catch <i>Lord</i>
+#sig 3
+#notes
+a | Onomaſtic. Sacr. p. 429.
+b | Hieron. Proem. in Jon.
+c | Seder Olam Rabba, c. 18. p. 45.
+d | Chronological Tables.
+e | Chron. Tables, cent. 7.
+f | De Prophet. Vit. c. 16.
+g | Ut ſupra.
+h | De Vita & Morte Sanct. c. 45.
+i | Itinerar. p. 52.
+k | Travels, Par. 1. B. 2. ch. 55. p. 213.
+
+#page 509 f513
+#head Ch. i. ꝟ. 2, 3. <i>J O N A H.</i> 509
+#block a
+<i>Lord was</i>{l}; not that this is to be conſidered as
+connected with ſomething the prophet had on his
+mind, and in his thoughts when he began to
+write this book; or as a part detached from a
+prophecy not now extant; for it is no unuſual
+thing with the <i>Hebrews</i> to begin books after this
+manner, eſpecially hiſtorical ones, of which kind
+this chiefly is, as the books of <i>Ruth</i>, 1 and 2 <i>Sam</i>.
+and <i>Eſther</i>; beſides, the {he:ו} <i>Vau</i> is here not copu-
+lative, but converſive; doing its office by chang-
+ing the future tenſe into the paſt; which other-
+wiſe muſt have been rendered, <i>the word of the Lord</i>
+<i>ſhall be</i>, or <i>ſhall come</i>; which would not only give
+another, but a wrong ſenſe. <i>The word of the Lord</i>
+often ſignifies a prophecy from the Lord; and ſo
+the <i>Targum</i> renders it, “the word of prophecy
+“from the Lord;” and it may be ſo interpreted,
+ſince <i>Jonah</i> under a ſpirit of prophecy foretold that
+<i>Nineveh</i> ſhould be deſtroyed within forty days;
+tho’ the phraſe here rather ſignifies the order and
+command of the Lord to the prophet to do as is
+expreſſed in the next verſe, whoſe name was <i>Jonah</i>
+<i>the ſon of Amittai</i>; of whom ſee the <i>argument</i> of
+the <i>book</i>. Who his father <i>Amittai</i> was, is not
+known: if the rule of the <i>Jews</i> would hold good,
+that when a prophet mentions his own name, and
+the name of his father, he is a prophet, the ſon
+of a prophet, then <i>Amittai</i> was one; but this is
+not to be depended on. The <i>Syriac</i> verſion calls
+him, the ſon of <i>Mathai</i>, or <i>Matthew</i>; tho’ the
+<i>Arabians</i> have a notion, that <i>Mathai</i> is his mother’s
+name; and obſerve that none are called after their
+mothers, but <i>Jonas</i> and <i>Jeſus Chriſt</i>: but the right
+name is <i>Amittai</i>, and ſignifies <i>my truth</i>; and to be
+ſons of truth is an agreeable character of the pro-
+phets and miniſters of the word, who ſhould be
+given to truth, poſſeſſed of it, and publiſh it:
+<i>ſaying</i>, as follows:
+ꝟ. 2. <i>Ariſe, go to Nineveh that great city</i>, &c.]
+That is, ariſe from the place where he was, and
+leave the buſineſs he was about, and prepare for a
+long journey to the place mentioned, and be as ex-
+peditious in it as poſſible. <i>Nineveh</i> was the me-
+tropolis of the <i>Aſſyrian</i> empire at this time; it was
+an ancient city, built by <i>Aſhur</i>, not by <i>Nimrod</i>;
+tho’ he by ſome is ſaid to go into <i>Aſhur</i> or <i>Aſſyria</i>,
+and build it, <i>Gen</i>. x. 11. and called it after the name
+of his ſon <i>Ninus</i>; for it ſignifies the manſion or
+palace of <i>Ninus</i>; and by moſt profane writers is
+called <i>Ninus</i>; according to <i>Diodorus Siculus</i>{m}, and
+<i>Strabo</i>{n}, it was built by <i>Ninus</i> himſelf in <i>Aſſyria</i>,
+in that part of it called by him <i>Adiabena</i>. It is
+ſaid to be a great city, as it muſt, to be three days
+journey in compaſs, and to have in it ſix-ſcore
+thouſand infants, beſides men and women, ch. iii. 3.
+and iv. 11. It is allowed by <i>Strabo</i>{o} to be larger
+than <i>Babylon</i>. <i>Diodorus</i>{p} ſays, that it was in com-
+paſs four hundred and fourſcore furlongs, which
+make ſixty miles; and had a wall an hundred feet
+high, and ſo broad, that three chariots or car-
+riages might go abreaſt upon it; and it had fifteen
+hundred towers, two hundred feet high. <i>Aben Ezra</i>
+calls it the royal city of <i>Aſſyria</i>, which is at this
+day deſtroyed; and the wiſe men of <i>Iſrael</i>, in the
+country of <i>Greece</i>, ſay it is called <i>Urtia</i>; but whe-
+ther ſo or no, he knew not: <i>and cry againſt it</i>;
+or propheſy againſt it, as the <i>Targum</i>; he was to
+lift up his voice, and cry aloud, as he paſſed along
+#block b
+in it, that the inhabitants might hear him; and
+the more to affect them, and to ſhew that he was
+in earneſt, and what he delivered was intereſting
+to them, and of the greateſt moment and import-
+ance: what he was to cry, preach or publiſh, ſee
+ch. iii. 2, 4: <i>for their wickedneſs is come up before</i>
+<i>me</i>; it was come to a very great height; it reached
+to the heavens; it was not only ſeen and known
+by the Lord, as all things are; but the cry of it
+was come up to him; it called aloud for ven-
+geance, for immediate vengeance; the meaſure of
+it being filled up, and the inhabitants ripe for de-
+ſtruction; it was committed openly and boldly,
+with much impudence, in the ſight of the Lord,
+as well as againſt him; and was no more to be
+ſuffered and connived at: it intends and includes
+their idolatry, bloodſhed, oppreſſion, rapine, fraud
+and lying; ſee ch. iii. 8. and <i>Nahum</i> iii. 1.
+ꝟ. 3. <i>But Jonah roſe up to flee unto Tarſhiſh from</i>
+<i>the preſence of the Lord</i>, &c.] He was not obe-
+dient to the heavenly viſion; he roſe up, but not
+to go to <i>Nineveh</i>, but to <i>Tarſhiſh</i>, the reverſe of it;
+to the ſea, as the <i>Targum</i>, the <i>Mediterranean-ſea</i>,
+which lay weſt, as <i>Nineveh</i> was to the eaſt. <i>Tar-</i>
+<i>ſhiſh</i> ſometimes is uſed for the ſea; ſee <i>Pſ</i>. xlviii. 7.
+he determined to go to ſea; he did not care where,
+or to what place he might find a ſhip bound; or
+to <i>Tarſus</i> in <i>Cilicia</i>, the birth-place of the apoſtle
+<i>Paul</i>, <i>Acts</i> xxii. 3. ſo <i>Joſephus</i>{q} and <i>Saadiah Gaon</i>;
+or to <i>Tunis</i> in <i>Africa</i>, as <i>R. Melaſſer</i> in <i>Aben Ezra</i>;
+or to <i>Carthage</i>, as <i>Theodoret</i>, and others; or <i>Tar-</i>
+<i>teſſus</i> in <i>Spain</i>, as others. Among this difference
+of interpreters, it is hard to ſay what place it was:
+it ſeems beſt to underſtand it of <i>Tarſus</i>. The pro-
+phet had better knowledge of God, and of the
+perfections of his nature, than to imagine he could
+flee from his general preſence, which is every where,
+and from which there is no fleeing, <i>Pſ</i>. cxxxix. 7.
+but his view was to flee out of that land, where
+he granted his ſpecial preſence to his people; and
+from that place where were the ſymbols of his
+preſence, the ark, the mercy-ſeat and cherubim,
+and in which he ſtood, and miniſtred before the
+Lord; but now upon this order quitted his poſt,
+and deſerted his ſtation. The reaſons given of his
+conduct are various. The <i>Jewiſh</i> writers ſuppoſe,
+that he conſulted more the glory of <i>Iſrael</i> than
+the glory of God; that he was fearful, ſhould he
+do as he was bid, the word of the Lord would be
+carried from <i>Judea</i> into the <i>Gentile</i> world, and
+there remain; that he was of opinion that the hea-
+thens would repent of their ſins at his preaching,
+tho’ <i>Iſrael</i> did not, which would turn to the re-
+proach and condemnation of the latter; ſee <i>Matt</i>.
+xii. 41. and that he knew that the ſpirit of pro-
+phecy did not dwell upon any out of the land of
+<i>Iſrael</i>, and therefore got as faſt as he could out of
+it, that he might not be further urged with ſuch a
+meſſage; which notion is confuted by the inſtances
+of <i>Jeremiah</i>, <i>Ezekiel</i> and <i>Daniel</i>; to this ſenſe the
+<i>Targum</i> inclines, which adds, “leſt he ſhould pro-
+“pheſy in the name of the Lord:” but there is
+no need to ſeek for reaſons, and which are given
+by others; ſuch as going out of his own country
+into a foreign one; the length of the journey; the
+oppoſition and difficulties he might expect to meet
+with; and the riſque he ſhould run of his life,
+by propheſying in and againſt the metropolis of
+#catch the
+#sig Vol. II. Nº. 38. 6 N
+#notes
+l | {he:ויהי} & fuit, Pagninus, Montanus, Druſius; factum fuit, Piſcator.
+m | Bibliothec. l. 2. p. 92.
+n | Geograph. l. 16. p. 507.
+o | Ut ſupra.
+p | Bibliothec. l. 2. p. 92.
+q | Antiq. l. 9. c. 10. §. 2.
+
+#page 510 f514
+#head 510 <i>J O N A H.</i> Ch. i ꝟ. 4, 5.
+#block a
+the <i>Aſſyrian</i> empire, where the king’s court and
+palace were; and he not only an heathen, but a
+ſovereign and arbitrary prince; when the true rea-
+ſons are ſuggeſted by the prophet himſelf; as that
+he ſuppoſed the people would repent; he knew
+that God was gracious and merciful, and upon
+their repentance would not inflict the puniſhment
+pronounced; and he ſhould be reckoned a falſe
+prophet, ch. iv. 2: <i>and went down to Joppa</i>; a
+ſea-port town in the tribe of <i>Dan</i>, upon the <i>Me-</i>
+<i>diterranean-ſea</i>, where was a haven of ſhips, for-
+merly called <i>Japho</i>, <i>Joſh</i>. xix. 16. at this time
+<i>Joppa</i>, as it was in the times of the apoſtles: here
+<i>Peter</i> raiſed <i>Dorcas</i> to life, and from hence he was
+ſent for by <i>Cornelius</i>, <i>Acts</i> ix. 36. and x. 5. it is
+now called <i>Jaffa</i>; of which Monſieur <i>Thevenot</i>{r}
+ſays, “it is a town built upon the top of a rock,
+“whereof there remains no more at preſent but
+“ſome towers; and the port of it was at the
+“foot of the ſaid rock.—It is at preſent a place
+“of few inhabitants; and all that is to be ſeen
+“of it is a little caſtle with two towers, one round,
+“and another ſquare; and a great tower ſeparate
+“from it on one ſide. There are no houſes by
+“the ſea-ſide, but five grots cut in the rock, of
+“which the fourth is in a place of retreat for
+“chriſtians.—There is a harbour ſtill in the ſame
+“place where it was formerly, but there is ſo
+“little water in it, that none but ſmall barks can
+“enter.” It was a very ancient city, ſaid{s} to be
+older than the flood; and built on a hill ſo high,
+that <i>Strabo</i> ſays{t} <i>Jeruſalem</i> might be ſeen from
+thence, which was forty miles from it. It had
+its name from <i>Jope</i> the daughter of <i>Æolus</i>, the
+wife of <i>Cepheus</i>, the founder of it{u}. <i>Jonah</i> went
+hither, either from <i>Jeruſalem</i>, or from <i>Geth-hepher</i>,
+as <i>Kimchi</i> and <i>Ben Melech</i> obſerve: if from the
+former, it was forty miles to <i>Joppa</i>, as <i>Jerom</i>
+ſays; and if from the latter, it is ſuppoſed to be
+about fifty: a journey of this length muſt be ſome
+time in performing, which ſhews with what deli-
+beration and reſolution he ſinned in diſobeying the
+divine command: <i>and he found a ſhip going to Tar-</i>
+<i>ſhiſh</i>; juſt ready to put to ſea, and bound for this
+place; providence ſeemed to favour him, and an-
+ſwer to his wiſhes; from whence it may be ob-
+ſerved, that the goodneſs of an action, and its ac-
+ceptableneſs to God, are not to be concluded from
+its wiſhed-for ſucceſs: <i>ſo he paid the fare thereof</i>;
+the freight of the ſhip; the whole of it, accord-
+ing to <i>Jarchi</i>; that haſte and a quicker diſpatch
+might be made, and no ſtay for paſſengers or
+goods; but that it might be put under ſail di-
+rectly, and he be the ſooner out of the land;
+which, if true, would ſhew him to be a man of
+ſubſtance; and agrees with a notion of the <i>Jews</i>,
+and ſerves to illuſtrate and confirm it, that the
+ſpirit of prophecy does not dwell upon any but a
+rich man; for which reaſon the above interpreter
+catches at it; but <i>Aben Ezra</i> more truly obſerves,
+that he paid his part, what came to his ſhare, what
+was uſual to be paid for a paſſage to ſuch a place:
+and whereas it might be uſual then as now, not
+to pay till they were arrived at port, and went out
+of the ſhip; he paid his fare at entrance, to ſe-
+cure his paſſage, leſt thro’ any pretence he ſhould
+not be took in upon ſailing; ſo determined was he
+#block b
+to fly from God, and diſobey his orders: <i>and went</i>
+<i>down into it, to go with them unto Tarſhiſh from the</i>
+<i>preſence of the Lord</i>; having paid his fare, he en-
+tered the ſhip directly, leſt he ſhould be left be-
+hind; and went down into the cabin perhaps, to
+go along with the mariners and merchants, all
+heathens, to <i>Tarſhiſh</i>, whither they were bound,
+in order to be clear of any freſh order from the
+Lord, to go and propheſy againſt <i>Nineveh</i>: here
+again the <i>Targum</i> adds, “leſt he ſhould propheſy
+“in the name of the Lord.”
+ꝟ. 4. <i>But the Lord ſent out a great wind into the</i>
+<i>ſea</i>, &c.] He took a wind out of his treaſures,
+and hurled it, as the word{w} ſignifies, into the ſea:
+<i>into that ſea</i>{x}; that part of it where the ſhip was
+<i>Jonah</i> was in. Winds are at the command of God,
+which he raiſes at his pleaſure, and fulfil his will,
+and are ſervants of his that obey his orders: this
+here was ſent in purſuit of <i>Jonah</i> to ſtop him in
+his voyage, when he thought he had got clear
+off, and was ſafe enough. The <i>Jews</i> ſay{y}, this
+was done when he had been one day’s voyage: <i>and</i>
+<i>there was a great tempeſt in the ſea</i>; which cauſed
+the waves to riſe and roar, and become very tu-
+multuous: this wind was an extraordinary one,
+like that <i>lælaps</i> or ſtorm of wind which came down
+into the ſea when the diſciples of Chriſt were on
+it in a ſhip; or like the <i>euro-clydon</i>, in which the
+apoſtle <i>Paul</i> was: <i>ſo that the ſhip was like to be</i>
+<i>broken</i>; it was in danger of it; it ſeemed as if it
+would, the waves of the ſea were ſo ſtrong, and
+beat ſo hard upon it. It is in the original text,
+<i>the ſhip thought</i> it ſhould <i>be broken</i>{z}; that is, the
+men in it; they that had the management of it,
+thought nothing leſs but that it would be daſhed
+to pieces, and all their goods and lives loſt; ſo
+great was the hurricane occaſioned by the wind
+the Lord ſent. It may be rendered, <i>that ſhip</i>{a} <i>was</i>
+<i>like</i>, &c. The <i>Jews</i>{b} have a notion, that other
+ſhips paſſed to and fro in great tranquillity, and
+this only was in diſtreſs.
+ꝟ. 5. <i>Then the mariners were afraid</i>, &c.] Per-
+ceiving that the ſtorm was not an ordinary, but a
+preternatural one; and that the ſhip and all in it
+were in extreme danger, and no probability of being
+ſaved. This ſhews that the ſtorm muſt be very
+violent, to frighten ſuch men who were uſed to the
+ſea, and to ſtorms, and were naturally bold and
+intrepid. The word uſed ſignifies <i>ſalters</i>, ſo called
+from the ſalt ſea they uſed, as they are by us <i>ma-</i>
+<i>riners</i>, from <i>mare</i> the ſea; tho’ <i>R. Japhet</i> in <i>Aben</i>
+<i>Ezra</i> thinks the commodity they carried in their
+veſſel was ſalt: <i>and cried every man to his god</i>; to
+help them, and ſave them out of their diſtreſs.
+In the ſhip it ſeems were men of different nations,
+and who worſhipped different gods. It was a no-
+tion of the <i>Jews</i>, and which <i>Jarchi</i> mentions as
+his own, that there were men of the ſeventy na-
+tions of the earth in it; and as each of them had
+a different god, they ſeparately called upon them.
+The polytheiſm of the pagans is to be condemned,
+and ſhews the great uncertainty of their religion;
+yet this appears to be agreeable to the light of na-
+ture that there is a God, and that God is to be
+prayed unto, and called upon, eſpecially in time
+of trouble: <i>and caſt forth the wares that</i> were <i>in</i>
+<i>the ſhip into the ſea, to lighten</i> it <i>of them</i>; or, <i>the</i>
+#catch <i>veſſels</i>,
+#notes
+r | Travels, Par. 1. B. 2. ch. 52. p. 208.
+s | Plin. Nat. Hiſt. I. 5. c. 13.
+t | Geograph. l. 16. p. 522.
+u | Stephanus apud Reland. Paleſtina Illuſtrata, Tom. 2. p. 865.
+w | {he:הטיל} projecit, Mercerus, Druſius; conjecit, Cocceius.
+x | {he:בים} in mare illud, Mercerus.
+y | Pirke Eliezer, c. 10. fol. 10. 1.
+z | {he:חשבה} putabat, Montanus; cogitavit, Vatablus, Burkius; cogitabat, Druſius, Cocceius.
+a | {he:האניה} navem illam, Junius & Tremellius, Piſcator.
+b | Pirke Eliezer, c. 10. fol. 10. 1. So Aben Ezra, Jarchi, Kimchi and Abendana in loc.
+
+#page 511 f515
+#head Ch. i. ꝟ. 6—8. <i>J O N A H.</i> 511
+#block a
+<i>veſſels</i>{c}, a word the <i>Hebrews</i> uſe for all ſorts
+of goods, utenſils, <i>&c</i>. it includes with others,
+their military weapons they had to defend them-
+ſelves, their proviſions, the ſhip’s ſtores or goods
+it was freighted with; finding their prayers to their
+gods were ineffectual, they betook themſelves to
+this prudential method to lighten the ſhip, that
+they might be able to keep its head above water.
+So the <i>Targum</i>, “when they ſaw there was no
+“profit in them;” that is, in the gods they called
+upon, then they did this; the other was a matter
+of religion, this a point of prudence; ſuch a ſtep
+the mariners took that belonged to the ſhip in
+which the apoſtle <i>Paul</i> was, <i>Acts</i> xxvii. 18, 19, 38:
+<i>but Jonah was gone down into the ſides of the ſhip</i>;
+into one of its ſides, into a cabin there; the loweſt
+ſide, as the <i>Targum</i>: <i>and he lay, and was faſt aſleep</i>;
+even ſnored, as ſome verſions have it: it may ſeem
+ſtrange he ſhould, when the wind was ſo ſtrong
+and boiſterous; the ſea roaring; the waves beat-
+ing; the ſhip rolling about; the mariners hurry-
+ing from place to place, and calling to each other
+to do their duty; and the paſſengers crying; and
+above all, that he ſhould fall into ſo ſound a ſleep,
+and continue in it, when he had ſuch a guilty con-
+ſcience. This ſhews that he was aſleep in a ſpi-
+ritual, as well as in a corporal ſenſe.
+ꝟ. 6. <i>So the ſhip-maſter came to him</i>, &c.] The
+maſter of the veſſel, who had the command of it;
+or the governor of it, as <i>Jarchi</i>; tho’ <i>Joſephus</i>{d}
+diſtinguiſhes between the governor and the ſhip-
+maſter: <i>the maſter of the ropers</i>{e}, as it may be
+rendered; of the ſailors, whoſe buſineſs it was to
+draw the ropes, to looſe or gather the ſails, at his
+command: miſſing him very probably, he ſought
+after him, and found him in the hold, in the bot-
+tom of the ſhip, on one ſide of it faſt aſleep: <i>and</i>
+<i>ſaid unto him, what meaneſt thou, O ſleeper?</i> this is
+not a time to ſleep, when the ſhip is like to be
+broke to pieces, all lives loſt, and thine own too:
+thus the prophet, who was ſent to rebuke the
+greateſt monarch in the world, is himſelf rebuked
+by a ſhip-maſter, and an heathen man. Such an
+expoſtulation as this is proper enough to be uſed
+with profeſſors of religion that are gotten in a ſpi-
+ritual ſenſe into a ſleepy and drowſy frame of ſpirit;
+it being an aggravation of it, eſpecially when the
+nation they are of, the church of Chriſt they be-
+long to, and their own perſons alſo, are in danger;
+ſee <i>Rom</i>. xiii. 11. <i>Eph</i>. v. 14: <i>ariſe, call upon thy</i>
+<i>God</i>; the gods of this ſhip-maſter and his men
+were inſufficient to help them; they had ears, but
+they heard not; nor could they anſwer them, or
+relieve them; he is therefore deſirous the prophet
+would pray to his God, tho’ he was unknown to
+him; or at leaſt it ſuggeſts, that it would better
+become him to awake, and be up, and praying to
+his God, than to lie ſleeping there; and the man-
+ner in which the words are expreſſed, without a
+copulative, ſhew the hurry of his ſpirit, the ar-
+dour of his mind, and the haſte he was in to have
+that done he adviſes to: every good man has a
+God to pray unto, a covenant-God and Father,
+and who is a prayer-hearing God; is able to help
+in time of need, and willing to do it; and it is
+the duty and intereſt of ſuch to call upon him in
+a time of trouble, yea they ſhould ariſe and ſtir
+up themſelves to this ſervice; and it may be ob-
+ſerved, that the beſt of men may ſometimes be in
+ſuch a condition and circumſtances, as to need to
+#block b
+be ſtirred up to it by others; ſee <i>Luke</i> xxii. 46:
+<i>if ſo be that God will think upon us, that we periſh</i>
+<i>not</i>; the ſupreme God; for the gods they had
+prayed to, they looked upon as mediators with
+the true God they knew not. The ſhip-maſter
+ſaw, that to all human probability they were all
+loſt men, juſt ready to periſh; that if they were
+ſaved, as who knew but they might upon <i>Jo-</i>
+<i>nah</i>’s praying to his God; it muſt be owing to
+the kind thoughts of God towards them; to the
+ſerenity of his countenance, and gracious accept-
+ance of prayer, and his being propitious and mer-
+ciful thro’ that means; all which ſeems to be the
+import of the word uſed: ſo the ſaving of ſinners
+in a loſt and periſhing condition, in which all men
+are, tho’ all are not ſenſible of it, is owing to
+God’s thoughts of peace, to his good will, free
+favour, and rich grace in Chriſt Jeſus, and thro’
+him, as the propitiatory ſacrifice. The <i>Targum</i>
+is, “if ſo be, mercy may be granted from the
+“Lord, and we periſh not.”
+ꝟ. 7. <i>And they ſaid every one to his fellow</i>, &c.]
+That <i>Jonah</i> awoke, and roſe up, upon the ſhip-
+maſter’s calling to him, is certain; but whether
+or no he called upon his God, is not; perhaps he
+did: and when his prayer was over, and the ſtorm
+ſtill continuing, the ſailors ſaid one to another,
+<i>come, and let us caſt lots, that we may know for</i>
+<i>whoſe cauſe this evil</i> is <i>upon us</i>; for obſerving ſome-
+thing very uncommon and extraordinary in the
+tempeſt, and all means, both natural and religious,
+failing to help them; and tho’ they might know
+that they were every one of them ſinners, yet they
+ſuppoſed there muſt be ſome one notorious ſinner
+among them, that had committed ſome very enor-
+mous crime, which had drawn the divine reſent-
+ment upon them to ſuch a degree; and therefore
+they propoſed to caſt a lot, which was an appeal
+to the divine being, in order to find out the guilty
+perſon. That the heathens uſed the lot upon oc-
+caſion, is not only manifeſt from profane writers,
+but from the ſacred ſcriptures; as <i>Haman</i>, and
+other enemies of God’s people; and the ſoldiers
+that attended the croſs of Chriſt, <i>Eſth</i>. ix. 24.
+<i>Joel</i> iii. 3. <i>Obad</i>. ꝟ. 11. <i>Nah</i>. iii. 10. <i>Matt</i>. xxvii.
+35. <i>Druſius</i> reports from <i>Xavierus</i>, of ſome hea-
+thens ſailing to <i>Japan</i>, and other places in the
+<i>Eaſt Indies</i>, that they uſed to carry an idol with
+them, and by lots enquire of it whither they ſhould
+go; and whether they ſhould have proſperous
+winds, <i>&c</i>. <i>ſo they caſt lots, and the lot fell upon</i>
+<i>Jonah</i>; thro’ the over-ruling providence and diſ-
+poſing hand of God, which attended this affair;
+for not to enquire whether the uſe of the lot was
+lawful or no; or whether performed in that ſerious
+and ſolemn manner as it ſhould be, if uſed at all;
+it pleaſed God to interfere in this matter, to di-
+rect it to fall on <i>Jonah</i>, with whom he had a par-
+ticular concern, being a prophet of his, and hav-
+ing diſobeyed his will; ſee <i>Prov</i>. xvi. 33. The <i>Sy-</i>
+<i>riac</i> verſion renders it, <i>the lot of Jonah came up</i>;
+that is, the piece of paper, or whatever it was,
+on which his name was written, was taken up
+firſt out of the veſſel in which the lots were
+put.
+ꝟ. 8. <i>Then they ſaid unto him, tell us, we pray</i>
+<i>thee</i>, &c.] They did not fall upon him at once
+in an outrageous manner, and throw him over-
+board; as it might be thought ſuch men would
+have done, conſidering what they had ſuffered and
+#catch loſt
+#sig 4
+#notes
+c | {he:את הכלים} vaſa, Vulg. Lat. Vatablus, Grotius.
+d | Ut ſupra.
+e | {he:רב החבל} magiſter fnualis, Munſter; magiſter funiculariorum——ſo ſome in Mercer; magiſter funis, Calvin.
+
+#page 512 f516
+#head 512 <i>J O N A H.</i> Ch. i. ꝟ. 9—12.
+#block a
+loſt by means of him; but they uſe him with
+great reſpect, tenderneſs and lenity: and intreat
+him to tell them, <i>for whoſe cauſe this evil</i> was <i>upon</i>
+<i>them</i>; or rather, as the <i>Targum</i>, “for what this
+“evil is upon us;” and ſo <i>Noldius</i>{f} renders the
+words; for their enquiry was not about the perſon
+for whoſe cauſe it was, that was determined by the
+lot; but on what account it was; what ſin it was
+he had been guilty of, which was the cauſe of it;
+for they ſuppoſed ſome great ſin muſt be com-
+mitted, that had brought down the vengeance of
+God in ſuch a manner: <i>what</i> is <i>thine occupation?</i>
+trade or buſineſs? this queſtion they put, to know
+whether he had any, or was an idle man; or ra-
+ther, whether it was an honeſt and lawful employ-
+ment; whether it was by fraud or violence, by
+thieving and ſtealing he got his livelihood; or by
+conjuring, and uſing the magic art: or elſe the
+enquiry was about his preſent buſineſs, what he
+was going about; what he was to do at <i>Tarſhiſh</i>
+when he came there; whether he was not upon
+ſome ill deſign, and ſent on an unlawful errand,
+and going to do ſome ill thing, for which ven-
+geance purſued him, and ſtopped him: <i>and whence</i>
+<i>comeſt thou? what</i> is <i>thy country? and of what peo-</i>
+<i>ple</i> art <i>thou?</i> which queſtions ſeem to relate to the
+ſame thing, what nation he was of; and put by
+different perſons, who were eager to learn what
+countryman he was, that they might know who
+was the god he worſhipped, and gueſs at the crime
+he had been guilty of.
+ꝟ. 9. <i>And he ſaid unto them, I</i> am <i>an Hebrew</i>,
+&c.] He does not ſay a <i>Jew</i>, as the <i>Targum</i>
+wrongly renders it; for that would have been falſe,
+ſince he was of the tribe of <i>Zebulun</i>, which was
+in the kingdom of <i>Iſrael</i>, and not of <i>Judah</i>; nor
+does he ſay an <i>Iſraelite</i>, leſt he ſhould be thought
+to be in the idolatry of that people; but an <i>He-</i>
+<i>brew</i>, which was common to both; and beſides,
+it not only declared what nation he was of, but
+what religion he profeſſed, and who was his God:
+<i>and I fear the Lord, the God of heaven, which hath</i>
+<i>made the ſea, and the dry land</i>; this anſwers to the
+other queſtion, what was his occupation or bu-
+ſineſs? he was one that feared the Lord, that ſerved
+and worſhipped him; a prophet of the great God,
+as <i>Joſephus</i>{g} expreſſes it, and ſo <i>Kimchi</i>; the mighty
+Jehovah that made the <i>heavens</i>, and dwells in
+them; and from whence that ſtorm of wind came,
+which had ſo much diſtreſſed the ſhip, and ſtill
+continued; and who made the <i>ſea</i>, which was now
+ſo boiſterous and raging, and threatened them with
+ruin; and <i>the dry land</i>, where they would be glad
+to have been at that inſtant. By this deſcription
+of God, as the prophet deſigned to ſet him forth
+in his nature and works, ſo to diſtinguiſh him
+from the gods of heathens, who had only parti-
+cular parts of the univerſe aſſigned to them, when
+his Jehovah was Lord of all; but where was the
+prophet’s fear and reverence of God, when he
+fled from him, and diſobeyed him? it was not
+loſt, tho’ not in exerciſe.
+ꝟ. 10. <i>Then were the men exceedingly afraid</i>, &c.]
+When they found he was an <i>Hebrew</i>, and that
+it was the God of the <i>Hebrews</i> that was angry;
+of whom they had heard much, and what great
+and wonderful things had been done by him, and
+now had an experience of his power and provi-
+#block b
+dence, and that it was for fleeing from his pre-
+ſence that all this was; and therefore, ſince they
+had been guilty of greater ſins than this, as they
+might imagine, what would be done to them?
+and particularly it might fill them with dread and
+terror, when they heard of the deſtruction of <i>Ni-</i>
+<i>neveh</i>, the prophet was ſent to denounce; of which
+no doubt he told them, and they might from
+hence conclude it would certainly be: <i>and ſaid unto</i>
+<i>him, why haſt thou done this?</i> they wonder he
+ſhould act ſuch a fooliſh part as to flee from ſuch
+a God he had deſcribed to them, who was Lord
+of heaven, earth and ſea; and therefore could meet
+with him, and ſeize him be he where he would; and
+they reprove him for it, and the rather as it had
+involved them in ſo much diſtreſs and danger: <i>for</i>
+<i>the men knew that he had fled from the preſence of the</i>
+<i>Lord, becauſe he had told them</i>; not when he firſt
+entered into the ſhip, but now, tho’ not before
+mentioned; for no doubt <i>Jonah</i> told the whole
+ſtory at length, tho’ the whole is not recorded;
+how that he was ſent by the Lord with a meſſage
+to <i>Nineveh</i>, to denounce deſtruction to it; and
+that he refuſed to go, and fled from his face; and
+this was the true reaſon of the ſtorm.
+ꝟ. 11. <i>Then ſaid they unto him, what ſhall we</i>
+<i>do unto thee</i>, &c.] Tho’ both by the lot, and his
+own confeſſion, they knew he was the guilty per-
+ſon, for whoſe ſake this ſtorm was; yet were un-
+willing to do any thing to him without his will
+and conſent, his counſel and advice; perceiving
+that he was a prophet of the God of the <i>Hebrews</i>,
+whom he had offended, and knew the mind and
+will of his God, and the nature of his offence a-
+gainſt him, and what only would appeaſe him,
+they deſire him to tell what they ought to do;
+fearing, that tho’ they had found out the man,
+they ſhould make a miſtake in their manner of
+dealing with him, and ſo continue the diſtreſs they
+were in, or increaſe it; their great concern being
+to be rid of the ſtorm: <i>that the ſea may be calm</i>
+<i>unto us?</i> or <i>ſilent</i>{h}<i>?</i> for the waves thereof made
+a hideous roaring, and lifted up themſelves ſo high,
+as was terrible to behold; and daſhed with ſuch
+vehemence againſt the ſhip, as threatened it every
+moment with deſtruction: <i>(for the ſea wrought</i>,
+<i>and was tempeſtuous;)</i> or, <i>it went and ſwelled</i>{i}; it
+was agitated to and fro, and was in a great fer-
+ment, and grew more and more ſtormy and tem-
+peſtuous. <i>Jonah</i>’s confeſſion of his ſin, and true
+repentance for it, were not ſufficient; more muſt
+be done to appeaſe an angry God; and what that
+was, the ſailors deſired to know. Theſe words
+are inſerted in a parentheſis with us, as if put by
+the writer of the book, pointing out the reaſon of
+the mens requeſt; but according to <i>Kimchi</i>, they
+are their own words, giving a reaſon why they
+were ſo preſſing upon him to know what they
+ſhould do with him, <i>ſeeing the ſea was going and</i>
+<i>ſtormy</i>{k}; or more and more ſtormy; which ſeems
+right.
+ꝟ. 12. <i>And he ſaid unto them, take me up, and</i>
+<i>caſt me forth into the ſea</i>, &c.] This he ſaid, not
+as chuſing rather to die than to go to <i>Nineveh</i>; or
+as having over-heard the men ſay, that they would
+caſt him into the ſea, as <i>Aben Ezra</i> ſuggeſts, greatly
+to the prejudice of the prophet’s character; but as
+being truly ſenſible of his ſin, and that he righ-
+#catch teouſly
+#sig 3
+#notes
+f | Concordant. Part. Ebr. p. 182. Nº. 828.
+g | Antiq. l. 9. c. 10. §. 2.
+h | {he:וישתק} ut ſileat, Pagninus, Vatablus, Mercerus, Druſius; & ſilebit, Montanus; ut conticeſcat, Junius & Tremellius, Piſcator, Burkius.
+i | {he:הולךְ וסער} ibat & intumeſcebat, Pagninus, Vatablus, Druſius.
+k | Vadens & turbinans, Montanus; magis ac magis procelloſum erat, Junius & Tremellius, Piſcator; inhorreſcebat, Cocceius.
+
+#page 513 f517
+#head Ch. i. ꝟ. 13—16. <i>J O N A H.</i> 513
+#block a
+teouſly deſerved to die ſuch a death; and in love
+to the lives of innocent men, that they might be
+ſaved, and not periſh, thro’ his default; and as a
+prophet knowing this to be the mind and will of
+God, he chearfully and in faith ſubmits to it, with
+a preſence of mind and courage ſuitable to his
+character. It was not fit he ſhould leap into the
+ſea and deſtroy himſelf; but that he ſhould die by
+the hand of juſtice, of which the ſhip-maſter and
+the ſhip’s crew were the proper executioners: <i>ſo</i>
+<i>ſhall the ſea be calm unto you</i>; or <i>ſilent</i>, as before;
+it will ceaſe from its roaring, and do no further
+hurt and damage: <i>for I know that for my ſake this</i>
+<i>great tempeſt is upon you</i>; for the ſin he had com-
+mitted in fleeing from God, this ſtorm was raiſed
+and continued; nor could it go off till they had
+done what he had directed them to; there was no
+other way of being clear of it. In this <i>Jonah</i>
+was a type of Chriſt, who willingly gave himſelf
+to ſuffer and die, that he might appeaſe divine
+wrath, ſatisfy juſtice, and ſave men; only with
+this difference, <i>Jonah</i> ſuffered for his own ſins,
+Chriſt for the ſins of others; <i>Jonah</i> to lay a ſtorm
+he himſelf had raiſed by his ſins, Chriſt to lay a
+ſtorm others had raiſed by their ſins.
+ꝟ. 13. <i>Nevertheleſs, the men rowed hard to bring</i>
+it <i>to the land, but they could not</i>, &c.] Or, <i>they</i>
+<i>digged</i>{l}; that is, the waters of the ſea with their
+oars; not by caſting anchor, as <i>Abendana</i>; they
+uſed all their ſkill, and exerted all their ſtrength;
+they laboured with all their might and main, as a
+man digs in a pit; they plowed the ocean, and
+furrowed the ſea, as the <i>Latins</i> ſpeak, but all in
+vain; they rowed againſt wind and tide; God, his
+purpoſes and providence were againſt them; and it
+was not poſſible for them to make land, and get
+the ſhip aſhore, which they were deſirous of, to
+ſave the life of <i>Jonah</i>, as well as their own; for
+ſeeing him penitent, they had compaſſion on him;
+his character and profeſſion as a prophet; the gra-
+vity of the man; the ſedateneſs of his counte-
+nance; his openneſs of mind, and his willingneſs
+to die, wrought greatly upon the men, that they
+would fain have ſaved him if they could; and
+perhaps being heathens, and not knowing tho-
+roughly the nature of his offence, might think he
+did not deſerve to die; but all their endeavours to
+ſave him were to no purpoſe: <i>for the ſea wrought</i>,
+<i>and was tempeſtuous againſt them</i>; it grew more and
+more ſo; the ſtorm beat right againſt them, and
+drove them back faſter than they came; ſo that it
+was impoſſible to ſtand againſt it.
+ꝟ. 14. <i>Wherefore they cried unto the Lord</i>, &c.]
+Not unto their gods, but unto the true Jehovah,
+the God of <i>Jonah</i>, and of the <i>Hebrews</i>; whom they
+now, by this providence, and <i>Jonah</i>’s diſcourſe,
+had ſome convictions and knowledge of, as the
+true God; and therefore direct their prayer to him,
+before they caſt the prophet into the ſea: <i>and ſaid</i>,
+<i>we beſeech thee, O Lord, we beſeech thee</i>; which re-
+petition ſhews the ardour, vehemence and earneſt-
+neſs of their minds in prayer: <i>let us not periſh for</i>
+<i>this man’s life</i>; they were in the utmoſt perplexity
+of mind, not knowing well what to do; they ſaw
+they muſt periſh by the ſtorm, if they ſaved his
+life; and they were afraid they ſhould periſh, if
+they took it away; and which yet they were obli-
+ged to do; and therefore had no other way left
+but to pray to the Lord they might not periſh for
+#block b
+it; or it be reckoned as their crime, and impu-
+ted to them, as follows: <i>and lay not upon us inno-</i>
+<i>cent blood</i>; for ſo it was to them; he had done
+no hurt to them ſince he had been with them, ex-
+cept in being the cauſe of the ſtorm, whereby they
+had ſuffered the loſs of their goods; however,
+had not been guilty of any thing worthy of death
+as they could obſerve; and as for his offence a-
+gainſt God, they were not ſufficient judges of, and
+muſt leave it with him: the light of nature teaches
+men to be tender of the lives of fellow-creatures,
+and to avoid ſhedding of innocent blood: <i>for thou</i>,
+<i>O Lord, haſt done as it pleaſed thee</i>; it appeared to
+them to be the will of God, that he ſhould be caſt
+into the ſea; from the ſtorm that was raiſed on
+his account; from the determination of the lot;
+from the confeſſion of <i>Jonah</i>, and his declaration
+of the will of God in this matter, as a prophet of
+his: they did not pretend to account for it; it
+was a ſecret to them, why it ſhould be; but it was
+no other than what he would have done; and
+therefore they hoped no blame would be laid on
+them.
+ꝟ. 15. <i>So they took up Jonah, and caſt him forth</i>
+<i>into the ſea</i>, &c.] They took him out of the hold
+or cabin where he was, and brought him upon
+deck; they took him, not againſt his will, but
+with his full conſent, and according to the direc-
+tion and advice he gave them: <i>they</i>, for there were
+more than one employed in this affair; one or
+more very probably took him by the legs, and
+others put their hands under his arm-holes, and ſo
+threw him into the ſea: <i>and the ſea ceaſed from</i>
+<i>her raging</i>; immediately, and became a calm; and
+the wind alſo ceaſed from blowing, which is ſup-
+poſed; the end being anſwered by the ſtorm, and
+the perſon found and obtained what was ſought after
+by it, it was ſtill and quiet. The ſtory the <i>Jews</i>{m}
+tell of his being let down into the ſea to his knees,
+upon which the ſea was calm, but became raging
+again upon his being taken up; and ſo at the
+ſecond time, to his navel; and the third time to
+his neck, is all fabulous; but he being wholly
+thrown in, it raged no more.
+ꝟ. 16. <i>Then the men feared the Lord exceedingly</i>,
+&c.] This was not a natural fear, as before, but
+a religious one; and not a ſervile fear, or a fear
+of puniſhment, but a reverential godly fear; for
+they feared him, not only becauſe they ſaw his
+power in raiſing and ſtilling the tempeſt, but his
+goodneſs to them in ſaving them: <i>and offered a</i>
+<i>ſacrifice unto the Lord</i>; a ſpiritual ſacrifice; the ſa-
+crifice of praiſe and thankſgiving for a ſafe deliver-
+ance from the ſtorm; for other ſort of ſacrifice
+they ſeemed not to have materials for; ſince they
+had thrown over-board what they had in the ſhip
+to lighten it, unleſs there might be any thing left
+fit for this purpoſe; but rather, if it is to be un-
+derſtood of a ceremonial ſacrifice, it was offered
+when they went out of the ſhip, according to the
+gloſs of <i>Aben Ezra</i>; or they ſolemnly declared they
+would, as ſoon as they came to land; to which
+ſenſe is the <i>Targum</i>, “and they ſaid they would
+“offer a ſacrifice:” and agreeable to this the words
+may be rendered, with what follows, thus, <i>and</i>
+<i>offered a ſacrifice unto the Lord</i>, that is, <i>they made</i>
+<i>vows</i>; they vowed that they would offer a ſacri-
+fice{n}, when arrived in their own country, or ſhould
+return to <i>Judea</i>, and come to <i>Jeruſalem</i>. So the
+#catch <i>Hebrew</i>
+#sig Vol. II. Nº. XXXIX. 6 O
+#notes
+l | {he:ויחתרו} & fodiebant, Montanus, Calvin, Piſcator, Tarnovius; foderunt, Vatablus, Liveleus.
+m | Pirke Eliezer, c. 10. fol. 10. 2.
+n | So Druſius.
+
+#page 514 f518
+#head 514 <i>J O N A H.</i> Ch. i. ꝟ. 17.
+#block a
+<i>Hebrew</i> {he:ו} <i>Vau</i> is often uſed{o}, as exegetical and
+explanative; tho’ many interpreters underſtand the
+vows as diſtinct from the ſacrifice; and that they
+vowed that the God of the <i>Hebrews</i> ſhould be their
+God, and that they would for the future ſerve and
+worſhip him only; that they would become proſe-
+lytes, as <i>Jarchi</i>; or give alms to the poor, as
+<i>Kimchi</i>; as an evidence of their ſenſe of gratitude
+to God, the author of their mercies. If theſe men
+were truly converted, as it ſeems as if they were,
+they were great gainers by this providence; for
+tho’ they loſt their worldly goods, they found
+what was infinitely better, God to be their God
+and portion, and all ſpiritual good things with
+him; and it may be obſerved of the wiſe and
+wonderful providence of God, that tho’ <i>Jonah</i> re-
+fuſed to go and preach to the <i>Gentiles</i> at <i>Nineveh</i>,
+for which he was corrected; yet God made this
+diſpenſation a means of converting other <i>Gentiles</i>.
+ꝟ. 17. <i>Now the Lord had prepared a great fiſh</i>
+<i>to ſwallow up Jonah</i>, &c.] Not from the creation
+of the world, as ſay the <i>Jews</i>{p}; for this is to be
+underſtood, not of the formation or making of it;
+but of the ordering and diſpoſition of it by the
+providence of God to be near the ſhip, and its
+mouth open to receive <i>Jonah</i>, as ſoon as he was
+caſt forth from thence: and a <i>great</i> one it muſt
+be, to take him at once into its mouth, and ſwal-
+low him down its throat, and retain him whole in
+its belly; and ſuch great fiſhes there are in the
+ſea, particularly the <i>carcharias</i> or dog-fiſh; the
+ſame with <i>Triton</i>’s dog, ſaid to ſwallow <i>Hercules</i>,
+in which he was three days; and which fable per-
+haps took its riſe from hence. In <i>Matt.</i> xii. 40.
+it is ſaid to be a <i>whale</i>; but then that muſt be un-
+derſtood, not as the proper name of a fiſh, but as
+common to all great fiſhes; otherwiſe the whale,
+properly ſo called, it is ſaid, has not a ſwallow large
+enough to take down a man; tho’ ſome deny this,
+and aſſert they are capable of it. Of the <i>balæna</i>,
+which is one kind of whale, it is reported{q}, that
+when it apprehends its young ones in danger, will
+take them, and hide them within itſelf; and then
+afterwards throw them out again; and certain it
+is, that the whale is a very great fiſh, if not the
+greateſt. <i>Pliny</i>{r} ſpeaks of whales ſix hundred feet
+#block b
+long, and three hundred and ſixty broad; and of
+the bones of a fiſh, which were brought to <i>Rome</i>
+from <i>Joppa</i>, and there ſhewn as a miracle, which
+were forty feet long; and ſaid to be the bones of
+the monſtrous fiſh to which <i>Andromede</i> at <i>Joppa</i>
+was expoſed{s}; which ſtory ſeems to be hammered
+out of this hiſtory of <i>Jonah</i>; and the ſame is re-
+ported by <i>Solinus</i>{t}; however, it is out of doubt
+that there are fiſhes capable of ſwallowing a man.
+<i>Nierembergius</i>{u} ſpeaks of a fiſh taken near <i>Valencia</i>
+in <i>Spain</i>, ſo large that a man on horſeback could
+ſtand in its mouth; the cavity of the brain held
+ſeven men; its jaw-bones, which were kept in the
+<i>eſcurial</i>, were ſeventeen feet long; and two car-
+caſes were found in its ſtomach: he ſays it was
+called <i>piſcis mularis</i>; but ſome learned men took
+it to be the dog-fiſh before-mentioned; and ſuch
+a large devouring creature is the ſhark, of which
+the preſent biſhop of <i>Bergen</i>{w}, and others interpret
+this fiſh here; in which ſometimes has been found
+the body of a man, and even of a man in armour,
+as many writers{x} have obſerved. Some{y} think it
+was a crocodile, which, tho’ a river-fiſh, yet, for
+the moſt part is at the entrance of rivers, and
+ſometimes goes into the ſea many miles, and is
+capable of ſwallowing a man; ſome are above thirty
+feet long; and in the belly of one of them, in
+the <i>Indies</i>, was found a woman with all her cloaths
+on{z}: <i>and Jonah was in the belly of the fiſh three</i>
+<i>days and three nights</i>; that is, one whole natural
+day, conſiſting of twenty-four hours, and part of
+two others; the <i>Jews</i> having no other way of ex-
+preſſing a natural day, but by day and night; and
+to this the antitype anſwers; namely, our Lord’s
+being ſo long in the grave; of whoſe death, burial
+and reſurrection this was a type, as appears from
+<i>Matt.</i> xii. 40. for which reaſon <i>Jonah</i> was ſo mi-
+raculouſly preſerved; and a miracle it was, that
+he ſhould not in this time be digeſted in the ſto-
+mach of the creature; that he was not ſuffocated
+in it, but breathed and lived; and that he was able
+to bear the ſtench of the creature’s maw; and that
+he ſhould have his ſenſes, and be in ſuch a frame
+of mind, as both to pray and praiſe; but what is
+it that the power of God cannot do? Here ſome
+begin the ſecond chapter, and not amiſs.
+#block h
+C H A P. II.
+#block a
+#dropcap T
+THIS chapter contains the prayer of <i>Jonah</i>,
+when in the fiſhes belly; the time when he
+prayed; the perſon he prayed unto; and the place
+where, are ſuggeſted in ꝟ. 1. and the latter de-
+ſcribed as a place of great ſtraitneſs and diſtreſs,
+and even as hell itſelf, ꝟ. 2. The condition he
+was in, when caſt into the ſea, and when in the
+belly of the fiſh, which is obſerved, the more to
+heighten the greatneſs of the deliverance, ꝟ. 3,
+5, 6. The different frame of mind he was in,
+ſometimes almoſt in deſpair, and ready to faint;
+and preſently exerciſing faith and hope, remem-
+bring the goodneſs of the Lord, and reſolving to
+look again to him, ꝟ. 4, 7. The gracious regards
+of God to him, in receiving, hearing, and anſwer-
+ing his prayer, and bringing up his life from cor-
+#block b
+ruption, ꝟ. 2, 6, 7. His reſolution, let others do
+what they would, to praiſe the Lord, and give
+him the glory of his ſalvation, ꝟ. 8. 9. and the
+chapter is concluded with the order for his de-
+liverance, and the manner of it, ꝟ. 10.
+ꝟ. 1. <i>Then Jonah prayed unto the Lord his God</i>,
+<i>out of the fiſhes belly</i>.] Tho’ <i>Jonah</i> had been a
+praying man, being a good man, and a prophet
+of the Lord; yet it ſeems he had not prayed for
+ſome time; being diſobedient to the will of God,
+he reſtrained prayer before him; all the while he
+was going to <i>Joppa</i> he prayed not; and how in-
+deed could he have the face to pray to him, from
+whoſe face he was fleeing? and as ſoon as he was
+in the ſhip he fell aſleep, and there lay till he
+#catch was
+#sig 4
+#notes
+o | Vid. Nold. Ebr. Part. Concord. p. 280.
+p | Pirke Eliezer, c. 10. fol. 10. 2.
+q | Philoſtrat. Vit. Apollonii, l. 1. c. 7.
+r | Nat. Hiſt. l. 32. c. 1.
+s | Ibid. l. 9. c. 5.
+t | Polyhiſtor. c. 47.
+u | Nat. Hiſt. l. 2. c. 62. apud Schotti phyſica curioſa, par. 2. l. 10. c. 10. §. 9.
+w | Pantoppidan’s Hiſtory of Norway, par. 2. p. 114, 116.
+x | Vid. Lipen. Jonæ Diaplus, c. 2. th. 6. in Diſſert. Theolog. Philol. Tom. 1. p. 987.
+y | Vid Texelii Phœnix, l. 3. c. 6. p. 242, 243.
+z | Mandelſloe in Harris’s Voyages and Travels, Vol. I. B. 1. c. 2. p. 759.
+
+#page 515 f519
+#head Ch. ii. ꝟ. 2—4. <i>J O N A H.</i> 515
+#block a
+was waked by the ſhip-maſter, who called upon
+him to ariſe, and pray to his God; but whether
+he did or no, is not ſaid; and tho’ it is very pro-
+bable he might, when convicted of his ſin, and
+before he was caſt into the ſea, and as he was caſt-
+ing into it, it is not recorded; but when he was
+in the fiſhes belly, <i>then</i> he <i>prayed</i>; where it is mar-
+vellous he ſhould, or could; it was ſtrange he
+ſhould be able to breathe, and more ſtrange to
+breathe ſpiritually; it was very wonderful he
+ſhould have the exerciſe of his reaſon, and more
+that he ſhould have the exerciſe of grace, as faith
+and hope, as it appears by the following prayer
+he had. Prayer may be performed any where, on
+a mountain, in a deſert, in the caves and dens of
+the earth, and in a priſon, as it has been; but
+this is the only time it ever was performed in ſuch
+a place. <i>Jonah</i> is the only man that ever prayed
+in a fiſhes belly: and he prayed unto the Lord as
+<i>his God</i>, not merely by creation, and as the God
+of nature and providence, the God of his life,
+and of his mercies; but as his covenant-God and
+Father; for tho’ he had ſinned againſt the Lord,
+and had been ſorely chaſtized by him, yet he did
+not take his loving-kindneſs from him, nor ſuffer
+his faithfulneſs to fail, or break his covenant with
+him; covenant-intereſt and relation ſtill continued;
+and <i>Jonah</i> had knowledge of it, and faith in it;
+and as this is an argument the Lord makes uſe of
+to engage backſliders to return unto him, it is a
+great encouragement to them ſo to do, <i>Jer.</i> iii.
+14, 22. In this <i>Jonah</i> was a type of Chriſt, who,
+amidſt his agonies, ſorrows and ſufferings, prayed
+to his Father, and claimed his intereſt in him as
+his God, <i>Heb.</i> v. 7. <i>Matt.</i> xxvii. 46. What fol-
+lows contains the ſum and ſubſtance of the pro-
+phet’s thoughts, and the ejaculations of his mind
+when in the fiſhes belly; but were not put up in
+this form, but were reduced by him into it after
+he was delivered; as many of <i>David</i>’s pſalms were
+put into the form and order they are after his de-
+liverance from troubles, ſuitable to his thoughts
+of things when he was in them; and indeed the
+following account is an hiſtorical narration of facts,
+which were before and after his prayer, as well as
+of that itſelf.
+ꝟ. 2. <i>And ſaid</i>, &c.] Not unto the Lord in
+prayer, but to others, to whom he communicated
+what paſſed between God and him in this time of
+diſtreſs; how he prayed to him, and was heard by
+him; what a condition he had been in, and how
+he was delivered out of it; what was his frame of
+mind whilſt in it, ſometimes deſpairing, and ſome-
+times hoping; and how thankful he was for this
+ſalvation, and was determined to praiſe the Lord
+for it: <i>I cried by reaſon of mine affliction unto the</i>
+<i>Lord, and he heard me</i>; or, <i>out of my ſtrait</i>{a};
+being ſtraitened in his body, and as it were in a
+priſon in the fiſhes belly; and ſtraitened in his
+ſoul, being between hope and deſpair, and under
+the apprehenſions of the divine diſpleaſure. A
+time of affliction is a time for prayer; it brings
+thoſe to it, that have diſuſed it; it made <i>Jonah</i>
+cry to his God, if not with a loud voice, yet in-
+wardly; and his cry was powerful and piercing,
+it reached the heavens, and entered into the ears
+of the Lord of hoſts, tho’ out of the depths, and
+out of the belly of a fiſh, in the midſt of the ſea:
+#block b
+<i>out of the belly of hell cried I, and thou heardeſt my</i>
+<i>voice</i>; or, <i>out of the belly of the grave</i>{b}; out of
+the midſt of it; that is, out of the belly of the
+fiſh, which was as a grave to him, as <i>Jarchi</i> ob-
+ſerves; where he lay as out of the land of the
+living, as one dead, and being given up for dead:
+and it may alſo reſpect the frame of his mind, the
+horror and terror he was in, ariſing from a ſenſe
+of his ſins, and the apprehenſions he had of the
+wrath of God, which were as an hell in his con-
+ſcience; and amidſt all this he cried to God, and
+he heard him; and not only delivered him from
+the fiſhes belly, but from thoſe dreadful appre-
+henſions he had of his ſtate and condition; and
+ſpoke peace and pardon to him. This is a proof
+that this prayer or thankſgiving, be it called which
+it will, was compoſed, as to the form and order
+of it, after his deliverance; and theſe words are
+an appeal to God for the truth of what he had ſaid
+in the preceding clauſe, and not a repetition of it
+in prayer; or expreſſing the ſame thing in different
+words.
+ꝟ. 3. <i>For thou hadſt caſt me into the deep, in the</i>
+<i>midſt of the ſeas</i>, &c.] Tho’ the mariners did
+this, yet <i>Jonah</i> aſcribes it to the Lord; he knew
+it was he, whom he had ſinned againſt and of-
+fended; that he was he that ſent the ſtorm after
+him into the ſea; that determined the lot to fall
+upon him; that it was not only by his permiſſion,
+but according to his will that he ſhould be caſt
+into it, and overcame the reluctance of the men
+to it, and ſo worked upon them that they did it;
+and therefore <i>Jonah</i> imputes it to him, and not
+to them; nor does he complain of it, or murmur
+at it; or cenſure it as an unrighteous action, or as
+hard, cruel and ſevere; but rather mentions it, to
+ſet off the greatneſs of his deliverance: and by
+this it appears, that it was far from ſhore when
+<i>Jonah</i> was caſt into the ſea, it was the great deep;
+and which alſo is confirmed by the large fiſh which
+ſwallowed him, which could not ſwim but in deep
+waters; and becauſe of the multitude of the wa-
+ters, called <i>ſeas</i>, and <i>in the heart</i>{c} of them, as it
+may be rendered; and agreeably Chriſt the anti-
+type of <i>Jonah</i> lay in the heart of the earth, <i>Matt.</i>
+xii. 40: <i>and the floods compaſſed me about: all thy</i>
+<i>billows and thy waves paſſed over me</i>; which was
+his caſe as ſoon as caſt into the ſea, before the fiſh
+had ſwallowed him, as well as after: this was li-
+terally true of <i>Jonah</i>, what <i>David</i> ſays figuratively
+concerning his afflictions, and from whom the pro-
+phet ſeems to borrow the expreſſions, <i>Pſ.</i> xlii. 7.
+and indeed he might uſe them alſo in a metapho-
+rical ſenſe, with a view to the afflictions of body,
+and ſorrows of death, that compaſſed him; and to
+the billows and waves of divine wrath, which in
+his apprehenſion lay upon him, and rolled over
+him.
+ꝟ. 4. <i>Then I ſaid, I am caſt out of thy ſight</i>, &c.]
+Or, <i>from before thine eyes</i>{d}; the <i>Targum</i>, from
+before thy word; as <i>David</i> alſo ſaid in his diſtreſs,
+<i>Pſ.</i> xxxi. 22. not but that he knew he was in the
+reach, and under the eye of his omniſcience, which
+ſaw him in the fiſhes belly, in the depths of the
+ſea, for nothing can hide from that; but he thought
+he was no longer under the eye of his providence;
+and that he would no more care for him, but leave
+him in this forlorn condition, and not deliver him;
+#catch and
+#notes
+a | {he:מצרה} ex anguſtia mea, Junius & Tremellius, Piſcator; ex arcto mihi, Cocceius.
+b | {he:מבטן שאול} e ventre ſepulchri, Calvin, Piſcator, Liveleus; e ventre ſepulchrali, Junius & Tremellius.
+c | {he:בלבב} in corde, V. L. Cocceius; in cor, Montanus, Druſius.
+d | {he:מנגד עיניך} e regione oculorum tuorum, Montanus, Piſcator; a coram oculis tuis, Druſius, Burkius.
+
+#page 516 f520
+#head 516 <i>J O N A H.</i> Ch. ii. ꝟ. 5—8.
+#block a
+and eſpecially he concluded, that he would no
+more look upon him with an eye of love, grace,
+and mercy, pity and compaſſion: theſe are the
+words of one in deſpair, or near unto it; and yet
+a beam of light, a ray of hope, breaks in, and a
+holy reſolution is formed, as follows: <i>yet I will</i>
+<i>look again toward thy holy temple</i>; not the temple at
+<i>Jeruſalem</i>, towards which men uſed to look when
+they prayed, being at a diſtance from it, 1 <i>Kings</i>
+viii. 29. tho’ there may be an alluſion to ſuch a
+practice; for it can hardly be thought that <i>Jonah</i>,
+in the fiſh’s belly, could tell which way the tem-
+ple ſtood, and look towards that; but he looked
+upwards and heaven-wards, he looked up to God
+in his holy temple in heaven; and tho’ he was
+afraid he would not look down upon him in a
+way of grace and mercy, he was reſolved to look
+up to God in the way of prayer and ſupplication;
+and particularly, for the further encouragement of
+his faith and hope, he looked to the Meſſiah, the
+antitype of the temple, ark, and mercy-ſeat, and
+for whoſe ſake he might hope his prayers would be
+heard and anſwered.
+ꝟ. 5. <i>The waters compaſſed me about, even to the</i>
+<i>ſoul</i>, &c.] Either when he was firſt caſt into the
+ſea, which almoſt ſuffocated him, and juſt ready
+to take away his life, could not breathe for them,
+as is the caſe of a man drowning; or theſe were
+the waters the fiſh drew into its belly, in ſuch large
+quantities, that they compaſſed him about, even
+to the endangering of his life there. So the <i>Tar-</i>
+<i>gum</i>, “the waters ſurrounded me unto death.” In
+this <i>Jonah</i> was a type of Chriſt in his afflictions
+and ſorrows, which were ſo many and heavy, that
+he is ſaid to be <i>exceeding ſorrowful</i>, or ſurrounded
+with ſorrow, <i>even unto death</i>, <i>Matt.</i> xxvi. 38. ſee
+alſo <i>Pſ.</i> lxix. 1. <i>The depth cloſed me round about</i>;
+the great deep, the waters of the ſea, both when
+he fell into it, and while in the belly of the fiſh:
+thus alſo Chriſt, his antitype, came into deep wa-
+ters, where there was no ſtanding, and where floods
+of ſin, and of ungodly men, and of divine wrath,
+overflowed him; ſee <i>Pſ.</i> xviii. 4, 5. and lxix. 2.
+<i>The weeds were wrapt about my head</i>; the ſea-weeds,
+of which there are great quantities in it, which
+grow at the bottom of it, to which <i>Jonah</i> came,
+and from whence he roſe up again, before ſwal-
+lowed by the fiſh; or theſe weeds were drawn into
+the belly of the fiſh, along with the water which
+it took in, and were wrapt about the head of the
+prophet as he lay there; or the fiſh went down
+with him into the bottom of the ſea, and lay a-
+mong thoſe weeds; and ſo they may be ſaid to be
+wrapt about him, he being there, as follows. The
+<i>Targum</i> is, “the ſea of <i>Suph</i> being over my head;”
+the ſame with the <i>Red-ſea</i>, which is ſo called, <i>Pſ.</i>
+cvi. 9. and elſewhere, and that from the weeds
+that were in it: and <i>R. Japhet</i>, as <i>Aben Ezra</i> ob-
+ſerves, ſays, the ſea of <i>Suph</i> is mixt with the ſea
+of <i>Joppa</i>; that is, as a learned man{e} obſerves, by
+means of the river <i>Rhinocorura</i>, thro’ which the
+lake of <i>Sirbon</i> mingles with the great ſea; and
+which lake itſelf is ſo called from the weeds in it;
+yea, was anciently called <i>Suph</i>, and the ſea of <i>Suph</i>,
+or <i>mare Scirpeum</i>, hence <i>Sirbon</i>: and the ſame wri-
+ter thinks, that the father of <i>Andromede</i>, ſaid to
+be devoured by a whale about <i>Joppa</i>, had his
+name of <i>Cepheus</i> from hence.
+ꝟ. 6. <i>I went down to the bottom of the mountains</i>,
+&c.] Which are in the midſt of the ſea, whither
+the fiſh carried him, and where the waters are
+#block b
+deep; or the bottom of rocks and promontories on
+the ſhore of the ſea; and ſuch vaſt rocks hanging
+over the ſea, whoſe bottoms were in it, it ſeems
+are on the ſhore of <i>Joppa</i>, near to which <i>Jonah</i> was
+caſt into the ſea, as <i>Egeſippus</i>{f} relates: <i>the earth</i>
+<i>with her bars</i> were <i>about me for ever</i>; that is, the
+earth with its cliffs and rocks on the ſea ſhore,
+which are as bars to the ſea, that it cannot over-
+flow it; theſe were ſuch bars to <i>Jonah</i>, that could he
+have got clear of the fiſh’s belly, and attempted to
+ſwim to ſhore, he could never get to it, or over
+theſe bars, the rocks and cliffs, which were ſo ſteep
+and high: <i>yet haſt thou brought up my life from cor-</i>
+<i>ruption, O Lord my God</i>; notwithſtanding theſe dif-
+ficulties, which were inſuperable by human power,
+and theſe ſeeming impoſſibilities of deliverance; yet
+the Lord brought him out of the fiſh’s belly, as
+out of a grave, the pit of corruption, and where
+he muſt otherwiſe have lain and rotted, and freed
+his ſoul from thoſe terrors, which would have de-
+ſtroyed him; and by this alſo we learn, that this
+form of words was compoſed after he came to dry
+land: herein likewiſe he was a type of Chriſt, who,
+tho’ laid in the grave, was not left there ſo long
+as to ſee corruption, <i>Pſ.</i> xvi. 10.
+ꝟ. 7. <i>When my ſoul fainted within me</i>, &c.]
+Covered with grief; overwhelmed with ſorrow;
+ready to faint and ſink at the ſight of his ſins;
+and under a ſenſe of the wrath and diſpleaſure of
+God, and being forſaken by him: <i>I remembred the</i>
+<i>Lord</i>; his covenant and promiſes, his former mer-
+cies and loving-kindneſs, the gracious experiences
+he had had of theſe in times paſt; he remembred
+he was a God gracious and merciful, and ready
+to forgive, healed the backſlidings of his people,
+and ſtill loved them freely, and tenderly received
+and embraced them, when they returned to him:
+<i>and my prayer came in unto thee, into thine holy tem-</i>
+<i>ple</i>; into heaven itſelf, the habitation of God’s ho-
+lineſs, the temple where he dwells, and is wor-
+ſhipped by holy angels and glorified ſaints; the
+prayer the prophet put up in the fiſh’s belly, en-
+couraged to it by remembring the mercy and good-
+neſs of God, aſcended from thence, and reached
+the ears of the Lord of hoſts in the higheſt hea-
+vens, and met with a kind reception, and had a
+gracious anſwer; ſee <i>Pſ.</i> iii. 4. and xxii. 6.
+ꝟ. 8. <i>They that obſerve lying vanities, forſake their</i>
+<i>own mercy</i>, &c.] They that worſhip idols, who are
+nothing, mere vanity and lies, and deceive thoſe
+that ſerve them, theſe forſake the God of their
+lives, and of their mercies; and ſo do all ſuch who
+ſerve divers luſts and pleaſures, and purſue the va-
+nities of this life; and alſo thoſe who follow the
+dictates of carnal ſenſe and reaſon, to the neglect
+of the will of God, and obedience to his commands;
+which was <i>Jonah</i>’s caſe, and is, I think, chiefly in-
+tended. The <i>Targum</i>, <i>Syriac</i> verſion, and ſo <i>Jar-</i>
+<i>chi</i>, and moſt interpreters, underſtand it of wor-
+ſhippers of idols in general; and <i>Kimchi</i> of the mari-
+ners of the ſhip, <i>Jonah</i> had been in; who promiſed
+to relinquiſh their idols, but did not; and vowed
+to ſerve the Lord, and ſacrifice to him, but did
+not perform what they promiſed. But I rather
+think <i>Jonah</i> reflects upon himſelf in particular, as
+well as leaves this as a general inſtruction to others;
+that ſhould they do as he had done, give way to
+an evil heart of unbelief, and attend to the ſug-
+geſtions of a vain mind, and conſult with fleſh and
+blood, and be directed thereby, to the diſregard of
+God and his will; they will find, as he had done
+#catch to
+#sig 4
+#notes
+e | Texelius, Phœnix, l. 3. c. 6. p. 242, 243, 244, 228, 229.
+f | De excidio urb. Hieroſ. l. 3. c. 20.
+
+#page 517 f521
+#head Ch. ii. ꝟ. 9, 10. <i>J O N A H.</i> 517
+#block a
+to his coſt, that they forſake that God that has
+been gracious and merciful to them, and who is
+all goodneſs and mercy, <i>Pſ.</i> cxliv. 3. which to do
+is very ungrateful to him, and injurious to them-
+ſelves; and now he being ſenſible of his folly, and
+influenced by the grace and goodneſs of God to
+him, reſolves to do as follows:
+ꝟ. 9. <i>But I will ſacrifice unto thee with the voice</i>
+<i>of thankſgiving</i>, &c.] Not only offer up a legal
+ſacrifice in a ceremonial way, when he came to <i>Je-</i>
+<i>ruſalem</i>; but along with it the ſpiritual ſacrifice of
+praiſe, which he knew was more acceptable unto
+God; and thus Chriſt, his antitype, upon his de-
+liverance from his enemies, <i>Pſ.</i> xxii. 22, 25. and
+lxix. 30, 31: <i>I will pay that I have vowed</i>; when
+he was in his diſtreſs; as that he would ſacrifice
+after the above manner, or behave in a better
+manner for the future than he had done; and par-
+ticularly would go to <i>Nineveh</i>, if the Lord thought
+fit to ſend him again: <i>ſalvation</i> is <i>of the Lord</i>;
+this was the ground of the faith and hope of <i>Jo-</i>
+<i>nah</i> when at the worſt, and the matter of his pre-
+ſent praiſe and thankſgiving. There is one letter
+more in the word rendered <i>ſalvation</i>{g}, than uſual,
+which increaſes the ſenſe; and denotes, that all
+kind of ſalvation is of the Lord, temporal, ſpiri-
+tual, and eternal; not only this ſalvation from
+the devouring waves of the ſea, and from the
+grave of the fiſh’s belly, was of the Lord; but his
+deliverance from the terrors of the Lord, and the
+ſenſe he had of his wrath; and the peace and par-
+don he now partook of were from the Lord, as
+well as eternal ſalvation in the world to come, and
+the hope of it. All temporal ſalvations and deli-
+verances are from the Lord, and to him the glory
+of them belongs; and his name ſhould be praiſed
+on account of them; which <i>Jonah</i> reſolved to do
+for himſelf: and ſo is ſpiritual and eternal ſalva-
+tion; it is of Jehovah the Father, as to the origi-
+nal ſpring and motive of it, which is his grace,
+and not mens works, and is owing to his wiſdom,
+and not mens, for the plan and form of it; it is
+of Jehovah the Son, as to the impetration of it,
+who only has wrought it out; and it is of Jeho-
+vah the Spirit, as to the application of it to parti-
+cular perſons; and therefore the glory of it be-
+longs to all the three perſons, and ſhould be given
+#block b
+them. This is the epiphonema or concluſion of
+the prayer or thankſgiving; which ſhows that it
+was, as before obſerved, put into this form or or-
+der, after the ſalvation was wrought; tho’ that is
+related afterwards, as it is proper it ſhould, and
+as the order of the narration required.
+ꝟ. 10. <i>And the Lord ſpake unto the fiſh</i>, &c.]
+Or gave orders to it; he that made it, could com-
+mand it; all creatures are the ſervants of God, and
+do his will; what he ſays, is done; he ſo ordered
+it by his providence, that this fiſh ſhould come
+near the ſhore, and be ſo wrought upon by his
+power, that it could not retain <i>Jonah</i> any longer
+in its belly. It may be rendered{h}, <i>then the Lord</i>
+<i>ſpake</i>, &c. after <i>Jonah</i> had finiſhed his prayer, or
+put up thoſe ejaculations, the ſubſtance of which is
+contained in the above narrative: <i>and it vomited</i>
+<i>out Jonah upon the dry land</i>; not upon the ſhore of
+the <i>Red-ſea</i>, as ſome; much leſs upon the ſhore of
+<i>Nineveh</i>, which was not built upon the ſea-ſhore,
+but upon the river <i>Tigris</i>; and the fiſh muſt have
+carried him all round <i>Africa</i>, and part of <i>Aſia</i>, to
+have brought him to the banks of the <i>Tigris</i>;
+which could not have been done in three days
+time, nor in much greater. <i>Joſephus</i>{i} ſays, it was
+upon the ſhore of the <i>Euxine</i> ſea; but the neareſt
+part of it to <i>Nineveh</i>, was 1600 miles from <i>Tarſus</i>,
+which the whale, very ſlow in ſwimming, cannot
+be thought to go in three days; beſides, no very
+large fiſh ſwim in the <i>Euxine</i> ſea, becauſe of the
+ſtraits of the <i>Propontis</i>, thro’ which they cannot
+paſs, as <i>Bochart</i>{k} from various writers has proved.
+It is more likely, as others, that it was on the
+<i>Syrian</i> ſhore, or in the bay of <i>Iſſus</i>, now called the
+gulf of <i>Lajazzo</i>; or near <i>Alexandria</i>, or <i>Alexan-</i>
+<i>dretta</i>, now <i>Scanderoon</i>. But why not on the ſhore
+of <i>Paleſtine</i>? and indeed, why not near the place
+from whence they ſailed? <i>Huetius</i>{l} and others
+think it probable, that this caſe of <i>Jonah</i> gave riſe
+to the ſtory of <i>Arion</i>, who was caſt into the ſea
+by the mariners, took up by a dolphin, and car-
+ried to <i>Corinth</i>. <i>Jonah</i>’s deliverance was a type
+of our Lord’s reſurrection from the dead on the
+third day, <i>Matt.</i> xii. 40. and a pledge of ours;
+for after this inſtance of divine power, why ſhould
+it be thought a thing incredible, that God ſhould
+raiſe the dead?
+#block h
+C H A P. III.
+#block a
+#dropcap T
+THIS chapter gives an account of the re-
+newal of <i>Jonah</i>’s meſſage to <i>Nineveh</i>, and
+of his faithful execution of it, ꝟ. 1, 2, 3, 4. and
+of the fruit and effect of it, the converſion of the
+<i>Ninevites</i>, their faith in God, repentance of their
+ſins, and reformation from them, ꝟ. 5, 6, 7, 8, 9.
+and of God’s approbation thereof, by revoking
+the ſentence he had pronounced upon them, ꝟ.
+10.
+ꝟ. 1. <i>And the word of the Lord came unto Jonah</i>
+<i>the ſecond time</i>, &c.] <i>Jonah</i> having been ſcourged
+by the Lord for his ſtubbornneſs and diſobedience,
+and being humbled under the mighty hand of
+God, is tried a ſecond time, whether he would
+go on the Lord’s errand, and do his buſineſs;
+#block b
+and his commiſſion is renewed, as it was neceſſary
+it ſhould; for it would have been unſafe and dan-
+gerous for him to have proceeded upon the for-
+mer without a freſh warrant; as the <i>Iſraelites</i>,
+when they refuſed entring into the land of <i>Canaan</i>
+to poſſeſs it, upon the report of the ſpies, and
+afterwards reflecting upon their ſin, would go up
+without the word of the Lord, and contrary to
+the advice of <i>Moſes</i>, many of them periſhed in the
+attempt, being cut off by the <i>Amalekites</i>, <i>Numb.</i>
+xiv. 1, 3, 40—45. and this renewal of <i>Jonah</i>’s
+commiſſion ſhows, that he was ſtill continued in
+his office as a prophet, notwithſtanding his fail-
+ings; as the apoſtles were in theirs, tho’ they all
+forſook Chriſt, and <i>Peter</i> denied him, <i>Matt.</i> xxvi.
+56, 75. and xxviii. 19. <i>John</i> xxi. 15, 16, 17. and
+#catch that
+#sig Vol. II. Nº. 39. 6 P
+#notes
+g | {he:ישועתה}.
+h | So {he:ו} is ſometimes uſed, and is ſo rendered Pſ. lxxviii. 34. Job, x. 10. See Noldius, p. 308, 309.
+i | Antiqu. l. 9. c. 10. §. 2.
+k | Hierozoic. par. 2. l. 5. c. 12. col. 744.
+l | Demonſtr. Evangel. prop. 4. p. 294.
+
+#page 518 f522
+#head 518 <i>J O N A H.</i> Ch. iii. ꝟ. 2—5.
+#block a
+that the Lord had heard his prayer, and graciouſly
+received him, and took away his iniquity from
+him, employing him again in his ſervice, being
+more fitted for it: <i>ſaying</i>, as follows,
+ꝟ. 2. <i>Ariſe, go unto Nineveh that great city</i>, &c.]
+So it is called ch. i. 2. ſee the note there. The or-
+der runs in the ſame words as before; and the ſame
+diſcouragements are preſented to <i>Jonah</i>, taken from
+the greatneſs of the city, the number of its inha-
+bitants, its being the metropolis of the <i>Aſſyrian</i>
+empire, and the ſeat of the greateſt monarch on
+earth, to try his faith; but theſe had not the like
+effect as before; for he had now another ſpirit
+given him, not of fear, but of a ſound mind; he
+conſidered he was ſent by a greater king, and that
+more were they that were on his ſide, than the in-
+habitants of this place, who might poſſibly be a-
+gainſt him: <i>and preach unto it the preaching that I</i>
+<i>bid thee</i>; that he had bid him before, declaring
+and expoſing their wickedneſs, and telling them
+that in a ſhort time their city would be deſtroyed.
+<i>Jonah</i> muſt not be gratified with any alteration in
+the meſſage; but he muſt go with it as it had be-
+fore been given, or what he now bid, or ſhould
+bid him; the word of the Lord muſt be ſpoken
+juſt as it is delivered; nothing muſt be added to it,
+or taken from it; the whole counſel of God muſt
+be declared; prophets and miniſters muſt preach,
+not as men bid them, but as God bids them. The
+<i>Targum</i> is, “propheſy againſt it the prophecy which
+“I ſpeak with thee.”
+ꝟ. 3. <i>So Jonah aroſe, and went unto Nineveh, ac-</i>
+<i>cording to the word of the Lord</i>, &c.] He was no
+longer diſobedient to the heavenly viſion, being
+taught by the rod, he acts according to the word;
+he’s now made willing to go on the Lord’s er-
+rand, and do his buſineſs, under the influence of his
+power and grace; he ſtands not conſulting with the
+fleſh, but immediately ariſes and ſets forward on
+his journey, as directed and commanded, being
+rid of that timorous ſpirit, and thoſe fears, he was
+before poſſeſſed of; his afflictions had been greatly
+ſanctified to him, to reſtore his ſtraying ſoul, and
+cauſe him to keep and obſerve the word of the
+Lord; and his going to <i>Nineveh</i>, and preaching
+to an heathen people, after his deliverance out of
+the fiſh’s belly, was a type of the preaching of the
+goſpel to the <i>Gentiles</i> by the apoſtles, according to
+the commiſſion of Chriſt renewed unto them, after
+his reſurrection from the dead, <i>Acts</i> xxvi. 23. and
+after many failings of theirs. <i>Now Nineveh was</i>
+<i>an exceeding great city</i>; or <i>a city great to God</i>{m}; not
+dear to him, for it was full of wickedneſs; not
+great in his eſteem, with whom the whole earth is
+as nothing; but known by him to be what it was;
+and the name of God is often uſed of things, to
+expreſs the ſuperlative nature and greatneſs of
+them, as trees of God, mountains of God, the
+flame of God, <i>&c. Pſ.</i> xxxvi. 7. and lxxx. 10.
+<i>Cant.</i> viii. 6. it was a greater city than <i>Babylon</i>, of
+which ſee the note on ch. i. 2: <i>of three days jour-</i>
+<i>ney</i>; in compaſs, being ſixty miles, as <i>Diodorus Si-</i>
+<i>culus</i>{n} relates; and allowing twenty miles for a
+day’s journey on foot, as this was, and which is
+as much as a man can ordinarily do to hold it, was
+juſt three days journey; and ſo <i>Herodotus</i>{o} reckons
+a day’s journey at an 150 furlongs, which make
+about nineteen miles; but, according to the <i>Jewiſh</i>
+writers, a middling day’s journey is ten parſa’s{p},
+#block b
+and every parſa makes four miles, ſo that with
+them it is forty miles: or elſe it was three days
+journey in the length of it, as <i>Kimchi</i> thinks, from
+end to end. This is obſerved to ſhew the great-
+neſs of the city, which was the greateſt in the
+whole world, as well as to lead on to the follow-
+ing account.
+ꝟ. 4. <i>And Jonah began to enter into the city a</i>
+<i>day’s journey</i>, &c.] As ſoon as he came to it, he
+did not go into an inn, to refreſh himſelf after his
+weariſome journey; or ſpend his time in gazing
+upon the city, and to obſerve its ſtructure, and
+the curioſities of it; but immediately ſets about his
+work, and proclaims what he was bid to do; and
+before he could finiſh one day’s journey, he had
+no need to proceed any further, the whole city was
+alarmed with his preaching, was terrified with it,
+and brought to repentance by it: <i>and he cried</i>; as
+he went along; he lift up his voice like a trumpet,
+that every one might hear; he did not mutter it
+out, as if afraid to deliver his meſſage, but cried
+aloud in the hearing of all; and very probably now
+and then made a ſtop in the ſtreets, where there
+was a concourſe of people, or where more ſtreets
+met, and there, as an herald, proclaimed what he
+had to ſay: <i>and ſaid, yet forty days and Nineveh</i>
+<i>ſhall be overthrown</i>; not by a foreign army beſieg-
+ing and taking it, which was not probable to be
+done in ſuch a ſpace of time, but by the imme-
+diate power of God; either by fire from heaven,
+as he overthrew <i>Sodom</i> and <i>Gomorrha</i>, their works
+being like theirs, as <i>Kimchi</i> and <i>Ben-Melech</i> ob-
+ſerve, or by an earthquake; that is, within forty
+days, or at the end of forty days, as the <i>Targum</i>;
+not exceeding ſuch a ſpace, which was granted for
+their repentance, which is implied, tho’ not ex-
+preſſed; and muſt be underſtood with this proviſo,
+except it repented, for otherwiſe why is any time
+fixed? and why have they warning given them?
+or the prophet ſent to them? and why were they
+not deſtroyed at once, as <i>Sodom</i> and <i>Gomorrha</i>,
+without any notice? doubtleſs, ſo it would have
+been, had not this been the caſe. The <i>Septuagint</i>
+verſion very wrongly reads, <i>yet three days</i>, &c. and
+as wrongly does <i>Joſephus</i>{q} make <i>Jonah</i> to ſay, that
+in a ſhort time they would loſe the empire of
+<i>Aſia</i>, when only the deſtruction of <i>Nineveh</i> is
+threatened; though indeed, that loſs followed
+upon it.
+ꝟ. 5. <i>So the people of Nineveh believed God</i>, &c.]
+Or <i>in God</i>{r}; in the word of the Lord, as the <i>Tar-</i>
+<i>gum</i>; they believed there was a God, and that he,
+in whoſe name <i>Jonah</i> came, was the true God;
+they believed the word the prophet ſpake was not
+the word of man, but the word of God; faith
+came by hearing the word, which is the ſpring
+of true repentance, and the root of all good works.
+<i>Kimchi</i> and <i>R. Jeſhuah</i>, in <i>Aben Ezra</i>, ſuppoſe,
+that the men of the ſhip, in which <i>Jonah</i> had been,
+were at <i>Nineveh</i>; and theſe teſtified that they had
+caſt him into the ſea, and declared the whole af-
+fair concerning him; and this ſerved greatly to
+engage their attention to him, and believe what
+he ſaid: but this is not certain; and beſides, their
+faith was the effect of the divine power that went
+along with the preaching of <i>Jonah</i>, and not owing
+to the perſuaſion of men. <i>And proclaimed a faſt</i>;
+not of themſelves, but by the order of their king,
+as follows; tho’ <i>Kimchi</i> thinks this was before that:
+#catch and
+#sig 3
+#notes
+m | {he:גדולה לאלהים} magna Deo, Montanus, Vatablus, Tigurine verſion, Mercerus, Druſius, Cocceius.
+n | Biblioth. l. 2. p. 92.
+o | Terpſichore, ſive l. 5. c. 53.
+p | T. Bab. Peſachim, fol. 94. 1.
+q | Antiqu. l. 9. c. 10. §. 2.
+r | {he:באלהים} in Deum, V. L.
+
+#page 519 f523
+#head Ch. iii. ꝟ. 6—9. <i>J O N A H.</i> 519
+#block a
+<i>and put on ſackcloth, from the greateſt of them, even</i>
+<i>to the leaſt of them</i>; both with reſpect to rank and
+age, ſo univerſal were their faſting and mourning;
+in token of which they ſtripped themſelves of their
+common and rich apparel, and clothed themſelves
+with ſackcloth; as was uſual in extraordinary caſes
+of mourning, not only with the <i>Jews</i>, but other
+nations.
+ꝟ. 6. <i>For word came unto the king of Nineveh</i>,
+&c.] Who was not <i>Sardanapalus</i>, a very diſſolute
+prince, and abandoned to his luſts; but rather
+<i>Pul</i>, the ſame that came againſt <i>Menahem</i> king of
+<i>Iſrael</i>, 2 <i>Kings</i> xv. 19. as biſhop <i>Uſher</i>{s} thinks; to
+him news were brought, that there was ſuch a pro-
+phet come into the city, and publiſhed ſuch and
+ſuch things, which met with credit among the peo-
+ple; and that theſe of all ranks and degrees, age
+and ſex, were affected with it, and thrown into the
+utmoſt concern about it; ſo very ſwiftly did the
+miniſtry of <i>Jonah</i> ſpread in the city; and what he
+delivered was ſo quickly carried from one to an-
+other, that in one day’s time it reached the palace,
+and the royal ear: <i>and he aroſe from his throne</i>;
+where he ſat in great majeſty and ſplendor, encir-
+cled by his nobles, receiving their careſſes and com-
+pliments; or it may be giving audience to foreign
+embaſſadors, ſent to court his friendſhip and alli-
+ance; or hearing cauſes, and redreſſing the griev-
+ances of his ſubjects; for he appears to be one that
+did not indulge himſelf in hunting, and ſuch like
+exerciſes, or in his luſts and pleaſures: <i>and he laid</i>
+<i>his robe from him</i>; his royal apparel, his imperial
+robe, and garments of his glory, as the <i>Targum</i>;
+or his glorious garments, with which he was richly
+and moſt magnificently arrayed; he put off theſe,
+and left his throne, in token of his concern at hear-
+ing ſuch diſmal tidings, as the overthrow of his ca-
+pital city, and of his humiliation and abaſement:
+<i>and covered</i> him <i>with ſackcloth</i>; which was very
+rough and coarſe, and muſt be very diſagreeable
+to a perſon ſo tender and delicate, and was what
+the meaneſt of his ſubjects wore on this occaſion:
+<i>and ſat in aſhes</i>; or <i>in the</i> or <i>that aſhes</i>{t}; uſed in
+ſuch times of mourning, which were either ſtrewed
+under him, or put upon his head; and this, with
+the other, were done to afflict the body, and affect
+the mind with a ſenſe of ſin, and the miſery threat-
+ned for ſin, and to ſhew deep humiliation for it.
+ꝟ. 7. <i>And he cauſed it to be proclaimed and pub-</i>
+<i>liſhed through Nineveh</i>, &c.] By an herald or he-
+ralds, ſent into the ſeveral parts of the city: <i>by</i>
+<i>the decree of the king and his nobles</i>; with whom he
+conſulted, and whoſe advice he took; and who
+were equally concerned at this news, and very pro-
+bably were preſent when word was brought to the
+king concerning it: <i>let neither man nor beaſt, herd</i>
+<i>nor flock taſte any thing</i>; a very ſtrict and general
+faſt this: abſtinence from all food was enjoined;
+not only men of every rank and age, but the cat-
+tel likewiſe, horſes and camels, they uſed either
+for their pleaſure or buſineſs; their oxen, cows,
+and calves of their herd; their ſheep, goats, lambs,
+and kids of their flocks: <i>let them not feed, nor</i>
+<i>drink water</i>; no food were to be put into their
+mangers or folds; nor were they to be ſuffered
+to graze in their paſtures, or to be allowed the
+leaſt quantity of food or drink; this was ordered
+#block b
+to make the mourning the greater; thus <i>Virgil</i>{u}
+deſcribes the mourning for the death of <i>Cæſar</i>, by
+the oxen not coming to the rivers to drink, nor
+touching the graſs of the field; and to afflict their
+minds the more, and for their greater mortifica-
+tion, ſince theſe creatures were for their uſe and
+pleaſure. Faſting was uſed by the <i>Heathens</i>, as
+well as the <i>Jews</i>, in ſome caſes; particularly the
+<i>Egyptians</i>, as <i>Herodotus</i>{w} obſerves, from whom the
+<i>Aſſyrians</i> might take it.
+ꝟ. 8. <i>But let man and beaſt be covered with ſack-</i>
+<i>cloth</i>, &c.] As the king was, and the people alſo
+were; and this order enjoined the ſame to the
+beaſts, horſes and camels, whoſe rich trappings
+were to be taken off, and ſackcloth put upon them,
+for the greater ſolemnity of the mourning; as at
+this day, at the funerals of great perſons, not only
+the horſes which draw the hearſe and mourning-
+coaches are covered with black velvet, to make
+the ſolemnity more awful, but others are led,
+clothed in like manner: <i>and cry mightily unto God</i>;
+which clauſe ſtands ſo cloſely connected with the
+former, as if it reſpected beaſts as well as men,
+who ſometimes are ſaid to cry for food in times of
+drought and diſtreſs, <i>Joel</i> i. 20. and who here
+might purpoſely be kept from food and drink,
+that they might cry, and ſo the more affect the
+minds of the <i>Ninevites</i>, in their humiliation and
+abaſement; but men are principally meant, at
+leaſt, who were to cry unto God intenſely and
+earneſtly, with great ardor, fervency, and impor-
+tunity; not only aloud, and with a ſtrong voice,
+but with their whole heart, as <i>Kimchi</i> and <i>Ben Me-</i>
+<i>lech</i> interpret it; heartily, ſincerely, and devoutly,
+for the averting divine wrath, and the pardon of
+their ſins, and the ſparing of their city: <i>yea, let</i>
+<i>them turn every one from his evil way</i>; as well know-
+ing that faſting and prayer would be of no avail,
+without leaving every one their ſinful courſes, and
+reforming their life and manners: <i>and from the</i>
+<i>violence that</i> is <i>in their hands</i>; their rapine and op-
+preſſion, their thefts and robberies, and preying
+upon the ſubſtance of others; which ſeem to be the
+reigning vices of this city, in doing which many
+murders were committed alſo; ſee <i>Nah.</i> iii. 1. the
+<i>Jewiſh</i> writers interpret this of making reſtitution
+for rapine and violence, which is a genuine fruit
+of repentance; ſee <i>Luke</i> xix. 8. The <i>Septuagint</i>
+verſion underſtands this, not as a direction from
+the king to the men of <i>Nineveh</i> what they ſhould
+do, but as a narrative of what they did; and no
+doubt but they did theſe things, put on ſackcloth,
+faſt, pray, and turn from their evil ways; yet they
+are the inſtructions of the king unto them, and the
+orders he gave them.
+ꝟ. 9. <i>Who can tell</i>, &c.] The <i>Septuagint</i> and
+<i>Arabic</i> verſions prefix to this the word <i>ſaying</i>, and
+take them to be, not the words of the king, but
+of the <i>Ninevites</i>; tho’ very wrongly: or <i>who is he</i>
+<i>that knows</i>; which ſome connect with the next
+word, <i>he will return</i>; that is, that knows the ways
+of repentance, he will return, as <i>Kimchi</i> and <i>Ben</i>
+<i>Melech</i>; or that knows that he has ſinned, as
+<i>Aben Ezra</i>; or that knows the tranſgreſſions he is
+guilty of, will return, as <i>Jarchi</i>; and ſo the <i>Tar-</i>
+<i>gum</i>, “whoſoever knows that ſins are in his hands,
+“he will return, or let him return from them:”
+#catch but
+#notes
+s | Annales Vet. Teſt. A. M. 3233. Vid. Rollin’s Ancient Hiſtory, vol. ii. p. 30.
+t | {he:על האפר} in cinere illo, Vatablus, Tarnovius.
+u | Non ulli paſtos, illis egere diebus, Frigida Daphni boves, ad flumina, nulla neque amnem Libavit quadrupes, nec graminis attigit herbam. Bucolic. Eclog. 5. l. 24, &c.
+w | L. 2. c. 4. & l. 4. c. 186.
+
+#page 520 f524
+#head 520 <i>J O N A H.</i> Ch. iii. ꝟ. 10.
+#block a
+but they are the words of the king, with reſpect
+to God, encouraging his ſubjects to the above
+things, from the conſideration of the probability,
+or at leaſt poſſibility, of God’s being merciful to
+them: if <i>God will turn and repent, and turn away</i>
+<i>from his fierce wrath, that we periſh not</i>; he ſpeaks
+here not as deſpairing, nor as abſolutely doubting,
+but as between hope and fear; for by the light of
+nature, it is not certain that God will pardon men
+upon repentance; ’tis only probable or poſſible he
+may; neither the light of nature, nor the law of
+<i>Moſes</i>, connect repentance and remiſſion of ſins,
+’tis the goſpel does this; and it is only by the
+goſpel-revelation that any can be aſſured that God
+will forgive, even penitent ſinners; however, this
+heathen prince encourages his ſubjects not to de-
+ſpair of, but to hope for the mercy of God, tho’
+they could not be ſure of it; and it may be ob-
+ſerved, that he does not put their hope of not pe-
+riſhing, or of ſalvation, upon their faſting, pray-
+ing, and reformation, but upon the will, mercy,
+and goodneſs of God.
+ꝟ. 10. <i>And God ſaw their works, that they turned</i>
+<i>from their evil way</i>, &c.] Not their outward works,
+in putting on ſackcloth and aſhes, and faſting; but
+their inward works, their faith in him, and repen-
+tance towards him; and which were attended with
+fruits and works meet for repentance, in that they
+forſook their former courſe of life, and refrained
+from it; and theſe he ſaw not barely with his eye
+#block b
+of omniſcience, as he ſees all perſons and things,
+good and bad, but ſo as to like them, approve of
+them, and accept them, in which ſenſe the word
+is uſed <i>Gen.</i> i. 4, 31. and iv. 4. and ſo the repen-
+tance of theſe men is ſpoken of with commenda-
+dation by Chriſt, and as what would riſe up in
+judgment, and condemn the men of that genera-
+tion, <i>Matt.</i> xii. 41: <i>and God repented of the evil</i>
+<i>that he had ſaid that he would do unto them, and he</i>
+<i>did it not</i>; this is ſpoken after the manner of men,
+as <i>Aben Ezra</i> obſerves; and is to be underſtood,
+not of any ſuch affection in God as repentance;
+but of an effect done by him, which carries in it
+a ſhew of repentance, or reſembles what is done by
+men when they repent; then they change their courſe
+and conduct; ſo the Lord, tho’ he never changes
+his will, nor repents of or revokes his decrees, or
+alters his purpoſes; yet he ſometimes wills a change,
+and makes an alteration in the diſpenſations of his
+providence, according to his unchangeable will.
+God, in this caſe, did not repent of his decrees
+concerning the <i>Ninevites</i>, but of what he had ſaid
+or threatened, reſpecting the overthrow of <i>Ni-</i>
+<i>neveh</i>, in caſe of their impenitence; it was his will
+that they ſhould be told of their ſin and danger,
+and by this means be brought to repentance, and
+the wrath threatened them be averted; ſo that
+here was a change, not of his mind and will con-
+cerning them, but of his outward diſpenſations to-
+wards them; ſee <i>Jer.</i> xviii. 7, 8, 9, 10.
+#block h
+C H A P. IV.
+#block a
+#dropcap T
+THIS chapter gives us an account of <i>Jonah</i>’s
+diſpleaſure at the repentance of the <i>Nine-</i>
+<i>vites</i>, and at the Lord’s ſhewing mercy unto them,
+ꝟ. 1. the angry prayer of <i>Jonah</i> upon it, ꝟ. 2, 3.
+the Lord’s gentle reproof of him for it, ꝟ. 4. his
+conduct upon that, ꝟ. 5. the gourd prepared for
+him; its riſe, uſefulneſs, and deſtruction, which
+raiſed different paſſions in <i>Jonah</i>, ꝟ. 6, 7, 8. the
+improvement the Lord made of this to rebuke <i>Jo-</i>
+<i>nah</i>, for his diſplicency at the mercy he ſhewed to
+the <i>Ninevites</i>, and to convict him of his folly, ꝟ.
+9, 10, 11.
+ꝟ. 1. <i>But it diſpleaſed Jonah exceedingly, and he</i>
+<i>was very angry</i>, &c.] <i>Jonah</i> was <i>mirabilis homo</i>, as
+one calls him, an amazing man; the ſtrangeſt,
+oddeſt, and moſt out of the way man, for a good
+man, and a prophet, as one ſhall ever hear or read
+of. Diſpleaſed he was at that, which one would
+have thought he would have exceedingly rejoiced
+at, the ſucceſs of his miniſtry, as all good men,
+prophets, and miniſters of the word do; nothing
+grieves them more, than the hardneſs of mens
+hearts, and the unſucceſsfulneſs of their labours;
+and nothing more rejoices them, than the conver-
+ſion of ſinners by them; but <i>Jonah</i> is diſpleaſed
+at the repentance of the <i>Ninevites</i> thro’ his preach-
+ing, and at the mercy of God ſhewed unto them:
+diſpleaſed at that, on account of which there is
+joy in heaven among the divine perſons, Father,
+Son, and Spirit, and among the holy angels, even
+over one repenting ſinner; and much more over
+many thouſands, as in this caſe: diſpleaſed at that
+which is the grudge, the envy, and ſpite of de-
+vils, and which they do all they can to hinder:
+and the more ſtrange it is, that <i>Jonah</i> ſhould act
+ſuch a part at this time, when he himſelf had juſt
+#block b
+received mercy of the Lord in ſo extraordinary a
+manner, as to be delivered out of the fiſh’s belly,
+even out of the belly of hell; which one would
+think would have warmed his heart with love, not
+only to God, but to the ſouls of men, and cauſed
+him to have rejoiced, that others were ſharers with
+him in the ſame grace and mercy. The reaſons of
+this ſtrange conduct, if they may be called rea-
+ſons, are ſuppoſed to be theſe: one reaſon was,
+his own honour, which he thought lay at ſtake,
+and that he ſhould be reckoned a falſe prophet, if
+<i>Nineveh</i> was not deſtroyed at the time he had fixed;
+but the proviſo implied, tho’ not expreſſed, “ex-
+“cept ye repent,” ſecured his character; which
+was the ſenſe of the divine Being, and ſo the <i>Ni-</i>
+<i>nevites</i> underſtood it, or at leaſt hoped this was
+the caſe, and therefore repented, and which the
+mercy ſhown them confirmed: nor had <i>Jonah</i> any
+reaſon to fear they would have reproached him with
+ſuch an imputation to his character; but on the
+contrary, would have careſſed him as the moſt wel-
+come perſon that ever came to their city, and had
+been the inſtrument of ſhewing them their ſin and
+danger, and of bringing them to repentance, and
+ſo of ſaving them from threatened ruin; and they
+did him honour by believing at once what he ſaid,
+and by repenting at his preaching; and which is
+teſtified by Chriſt, and ſtands recorded to his ho-
+nour, and will be tranſmitted to the lateſt poſte-
+rity: another reaſon was, his prejudice to the <i>Gen-</i>
+<i>tiles</i>, which was unreaſonable; for tho’ this was
+the foible of the <i>Jewiſh</i> nation, grudging that any
+favours ſhould be beſtowed upon the <i>Gentiles</i>, or
+propheſied of them; ſee <i>Rom.</i> x. 19, 20. yet a pro-
+phet ſhould have diveſted himſelf of ſuch preju-
+dices, as <i>Iſaiah</i> and others did; and eſpecially when
+he found his miniſtry was ſo bleſſed among them,
+#catch he
+#sig 4
+#notes
+
+#page 521 f525
+#head Ch. iv. ꝟ. 2—4. <i>J O N A H.</i> 521
+#block a
+he ſhould have been ſilent, and glorified God for
+his mercy, and ſaid as the converted <i>Jews</i> did in
+<i>Peter</i>’s time, <i>then God hath granted unto the Gen-</i>
+<i>tiles repentance unto life</i>; to do otherwiſe, and as
+<i>Jonah</i> did, was to act like the unbelieving <i>Jews</i>,
+who <i>forbid</i> the apoſtles to <i>preach to the Gentiles, that</i>
+<i>they might be ſaved.</i> A third reaſon ſuppoſed is,
+the honour of his own countrymen, which he
+thought would be reflected on, and might iſſue in
+their ruin, they not returning from their evil ways,
+when the heathens did: a poor weak reaſon this!
+with what advantage might he have returned to
+his own country? with what force of argument
+might he have accoſted them, and upbraided them
+with their impenitence and unbelief; that <i>Gentiles</i>
+at one ſermon ſhould repent in ſackcloth and aſhes,
+when they had the prophets one after another ſent
+them, and without effect? and who knows what
+might have been the iſſue of this? laſtly, the glory
+of God might be pretended; that he would be
+reckoned a liar, and his word a falſhood, and be
+derided as ſuch by atheiſts and unbelievers; but
+here was no danger of this from theſe penitent
+ones; and beſides, the proviſo before-mentioned
+ſecured the truth and veracity of God; and who
+was honoured by theſe perſons, by their imme-
+diate faith in him, and repentance towards him;
+and his grace and mercy were as much glorified in
+the ſalvation of them, as his juſtice would have
+been in their deſtruction.
+ꝟ. 2. <i>And he prayed unto the Lord</i>, &c.] But
+in a very different manner from his praying in the
+fiſhes belly: this was a very diſorderly prayer, put
+up in the hurry of his ſpirit, and in the heat of
+paſſion: prayer ſhould be fervent indeed, but not
+like that of a man in a fever; there ſhould be a
+warmth and ardour of affection in it, but it ſhould
+be without wrath, as well as without doubting:
+this is called a prayer, becauſe <i>Jonah</i> thought it to
+be ſo, and put it up to the Lord as one. It be-
+gins in the form of a prayer; and it ends with a
+petition, tho’ an unlawful one; and has nothing
+of true and right prayer in it; no celebration of
+the divine being, and his perfections; no confeſſion
+of ſin, or a petition for any bleſſing of providence
+or grace; but mere wrangling, contending and
+quarrelling with God: <i>and ſaid, I pray thee, O</i>
+<i>Lord, was not this my ſaying, when I was yet in my</i>
+<i>country?</i> in <i>Judea</i>, or in <i>Galilee</i>, at <i>Geth-hepher</i>;
+was not this what I thought and ſaid within my-
+ſelf, and to thee, that this would be the iſſue and
+conſequence of going to the <i>Ninevites</i>; they would
+repent of their ſins, and thou wouldſt forgive them;
+and ſo thou wouldſt be reckoned a liar, and I a
+falſe prophet? and now things are come to paſs
+juſt as I thought and ſaid they would: and thus
+he ſuggeſts that he had a greater or better foreſight
+of things than God himſelf; and that it would
+have been better if his ſaying had been attended
+unto, and not the order of him to <i>Nineveh</i>; how
+audacious and inſolent was this! <i>therefore I fled</i>
+<i>before unto Tarſhiſh</i>; before he could have a ſecond
+order to <i>Nineveh</i>: here he juſtifies his flight to
+<i>Tarſhiſh</i>, as if he had good reaſon for it; and that
+it would have been better if he had not been
+ſtopped in his flight, and had gone to <i>Tarſhiſh</i>,
+and not have gone to <i>Nineveh</i>. This is amazing,
+after ſuch ſevere corrections for his flight, and
+after ſuch ſucceſs at <i>Nineveh: for I know that thou</i>
+<i>art a gracious God, and merciful, ſlow to anger, and</i>
+#block b
+<i>of great kindneſs, and repenteſt thee of the evil</i>; this
+he knew from his own experience, for which he
+had reaſon to be thankful, and from the procla-
+mation of God, in <i>Exod.</i> xxxiv. 6, 7. which he
+ſeems to have reſpect unto; and a glorious one it
+is, tho’ <i>Jonah</i> ſeems to twit and upbraid the Lord
+with his grace and mercy to men, as if it was a
+weakneſs and infirmity in him, whereas it is his
+higheſt glory, <i>Exod.</i> xxxiii. 18, 19. he ſeems to
+ſpeak of him, and repreſent him as if he was all
+mercy, and nothing elſe; which is a wrong repre-
+ſentation of him; for he is righteous, as well as
+merciful; and in the ſame place where he pro-
+claims himſelf to be ſo, he declares that he will
+<i>by no means clear the guilty</i>: but here we ſee that
+good men, and prophets, and miniſters of the word,
+are men of like paſſions with others, and ſome of
+greater paſſions; and here we have an inſtance of
+the prevailing corruptions of good men, and how
+they break out again, even after they have been
+ſcourged for them; for afflictions, tho’ they are
+corrections for ſin, and do reſtrain it, and humble
+for it, and both purge and prevent it, yet do not
+wholly remove it.
+ꝟ. 3. <i>Therefore now, O Lord, take I beſeech thee</i>
+<i>my life from me</i>, &c.] Or, <i>my ſoul</i>{x}. This, as
+<i>Druſius</i> remarks, may be obſerved againſt thoſe
+that think the ſoul is not immortal; for by this
+it appears, that it may be taken from the body,
+and that it exiſts ſeparate from it, and does not die
+with it; and ſince the body dies upon its removal,
+for <i>the body without the ſpirit is dead</i>, as <i>James</i>
+ſays; death is expreſſed by this phraſe, <i>Job</i> xxvii.
+8. <i>Acts</i> viii. 33. here <i>Jonah</i> allows that God is the
+God of life, the author and giver of it, and is
+the ſole diſpoſer of it; it is in his own power to
+take it away, and not man’s: ſo far <i>Jonah</i> was
+right, that he did not in his paſſion attempt to
+take away his own life; only deſires the Lord to
+do it, tho’ in that he is not to be juſtified; for
+tho’ it may be lawful for good men to deſire to
+die, with ſubmiſſion to the will of God; that they
+might be free from ſin, and ſerve him without it,
+and be with Chriſt, and in the enjoyment of the
+divine preſence, as the apoſtle <i>Paul</i>, and others
+did, 2 <i>Cor.</i> v. 6, 8. <i>Phil.</i> i. 21, 23. but not thro’
+diſcontent, as <i>Elijah</i>, 1 <i>Kings</i> xix. 4. or merely to
+be rid of troubles, and to be free from pain and
+afflictions, as <i>Job</i>, ch. vi. 1, 2, 3, 8, 9. and much
+leſs in a pet and paſſion, as <i>Jonah</i> here, giving
+this reaſon for it, <i>for it is better for me to die than</i>
+<i>to live</i>; not being able to bear the reproach of
+being a falſe prophet, which he imagined would
+be caſt upon him; or, as <i>Aben Ezra</i> and <i>Kimchi</i>,
+that he might not ſee the evil come upon <i>Iſrael</i>,
+which he feared the repentance of the <i>Ninevites</i>
+would be the occaſion of. <i>Jonah</i> was in a very
+poor frame of ſpirit to die in; this would not
+have been dying in faith and hope in God; which
+graces cannot be thought to be in lively exerciſe
+in him, when he was quarrelling with God; nei-
+ther in love to God, with whom he was angry;
+nor in love to men, at whoſe repentance, and
+finding mercy with the Lord, he was diſpleaſed.
+ꝟ. 4. <i>Then ſaid the Lord, doſt thou well to be</i>
+<i>angry?</i>] A mild and gentle reproof this; which
+ſhews him to be a God gracious and merciful, and
+ſlow to anger; he might have anſwered <i>Jonah</i>’s
+paſſionate wiſh, and ſtruck him dead at once, as
+<i>Ananias</i> and <i>Sapphira</i> were; but he only puts this
+#catch queſtion,
+#sig Vol. II. N. 39. 6 Q
+#notes
+x | {he:את נפשי} animam meam, V. L. Pagninus, Montanus, Junius & Tremellius, Piſcator, Druſius, Cocceius.
+
+#page 522 f526
+#head 522 <i>J O N A H.</i> Ch. iv. ꝟ. 5, 6.
+#block a
+queſtion, and leaves it with him to conſider of.
+Some render it, <i>is doing good diſpleaſing to thee</i>{y}?
+art thou angry at that, becauſe I do good to whom
+I will? ſo <i>R. Japhet</i>, as <i>Aben Ezra</i> obſerves, tho’
+he diſproves of it: according to this the ſenſe is,
+is doing good to the <i>Ninevites</i>, ſhewing mercy to
+them upon their repentance, ſuch an eye-ſore to
+thee? is thine eye evil, becauſe mine is good?
+ſo the ſcribes and phariſees indeed were diſpleaſed
+with Chriſt for converſing with publicans and ſin-
+ners, which was for the good of their ſouls; and
+the elder brother was angry with his father for re-
+ceiving the prodigal; and of the ſame caſt <i>Jonah</i>
+ſeems to be, at leaſt at this time, being under the
+power of his corruptions. There ſeems to be an
+emphaſis upon the word <i>thou</i>; doſt <i>thou</i> well to be
+angry? what, <i>thou</i> a creature, be angry with his
+creator? a worm, a potſherd of the earth, with
+the God of heaven and earth? what, <i>thou</i> that
+haſt received mercy thyſelf in ſuch an extraordinary
+manner, and ſo lately, and be angry at mercy
+ſhown to others? what, <i>thou</i> a prophet of the
+Lord, that ſhould have at heart the good of im-
+mortal ſouls, and be diſpleaſed that thy miniſtry
+has been the means of the converſion and repent-
+ance of ſo many thouſands? is there any juſt
+cauſe for all this anger? no, it is a cauſeleſs one;
+and this is put to the conſcience of <i>Jonah</i>; he
+himſelf is made judge in his own cauſe; and it
+looks, as if upon ſelf-reflection and re-conſidera-
+tion, when his paſſions cooled and ſubſided, that
+he was ſelf-convicted and ſelf-condemned, ſince no
+anſwer is returned. The <i>Targum</i> is, “art thou
+“exceeding angry?” and ſo other interpreters,
+<i>Jewiſh</i> and <i>Chriſtian</i>{z}, underſtand it of the vehe-
+mency of his anger.
+ꝟ. 5. <i>So Jonah went out of the city</i>, &c.] Had
+not the inhabitants of it repented, he had done
+right to go out of it, and ſhake the duſt of his
+feet againſt it; or, in ſuch a caſe, had he gone
+out of it, as <i>Lot</i> out of <i>Sodom</i>, when juſt going to
+be overthrown; but <i>Jonah</i> went out in a ſullen fit,
+becauſe it was to be ſpared; tho’ ſome render the
+words, <i>now Jonah had gone out of the city</i>{a}; that
+is, before all this paſſed, recorded in the preceding
+verſes; and ſo <i>Aben Ezra</i> obſerves, that the ſcrip-
+ture returns here to make mention of the affairs
+of <i>Jonah</i>, and what happened before the accom-
+pliſhment of the forty days: <i>and ſat on the eaſt-</i>
+<i>ſide of the city</i>; where he might have very probably
+a good ſight of it; and which lay the reverſe of
+the road to his own country; that if the inhabi-
+tants ſhould purſue him, they would miſs of him;
+which ſome ſuppoſe he might be in fear of, ſhould
+their city be deſtroyed: <i>and there made him a</i>
+<i>booth</i>; of the boughs of trees, which he erected,
+not to continue in, but for a ſhort time, expecting
+in a few days the iſſue of his prediction: <i>and ſat</i>
+<i>under it in the ſhadow</i>; to ſhelter him from the
+heat of the ſun: <i>till he might ſee what would be-</i>
+<i>come of the city</i>; or, <i>what would be done in</i> it, or
+<i>with</i> it{b}; if this was after he knew that the Lord
+had repented of the evil he threatened, and was
+diſpoſed to ſhew mercy to the city; and which,
+#block b
+as <i>Kimchi</i> thinks, was revealed to him by the ſpirit
+of prophecy; then he ſat here, expecting the re-
+pentance of the <i>Ninevites</i> would be a ſhort-lived
+one; be like the goodneſs of <i>Ephraim</i> and <i>Judah</i>,
+as the morning-cloud, and early dew that paſſes
+away; and that then God would change his diſ-
+penſations towards them again, as he had done;
+or however he might expect, that tho’ the city
+was not totally overthrown, yet that there would
+be ſomething done; ſome leſſer judgment fall
+upon them, as a token of the divine diſpleaſure,
+and which might ſave his credit as a prophet.
+ꝟ. 6. <i>And the Lord God prepared a gourd</i>, &c.]
+So the <i>Septuagint</i> render the word; but ſome ſay
+that a worm will not touch that; <i>Jerom</i> renders it an
+<i>ivy</i>; but neither the gourd nor that riſe upwards,
+without ſome props to ſupport them. The <i>He-</i>
+<i>brew</i> word is <i>Kikaion</i>, the ſame with the <i>Kiki</i>, or
+<i>Cici</i>, of <i>Herodotus</i>{c}, <i>Dioſcorides</i>{d}, <i>Strabo</i>{e} and
+<i>Pliny</i>{f}; a plant frequent in <i>Egypt</i>, of which the
+<i>Egyptians</i> made an oil; hence the <i>Talmudiſts</i>{g} make
+mention of the oil of <i>Kik</i>, which <i>Reſh-Lakiſh</i> ſays
+is the <i>Kikaion</i> of <i>Jonah</i>; and which is the ſame
+that the <i>Arabians</i> call <i>Alcheroa</i> or <i>Alcherva</i>, accord-
+ing to <i>Samuel ben Hophni</i>{h}, <i>Maimonides</i>{i}, <i>Barte-</i>
+<i>nora</i>{k} and <i>Jerom</i>{l}; and which is well known to
+be the <i>Ricinus</i> or <i>Palma Chriſti</i>; and which, by
+the deſcription of it, according to all the above
+writers, bids faireſt{m} to be here intended; it riſing
+up to the height of a tree, an olive-tree, having
+very large broad leaves, like thoſe of vines, or of
+plantane; and ſpringing up ſuddenly, as <i>Pliny</i>
+ſays it does in <i>Spain</i>; and <i>Cluſius</i> affirms, he ſaw
+at the ſtreights of <i>Gibraltar</i> a <i>Ricinus</i> of the thick-
+neſs of a man, and of the height of three men;
+and <i>Bellonius</i>, who travelled thro’ <i>Syria</i> and <i>Pa-</i>
+<i>leſtine</i>, ſaw one in <i>Crete</i> of the bigneſs of a tree;
+and <i>Dietericus</i>{n}, who relates the above, ſays he
+ſaw himſelf in a garden at <i>Leyden</i>, well furniſhed
+and enriched with exotic plants, an <i>American Ri-</i>
+<i>cinus</i>, the ſtalk of which was hollow, weak and
+ſoft, and the leaves almoſt a foot and a half; and
+which <i>Adolphus Vorſtius</i>, he adds, took to be the
+ſame which <i>Jonah</i> had for a ſhade; with which
+agrees what <i>Dioſcorides</i>{o} ſays, that there is a ſort
+of it, which grows large like a tree, and as high
+as a fig-tree; the leaves of it are like thoſe of a
+palm-tree, tho’ broader, ſmoother and blacker;
+the branches and trunk of it are hollow like a reed:
+and what may ſeem more to confirm this is, that
+a certain number of grains of the ſeed of the <i>Ri-</i>
+<i>cinus</i> very much provoke vomiting; which, if true,
+as <i>Marinus</i>{p} obſerves, the word here uſed may be
+derived from {he:קוא}, which ſignifies to vomit; from
+whence is the word {he:קיא} vomiting; and the firſt
+radical being here doubled, may increaſe the ſigni-
+fication, and ſhew it to be a great emetic; and the
+like virtue of the <i>Ricinus</i> is obſerved by others{q}.
+<i>Jerom</i> allegorizes it of the ceremonial law, under
+the ſhadow of which <i>Iſrael</i> dwelt for a while; and
+then was abrogated by Chriſt, who ſays he was a
+worm, and no man: but it is better to apply it
+to outward mercies and earthly enjoyments, which
+like this plant ſpring out of the earth, and have
+#catch their
+#notes
+y | {he:ההיטב חרה לך} num benefacere ira eſt tibi? Montanus.
+z | Nonne vehemens ira eſt tibi? Pagninus; numquid vehementer indignaris, multumne (valdene) iratus es? Vatablus; ſo Kimchi and R. Sol. Urbin. Ohel Moed, fol. 47. 2.
+a | {he:ויצא} exierat autem, Mercerus; exivit, Cocceius.
+b | {he:מה יהיה בעיר} quid eſſet futurum in civitate, Montanus, Junius & Tremellius, Tarnovius; quid fieret in ea urbe, Vatablus.
+c | Euterpe, ſive l. 2. c. 94.
+d | L. 4. c. 164.
+e | Geograph. l. 17. p. 566.
+f | Nat. Hiſt. l. 15. c. 7.
+g | Miſn. Sabbat, c. 2. §. 1. T. Bab. Sabbat, fol. 21. 2.
+h | In Kimchi in loc.
+i | In Miſna Sabbat, c. 2. §. 1.
+k | In ib.
+l | In loc.
+m | Vid. Weidlingt. Diſſert. de Kikaion, apud Theſaur. Theolog. Phil. Diſſert. Vol. I. p. 989. & Bochart. Hierozoic. par. 2. l. 2. c. 24. p. 293, 294. & l. 4. c. 27. p. 623. & Geograph. par. 1. col. 918, 919. & Liveleum in loc.
+n | Antiq. Bibl. par. 1. p. 82.
+o | Apud Calmet’s Dictionary, in the word Kikaion.
+p | Arca Noæ, Tom. II. fol. 135.
+q | Hillerus in Hierophytico, par. 1. p. 453. apud Burkium in loc.
+
+#page 523 f527
+#head Ch. iv. ꝟ. 7, 8. <i>J O N A H.</i> 523
+#block a
+their root in it, and are of the nature of it, and
+therefore minded by earthly and carnal men above
+all others; they are thin, ſlight and ſlender things;
+there’s no ſolidity and ſubſtance in them, like the
+<i>Kiki</i>, whoſe ſtalk is hollow as a reed, as <i>Dioſco-</i>
+<i>rides</i> ſays; they are light and empty things, vanity
+and vexation of ſpirit; ſpring up ſuddenly ſome-
+times, and are gone as ſoon; ſome men come to
+riches and honour at once, and riſe up to a very
+great pitch of both, and quickly fall into poverty
+and diſgrace again; for theſe are very uncertain
+periſhing things, like this herb or plant, or even
+as graſs, which ſoon withers away. They are in-
+deed of God, who is the father of mercies, and
+are the gifts of his providence, and not the merit
+of men; they are diſpoſed of according to his will,
+and <i>prepared</i> by him in his purpoſes, and given
+forth according to them, and in his covenant to
+his own ſpecial people, and are to them bleſſings
+indeed: <i>and made it to come up over Jonah</i>; over
+his head, as follows; and it may be over the booth
+he had built, which was become in a manner uſe-
+leſs; the leaves of the boughs of which it was
+made being withered with the heat of the ſun; it
+came over him ſo as to cover him all over; which
+may denote both the neceſſity of outward mercies,
+as food and raiment, which the Lord knows his
+people have need of; and the ſufficiency of them
+he grants, with which they ſhould be content:
+<i>that it might be a ſhadow over his head, to deliver</i>
+<i>him from his grief</i>; either from the vexation of
+mind at the repentance of the <i>Ninevites</i>, and the
+mercy ſhown them; this being a refreſhment unto
+him, and which he might take as a new token of
+the Lord’s favourable regard to him, after the of-
+fence he had given him, and gentle reproof for
+it; or from the head-ach, with which he was
+thought to have been afflicted, thro’ his vexation;
+or by the heat of the ſun; or rather it was to
+ſhelter him from the heat of the ſun, and the
+diſtreſs that gave him: ſo outward mercies, like
+a reviving and refreſhing ſhadow, exhilarate the
+ſpirits, and are a defence againſt the injuries and
+inſults of men, and a preſervative from the grief
+and diſtreſs which poverty brings with it: <i>ſo Jonah</i>
+<i>was exceeding glad of the gourd</i>; or, <i>rejoiced with a</i>
+<i>great joy</i>{r}; he was exceſſively and above meaſure
+glad of it, becauſe of its uſefulneſs to him: out-
+ward mercies are what we ſhould be thankful for;
+and it is good for men to rejoice in their labours,
+and enjoy the good of them; to eat their bread
+with a merry heart and chearfulneſs; but ſhould
+not be elevated with them beyond meaſure, lifted
+up with pride, and boaſt, and glory of them, and
+rejoice in ſuch boaſtings, which is evil; or re-
+joice in them as their portion, placing their happi-
+neſs therein, which is to rejoice in a thing of
+nought; or to over-rate mercies, and ſhew more
+affection for them than for God himſelf, the giver
+of them, who only ſhould be our <i>exceeding joy</i>;
+and when this is the caſe, it is much if they are
+not quickly taken away, as <i>Jonah</i>’s gourd was, as
+follows:
+ꝟ. 7. <i>But God prepared a worm when the morning</i>
+<i>roſe the next day</i>, &c.] That God that prepared
+this plant to riſe ſo ſuddenly, almoſt as ſoon pre-
+pared a worm to deſtroy it; for it roſe up one
+#block b
+night, continued one whole day, to the great de-
+light of <i>Jonah</i>; and by the morning of the fol-
+lowing day this worm or grub was prepared in it,
+or ſent to it, to the root of it: this ſhows that
+God is the creator of the leaſt, as well as the
+largeſt of creatures, of worms as well as whales,
+contrary to the notion of <i>Valentinus</i>, <i>Marcion</i> and
+<i>Apelles</i>; who, as <i>Jerom</i>{s} ſays, introduce another
+creator of ants, worms, fleas, locuſts, <i>&c.</i> and
+another of the heavens, earth, ſea and angels: but
+it is much that <i>Arnobius</i>{t}, an orthodox ancient
+chriſtian father, ſhould deny ſuch creatures to be
+the work of God, and profeſs his ignorance of the
+maker of them. His words are, “ſhould we deny
+“flies, beetles, worms, mice, weaſels and moths
+“to be the work of the king omnipotent, it does
+“not follow that it ſhould be required of us to
+“ſay who made and formed them; for we may
+“without blame be ignorant who gave them their
+“original;” whereas, in the miracle of the lice,
+the magicians of <i>Egypt</i> themſelves owned that the
+finger of God was there, and were out of their
+power to effect; and to the prophet <i>Amos</i>, the
+great God was repreſented in a viſion as making
+locuſts or graſhoppers, ch. vii. 1. and indeed the
+ſmalleſt inſect or reptile is a diſplay of the wiſdom
+and power of God, and not at all below his dig-
+nity and greatneſs to produce; and for which there
+are wiſe reaſons in nature and providence, as here,
+for the production of this worm: the ſame God
+that prepared a great fiſh to ſwallow <i>Jonah</i>, and
+a gourd to ſhadow him, and an eaſt-wind to blow
+upon him, prepared this worm to deſtroy his ſhade,
+and try his patience: <i>and it ſmote the gourd, that</i>
+<i>it withered</i>; it bit its root, and its moiſture dried
+up, and it withered away at once, and became
+uſeleſs: that ſame hand that gives mercies, can
+take them away, and that very ſuddenly, in a
+a trice, in a few hours, as in the caſe of <i>Job</i>; and
+ſometimes very ſecretly and inviſibly, that men are
+not aware of; their ſubſtance waſtes; and they fall
+to decay, and they can ſcarcely tell the reaſon of
+it; there is a worm at the root of their enjoy-
+ments, which kill them; God is as a moth and
+rottenneſs unto them; and he does this ſometimes
+by ſmall means, by little inſtruments, as he plagued
+<i>Pharaoh</i> and the <i>Egyptians</i> with lice and flies.
+ꝟ. 8. <i>And it came to paſs when the ſun did ariſe</i>,
+&c.] After that the gourd was ſmitten and wi-
+thered; when it was not only riſen, but ſhone out
+with great force and heat: <i>that God prepared a</i>
+<i>vehement eaſt-wind</i>; or, <i>a deafning eaſt-wind</i>{u};
+which blowed ſo ſtrong, and ſo loud, as <i>R. Ma-</i>
+<i>rinus</i> in <i>Aben Ezra</i> and <i>Kimchi</i> ſay, made people
+deaf that heard it: or, <i>a ſilencing eaſt-wind</i>; which
+when it blew, all other winds were ſilent, as <i>Jar-</i>
+<i>chi</i>: or it made men ſilent, not being to be heard
+for it: or, <i>a ſilent</i>{w}, that is, a ſtill quiet wind, as
+the <i>Targum</i>; which blew ſo gently and ſlowly, that
+it increaſed the heat, inſtead of leſſening it: or
+rather, <i>a plowing eaſt-wind</i>{x}; ſuch as are frequent{y}
+in the eaſtern countries, which plow up the dry
+land, cauſe the ſand to ariſe and cover men and
+camels, and bury them in it. Of theſe winds Mon-
+ſieur <i>Thevenot</i>{z} ſpeaks more than once; in ſandy
+deſerts, between <i>Cairo</i> and <i>Suez</i>, he ſays, “it blew
+“ſo furiouſly, that I thought all the tents would
+#catch have
+#sig 3
+#notes
+r | {he:וישמח־שמחה גדולה} & lætatus eſt—magna lætitia, Pagninus, Montanus; & lætabaturque lætitia magna, Junius & Tremellius, Piſcator; gaviſus eſt gaudio magno, Burkius.
+s | Proœm. in Philemon. ad Paulam & Euſtochium.
+t | Adv. Gentes, l. 2. p. 95.
+u | {he:הרישית} ſurdefacientem, Munſter; ex ſurdentem, Montanus; ſurdum, Druſius.
+w | Silentem, Junius & Tremellius, Piſcator, Mercerus, Grotius, Tarnovius; ſo Stockius, p. 397. and Burkius.
+x | Aratorium, Hyde.
+y | Vid. Peritſol. Itinera Mundi, p. 146. & Hyde, Not. in ib.
+z | Travels, par. 1. B. 2. p. 162.
+
+#page 524 f528
+#head 524 <i>J O N A H.</i> Ch. iv. ꝟ. 9—11.
+#block a
+“have been carried away with the wind; which
+“drove before it ſuch clouds of ſand, that we
+“were almoſt buried under it; for ſeeing nobody
+“could ſtay abroad, without having mouth and
+“eyes immediately filled with ſand, we lay under
+“the tents, where the wind drove in the ſand
+“above a foot deep round about us;” and in an-
+other place he obſerves{a}, “from <i>Suez</i> to <i>Cairo</i>,
+“for a day’s time or more, we had ſo hot a wind,
+“that we were forced to turn our backs to it, to
+“take a little breath, and ſo ſoon as we opened
+“our mouths they were full of ſand;” ſuch an
+one was here raiſed, which blew the ſand and duſt
+into the face of <i>Jonah</i>, and almoſt ſuffocated him;
+which, with the heat of the ſun, was very afflic-
+tive to him: <i>and the ſun beat upon the head of</i>
+<i>Jonah</i>, <i>that he fainted</i>; the boughs of trees, of
+which the booth was made, being withered, and
+his gourd, or whatever plant it was, alſo, he had
+nothing to ſhelter him from the heat of the ſun;
+but the beams of it darted directly upon him, ſo
+that he was not able to ſuſtain them; they quite
+overwhelmed him, and cauſed him to faint, and
+juſt ready to die away: <i>and wiſhed in himſelf to</i>
+<i>die</i>; or, <i>deſired his ſoul might die</i>{b}; not his rational
+ſoul, which was immortal; but his animal or ſen-
+ſitive ſoul, which he had in common with animals;
+he wiſhed his animal life might be taken from
+him, becauſe the diſtreſs thro’ the wind and ſun
+was intolerable to him: <i>and ſaid, it is better for</i>
+<i>me to die than to live</i>; in ſo much pain and miſery;
+ſee ꝟ. 3.
+ꝟ. 9. <i>And God ſaid to Jonah, doſt thou well to be</i>
+<i>angry for the gourd?</i> &c.] Or, <i>art thou very</i>
+<i>angry for</i> it? as the <i>Targum</i>: no mention is made
+of the bluſtring wind and ſcorching ſun, becauſe
+the gourd or plant raiſed up over him would have
+protected him from the injuries of both, had it
+continued; and it was for the loſs of that that
+<i>Jonah</i> was ſo diſpleaſed, and in ſuch a paſſion.
+This queſtion is put in order to draw out the fol-
+lowing anſwer, and ſo give an opportunity of im-
+proving this affair, to the end for which it was
+deſigned: <i>and he ſaid, I do well to be angry, even</i>
+<i>unto death</i>; or, <i>I am very angry unto death</i>, as the
+<i>Targum</i>; I am ſo very angry that I cannot live
+under it, for fretting and vexing; and it is right
+for me to be ſo, tho’ I die with the paſſion of it:
+how ungovernable are the paſſions of men, and to
+what inſolence do they riſe when under the power
+of them!
+ꝟ. 10. <i>Then ſaid the Lord, thou haſt had pity</i>
+<i>on the gourd</i>, &c.] Or, <i>haſt ſpared</i> it{c}; that is,
+would have ſpared it, had it lain in his power,
+tho’ but a weed, and worthleſs thing: <i>for the which</i>
+<i>thou haſt not laboured</i>; in digging the ground, and
+by ſowing or planting it; it being raiſed up at
+once by the Lord himſelf, and not by any human
+art and induſtry, nor by any of his: <i>neither madeſt</i>
+#block b
+<i>it grow</i>; by dunging the earth about it, or by
+watering and pruning it: <i>which came up in a night</i>,
+<i>and periſhed in a night</i>; not in the ſame night; for
+it ſprung up one night, continued a whole day,
+and then periſhed the next night. The <i>Targum</i> is
+more explicit, “which was in this (or one) night,
+“and periſhed in another night;” by all which
+the Lord ſuggeſts to <i>Jonah</i>, the vaſt difference be-
+tween the gourd he would have ſpared, and for
+the loſs of which he was ſo angry, and the city of
+<i>Nineveh</i> the Lord ſpared, which ſo highly diſ-
+pleaſed him; the one was but a herb, a plant,
+the other a great city; that a ſingle plant, but the
+city conſiſted of thouſands of perſons; the plant
+was not the effect of his toil and labour, but the
+inhabitants of this city were the works of God’s
+hands. In the building of this city, according to
+hiſtorians{d}, a million and a half of men were em-
+ployed eight years together; the plant was like a
+muſhroom, it ſprung up in a night, and periſhed
+in one; whereas this was a very ancient city, that
+had ſtood ever ſince the days of <i>Nimrod</i>.
+ꝟ. 11. <i>And ſhould not I ſpare Nineveh that great</i>
+<i>city</i>, &c.] See ch. i. 2. and iii. 3. what is ſuch
+a gourd or plant to that? <i>wherein are more than</i>
+<i>ſix ſcore thouſand perſons</i>; or twelve myriads; that
+is, twelve times ten thouſand, or an hundred and
+twenty thouſand; meaning not all the inhabitants
+of <i>Nineveh</i>; for then it would not have appeared
+to be ſo great a city; but infants only, as next de-
+ſcribed: <i>that cannot diſcern between their right-hand</i>,
+<i>and their left-hand</i>; don’t know one from another;
+can’t diſtinguiſh between good and evil, right and
+wrong; are not come to years of maturity and
+diſcretion; and therefore there were room and reaſon
+for pity and ſparing mercy; eſpecially ſince they
+had not been guilty of actual tranſgreſſions, at
+leaſt not very manifeſt; and yet muſt have periſhed
+with their parents had <i>Nineveh</i> been overthrown.
+The number of infants in this city is a proof of
+the greatneſs of it, tho’ not ſo as to render the ac-
+count incredible; for admitting theſe to be a fifth
+part of its inhabitants, as they uſually are of any
+place, as <i>Bochart</i>{e} obſerves; it makes the number
+of its inhabitants to be but ſix or ſeven hundred
+thouſand; and as many there were in <i>Seleucia</i> and
+<i>Thebes</i>, as <i>Pliny</i>{f} relates of the one, and <i>Tacitus</i>{g}
+of the other: <i>and</i> alſo <i>much cattel</i>; and theſe more
+valuable than goods, as animals are preferable to,
+and more uſeful than, vegetables; and yet theſe
+muſt have periſhed in the common calamity. <i>Jar-</i>
+<i>chi</i> underſtands by theſe grown-up perſons, whoſe
+knowledge is like the beaſts that know not their
+creator. No anſwer being returned, it may be
+reaſonably ſuppoſed <i>Jonah</i> was convinced of his
+ſin and folly; and to ſhew his repentance for it,
+penned this narrative, which records his infirmities
+and weakneſſes, for the good of the church, and
+the inſtruction of ſaints in ſucceeding ages.
+#catch M I C A H.
+#notes
+a | Travels, par. 1. B. 2. ch. 34. p. 177.
+b | {he:את נפשו} animæ ſuæ, V. L. Pagninus, Montanus, Cocceius; animam ſuam, Burkius.
+c | {he:חסת} peperciſti, Pagninus, Montanus, Mercerus, Burkius; peperciſſes, Piſcator.
+d | Euſtathius in Dionyſ. Perieg. p. 125.
+e | Phaleg, l. 4. c. 20. p. 253.
+f | Nat. Hiſt. l. 6. c. 26.
+g | Annal. l. 2. c. 60.
