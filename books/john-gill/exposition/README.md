@@ -11,6 +11,7 @@ released or for sale yet.
 | Jeremiah | 52 | 1,364 | 1,125 | 1757-58, vol. 1 (the 1757 volume), pp. 375-657 |
 | Lamentations | 5 | 154 | 151 | 1757-58, vol. 1, pp. 658-690 |
 | Ezekiel | 48 | 1,273 | 840 | 1757-58, vol. 2 (the 1758 volume), pp. 3-256 |
+| Daniel | 12 | 357 | 596 | 1757-58, vol. 2 (the 1758 volume), pp. 257-357 |
 | Lamentations | 5 | 154 | 151 | 1757-58, vol. 1 (the 1757 volume), pp. 658-690 |
 | Malachi | 4 | 55 | 115 | 1757-58, vol. 2 (the 1758 volume), pp. 718-741 |
 | Matthew | 28 | 1,071 | 1,744 | 1746-48 (London: Aaron Ward and others), vol. 1, pp. 1-338 |
