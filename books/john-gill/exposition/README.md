@@ -20,6 +20,9 @@ released or for sale yet.
 | Micah | 7 | 105 | 241 | 1757-58, vol. 2 (the 1758 volume), pp. 525-566 |
 | Nahum | 3 | 47 | 141 | 1757-58, vol. 2 (the 1758 volume), pp. 567-582 |
 | Habakkuk | 3 | 56 | 148 | 1757-58, vol. 2 (the 1758 volume), pp. 583-611 |
+| Zephaniah | 3 | 53 | 119 | 1757-58, vol. 2 (the 1758 volume), pp. 612-633 |
+| Haggai | 2 | 38 | 47 | 1757-58, vol. 2 (the 1758 volume), pp. 634-645 |
+| Zechariah | 14 | 211 | 326 | 1757-58, vol. 2 (the 1758 volume), pp. 646-717 |
 | Lamentations | 5 | 154 | 151 | 1757-58, vol. 1 (the 1757 volume), pp. 658-690 |
 | Malachi | 4 | 55 | 115 | 1757-58, vol. 2 (the 1758 volume), pp. 718-741 |
 | Matthew | 28 | 1,071 | 1,744 | 1746-48 (London: Aaron Ward and others), vol. 1, pp. 1-338 |

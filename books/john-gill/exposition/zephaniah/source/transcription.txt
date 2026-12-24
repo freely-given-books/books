@@ -1,0 +1,3127 @@
+# Zephaniah, John Gill’s Exposition. The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 612-633. As printed.
+# Format as jude/orig.final.txt: #page <printed> <frame>; #head/#sig/#catch = furniture; #block h|a|b; printed lines; {x} = note marker;
+# #notes = one note per line 'x | text'; long s as printed (ſ); italics marked <i>..</i>; #dropcap X before the line a drop cap begins;
+
+#page 612 f616
+#head [ 612 ]
+#block h
+Z E P H A N I A H.
+#block a
+#dropcap T
+THIS book in ſome <i>Hebrew</i> copies is called
+<i>Sepher Zephaniah</i>, the book of <i>Zephaniah</i>.
+Its title in the <i>Vulgate Latin</i> verſion is,
+the prophecy of <i>Zephaniah</i>; and in the <i>Syriac</i> ver-
+ſion, the prophecy of the prophet <i>Zephaniah</i>; and
+ſo the <i>Arabic</i> verſion calls him a prophet; and he
+is the laſt of the minor prophets that propheſied
+before the <i>Babyloniſh</i> captivity. The time of his pro-
+pheſying, as well as his parentage, are expreſſed ch.
+i. 1. and therefore need not be enquired into; only
+the ſad miſtake of <i>Hobbes</i>{a} may be obſerved, who
+makes him to be the moſt ancient of the prophets,
+and to be cotemporary with <i>Amaziah</i> and <i>Uzziah</i>
+kings of <i>Judah</i>, when he is expreſsly ſaid to pro-
+pheſy in the days of <i>Joſiah</i>. <i>Pſeudo-Epiphanius</i>{b}
+calls him a prophet of <i>Sarabatha</i>, of a mountain
+of that name, and ſays he was of the tribe of <i>Si-</i>
+<i>meon</i>; and in this <i>Iſidore</i>{c} agrees with him; and
+both affirm that he died and was buried in his own
+native place; but the author of the <i>Cippi He-</i>
+<i>braici</i>{d} ſays, he was buried at <i>Geba</i> in mount <i>Le-</i>
+<i>banon</i>, in the midſt of a cave ſhut up, where his
+ſchool continues; and from which place the clouds
+never depart, and where alſo are flowing fountains.
+His name, according to <i>Jerom</i>, ſignifies, either <i>the</i>
+<i>Lord’s watch-tower</i>, or <i>watchman</i>; or elſe, <i>the ſe-</i>
+<i>cret of the Lord</i>; or, <i>his hidden one</i>; deriving his
+name, either from {he:צפה}, which ſignifies to <i>look</i>
+<i>out</i>, as a watchman from his tower; or from {he:צפן},
+#block b
+<i>to hide</i>; which latter derivation is beſt; and ſome
+interpret it, <i>a revealer of the ſecrets</i>, or <i>hidden things</i>
+<i>of the Lord</i>; and take it to be much the ſame with
+<i>Zaphnath-Paaneah</i>, the name given to <i>Joſeph</i> by
+<i>Pharaoh, Gen.</i> xli. 45. and is of the ſame ſignifi-
+cation: but <i>Hillerus</i>{e} interprets the name of <i>Ze-</i>
+<i>phaniah, the Lord hid himſelf</i>; which agrees with
+the times in which he lived. That this prophecy
+was wrote by himſelf, there need be no doubt of;
+nor of the authentickneſs of it, being always re-
+ceived by the <i>Jewiſh</i> ſynagogue as authentic; and as
+it appears to be from its ſtile and manner of com-
+poſition; from the ſubject-matter of it agreeing with
+other parts of ſcripture, eſpecially with <i>Jeremiah</i> and
+<i>Ezekiel</i>; and from the accompliſhment of various
+prophecies in it. There are indeed ſome ſpurious
+things which have been aſcribed to him, as the
+<i>analepſis</i> or aſſumption of <i>Zephaniah</i> the prophet,
+and the prophecy of <i>Zephaniah</i>, conſiſting of ſix
+hundred verſes; but theſe are apocryphal, and have
+no likeneſs to this prophecy; in which he foretels
+the deſtruction of the <i>Jews</i> by the <i>Chaldeans</i> for
+their ſins, which he inveighs againſt, and calls
+them to repentance for them; as alſo the ruin of
+many other nations, all which came to paſs; as
+well as he propheſies of the calling of the <i>Gentiles</i>,
+and the converſion of the <i>Jews</i>, and of the com-
+fortable ſtate of the church in goſpel-times, and
+eſpecially in the latter day.
+#block h
+C H A P. I.
+#block a
+#dropcap A
+AFTER the title of the book, ꝟ. 1. fol-
+lows the Lord’s threatning of the land of
+<i>Judea</i> with an utter conſumption of it, and of all
+creatures in it, for the ſins of its inhabitants, eſpe-
+cially their idolatry and apoſtacy, ꝟ. 2, 3, 4, 5, 6.
+and this is repreſented under the notion of a ſacri-
+fice, to which gueſts are bid; and which even
+princes, and thoſe of the blood royal ſhould not
+eſcape, nor miniſters of ſtate, or ſuch who filled
+their maſters houſes with violence, ꝟ. 7, 8, 9.
+Some particular places are mentioned, where there
+ſhould be a great noiſe of crying and howling, and
+eſpecially <i>Jeruſalem</i>, which ſhould be diligently
+ſearched, and its goods become a booty, and its
+houſes deſolate, ꝟ. 10, 11, 12, 13. This deſtruc-
+tion is ſpoken of as near at hand, and is deſcribed
+as very terrible and diſtreſſing, ꝟ. 14, 15, 16, 17.
+and as inevitable, nothing would be able to de-
+liver from it, ꝟ. 18.
+ꝟ. 1. <i>The word of the Lord which came unto Ze-</i>
+<i>phaniah the ſon of Cuſhi</i>, &c.] This is the title of
+the book, which expreſſes the ſubject-matter of it,
+the word of the Lord; the word of prophecy from
+the Lord, as the <i>Targum</i>; and ſhews the divine
+#block b
+authority of it; that it was not of himſelf, nor
+from any man, but was of God; as well as de-
+ſcribes the pen-man of it by his deſcent: who or
+what this his father was; whether a prophet, ac-
+cording to the rule the <i>Jews</i> give, that when the
+name of a prophet and his father’s name are men-
+tioned, he is a prophet, the ſon of a prophet; or
+whether a prince, a perſon of ſome great family,
+and even of the blood royal, as ſome have thought,
+is not certain; or who thoſe after-mentioned: <i>the ſon</i>
+<i>of Gedaliah, the ſon of Amariah, the ſon of Hizkiah</i>;
+which laſt name, conſiſting of the ſame letters
+with <i>Hezekiah</i> king of <i>Judah</i>, ſome have thought,
+as <i>Aben Ezra</i>, that he is intended; and that <i>Ze-</i>
+<i>phaniah</i> was a great grandſon of his; and which
+ſome think is confirmed by his ſtile and diction,
+and by the freedom he uſed with the king’s family,
+ꝟ. 8. but it is objected, that if ſo it was, <i>Hizkiah</i>
+or <i>Hezekiah</i> would have been called king of <i>Ju-</i>
+<i>dah</i>; that it does not appear that <i>Hezekiah</i> had
+any other ſon beſides <i>Manaſſeh</i>; and that there
+was not a ſufficient diſtance of time from <i>Hezekiah</i>
+for four deſcents; and that, in fact, there were
+but three generations from him to <i>Joſiah</i>, in whoſe
+days <i>Zephaniah</i> propheſied, as follows; tho’ it is
+#catch very
+#sig 4
+#notes
+a | Leviathan, c. 33.
+b | De Prophet. Vita & Interitu, c. 19.
+c | De Vita & Morte Sanct. c. 48.
+d | P. 50. Ed. Hottinger.
+e | Onomaſtic. Sacr. p, 471, 952.
+
+#page 613 f617
+#head Ch. i. ꝟ. 2—4. <i>Z E P H A N I A H.</i> 613
+#block a
+very probable that theſe progenitors of the pro-
+phet were men of note and character, and there-
+fore mentioned, as well as to diſtinguiſh him from
+others of the ſame name, who lived <i>in the days</i>
+<i>of Joſiah the ſon of Amon king of Judah</i>; not <i>Amos</i>,
+as the <i>Arabic</i> verſion: <i>Amon</i> and <i>Manaſſeh</i>, who
+reigned between <i>Hezekiah</i> and <i>Joſiah</i>, were both
+wicked princes, and introduced idolatrous worſhip
+among the <i>Jews</i>; which <i>Joſiah</i> in the twelfth year
+of his reign began to purge the people from, and
+endeavoured a reformation; but whether it was
+before or after that <i>Zephaniah</i> delivered out this
+prophecy, is not certain; it may ſeem to be be-
+fore, by the corruption of the times deſcribed in
+it; and ſo it may be thought to have ſome in-
+fluence upon the after reformation; though it is
+thought by many it was after; ſince had he been
+in this office before the finding of the book of the
+law, he, and not <i>Huldah</i> the propheteſs, would
+have been conſulted, 2 <i>Kings</i> xxii. 14. nor could
+the people ſo well have been taxed with a perver-
+ſion of the law, had it not been as yet found,
+ch. iii. 4. and beſides, the reformation ſeems to
+be hinted at in this prophecy, ſince mention is
+made of the remnant of <i>Baal</i>, which ſuppoſes a
+removal of many of his images; and alſo notice
+is taken of ſome that apoſtatized after the renewal
+of the covenant, ch. i. 4, 6. moreover, the time
+of the <i>Jews</i> deſtruction and captivity is repreſented
+as very near, ꝟ. 7, 14. which began a little after
+the death of <i>Joſiah</i>, in the fourth year of <i>Jehoi-</i>
+<i>akim</i>; to which Dr. <i>Lightfoot</i>{f} adds, that the pro-
+phet propheſies againſt the king’s children, <i>Jeho-</i>
+<i>ahaz, Jehoiakim</i>, and <i>Zedekiah</i>, for their new fa-
+ſhions, and new fangled apparel, ꝟ. 8. and there-
+fore it muſt be in the latter part of his reign; and
+if ſo, it ſhews how a people may relapſe into ſin
+after the greateſt endeavours for their good, and
+the beſt of examples ſet them. Mr. <i>Whiſton</i>{g} and
+Mr. <i>Bedford</i>{h} place him in the latter part of his
+reign, about 611 or 612 before Chriſt: there were
+three that propheſied about this time, <i>Zephaniah</i>,
+<i>Jeremiah</i>, and <i>Huldah</i> the propheteſs; of whom
+the <i>Jewiſh Rabbins</i> ſay, as <i>Kimchi</i> quotes them,
+<i>Jeremiah</i> propheſied in the ſtreets, <i>Zephaniah</i> in
+the ſynagogues, and <i>Huldah</i> among the women.
+ꝟ. 2. <i>I will utterly conſume all things from off</i>
+<i>the land, ſaith the Lord.</i>] That is, from the land
+of <i>Judah</i>, by means of the <i>Chaldeans</i> or <i>Babylo-</i>
+<i>nians</i>: this is a general denunciation of the judg-
+ments of God, the particulars follow: or, <i>in ga-</i>
+<i>thering I will gather</i>; all good things out of the
+land; all the neceſſaries of life, and bleſſings of
+providence; all that is for the ſuſtenance and plea-
+ſure of man, as well as all creatures by death or
+captivity; and ſo the land ſhould be entirely ſtrip-
+ped, and left naked, and bare. The phraſe de-
+notes the certainty of the thing, as well as the ut-
+ter, entire and total conſumption that ſhould be
+made, and the vehemence and earneſtneſs in which
+it is expreſſed.
+ꝟ. 3. <i>I will conſume man and beaſt</i>, &c.] Wicked
+men for their ſins, and beaſts for the ſins of men;
+and as a puniſhment for them, the creatures whom
+they have abuſed to the gratifying of their luſts:
+<i>I will conſume the fowls of the heaven, and the fiſhes</i>
+<i>of the ſea</i>; ſo that there ſhall be none for the uſe
+of man, which are both delicate food; the latter
+were not conſumed at the general deluge. <i>Kimchi</i>
+#block b
+thinks this is ſaid by way of <i>hyperbole</i>; but it is
+poſſible for theſe to be conſumed, as men by fa-
+mine, peſtilence and captivity, and beaſts by mur-
+rain; ſo the fowls of the air by the noiſomneſs of
+it; and the fiſhes of the ſea, that is, ſuch as were
+in the ſea of <i>Tiberias</i>, and other lakes in <i>Judea</i>,
+by the ſtagnation of the waters, or by ſome diſeaſe
+ſent among them; unleſs wicked men, comparable
+to them, are intended; tho’ they are expreſsly men-
+tioned, both before and after: <i>and the ſtumbling-</i>
+<i>blocks with the wicked</i>; that is, idols, which are
+ſtumbling-blocks to men, and cauſe them to offend
+and fall; theſe, together with thoſe that made them,
+and the prieſts that ſacrificed unto them, and the
+people that worſhipped them, ſhould be conſumed
+from off the land: or, <i>the ſtumbling-blocks of the</i>
+<i>wicked</i>; for {he:את} is ſometimes uſed as a ſign of the
+genitive caſe, as <i>Noldius</i>{i} obſerves; and ſo the <i>Vul-</i>
+<i>gate Latin</i> verſion, and the <i>Targum</i> render it: <i>and</i>
+<i>I will cut off men from off the land, ſaith the Lord</i>;
+this is repeated for the certainty of it; or elſe
+this deſigns another ſort of men from the former;
+and that, as before wicked men are deſigned, here
+ſuch as are not perfectly wicked, as <i>Kimchi</i> ob-
+ſerves; yea, the righteous ſhould be carried cap-
+tive, ſo that the land ſhould be left deſolate, with-
+out men, good or bad; for even good men may
+fall in a general calamity, and be cut off from the
+land, tho’ not from the Lord. The <i>Septuagint</i>
+indeed here render it, wicked men. The phraſe,
+<i>ſaith the Lord</i>, is twice expreſſed for the certain
+confirmation of it; for it may be concluded it
+will be, ſince God has ſaid it again and again that
+it ſhall be.
+ꝟ. 4. <i>I will alſo ſtretch out mine hand upon Judah</i>,
+&c.] Under whom the tribe of <i>Benjamin</i> is com-
+prehended, which are only deſigned; the ten tribes
+having been carried captive in <i>Hezekiah</i>’s time many
+years before this: not <i>to Judah</i>, as beckoning to
+come and hearken to him, as calling to repentance
+and reformation; this he had done, but was re-
+jected, and therefore determines to ſtretch out his
+hand <i>upon</i> them; nor <i>over Judah</i>, to protect and
+defend them; but <i>upon Judah</i>, exerting his power,
+ſtirring up his wrath, and executing his vengeance;
+and this is dreadful and intolerable to bear! and
+when his hand is ſtretched out, it cannot be turned
+back; and when laid on, can never be removed,
+till he pleaſes: <i>and upon all the inhabitants of Jeru-</i>
+<i>ſalem</i>; the metropolis of <i>Judea</i>, the royal ſeat of
+the kings of the houſe of <i>David</i>; where were the
+temple of the Lord; the ark, the ſymbol of his
+preſence; the altar, where his prieſts ſacrificed, and
+the place where his people worſhipped; and yet
+theſe inhabitants ſhould not eſcape the hand of the
+Lord, having ſinned againſt him; nor ſhould theſe
+things be any ſecurity to them: <i>and I will cut off</i>
+<i>the remnant of Baal from this place</i>; either what of
+the idolatry of <i>Baal</i>, or belonging to it, remained
+among the <i>Jews</i> after the ten tribes were carried
+captive; which muſt be the ſenſe, if this prophecy
+was before the reformation was begun by <i>Joſiah</i>;
+or if after, the meaning is, what was left unre-
+moved by him, as any of the images of <i>Baal</i>, or
+altars erected for his worſhip, or veſſels conſecrated
+to his ſervice, or groves that were for his uſe; all
+which would be cut off and deſtroyed by the <i>Chal-</i>
+<i>deans</i>, as well as the worſhippers of him that re-
+mained: <i>and the name of the Chemarim with the</i>
+#catch <i>prieſts</i>;
+#sig Vol. II. N. 42. 7 Q
+#notes
+f | Works, Vol. I. p. 117.
+g | Chronological Tables, cent. 9.
+h | Scripture-Chronology, p. 674.
+i | Ebr. Concord. Part. p. 122.
+
+#page 614 f618
+#head 614 <i>Z E P H A N I A H.</i> Ch. i. ꝟ. 5—7.
+#block a
+<i>prieſts</i>; that is, the prieſts of <i>Baal</i>, with the prieſts
+of the tribe of <i>Levi</i>, who ſometimes tampered and
+officiated with them in idolatrous ſervice; for the
+word <i>Chemarim</i> is tranſlated, <i>idolatrous prieſts</i>, 2 <i>Kings</i>
+xxiii. 5. ſaid to be put down by <i>Joſiah</i>, in whoſe
+days <i>Zephaniah</i> propheſied; and muſt be the ſame
+with theſe, and it is uſed for ſuch in <i>Hoſ.</i> x. 5.
+ſo called, either from the black garments they
+wore, as ſome think; or from the colour of their
+faces, ſmutted with the ſmoke of the incenſe they
+frequently offered; or of the fires in which they
+ſacrificed, or made the children to paſs thro’ to
+<i>Moloch. Hillerus</i>{k} thinks they are the ſame with
+thoſe heathen prieſts called <i>Phallophori</i>; deriving
+the word from one in the <i>Arabic</i> language, which
+has the ſignification of the <i>Phalli</i>; which were ob-
+ſcene images, carried about in an impudent man-
+ner by the prieſts of <i>Bacchus</i>, in the performance
+of his ſacred rites: the carrying of them was firſt
+inſtituted by <i>Iſis</i>, as <i>Plutarch</i>{l} ſays; and if this
+was the caſe here, it is no wonder they ſhould be
+ſo ſeverely threatened. Some take them to be a
+ſort of ſervants or miniſters to the prieſts of <i>Baal</i>,
+who waited on them at the time of ſervice; and
+ſo are diſtinguiſhed from them in this clauſe, taking
+the word <i>prieſts</i> in it to deſign the prieſts of <i>Baal</i>;
+and the <i>Vulgate Latin</i> verſion renders it, <i>the name</i>
+<i>of ſextons with the prieſts</i>. The word is uſed now
+by the <i>Jews</i> for popiſh monks that live in cloiſters;
+and <i>Elias Levita</i>{m} thinks, theſe here are ſo called
+from their living in ſuch like recluſe places. The
+<i>Targum</i> is, “and the name of their worſhippers with
+“their prieſts;” one and the other; prieſts of
+<i>Baal</i>, and apoſtate prieſts of the Lord; the wor-
+ſhippers of <i>Baal</i>, and thoſe that attend upon his
+prieſts, ſhall all feel the weight of Jehovah’s hand,
+and the lighting down of his arm with indig-
+nation.
+ꝟ. 5. <i>And upon them that worſhip the hoſt of hea-</i>
+<i>ven upon the houſe-tops</i>, &c.] The ſun, moon,
+and ſtars, which ſome worſhipped upon their houſe-
+tops; the roofs of their houſes being flat, as the
+roofs of the houſes of the <i>Jews</i> generally were;
+from hence they had a full view of the hoſt of
+heaven, and worſhipped them openly; and fan-
+ſied the nearer they were to them, the more accept-
+able was their ſervice; ſee <i>Jer.</i> xix. 13: <i>and them</i>
+<i>that worſhip</i>, and <i>that ſwear by the Lord</i>, and <i>that</i>
+<i>ſwear by Malcham</i>; that is, that worſhip the true
+God, or at leaſt pretend to do ſo, and ſwear by
+him when they take an oath: or, <i>that ſwear to the</i>
+<i>Lord</i>, as the words{n} may be rendered; that ſwear
+allegiance to him, to be true and faithful to him,
+to ſerve and obey him, and to keep his ſtatutes
+and ordinances; and yet they ſware by <i>Malcham</i>
+alſo, or <i>Milchom</i>, or <i>Melchom</i>, the ſame with <i>Mo-</i>
+<i>lech</i>, or <i>Moloch</i>, the god of the <i>Ammonites</i>. Theſe
+were ſuch as partly worſhipped God, and partly
+idols; they divided their religion and devotion be-
+tween them, ſometimes ſerved the one, and ſome-
+times the other; they halted between two opinions,
+and were a ſort of occaſional conformiſts; and ſuch
+were as deteſtable to God, as thoſe that worſhipped
+idols; as the papiſts are, who pretend to worſhip
+God and their images, or God in them, and with
+them; and ſo all ſuch perſons that ſeek for juſti-
+fication and ſalvation, partly by their own works,
+#block b
+and partly by Chriſt, are diſpleaſing to the Lord,
+and miſs of the thing, ſtumbling at the ſtumbling-
+ſtone, and ſo fall and periſh.
+ꝟ. 6. <i>And them that are turned back from the</i>
+<i>Lord</i>, &c.] Who once were worſhippers of him,
+but now become apoſtates, and had turned their
+backs on him, and his worſhip. Some think this
+deſcribes thoſe who renewed their covenant with
+God in <i>Joſiah</i>’s time, and after that revolted from
+him, who muſt be very abominable to him; and
+therefore he threatens to ſtretch out his hand, and
+pour out his wrath upon them: <i>and thoſe that have</i>
+<i>not ſought the Lord, nor inquired for him</i>; profane,
+abandoned ſinners, that lived without God in the
+world, and as if there was no God; never con-
+cerned themſelves about the worſhip of him, hav-
+ing no faith in him, love to him, or fear and re-
+verence of him; ſo far were they from ſeeking
+him in the firſt place diligently, zealouſly, and
+with their whole heart, that they never ſought him
+at all; nor took any pains to get any knowledge
+of him, or of his mind and will, and manner of
+worſhip; but were altogether careleſs about theſe
+things, and unconcerned for them.
+ꝟ. 7. <i>Hold thy peace at the preſence of the Lord</i>
+<i>God</i>, &c.] When he comes forth, and appears
+in the way of his judgments, don’t diſpute the
+point with him, or pretend to offer reaſons againſt
+his proceedings, or in order to diſprove the juſtice
+of them; ſtand in awe and reverence of him, who
+is the Lord God omniſcient and omnipotent, holy,
+juſt and true; humble yourſelves under his mighty
+hand; be ſtill, and know that he is God; and let
+not one murmuring and repining word come out
+of your mouth. The <i>Targum</i> is, “let all the
+“wicked of the earth periſh from before the Lord
+“God:” <i>for the day of the Lord is at hand</i>; the
+time of his vengeance on the <i>Jewiſh</i> nation for
+their ſins, which he had fixed in his mind, and
+had given notice of by his prophets: this began
+to take place at <i>Joſiah</i>’s death, after which the
+<i>Jews</i> enjoyed little peace and proſperity; and his
+ſucceſſor reigned but three months, was depoſed
+by the king of <i>Egypt</i>, and carried thither captive,
+and there died; and <i>Jehoiakim</i> that ſucceeded him,
+in the fourth year of his reign was carried captive
+into <i>Babylon</i>, or died by the way thither; ſo that
+this day might well be ſaid to be at hand: <i>for the</i>
+<i>Lord hath prepared a ſacrifice</i>; his people the <i>Jews</i>,
+who were to fall a victim to his vengeance, and a
+ſacrifice to his juſtice, to atone in ſome meaſure
+for the injury done to it by their ſins; thus they
+that had offered ſacrifice to idols, and neglected
+the ſacrifices of the Lord, and eſpecially the great
+ſacrifice of Chriſt typified by them, the only proper
+atoning one, ſhould themſelves become a ſacrifice
+to the juſt reſentment of God; this he had pre-
+pared in his mind, determined ſhould be done, and
+would bring about in his providence; ſee <i>Iſ.</i> xxxiv.
+6: <i>he hath bid his gueſts</i>; or <i>called ones</i>{o}; the
+<i>Chaldeans</i>, whom he invited and called to this ſa-
+crifice and feaſt: or whom he <i>prepared</i>, or <i>ſancti-</i>
+<i>fied</i>{p}; he prepared them in his purpoſe and pro-
+vidence; he ſet them apart for this ſervice, and
+called them to it; to be the ſacrificers of this peo-
+ple, and to feaſt upon them, to ſpoil them of their
+goods and riches, and enjoy them. Theſe gueſts
+#catch may
+#notes
+k | Onomaſtic. Sacr. p. 113.
+l | De Iſide & Oſiride.
+m | Tiſbi, p. 163. Vid. Buxtorf. Lex. Talmud. in voce {he:כמר}.
+n | {he:הנשבעים ליהוה} qui jurant Domino, Druſius; qui jurant Jehovæ, Cocceius; jurantes Domino Jehovæ, Burkius.
+o | {he:קראיו} vocatos ſuos, Pagninus, Montanus, Cocceius, Burkius; invitatos ſuos, Vatablus, Tigurine verſion, Junius & Tremellius, Piſcator, Druſius.
+p | {he:הקדיש} præparavit, Vatablus, Junius & Tremellius, Piſcator; ſo Ben Melech; ſanctificavit, V. L. Montanus, Cocceius, Burkius.
+
+#page 615 f619
+#head Ch. i. ꝟ. 8—10. <i>Z E P H A N I A H.</i> 615
+#block a
+may alſo deſign, as <i>Kimchi</i> obſerves, the fowls of
+the heaven, and the beaſts of the field, invited
+to feaſt upon the ſlain; ſee <i>Ezek.</i> xxxix. 17. <i>Rev.</i>
+xix. 17.
+ꝟ. 8. <i>And it ſhall come to paſs in the day of the</i>
+<i>Lord’s ſacrifice</i>, &c.] When the above ſacrifice
+prepared ſhall be offered, and the ſlaughter of his
+people made, when his wrath ſhall be poured out
+upon them, within the time of its beginning and
+ending: <i>that I will puniſh the princes, and the king’s</i>
+<i>children</i>; either the children of <i>Joſiah</i>, who, tho’
+a good prince, his children did evil in the ſight of
+the Lord, and were puniſhed by him: <i>Jehoahaz</i>
+after a three months reign was carried down to
+<i>Egypt</i>, and died there; <i>Jehoiakim</i> his elder brother,
+that ſucceeded him, rebelling againſt the king of
+<i>Babylon</i>, in the fourth year of his reign, fell into
+his hands, and died, and was buried with the bu-
+rial of an aſs; and <i>Jeconiah</i> his ſon was carried
+captive into <i>Babylon</i>, and there remained to the
+day of his death; and with him were carried the
+whole royal family, and all the princes, and all
+the mighty men of valour, 2 <i>Kings</i> xxiii. 14. or
+elſe the children of <i>Zedekiah</i>, another ſon of <i>Joſiah</i>,
+and the laſt of the kings of <i>Judah</i>, who was car-
+ried captived by <i>Nebuchadnezzar</i> king of <i>Babylon</i>,
+who before his eyes ſlew his ſons, and all the
+princes of <i>Judah</i>, and then put out his eyes, and
+bound him in chains, <i>Jer.</i> lii. 10, 11. and thus this
+prophecy had its accompliſhment: <i>and all</i> ſuch as
+are <i>clothed with ſtrange apparel</i>; either which they
+put on in honour of the idols they worſhipped,
+as <i>Jarchi</i>; ſo the heathens wore one ſort of gar-
+ments for one idol, and another ſort for another;
+or theſe were men of a phariſaical caſt, who wore
+garments different from others, that they might
+be thought to be very holy and religious, which
+ſenſe is mentioned by <i>Kimchi</i>; or they were ſuch,
+which he alſo obſerves, who, ſeeing ſome to have
+plenty of good cloaths, ſtole them from them, and
+put them on; or ſuch who arrayed themſelves
+in garments that did not belong to their ſex, men
+put on womens garments, and women clothed
+themſelves with mens, and both ſtrange apparel;
+or rather this points at ſuch perſons, who, in their
+apparel, imitated the faſhions and cuſtoms of fo-
+reign nations; which probably began with the
+king’s children and courtiers, and were followed
+by others. The <i>Targum</i> is, “and upon all thoſe
+“that make a noiſe at the worſhip of idols.”
+ꝟ. 9. <i>In the ſame day alſo will I puniſh all thoſe</i>
+<i>that leap on the threſhold</i>, &c.] Not in a ludi-
+crous way, who, by dancing and leaping, made
+ſport for perſons, and brought their maſters much
+gain, as the damſel poſſeſſed with a ſpirit of divi-
+nation did, <i>Acts</i> xvi. 16. rather, that entered raſhly
+and irreverently into the houſe of God; or elſe in
+an idolatrous way, who, when they went into an
+idols-temple, did not tread upon the threſhold,
+but leaped over it, as the prieſts of <i>Dagon</i>, after
+the fall of that idol on the threſhold, 1 <i>Sam.</i> v.
+4, 5. So the <i>Targum</i>, “and I will viſit all thoſe
+“that walk in the laws (or according to the cu-
+“ſtoms) of the <i>Philiſtines</i>;” whoſe idol <i>Dagon</i>
+was: but it ſeems better to interpret it of ſuch,
+who, ſeeing houſes full of good things, in a rude,
+bold, inſolent manner thruſt themſelves, or jumped
+into them, and took away what they pleaſed; or
+when they returned to their maſters houſes with
+their ſpoil, who ſet them on, and encouraged them
+in theſe practices, leaped over the threſhold for
+joy of what they had got, as <i>Aben Ezra</i> obſerves;
+#block b
+which agrees with what follows: <i>which fill their</i>
+<i>maſters houſes with violence and deceit</i>; that is, with
+goods got by rapine and force, and by fraudulent
+ways and methods: this is to be underſtood of the
+ſervants of great men, who, to feed the ambition
+and avarice of their maſters, uſed very oppreſſive
+methods with inferior perſons, to get their ſub-
+ſtance from them, and gratify their maſters. <i>Coc-</i>
+<i>ceius</i> interprets theſe <i>three</i> verſes of the day of
+Chriſt’s coming in the fleſh being at hand, when
+the true ſacrifice ſhould be offered up, and God
+would call his people to feed by faith upon it;
+when all civil power and authority in the Sanhe-
+drim, and family of <i>David</i> ſhould be removed
+from the <i>Jews</i>; and all friendſhip with the nations
+of the world, ſignified by likeneſs of garments; and
+the prieſtly dignity, the prieſts, according to him,
+being thoſe that leaped over the threſhold; that
+is, of the houſe of the Lord, the temple, and
+filled it with the ſpoil of widows houſes, unſup-
+portable precepts, and falſe doctrines.
+ꝟ. 10. <i>And it ſhall come to paſs in that day, ſaith</i>
+<i>the Lord</i>, &c.] In the day of the Lord’s ſacri-
+fice, when he ſhall puniſh the inhabitants of <i>Judah</i>
+and <i>Jeruſalem</i> by the <i>Chaldeans</i>; which, as well
+as what follows, ſhall ſurely come to paſs, becauſe
+the Lord has ſaid it; for not one word of his ſhall
+paſs away, but all be fulfilled: that there ſhall be
+<i>the noiſe of a cry from the fiſh-gate</i>; a gate of the
+city of <i>Jeruſalem</i> ſo called, which ſuffered as the
+reſt in the deſtruction of the city by the <i>Babylo-</i>
+<i>nians</i>, and after the captivity was rebuilt by the
+ſons of <i>Haſſenaah, Neh.</i> iii. 3. according to <i>Jerom</i>,
+it was on the weſt-ſide of the city, and led to
+<i>Dioſpolis</i> and <i>Joppa</i>; and was the neareſt road to
+the <i>Mediterranean-ſea</i> of any of the roads to <i>Jeru-</i>
+<i>ſalem</i>, from whence fiſh were brought, and brought
+in by this gate; and very probably the fiſh-market
+was near it, from whence it had its name; tho’
+<i>Cocceius</i> places it in the north-corner of the eaſt-
+ſide of the city, and ſo was nearer <i>Jordan</i>, the ſea
+of <i>Tiberias</i>, and the city of <i>Tyre</i>, from whence fiſh
+might be brought hither, and ſold, <i>Neh.</i> xiii. 16.
+however, be it where it will, the enemy it ſeems
+would attack it, and enter in by it; upon which
+a hideous cry would be made, either by the aſſail-
+ants, the <i>Chaldeans</i>, at their attack upon it, and
+entrance thro’ it; or by the inhabitants of it, or
+that were neareſt to it upon their approach, or
+both: <i>and an howling from the ſecond</i>; either from
+the ſecond gate; and if the fiſh-gate is the ſame
+with the firſt gate, <i>Zech.</i> xiv. 10. then this may
+be pertinently called the ſecond. <i>Jarchi</i> calls it
+the bird-gate, which was the ſecond to the fiſh-
+gate. So the <i>Targum</i>, “from the bird, or the
+“bird-gate;” tho’ ſome copies of it read, from
+the tower or high fortreſs: or elſe this deſigns the
+ſecond wall, and the gate in that which anſwered
+to the fiſh-gate; for <i>Jeruſalem</i> was encompaſſed
+with three walls; the fiſh-gate was in the outer-
+moſt, and this was in the ſecond, to which the
+<i>Chaldeans</i> came next, and occaſioned a dreadful
+howling and lamentation in the people that dwelt
+near it. <i>Kimchi</i> interprets it, of the ſchool or uni-
+verſity that was in <i>Jeruſalem</i>; the ſame word is
+rendered the cottage in which <i>Huldah</i> the pro-
+pheteſs lived, 2 <i>Kings</i> xxii. 14. and there, by the
+<i>Targum</i>, “the houſe of doctrine or inſtruction;”
+ſo then the ſenſe is, a grievous outcry would be
+heard from the univerſity or ſchool of the pro-
+phets; the enemy having entered it, and were ſlay-
+ing the ſtudents, or ſeizing them in order to carry
+#catch them
+#sig 4
+#notes
+
+#page 616 f620
+#head 616 <i>Z E P H A N I A H.</i> Ch. i. ꝟ. 11—13.
+#block a
+them captive: <i>and a great craſhing from the hills</i>;
+either that were in <i>Jeruſalem</i>, as mount <i>Zion</i> and
+<i>Moriah</i>, on which the temple ſtood; or thoſe that
+were round about it, as <i>Gareb</i>, and <i>Goath</i>, and
+others; tho’ ſome interpret this of the houſes of
+nobles that ſtood in the higher parts of the city,
+where there would be a ſhivering, a breaking to
+pieces, as the word ſignifies, of doors and windows
+without, and of furniture within.
+ꝟ. 11. <i>Howl ye inhabitants of Makteſh</i>, &c.]
+The name of a ſtreet in <i>Jeruſalem</i>, as <i>Aben Ezra</i>;
+perhaps it lay low in the hollow of the city, and
+in the form of a mortar, from whence it might
+have its name, as the word{q} ſignifies; which is
+uſed both for a hollow place, and for a mortar,
+<i>Judg.</i> xv. 19. <i>Prov.</i> xxvii. 22. unleſs it might be
+ſo called from ſuch perſons dwelling in it, that
+uſed mortars for ſpice, and other things. The
+<i>Targum</i> is, “howl all ye that dwell in the valley
+“of <i>Kedron</i>;” and <i>Jerom</i> thinks the valley of
+<i>Siloah</i> is intended, which is the ſame; which <i>Adri-</i>
+<i>chomius</i>{r} ſays, was broad, deep and dark, and ſur-
+rounded the temple in manner of a foſs, or ditch;
+and was diſpoſed in the form of a mortar, called
+in <i>Hebrew, machtes</i>; in <i>Latin, pila</i>;—in which mer-
+chants and tradeſmen of all kinds dwelt. It is
+thought by others to be the ſame which <i>Joſephus</i>{s}
+calls <i>the valley of the cheeſemongers</i>, which lay be-
+tween the two hills <i>Zion</i> and <i>Acra</i>. The reaſon
+of their howling is, <i>for all the merchant people are</i>
+<i>cut down</i>; either cut to pieces by the ſword of the
+enemy, and become ſilent, as the word{t} ſome-
+times ſignifies, and the <i>Vulgate Latin</i> verſion here
+renders it; become ſo by death, and laid in the
+ſilent grave, and no more concerned in merchan-
+diſe; or elſe ſtripped of all their wealth and goods
+by the enemy, and ſo cut down, broke, and be-
+come bankrupts, and could trade no more. The
+word for merchant ſignifies a <i>Canaanite</i>; and the
+<i>Targum</i> paraphraſes it thus, “for all the people
+“are broken, whoſe works are like the works of
+“the people of the land of <i>Canaan</i>:” <i>all they that</i>
+<i>bear ſilver are cut off</i>; that have large quantities
+of it, and carry it to market to buy goods with it
+as merchants; theſe ſhall be cut off, and ſo a great
+loſs to trade, and a cauſe of howling and lamen-
+tation; or ſuch that wear it in their garments, em-
+broidered with it; or rather in their purſes, who
+are loaded with this thick clay, abound with it.
+The <i>Targum</i> is, “all that are rich in ſubſtance
+“ſhall be deſtroyed.”
+ꝟ. 12. <i>And it ſhall come to paſs at that time</i>,
+that <i>I will ſearch Jeruſalem with candles</i>, &c.] To
+find out the ſins of the inhabitants of it, and the
+authors of them, and puniſh them for them, how-
+ever hid and concealed from the eyes of others, or
+thought to be: this muſt be underſtood conſiſtent
+with the omniſcience of God, who knows all per-
+ſons and things; nothing is hid from him; men
+may fanſy their ſins are hid, being privately and ſe-
+cretly committed; but all will be manifeſt, ſooner
+or later; if not now, yet at the day of judgment;
+and ſometimes they are made manifeſt by God in
+this life, as here; for what the Lord here ſays he
+would do, he did it by inſtruments, by the <i>Chal-</i>
+<i>deans</i>, whom he ſent to <i>Jeruſalem</i>; and to whom
+the gates of the city, the doors of houſes, and the
+#block b
+innermoſt receſſes of them were opened, and plun-
+dered by them; and all for the ſins of the people,
+which were hereby expoſed. So the <i>Targum</i>, “and
+“it ſhall be at that time that I will appoint ſearch-
+“ers, and they ſhall ſearch <i>Jeruſalem</i>, as they
+“that ſearch with candles;” and no doubt but
+this was literally true of the <i>Chaldeans</i>, who with
+candles might ſearch vaults and cellars, and ſuch
+like dark places, where they ſuppoſed goods and
+riches were concealed. The alluſion may be to the
+ſearching with lamps for leaven on the fourteenth
+of <i>Niſan</i>, when the paſſover began, in every cor-
+ner of a houſe, and when they found it, burnt
+it{u}; or in general to ſearching for any thing which
+lies concealed in dark places, where the light of
+the ſun comes not, and can only be diſcovered by
+the light of candles; and denotes that nothing
+ſhould eſcape the ſight and knowledge of God, by
+whom a full diſcovery would be made of their
+perſons and ſins, and cognizance taken of them
+in a vindictive way, as follows: <i>and puniſh the men</i>
+<i>that are ſettled on their lees</i>; like wine on the lees,
+quiet and undiſturbed; in a good outward eſtate
+and condition, abounding in wealth and riches,
+and truſting therein; and which, as the <i>Targum</i>
+paraphraſes it; they enjoy in great tranquillity;
+<i>Moab</i>-like, having never been emptied from veſſel
+to veſſel, <i>Jer.</i> xlviii. 11. and ſo concluded they
+ſhould ever remain in the ſame ſtate, and became
+hardened in ſin, or <i>curded</i>, and thickened, as the
+word{w} ſignifies; and were unconcerned about the
+ſtate of religion, or the ſtate of their own ſouls;
+and fearleſs and thoughtleſs of the judgments of
+God; but ſhould now be viſited, diſturbed in
+their tranquil ſtate, and be troubled and puniſhed:
+<i>that ſay in their heart</i>; not daring to expreſs with
+their lips, the following atheiſm and blaſphemy;
+but God, who ſearched and tried their hearts, knew
+it: <i>the Lord will not do good, neither will he do</i>
+<i>evil</i>; which is a flat denial of his providence; ſay-
+ing that he takes no notice of what is done by
+men on earth, whether good or bad; and neither
+rewards the one, nor puniſhes the other. So the
+<i>Targum</i>, as <i>Kimchi</i> quotes it, “it is not the good
+“pleaſure of God to do good to the righteous,
+“or to do evil to the wicked;” than which no-
+thing is more falſe! the Lord does good to all in
+a providential way, and to many in a way of ſpe-
+cial grace; and rewards with a reward of grace
+all good men, both here and hereafter; and tho’
+he does not do any moral evil, yet he executes the
+evil of puniſhment in this world, and in that to
+come, on evil doers.
+ꝟ. 13. <i>Therefore their gods ſhall become a booty</i>,
+&c.] To the enemy; the riches they truſted in,
+and thought themſelves ſo ſecure of; and there-
+fore denied divine providence, which ought to be
+depended upon amidſt the greateſt affluence; or
+otherwiſe the Lord has various ways by which he
+can ſoon ſtrip men of all their enjoyments, and
+diſpoſe of them to others: <i>and their houſes a deſo-</i>
+<i>lation</i>; be pulled down by the enemy; or left un-
+inhabited, they being killed or carried captive,
+even their whole families: <i>they ſhall alſo build houſes</i>,
+<i>but not inhabit them</i>; not long, at leaſt; not al-
+ways, as they expected, and promiſed themſelves
+when they built them: <i>and they ſhall plant vine-</i>
+#catch <i>yards</i>,
+#sig 4
+#notes
+q | {he:המכתש} mortarii, Vatablus, Tigurine verſion; cavi, Junius & Tremellius, Piſcator; loci concavi, Calvin.
+r | Theatrum Terræ Sanctæ, p. 163.
+s | De bello Jud. l. 5. c. 4. §. 1.
+t | {he:נדמה} conticuit, V. L. in ſilentium redactus eſt, Druſius.
+u | Vid. Miſn. Peſachim, c. 1. §. 1, 4.
+w | {he:הקפאים} concreti ſunt, Junius & Tremellius, Piſcator; congelati, Calvin; coagulatos, Montanus, Cocceius; qui concreverunt glaciei, <i>vel</i> caſei ad inſtar, Burkius.
+
+#page 617 f621
+#head Ch. i. ꝟ. 14—18. <i>Z E P H A N I A H.</i> 617
+#block a
+<i>yards, and not drink the wine thereof</i>; but before
+the vines planted by them bring forth grapes, and
+theſe are preſſed, and wine made of them, they
+ſhould fall into the hands of the enemy, who
+would drink it, and not they; and all this agree-
+able to what was threatened them in the law of
+<i>Moſes</i>, which they ought to have regarded, <i>Deut.</i>
+xxviii. 30.
+ꝟ. 14. <i>The great day of the Lord</i> is <i>near, it is</i>
+<i>near, and haſteth greatly</i>, &c.] Not the day of
+judgment, but the day of God’s vengeance upon
+the <i>Jews</i>, which yet bore ſome reſemblance to
+that day of the Lord, and it may be therefore ſo
+called; as the deſtruction of <i>Jeruſalem</i> by the <i>Ro-</i>
+<i>mans</i> had ſome likeneſs to it, and therefore the
+ſigns of the one and of the other are given toge-
+ther by our Lord in <i>Matt.</i> xxiv. and this was a
+day in which he would do great things, by the
+<i>Chaldeans</i>, and againſt the <i>Jews</i>; and this is re-
+preſented as very <i>near</i>; and repeated again for the
+confirmation of it, and to arouſe the thoughtleſs
+and careleſs about it, and who put away this evil
+day far from them; yea it is ſaid, to make great
+haſte, and to fly away ſwiftly, even faſter than
+time uſually does; tho’ in common it has wings
+aſcribed unto it: even <i>the voice of the day of the</i>
+<i>Lord</i>; in which the Lord’s voice will be heard;
+not his voice of grace and mercy, as in the day of
+ſalvation; but of wrath and vengeance, which will
+be terrible; hence it follows: <i>the mighty men ſhall</i>
+<i>cry there bitterly</i>; not the voice of the mighty men
+beſieging the city, making a hideous noiſe to ani-
+mate the ſoldiers in making the aſſault, as ſome;
+but the mighty men within the city of <i>Jeruſalem</i>
+beſieged, who, when they ſee the city broken up,
+would be in the utmoſt terror, and cry bitterly,
+like women and children, being quite diſmayed
+and diſpirited; even the men of war upon the
+walls, and in the garriſons, with their officers and
+generals; and if this would be the caſe with them,
+how muſt it be thought to be with others, the weak
+and timorous?
+ꝟ. 15. <i>That day</i> is <i>a day of wrath</i>, &c.] Both
+of the wrath of God againſt his people for their
+ſins; theſe judgments being the effects of his wrath,
+provoked by their iniquities; and of the wrath and
+cruelty of the <i>Chaldeans</i>, exerciſed in a furious
+manner: <i>a day of trouble and diſtreſs</i>; to the in-
+habitants of <i>Jeruſalem</i>, they being taken and led
+captive, their houſes plundered and demoliſhed, and
+the whole city and temple laid in ruins: <i>a day of</i>
+<i>waſtenſs and deſolation</i>; of the whole country of <i>Ju-</i>
+<i>dea</i>, and the metropolis of it; of their houſes, fields
+and vineyards: <i>a day of darkneſs and gloomineſs, a day</i>
+<i>of clouds and thick darkneſs</i>; as it might be in a natu-
+ral ſenſe; the diſpleaſure of God being ſhewn in the
+very heavens, by the darkneſs and gloomineſs of them,
+and the thick clouds with which they were covered;
+and made ſtill more dark and gloomy by the burn-
+ing of the city, and the ſmoke of it; and in ſuch
+circumſtances, gloomineſs and melancholy muſt ſit
+upon the minds of men: and thick clouds and
+darkneſs portend greater troubles and calamities
+coming on; and the whole is expreſſive of great
+adverſity; for as light frequently deſigns proſperity,
+ſo darkneſs adverſity.
+ꝟ. 16. <i>A day of the trumpet, and alarm againſt</i>
+<i>the fenced cities</i>, &c.] The trumpet of the enemy,
+ſounding the alarm of war againſt the fenced cities
+of <i>Judea</i>, which were taken before <i>Jeruſalem</i>;
+#block b
+calling and gathering the ſoldiers together, and
+animating them to the aſſault of them; and blow-
+ing them in a way of triumph, and as expreſſive
+of victory, having got poſſeſſion of them: <i>and a-</i>
+<i>gainſt the high towers</i>; or <i>corners</i>{x}; towers being
+uſually built corner-wiſe, and full of corners, and
+on the corners of walls of cities; ſometimes theſe
+ſignify princes, magiſtrates, and great men, <i>Zech.</i>
+x. 4.
+ꝟ. 17. <i>And I will bring diſtreſs upon men</i>, &c.]
+Not upon men in general, but particularly on the
+men of <i>Judea</i>, and inhabitants of <i>Jeruſalem</i>; and
+eſpecially thoſe that were in the fenced cities and
+high towers; and who might think themſelves ſafe
+and ſecure; but being beſieged, ſhould be diſtreſſed
+with famine and peſtilence, and with the enemy;
+and more eſpecially when ſtormed, and a breach
+made, and the enemy juſt entring: <i>that they ſhall</i>
+<i>walk like blind men</i>; not knowing which way to
+go, where to turn themſelves, what methods to
+take, or courſe to ſteer, no more than a blind
+man. The phraſe is expreſſive of their being at
+their wits ends, void of all thought and conſulta-
+tion: <i>becauſe they have ſinned againſt the Lord</i>; and
+therefore he gives them up, not only into the hand
+of the enemy, but unto an infatuation of ſpirit, and
+a judicial blindneſs of mind: <i>and their blood ſhall</i>
+<i>be poured out as duſt</i>; in great quantities, like that,
+without any regard to it, without ſhewing any
+mercy, and as if it was of no more value than
+the duſt of the earth. The <i>Targum</i> is, “their
+“blood ſhall be poured out into the duſt;” or on
+it, and be drunk up by it: <i>and their fleſh as the</i>
+<i>dung</i>; or their carcaſes, as the ſame paraphraſe;
+that is, their dead bodies ſhall lie unburied, and
+rot, and putrify, and ſhall be caſt upon fields like
+dung, to fatten them. The word for <i>fleſh</i>, in the
+<i>Hebrew</i> language, ſignifies bread or food; becauſe
+dead bodies are food for worms; but in the <i>Arabic</i>
+language, as <i>Aben Ezra</i> and <i>Jarchi</i> obſerve, it ſig-
+nifies <i>fleſh</i>.
+ꝟ. 18. <i>Neither their ſilver nor their gold ſhall be</i>
+<i>able to deliver them in the day of the Lord’s wrath</i>,
+&c.] Which they have gotten in an unjuſt way,
+and have hoarded up, and put their confidence in;
+theſe were the lees on which they were ſettled; but
+now, as they would be diſregarded by the Lord, as
+inſufficient to atone for their ſins, and appeaſe his
+wrath, and procure his favour; ſee <i>Job</i> xxxvi. 18,
+19. <i>Prov.</i> xi. 4. ſo they would be of no avail to
+them, to deliver from their enemies, who would
+not be bribed therewith to ſave their lives; the
+ſame is ſaid of the <i>Medes</i> at the taking of <i>Babylon</i>,
+<i>Iſ.</i> xiii. 17: <i>but the whole land ſhall be devoured by</i>
+<i>the fire of his jealouſy</i>; his zeal againſt ſin, and
+for his own glory, ſhall burn like fire; which
+ſhall conſume the whole land, and all the inhabi-
+tants of it, and was not to be ſtopped by any thing
+that could be done by them; ſo furious and raging
+would it be: <i>for he ſhall make even a ſpeedy rid-</i>
+<i>dance of all them that dwell in the land</i>; burn up at
+once all the briers and thorns, even all that offend,
+and do iniquity, and ſpare neither root nor branch;
+or, as when a field is cleared of the ſtubble on it,
+after the wheat is gathered in; or a corn-floor of
+its chaff, after the wheat is ſeparated from it; thus
+with the beſom of deſtruction would the Lord ſweep
+away the ſinful inhabitants of <i>Judea</i>, and clear it
+of them, as he did by the ſword, by famine, by
+peſtilence, and by captivity.
+#catch C H A P.
+#sig Vol. II. N°. 42. 7 R
+#notes
+x | {he:פנת} pinnas, Montanus, Caſtalio; angulos, Junius & Tremellius, Burkius.
+
+#page 618 f622
+#head 618 <i>Z E P H A N I A H.</i> Ch. ii. ꝟ. 1, 2.
+#block h
+C H A P. II.
+#block a
+#dropcap I
+IN this chapter the prophet exhorts the <i>Jews</i> to
+repentance; and foretels the deſtruction of ſe-
+veral neighbouring nations. The body of the peo-
+ple of the <i>Jews</i> in general are firſt called upon to
+gather together and humble themſelves, who were
+a people neither deſirable, nor deſerving of the fa-
+vours of God, nor deſirous of them, ꝟ. 1. and to
+this they are preſſed, from the conſideration of
+God’s decree of vengeance being ready to bring
+forth, and break forth upon them, ꝟ. 2. and then
+the few godly among them are exhorted to ſeek
+the Lord, and what is agreeable to him; ſince
+there was at leaſt a probability of their being pro-
+tected by him in a time of general calamity, ꝟ. 3.
+and that the deſtruction of this people might ap-
+pear the more certain, and that they might have
+no dependence on their neighbours, the prophet
+proceeds to predict the ruin of ſeveral of them,
+particularly the <i>Philſtines</i>; ſeveral places belonging
+to them are by name mentioned, and the whole
+land threatened with deſolation; the maritime part
+of it to be only inhabited by ſhepherds and their
+flocks; and afterwards the coaſt poſſeſſed by the
+<i>Jews</i>, on their return from their captivity, ꝟ. 4, 5,
+6, 7. Next the <i>Moabites</i> and <i>Ammonites</i> are pro-
+pheſied of; whoſe deſtruction ſhould come upon
+them for their pride, and for their contempt and
+reviling of the people of God; and which ſhould
+be like that of <i>Sodom</i> and <i>Gomorrah</i>; and would
+iſſue in the abolition of idolatry, and the ſetting
+up of the worſhip of God in their country, and
+elſewhere, ꝟ. 8, 9, 10, 11. As for the <i>Ethiopians</i>,
+they ſhould be ſlain with the ſword, ꝟ. 12. and
+the whole monarchy of <i>Aſſyria</i>, with <i>Nineveh</i> the
+metropolis of it, ſhould be utterly laid waſte, and
+become a deſolation, and a wilderneſs; and the
+habitation, not only of flocks, but of beaſts and
+birds of prey, ꝟ. 13, 14, 15.
+ꝟ. 1. <i>Gather yourſelves together</i>, &c.] This is
+ſaid to the people of the <i>Jews</i> in general; that
+whereas the judgments of God were coming upon
+them, as predicted in the preceding chapter, it
+was high time for them to get together, and con-
+ſider what was to be done at ſuch a juncture; it
+was right to call a ſolemn aſſembly, to gather the
+people, prieſts, and elders together, to ſome one
+place, as <i>Joel</i> directs, ch. i. 14. and ii. 15, 16.
+the inhabitants of <i>Jeruſalem</i> to the temple, and the
+people of the land to their reſpective ſynagogues,
+and there humble themſelves before the Lord;
+confeſs their ſins, and declare their repentance for
+them; and pray that God would ſhew favour to
+them, and avert his wrath and judgments from
+them: or, <i>gather the ſtraw</i>{y}; from yourſelves, and
+then gather it from others, as follows: or, <i>firſt</i>
+<i>adorn yourſelves</i>, and <i>then others</i>, as in the <i>Talmud</i>{z};
+and the ſenſe is the ſame with the words of Chriſt,
+<i>firſt caſt out the beam out of thine own eye</i>, &c. <i>Matt.</i>
+vii. 3, 4, 5. and the meaning of both is, firſt cor-
+rect and amend yourſelves, and then reprove others:
+this ſenſe is given by the <i>Jewiſh</i> commentators, and
+#block b
+is approved by <i>Guſſetius</i>{a}: or, <i>ſearch yourſelves</i>{b};
+as ſome render the word; and that very diligently,
+as ſtubble is ſearched into, or any thing ſearched
+for in it; let the body of the people enquire among
+themſelves, what ſhould be the cauſe of theſe
+things; what public ſins prevailed among them,
+for which they were threatened with an utter de-
+ſtruction; and let every one ſearch into his own
+heart and ways, and conſider how much he has
+contributed to the bringing down ſuch ſad cala-
+mities upon the nation: thus it became them to
+ſearch and enquire into their ſtate and circum-
+ſtances of affairs, in a way of ſelf-examination; or
+otherwiſe the Lord would ſearch them in a way of
+judgment, as threatened ch. i. 12. or <i>ſhake out</i>{c},
+or <i>fan yourſelves</i>, as others; remove your chaff by
+repentance and reformation, that you be not blown
+away like chaff in the day of God’s wrath, as after-
+wards ſuggeſted: <i>yea, gather together</i>; or <i>ſearch</i>,
+or <i>ſhake out</i>, or <i>fan</i>, as before: this is repeated to
+ſhew the neceſſity and importance of it, and the
+vehemency of the prophet in urging it: <i>O nation</i>
+<i>not deſired</i>; by other nations, but hated by them,
+as <i>Abarbinel</i> obſerves; not deſirable to God or
+good men; not amiable or lovely for any excel-
+lencies and goodneſs in them, but the reverſe;
+being a diſobedient and rebellious people; a ſeed
+of evil doers, laden with iniquity, who, from the
+crown of the head, to the ſole of the feet, were
+full of wounds, bruiſes, and putrifying ſores; or
+of diſorders and irregularities, ſins and tranſgreſ-
+ſions, comparable to them; and therefore inſtead
+of being deſirable, were loathſome and abominable:
+or, as ſome render the word, <i>O nation void of de-</i>
+<i>ſire</i>{d}; or <i>not affected</i> with it; who had no deſire
+after God, and the knowledge of his will; after
+his word and worſhip; after a return unto him,
+and reconciliation with him; after his favour, grace
+and mercy; not deſirous of good things, nor of
+doing any. So the <i>Targum</i>, “gather together,
+“and come, and draw near, this people who de-
+“ſire not to return to the law.” <i>Joſeph Kimchi</i>,
+from the uſe of the word in the <i>Miſnic</i> language,
+renders it, <i>O nation not aſhamed</i>; of their evil works,
+being bold and impudent; and yet ſuch was the
+goodneſs and grace of God to them, that he calls
+them to repentance, and gives them warning be-
+fore he ſtrikes the blow.
+ꝟ. 2. <i>Before the decree bring forth</i>, before <i>the day</i>
+<i>paſs as the chaff</i>, &c.] Which was like a woman big
+with child, ready to be delivered. The decree of
+God concerning the people of the <i>Jews</i> was preg-
+nant with wrath and ruin for their ſins, and juſt
+ripe for execution; and therefore before it was ac-
+tually executed, they are exhorted as above; not
+that the decree of God which was gone forth could
+be fruſtrated and made void by any thing done by
+them; only that when it was put into execution,
+ſuch as repented of their ſins might be ſaved from
+the general calamity; which they are called upon
+to do before the day come appointed by the Lord
+for the execution of this decree, which lingered not,
+#catch and
+#sig 5
+#notes
+y | {he:התקששו} legite paleas veſtras, Guſſetius. {he:קשש} proprie eſt ſtipulas colligere, Druſius, Piſcator, Tarnovius.
+z | T. Bab. Bava Metzia, fol. 107. 2. & Bava Bathra, fol. 60. 2. & Sanhedrin, fol. 19. 1.
+a | Ebr. Comment. p. 763.
+b | Scrutamini, Pagninus; diſquirite, Munſter; examinate, Vatablus; perſcrutamini, Cocceius.
+c | Excutite vos, Junius & Tremellius, Tarnovius; ſo Stockius, p. 975.
+d | {he:לא נכסף} vacua deſiderio, Junius & Tremellius, Piſcator; quæ nullo deſiderio afficeris, Burkius; quæ nullo tenteris affectu, Munſter.
+
+#page 619 f623
+#head Ch. ii. ꝟ. 3. <i>Z E P H A N I A H.</i> 619
+#block a
+and was not delayed, but ſlided on as ſwiftly as chaff
+before the driving wind. There is ſome difficulty
+in the rendring and ſenſe of theſe words; ſome thus,
+<i>before the day, which paſſes as chaff, brings forth the</i>
+<i>decree</i>{e}; that is, before the time which moves ſwiftly,
+brings on the execution of the decree, or of the
+thing decreed in it, it is big with: others, <i>before the</i>
+<i>decree brings forth the day that paſſeth as chaff</i>{f}; or
+in which the chaff ſhall be ſeparated from the wheat,
+paſs away, be diſperſed here and there; that is,
+before they were ſcattered about by it as chaff: and
+to this ſenſe the <i>Septuagint</i> and <i>Arabic</i> verſions, <i>be-</i>
+<i>fore ye are as a flower</i>; or as the <i>Syriac</i>, <i>as chaff that</i>
+<i>paſſeth away</i>; and ſo the <i>Targum</i> more fully, “be-
+“fore the decree of the houſe of judgment come out
+“upon you, and ye be like chaff which the wind
+“blows away, and like a ſhadow which paſſes
+“from before the day.” See <i>Pſ.</i> i. 5. <i>Before the</i>
+<i>fierce anger of the Lord come upon you</i>; <i>before the day</i>
+<i>of the Lord’s anger come upon you</i>; theſe phraſes ex-
+plain the former, and ſhew what the decree was big
+with, and ready to bring forth, even the judgments
+of God, in wrath and fierce anger; and what the
+day is, ſaid to paſs as the chaff; the day of God’s
+vengeance fixed by him, which ſhould come upon
+them, and ſcatter them like chaff among the na-
+tions of the world: or rather the words may be ren-
+dered thus, as by <i>Guſſetius</i>{g}; <i>whilſt as yet the decree</i>
+<i>hath not brought forth, the day paſſeth away like chaff</i>;
+being neglected and ſpent in an uſeleſs and unprofi-
+table manner; for which they are reproved; and
+therefore are exhorted to be wiſer for the future,
+and redeem precious time; and before the Lord’s
+anger comes upon them, do what is before exhorted
+to, and particularly what follows:
+ꝟ. 3. <i>Seek ye the Lord, all ye meek of the earth</i>,
+&c.] Or <i>of the land</i>, of the land of <i>Judea</i>. In this
+time of great apoſtacy, there was a remnant accord-
+ing to the election of grace, whom the Lord reſerved
+for himſelf, and beſtowed his grace upon; and it is
+for the ſake of theſe, that the general exhortations
+to repentance and reformation are given out, to
+whom alone they were to be uſeful, that they might
+be protected and preſerved from the general ruin;
+for ſuch as are here deſcribed, are perſons the Lord
+takes great notice of; he gives them more
+grace; he lifts them up when bowed down; he beau-
+tifies them with ſalvation; he feeds them to full ſatiſ-
+faction; he teaches them his ways, his mind and will;
+he dwells with them here; and will cauſe them to
+inherit the new heaven, and new earth hereafter: they
+are ſuch, who have a true ſenſe of ſin, and the ex-
+ceeding ſinfulneſs of it, which humbles them; and
+conſcious of the imperfection of their own righ-
+teouſneſs, ſubmit to the righteouſneſs of Chriſt;
+acknowledge they are ſaved alone by the grace of
+God; and that all they have and expect to enjoy is
+owing to that; they are humble under the mighty
+hand of God, in every afflictive providence; pa-
+tiently take all wrongs, abuſes and injuries done
+them by men; are not envious at the ſuperior gifts,
+grace and uſefulneſs of others, but rejoice therein;
+have mean ſentiments of themſelves, and very high
+ones of others that excel in grace and holineſs; theſe
+are truly gracious perſons; and are like unto, and
+are followers of, the meek and lowly Jeſus: and
+are here exhorted <i>to ſeek the Lord</i>; that is, by
+prayer and ſupplication, to know more of his mind
+and will, and eſpecially their duty in their preſent
+circumſtances; implore his grace and mercy, pro-
+#block b
+tection and ſafety in a day of common danger;
+and attend the public ordinances of his houſe,
+in order to enjoy his preſence and communion
+with him: for to ſeek the Lord, is to ſeek his
+face and favour, to have the light of his coun-
+tenance, and the diſcoveries of his love; and to
+ſeek his honour and glory in all things: particu-
+larly the Lord Chriſt may be meant, who was to
+come in the fleſh, and good men ſought for before
+he came, and now he is come; and to him ſhould
+men ſeek for righteouſneſs and life; for peace and
+pardon; for grace, and all ſupplies of it; and for
+everlaſting ſalvation; and all this before, as well as
+ſince his coming: and ſuch ſeek him aright, who ſeek
+him early, in the firſt place, and above all things;
+who ſeek him with their whole hearts, ſincerely,
+diligently and conſtantly; and where he is to be
+found, in the miniſtry of his word and ordinances:
+<i>which have wrought his judgment</i>; the judgment of
+the Lord; acted according to his mind and will,
+revealed in his word, which is the rule of judg-
+ment, both as to faith and practice; obſerved his
+laws and ſtatutes; kept his ordinances, as they
+were delivered; and did works of righteouſneſs
+from right principles, and with right views, as
+fruits of faith, and as meet for repentance: <i>ſeek</i>
+<i>righteouſneſs</i>; not their own, and juſtification by
+that; for this would be doing what the carnal
+<i>Jews</i> did, and in vain, and is inconſiſtent with
+ſeeking the Lord, as before; but the righteouſneſs
+of God, the kingdom of God and his righteouſ-
+neſs, even the righteouſneſs of Chriſt, who is God,
+and which only gives a right unto the kingdom of
+God or heaven: ſeeking this ſuppoſes a want of
+righteouſneſs, which is in every man; a ſenſe of
+that want, which only ſome have; a view of a
+righteouſneſs without a man, in another, even in
+Chriſt; and of the glory, fulneſs and excellency
+of his righteouſneſs, which make it deſireable, and
+worth ſeeking for; tho’ this exhortation may alſo
+include in it a living to him, ſoberly and righ-
+teouſly, as a fruit of divine grace, and to the
+glory of God, and according to his will, without
+truſting in it, and depending upon it, for life and
+ſalvation: <i>ſeek meekneſs</i>; even tho’ they were meek
+ones already, yet it became them to ſeek after
+more of this grace of meekneſs, that they might
+increaſe therein, and abound in the exerciſe of it,
+and be careful that they failed not in it; ſince the
+enemy of ſouls often attacks the ſaints in that
+in which they moſt excel, and ſucceeds: ſo <i>Moſes</i>
+the meekeſt man on earth, being off of his guard,
+and provoked, ſpoke unadviſedly with his lips;
+and it went ill with him on that account, <i>Numb.</i>
+xii. 3. <i>Pſ.</i> cvi. 32, 33. beſides, this exhortation,
+as well as the preceding, may have a reſpect to
+their concern with others; that they ſhould ſtudy
+as much as in them lay, not only to do righteouſ-
+neſs, and exerciſe meekneſs themſelves, but to cul-
+tivate theſe among others; with which agrees <i>Kim-</i>
+<i>chi</i>’s note, “ſeek righteouſneſs and meekneſs with
+“others; as if it was ſaid, ſtudy with all your
+“might and main to return them to the right
+“way:” <i>it may be, ye ſhall be hid in the day of</i>
+<i>the Lord’s anger</i>; in the time of the deſtruction of
+<i>Jeruſalem</i> by the <i>Chaldeans</i>, when ſome were put
+to the ſword, and others carried captive: now
+there was a poſſibility, yea a probability that ſuch
+perſons before deſcribed would be ſaved at this
+time from the general calamity; be hid, protected
+#catch and
+#notes
+e | {he:בטרם לדת} antequam dies, quæ tranſit ut palea, pariat decretum, Druſius; ſo Ben Melech.
+f | Priuſquam decretum Dei pariat diem veluti glumæ tranſeuntis, Grotius.
+g | Ebr. Comment. p. 305.
+
+#page 620 f624
+#head 620 <i>Z E P H A N I A H.</i> Ch. ii. ꝟ. 4, 5.
+#block a
+and preſerved by the power and providence of
+God, as <i>Jeremiah</i>, <i>Baruch</i>, and others were: this,
+tho’ it is not ſaid as a certain thing, becauſe a cor-
+poral bleſſing, which the people of God cannot
+always be aſſured of in a time of public diſtreſs;
+yet not expreſſed in a doubting manner, much
+leſs deſpairing; but rather as preſuming, at leaſt
+hoping it would be, being poſſible and probable;
+and ſo encouraging to the above exerciſes of reli-
+gion; and ſuch that have the grace of God, and
+ſeek him, and ſeek to Chriſt alone for righteouſ-
+neſs and life, may depend upon it that they ſhall
+be hid, and be ſafe and ſecure, when the wrath of
+God at the laſt day comes upon an ungodly world,
+<i>Iſ.</i> xxxii. 2. <i>Rom.</i> v. 9. The <i>Targum</i> of the whole
+is, “ſeek the fear of the Lord, all ye meek of
+“the earth, who do the judgments of his will;
+“ſeek truth, ſeek meekneſs; it may be there will
+“be a protection for you in the day of the Lord’s
+“anger.” The <i>Vulgate Latin</i> verſion is, <i>ſeek the</i>
+<i>Lord—ſeek the juſt, ſeek the meek one</i>; as expreſſive
+of a perſon, even the Lord Chriſt, the juſt and
+holy one, the meek and lowly Jeſus.
+ꝟ. 4. <i>For Gaza ſhall be forſaken</i>, &c.] There-
+fore ſeek the Lord; and not to the <i>Philiſtines</i>,
+ſince they would be deſtroyed, to whom <i>Gaza</i>, and
+the other cities after-mentioned, belonged; ſo <i>Aben</i>
+<i>Ezra</i> connects the words, ſuggeſting that it would
+be in vain to flee thither for ſhelter, or ſeek for
+refuge there; tho’ others think that this and what
+follows is ſubjoined, either to aſſure the <i>Jews</i> of
+their certain ruin, ſince this would be the caſe of
+the nations about them; or to alleviate their cala-
+mity, ſeeing their enemies would have no occaſion
+to inſult them, and triumph over them, they being,
+or quickly would be, in the like circumſtances.
+<i>Gaza</i> was one of the five lordſhips of the <i>Phili-</i>
+<i>ſtines</i>; a ſtrong and fortified place, as its name
+ſignifies; but ſhould be demoliſhed, ſtripped of its
+fortifications, and forſaken by its inhabitants. It
+was ſmitten by <i>Pharaoh</i> king of <i>Egypt</i>; and was
+laid waſte by <i>Nebuchadnezzar</i>, <i>Jer.</i> xlvii. 1, 4, 5.
+and afterwards taken by <i>Alexander</i> the Great; and
+having gone thro’ various changes, was in the
+times of the apoſtles called <i>Gaza</i> the deſert, <i>Acts</i>
+viii. 26. There is a beautiful <i>paronomaſia</i> in the
+words, not to be expreſſed in an <i>Engliſh</i> tranſla-
+tion{h}. According to <i>Strabo</i>’s account{i}, the an-
+cient city was ſeven furlongs from the haven, for
+which (he ſays) it was formerly very illuſtrious;
+but was demoliſhed by <i>Alexander</i>, and remained a
+deſert. And ſo <i>Jerom</i>{k} ſays, in his time, the place
+where the ancient city ſtood ſcarce afforded any
+traces of the foundations of it; for that which
+now is ſeen (adds he) was built in another place,
+inſtead of that which was deſtroyed; and which
+he obſerves accounts for the fulfilment of this pro-
+phecy: and ſo Monſieur <i>Thevenot</i>{l} ſays, the city
+of <i>Gaza</i> is about two miles from the ſea; and was
+anciently very illuſtrious, as may be ſeen by its
+ruins; and yet, even this muſt be underſtood of
+new <i>Gaza</i>; ſo a <i>Greek</i> writer{m}, of an uncertain
+age, obſerves this diſtinction; and ſpeaks of this
+and the following places exactly in the order in
+which they are here, “after <i>Rhinocorura</i> lies new
+“<i>Gaza</i>, which is the city itſelf; then <i>Gaza the</i>
+“<i>deſert</i> (the place here propheſied of); then the
+#block b
+“city <i>Aſcalon</i>; after that <i>Azotus</i> (or <i>Aſhdod)</i>; then
+“the city <i>Accaron</i>,” (or <i>Ekron): and Aſhkelon a de-</i>
+<i>ſolation</i>; this was another lordſhip belonging to
+the <i>Philiſtines</i>, that ſuffered at the ſame time as
+<i>Gaza</i> did by <i>Nebuchadnezzar</i>, <i>Jer.</i> xlvii. 5, 7.
+This place was ten miles from <i>Gaza</i>, as Mr. <i>San-</i>
+<i>dys</i>{n} ſays, and who adds, and now of no note;
+and <i>Strabo</i>{o} ſpeaks of it in his time, as a ſmall
+city; indeed new <i>Aſhkelon</i> is ſaid by <i>Benjamin</i> of
+<i>Tudela</i>{p} to be a very large and beautiful city;
+but then he diſtinguiſhes it from old <i>Aſhkelon</i>, here
+propheſied of; and which (he ſays) is four <i>parſæ</i>,
+or ſixteen miles from the former, and now lies
+waſte and deſolate: <i>they ſhall drive out Aſhdod at</i>
+<i>the noon-day</i>; that is, the <i>Chaldeans</i> ſhall drive out
+the inhabitants of <i>Aſhdod</i>, another of the principa-
+lities of the <i>Philiſtines</i>; the ſame with <i>Azotus</i>, <i>Acts</i>
+viii. 40. <i>at noon-day</i>, openly and publickly, and
+with great eaſe; they ſhall have no occaſion to uſe
+any ſecret ſtratagems, or to make night-work of
+it; and which would be very incommodious and
+diſtreſſing to the inhabitants, to be turned out at
+noon-day, and be obliged to travel in the heat of
+the ſun, which in thoſe eaſtern countries at noon-
+day beats very ſtrong. This place was diſtant
+from old <i>Aſhkelon</i> four <i>parſæ</i>, or twenty-four miles,
+as <i>Benjamin Tudelenſis</i>{q} affirms; and with which
+agrees <i>Diodorus Siculus</i>{r}, who ſays, that from <i>Gaza</i>
+to <i>Azotus</i> are 270 furlongs, which make thirty-
+four miles, ten from <i>Gaza</i> to <i>Aſhkelon</i>, and twenty-
+four from thence to <i>Azotus</i> or <i>Aſhdod</i>. This place,
+according to the above <i>Jewiſh</i> traveller{s}, is now
+called <i>Palmis</i>, which he ſays is the <i>Aſhdod</i> that
+belonged to the <i>Philiſtines</i>, now waſte and deſo-
+late; by which this prophecy is fulfilled. It was
+once a very large and famous city, ſtrong and well
+fortified; and held out a ſiege of twenty-nine years
+againſt <i>Pſamittichus</i> king of <i>Egypt</i>, as <i>Herodotus</i>{t}
+relates, but now deſtroyed; ſee <i>Iſ.</i> xx. 1: <i>and</i>
+<i>Ekron ſhall be rooted up</i>; as a tree is rooted up,
+and withers away, and periſhes, and there is no
+more hope of it: this denotes the utter deſtruction
+of this place. There is here alſo an elegant allu-
+ſion to the name of the place{u}, not to be imitated
+in a verſion of it: this was another of the lord-
+ſhips of the <i>Philiſtines</i>, famous for the idol <i>Beel-</i>
+<i>zebub</i>, the god of this place. <i>Jerom</i>{w} obſerves,
+that ſome think that <i>Accaron</i> (or <i>Ekron)</i> is the ſame
+with <i>Strato</i>’s tower, afterwards called <i>Cæſarea</i>; and
+ſo the <i>Talmudiſts</i> ſay{x}, <i>Ekron</i> is <i>Cæſarea</i>; which is
+not at all probable: he further obſerves, that there
+is a large village of the <i>Jews</i>, which in his days
+was called <i>Accaron</i>, and lay between <i>Azotus</i> and
+<i>Jamnia</i> to the eaſt; but <i>Breidenbachius</i>{y} relates,
+that in his time, <i>Accaron</i> was only a ſmall cottage
+or hut, yet retaining its ancient name; ſo utterly
+rooted up is this place, which once was a conſider-
+able principality. <i>Gath</i> is not mentioned, which
+is the other of the five principalities, becauſe it
+was now, as <i>Kimchi</i> ſays, in the hands of the kings
+of <i>Judah</i>.
+ꝟ. 5. <i>Wo unto the inhabitants of the ſea-coaſt</i>,
+<i>the nation of the Cherethites</i>, &c.] Which is a
+name of the <i>Philiſtines</i> in general, as <i>Kimchi</i> and
+<i>Ben Melech</i>; or theſe were a particular tribe be-
+longing to them, that inhabited the ſouthern part
+of their country; ſee 1 <i>Sam.</i> xxx. 14, 16. thoſe
+#catch on
+#sig 4
+#notes
+h | {he:עזה עזובה}.
+i | Geograph. l. 16. p. 502.
+k | De locis Hebraicis, fol. 91. K.
+l | Travels, Par. 1. B. 2. ch. 36. p. 180.
+m | Apud Reland. Paleſtina Illuſtrata, l. 2. p. 509.
+n | Travels, p. 151.
+o | Geograph. l. 16. p. 502.
+p | Itinerarium, p. 51.
+q | Ibid.
+r | Bibliothec. l. 19. p. 723.
+s | Ibid.
+t | Euterpe, ſive l. 2. c. 157.
+u | {he:עקרון תעקר}.
+w | De locis Heb. fol. 88. D.
+x | T. Bab. Megilla, fol. 6. 1.
+y | Apud Adrichom. Theatrum Terræ Sanctæ, p. 20.
+
+#page 621 f625
+#head Ch. ii. ꝟ. 6. <i>Z E P H A N I A H.</i> 621
+#block a
+on the ſea-coaſt, the coaſt of the <i>Mediterranean</i>
+<i>ſea</i>, and ſo lay between that and <i>Judea</i>: out of
+this nation, in the times of <i>David</i> and <i>Solomon</i>,
+were ſome choice ſoldiers ſelected, called the <i>Che-</i>
+<i>rethites</i> and <i>Pelethites</i>, who were their body-guards,
+as <i>Joſephus</i>{a} calls them; a royal band, which never
+departed from the king’s perſon; ſee 2 <i>Sam.</i> xv. 18.
+and xx. 7, 23. The <i>Septuagint</i> verſion calls them,
+<i>ſtrangers of the Cretians</i>; and are thought by ſome
+to be a colony of the <i>Cretians</i>; a people that came
+originally from the iſland of <i>Crete</i>, and ſettled here;
+but, on the contrary, rather <i>Crete</i> was a colony
+of the <i>Philiſtines</i>, and had its name from them;
+for by the <i>Arabians</i>{b}, the country of <i>Paleſtine</i>, or
+the <i>Philiſtines</i>, is called <i>Keritha</i>; and by the <i>Syrians</i>
+<i>Creth</i>; and by the <i>Hebrews</i>, the inhabitants there-
+of, are called <i>Cherethites</i>, as here, and in <i>Ezek.</i>
+xxv. 16. and ſo the ſouth of the <i>Cherethites</i>, in
+1 <i>Sam.</i> xxx. 14. is in ꝟ. 16. called the land of
+the <i>Philiſtines</i>. In all the above places, where they
+are ſpoken of as the attendants of <i>Solomon</i> and
+<i>David</i>, they are in the <i>Targum</i> called <i>archers</i>; and
+it is a clear caſe, the <i>Philiſtines</i> were famous for
+archery, whereby they had ſometimes the advan-
+tage of their enemies; ſee 1 <i>Sam.</i> xxxi. 3. and
+bows and arrows were the arms the <i>Cretians</i> made
+uſe of, and were famous for, as <i>Bochart</i>{c} from
+various writers has ſhewn; the uſe of which they
+learned very probably from the <i>Philiſtines</i>, from
+whom they ſprung; tho’ <i>Solinus</i>{d} ſays, they were
+the firſt that uſed arrows; and according to <i>Dio-</i>
+<i>dorus Siculus</i>, <i>Saturn</i> introduced the art of uſing
+bows and arrows into the iſland of <i>Crete</i>; tho’
+others aſcribe it to <i>Apollo</i>{e}; and it is ſaid, that
+<i>Hercules</i> learnt this art from <i>Rhadamanthus</i> of <i>Crete</i>;
+which laſt inſtance ſeems to favour the notion of
+thoſe, that theſe <i>Cherethites</i> were <i>Cretians</i>, or ſprung
+from them; to which the <i>Septuagint</i> verſion in-
+clines; and <i>Calmet</i>{f} is of opinion, that <i>Caphtor</i>
+from whence the <i>Philiſtines</i> are ſaid to come, <i>Amos</i>
+ix. 7. and who are called the remnant of the coun-
+try of <i>Caphtor</i>, <i>Jer.</i> xlvii. 4. is the iſland of <i>Crete</i>;
+and that the <i>Philiſtines</i> came from thence into <i>Pa-</i>
+<i>leſtine</i>; and that the <i>Cherethites</i> are the ancient
+<i>Cretians</i>; the language, manners, arms, religion,
+and gods of the <i>Cretians</i> and <i>Philiſtines</i> being much
+the ſame; tho’ ſo they might be, as being a colony
+of the <i>Philiſtines</i>; ſee the note on <i>Amos</i> ix. 7.
+Another learned man{g} thinks they are the <i>Midian-</i>
+<i>ites</i>, the ſame with the <i>Cretians</i> that <i>Luke</i> joins
+with the <i>Arabians</i>, <i>Acts</i> ii. 11. as the <i>Midianites</i>
+are with the <i>Arabians</i> and <i>Amalekites</i> by <i>Joſephus</i>{h};
+however, a wo is denounced againſt them, and
+they are threatened with deſolation. The <i>Vulgate</i>
+<i>Latin</i> verſion is, <i>a nation of deſtroyed ones</i>; and the
+<i>Targum</i>, “a people who have ſinned, that they
+“might be deſtroyed:” <i>the word of the Lord is</i>
+<i>againſt you</i>; inhabitants of the ſea-coaſt, the <i>Che-</i>
+<i>rethites</i>; the word of the Lord conceived in his
+own mind, his purpoſe to deſtroy them, which can-
+not be fruſtrated. So the <i>Targum</i>, “the decree
+“of the word of the Lord is againſt you;” and
+the word pronounced by his lips, the word of
+#block b
+prophecy concerning them, by the mouth of for-
+mer prophets, as <i>Iſaiah</i>, ch. xiv. 29, 31. and by
+the mouth of the preſent prophet: <i>O Canaan, the</i>
+<i>land of the Philiſtines</i>; <i>Paleſtine</i> was a part of <i>Ca-</i>
+<i>naan</i>, the five lordſhips of the <i>Philiſtines</i> before-
+mentioned belonged originally to the <i>Canaanite</i>,
+<i>Joſh.</i> xiii. 3. and theſe belonged to the land of
+<i>Iſrael</i>, tho’ poſſeſſed by them, out of which now
+they ſhould be turned, and the country waſted, as fol-
+lows: <i>I will even deſtroy thee, that there ſhall be no inha-</i>
+<i>bitant</i>; ſo great ſhould be the deſolation; all ſhould
+be removed from it, either by death, or by capti-
+vity; at leaſt there ſhould be no ſettled inhabitant.
+ꝟ. 6. <i>And the ſea-coaſt ſhall be dwellings and cot-</i>
+<i>tages for ſhepherds</i>, &c.] That tract of land which
+lay on the coaſt of the <i>Mediteranean ſea</i>, inhabited
+by the <i>Philiſtines</i>, ſhould now become ſo deſolate;
+that inſtead of towns and cities full of merchants
+and ſea-faring perſons, and houſes full of inhabi-
+tants, and warehouſes full of goods, there ſhould
+now only be ſeen a few huts and cottages for
+ſhepherds to dwell in, to ſhelter them from the
+heat by day, and where they watched their flocks
+by night, and took their proper repoſe and reſt.
+The laſt word is by ſome rendered, <i>ditches</i>{i}; which
+were dug by them to receive rain-water for their
+uſe: or rather may ſignify, <i>cottages dug by ſhep-</i>
+<i>herds</i>{k}; in ſubterraneous places, whither they re-
+tired in the heat of the day, to ſhelter themſelves
+from the ſcorching ſun; and ſome of them were
+ſo large as to receive their flocks alſo; ſuch was
+the cave of <i>Polyphemus</i>, as <i>Bochart</i>{l} obſerves, in
+which the cattel, namely the ſheep and goats, lay
+down and ſlept; and in <i>Iceland</i> ſuch are uſed to
+ſecure them from the cold; where we are told{m},
+there are caverns in the mountains capable of ſhel-
+tering an hundred ſheep or more; and whither
+they very cordially retreat in bad weather. Theſe
+holes are in ſuch mountains as have formerly
+burned, and are of infinite ſervice to them, both
+winter and ſummer; in the winter for ſhelter, and
+in the ſummer for very good paſtures, which they
+find in plenty all around. Such ſort of huts and
+cottages as theſe, in hot countries, <i>Jerom</i> ſeems to
+have reſpect unto, when ſpeaking of <i>Tekoa</i>, he
+ſays{n}, there is not beyond it any little village, nor
+indeed any field-cottages like to ovens (ſubterra-
+neous ones, <i>Calmet</i>{o} calls them) which the <i>Afri-</i>
+<i>cans</i> call <i>Mapalia</i>: theſe <i>Salluſt</i>{p} deſcribes as of an
+oblong figure, covered with tiles, and like the
+keels of ſhips, or ſhips turned bottom upwards;
+and according to <i>Pliny</i>{q}, they were moveable, and
+carried from place to place in carts and waggons;
+and therefore cannot be ſuch as before deſcribed;
+and ſo Dr. <i>Shaw</i>{r} ſays, the <i>Bedoween Arabs</i> now,
+as their great anceſtors the <i>Arabians</i>, live in tents
+called <i>hhymas</i>, from the ſhelter which they afford
+the inhabitants; and adds, they are the very ſame
+which the ancients call <i>mapalia: and folds for flocks</i>;
+in which they put them to lie down in at evening.
+The phraſes expreſs the great deſolation of the
+land; that towns ſhould be depopulated, and the
+land lie untilled, and only be occupied by ſhep-
+#catch herds
+#sig Vol. II. N°. 42, 7 S
+#notes
+a | Antiq. l. 7. c. 5. §. 4. and c. 11. §. 8. Vid. Opitii Exercitat. de Crethi & Plethi.
+b | Giggeius apud Bochart. Canaan, l. 1. c. 15. col. 422.
+c | Ibid. col. 423.
+d | Polyhiſtor. c. 16.
+e | Diodor. Sicul. Bibliothec. l. 5. p. 334, 341.
+f | Dictionary, in the word Caphtor.
+g | Texelii Phœnix, l. 3. c. 21. §. 4. p. 389, 390.
+h | Antiq. l. 5. c. 6. §. 1.
+i | {he:כרות} foſſas, Tigurine verſion; foſſuris, Junius & Tremellius, Piſcator, ſo Ben Melech; but diſapproved of by Guſſetius, p. 402.
+k | Manſiones effoſſionum paſtorum, Druſius; caulæ effoſſionum paſtorum. i. e. effoſſæ a paſtoribus, Bochart.
+l | Hierozoic. Par. 1. l. 2. c. 45. col. 467, 468.
+m | Horrebow’s Natural Hiſtory of Iceland, ch. 29. p. 46.
+n | Prœem. in Amos.
+o | Dictionary, in the word Shepherds.
+p | Bell. Jugurth. p. 51.
+q | Nat. Hiſt. l. 5. c. 3.
+r | Travels, p. 220. Ed. II.
+
+#page 622 f626
+#head 622 Z E P H A N I A H. Ch. ii. ꝟ. 7—9.
+#block a
+herds and their flocks, who lead them from place
+to place, the moſt convenient for them.
+ꝟ. 7. <i>And the coaſt ſhall be for the remnant of the</i>
+<i>houſe of Judah</i>, &c.] The ſame tract of land,
+become ſo deſolate thro’ the <i>Chaldeans</i>, ſhould in
+future time, when thoſe that remained of the <i>Jews</i>
+were returned from their captivity in <i>Babylon</i>, be
+inhabited by them. This was fulfilled in the times
+of the <i>Maccabees</i>, when the cities of <i>Paleſtine</i> being
+rebuilt, were ſubdued by the <i>Jews</i>, and fell into
+their hands; and it is plain, that in the times of
+the apoſtles thoſe places were inhabited by the
+<i>Jews</i>, as <i>Gaza</i>, <i>Aſhdod</i>, and others, <i>Acts</i> viii. 26,
+40. and perhaps will have a further accompliſh-
+ment in the latter day, when they ſhall be con-
+verted, and return to their own land: <i>they ſhall</i>
+<i>feed thereupon, in the houſes of Aſhkelon ſhall they lie</i>
+<i>down in the evening</i>; either the ſhepherds ſhall feed
+their flocks here, and cauſe them to lie down in
+the evening, on the very ſpot of ground where
+the houſes of <i>Aſhkelon</i> ſtood. This place is very
+properly repreſented as on the ſea-coaſt; for ſo it
+was; <i>Philo</i>{s} ſays, who ſome time dwelt there, that
+it was a city of <i>Syria</i> by the ſea: or rather, the
+remnant of <i>Iſrael</i> ſhall feed and dwell here, and lie
+down in ſafety; and this was made good in a ſpi-
+ritual ſenſe, when the apoſtles of Chriſt preached
+the goſpel in thoſe parts, and were the inſtruments
+of converting many; and there they fed them with
+the word and ordinances, and cauſed them to lie
+down in green paſtures, in great eaſe and ſecurity:
+<i>for the Lord their God ſhall viſit them</i>; in a way of
+grace and mercy, bringing them out of <i>Babylon</i>
+into their own land, and enlarging their borders
+there; and eſpecially by raiſing up Chriſt, the horn
+of ſalvation for them; and by ſending his goſpel
+to them, and making it effectual to their conver-
+ſion and ſalvation: <i>and turn away their captivity</i>;
+in a literal ſenſe from <i>Babylon</i>; and in a ſpiritual
+ſenſe from ſin, ſatan, and the law; and may have
+a further reſpect to their preſent captivity in both
+ſenſes.
+ꝟ. 8. <i>I have heard the reproach of Moab, and the</i>
+<i>revilings of the children of Ammon</i>, &c.] Two peo-
+ple that deſcended from <i>Lot</i>, thro’ inceſt with his
+daughters; and are therefore mentioned together,
+as being of the ſame caſt and complexion, and
+bitter enemies to the people of the <i>Jew</i>s; whom
+they reproached and reviled, for the ſake of their
+religion, becauſe they adhered to the word and
+worſhip of God: this they did when the <i>Jews</i> were
+moſt firmly attached to the ſervice of the true
+God; and the Lord heard it, and took notice of
+it; and put it down in the book of his remem-
+brance, to puniſh them for it in due time; even
+he who hears, and ſees, and knows all things:
+<i>whereby they have reproached my people</i>; whom he
+had choſen, and avouched to be his people; and
+who were called by his name, and called on his
+name, and worſhipped him, and profeſſed to be
+his people, and to ſerve and obey him; and as
+ſuch, and becauſe they were the people of God,
+they were reproached by them; and hence it was
+ſo reſented by the Lord; and there being ſuch a
+near relation between God and them, he looked
+upon the reproaches of them as reproaches of him-
+ſelf: <i>and magnified</i> themſelves <i>againſt their border</i>;
+either they ſpoke reproachfully of the land of <i>Iſ-</i>
+<i>rael</i>, and the borders of it, and eſpecially of the
+#block b
+inhabitants of the land, and particularly thoſe that
+bordered upon them; or they invaded the borders
+of their land, and endeavoured to add it to theirs;
+or as the <i>Jews</i> were carried captive by the <i>Chal-</i>
+<i>deans</i>, as they paſſed by the borders of <i>Moab</i> and
+<i>Ammon</i>, they inſulted them, and jeered them, and
+expreſſed great pleaſure and joy in ſeeing them in
+ſuch circumſtances; ſee <i>Ezek.</i> xxv. 3, 8. <i>Jarchi</i>
+repreſents the caſe thus; when the children of <i>Iſ-</i>
+<i>rael</i> went into captivity to the land of the <i>Chal-</i>
+<i>deans</i>, as they paſſed by the way of <i>Ammon</i> and
+<i>Moab</i>, they wept, and ſighed, and cried; and they
+diſtreſſed them, and ſaid, what do you afflict your-
+ſelves for? why do ye weep? are not you going
+to the houſe of your father, beyond the river where
+your fathers dwelt of old? thus jeering them on
+account of <i>Abraham</i>’s being of <i>Ur</i> of the <i>Chaldees</i>.
+ꝟ. 9. <i>Therefore as I live, ſaith the Lord of hoſts</i>,
+<i>the God of Iſrael</i>, &c.] The Lord here ſwears by
+himſelf, by his life; partly to ſhew how provoked
+he was at, and how grievouſly he reſented the in-
+juries done to his people; and partly to obſerve
+the certain fulfilment of what is after declared;
+and it might be depended upon it would ſurely
+be done, not only becauſe of his word and oath,
+which are immutable; but becauſe of his ability
+to do it, as <i>the Lord of hoſts</i>, of armies above and
+below; and becauſe of the covenant-relation that
+ſubſiſted between him and <i>Iſrael</i>, being their God;
+and therefore would avenge the inſults and injuries
+done them: <i>ſurely Moab ſhall be as Sodom, and the</i>
+<i>children of Ammon as Gomorrah</i>; that is, ſhould be
+utterly deſtroyed, as theſe cities were; whoſe de-
+ſtruction is often made uſe of to expreſs the utter
+ruin and deſtruction of any other people; other-
+wiſe it is not to be ſuppoſed, that theſe countries
+were to be deſtroyed, or were deſtroyed in like
+manner by fire from heaven; the ſimilitude lies in
+other things after expreſſed: even <i>the breeding of</i>
+<i>nettles, and ſalt-pits, and a perpetual deſolation</i>; ſig-
+nifying, that the countries of <i>Moab</i> and <i>Ammon</i>
+ſhould be waſte, barren and uncultivated, as the
+above places were, where nothing but nettles grew,
+as do in great abundance in deſolate places; and
+where ſalt-pits ſhould be, or heaps of ſalt, as <i>Kim-</i>
+<i>chi</i> interprets it; and wherever ſalt is found, as
+<i>Pliny</i>{t} ſays, it is a barren place, and produces no-
+thing; tho’ <i>Herodotus</i>{u} ſpeaks of places where were
+hillocks of ſalt, and very fruitful; and where the
+people uſed ſalt in manuring and improving their
+ground; which muſt be accounted for by the dif-
+ference of climate and ſoil: this paſſage is pro-
+duced by <i>Reland</i>{w}, to prove that the lake <i>Aſphal-</i>
+<i>tites</i> is not the place, as is commonly believed,
+where <i>Sodom</i> and <i>Gommorah</i> ſtood; ſince thoſe cities
+were not overflown or immerſed in, and covered
+with water, but were deſtroyed by fire and brim-
+ſtone, and ſo became deſolate; and had no herbs
+and plants, but nettles, and ſuch like things; and
+ſuch theſe countries of <i>Moab</i> and <i>Ammon</i> ſhould
+be, and ever remain ſo, at leaſt for a long time;
+and eſpecially ſhould be deſolate and uninhabited
+by the former poſſeſſors of it; ſee <i>Deut.</i> xxix. 23.
+this was fulfilled about five years after the deſtruc-
+tion of <i>Jeruſalem</i>, when <i>Nebuchadnezzar</i>, as <i>Joſe-</i>
+<i>phus</i>{x} relates, led his army into <i>Cœleſyria</i>, and made
+war upon the <i>Ammonites</i> and <i>Moabites</i>, and ſub-
+jected them to him, who were the inhabitants of
+it, as the ſame writer ſays{y}: <i>the reſidue of my peo-</i>
+#catch <i>ple</i>
+#sig 4
+#notes
+s | Apud Euſeb. Præpar. Evangel. l. 8. p. 398.
+t | Nat. Hiſt. l. 31. c. 7. Salſa autem tellus———frugibus infelix. Virgil. Georgic. l. 2.
+u | Melpomene, ſive l. 4. c. 182, 183.
+w | Paleſtina Illuſtrata, l. 1. c. 38. p. 254, 255.
+x | Antiq. l. 10. c. 9. §. 7.
+y | Ibid. l. 1. c. 11. §. 5.
+
+#page 623 f627
+#head Ch. ii. ꝟ. 10, 11. Z E P H A N I A H. 623
+#block a
+<i>ple ſhall ſpoil them, and the remnant of my people</i>
+<i>ſhall poſſeſs them</i>; that is, the <i>Jews</i>, the remnant
+of them that returned from <i>Babylon</i>: now theſe,
+in the times of the <i>Maccabees</i>, and thoſe that de-
+ſcended from them, ſeized on ſeveral places in
+theſe countries, and poſſeſſed them; for after theſe
+countries had been ſubdued, and made deſolate by
+<i>Nebuchadnezzar</i>, they became conſiderable nations
+again. <i>Joſephus</i>{z} ſays, the <i>Moabites</i> in his time
+were a great nation; tho’ in the third century, as
+<i>Origen</i>{a} relates, they went under the common name
+of <i>Arabians</i>; and even long before the times of
+<i>Joſephus</i>, they were called <i>Arabian Moabites</i>, as he
+himſelf obſerves; when he tells us, that <i>Alexander</i>
+<i>Jannæus</i> ſubdued them, and impoſed a tribute on
+them; and who alſo gives us an account of the
+cities of the <i>Moabites</i>, which were taken, and de-
+moliſhed by them, as <i>Eſſebon</i>, <i>Medaba</i>, <i>Lemba</i>,
+<i>Oronas</i>, <i>Telithon</i>, <i>Zara</i>, the valley of the <i>Cilicians</i>,
+and <i>Pella</i>; theſe he deſtroyed, becauſe the inhabi-
+tants would not promiſe to conform to the rites
+and cuſtoms of the <i>Jews</i>{b}; tho’ <i>Joſephus ben Go-</i>
+<i>rion</i>, who alſo makes mention of theſe cities as
+taken by the ſame prince, ſays{c}, he did not de-
+moliſh them, becauſe they entered into a covenant,
+and were circumciſed; and he ſpeaks of ten for-
+tified cities of the king of <i>Syria</i>, added at the ſame
+time to the kingdom of <i>Iſrael</i>, not deſtroyed: like-
+wiſe the children of <i>Ammon</i>, after their captivity
+by <i>Nebuchadnezzar</i>, became a powerful people:
+we read of the country of the <i>Ammonites</i> in 2 <i>Mac.</i>
+iv. 26. and in the times of <i>Judas Maccabæus</i>, <i>Ti-</i>
+<i>motheus</i> their general got together a ſtrong and nu-
+merous army, which being worſted by <i>Judas</i>, he
+took their city <i>Jaſoron</i> (or <i>Jaſer</i>, 1 <i>Maccab.</i> v. 6.)
+carried their wives and children captive, and burnt
+their city{d}; and this people, as well as the <i>Moab-</i>
+<i>ites</i> in the third century, as before obſerved, were
+ſwallowed up under the general name of <i>Arabians</i>;
+and neither of them are any more; all which has
+fulfilled this prophecy, and thoſe of <i>Jeremiah</i> and
+<i>Amos</i> concerning them: this likewiſe in a ſpiritual
+ſenſe might have a further accompliſhment in the
+firſt times of the goſpel, when it was preached in
+theſe countries by the apoſtles, and churches were
+formed in them; and may be ſtill further accom-
+pliſhed in the latter day, when thoſe parts of the
+world ſhall be poſſeſſed by converted <i>Jews</i>, and
+by <i>Gentile</i> chriſtians. <i>Kimchi</i> owns it may be in-
+terpreted as future, of what ſhall be in the times
+of the Meſſiah.
+ꝟ. 10. <i>This ſhall they have for their pride</i>, &c.]
+This calamity ſhall come upon their land, the land
+of the <i>Moabites</i> and <i>Ammonites</i>, for their pride,
+which often goes before a fall; and has frequently
+been the cauſe of the ruin of kingdoms and ſtates,
+and of particular perſons; and indeed ſeems to
+have been the firſt ſin of the apoſtate angels, and
+of fallen man. Of the pride of <i>Moab</i> ſee <i>Iſ.</i> xvi. 6:
+<i>becauſe they have reproached, and magnified</i> them-
+ſelves <i>againſt the people of the Lord of hoſts</i>; they
+looked with diſdain upon them, as greatly below
+them; and ſpoke contemptibly of them, of their
+nation, and religion; and <i>made</i> themſelves <i>great</i>,
+and ſet up themſelves <i>above</i> them, opened their
+mouths wide, and gave their tongues great liber-
+ties in blaſpheming and reviling them: what was
+#block b
+done to them, is taken by the Lord as done to
+himſelf; ſee <i>Jer.</i> xlviii. 42.
+ꝟ. 11. <i>The Lord</i> will be <i>terrible unto them</i>, &c.]
+To the <i>Moabites</i> and <i>Ammonites</i>, in the execution
+of his judgments upon them, and make their
+proud hearts tremble; for with him is terrible ma-
+jeſty; he is terrible to the kings of the earth, and
+cuts off the ſpirit of princes, <i>Job</i> xxxvii. 22. <i>Pſ.</i>
+lxxvi. 12. or, as <i>Kimchi</i> obſerves, this may be un-
+derſtood of the people of God reproached by the
+<i>Moabites</i> and <i>Ammonites</i>, by whom the Lord is to
+be feared and reverenced with a godly and filial
+fear: ſo it may be rendered, <i>the Lord is to be feared</i>
+<i>by them</i>{e}; and to this inclines the <i>Targum</i>, “the
+“fear of the Lord is to redeem them:” <i>for he</i>
+<i>will famiſh all the gods of the earth</i>; particularly of
+thoſe countries mentioned in the context, the <i>Phi-</i>
+<i>liſtines</i>, <i>Moabites</i>, <i>Ammonites</i>, <i>Ethiopians</i>, and <i>Aſſy-</i>
+<i>rians</i>; as <i>Dagon</i>, <i>Chemoſh</i>, <i>Moloch</i>, <i>Bel</i>, and others;
+called <i>gods of the earth</i>, in diſtinction from the God
+of heaven, to whom they are oppoſed; and be-
+cauſe made of earthly matter, and worſhipped by
+earthly and carnal men; theſe the Lord, who is
+above them, and can deſtroy them at pleaſure,
+threatens to <i>famiſh</i>; or to bring <i>leanneſs</i>{f} upon
+them, as the word ſignifies; to bring them into a
+conſumption, and cauſe them to pine away gra-
+dually, by little and little, till they are no more;
+and that by reducing the number of their wor-
+ſhippers, ſo that they ſhall not have the worſhip
+and honour paid them, nor the ſacrifices offered to
+them, ſuppoſed by the heathens to be the food of
+their gods; and this being the caſe, their prieſts
+would be ſtarved, and become lean, who uſed to
+be fat and plump. The <i>Septuagint</i> verſion renders
+it, <i>he will deſtroy all the gods of the nations of the</i>
+<i>earth</i>; which is approved of by <i>Noldius</i>, and pre-
+ferred by him to other verſions. This had its ac-
+compliſhment in part, when theſe nations were ſub-
+dued by <i>Nebuchadnezzar</i>; for idols were uſually
+demoliſhed, when a kingdom was taken; and more
+fully, when the goſpel was ſpread in the <i>Gentile</i>
+world by the apoſtles of Chriſt, and firſt miniſters
+of the word; whereby the oracles of the heathens
+were ſtruck dumb, and men were turned every
+where from the worſhip of idols; the idols them-
+ſelves were deſtroyed, and their temples demo-
+liſhed, or converted to better uſes; and will have
+a ſtill greater accompliſhment in the latter day, at
+the converſion of the <i>Jews</i>, and the bringing in
+the fulneſs of the <i>Gentiles</i>, when the worſhip of
+idols will ceaſe every where. The <i>Syriac</i> verſion
+renders it, <i>all the kings of the earth</i>; very wrongly:
+<i>and men ſhall worſhip him every one from his place</i>;
+or, <i>in his place</i>{g}; that is, every man ſhall wor-
+ſhip the true God in the place where he is; he
+ſhall not go up to <i>Jeruſalem</i> to worſhip, but in
+every place lift up holy hands to God, pray unto
+him, praiſe and ſerve him; the worſhip of God
+will be univerſal; he’ll be king over all the earth,
+and his name and ſervice one, and ſhall not be
+limited and confined to any particular place, <i>Mal.</i>
+i. 11: <i>even all the iſles of the heathen</i>; or <i>Gentiles</i>;
+not only thoſe places, which are properly iſles, as
+ours of <i>Great-Britain</i> and <i>Ireland</i>; tho’ there may
+be a particular reſpect had to ſuch, and eſpecially
+to ours, who have been very early and long fa-
+#catch voured
+#notes
+z | Antiq. l. 1. c. 11. §. 5.
+a | Comment. in Job, fol. 2. 1. A.
+b | Antiq. l. 13. c. 13. §. 5. c. 15. §. 4. De bello Jud. l. 1. c. 4. §. 3.
+c | Hiſt Heb. l. 4. c. 12. p. 297.
+d | Joſeph. Antiq. l. 12. c. 8. § 1. 1 Maccab. v. 6.
+e | {he:נורא יהוה עליהם} timendus Jehovah ſuper ipſis, Cocceius, Burkius.
+f | {he:רזה} emaciabit, Junius & Tremellius, Piſcator; quaſi macie conſumit, Vatablus; quum emaciaverit, Cocceius; quia emaciavit, Burkius.
+g | {he:ממקומו}.
+
+#page 624 f628
+#head 624 Z E P H A N I A H. Ch. ii. ꝟ. 12—14.
+#block a
+voured with the goſpel, and yet will be; but all
+places beyond the ſeas, or which the <i>Jews</i> went to
+by ſea, they called iſles.
+ꝟ. 12. <i>Ye Ethiopians alſo</i>, &c.] Or, <i>as for ye</i>
+<i>Ethiopians alſo</i>{h}; not the <i>Ethiopians</i> in <i>Africa</i>, be-
+yond <i>Egypt</i>, at a diſtance from the land of <i>Iſrael</i>,
+and the countries before-mentioned; but the inha-
+bitants of <i>Arabia Chuſea</i>, or <i>Ethiopia</i>, which lay
+near to <i>Moab</i> and <i>Ammon</i>; theſe ſhould not eſcape,
+but ſuffer with their neighbours, who ſometimes
+diſtreſſed the people of the <i>Jews</i>, and made war
+with them, being nigh them; ſee 2 <i>Chron.</i> xiv. 9.
+and xxi. 16: <i>they ſhall be ſlain by my ſword</i>; or,
+<i>the ſlain of my ſword</i> are <i>they</i>{i}; <i>R. Japhet</i> thinks
+here is a defect of the note of ſimilitude <i>as</i>, which
+ſhould be ſupplied thus, <i>ye</i> are, or ſhall be, <i>the</i>
+<i>ſlain of my ſword</i>, as they; as the <i>Moabites</i> and
+<i>Ammonites</i>; that is, theſe <i>Ethiopians</i> ſhould be ſlain,
+as well as they, by the ſword of <i>Nebuchadnezzar</i>;
+which is called the ſword of God, becauſe he was
+an inſtrument in the hand of God, for puniſhing
+the nations of the earth. This was fulfilled very
+probably when <i>Egypt</i> was ſubdued by <i>Nebuchad-</i>
+<i>nezzar</i>, with whom <i>Ethiopia</i> was confederate, as
+well as near unto it, <i>Jer.</i> xlvi. 1. The deſtruc-
+tion of theſe by the <i>Aſſyrians</i> is predicted <i>Iſ.</i>
+xx. 4.
+ꝟ. 13. <i>And he will ſtretch out his hand againſt</i>
+<i>the north</i>, &c.] Either the Lord, or <i>Nebuchad-</i>
+<i>nezzar</i> his ſword; who, as he would ſubdue the
+nations that lay ſouthward, he would lead his army
+northward againſt the land of <i>Aſſyria</i>, which lay
+to the north of <i>Judea</i>, as next explained: <i>and de-</i>
+<i>ſtroy Aſſyria</i>; that famous monarchy, which had
+ruled over the kingdoms of the earth, now ſhould
+come to an end, and be reduced to ſubjection to
+the king of <i>Babylon</i>: <i>and will make Nineveh a deſo-</i>
+<i>lation</i>; which was the capital city, the metropolis
+of the <i>Aſſyrian</i> monarchy: <i>Nahum</i> propheſies at
+large of the deſtruction of this city: <i>and dry like</i>
+<i>a wilderneſs</i>; which before was a very watry place,
+ſituated by rivers, particularly the river <i>Tigris</i>; ſo
+that it was formerly like a pool of water, <i>Nah.</i> ii.
+6, 8. but now ſhould be dry, like an heath or
+deſert. Dr. <i>Prideaux</i> places the deſtruction of <i>Ni-</i>
+<i>neveh</i> in the 29th year of <i>Joſiah</i>’s reign; but bi-
+ſhop <i>Uſher</i> earlier, in the 16th year of his reign;
+and if ſo, then <i>Zephaniah</i>, who here propheſies of
+it, muſt begin to propheſy in the former part of
+<i>Joſiah</i>’s reign.
+ꝟ. 14. <i>And flocks ſhall lie down in the midſt of</i>
+<i>her</i>, &c.] In the midſt of the city of <i>Nineveh</i>;
+in the ſtreets of it, where houſes ſtood, and peo-
+ple in great numbers walked; but now only ſhould
+be ſeen the cottages of ſhepherds, and flocks of
+ſheep feeding, or lying down, as is before ob-
+ſerved of the ſea-coaſt of the <i>Philiſtines</i>, ꝟ. 6: <i>all</i>
+<i>the beaſts of the nations</i>; that is, all ſorts of beaſts,
+eſpecially wild beaſts, in the ſeveral parts of the
+world, ſhould come and dwell here; inſtead of
+kings and princes, nobles, merchants, and the great
+men thereof, who once here inhabited, now there
+ſhould be beaſts of prey, terrible to come nigh
+unto; for theſe are to be underſtood properly and
+literally, and not figuratively of men, for their ſa-
+vageneſs and cruelty, comparable to beaſts: <i>both</i>
+#block b
+<i>the cormorant and the bittern ſhall lodge in the upper</i>
+<i>lintels of it</i>; of the doors of the houſes in <i>Ni-</i>
+<i>neveh</i>: or, <i>on its pomegranates</i>{k}; the figures of
+theſe being often put on chapiters, turrets, pina-
+cles, pillars, and poſts in buildings, and over
+porches of doors; and on theſe thoſe melancholy
+and doleful creatures here mentioned, which de-
+light in ſolitary places, ſhould take up their abode.
+The <i>cormorant</i> is the ſame with the <i>corvus aquaticus</i>,
+or <i>ſea-raven</i>, about the ſize of a gooſe; it builds
+not only among rocks, but often on trees: what
+is called the <i>ſhagge</i>, is a ſpecies of it, or the leſſer
+cormorant, a water-fowl common on our northern
+coaſts; is ſomewhat larger than a common duck,
+and builds on trees, as the common cormorant{l}.
+<i>Bochart</i>{m} takes it to be the <i>pelican</i>, which is here
+meant; and indeed whatever bird it is, it ſeems
+to have its name from vomiting; and this is what
+naturaliſts{n} obſerve of the pelican, that it ſwal-
+lows down ſhell-fiſh, which being kept a while in
+its ſtomach, are heated, and then it caſts them
+up, which then open eaſily, and it picks out the
+fleſh of them: and it ſeems to delight in deſolate
+places, ſince it is called the pelican of the wilder-
+neſs, <i>Pſ.</i> cii. 6. <i>Iſidore</i> ſays{o}, it is an <i>Ægyptian</i>
+bird, dwelling in the deſert, by the river <i>Nile</i>,
+from whence it has its name; for it is called <i>Cano-</i>
+<i>pus Ægyptus</i>; and the <i>Vulgate Latin</i> verſion renders
+the word here, <i>Onocrotalus</i>, the ſame with the pe-
+lican; and <i>Montanus</i> tranſlates it, the <i>pelican</i>; and
+ſo do others. The <i>bittern</i> is a bird of the heron
+kind; it is much the ſize of a common heron; it
+is uſually found in ſedgy and reedy places, near
+water, and ſometimes in hedges; it makes a very
+remarkable noiſe, and from the ſingularity of it,
+the common people imagine it ſticks its beak in a
+reed, or in the mud, in order to make it; hence
+it is ſometimes called the <i>mire-drum</i>{p}. It is ſaid, it
+will ſometimes make a noiſe like a bull, or the
+blowing of a horn, ſo as to be heard half a <i>Ger-</i>
+<i>man</i> mile, or one hour’s journey; hence it is by
+ſome called <i>Botaurus</i>, as if <i>Bootaurus</i>, becauſe it
+imitates the bellowing of a bull{q}. The <i>Tigurine</i>
+verſion renders it, the <i>caſtor</i>, or <i>beaver</i>{r}; but <i>Bo-</i>
+<i>chart</i>{s} takes it to be the <i>hedge-hog</i>; and ſo the
+word is rendered in the <i>Vulgate Latin</i>, <i>Septuagint</i>,
+<i>Syriac</i>, and <i>Arabic</i> verſions, and by others; which
+is a ſolitary creature, and drives away all other
+animals from ſociety with it, by its prickles: <i>their</i>
+<i>voice ſhall ſing in the windows</i>; of deſolate houſes,
+the inhabitants being gone, who uſed to be ſeen
+looking out of them; but now theſe creatures be-
+fore-named ſhould dwell here, and utter their dole-
+ful ſounds, who otherwiſe would not have come
+near them: <i>deſolation ſhall be in the threſholds</i>; there
+being none to go in and out over them. The <i>Sep-</i>
+<i>tuagint</i> verſion, and which is followed by the <i>Vul-</i>
+<i>gate Latin</i> and <i>Arabic</i> verſions, render it, <i>the ravens</i>
+<i>ſhall be in its gates</i>; miſtaking {he:חרב} <i>deſolation</i>, for
+{he:ערב} <i>a raven: for he ſhall uncover the cedar-work</i>;
+the enemy <i>Nebuchadnezzar</i>, or <i>Nabopolaſſar</i>, when
+he ſhould take the city, would unroof the houſes
+cieled with cedar, and expoſe all the fine cedar-
+work within to the inclemencies of the air, which
+would ſoon come to ruin. All theſe expreſſions
+are deſigned to ſet forth the utter ruin and deſtruc-
+#catch tion
+#sig 4
+#notes
+h | {he:גם אתם כושים} etiam ad vos Æthiopes quod attinet, Piſcator.
+i | {he:חללי חרבי המה} interfecti gladio meo ipſi, Montanus.
+k | {he:בכפתוריה} in malogranatis ejus, Junius & Tremellius, Piſcator, Tarnovius.
+l | Vid. Supplement to Chambers’s Dictionary in the words, Cormorant, Corvus-aquaticus, and Shagge.
+m | Hierozoic. par. 2. l. 2. c. 24. col. 294.
+n | Ariſtot. Hiſt. Animal. l. 9. c. 10. Plin. Nat. Hiſt. l. 10. c. 40. Ælian. de Animal. l. 3. c. 20.
+o | Originum, l. 12. c. 7.
+p | Supplement, ut ſupra, in the word Bittern.
+q | Schotti Phyſica Curioſa, par. 2. l. 9. c. 24. p. 1160.
+r | Vid. Fuller. Miſcel. Sacr. l. 1. c. 18.
+s | Hierozoic. par. 1. l. 3. c. 36. col. 1036.
+
+#page 625 f629
+#head Ch. ii. ꝟ. 15. Z E P H A N I A H. 625
+#block a
+tion of this vaſt and populous city; and which
+was ſo utterly deſtroyed, as <i>Lucian</i> ſays, that there
+is no trace of it to be found; and according to
+modern travellers, there are only heaps of rubbiſh
+to be ſeen, which are conjectured to be the ruins
+of this city; ſee the note on <i>Nahum</i> i. 8.
+ꝟ. 15. <i>This is the rejoicing city that dwelt care-</i>
+<i>leſly</i>, &c.] Once exceeding populous, and the in-
+habitants full of mirth and gaiety, abounding with
+wealth and riches, and indulging themſelves in all
+carnal delights and pleaſures; and being well for-
+tified, thought themſelves out of all danger, and
+were careleſs and unconcerned, not fearing any
+enemy that ſhould attack them; imagining their
+city was impregnable and invincible: theſe are the
+words of the prophet, concluding his prophecy
+concerning the deſtruction of this city, and hav-
+ing, by a ſpirit of prophecy, a foreſight of its ruin
+and deſolation; or of paſſengers, and what they
+ſhould ſay when they ſaw it lie in its ruins: <i>that</i>
+<i>ſaid in her heart</i>, <i>I</i> am, <i>and there is none beſides</i>
+#block b
+<i>me</i>; or, <i>is there any beſides me</i>{s}? there is none,
+no city in the world to be compared to it for the
+largeneſs of the place, the ſtrength of its walls,
+the number of its inhabitants, its wealth and riches;
+at leaſt ſo ſhe thought within herſelf, and was
+elated with theſe things; and concluded it would
+never be otherwiſe with her; <i>I am</i>, and ſhall al-
+ways continue ſo: <i>how is ſhe become a deſolation!</i>
+what a deſolate place is this! its walls broken
+down, its houſes demoliſhed, its wealth and riches
+plundered, its inhabitants deſtroyed; and now the
+hold and habitation of beaſts of prey, and hateful
+birds: <i>a place for beaſts to lie down in!</i> and not
+for men to dwell in: this is ſaid, either as won-
+dering, or as rejoicing at it, as follows: <i>every one</i>
+<i>that paſſeth by her</i>; and ſees her in this ruinous
+condition: <i>ſhall hiſs and wag his hand</i>; in ſcorn
+and deriſion, as pleaſed with the ſight, and hav-
+ing no pity and compaſſion for her, remembring
+her cruelty to, and oppreſſion of, others, when in
+her proſperity; ſee <i>Nahum</i> iii. 19.
+#block h
+C H A P. III.
+#block a
+#dropcap I
+IN this chapter the character of the city of <i>Je-</i>
+<i>ruſalem</i>, and its inhabitants in general, is drawn,
+as it would be, and as it was, in the times of
+Chriſt and his apoſtles, ꝟ. 1, 2. and of the prin-
+cipal perſons of it in particular; its princes, judges,
+prophets and prieſts, ꝟ. 3, 4. The hardneſs, im-
+penitence and ſhameleſſneſs of this people are ex-
+poſed and aggravated, by the juſt Lord being
+among them; who, by his example and doctrine
+taught them otherwiſe; yet they were not amended,
+or made aſhamed, ꝟ. 5. nor received inſtruction,
+nor took warning by the judgments of God on
+other nations, ꝟ. 6, 7. wherefore the followers of
+God are called upon to wait his time, who would
+gather many people together, and deſtroy the whole
+land of <i>Judea</i>, ꝟ. 8. at which time he would ſend
+his goſpel among the <i>Gentiles</i>, who ſhould thereby
+be brought to the true worſhip and ſervice of God,
+ꝟ. 9, 10. tho’ there ſhould be a remnant among
+the <i>Jews</i>, according to the election of grace, that
+ſhould be ſaved from that general calamity, ꝟ. 11,
+12, 13. and the ſpiritual <i>Iſrael</i> are encouraged with
+promiſes of better times, when the <i>Jews</i> in general
+ſhould be converted and gathered into the church
+of God, have the preſence and protection of God
+with them, and deliverance from all their enemies,
+and be a praiſe among all people of the earth,
+ꝟ. 14—20.
+ꝟ. 1. <i>Wo to her that is filthy and polluted</i>, &c.]
+Meaning the city of <i>Jeruſalem</i>, and its inhabitants;
+not as before the <i>Babyloniſh</i> captivity, but after
+their return from it, under the ſecond temple, as
+<i>Abarbinel</i> owns; and even as in the times before,
+and at the coming of Chriſt, and the preaching of
+his apoſtles among them; as the whole ſeries of
+the prophecy, and the connexion of the ſeveral
+parts of it, ſhew; and there are ſuch plain inti-
+mations of the converſion of the <i>Gentiles</i>, and of
+ſuch an happy ſtate of the <i>Jews</i>, in which they
+ſhall ſee evil no more, as can agree with no other
+#block b
+times, than the times of the goſpel, both the be-
+ginning and latter part of them. The character
+of this city, and its inhabitants, is, that it was
+<i>filthy</i> and <i>polluted</i> with murders, adulteries, oppreſ-
+ſion, rapine, and other ſins: our Lord often calls
+them, a wicked and an adulterous generation; and
+yet they pretended to great purity of life and man-
+ners; and they were pure in their own eyes, tho’
+not waſhed from their filthineſs; they took much
+pains to make clean the outſide of the cup, but
+within were full of impurity, <i>Matt.</i> xxiii. 25—28.
+In the margin it is, <i>wo to her that is gluttonous</i>.
+The word is uſed for the craw or crop of a fowl,
+<i>Lev.</i> i. 16. hence ſome render it{t}, <i>wo to the craw</i>;
+to the city that is all craw, to which <i>Jeruſalem</i> is
+compared, for its devouring the wealth and ſub-
+ſtance of others. The ſcribes and phariſees in
+Chriſt’s time are ſaid to devour widows houſes,
+<i>Matt.</i> xxiii. 14. and this ſeems to be the ſin with
+which they were defiled, and here charged with.
+Some think the word ſignifies one that is publickly
+infamous; either made a public example of; or
+openly expoſed, as ſometimes filthy harlots are;
+or rather, one <i>that has made herſelf infamous</i>{u}; by
+her ſins and vices: <i>to the oppreſſing city</i>; that op-
+preſſed the poor, the widow, and the fatherleſs.
+This may have reſpect to the inhabitants of <i>Jeru-</i>
+<i>ſalem</i> ſtoning the prophets of the Lord ſent unto
+them; to the diſcouragements they laid the fol-
+lowers of Chriſt under, by not ſuffering ſuch to
+come to hear him that were inclined; threatning
+to caſt them out of their ſynagogues if they pro-
+feſſed him, which paſſed into a law; and to their
+killing the Lord of life and glory, and the perſe-
+cution of his apoſtles, miniſters, and people; ſee
+<i>Matt.</i> xxiii. 13, 37. <i>John</i> ix. 22. 1 <i>Theſſ.</i> ii. 14,
+15, 16. Some render it, <i>to the city a dove</i>{w}; being
+like a ſilly dove without heart, as in <i>Hoſ.</i> vii. 11.
+<i>R. Azariah</i>{x} thinks <i>Jeruſalem</i> is ſo called, becauſe
+in its works it was like <i>Babylon</i>, which had for its
+military ſign on its ſtandard, a dove; ſee the notes on
+#catch <i>Jer.</i>
+#sig Vol. II. Nº. 42. 7 T
+#notes
+s | {he:אני ואפסי עוד} & præter me adhuc quicquam eſt? Cocceius.
+t | {he:הוי מוראה} væ ingluviei, Junius & Tremellius, Piſcator.
+u | {grc:Ουαι τη παραδειγματιζομηνη} væ huic quæ infamatur, L’Empereur Not. in Moſis Kimchii {grc:οιδοπορια} ad ſcientiam, p. 174. ſo Druſius and Tarnovius.
+w | {he:העיר היונה}, {grc:πολις η περιστερα}, Sept. civitas columba. V. L. ſo Syr. Ar. Jarchi, and other Jewiſh interpreters.
+x | Meor Enayin, c. 21. fol. 90. 1.
+
+#page 626 f630
+#head 626 Z E P H A N I A H. Ch. iii. ꝟ. 2—5.
+#block a
+<i>Jer.</i> xxv. 38. and xlvi. 16. <i>Hoſ.</i> xi. 11. but the
+former ſenſe is beſt.
+ꝟ. 2. <i>She obeyed not the voice</i>, &c.] Of his
+ſervants the prophets, as the <i>Targum</i>, by way of
+explanation adds, who warned her of her ſins, and
+of her ruin. The inhabitants of <i>Jeruſalem</i> heark-
+ened not to the voice of <i>John</i> the <i>Baptiſt</i>, the fore-
+runner of Chriſt, who gave notice of his coming;
+nor to the voice of Chriſt himſelf, who ſtretched
+out his hand all the day to a diſobedient and gain-
+ſaying people; nor to the voice of his apoſtles,
+whoſe doctrines they contradicted and blaſphemed;
+and put away the word of God from them, thereby
+judging themſelves unworthy of eternal life: <i>ſhe</i>
+<i>received not correction</i>; by the rod, by the judg-
+ments of God upon her: or <i>inſtruction</i>{y}; by the
+goſpel preached to her inhabitants. So the <i>Tar-</i>
+<i>gum</i> interprets it, “ſhe received not doctrine;”
+the doctrine of baptiſm, repentance, and remiſ-
+ſion of ſins, preached by <i>John</i>; but rejected the
+counſel of God by him againſt themſelves, <i>Luke</i>
+vii. 31. nor the doctrine and inſtruction of Chriſt
+and his apoſtles, tho’ of more worth than gold
+and ſilver; but on the contrary ſlighted and de-
+ſpiſed it, and rejected it with the utmoſt contempt:
+<i>ſhe truſted not in the Lord</i>; not in the word of the
+Lord, as the <i>Targum</i>; the eſſential word Chriſt
+Jeſus; the word made fleſh, and dwelling among
+them; they truſted in the law of <i>Moſes</i>, and in
+their obedience to it; in their rites and ceremonies,
+and in the obſervance of them, and the traditions
+of their elders; they truſted in the fleſh, in their
+carnal privileges; in their own legal righteouſneſs,
+and in themſelves, that they were righteous, and
+deſpiſed others; and particularly the righteouſneſs
+of Chriſt they ſubmitted not unto; they truſted
+not in him, nor in that; tho’ they were told, that
+if they believed not that he was the Meſſiah, they
+ſhould die in their ſins: <i>ſhe drew not near to her</i>
+<i>God</i>; Immanuel, God manifeſt in the fleſh, who
+was promiſed to the <i>Jews</i>, and ſent unto them,
+whom their fathers expected, and whoſe God he
+was, and theirs alſo; being in his human nature
+of them, and God over all bleſſed for ever; ſo
+far were they from drawing near to him, and em-
+bracing him, that they hid, as it were, their faces
+from him; they would not come to him for life
+and light, for grace, righteouſneſs and ſalvation;
+nor even to hear him preach, nor ſuffer others to
+do the ſame; but as much as in them lay hindered
+them from attending his miniſtry, word and ordi-
+nances. The <i>Targum</i> is, “ſhe drew not nigh to
+“the worſhip of her God.”
+ꝟ. 3. <i>Her princes within her</i> are <i>roaring lions</i>,
+&c.] Or, <i>as roaring lions</i>; there being a defect
+of the note of ſimilitude; which is ſupplied by the
+<i>Targum</i>, <i>Septuagint</i>, <i>Vulgate Latin</i>, <i>Syriac</i>, and <i>Ara-</i>
+<i>bic</i> verſions. This is to be underſtood, not of the
+princes of the blood; but of civil magiſtrates in
+common; the members of the grand <i>Sanhedrim</i>;
+the princes of the <i>Jewiſh</i> world, that crucified the
+Lord of glory; and who gaped upon him with
+their mouths like ravening and roaring lions, as
+is foretold they ſhould, <i>Pſ.</i> xxii. 12, 13. and who
+breathed out threatnings and ſlaughter againſt the
+diſciples of Chriſt; and by their menaces endea-
+voured to frighten and deter them from preaching
+in his name, and from a profeſſion of him; ſee
+1 <i>Cor.</i> ii. 8. <i>Acts</i> iv. 5, 6, 18. and v. 27, 28: <i>her judges</i>
+are <i>evening-wolves</i>; or like them, cruel, voracious,
+#block b
+never ſatisfied; eſpecially are very ravenous in the
+evening, having had no food all day; not daring
+to go abroad in the day-time to ſeek their prey;
+ſee <i>Jer.</i> v. 6. The <i>Septuagint</i> and <i>Arabic</i> verſions
+read, <i>wolves of Arabia</i>; but wrongly; ſee the note
+on <i>Hab.</i> i. 8. ſuch rapacious, covetous judges were
+there in Chriſt’s time; who gives us an inſtance
+in one, by which we may judge of the reſt; who
+feared not God, nor regarded men, <i>Luke</i> xviii. 2.
+ſuch as theſe were hungry and greedy after gifts
+and bribes to pervert judgment, and to devour the
+poor, the widow, and the fatherleſs, on whom
+they had no mercy: <i>they gnaw not the bones till the</i>
+<i>morrow</i>; or rather, <i>in the morning</i>{z}; that is, either
+they leave not the bones till the morning, as <i>Jarchi</i>
+and <i>Kimchi</i> interpret it; they are ſo hungry, that
+they eat up bones and all at once, and reſerve no-
+thing for the next day; which expreſſes both the
+greedineſs of theſe judges, and the total conſump-
+tion of the eſtates of men made by them: or elſe
+the ſenſe is, that not having gnawn any bones in
+the morning, or eat any thing that day, hence
+they are ſo greedy in the evening; and ſo this laſt
+clauſe gives a reaſon, why evening-wolves are ſo
+voracious; for which ſuch cruel judges are com-
+pared to them.
+ꝟ. 4. <i>Her prophets are light</i> and <i>treacherous</i>, &c.]
+The falſe prophets, as the <i>Targum</i> and <i>Kimchi</i> ex-
+plain it: theſe ſeem to deſign the lawyers ſpoken
+of in the New Teſtament, whoſe buſineſs it was
+to interpret the law to the people; theſe were <i>light</i>
+men, good for nothing, of no worth and value;
+light in knowledge, as <i>Kimchi</i> gives the ſenſe of
+the word; men of no brains; empty headed men,
+that had no ſubſtantial knowledge; giddy, unſtable
+and inconſtant, and compliant with the humours
+and vices of the people; men of no gravity in
+their countenance, ſpeech and converſation. <i>Schul-</i>
+<i>tens</i>{a}, from the uſe of the word in the <i>Arabic</i> lan-
+guage, renders it, <i>proud</i>, as theſe men were, proud
+boaſters; for tho’ they had but a ſuperficial know-
+ledge of things, they boaſted of much, and car-
+ried it with an haughty and inſolent air to the com-
+mon people: and they were <i>treacherous</i> to God, and
+to his truths, and to the ſouls of men, and took away
+the key of knowledge from them; and particu-
+larly were ſo to Chriſt, of whom they were the
+betrayers and murderers, delivering him up into
+the hands of the <i>Gentiles</i> to be ſcourged and cru-
+cified, <i>Matt.</i> xx. 18, 19: <i>her prieſts have polluted</i>
+<i>the ſanctuary</i>; the temple; by ſelling, or ſuffering
+to be ſold in it, various things, whereby it be-
+came a den of thieves, which once was called an
+houſe of prayer, <i>Matt.</i> xxi. 12, 13. and alſo our
+Lord Jeſus Chriſt, of whom the ſanctuary or tem-
+ple was a type, by denying, blaſpheming and re-
+proaching him, and by ſhedding his blood: <i>they</i>
+<i>have done violence to the law</i>; by not teaching it
+as they ſhould; and by their falſe gloſſes, ſenſes
+and interpretations of it; and by the traditions of
+the elders they preferred unto it, and whereby they
+made it void; ſee <i>Matt.</i> v. and xv.
+ꝟ. 5. <i>The juſt Lord</i> is <i>in the midſt thereof</i>, &c.]
+In the midſt of the city of <i>Jeruſalem</i>, where thoſe
+princes, judges, prophets and prieſts were, that
+behaved ſo ill, and ſaw and obſerved all their evil
+actions; and yet they were not deterred from them
+by his preſence, even tho’ he is the <i>juſt</i> and holy
+one, who loves righteouſneſs, and hates iniquity,
+and will puniſh for it; nor were they directed and
+#catch allured
+#notes
+y | {he:מוסר} inſtitutionem, Druſius, Tarnovius.
+z | {he:לבקר} in mane, Pagninus, Montanus, Druſius; matutino, Cocceius.
+a | Animadv. Philol. in Job, p. 144.
+
+#page 627 f631
+#head Ch. iii. ꝟ. 6—8. <i>ZEPHANIAH.</i> 627
+#block a
+allured to do what is righteous and good by his
+example. This character of the juſt Lord well
+agrees with Chriſt, who is perfectly righteous in
+both his natures, and in the execution of his offi-
+ces; and is the author of righteouſneſs to his peo-
+ple; and this is to be underſtood of his incarna-
+tion and perſonal preſence in human nature in <i>Je-</i>
+<i>ruſalem</i>, and in the temple, where he taught his
+doctrine, and wrought his miracles: <i>he will not do</i>
+<i>iniquity</i>; Chriſt was holy in his nature, harmleſs
+in his life; he knew no ſin; he did not commit
+any; no violence was done by him, or guile found
+in him; he was not guilty of ſin againſt God,
+nor of doing any injury to men; and ſhould have
+been imitated by the men of the age in which he
+lived, as well as by others; and ſhould have been
+valued and eſteemed, and not traduced and vili-
+fied as he was, as if he had been the worſt of men:
+<i>every morning doth he bring his judgment to light</i>;
+the doctrine of the goſpel, which he ſet in the
+cleareſt light, and preached with the greateſt con-
+ſtancy, day after day, morning by morning, and
+very early in the morning, when the people came
+to hear him in the temple; and he continued in
+it all the day; he waking morning by morning to
+this ſervice, as was predicted of him, <i>Iſ.</i> l. 4. ſee
+<i>Luke</i> xxi. 37, 38: <i>he faileth not</i>; in this work of
+preaching the word, with the greateſt evidence and
+aſſiduity: <i>but the unjuſt knoweth no ſhame</i>; thoſe
+unjuſt perſons, who aſperſed the character of Chriſt,
+and traduced his doctrine and miracles; tho’ there
+was nothing in his life, nor in his miniſtry, that
+could be juſtly blamed; yet they bluſhed not at
+their ſin and wickedneſs; and tho’ they were ſharply
+reproved by him, and their errors in principle, and
+ſins in practice, were expoſed by him, yet they
+were not aſhamed; ſuch were the hardneſs and ob-
+duracy of their hearts.
+ꝟ. 6. <i>I have cut off the nations</i>, &c.] Utterly
+deſtroyed them, as the <i>Philiſtines</i>, <i>Moabites</i>, <i>Ethio-</i>
+<i>pians</i>, and <i>Aſſyrians</i>, as in the preceding chapters;
+all which were done before the coming of Chriſt
+in the fleſh; and by which inſtances the <i>Jews</i>
+ſhould have took warning, leſt by their ſins they
+ſhould provoke the Lord to deſtroy their nation,
+city and temple: <i>their towers are deſolate</i>; built
+on their frontiers, or on the walls of their cities
+to defend them; theſe were demoliſhed, and laid
+waſte, and of no uſe: or, <i>their corners</i>{b}; towers
+being uſually built on the angles or corners of
+walls. Some interpret this of their princes, nobles
+and great men, who were deſtroyed; ſee <i>Zech.</i> x. 4:
+<i>I made their ſtreets waſte, that none paſſeth by</i>; the
+ſtreets of their cities, the houſes being pulled down
+by the enemy, the rubbiſh of them lay in the
+ſtreets, ſo that there was no paſſing for any; and
+indeed the houſes being demoliſhed, the ſtreets
+were no more in form: <i>their cities are deſtroyed</i>,
+<i>ſo that there is no man, that there is none inhabitant</i>;
+the houſes being burnt with fire, or pulled down,
+and plundered of the goods and ſubſtance in them;
+and the people cut off by famine, peſtilence or
+ſword; and the reſt carried captive, there was
+ſcarce a man or inhabitant left; ſo general was the
+deſtruction.
+ꝟ. 7. <i>I ſaid, ſurely thou wilt fear me</i>, &c.] This
+is ſpoken after the manner of men; as if God
+#block b
+ſhould ſay within himſelf, and reaſon in his own
+mind, upon a view of things: ſurely the people
+of the <i>Jews</i> will take notice of my judgments exe-
+cuted on other nations, and will ſtand in awe of
+me, on account of them; and fear to offend me,
+leſt the ſame calamities ſhould come upon them:
+this, humanely ſpeaking, might be reaſonably
+thought would be the caſe: <i>thou wilt receive in-</i>
+<i>ſtruction</i>; by theſe judgments, taking warning by
+them; repent, reform, and amend, and thereby
+eſcape the like: <i>ſo their dwelling ſhould not be cut</i>
+<i>off</i>; or, <i>its dwelling</i>; the dwelling of the city of
+<i>Jeruſalem</i>, the houſes in it; the dwelling places of
+the inhabitants of it; the ſingular being put for
+the plural; unleſs the temple ſhould be meant, as
+<i>Abendana</i> interprets it; and ſo it may be rendered,
+<i>his dwelling</i>{c}; their houſe, which was left deſolate
+to them, becauſe they feared not the Lord; nor
+received inſtruction by the example of others; nor
+repented of their ſins, and altered their courſe of
+life; which, if done, their dwelling would have
+been preſerved, <i>Matt.</i> xxiii. 38: <i>howſoever I pu-</i>
+<i>niſhed them</i>; or <i>viſited</i>{d} them; chaſtized them in
+a gentle manner, in order to reform them, but in
+vain. Some render it, <i>all which I committed to</i>
+<i>them</i>{e}; the oracles of God, his word and ordi-
+nances, his promiſes, and the bleſſings of his good-
+neſs, which he depoſited with them, in order to
+do them good, and bring them to repentance. The
+<i>Targum</i> is, “all the good things which I have ſaid
+“unto them (or promiſed them), I will bring unto
+“them;” and to the ſame ſenſe <i>Jarchi.</i> The good-
+neſs of God ſhould have brought them to repent-
+ance, yet it did not: <i>but they roſe early</i>, and <i>cor-</i>
+<i>rupted all their doings</i>; they were diligent and in-
+duſtrious, eager and early in the commiſſion of
+ſins, in doing corrupt and abominable works; re-
+ceiving and tenaciouſly adhering to the traditions
+of the elders; ſeeking to eſtabliſh their own righ-
+teouſneſs, not ſubmitting to Chriſt’s; rejecting him
+the true Meſſiah; blaſpheming his doctrines, de-
+ſpiſing his ordinances, and perſecuting his people;
+beſides other vices, which abounded among them;
+for which the wrath of God came upon them to
+the uttermoſt, as expreſſed in the following verſe.
+ꝟ. 8. <i>Therefore wait ye upon me, ſaith the Lord</i>,
+&c.] Or <i>nevertheleſs</i>{f}: this is ſaid to the diſci-
+ples and followers of Chriſt among the <i>Jews</i>; for
+there were ſome few that did fear the Lord, and
+received his doctrine, and ſubmitted to his ordi-
+nances, and walked in his ways; and theſe are
+encouraged to wait upon the Lord; upon the word
+of the Lord, as the <i>Targum</i>; or for him, and to
+expect that he would appear, and work ſalvation
+and deliverance for them, when diſtreſs ſhould come
+upon the unbelieving <i>Jews: until the day that I</i>
+<i>riſe up to the prey</i>; until the day that he roſe from
+the dead, quickly after which he aſcended to hea-
+ven, leading captivity captive; ſatan, and his prin-
+cipalities and powers, which he made a prey and
+ſpoil of upon the croſs: or, till I riſe up <i>for a</i>
+<i>teſtimony</i>, or witneſs{g}; of his being the true Meſ-
+ſiah; for his reſurrection from the dead was the
+ſignal he gave as a teſtimony of it, <i>Matt.</i> xii. 39,
+40. Some render it, <i>till I riſe up to perpetuity</i>;
+or, <i>for ever</i>{h}; for when Chriſt roſe from the dead,
+he roſe to an immortal life, never to die more;
+#catch and
+#sig 7
+#notes
+b | {he:פנותם} anguli earum, Pagninus, Montanus, Druſius, Cocceius, Burkius.
+c | {he:מעונה} habitaculum, <i>vel</i> habitatio ejus, Pagninus, Montanus, Junius & Tremellius, Piſcator, Burkius; manſio ejus, Cocceius.
+d | {he:פקדתי} viſitavi, Pagninus, Montanus, Vatablus.
+e | Omne id quod commendavi illi, Cocceius.
+f | {he:לכן}, as in Hoſ. ii. 14. See Noldius.
+g | {he:לעד}, {grc:εις μαρτυριον}, Sept.
+h | In futurum, Vulg. Lat. in perpetuum, ſome in Calvin; ſo Abendana; in perpetuitatem, Cocceius.
+
+#page 628 f632
+#head 628 <i>ZEPHANIAH.</i> Ch. iii. ꝟ. 9.
+#block a
+and ever live he does to make interceſſion for his
+people, to ſecure their happineſs for them, and to
+preſerve them unto it; and therefore they have
+great encouragement to wait upon him, and for
+him: <i>for my determination is to gather the nations</i>,
+<i>that I may aſſemble the kingdoms</i>; not the <i>Chaldeans</i>
+or <i>Babylonians</i>, as ſome; nor the armies of <i>Gog</i>
+and <i>Magog</i>, as <i>Kimchi</i>; but the <i>Romans</i> under <i>Ti-</i>
+<i>tus Veſpaſian</i>, with whom were people of many
+nations, who came againſt <i>Jeruſalem</i>, acccording
+to the decree, will and appointment of God: <i>to</i>
+<i>pour upon them mine indignation, even all my fierce</i>
+<i>anger</i>; not upon the nations and kingdoms aſſem-
+bled; but by them upon the inhabitants of <i>Jeru-</i>
+<i>ſalem</i> and <i>Judea</i>, againſt whom they would be ga-
+thered; who had corrupted their doings, and pro-
+voked the Lord to ſtir up, and pour out all his
+wrath upon them, in utterly deſtroying their na-
+tion, city and temple: and the apoſtle ſpeaking of
+the ſame thing, at leaſt of the beginning of it,
+calls it, <i>wrath upon them to the uttermoſt</i>; and
+which anſwers to the expreſſions of the Lord’s in-
+dignation, and all his fierce anger here uſed, 1 <i>Theſſ.</i>
+ii. 16: <i>for all the earth ſhall be devoured with the</i>
+<i>fire of my jealouſy</i>; not the whole world, and the
+ſeveral nations of it; but the whole land of <i>Judea</i>,
+and its inhabitants. The ſame phraſe is uſed of
+the deſtruction of it by the <i>Babylonians</i>, ch. i. 18.
+and which ſhews, that not that deſtruction, but
+the deſtruction by the <i>Romans</i>, is here meant; or
+otherwiſe a tautology is here committed; but the
+following words ſhew clearly that this reſpects, not
+the former, but the latter deſtruction of <i>Jeruſalem</i>;
+ſince a pure language was not given to the na-
+tions or <i>Gentiles</i> after the deſtruction of <i>Jeruſalem</i>
+by the <i>Babylonians</i>; but has been ſince it was de-
+ſtroyed by the <i>Romans</i>; and which was in a few
+years after Chriſt’s reſurrection from the dead, pre-
+dicted in the beginning of this verſe; by which
+may be obſerved, the connexion of things in this
+prophecy.
+ꝟ. 9. <i>For then will I turn to the people a pure</i>
+<i>language</i>, &c.] That is, at or about the time
+of the deſtruction of <i>Jeruſalem</i> by the <i>Romans</i>;
+when the <i>Jews</i>, both in their own land, and in the
+<i>Gentile</i> world, would have the goſpel firſt preached
+to them, but would reject it; upon which the
+apoſtles and firſt miniſters of the word would turn
+to the <i>Gentiles</i>, as the Lord commanded them;
+when he would turn or change his ſpeech and lan-
+guage towards them, and their ſpeech and lan-
+guage towards him would be turned and changed
+alſo: for the words may be taken either way;
+either of God’s ſpeech to the <i>Gentiles</i>, which is
+his goſpel ſent unto them; as it was quickly after
+Chriſt’s reſurrection from the dead, and the re-
+jection of it by the <i>Jews</i>; for many hundred years
+the Lord took no notice of them; winked at the
+times of their ignorance; ſent no prophet to them,
+nor any meſſage by any one to inſtruct them; yea
+he ſpake roughly to them, in a providential way;
+in the way of his judgments; particularly they
+raging and imagining vain things againſt his Meſ-
+ſiah, he ſpake to them in his wrath, and vexed
+them in his ſore diſpleaſure; ſee <i>Acts</i> xvii. 30.
+<i>Pſ.</i> ii. 1, 5. but now he alters the tone of his
+voice, changes his language, and ſends his goſpel
+to them; which is a <i>language</i> of love, grace and
+mercy; of peace, pardon, righteouſneſs and ſal-
+vation; encouraging ſouls to believe in Chriſt for
+#block b
+thoſe things: and this is a <i>pure</i> ſpeech or language;
+a pure doctrine, fetched out of the ſacred ſcrip-
+tures; free from the droſs of error; unmixed, con-
+ſiſtent, and all of a piece; and which has a ten-
+dency to promote purity of heart, life and con-
+verſation: or, is a <i>choice ſpeech</i>{h}, as ſome render
+it; it ſpeaks of choice things, more valuable than
+gold and ſilver, pearls and precious ſtones; the
+doctrines of it being an ineſtimable treaſure, the
+unſearchable riches of Chriſt; and this, by the
+commiſſion of Chriſt, upon his reſurrection from
+the dead, was ordered to be ſpoke unto all na-
+tions, <i>Matt.</i> xxviii. 19. <i>Mark</i> xvi. 15. or this may
+reſpect the different language ſpoken by the con-
+verted <i>Gentiles</i>, when the goſpel ſhould come with
+power to them; who ſhould ſpeak, as all con-
+verted perſons do, a different language than they
+ſpake before; inſtead of ſwearing and curſing,
+lying, filthy and frothy ſpeaking, now they ſpeak
+the language of repentance towards God, confeſſing
+their ſins, and praying for the pardon of them;
+the language of faith in Chriſt, firſt in a more
+weak and feeble manner, then with more ſtrength
+and aſſurance, believing their intereſt in him, and
+in the everlaſting love of God, and the covenant
+of grace; the language of love to Chriſt, his peo-
+ple, truths and ordinances; a ſoul-abaſing, Chriſt-
+exalting, and free grace magnifying-language; the
+language of praiſe and gratitude for mercies re-
+ceived, temporal and ſpiritual; and eſpecially for
+Chriſt, and grace, and glory by him: they then
+ſpeak the language of gracious experience to one
+another; and in the language of the ſcriptures, in
+the taught words of the Holy Ghoſt; and in com-
+mon converſation, their language is pure, and
+free from that corruption and vitioſity it was be-
+fore tainted with: this ariſes from pureneſs of heart;
+from a rich experience of the grace of God; from
+the teachings of the Spirit of God; and which
+bewrays a man, and ſhews that he has been with
+Jeſus; this is the language of <i>Canaan</i>, <i>Iſ.</i> xix. 18:
+<i>that they may all call upon the name of the Lord</i>;
+which ſometimes takes in the whole worſhip and
+ſervice of God; but ſince that is after expreſſed,
+it rather intends in particular, prayer to God; for
+which men are fitted and qualified, by having a
+pure language turned to them; or thro’ the goſpel
+coming with power on them; and by virtue of
+efficacious grace converting them, and cauſing them
+to ſpeak differently from what they did before;
+and then it is their voice is heard in prayer to God;
+and which is delightful and pleaſant to him, <i>Acts</i>
+ix. 11. <i>Cant.</i> ii. 14. and this is the caſe of <i>all</i> ſuch
+that have this pure language; there is not a prayer-
+leſs ſoul among them: it follows; <i>to ſerve him</i>
+<i>with one conſent</i>; or, <i>with one ſhoulder</i>{i}; the allu-
+ſion is, either to bearers of burdens, that join to-
+gether in carrying any burden, who put ſhoulder
+to ſhoulder as they carry it; or elſe to oxen draw-
+ing in a yoke, who are yoked together ſhoulder
+by ſhoulder; hence the <i>Septuagint</i> verſion renders
+it, <i>under one yoke</i>; in which it is followed by the
+<i>Syriac</i> and <i>Arabic</i> verſions. The phraſe ſignifies,
+that the <i>Gentiles</i> having the goſpel brought to
+them, and they called by it, and all ſpeaking the
+ſame language, ſhould join in fellowſhip with one
+another, and ſing the praiſes of God together;
+agree in prayer to aſk of God the ſame things;
+ſtand faſt in the faith of the goſpel, and ſtrive for
+it, being of the ſame mind; meet conſtantly toge-
+#catch ther
+#sig 4
+#notes
+h | {he:שפה ברורה} labium electum, Pagninus, Druſius.
+i | {he:שכם אחד} humero uno, Vulg. Lat. Montanus, Junius & Tremellius, Piſcator, Cocceius.
+
+#page 629 f633
+#head Ch. iii. ꝟ. 10—12. <i>ZEPHANIAH.</i> 629
+#block a
+ther to carry on the ſeveral branches of religious
+worſhip, and promote the Redeemer’s intereſt; all
+drawing the ſame way, like a company of horſes
+in <i>Pharaoh</i>’s chariots; having one heart, and one
+way given them to fear the Lord; and ſo with
+one mind, and one mouth glorify God; ſo <i>Kimchi</i>
+and <i>Ben Melech</i> interpret it, with one heart, and
+one mind. This paſſage is applied to the times
+of the Meſſiah by the <i>Jews</i>, ancient and mo-
+dern{k}.
+ꝟ. 10. <i>From beyond the rivers of Ethiopia</i>, &c.]
+Either the <i>African Ethiopia</i>, or <i>Arabia Chuſea</i>, which
+lay between <i>Judea</i> and <i>Egypt</i>: here ſome particular
+places and people are mentioned, in whom the
+preceding prophecy would be fulfilled. If theſe
+rivers of <i>Ethiopia</i> are ſuch as ran in the midſt of
+the country, and ſo point at ſome parts of it,
+tho’ on the other ſide of them; then this prophecy
+might have its accompliſhment, at leaſt, when the
+evangeliſt <i>Matthew</i> went thither, and preached the
+goſpel, and very likely the apoſtle <i>Paul</i>; as alſo
+when the <i>Ethiopian</i> eunuch was converted, who
+doubtleſs did what in him lay to promote the in-
+tereſt of Chriſt in thoſe parts. <i>Ben Melech</i> makes
+this parallel with, and illuſtrates it by <i>Iſ.</i> xviii. 1, 7.
+ſee the notes there; but if theſe deſign rivers on
+the furthermoſt borders of the country, which di-
+vided it from others, then <i>Egypt</i>, which lay be-
+yond it, ſeems to be intended; and ſo the pro-
+phecy, in connexion with the foregoing verſe, is
+the ſame with <i>Iſ.</i> xix. 18. <i>in that day ſhall five cities</i>
+<i>in the land of Egypt ſpeak the language of Canaan</i>;
+of theſe rivers of <i>Ethiopia</i>, whether in <i>Africa</i> or
+<i>Arabia Chuſea</i>, ſee the note on <i>Iſ.</i> xviii. 1. The
+<i>Targum</i> renders it, “beyond the rivers of <i>India</i>:”
+<i>my ſuppliants, even the daughter of my diſperſed</i>;
+<i>Aben Ezra</i>, <i>Kimchi</i>, <i>Abarbinel</i>, and <i>Ben Melech</i>, take
+the words <i>Atharai Bath-puſai</i>, to be the proper
+name of a nation or family beyond the rivers of
+<i>Ethiopia</i>{l}; whereas, they are characters which de-
+ſcribe perſons there, who ſhould have the pure lan-
+guage turned to them, and call on the name of the
+Lord; even ſuch, who being made ſenſible of ſin,
+and of their danger, would be humble ſupplicants
+at the throne of grace, and pray to the Lord for
+the diſcovery and application of pardoning grace
+and mercy to them, agreeable to the prophecy in
+<i>Pſ.</i> lxviii. 31. <i>princes ſhall come out of Egypt</i>; <i>Ethio-</i>
+<i>pia ſhall ſoon ſtretch out her hands unto God</i>; that
+is, in prayer: and theſe are the ſons and daughters
+of the Almighty, who are ſcattered abroad in the
+ſeveral parts of the world, and among the reſt in
+here; but as they are gathered together by Chriſt
+in redemption, ſo they are found out, and reached
+by efficacious grace in vocation, whether <i>Jews</i> or
+<i>Gentiles.</i> Some think the <i>Jews</i> are here meant,
+even the elect of God among them, who were diſ-
+perſed in ſeveral nations, and particularly in <i>Egypt</i>
+and <i>Ethiopia</i>; who were met with by the goſpel,
+and converted in the firſt times of it; to theſe
+<i>Peter</i> and <i>James</i> direct their epiſtles: and of whom,
+being called by grace, it is ſaid, they <i>ſhall bring</i>
+<i>mine offering</i>; themſelves as an offering to the Lord,
+ſouls and bodies, with all other ſpiritual ſacrifices
+of prayer, praiſe and well doing; and likewiſe ſuch
+perſons they may be the inſtruments of the con-
+verſion of, called the offering of the <i>Gentiles</i>, <i>Rom.</i>
+xv. 16.
+#block b
+ꝟ. 11. <i>In that day ſhalt thou not be aſhamed for</i>
+<i>all thy doings, wherein thou haſt tranſgreſſed againſt</i>
+<i>me</i>, &c.] Becauſe theſe ſhall not be continued in,
+but repented of, and forſaken; and beſides, ſhall
+be forgiven, blotted out, covered, and remembered
+no more; ſo that they ſhall not be charged with
+them, condemned for them, or be confounded be-
+fore God, angels and men, on account of them;
+not but that ſhame always ariſes from a true ſenſe
+of ſin; and the more, as it is beheld in the glaſs
+of pardoning love, which is a branch of true evan-
+gelical repentance, at leaſt a fruit and evidence of
+it, <i>Ezek.</i> xvi. 63. but then ſuch are not aſhamed
+to appear before God; but can with an holy con-
+fidence ſtand in his ſight, their ſins being par-
+doned, and their perſons juſtified. This reſpects
+the chriſtian church or churches in <i>Judea</i>, the few
+that believed in Chriſt, called in a following verſe
+the remnant of <i>Iſrael</i>, at the time when the gene-
+rality of the people of the <i>Jews</i> rejected the Meſ-
+ſiah, and their city and temple were deſtroyed, and
+the Lord turned the pure language of the goſpel
+to the <i>Gentiles</i>: <i>for then I will take away out of the</i>
+<i>midſt of thee them that rejoice in thy pride</i>; the
+ſcribes and phariſees, and thoſe that adhered to
+them of the <i>Jewiſh</i> nation, who rejoiced in thoſe
+things, which that people generally prided them-
+ſelves in, and boaſted of; their deſcent from <i>Abra-</i>
+<i>ham</i>; their obſervance of the rites and ceremonies
+of the law, and the traditions of their elders, and
+their external legal righteouſneſs; and they re-
+joiced in their boaſtings of theſe things, which re-
+joicing was evil; and they, in the pride of their
+hearts, deſpiſed Chriſt and his righteouſneſs, his
+goſpel, ordinances, and people, which were the things
+in which they tranſgreſſed againſt the Lord, and
+for which they were taken away by the ſword, fa-
+mine and peſtilence, at the deſtruction of <i>Jeruſa-</i>
+<i>lem</i>: this is further explained by the next clauſe:
+<i>and thou ſhalt no more be haughty becauſe of mine holy</i>
+<i>mountain</i>; the temple; or, <i>in</i>{m} it; ſince it ſhould
+now be deſtroyed: the <i>Jews</i> gloried in the temple,
+and behaved proudly and haughtily on the ac-
+count of it; reckoned themſelves ſecure, becauſe
+of that; and truſted and gloried in the ſacrifices
+there offered up, and the ſervices there performed;
+ſee <i>Jer.</i> vii. 4.
+ꝟ. 12. <i>I will alſo leave in the midſt of thee an</i>
+<i>afflicted and poor people</i>, &c.] Of a character juſt
+the reverſe of the proud and haughty, that ſhould
+be removed from <i>Jeruſalem</i> and <i>Judea</i> by death
+or captivity; theſe are they that ſhould be pre-
+ſerved from the general calamity, as the chriſtians
+were, and were left in the church of God: theſe
+were an <i>afflicted</i> people, as the Lord’s people in all
+ages are afflicted with a body of ſin; with the
+temptations of ſatan; with the hidings of God’s
+face; with bodily infirmities, and with the re-
+proaches and perſecutions of men; the firſt chri-
+ſtians, both among <i>Jews</i> and <i>Gentiles</i>, juſtly bore
+this character, eſpecially with reſpect to the laſt
+article: and they were alſo <i>poor</i>, for the moſt part
+the poor of this world, being ſtript of their worldly
+enjoyments for the ſake of Chriſt; but eſpecially
+poor in ſpirit, broken hearted, contrite, lowly ones;
+that had a mean opinion of themſelves, modeſt,
+meek and humble; ſenſible of their ſpiritual po-
+verty, and ſeeking after the true riches of grace
+#catch and
+#sig Vol. II. N°. 42. 7 U
+#notes
+k | Zohar in Gen. fol. 74. 1. Maimon. Hilchot Melachim, c. 11. §. 5. Aben Ezra in Pſ. cxlix. 7.
+l | So Menaſſeh ben Iſrael. Spes Iſraelis, p. 57.
+m | {he:בהר קדשי} in monte ſancto meo, V. L. Vatablus, Cocceius; in monte ſanctitatis meæ, Pagninus, Montanus, Junius & Tremellius, Calvin, Burkius.
+
+#page 630 f634
+#head 630 <i>ZEPHANIAH.</i> Ch. iii. ꝟ. 13—15.
+#block a
+and glory. The <i>Targum</i> renders it, “a meek
+“people, and receiving injuries;” quietly and pa-
+tiently: <i>and they ſhall truſt in the name of the Lord</i>;
+not in men, but in the Lord; not in deſcent from
+men, from the patriarchs, as the <i>Jews</i> were wont
+to do; not in <i>Moſes</i>, as they, in his law and obe-
+dience to it; not in any creature or creature-enjoy-
+ment; not in wealth and riches; nor in their own
+hearts, or in their own righteouſneſs; but in the
+name of the Lord Jeſus Chriſt; in his perſon for
+acceptance with God; in his righteouſneſs for ju-
+ſtification; in his blood for pardon and cleanſing;
+in his ſacrifice for atonement; in his fulneſs for
+ſupplies of grace; in his power and ſtrength for
+protection and preſervation; and in his obedience,
+ſufferings and death for ſalvation and eternal life.
+This truſt ſignifies, according to the ſenſe of the
+word{n}, a betaking of themſelves to Chriſt as a re-
+fuge; a hiding themſelves under the ſhadow of
+his wings; under his perſon, blood and righteouſ-
+neſs, where they are covered and ſheltered from
+the avenging juſtice of God; from the curſes of
+the law, and wrath to come: it is a committing
+themſelves into the hands of Chriſt; a leaning and
+ſtaying upon him, expecting grace and glory from
+him; truſting him with all they have, and for all
+they want in time and eternity: and this the choſen,
+redeemed and called ones, <i>ſhall do</i>; for thro’ the
+efficacious grace of God, faith is given to them,
+and wrought in them; and this is drawn forth
+into act and exerciſe, by the ſame grace, and is
+continued in them, and ſhall never fail thro’ the
+powerful interceſſion of Chriſt for them; they ſhall
+believe, and go on believing, to the ſaving of their
+ſouls.
+ꝟ. 13. <i>The remnant of Iſrael ſhall not do iniquity</i>,
+&c.] This is the remnant, according to the elec-
+tion of grace, the few the Lord reſerved for him-
+ſelf, left in the land, and in his church, for his
+own glory; who being truly convinced of ſin, and
+brought to believe in Chriſt, ſhould leave and for-
+ſake their former courſe of ſinning; not that they
+ſhould be without ſin, or none be committed by
+them; but ſhould not live in it, and be workers
+of it; make a trade of ſinning, and continue
+therein; or ſhould not commit the ſin againſt the
+Holy Ghoſt, as great numbers of the <i>Jews</i> did,
+in rejecting Jeſus as the Meſſiah, againſt clear evi-
+dence, and the light of their own conſciences: <i>nor</i>
+<i>ſpeak lies</i>; in common talk and converſation; which
+a child of God, a true believer in Chriſt, a real
+chriſtian ſhould not, and dare not do, <i>Iſ.</i> lxiii. 8.
+or doctrinal lies, lies in hypocriſy; ſuch doctrines
+as are not of the truth of the goſpel, but contrary
+to it; ſuch as the doctrine of juſtification by works;
+atonement by ceremonial ſacrifices; acceptance with
+God, thro’ the merits of their fathers; and keep-
+ing the traditions of the elders; and other <i>Jewiſh</i>
+lies and fables of the ſame ſtamp; but rejected by
+thoſe who have embraced the truth, as it is in
+Jeſus: <i>neither ſhall a deceitful tongue be found in</i>
+<i>their mouth</i>; having clean hearts created, and right
+ſpirits renewed in them; being <i>Iſraelites</i> indeed, in
+whom there is no guile, and true followers of
+Jeſus, in whom nothing of this kind could be
+found: <i>for they ſhall feed</i>; like a flock of ſheep,
+to which they may be compared for their innocence
+and harmleſſneſs, meekneſs and patience; feed in the
+fat paſtures of the word, and ordinances of Chriſt,
+#block b
+under the care and guidance of him the good ſhep-
+herd; and ſo go in and out, and find paſture,
+food, and fulneſs of it, in him, his fleſh, and blood;
+in his precious truths, and goſpel-proviſions made
+in his houſe: <i>and lie down</i>; in green paſtures of
+ordinances, beſides the ſtill waters of everlaſting
+love and divine grace, and in the good fold of the
+church; all which is a reaſon why they do not,
+and cannot ſin, as others do; nor tell lies, and be
+guilty of deceit and falſhood; for they are better
+taught; and the grace of God in giving them ſpi-
+ritual food and reſt, influences and engages them
+to ſuch a conduct and behaviour: or, <i>therefore</i>
+<i>they ſhall feed</i>{o}, &c. being truly gracious and ſin-
+cere ſouls, who cannot indulge themſelves in ſin,
+nor act a falſe and deceitful part: <i>and none ſhall</i>
+<i>make them afraid</i>; of feeding in thoſe paſtures, and
+lying down in thoſe folds; or ſhall deter them from
+an attendance on the word and ordinances; or
+joining in fellowſhip with the churches of Chriſt
+therein; neither ſatan, the roaring lion, nor falſe
+teachers, and perſecuting tyrants, thoſe grievous
+wolves, and cruel bears; or ſo frighten them,
+that in their fright they ſhall tell lies, and uſe
+deceit.
+ꝟ. 14. <i>Sing, O daughter of Zion</i>, &c.] The
+congregation of <i>Zion</i>, as the <i>Targum</i>; the church
+of Chriſt in goſpel-times, which has great reaſon
+to ſing and rejoice, becauſe of the coming of
+Chriſt, redemption by him, and all other benefits
+and bleſſings of grace; becauſe of the goſpel, and
+the ordinances of it, and the numbers of ſouls
+converted, both among <i>Jews</i> and <i>Gentiles</i>; eſpe-
+cially the church in the latter day is here called
+upon to ſing for joy, when the <i>Jews</i> will be con-
+verted; to which theſe words, and what follow re-
+late: <i>ſhout, O Iſrael</i>; the ten tribes, as <i>Kimchi</i> and
+<i>Ben Melech</i> interpret it; which ſhall now return,
+and all <i>Iſrael</i> ſhall be ſaved, <i>Rom.</i> xi. 26. and there-
+fore juſt cauſe of ſhouting, and of keeping a ju-
+bilee on that account: <i>be glad and rejoice with all</i>
+<i>the heart, O daughter of Jeruſalem</i>; the metropolis
+of the two tribes; for now the children of <i>Iſrael</i>
+and of <i>Judah</i> ſhall be together, and ſeek the Lord
+their God, and the true Meſſiah, and find him;
+and ſhall embrace him, profeſs and ſerve him;
+which will be matter of great joy; and this will
+be ſincere and hearty, and devoid of all hypo-
+criſy. Several terms are uſed, deſcribing the peo-
+ple of the <i>Jews</i>, to comprehend them all; and
+ſeveral words to expreſs their joy, in order to ſet
+forth the greatneſs of it, as their happy caſe would
+require; as follows:
+ꝟ. 15. <i>The Lord hath taken away thy judgments</i>,
+&c.] Both outward and inward; not only exile,
+poverty, contempt and reproach, among the na-
+tions of the earth; but hardneſs of heart, blind-
+neſs of mind, impenitence and unbelief, to which
+the <i>Jews</i> are now given up, in a judicial way; but at
+this time theſe ſhall be removed, thro’ the goodneſs
+of God unto them, and the power of divine grace
+upon them: they will be brought to a ſenſe of
+ſin, and an acknowledgment of it; their iniquities
+will be pardoned; and the cauſe being removed,
+the effects will ceaſe; and all calamities, correc-
+tions, and puniſhment will end; and they will be
+put into the poſſeſſion of their own land, and en-
+joy all the privileges of the church of God; and
+ſo will have juſt reaſon to ſing, ſhout and rejoice:
+#catch <i>he</i>
+#notes
+n | {he:חסו} ſe recipient, Junius & Tremellius, Druſius, Burkius; confugient, Cocceius.
+o | {he:כי} ideo, Grotius.
+
+#page 631 f635
+#head Ch. iii. ꝟ. 16—17. <i>ZEPHANIAH.</i> 631
+#block a
+<i>he hath caſt out thine enemy</i>; that is, the Lord has
+removed the enemy that was in poſſeſſion of their
+land, and ſo made way, and prepared it for them;
+he has ſwept him away, as the word{p} ſignifies,
+with great force, with much eaſe, and like ſo much
+dirt and filth; he ſtood in their way, nor could
+they have eaſily removed him; but the Lord did
+it, or will do it; tho’ it may be by inſtruments,
+by means of the chriſtian princes. This is to be
+underſtood of the eaſtern antichriſt, the <i>Turk</i>, now
+in poſſeſſion of the land of <i>Iſrael</i>; but ſhall be
+obliged to quit it, when this prophecy ſhall take
+place, for a reaſon following: <i>the king of Iſrael</i>,
+<i>even the Lord is in the midſt of thee</i>; that is, the
+Lord Jeſus Chriſt, the true Meſſiah; one of whoſe
+titles is the king of <i>Iſrael</i>, of the ſpiritual <i>Iſrael</i>,
+king of ſaints, both <i>Jews</i> and <i>Gentiles</i>; in whoſe
+hearts he rules by his Spirit and grace; and to
+this paſſage the <i>Jews</i> in Chriſt’s time ſeem to have
+reſpect, allowing this to be the character of the
+Meſſiah, <i>Matt.</i> xxvii. 42. and alſo <i>Nathanael</i>, <i>John</i>
+i. 49. now at this time Chriſt will be in the midſt
+of the converted <i>Jews</i>, by his ſpiritual and gra-
+cious preſence, as their king to reign over them,
+to whom they will be ſubject; and to protect and
+defend them, and deliver them out of the hands
+of all their enemies; and ſo he is in all his churches,
+and will be to the end of the world: <i>thou ſhalt not</i>
+<i>ſee evil any more</i>; the evil of affliction or puniſh-
+ment; the evil of captivity, diſgrace and con-
+tempt. This ſhows that this prophecy does not
+reſpect the <i>Babyloniſh</i> captivity, and deliverance from
+that; for ſince that time, they have ſeen evil by
+<i>Antiochus Epiphanes</i>, in the times of the <i>Maccabees</i>;
+and by the <i>Romans</i>; and have had a large and long
+experience of it; but when they are converted,
+and returned to their own land in the latter day,
+all their afflictions and troubles will be at an end,
+they’ll know them no more. The <i>Vulgate Latin</i>
+verſion renders it, <i>thou ſhalt not fear evil any more.</i>
+So the <i>Targum</i>, “thou ſhalt not be afraid from
+“before evil any more.” In the ſame ſenſe <i>Aben</i>
+<i>Ezra</i> underſtands it, “thou ſhalt not be afraid
+“of the enemy any more;” taking the word to
+come from another root{q}.
+ꝟ. 16. <i>In that day it ſhall be ſaid to Jeruſalem</i>,
+<i>fear thou not</i>, &c.] Don’t be afraid of any ene-
+mies; neither outward ones, the armies of <i>Gog</i>
+and <i>Magog</i>, the <i>Turk</i>, who will threaten, and will
+attempt to diſpoſſeſs them of their land, now re-
+turned to it; nor inward and ſpiritual enemies, ſin,
+ſatan, death and hell, being all vanquiſhed and
+ſubdued by Chriſt: this will be ſaid, not by the
+enemies themſelves, who will confeſs they have no
+power to ſtand before the mighty God, as <i>Aben</i>
+<i>Ezra</i>; but either by the prophets of the Lord, or
+by the people themſelves, encouraging one an-
+other, every man his neighbour, as <i>Kimchi</i>; or
+rather by the Lord himſelf, as the <i>Septuagint</i> and
+<i>Arabic</i> verſions ſupply it, “the Lord ſhall ſay to
+“<i>Jeruſalem</i>;” this will be ſaid at the time of the
+<i>Jews</i> converſion, when re-inſtated in their own
+land, and ſhall be threatened with another remove
+from it, which they will have no reaſon to fear:
+<i>and to Zion, let not thine hands be ſlack</i>; weak, re-
+miſs, hang down thro’ fear of mind, and fainting
+#block b
+of ſpirit; and ſo unfit to meet the enemy, or per-
+form duty; but on the contrary, pluck up a good
+heart, be of good courage, fear not the enemy,
+be vigorous, active and diligent in the perform-
+ance of the ſervice of the Lord, animated by the
+following conſiderations.
+ꝟ. 17. <i>The Lord thy God in the midſt of thee is</i>
+<i>mighty</i>, &c.] Every word carries in it ſomething
+very encouraging to the church and people of God;
+and is an antidote againſt thoſe fears and faintings
+they are ſubject to; Chriſt is <i>in the midſt of</i> them;
+near at hand to ſupport and ſupply them, to aſſiſt
+and ſtrengthen them, to protect and defend them;
+he is not only near by his eſſential preſence, which
+is every where; and by his providential preſence,
+which is concerned with all his creatures; but by
+his gracious preſence, peculiar to his church and
+people; and which gives them unſpeakable joy,
+and is a ſufficient ſecurity from all fears and diſ-
+mayings; ſee <i>Iſ.</i> xli. 10. and he, who is in the
+midſt of them, is the <i>Lord</i>, <i>Jehovah</i>, the being
+of beings, eternal, immutable, and all-ſufficient,
+poſſeſſed of all divine perfections; and their <i>God</i>,
+God in their nature, <i>Immanuel</i> God with us; and
+who is <i>mighty</i>, the Almighty God, the mighty
+Mediator, who has all power in heaven and earth;
+and as man, the man of God’s right-hand, made
+ſtrong for himſelf, and ſo able to ſave his people
+to the uttermoſt; to deliver them out of the hands
+of every enemy; to raiſe up his intereſt when ever
+ſo low, and to maintain and ſupport it; to help
+and aſſiſt his people in every duty and ſervice he
+calls them to: <i>he will ſave</i>; he is as willing to
+ſave, as he is able; he readily undertook in coun-
+cil and covenant to ſave the choſen ones; he came
+in the fulneſs of time to ſeek and to ſave that
+which was loſt; he has wrought out ſalvation for
+them, and ſees that is is applied unto them, and
+will come again to put them into the full poſſeſſion
+of it: he ſaves them freely, fully and everlaſtingly;
+he ſaves them from ſin, ſatan, the law, hell and
+wrath, and every ſpiritual enemy; nor has the
+church of Chriſt any thing to fear from any tem-
+poral enemy; the converted <i>Jews</i> will have no
+reaſon to fear the <i>Turk</i> that will come againſt them
+with a vaſt army; for Chriſt, who will be in the
+midſt of them, and at the head of them, will ſave
+them from him; to which ſalvation this paſſage
+has chiefly a reſpect: <i>he will rejoice over thee with</i>
+<i>joy</i>; with exceeding great joy, not to be conceived
+of, or expreſſed; as a bridegroom rejoiceth over
+his bride: this will be the time of the open mar-
+riage of the Lamb with the <i>Jewiſh</i> church; and
+there will be ſtrong expreſſions of joy on this oc-
+caſion; Chriſt will rejoice over them to do them
+good; and there will be ſuch ſingular inſtances of
+his goodneſs to them, as will abundantly ſhew the
+joy he will have in them: <i>he will reſt in his love</i>;
+continue in his love, without any variation or
+change; nothing ſhall ſeparate from it; it ſhall
+always remain the ſame; he will take up his con-
+tentment and ſatisfaction in it; he will ſolace him-
+ſelf with it; it will be a pleaſing thing to him to
+love his people, and to ſhew it to them; he will
+take the utmoſt complacency and delight in ex-
+preſſing his love by words and deeds unto them:
+#catch or,
+#sig 7
+#notes
+p | {he:פנה} everrit, Druſius, ſo Ben Melech; ſee Gen. xxiv. 31. evacuerit, Cocceius.
+q | A {he:ירא} timuit, ſo Vulg. Lat. non timebis, Pagninus, Piſcator; fore ut non timeas, Junius & Tremellius; hinc non erit quod timeas amplius quicquam mali, Burkius.
+
+#page 632 f636
+#head 632 ZEPHANIAH. Ch. iii. ꝟ. 18—20.
+#block a
+or, as ſome render it, <i>he will be ſilent becauſe of</i>
+<i>his love</i>{r}; and not upbraid them with their ſins;
+or reprove, correct and chaſtize them in his hot
+diſpleaſure; or ſay one word in a way of vindictive
+wrath; and he <i>will make</i> all others <i>ſilent</i>; every
+enemy, or whatever is contrary to them; ſuch is
+his great love to them{s}; he will forgive their ini-
+quities, and cover their ſins, and in love to them
+caſt them behind his back: or, <i>will be dumb</i>{t}; and
+not ſpeak; as ſometimes perſons, when their af-
+fections are ſtrong, and their hearts are filled with
+love at the ſight of one they bear a great regard
+unto, are not able to ſpeak a word. The phraſe
+expreſſes the greatneſs of Chriſt’s love to his peo-
+ple; the ſtrength, fulneſs, and continuance of it:
+words ſeem to be wanted, and more are added:
+<i>he will joy over thee with ſinging</i>; there is a pleo-
+naſm of joy in Chriſt’s heart towards his people,
+and ſo a redundancy in his expreſſion of it; he
+rejoices with joy, and joys with ſinging; which
+ſhows how delighted he is with his people, as they
+are his choſen, redeemed, and called ones; as they
+have his own righteouſneſs upon them, and his
+own grace in them; they are his <i>Hephzibah</i>, in
+whom he delights; his <i>Beulah</i>, to whom he is
+married; and it is his love of complacency and
+delight, which is the ſource of all the grace and
+glory he beſtows upon them; ſee <i>Iſ.</i> lxii. 3, 4, 5.
+<i>Luke</i> xv. 23, 24, 25.
+ꝟ. 18. <i>I will gather them that are ſorrowful for</i>
+<i>the ſolemn aſſembly</i>, &c.] Who are grieved and
+troubled, becauſe they cannot meet at the time and
+place of religious worſhip, or attend the word and
+ordinances of the Lord; either thro’ diſtance of
+place, or infirmity of body; or thro’ the menaces
+and perſecutions of men: and to be prevented the
+uſe of the means of grace upon any account, is a
+great concern of mind to truly gracious ſouls: or
+who are filled with grief and ſorrow, <i>for the ap-</i>
+<i>pointed time</i>{u}; for the time of the <i>Jews</i> deliver-
+ance from their preſent exile, and return to their
+own land, which ſeems to be delayed, and thought
+long; and ſo it may ſeem to ſome of them in di-
+ſtant parts, after they are converted; and for whoſe
+encouragement this is ſaid, that the Lord will in
+his own due time and way gather ſuch out of all
+places where they are, into his church, and among
+his people, to join with them in religious wor-
+ſhip, and partake of all the ordinances and privi-
+leges of his houſe; and alſo gather them into their
+own land, and comfortably ſettle them there: <i>who</i>
+<i>are of thee</i>; belong to the church of Chriſt; or
+however have a right to, and meetneſs for, a place
+in it; are her true and genuine children, being
+born again; and which appears by the taſte they
+have for, and their deſire after, the word and or-
+dinances: <i>to whom the reproach of it was a bur-</i>
+<i>den</i>; it being grievous and burdenſome to them,
+to hear the enemy reproach them with their exile
+and diſperſion; with their diſtance from the place
+of worſhip, and their want of opportunity of at-
+tending to it: this was intolerable, a burden too
+heavy for them; it was like a ſword in their bones,
+when they were aſked, where is your God? and
+where are the ordinances of divine worſhip? and
+#block b
+when will it ever be that you will attend them?
+ſee <i>Pſ.</i> xlii. 1, 2, 3, 10.
+ꝟ. 19. <i>Behold, at that time I will undo all that</i>
+<i>afflict thee</i>, &c.] Or, <i>I will do</i>{w}; their buſineſs
+for them; <i>ſlay</i> them, as the <i>Vulgate Latin</i> verſion;
+and make an entire deſtruction of them, as the
+<i>Targum</i>; bring them to utter ruin. This muſt be
+underſtood of antichriſt, both eaſtern and weſtern,
+the <i>Turk</i> and pope, and all the antichriſtian ſtates
+that have afflicted the <i>Jews</i>, or ſhall attempt to
+diſtreſs them at the time of their converſion; and
+will be fulfilled at the time of the pouring out of
+the ſeven vials of God’s wrath upon them, which
+will iſſue in the entire undoing and ruin of them,
+eſpecially the ſeventh and laſt of them; which,
+when poured out, will clear the world of all the
+enemies of Chriſt, his church, and people; and
+becauſe this will be a wonderful event, and of
+great moment and importance, hence the word,
+<i>behold!</i> is prefixed to it, as exciting attention, as
+well as a note of admiration and aſſeveration: <i>and</i>
+<i>I will ſave her that halteth</i>; that has ſinned, and
+is weak in faith, and cannot walk, at leaſt but
+haltingly; which is like a lame and maimed ſheep,
+of which there is danger of its being left behind
+and loſt; but the Lord here promiſes he’ll take
+care of ſuch, and ſave them from all their ſins,
+and out of the hands of all their enemies; and
+bring them thro’ all difficulties and diſcourage-
+ments into his church, and to their own land;
+they ſhall none of them be loſt, even the meaneſt
+and weakeſt of them, any more than the healthful
+and ſtrong: <i>and gather her that was driven out</i>;
+even every one that was ſcattered abroad in the
+ſeveral nations of the world; ſee the note on <i>Mic.</i>
+iv. 6, 7: <i>and I will get them praiſe and fame in</i>
+<i>every land, where they have been put to ſhame</i>; being
+converted, they ſhall be ſpoke well of every where;
+they ſhall be praiſed for their ingenuous acknow-
+ledgment of their ſins; for their ſincere repentance
+of them; and for their faith in Chriſt, and for
+their ready ſubmiſſion to his goſpel and ordinances;
+and the fame of their converſion ſhall be ſpread
+every where; and they ſhall be in great credit and
+eſteem in all chriſtian countries, where their name
+has been uſed for a taunt, and a proverb; and ſo,
+<i>inſtead of their ſhame</i>, as <i>R. Moſes</i> interprets it,
+they ſhall have glory and honour in all places.
+ꝟ. 20. <i>At that time I will bring you</i> again, <i>even</i>
+<i>in the time that I gather you</i>, &c.] That is, at
+the time that the Lord will gather them in effec-
+tual vocation to himſelf, and to his church, he
+will return them to their own land; and as ſoon
+as the <i>Jews</i> are converted, they’ll not only be
+gathered into chriſtian churches, but will be ga-
+thered together in one body, and appoint them-
+ſelves one head; and will go up out of the ſeveral
+lands wherein they have been diſperſed, and enter
+into their own land, and poſſeſs it; at the ſame
+time they are made partakers of the grace of
+God, they will enjoy all their civil privileges and
+liberties; ſee <i>Hoſ.</i> i. 11: <i>for I will make you a</i>
+<i>name, and a praiſe among all people of the earth</i>;
+this is repeated from the preceding verſe, for the
+confirmation of it; and in connexion with the
+#catch fol-
+#sig 1
+#notes
+r | {he:יחריש באהבתו} ſilebit, V. L. Pagninus, Montanus, Vatablus, Calvin, ſo Ben Melech; tacebit, Munſter, Cocceius.
+s | So Burkius.
+t | Obmuteſcet, ſo ſome in Druſius.
+u | {he:ממועד} propter tempus, <i>ſub.</i> diuturnum exſilii, Vatablus; ex tempore ſtatuto <i>judiciorum pœnarumque</i>, Burkius.
+w | {he:עושה} agam, Tigurine verſion; conficiam, Caſtalio; ego conficiens, Calvin; ego faciens, <i>vel</i> facio, Burkius.
+
+#page 633 f637
+#head Ch. iii. ꝟ. 20. ZEPHANIAH. 633
+#block a
+following clauſe, to ſhew when it will be: <i>when</i>
+<i>I turn back your captivity before your eyes, ſaith the</i>
+<i>Lord</i>; or <i>captivities</i>{x}; meaning not the ſeveral
+captivities of the kings of <i>Judah</i> in <i>Babylon</i>, as
+of <i>Manaſſeh</i>, <i>Jehoiakim</i>, <i>Jechoniah</i>, and <i>Zedekiah</i>;
+but the two-fold captivity of this people, literal
+and ſpiritual; their preſent outward exile from
+their own land, captivity and diſperſion among
+the nations; and their ſpiritual captivity or bon-
+dage, to ſin, ſatan, the law, and the traditions of
+their elders; from both which they will be de-
+#block b
+livered at one and the ſame time; and which will
+be notorious and manifeſt; what their eyes will
+ſee with pleaſure and admiration; and which may
+be depended upon will be done, ſince the Lord
+has ſaid it, whoſe purpoſes, promiſes and prophe-
+cies never fail of their accompliſhment: he is God
+omniſcient, and knows with certainty what will
+be done; he is God omnipotent, and can and will
+do, whatever he has determined, promiſed, or ſaid
+ſhould be done.
+#catch HAGGAI.
+#sig Vol. II. N°. 42. 7 X
+#notes
+x | {he:את שבותיכם} captivitates veſtras, Pagninus, Montanus, Calvin, Druſius.
