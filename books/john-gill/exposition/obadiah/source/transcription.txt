@@ -1,0 +1,1141 @@
+# Obadiah, John Gill’s Exposition. The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 500-507. As printed.
+# Format as jude/orig.final.txt: #page <printed> <frame>; #head/#sig/#catch = furniture; #block h|a|b; printed lines; {x} = note marker;
+# #notes = one note per line 'x | text'; long s as printed (ſ); italics marked <i>..</i>; #dropcap X before the line a drop cap begins;
+
+#page 500 f504
+#head [ 500 ]
+#block h
+O B A D I A H.
+#block a
+#dropcap T
+THE title of this book, in the <i>Hebrew</i> co-
+pies, is uſually <i>Sepher Obadiah</i>, the book
+of <i>Obadiah</i>: the <i>Vulgate Latin</i> verſion calls
+it, the prophecy of <i>Obadiah</i>; and ſo the <i>Arabic</i>
+verſion: and in the <i>Syriac</i> verſion it is, the pro-
+phecy of the prophet <i>Obadiah.</i> His name ſignifies,
+a <i>ſervant</i> or <i>worſhipper of the Lord.</i> Who he was,
+what his parentage, and in what age he lived, are
+things uncertain. The <i>Seder Olam Zuta</i>{a} places
+him in the reign of <i>Jehoſhaphat</i>; and he is thought
+by ſome to be that <i>Obadiah</i>, that was one of the
+princes he ſent to teach the people, 2 <i>Chron.</i> xvii.
+7. The ancient <i>Jewiſh Rabbins</i> take him to be the
+ſame with him that lived in the times of <i>Ahab</i>, and
+in his court, who hid the prophets by fifty in a
+cave, and fed them, 1 <i>Kings</i> xviii. 3, 4. to which
+<i>Aben Ezra</i> objects, becauſe he is not called a pro-
+phet, only one that feared the Lord; whereas to
+be a prophet, is ſomething greater. They alſo ſay
+he was an <i>Edomite</i> by birth, but was proſelyted to
+the <i>Jewiſh</i> religion, and ſo a fit perſon to be em-
+ployed in propheſying againſt <i>Edom</i>; and it is a
+tradition with them, that his widow is the woman
+whoſe cruiſe of oil <i>Eliſha</i> multiplied, 2 <i>Kings</i> iv. 1.
+Some have been of opinion, that he was the cap-
+tain of the third fifty, whoſe life <i>Elijah</i> ſpared in
+the times of <i>Ahaziah</i>; and who upon that left the
+king’s ſervice, and followed the prophet, and be-
+came a diſciple of his; ſo <i>Pſeudo-Epiphanius</i>{b}, and
+<i>Iſidorus Hiſpalenſis</i>{c}; who ſay, that he was of <i>Sy-</i>
+<i>chem</i>, a city of <i>Samaria</i>, and of the field of <i>Betha-</i>
+<i>chamar</i>, or <i>Bethaccaron.</i> Others would have him
+to be one of the overſeers of the workmen in the
+houſe of the Lord, in the times of <i>Joſiah</i>, 2 <i>Chron.</i>
+xxxiv. 12. to which Mr. <i>Lively</i>{d} inclines; though
+others, going according to the order of the books
+in the canon of ſcripture, which is not to be de-
+pended on, place him earlier, and make him cotem-
+#block b
+porary with <i>Hoſea</i>, <i>Joel</i>, and <i>Amos</i>, as <i>Grotius</i>{e}, <i>Hue-</i>
+<i>tius</i>{f}, and <i>Lightfoot</i>{g}: but he ſeems rather to be
+cotemporary with <i>Jeremiah</i> and <i>Ezekiel</i>, with whoſe
+prophecies this agrees, as may be obſerved by
+comparing it with <i>Jer.</i> xlix. and <i>Ezek.</i> xxv. and
+to have lived and propheſied after the deſtruction
+of <i>Jeruſalem</i> by the <i>Chaldeans</i>; in which the <i>Edom-</i>
+<i>ites</i>, againſt whom he propheſies, had a concern;
+ſee ꝟ. 11, 12, 13, 14. <i>Pſ.</i> cxxxvii. 7. though Dr.
+<i>Lightfoot</i> thinks theſe prophecies refer either to the
+ſacking of <i>Jeruſalem</i> by <i>Shiſhak</i> king of <i>Egypt</i>,
+1 <i>Kings</i> xiv. 25. or by the <i>Philiſtines</i> and <i>Arabians</i>,
+2 <i>Chron.</i> xxi. 16, 17. or by <i>Joaſh</i> king of <i>Iſrael</i>,
+2 <i>Chron.</i> xxv. 21. ſo that upon the whole, it is
+not certain; and as <i>Aben Ezra</i> and <i>Kimchi</i> own,
+it is not known, in what age this prophet lived:
+Biſhop <i>Uſher</i>{h} places his prophecy in the 12th year
+of <i>Jeconiah</i>’s captivity. However, there is no doubt
+to be made of the authenticity of the prophecy; as
+may be concluded, not only from the title of it,
+and the ſolemn manner in which it begins; but
+from the matter of it, and the accompliſhment of
+what is contained in it; as well as from the teſti-
+mony borne to it in the New Teſtament, in which
+not only the book of the minor prophets, in which
+this ſtands, is quoted, <i>Acts</i> vii. 42. but a paſſage
+in it, ꝟ. 8. is referred to in 1 <i>Cor.</i> i. 19. as is
+thought by ſome learned men. I have only to ob-
+ſerve, that according to <i>Pſeudo-Epiphanius</i>{i}, he
+died in <i>Bethachamar</i>, where he is ſaid to be born,
+and was buried in the ſepulchre of his anceſtors;
+but, according to <i>Jerom</i>{k} and <i>Iſidore</i>{l}, his ſepul-
+chre is in <i>Sebaſte</i> or <i>Samaria</i>; which remained to
+the times of <i>Jerom</i>, near thoſe of the prophet <i>Eliſha</i>
+and <i>John</i> the <i>Baptiſt.</i> Monſieur <i>Thevenot</i>{m} ſays,
+that <i>John Baptiſt</i> here lies buried, between the pro-
+phets <i>Eliſha</i> and <i>Abdias.</i>
+#block a
+#dropcap T
+THIS prophecy of <i>Obadiah</i> is the leaſt of the
+minor prophets, conſiſting but of one chap-
+ter; the ſubject of it is <i>Edom</i>, whoſe deſtruction
+is foretold, and is to be conſidered as a type of
+the enemies of Chriſt and his kingdom, and eſpe-
+cially of the <i>Roman</i> antichriſt. After the preface,
+the rumour of war, and preparation for it, which
+would iſſue in the ruin of <i>Edom</i>, are obſerved, ꝟ.
+1, 2. becauſe of their pride, confidence, and ſecu-
+rity, ꝟ. 3, 4. which ſhould be complete and en-
+tire, ꝟ. 5, 6. notwithſtanding their allies, who
+would deceive them; and the wiſdom of their wiſe
+men, which ſhould be deſtroyed; and the ſtrength
+of their mighty men, who would be diſmayed,
+ꝟ. 7, 8, 9. and this ſhould come upon them, chiefly
+becauſe of their ill-uſage of the <i>Jews</i> at the time
+of <i>Jeruſalem</i>’s deſtruction, which is enlarged upon,
+ꝟ. 10, 11, 12, 13, 14. and this would be, when
+#block b
+all the nations round about them would be de-
+ſtroyed, ꝟ. 15, 16. and then deliverance is pro-
+miſed to the <i>Jews</i>, who ſhould not only enjoy their
+own poſſeſſions, but the land of the <i>Edomites</i>, waſted
+by them, ꝟ. 17, 18, 19, 20. and the book is con-
+cluded with a glorious prophecy of the kingdom
+of the Meſſiah, ꝟ. 21.
+ꝟ. 1. <i>The viſion of Obadiah</i>, &c.] Or the pro-
+phecy, as the <i>Targum</i>; which was delivered unto
+him by the Lord in a viſion; it was not what
+he fanſied or dreamed of, but what he ſaw, what
+he had a clear diſcovery and revelation of made
+unto his mind; hence prophets are ſometimes called
+<i>ſeers.</i> This was a ſingle prophecy; tho’ ſome-
+times a book, conſiſting of various prophecies, is
+called a viſion; as the prophecies of <i>Iſaiah</i>, are
+called the viſion of <i>Iſaiah</i>, ch. i. 1. <i>Thus ſaith the</i>
+#catch <i>Lord</i>
+#sig 2
+#notes
+a | P. 103.
+b | De Prophet. vit. c. 15.
+c | De vita & mort. Sanct. c. 44.
+d | In loc.
+e | In loc.
+f | Demonſtrat. Evangel. Prop. 4. p. 290.
+g | Works, vol. i. p. 96.
+h | Annales Vet. Teſt. A. M. 3417.
+i | Ut ſupra.
+k | Comment. in loc. & in Epitaph. Paulæ, fol. 59. M.
+l | Ut ſupra.
+m | Travels, part 1. B. 1. ch. 56. p. 216.
+
+#page 501 f505
+#head Ver. 2—5. <i>O B A D I A H.</i> 501
+#block a
+<i>Lord God, concerning Edom</i>; by the mouth of this
+prophet, who was divinely inſpired by him; for
+<i>Obadiah</i> ſaid not what follows of himſelf, but in
+the name of the Lord; and is a proof of the di-
+vine authority of this book; the ſubject-matter of
+which is <i>Edom</i> or <i>Idumea</i>, as in the <i>Septuagint</i> ver-
+ſion; a neighbouring country to the <i>Jews</i>, and
+very troubleſome to them, being their implacable
+enemies, tho’ their brethren; and were a type of
+the enemies of the chriſtian church, thoſe falſe
+brethren, the antichriſtian ſtates; and particularly
+the head of them, the <i>Romiſh</i> antichriſt, whoſe pic-
+ture is here drawn, and whoſe deſtruction is pro-
+pheſied of, under the name of <i>Edom</i>; for what has
+been literally fulfilled in <i>Idumea</i>, will be myſtically
+accompliſhed in antichriſt. The <i>Jews</i> generally
+underſtand by <i>Edom</i>, <i>Rome</i>, and the chriſtians in
+general; which, if applied only to the antichriſtians,
+is not amiſs. <i>We have heard a rumour from the</i>
+<i>Lord</i>; or <i>a report</i>{n}; a meſſage from him, brought
+by the Spirit of God, as a Spirit of prophecy;
+that is, I <i>Obadiah</i>, and <i>Jeremiah</i>, and other pro-
+phets, as <i>Iſaiah</i> and <i>Amos</i>, who have had orders to
+propheſy againſt <i>Edom</i>; ſee <i>Jer.</i> xlix. 14. ſo the
+angels, or goſpel-miniſters, will have a rumour or
+meſſage concerning the fall of antichriſt, <i>Rev.</i> xiv.
+6, 7, 8, 9: <i>and an embaſſador is ſent among the hea-</i>
+<i>then</i>; either by the Lord, as <i>Jeremiah</i> the prophet,
+according to ſome; or an angel, as others; or an
+impulſe upon the minds of the <i>Chaldeans</i>, ſtirring
+them up to war againſt the <i>Edomites</i>: or elſe by
+<i>Nebuchadnezzar</i> to the nations in alliance with him,
+to join him in his expedition againſt them; or a he-
+rald ſent by him to his own people, to ſummon
+them together to this war, and to encourage them
+in it: <i>ariſe ye, and let us riſe up in battel againſt</i>
+<i>her</i>; come up from all parts, join together, and
+invade the land of <i>Idumea</i>, and give battel to
+the inhabitants of it, and deſtroy them; ſo
+the kings of the earth will ſtir up one another to
+hate the whore of <i>Rome</i>, and make her deſolate,
+<i>Rom.</i> xvii. 16.
+ꝟ. 2. <i>Behold, I have made thee ſmall among the</i>
+<i>heathen</i>, &c.] Or <i>a little one</i>, or <i>thing</i>{o}; their num-
+ber few, and their country not large, as <i>Aben Ezra</i>,
+eſpecially in compariſon of other nations; and there-
+fore had no reaſon to be ſo proud, inſolent, and ſe-
+cure, as they are afterwards ſaid to be: or rather,
+<i>I will make thee</i>; the paſt for the future, after the
+prophetic manner, as <i>Kimchi</i>; that is, weak and
+feeble, as the <i>Targum</i>; reduce their numbers, de-
+ſtroy their towns and cities, and bring them into a
+low and miſerable condition: or the ſenſe is, that
+he would make them look little, mean, and abject
+in the ſight of their enemies; who would conclude
+upon a view of them, that they ſhould have no
+trouble in ſubduing them, and therefore ſhould at-
+tack them without fear, and as ſure of ſucceſs:
+<i>thou art greatly deſpiſed</i>; in the eyes of the nations
+round about; by their enemies, who looked upon
+them with contempt, becauſe of the ſmalneſs of
+their number, their defenceleſs ſtate, and want of
+ſtrength to ſupport and defend themſelves; ſee <i>Jer.</i>
+xlix. 15. and ſo the pope of <i>Rome</i> is little and de-
+ſpicable in the eyes of the monarchs of the earth;
+and the antichriſtian <i>Edom</i> will be more ſo at the
+time of its general ruin.
+ꝟ. 3. <i>The pride of thine heart hath deceived thee</i>,
+&c.] The <i>Edomites</i> were proud of their wealth and
+#block b
+riches, which they had by robberies amaſſed toge-
+ther; and of their military ſkill and courage, and
+of their friends and allies; and eſpecially of their
+fortreſſes and faſtneſſes, both natural and artificial;
+and therefore thought themſelves ſecure, and that
+no enemy could come at them to hurt them, and
+this deceived them: <i>thou that dwelleſt in the clefts</i>
+<i>of the rock</i>; their country was called <i>Arabia Petræa</i>,
+the rocky; and their metropolis, <i>Petra</i>, the rock:
+<i>Jerom</i> ſays, that they that inhabited the ſouthern part
+of the country, dwelt in caves cut out of the rock,
+to ſkreen them from the heat of the ſun: or, <i>thou</i>
+<i>that dwelleſt in the circumferences of the rock</i>{p}; round
+about it, on the top of it, in a tower built there,
+as <i>Kimchi</i> and <i>Ben Melech: Aben Ezra</i> thinks that
+<i>caph</i>, the note of ſimilitude, is wanting; and that
+the ſenſe is, thou thoughteſt that mount <i>Seir</i> could
+ſecure thee, as they that dwell in the clefts of a
+rock: <i>whoſe habitation is high</i>; upon high rocks
+and mountains, ſuch as mount <i>Seir</i> was, where
+<i>Eſau</i> dwelt, and his poſterity after him. The <i>Tar-</i>
+<i>gum</i> is, “thou art like to an eagle that dwells in
+“the clefts of the rock, whoſe habitation is in
+“an high place;” this they were proud of, think-
+ing themſelves ſafe, which deceived them; hence it
+follows: <i>that ſaith in thine heart, who ſhall bring</i>
+<i>me down to the ground?</i> what enemy ever ſo war-
+like and powerful, will venture to invade my land,
+or beſiege me in my ſtrong-hold? or if he ſhould,
+he can never take it, or take me from thence, con-
+quer, and ſubdue me. Of the pride, confidence,
+and ſecurity of myſtical <i>Edom</i> or antichriſt, ſee
+<i>Rev.</i> xviii. 7.
+ꝟ. 4. <i>Tho’ thou exalteſt</i> thyſelf <i>as the eagle</i>, &c.]
+That ſoars aloft, flies on high, even out of ſight,
+higher than any other bird does: or, <i>exalteſt thy ha-</i>
+<i>bitation</i>; and makeſt it as high as the eagle’s neſt;
+ſee <i>Jer.</i> xlix. 16: <i>and tho’ thou ſet thy neſt among</i>
+<i>the ſtars</i>; even higher than the eagle’s; an hyper-
+bolical expreſſion, ſuppoſing that which never was
+or can be done; yet if it was poſſible, would not
+ſecure from danger: or ſhould their caſtles and
+fortreſſes be built upon the top of the higheſt
+mountains, which ſeem to reach the heavens, and
+be among the ſtars: <i>thence will I bring thee down</i>,
+<i>ſaith the Lord</i>; this is ſaid in anſwer to the queſtion
+put, or bold challenge made, in the preceding verſe;
+if men cannot do it, God will; and if he employs
+inſtruments to effect it, it ſhall be done by them;
+all ſeeming difficulties are eaſily ſurmounted by an
+omnipotent Being; what are the heights of moun-
+tains, or the ſtrength of fortreſſes, to him? thus
+the whore of <i>Rome</i> ſits upon ſeven mountains, and
+myſtical <i>Babylon</i> reigns over the kings of the earth;
+yet ſhall be thrown down and found no more, for
+the Lord is ſtrong that judgeth her, <i>Rev.</i> xvii. 9,
+18. and xviii. 8, 21.
+ꝟ. 5. <i>If thieves came to thee, if robbers by night</i>,
+&c.] Whether the one came by day, and the other
+by night, or both by night, the ſame being meant
+by different words, whoſe intent is to plunder and
+ſteal, and carry off what they can; thy condition
+would not be worſe, nor ſo bad as now it is: for
+<i>how art thou cut off?</i> from being a nation, wholly
+deſtroyed; thy people killed, or carried captive;
+thy fortreſſes demoliſhed, towns and cities levelled
+with the ground, and all thy wealth and ſubſtance
+carried off, and nothing left: theſe are either the
+words of God, or of the prophet, ſetting forth
+#catch their
+#sig Vol. II. N°. 38. 6 I
+#notes
+n | {he:שמועה} auditum, V. L. Pagninus, Montanus.
+o | {he:קטן} parvulum, V. L.
+p | {he:בחגוי םלע} in gyris, ſive circuitionibus petræ, ſo ſome in Vatablus.
+
+#page 502 f506
+#head 502 <i>O B A D I A H.</i> Ver. 6—9.
+#block a
+their utter ruin, as if it was already; or of the
+nations round about, wondring at their ſudden de-
+ſtruction. Some render it, <i>how ſilent art thou</i>{q}?
+that is, under all theſe calamities: or, <i>how art</i>
+<i>thou aſleep?</i> or <i>ſtupified?</i> as the <i>Targum</i> and <i>Jar-</i>
+<i>chi</i>; not to be upon thy guard againſt the incur-
+ſions of the enemy, but careleſs, ſecure and ſtupid,
+and now ſtripped of every thing: had common
+thieves and robbers broke in upon thee, <i>would they</i>
+<i>not have ſtolen till they had enough?</i> as much as
+they came for, or could carry off; they ſeldom
+ſtrip an houſe into which they enter of every thing
+in it; they come for ſome particular things, and
+meeting with them, they go off, and leave the
+reſt: <i>if the grape-gatherers come to thee, would they</i>
+<i>not leave</i> ſome <i>grapes?</i> that is, if men ſhould come
+into thy vineyards, and gather the grapes, and
+carry them off by force or ſtealth, would they
+take them all away? doubtleſs they would leave
+ſome behind; ſome would be hid under the boughs,
+and be left unobſerved by them: or the alluſion is
+to gatherers of grapes, who gather them for the
+owners, and at their direction, who were wont to
+leave ſome cluſters for the poor to glean after them;
+but in the caſe of <i>Edom</i> ’tis ſuggeſted that nothing
+ſhould be left, all ſhould be clean carried off; the
+deſtruction would be complete and entire. The
+<i>Targum</i> is, “if ſpoilers as grape-gatherers ſhould
+“come unto thee,” <i>&c.</i> ſee <i>Jer.</i> xlix. 9.
+ꝟ. 6. <i>How are</i> the things <i>of Eſau ſearched out?</i>
+&c.] Or how are the <i>Eſauites</i>, the poſterity of
+<i>Eſau</i>, ſought out? tho’ they dwelt in the clefts of
+the rocks, and hid themſelves in caves and dens,
+yet their enemies ſearched them, and found them,
+and plucked them out from thence, ſo that none
+eſcaped: how <i>are his hid things ſought up?</i> his
+riches, wealth and treaſure, hid in fortreſſes, in
+rocks and caves, where they were thought to be
+ſafe, and judged inacceſſible; or that an enemy
+would not have ventured in ſearch of them there;
+and yet theſe ſhould be ſought after, and found
+by the greedy, and diligent, and venturous ſol-
+dier, and carried off; which was the caſe of the
+<i>Edomites</i> by the <i>Chaldeans</i>, and will be of the anti-
+chriſtian ſtates by the kings of the earth, <i>Rev.</i>
+xvii. 16. ſee <i>Jer.</i> xlix. 10.
+ꝟ. 7. <i>All the men of thy confederacy have brought</i>
+<i>thee even to the border</i>, &c.] Or <i>of thy covenant</i>{r};
+that are in league with thee; thine allies, even all
+of them, prove treacherous to thee, in whom thou
+truſtedſt; when they ſent their embaſſadors to
+them, they received them kindly, promiſed great
+things to them, diſmiſſed them honourably, ac-
+companied them to the borders of their country,
+but never ſtood to their engagements: or thoſe
+allies came and joined their forces with the <i>Edom-</i>
+<i>ites</i>, and went out with them to meet the enemy,
+as if they would fight with them, and for them;
+but when they came to the border of the land they
+left them, and departed into their own country;
+or went over to the enemy; or theſe confederates
+were the inſtruments of expelling them out of their
+own land, and ſending them to the border of it,
+and carrying them captive; or they followed them
+to the border of the land, when they were carried
+captive, as if they lamented their caſe, when they
+were aſſiſting to the enemy, as <i>Kimchi</i>; ſo deceit-
+ful were they. The <i>Targum</i> is to the ſame pur-
+poſe, “from the border all thy confederates car-
+#block b
+“ried thee captive{s}:” <i>the men that were at peace</i>
+<i>with thee, have deceived thee</i>, and <i>prevailed againſt</i>
+<i>thee</i>; outwitted them in their treaties of peace, and
+got the advantage of them; or they proved trea-
+cherous to them, and joined the enemy againſt
+them; or they perſuaded them to declare them-
+ſelves enemies to the <i>Chaldeans</i>, which proved their
+ruin; and ſo they prevailed againſt them: they
+that eat <i>thy bread</i>; ſo the <i>Targum</i> and <i>Kimchi</i> ſup-
+ply it; or it may be ſupplied from the preceding
+clauſe, <i>the men of thy bread</i>; who received ſub-
+ſidies from them, were maintained by them, and
+quartered among them: <i>have laid a wound under</i>
+<i>thee</i>; inſtead of ſupporting them, ſecretly did that
+which was wounding to them. The word ſigni-
+fies both a wound and a plaſter; they pretended
+to lay a plaſter to heal, but made a wound; or
+made the wound worſe. The <i>Targum</i> is, “they
+“laid a ſtumbling-block under thee;” at which
+they ſtumbled and fell: or ſnares, as the <i>Vulgate</i>
+<i>Latin</i> verſion, whereby they brought them to ruin:
+there is <i>none underſtanding in him</i>; in <i>Eſau</i>, or the
+<i>Edomites</i>; they were ſo ſtupid, that they could not
+ſee into the deſigns of their pretended friends, and
+prevent the execution of them, and their ill ef-
+fects.
+ꝟ. 8. <i>Shall I not in that day, ſaith the Lord, even</i>
+<i>deſtroy the wiſe men out of Edom?</i> &c.] When
+they ſhall be invaded by the enemy, and trea-
+cherouſly dealt with by their allies; ſo that there
+ſhall be no wiſe counſellors at court to give advice
+what proper methods ſhould be taken at ſuch a
+ſeaſon; they ſhould either be taken off by death,
+or their wiſdom ſhould be turned into folly, and
+they be rendered incapable of giving right coun-
+ſel: <i>and underſtanding out of the mount of Eſau?</i>
+that is, men of underſtanding, as the <i>Targum</i>,
+ſhould be deſtroyed out of <i>Edom</i> or <i>Idumea</i>, which
+was a mountainous country; ſuch as were well
+verſed in politics, or underſtood military affairs,
+and how to conduct at ſuch a critical time; to
+form ſchemes, and concert meaſures, and wiſely
+put them in execution; and to be deprived of all
+ſuch muſt be a great loſs at ſuch a time, and
+add to their diſtreſs and calamity; ſee <i>Jer.</i>
+xlix. 7.
+ꝟ. 9. <i>And thy mighty men, O Teman, ſhall be diſ-</i>
+<i>mayed</i>, &c.] <i>Teman</i> was one part of the country
+of <i>Edom</i>, ſo called from <i>Teman</i> a ſon of <i>Eliphaz</i>,
+and grandſon of <i>Eſau, Gen.</i> xxxvi. 11. and which
+it ſeems had been famous for men of might and
+courage: it abounded with brave officers, and
+courageous ſoldiers, who ſhould now be quite diſ-
+pirited, and have no heart to go out againſt the
+enemy; and inſtead of defending their country,
+ſhould throw away their arms, and run away in a
+fright. The <i>Targum</i> and <i>Vulgate Latin</i> verſion ren-
+der it, “thy mighty men that inhabit the ſouth;”
+or are on the ſouth, the ſouthern part of <i>Edom</i>,
+and ſo lay fartheſt off from the <i>Chaldeans</i>, who
+came from the north; yet theſe ſhould be at once
+intimidated upon the rumour of their approach
+and invaſion: <i>that every one of the mount of Eſau</i>
+<i>may be cut off by ſlaughter</i>; that ſo there might be
+none to reſiſt and ſtop the enemy, or defend their
+country; but that all might fall by the ſword of
+the enemy, and none be left, even every mighty
+man, as <i>Jarchi</i> interprets it, thro’ the greatneſs of
+the ſlaughter that ſhould be made.
+#catch ꝟ. 10.
+#notes
+q | {he:איךְ נדמיתה} quomodo redactus es in ſilentium? Calvin; quomodo ſiles? ſome in Tarnovius, ſo Syr.
+r | {he:אנשי בריתך} viri fœderis tui, Vulg. Lat. Montanus, Vatablus, Burkius.
+s | So R. Sol. Urbin. Ohel Moed, fol. 51. 2. and 52. 1.
+
+#page 503 f507
+#head Ver. 10—14. <i>O B A D I A H.</i> 503
+#block a
+ꝟ. 10. <i>For thy violence againſt thy brother Jacob</i>,
+&c.] Which is aggravated by being againſt <i>Ja-</i>
+<i>cob</i>, an honeſt, plain-hearted man, and whom the
+Lord loved; his brother, his own brother, a twin-
+brother, yea his only brother; yet this is to be
+underſtood, not ſo much of the violence of <i>Eſau</i>
+againſt <i>Jacob</i> perſonally, tho’ there is an alluſion
+to that; as of the violence of the poſterity of the
+one againſt the poſterity of the other; and not
+ſingly of the violence ſhewn at the deſtruction of
+<i>Jeruſalem</i>, but in general of the anger they bore,
+the wrath they ſhewed, and the injuries they did
+to their brethren the <i>Jews</i>, on all occaſions, when-
+ever they had an opportunity, of which the follow-
+ing is a notorious inſtance; and for which more
+eſpecially, as well as for the above things, they
+are threatened with ruin: <i>ſhame ſhall cover thee</i>;
+as a garment; they ſhall be filled with bluſhing,
+and covered with confuſion, when convicted of
+their ſin, and puniſhed for it: <i>and thou ſhalt be</i>
+<i>cut off for ever</i>; from being a nation; either by
+<i>Nebuchadnezzar</i>; or in the times of the <i>Maccabees</i>
+by <i>Hyrcanus</i>, when they were ſubdued by the <i>Jews</i>,
+and were incorporated among them, and never ſince
+was a ſeparate people or kingdom.
+ꝟ. 11. <i>In the day thou ſtoodſt on the other ſide</i>,
+&c.] Aloof off, as a ſpectator of the ruin of
+<i>Jeruſalem</i>, and that with delight and pleaſure;
+when they ſhould, as brethren and neighbours, have
+aſſiſted againſt the common enemy; but inſtead of
+this they ſtood at a diſtance; or they went over to
+the other ſide, and joined the enemy, and ſtood in
+oppoſition to their brethren the <i>Jews: in the day</i>
+<i>that the ſtrangers carried away captive his forces</i>;
+that is, at the time that the <i>Chaldeans</i> took <i>Jeru-</i>
+<i>ſalem</i>, and carried captive as many of the forces
+of the <i>Jews</i> as fell into their hands; or when “the
+“people ſpoiled his ſubſtance,” as the <i>Targum</i>;
+plundered the city of all its wealth and riches: <i>and</i>
+<i>foreigners entered into his gates</i>; the gates of their
+cities, particularly <i>Jeruſalem</i>; even ſuch who came
+from a far country, the <i>Babylonians</i>, who were
+aliens and ſtrangers from the commonwealth of
+<i>Iſrael</i>; whereas the <i>Edomites</i> were their near neigh-
+bours, and allied to them by blood, tho’ not of
+the ſame religion; and by whom they helped a-
+gainſt a foreign enemy, inſtead of being uſed by
+them as they were: <i>and caſt lots upon Jeruſalem</i>;
+either to know when they ſhould make their attack
+upon it; or elſe having taken it, the generals of
+the <i>Chaldean</i> army caſt lots upon the captives to
+divide them among them, ſo <i>Kimchi</i>; ſee <i>Joel</i> iii. 3.
+<i>Nah.</i> iii. 10. or rather, the ſoldiers caſt lots for
+the diviſion of the plunder of the city, as was
+uſual at ſuch times: <i>even thou</i> waſt <i>as one of them</i>;
+the <i>Edomites</i> joined the <i>Chaldeans</i>, entered into the
+city with them, ſhewed as much wrath, ſpite and
+malice as they did, and were as buſy in dividing
+the ſpoil. So <i>Aben Ezra</i> interprets theſe and the
+following verſes of the deſtruction of the city and
+temple of <i>Jeruſalem</i> by <i>Nebuchadnezzar</i>; but <i>Kim-</i>
+<i>chi</i> expounds them of the deſtruction of them by
+the <i>Romans</i>, at which he ſuppoſes many <i>Edomites</i>
+to be preſent, and rejoiced at it: could this be ſup-
+ported, the connexion would be more clear and
+cloſe between theſe words and thoſe that follow,
+which reſpect the goſpel-diſpenſation, beginning at
+#block b
+ꝟ. 17. but the <i>Edomites</i> were not in being then;
+and that there were many of them in the <i>Roman</i>
+army, and that <i>Titus</i> himſelf was one, is all fa-
+bulous.
+ꝟ. 12. <i>But thou ſhouldſt not have looked on the</i>
+<i>day of thy brother</i>, &c.] The day of his cala-
+mity, diſtreſs and deſtruction, as afterwards ex-
+plained; that is, with delight and ſatisfaction, as
+pleaſed with it, and rejoicing at it; but rather
+ſhould have grieved and mourned, and as fearing
+their turn would be next: or, <i>do not look</i>{t}; ſo
+ſome read it in the imperative, and in like manner
+all the following clauſes: <i>in the day that he became</i>
+<i>a ſtranger</i>; were carried into a ſtrange country,
+and became ſtrangers to their own: or, <i>in the</i>
+<i>day of his alienation</i>{u}; from their country, city,
+houſes, and the houſe and worſhip of God; and
+when ſtrange, ſurprizing and unheard of things
+were done unto them, and among them: <i>neither</i>
+<i>ſhouldſt thou have rejoiced over the children of Judah</i>
+<i>in the day of their deſtruction</i>; the deſtruction of
+the <i>Jews</i>, of the two tribes of <i>Judah</i> and <i>Benja-</i>
+<i>min</i>, by the <i>Chaldeans</i>: this explains what is meant
+by the <i>Edomites</i> looking upon the day of the ca-
+lamity of the <i>Jews</i>, that it was with pleaſure and
+complacency, having had a good-will to have de-
+ſtroyed them themſelves, but it was not in the
+power of their hands; and now being done by a
+foreign enemy, they could not forbear expreſſing
+their joy on that occaſion, which was very cruel
+and brutal; and this alſo ſhews that <i>Obadiah</i> pro-
+pheſied after the deſtruction of <i>Jeruſalem</i> by <i>Nebu-</i>
+<i>chadnezzar: neither ſhouldſt thou have ſpoken proudly</i>
+<i>in the day of diſtreſs</i>; or <i>magnified thy mouth</i>{w};
+opened it wide in virulent ſcoffing, and inſulting
+language; ſaying with the greateſt fervour and
+vehemence, and as loud as it could be ſaid, <i>raſe</i>
+<i>it, raſe it to the foundation thereof, Pſ.</i> cxxxvii. 7.
+ꝟ. 13. <i>Thou ſhouldſt not have entered into the gate</i>
+<i>of my people in the day of their calamity</i>, &c.] Or
+<i>gates</i>, as the <i>Targum</i>; the gates of any of their
+cities, and particularly thoſe of <i>Jeruſalem</i>; into
+which the <i>Edomites</i> entered along with the <i>Chal-</i>
+<i>deans</i>, exulting over the <i>Jews</i>, and inſulting them,
+and joining with the enemy in diſtreſſing and plun-
+dering them: <i>yea thou ſhouldſt not have looked on</i>
+<i>their affliction in the day of their calamity</i>; which is
+repeated, as being exceeding cruel and inhuman,
+and what was highly reſented by the Lord; that
+inſtead of looking upon the affliction of his people
+and their brethren with an eye of pity and com-
+paſſion, they looked upon it with the utmoſt plea-
+ſure and delight: <i>nor laid</i> hands <i>on their ſubſtance</i>
+<i>in the day of their calamity</i>; or <i>on their forces</i>{x};
+they laid violent hands on their armed men, and
+either killed or took them captive; and they laid
+hands on their goods, their wealth and riches, and
+made a ſpoil of them. The phraſe, <i>in the day of</i>
+<i>their calamity</i>, is three times uſed in this verſe, to
+ſhew the greatneſs of it; and as an aggravation
+of the ſin of the <i>Edomites</i>, in behaving and doing
+as they did at ſuch a time.
+ꝟ. 14. <i>Neither ſhouldſt thou have ſtood in the</i>
+<i>croſs-way</i>, &c.] In a place where two or more
+roads met, to ſtop the <i>Jews</i> that fled, let them
+take which road they would: or, <i>in the breach</i>{y};
+that is, of the walls of the city, <i>to cut off thoſe of</i>
+#catch <i>his</i>
+#sig 3
+#notes
+t | {he:אל הרא} ne aſpicias, Junius & Tremellius; ne aſpicito, Piſcator; ne ſpectes, Cocceius.
+u | {he:ביום נכרו} diem alienationis ejus, Junius & Tremellius, Piſcator, Mercerus; in die alienationis ejus, Calvin, Cocceius, Burkius.
+w | {he:ואל תגדל פיך} & non debebas magnificare os tuum, Pagninus; ne magnifices, Montanus, Junius & Tremellius; ne magnificato, Piſcator; ne magno ore utaris, Cocceius.
+x | {he:בחילו} in exercitum ejus, Druſius; in copias eorum, Caſtalio; in copiam ejus, Cocceius.
+y | {he:על הפרק} in diruptione, Junius & Tremellius, Tarnovius.
+
+#page 504 f508
+#head 504 <i>O B A D I A H.</i> Ver. 15—17.
+#block a
+<i>his that did eſcape</i>; ſuch of the <i>Jews</i> that eſcaped
+the ſword of the <i>Chaldeans</i> in the city, and at-
+tempted to get away thro’ the breaches of the
+walls of it, or that took different roads to make
+their eſcape; theſe were intercepted and ſtopped by
+the <i>Edomites</i>, who poſted themſelves at theſe brea-
+ches, or at places where two or more ways met,
+and cut them off; ſo that thoſe that eſcaped the
+ſword of the enemy fell by theirs; which was ex-
+ceeding barbarous and cruel: <i>neither ſhouldſt thou</i>
+<i>have delivered up thoſe of his that did remain in the</i>
+<i>day of their diſtreſs</i>; or <i>ſhut up</i>{z}; they ſhut them up
+in their houſes, or ſtopped up all the avenues and
+ways by which they might eſcape, even ſuch as
+remained of thoſe that were killed or carried cap-
+tive; theſe falling into the hands of the <i>Edomites</i>,
+ſome they cut off, and others they delivered up into
+the hands of the <i>Chaldeans.</i> Of the joy and re-
+joicing of the myſtical <i>Edomites</i>, the papiſts, thoſe
+falſe brethren and antichriſtians, at the deſtruction
+of the faithful witneſſes and true chriſtians, and
+of their cruelty and inhumanity to them, ſee <i>Rev.</i>
+xi. 7, 8, 9, 10.
+ꝟ. 15. <i>For the day of the Lord is near upon all</i>
+<i>the heathen</i>, &c.] That is, the time was at hand,
+fixed and determined by the Lord, and he had
+ſpoken of by his prophets, when he would puniſh
+all the heathens round about for their ſins; as the
+<i>Egyptians</i>, <i>Philiſtines</i>, <i>Tyrians</i>, <i>Ammonites</i>, <i>Moab-</i>
+<i>ites</i>, and others; and ſo the <i>Edomites</i> among the
+reſt; for this is mentioned for their ſakes, and to
+ſhew that their puniſhment was inevitable, and that
+they could not expect to eſcape in the general ruin;
+ſee <i>Jer.</i> xxv. 17—26. This deſtruction of <i>Edom</i>
+here propheſied of, and of all the heathen, was
+accompliſhed about five years after the deſtruction
+of <i>Jeruſalem</i>, ſo that it might be truly ſaid to be
+near; and ſome time within this ſpace <i>Obadiah</i>
+ſeems to have propheſied; and the day of the
+Lord is not far off upon the <i>Pagans</i>, <i>Mahometans</i>,
+and all the <i>antichriſtian</i> ſtates, when myſtical <i>Edom</i>
+or <i>Rome</i> will be deſtroyed; ſee <i>Rev.</i> xvi. 19. and
+xvii. 14. and xix. 19, 20, 21: <i>as thou haſt done</i>,
+<i>it ſhall be done unto thee, thy reward ſhall return</i>
+<i>upon thine own head</i>; this is particularly directed to
+<i>Edom</i>, upon whom the day of the Lord’s ven-
+geance ſhall come; when he puniſhed the heathens,
+then the <i>Edomites</i> ſhould be retaliated in their own
+way; and as they had rejoiced at the deſtruction
+of the <i>Jews</i>, and had inſulted them in their cala-
+mities, and barbarouſly uſed them, they ſhould be
+treated in like manner; ſee <i>Ezek.</i> xxxv. 15. and
+thus will myſtical <i>Babylon</i>, or the myſtical <i>Edomites</i>
+be dealt with, even after the ſame manner, as they
+have dealt with the truly godly, the faithful pro-
+feſſors of Chriſt, <i>Rev.</i> xviii. 6.
+ꝟ. 16. <i>For as ye have drunk upon my holy moun-</i>
+<i>tain</i>, ſo <i>ſhall all the heathen drink continually</i>, &c.]
+Which is either ſpoken to the <i>Edomites</i>; and the
+ſenſe be, according to the <i>Targum</i>, “as ye have
+“rejoiced at the blow (given unto, or at the ſub-
+“verſion and deſtruction) of the mountain of my
+“holineſs, all people ſhall drink the cup of their
+“vengeance;” or puniſhment; and to the ſame
+ſenſe <i>Jarchi</i> and <i>Japhet</i> interpret it; and ſo <i>Kimchi</i>,
+“as ye have made a feaſt, rejoicing at the deſtruc-
+“tion of my holy mountain, ſo thou and all na-
+“tions ſhall drink of the cup of trembling;” but
+#block b
+<i>Aben Ezra</i> thinks the words are ſpoken to the <i>Iſ-</i>
+<i>raelites</i>, “as ye have drank the cup, ſo ſhall all
+“nations;” the cup of vengeance began with
+them, and ſo went round the nations, according
+to the prophecy in <i>Jer.</i> xxv. 17, 18, <i>&c.</i> for if
+judgment begins at the houſe and people of God,
+it may be expected it will reach to others; where-
+fore <i>Edom</i> had no reaſon to rejoice at the deſtruc-
+tion of the <i>Jews</i>, ſince they might be aſſured by
+that, the ſame would be their caſe ere long; and
+with this difference, that whereas the <i>Jews</i> only
+drank this cup for a while, during the ſeventy
+years captivity, theſe nations, and the <i>Edomites</i>
+among the reſt, ſhould be <i>continually</i> drinking it:
+<i>yea, they ſhall drink, and they ſhall ſwallow down</i>;
+not only drink of the cup, but drink it up; not
+only take it into their mouths, but ſwallow it
+down their throats; not only ſip at it, but <i>ſup</i> it
+<i>up</i>{a}, as it may be rendered. The phraſe denotes
+the fulneſs of their puniſhment, and their utter and
+entire ruin and deſtruction, which the next clauſe
+confirms: <i>and they ſhall be as tho’ they had not</i>
+<i>been</i>; as now are the <i>Philiſtines</i>, <i>Moabites</i>, <i>Ammon-</i>
+<i>ites</i>, and ſo the <i>Edomites</i>; their names are not
+heard of in the world, only as they are read in
+the bible; and thus it ſhall be with myſtical <i>Ba-</i>
+<i>bylon</i> or <i>Edom</i>, it ſhall be thrown down, and found
+no more, <i>Rev.</i> xviii. 21.
+ꝟ. 17. <i>But upon mount Zion ſhall be deliverance</i>,
+&c.] Not only by <i>Cyrus</i>, at the end of the ſe-
+venty years captivity; and by the <i>Maccabees</i> from
+the <i>Idumeans</i>, and other enemies; but by the Meſ-
+ſiah; for not merely temporal deliverance is here
+intended, unleſs as a ſhadow, type and figure; but
+ſpiritual deliverance from the law, ſin, ſatan, the
+world, death, hell, and wrath to come, by Chriſt;
+who is the deliverer that ſhould both come to
+<i>Zion</i>, and out of <i>Zion</i>, and who has wrought the
+above deliverance for <i>Zion</i>, his church and people;
+and where it is preached and proclaimed, and where
+thoſe who are delivered come and dwell: or, <i>upon</i>
+<i>mount Zion ſhall be an eſcape</i>; or, <i>they that eſcape</i>{b};
+the pollutions of the world, the vengeance of di-
+vine juſtice, the curſes of the law, and the damna-
+tion of hell, by fleeing to Chriſt for refuge: <i>and</i>
+<i>there ſhall be holineſs</i>; that is, on mount <i>Zion</i>, on
+the church, which is the holy hill of God, and
+where only holy perſons ſhould dwell; and for
+whomſoever deliverance is wrought out, ſooner or
+later there will be in them holineſs, both of heart
+and life; and indeed without this, complete de-
+liverance and ſalvation, which will be in heaven,
+will not be enjoyed; hence thoſe that are choſen
+to this ſalvation, are choſen thro’ ſanctification of
+the Spirit; and ſuch as are redeemed and delivered
+by Chriſt, are purified to be a peculiar people,
+zealous of good works; and are in conſequence of
+ſuch deliverance and redemption, called with an
+holy calling, and have principles of holineſs implant-
+ed in them, and live holy lives and converſations;
+and ſuch kind of holineſs, as it appeared in <i>Zion</i>,
+in the churches of Chriſt in the firſt times of the
+goſpel, ſo it will be more conſpicuous among them
+in the latter day; ſee <i>Iſ.</i> iv. 3. and lii. 1. <i>Zech.</i>
+xiv. 20, 21. or, <i>there ſhall be an holy one</i>, or <i>thing</i>{c};
+the holy Jeſus, who is holy in both his natures, in
+all his offices, works and words; the Lamb that
+ſhould, and has been ſeen on mount <i>Zion</i>; and
+#catch the
+#sig 2
+#notes
+z | {he:ואל תסגר} neque concludas, Montanus, Mercerus, Tigurine verſion, Tarnovius.
+a | {he:ולעו} & abſorbebunt, Vulg. Lat. Junius & Tremellius, Piſcator; deglutient, Montanus, Mercerus. Guſſetius renders it, abſorbebuntur.
+b | {he:תהיה פליטה} erit evaſio, Vatablus, Piſcator, Mercerus, Liveleus.
+c | {he:והיה קדש} erit ſanctus, V. L. Liveleus, Druſius.
+
+#page 505 f509
+#head Ver. 18. <i>OBADIAH.</i> 505
+#block a
+the holy Spirit of God, who dwells and abides in
+his church, and among his people, to anoint and
+aſſiſt the miniſters of the word; to accompany the
+word with power, and make it ſucceſsful; and to
+ſanctify and comfort the Lord’s people in <i>Zion</i>;
+and there are the holy word of God, the doctrines
+of grace according to godlineſs preached, and the
+ſacred ordinances of baptiſm and the Lord’s ſup-
+per adminiſtred. The <i>Targum</i> is, “and they ſhall
+“be holy;” the Lord’s people: and ſo <i>Kimchi</i>
+interprets it of <i>Iſrael</i> being holy to the Lord. <i>And</i>
+<i>the houſe of Jacob ſhall poſſeſs their poſſeſſions</i>; that
+is, either the <i>Iſraelites</i> ſhall poſſeſs the poſſeſſions
+of the heathens, particularly of the <i>Edomites</i>; ſo
+the <i>Targum</i>, “and they of the houſe of <i>Jacob</i> ſhall
+“poſſeſs the ſubſtance of the people that poſſeſſed
+“them;” ſee <i>Amos</i>, ix. 11, 12. which was fulfilled
+ſpiritually in the firſt times of the goſpel, when
+the apoſtles, who were of the houſe of <i>Jacob</i>, and
+were <i>Iſraelites</i> indeed, preached the goſpel to the
+<i>Gentiles</i>, and were the means of converting many
+of them, and of bringing them into the goſpel-
+church; which may be called the houſe of <i>Jacob</i>,
+when they and theirs become their poſſeſſion, and
+Chriſt, the maſter of this houſe, had the heathen given
+him for his inheritance, and the uttermoſt parts of
+the earth for his poſſeſſion, <i>Pſ.</i> ii. 8. or elſe the
+ſenſe is, that the people of God, true chriſtians,
+ſhall in goſpel-times poſſeſs their own poſſeſſions;
+God himſelf, who is their portion and inheritance,
+and ſhall enjoy communion with him; Chriſt, and
+all that are his, all ſpiritual bleſſings in him; the
+Spirit and his graces, as the earneſt of a future
+and eternal inheritance; exceeding great and preci-
+ous promiſes they are heirs of, and a kingdom and
+glory hereafter; of which the poſſeſſions in the
+land of <i>Canaan</i>, reſtored to the right owners of them
+in the year of jubilee, were a type. R. <i>Moſes</i> ſays,
+this prophecy has reſpect to the times of <i>Hezekiah</i>;
+in which he is followed by <i>Grotius</i>, very wrongly;
+R. <i>Jeſhuah</i> better, to the times of the ſecond tem-
+ple; but <i>Japhet</i> beſt of all, to time to come, to
+the times of the Meſſiah, to which it no doubt
+belongs: here begin the prophecies concerning
+Chriſt, his church, and kingdom.
+ꝟ. 18. <i>And the houſe of Jacob ſhall be a fire, and</i>
+<i>the houſe of Joſeph a flame</i>, &c.] The former may
+denote the two tribes of <i>Judah</i> and <i>Benjamin</i>, the
+latter the ten tribes, which after the ſeparation in
+<i>Rehoboam</i>’s time were called <i>Ephraim</i>, and ſome-
+times <i>Joſeph</i>; tho’ they may here ſignify one and
+the ſame, ſince all the tribes will be united, and
+become one people at the time the prophecy refers
+to: the meaning is, that the people of <i>Judah</i> and
+<i>Iſrael</i> ſhall have ſtrength and power to conquer and
+deſtroy their enemies, with as much eaſe as flames
+of fire conſume chaff or ſtubble, or any ſuch com-
+buſtible matter they light upon, as it follows: <i>and</i>
+<i>the houſe of Eſau for ſtubble, and they ſhall kindle in</i>
+<i>them, and devour them</i>; that is, the <i>Iſraelites</i> ſhall
+fall upon the <i>Edomites</i>, who will be no more able
+to withſtand them, than ſtubble can ſtand before
+devouring flames of fire, and ſhall utterly waſte and
+deſtroy them: <i>and there ſhall not be</i> any <i>remaining</i>
+<i>of the houſe of Eſau</i>; they ſhall all be cut off by,
+or ſwallowed up among the <i>Jews</i>; not ſo much as
+a torch-bearer left, one that carries the lights be-
+fore an army, as the <i>Septuagint</i> and <i>Arabic</i> ver-
+#block b
+ſions; which verſions, and the cuſtom alluded to,
+ſerve very much to illuſtrate the paſſage. It was
+a cuſtom with the <i>Greeks</i>, as we are told{d}, when
+armies were about to engage, that before the firſt
+enſigns ſtood a prophet or prieſt, bearing branches
+of laurels and garlands, who was called <i>Pyropho-</i>
+<i>rus</i>, or the torch-bearer, becauſe he held a lamp
+or torch; and it was accounted a moſt criminal
+thing to do him any hurt, ſeeing he performed the
+office of an embaſſador; for thoſe ſort of men were
+prieſts of <i>Mars</i>, and ſacred to him, ſo that thoſe
+that were conquerors always ſpared them: hence,
+when a total deſtruction of an army, place, or
+people was hyperbolically expreſſed, it uſed to be
+ſaid, not ſo much as a torch-bearer or fire-carrier
+eſcaped{e}; hence this phraſe was proverbially uſed
+of the moſt entire defeat of an army, or ruin of a
+people. So <i>Philo</i>{f} the <i>Jew</i>, ſpeaking of the de-
+ſtruction of <i>Pharaoh</i> and his hoſt at the <i>Red ſea</i>,
+ſays, there was not ſo much as a torch-bearer left,
+to declare the calamity to the <i>Egyptians</i>; and thus
+here, ſo general ſhould be the deſtruction of the
+<i>Edomites</i>, that not one ſhould be left, no not a
+perſon in ſuch a poſt and office as deſcribed. The
+<i>Targum</i> of the whole is, “and they of the houſe
+“of <i>Jacob</i> ſhall be ſtrong as fire, and they of the
+“houſe of <i>Joſeph</i> ſtrong like a flame, but they
+“of the houſe of <i>Eſau</i> ſhall be weak as ſtubble;
+“and they ſhall have power over them, and kill
+“them, and there ſhall be none left of the houſe
+“of <i>Eſau</i>.” This was fulfilled literally, either by
+<i>Judas Maccabæus</i>, when he went againſt the chil-
+dren of <i>Eſau</i> in <i>Idumea</i>, and ſmote them, and took
+their ſpoil, 1 <i>Maccab.</i> v. 3. or rather by <i>Hyrcanus</i>,
+who took the cities of <i>Idumea</i>, ſubdued all the
+<i>Edomites</i>, but permitted them to live in their own
+country, provided they would be circumciſed, and
+conform to the <i>Jewiſh</i> laws; which they did, as
+<i>Joſephus</i> ſays{g}, and coaleſced and became one people
+with them, and were reckoned as <i>Jews</i>, and no
+more as <i>Edomites</i>. But this prophecy had its ac-
+compliſhment ſpiritually, either in the firſt times
+of the goſpel, when the apoſtles, who were <i>Jews</i>
+and <i>Iſraelites</i>, went forth into the <i>Gentile</i> world,
+and among the enemies of Chriſt, preaching the
+word, which is like fire; and when attended with
+the Spirit of judgment and of burning, enlightens
+the conſciences of men, melts their hearts, con-
+ſumes their luſts, and is as a refiner’s fire to them,
+for their purification; or if not, it irritates, pro-
+vokes, torments, and diſtreſſes, as fire does; and
+is either the ſavour of life unto life, or the ſavour
+of death unto death; ſee <i>Iſ.</i> iv. 4. <i>Jer.</i> xxiii. 29.
+<i>Rev.</i> xi. 5. or rather it will have its full and final
+accompliſhment in the deſtruction of antichriſt,
+here ſignified by <i>Eſau</i> and <i>Edom</i>, which will be by
+burning myſtical <i>Babylon</i>, the whore of <i>Rome</i>; the
+beaſt and falſe prophet will be burnt with fire;
+the day of the Lord will burn like an oven, and all
+the wicked will be as ſtumble, which will be burnt
+by it, root and branch, ſo that none will remain;
+ſee <i>Rev.</i> xvii. 16. and xviii. 8. and xix. 20. <i>Mal.</i>
+iv. 2. compare with this <i>Zech.</i> xii. 6. <i>Kimchi</i> on
+<i>Amos</i>, ix. 12. ſays, this ſhall be in the days of the
+Meſſiah, the <i>Edomites</i> ſhall be all conſumed, and
+the <i>Iſraelites</i> ſhall inherit their land; <i>for the Lord</i>
+<i>hath ſpoken</i> it, and therefore it ſhall moſt certainly
+be accompliſhed; what God has ſaid ſhall be done,
+#catch he’ll
+#sig Vol. II. N°. 38. 6 M
+#notes
+d | Alex. ab Alex. Genial. Dier. l. 5. c. 3.
+e | Herodot. Urania, ſive l. 8. c. 6.
+f | De vita Moſis, l. 1. p. 630.
+g | Antiqu. l. 13. c. 9. §. 1.
+
+#page 506 f510
+#head 506 <i>OBADIAH.</i> Ver. 19—21.
+#block a
+he’ll not alter the thing that is gone out of his
+lips; heaven and earth ſhall ſooner paſs away, than
+one word of his.
+ꝟ. 19. <i>And they of the ſouth ſhall poſſeſs the land</i>
+<i>of Eſau</i>, &c.] That is, thoſe <i>Jews</i> that ſhall dwell
+in the ſouthern part of the land of <i>Judea</i>, ſhall
+ſeize upon the country of <i>Idumea</i>, lying contigu-
+ous to them; they ſhall enlarge their border, and
+take that into their poſſeſſion: <i>and they of the plain</i>,
+<i>the Philiſtines</i>; or of <i>Sephela</i>; they that ſhall inha-
+bit the plain, or champain country of <i>Judea</i>, as the
+parts of <i>Lydda</i>, <i>Emmaus</i>, and <i>Sharon</i> were; theſe
+ſhall poſſeſs the country of the <i>Philiſtines</i>, lying
+near unto them, as <i>Azotus</i>, <i>Gaza</i>, <i>Aſhkelon</i>, <i>Gath</i>
+and <i>Ekron</i>: <i>and they ſhall poſſeſs the fields of Ephraim</i>,
+<i>and the fields of Samaria</i>; all the countries that the
+ten tribes inhabited, in the times of their idolatry,
+before their captivity, which the <i>Jews</i> ſhall now be
+reſtored unto: <i>and Benjamin</i> ſhall poſſeſs <i>Gilead</i>;
+that tribe ſhall be ſo enlarged as to take in the
+country of <i>Gilead</i>, which lay beyond <i>Jordan</i>, for-
+merly poſſeſſed by the half tribe of <i>Manaſſeh</i>. Some
+think this was fulfilled in the times of the <i>Macca-</i>
+<i>bees</i>, when ſeveral of theſe places were taken by
+<i>Judas</i>, 1 <i>Maccab.</i> v. 17, 36, 68. but ſince the
+land of <i>Judea</i>, and the countries adjacent to it,
+were never as yet inhabited by the <i>Jews</i> in the
+form and manner here mentioned; it rather reſpects
+their ſettlement in their own land, in the latter day,
+when their borders will be greatly enlarged; ſee
+<i>Ezek.</i> xlviii. <i>Zech.</i> x. 10. or it may regard the en-
+largement of the church of Chriſt, either in the
+firſt times of the goſpel, when that was ſpread in
+thoſe parts, and met with ſucceſs; ſee <i>Acts</i> viii. 6,
+8. and ix. 31, 35. or rather in the latter day, when
+Chriſt’s kingdom will be from ſea to ſea, and his
+dominion from the river to the ends of the earth,
+<i>Pſ.</i> lxxii. 8. and to which alſo the following words
+belong.
+ꝟ. 20. <i>And the captivity of this hoſt of the children</i>
+<i>of Iſrael</i> ſhall poſſeſs <i>that of the Canaanites, even</i>
+<i>unto Zarephath</i>, &c.] That is, the hoſt or army,
+the great number of the children of <i>Iſrael</i>, that
+have been carried captive, upon their return ſhall
+poſſeſs that part of the land of <i>Iſrael</i> which was
+inhabited formerly by the <i>Canaanites</i>, even as far
+as to <i>Zarephath</i>, ſaid to belong to <i>Zidon</i>, 1 <i>Kings</i>
+xvii. 10. and called <i>Sarepta</i> of <i>Sidon</i>; ſee <i>Luke</i> iv.
+26. It is mentioned by <i>Pliny</i>{h} along with <i>Sidon</i>,
+where glaſs was made; and perhaps this place
+might have its name from the melting of glaſs in
+it, from {he:צרף} which ſignifies to melt metals, glaſs,
+<i>&c.</i> it is called by <i>Joſephus</i>{i}, <i>Sarephtha</i>; who ſays
+it was not far from <i>Sidon</i> and <i>Tyre</i>, and lay between
+them: according to an <i>Arabic</i> geographer{k}, it was
+twenty miles from <i>Tyre</i>, and ten from <i>Sidon</i>. Here
+the prophet <i>Elijah</i> dwelt for a time; and in the
+times of <i>Jerom</i>{l} was ſhown a little tower, ſaid to
+be his habitation, which travellers viſited. Mr.
+<i>Maundrel</i>{m} ſpeaks of this place as three hours jour-
+ney from <i>Sidon</i>, and is now called “<i>Sarphan</i>, ſup-
+“poſed, he ſays, to be the ancient <i>Sarephath</i>, or
+“<i>Sarepta</i>, ſo famous for the reſidence and mira-
+“cles of the prophet <i>Elijah</i>; the place ſhewn us
+“for this city, conſiſted of only a few houſes on
+“the tops of the mountains, within about half a
+“mile of the ſea; but it is more probable, the
+“principal part of the city ſtood below, in the
+#block b
+“ſpace between the hills and the ſea, there being
+“ruins ſtill to be ſeen in that place, of a conſi-
+“derable extent.” It was once a place very fa-
+mous for wine; the wine of <i>Sarepta</i> is often made
+mention of by writers{n}; perhaps vines might grow
+upon the hills and mountains about it; and this
+being a city of <i>Phœnicia</i>, on the northern border
+of the land of <i>Iſrael</i>, is very fitly obſerved as the
+limit of the poſſeſſion of the <i>Iſraelites</i> this way.
+<i>And the captivity of Jeruſalem which is in Sepharad</i>,
+<i>ſhall poſſeſs the cities of the ſouth</i>; the <i>Jews</i>, who
+were carried captive into <i>Babylon</i>, to <i>Sepharad</i>;
+ſome place, tho’ unknown, perhaps in the land of
+<i>Babylon</i>. <i>Calmet</i>{o} conjectures it may be <i>Sippara</i> or
+<i>Sipparat</i> in <i>Meſopotamia</i>, a little above the diviſion
+of the <i>Euphrates</i>; and the <i>Septuagint</i> verſion ren-
+ders it, <i>Ephratha</i>; which perhaps is a corruption
+of the <i>Euphrates</i> in the preſent copies: the <i>Vulgate</i>
+<i>Latin</i> verſion tranſlates it, <i>Boſphorus</i>; and ſo <i>Je-</i>
+<i>rom</i>, who ſays, that the <i>Hebrew</i> that taught him,
+aſſured him that <i>Boſphorus</i> was called <i>Sepharad</i>;
+whither <i>Adrian</i> is ſaid to carry the <i>Jews</i> captive.
+<i>Kimchi</i> and <i>Aben Ezra</i> interpret it of the preſent
+captivity of theirs by <i>Titus</i>, who upon their return
+to their land ſhall poſſeſs the ſouthern part of it,
+which originally belonged to the tribe of <i>Judah</i>,
+<i>Joſh.</i> xv. 20, 21. If <i>Sepharad</i>, in the <i>Aſſyrian</i> lan-
+guage, ſignifies a border, as <i>Jerom</i> ſays it does, it
+denotes, as ſome think, that part of <i>Arabia</i> which
+borders on the ſouth of <i>Judea</i>, that ſhall be in-
+habited by the <i>Jews</i>. Some render the words, <i>the</i>
+<i>captivity of Jeruſalem ſhall poſſeſs that which is in</i>
+<i>Sepharad, and the cities of the ſouth</i>; but this is
+contrary to the accents, unleſs the words <i>ſhall poſ-</i>
+<i>ſeſs</i> be repeated, and ſo two clauſes made, <i>the cap-</i>
+<i>tivity of Jeruſalem</i> ſhall poſſeſs <i>that which</i> is <i>in Se-</i>
+<i>pharad; they ſhall poſſeſs the cities of the ſouth.</i> The
+<i>Targum</i> and <i>Syriac</i> verſion, inſtead of <i>Sepharad</i>,
+have <i>Spain</i>; and ſo the <i>Jewiſh</i> writers generally in-
+terpret it. By the <i>Canaanites</i> they think are meant
+the <i>Germans</i>, and the country of <i>Germany</i>; by <i>Za-</i>
+<i>rephath</i>, <i>France</i>; and by <i>Sepharad</i>, <i>Spain</i>; ſo <i>Aben</i>
+<i>Ezra</i>, <i>Jarchi</i>, <i>Kimchi</i>, and <i>Ben Melech</i>, fanſying
+that they who are now captives in theſe countries,
+ſhall one day poſſeſs them: but the prophecy only
+reſpects their ſettlement in their own land, and
+ſome parts adjacent to it; or rather the enlarge-
+ment of the church of Chriſt in the world. A
+late learned writer{p} is of opinion, that ſome re-
+ſpect may be had to this paſſage in the parable of
+the rich man and <i>Lazarus</i>, in which the former
+makes mention of <i>five brethren</i> that he had, <i>Luke</i>
+xvi. 28. and are by the ſaid writer thus reckoned:
+1. the houſe of <i>Jacob</i>; 2. the houſe of <i>Joſeph</i>,
+which are ſaid to poſſeſs the ſouth, with the moun-
+tains of <i>Eſau</i>, and the plain; 3. <i>Benjamin</i>, which
+ſhall poſſeſs <i>Gilead</i>; 4. the captives from the <i>Aſ-</i>
+<i>ſyrian</i> captivity; 5. the captives from the <i>Jeruſa-</i>
+<i>lem</i>-captivity, namely, by <i>Titus Veſpaſian</i>, who ſhall
+poſſeſs the cities of the ſouth.
+ꝟ. 21. <i>And ſaviours ſhall come upon mount Zion</i>,
+&c.] Which, according to ſome, is to be under-
+ſtood literally, either of <i>Zorobabel</i> and <i>Joſhuah</i>,
+after the return of the <i>Jews</i> from the <i>Babyloniſh</i>
+captivity, who were the reſtorers of their civil and
+church-ſtate; or rather of <i>Judas Maccabeus</i> and his
+brethren, who ſaved the people of the <i>Jews</i> from
+<i>Antiochus</i> and his generals, called <i>ſaviours</i>, as the
+#catch judges
+#sig 3
+#notes
+h | Nat. Hiſt. l. 5. c. 19.
+i | Antiqu. l. 8. c. 13. §. 2.
+k | Scherif Ibn Idris apud Reland. Paleſtina Illuſtrata, tom. 2. l. 3. p. 985.
+l | Epitaph. Paulæ, fol. 51. M.
+m | Journey from Aleppo, &c. p. 48. Ed. 7.
+n | Vid. Reland. ut ſupra.
+o | Dictionary, in the word Sepharad.
+p | Teelmanni Specimen, & Explic. Parabol. p. 517.
+
+#page 507 f511
+#head Ver. 21. <i>OBADIAH.</i> 507
+#block a
+judges of old were, <i>Neh.</i> ix. 27. but it is beſt to
+interpret theſe ſaviours of the apoſtles of Chriſt,
+and miniſters of the word; and eſpecially of the
+preachers of the goſpel in the latter days; called
+<i>ſaviours</i>, becauſe they publiſh ſalvation, preach the
+goſpel of it, ſhew unto men the way of ſalvation;
+and ſo they, and the word preached by them, are
+the means and inſtruments of the ſalvation of men;
+otherwiſe Chriſt is the only Saviour of God’s ap-
+pointing and ſending, and who came to effect ſal-
+vation, and is become the author of it, nor is it
+in any other; ſee 1 <i>Tim.</i> iv. 16. <i>Ezek.</i> xxxiii. 9.
+<i>Rom.</i> i. 16. <i>Jam.</i> i. 19. theſe in great numbers, in
+the latter day, will appear on mount <i>Zion</i>, or in
+the church of Chriſt, and ſhall openly and pub-
+lickly, as on a mountain, declare the everlaſting
+goſpel; theſe will be with Chriſt the Lamb, among
+the 144,000 upon mount <i>Zion</i>, <i>Rev.</i> xiv. 1, 6.
+<i>Kimchi</i> and <i>Ben Melech</i> ſay, theſe are the king Meſ-
+ſiah and his companions, the ſeven ſhepherds and
+eight principal men, <i>Mic.</i> v. 5. <i>Aben Ezra</i> ſays,
+the words refer to time to come; according to <i>Baal-</i>
+<i>hatturim</i> on <i>Gen.</i> xxxii. 4. they will be fulfilled about
+the end of the ſixth millennium, when they expect
+the Meſſiah; and they are applied to the times of the
+Meſſiah, both by ancient and more modern <i>Jews</i>.
+In their ancient book of <i>Zohar</i>{q} it is ſaid, “when
+“the Meſſiah ſhall ariſe, <i>Jacob</i> ſhall take his por-
+“tion above and below; and <i>Eſau</i> ſhall be ut-
+“terly deſtroyed, and ſhall have no portion and
+“inheritance in the world, according to ꝟ. 18.
+“but <i>Jacob</i> ſhall inherit two worlds, this world,
+“and the world to come; and of that time it is
+“written, <i>and ſaviours ſhall come upon mount Zion</i>,
+“&c.” So in the <i>Jeruſalem Talmud</i>{r}, “ſays <i>R.</i>
+“<i>Hona</i>, we don’t find that <i>Jacob</i> our father went
+“to <i>Seir</i> (ſee <i>Gen.</i> xxxiii. 14.) <i>R. Joden</i>, the ſon
+“of <i>Rabbi</i>, ſays, in future times (the world to
+“come, the days of the Meſſiah) is it not ſaid,
+“<i>and ſaviours ſhall come upon mount Zion, to judge</i>
+“<i>the mount of Eſau?</i>” And to much the ſame
+purpoſe it is ſaid in one of their ancient <i>Midraſſes</i>{s}
+or expoſitions, “we have turned over all the ſcrip-
+“ture, and we don’t find that <i>Jacob</i> ſtood with
+“<i>Eſau</i> on <i>Seir</i>; he (God) ſaid, until now it is
+“with me to make judges and ſaviours ſtand, to
+“take vengeance on that man, as it is ſaid, <i>and</i>
+“<i>ſaviours ſhall come up</i>, &c.” And the <i>Cabaliſtic</i>
+writers{t} thus paraphraſe the words, “<i>and ſaviours</i>
+#block b
+“<i>ſhall come up</i>; who are the Lord of hoſts, and
+“the God of hoſts: <i>on mount Zion</i>; which is the
+“myſtery of the living God: <i>to judge the mount</i>
+“<i>of Eſau</i>; which is mount <i>Seir</i>.” So <i>Maimoni-</i>
+<i>des</i>{u}, quoting the paſſage in <i>Numb.</i> xxiv. 18. <i>Seir</i>
+<i>alſo ſhall be a poſſeſſion for his enemies</i>, adds, by way
+of explanation, this is the king Meſſiah, of whom
+it is ſaid, <i>and ſaviours ſhall come upon mount Zion.</i>
+The work and buſineſs of theſe ſaviours will be,
+<i>to judge the mount of Eſau</i>; to take vengeance on
+the <i>Edomites</i>, for their ill-uſage of the children of
+<i>Judah</i>, as the <i>Jewiſh</i> commentators generally in-
+terpret it: or rather, as goſpel-miniſters are theſe
+ſaviours, it expreſſes their buſineſs; which as it is
+to declare that whoever believes in Chriſt ſhall be
+ſaved, ſo that whoever does not ſhall be damned;
+and to convince impenitent and unbelieving ſinners
+of their ſin and danger, and their need of Chriſt,
+judging and condemning thoſe that remain ſo:
+and moreover, as <i>Eſau</i> and <i>Edom</i> ſignify antichriſt,
+the ſenſe is, that they ſhall publiſh and proclaim
+the judgment of God upon antichriſt, declare it to
+be near, yea to be done; and ſhall expreſs their
+approbation of the juſtice of God in it, and ſhall
+call upon the ſaints to rejoice at it, <i>Rev.</i> xiv. 6,
+7, 8, 9. and xvi. 5, 6. and xviii. 1, 20. yea,
+theſe ſaviours may include the chriſtian princes,
+that ſhall pour out the vials of God’s wrath upon
+the antichriſtian ſtates. <i>And the kingdom ſhall be</i>
+<i>the Lord</i>’s; the Lord Chriſt’s, who is the one Je-
+hovah with the Father and Spirit; meaning not
+the government of the world, to which he has a
+natural right as Creator, and which is generally
+aſcribed to Jehovah the Father; nor the govern-
+ment of the church in this preſent ſtate, which is
+Chriſt’s already, and ever was: but the govern-
+ment of it in the latter day, when he will take to
+himſelf his great power and reign; when his king-
+dom will be more viſible, ſpiritual, glorious, and
+extenſive; when the kingdoms of this world will
+become his, the <i>Pagan</i>, <i>Papal</i>, and <i>Mahometan</i>
+kingdoms, even all the kingdoms and nations of
+the earth; he’ll be king over all the earth; there
+will be but one Lord and King, and whoſe king-
+dom is an everlaſting one; it ſhall never come
+into other hands; this will continue till the per-
+ſonal reign takes place, and that will iſſue in
+the ultimate glory; ſee <i>Rev.</i> xi. 15, 17. and xv.
+3, 4. <i>Zech.</i> xiv. 9. <i>Pſ.</i> lxxii. 8, 9, 10.
+#catch J O N A H.
+#notes
+q | In Gen. fol. 85. 1.
+r | T. Hieroſ. Avoda Zara. fol. 40. 3.
+s | Debarim Rabba, fol. 234. 4.
+t | Kabala Denudata, par. 1. p. 283.
+u | Hilchot Melachim, c. 11. §. 1.
