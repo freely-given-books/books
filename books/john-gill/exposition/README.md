@@ -10,6 +10,7 @@ released or for sale yet.
 | Exodus | 40 | 1,213 | 1,022 | 1763-66, vol. 1 (the 1763 volume), pp. 291-500 |
 | Leviticus | 27 | 859 | 969 | 1763-66, vol. 1 (the 1763 volume), pp. 501-654 |
 | Numbers | 36 | 1,288 | 528 | 1763-66, vol. 1 (the 1763 volume), pp. 655-809 |
+| Deuteronomy | 34 | 959 | 688 | 1763-66, vol. 2 (the 1764 volume), pp. 1-163 |
 | Ruth | 4 | 85 | 84 | 1763-66, vol. 2 (the 1765 volume), pp. 365-382 |
 | Isaiah | 66 | 1,292 | 1,319 | 1757-58, vol. 1 (the 1757 volume), pp. 1-374 |
 | Jeremiah | 52 | 1,364 | 1,125 | 1757-58, vol. 1 (the 1757 volume), pp. 375-657 |
