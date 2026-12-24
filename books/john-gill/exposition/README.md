@@ -14,6 +14,8 @@ released or for sale yet.
 | Daniel | 12 | 357 | 596 | 1757-58, vol. 2 (the 1758 volume), pp. 257-357 |
 | Hosea | 14 | 197 | 302 | 1757-58, vol. 2 (the 1758 volume), pp. 358-435 |
 | Joel | 3 | 73 | 99 | 1757-58, vol. 2 (the 1758 volume), pp. 436-455 |
+| Amos | 9 | 146 | 266 | 1757-58, vol. 2 (the 1758 volume), pp. 456-499 |
+| Obadiah | 1 | 21 | 44 | 1757-58, vol. 2 (the 1758 volume), pp. 500-507 |
 | Lamentations | 5 | 154 | 151 | 1757-58, vol. 1 (the 1757 volume), pp. 658-690 |
 | Malachi | 4 | 55 | 115 | 1757-58, vol. 2 (the 1758 volume), pp. 718-741 |
 | Matthew | 28 | 1,071 | 1,744 | 1746-48 (London: Aaron Ward and others), vol. 1, pp. 1-338 |
