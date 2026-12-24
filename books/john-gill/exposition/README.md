@@ -7,6 +7,7 @@ released or for sale yet.
 | Book | Chapters | Verses | Notes | First edition |
 | --- | --- | --- | --- | --- |
 | Genesis | 50 | 1,533 | 1,938 | 1763-66, vol. 1 (the 1763 volume), pp. 1-290 |
+| Exodus | 40 | 1,213 | 1,022 | 1763-66, vol. 1 (the 1763 volume), pp. 291-500 |
 | Ruth | 4 | 85 | 84 | 1763-66, vol. 2 (the 1765 volume), pp. 365-382 |
 | Isaiah | 66 | 1,292 | 1,319 | 1757-58, vol. 1 (the 1757 volume), pp. 1-374 |
 | Jeremiah | 52 | 1,364 | 1,125 | 1757-58, vol. 1 (the 1757 volume), pp. 375-657 |
