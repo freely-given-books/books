@@ -2,8 +2,8 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 22 |
-| emendation | 16 |
+| spelling | 21 |
+| emendation | 15 |
 | note moved | 1 |
 
 ## emendation
@@ -23,13 +23,11 @@
 - [judges-16.typ] be tween → between
 - [judges-18.typ] Went → Went on
 - [judges-19.typ] some → four
-- [judges-20.typ] is → it
 
 ## spelling
 
 - Abilemech → Abimelech (×2)
 - Adriachom → Adrichom
-- Fiscator → Piscator
 - Geogragh → Geograph
 - Mesopotania → Mesopotamia
 - advise → advice
