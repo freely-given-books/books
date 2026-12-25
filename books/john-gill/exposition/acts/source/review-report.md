@@ -4,8 +4,8 @@
 | --- | --- |
 | spelling | 116 |
 | emendation | 24 |
-| note moved | 3 |
 | grammar | 2 |
+| note moved | 2 |
 | case | 1 |
 | italic | 1 |
 

@@ -4,7 +4,6 @@
 | --- | --- |
 | spelling | 18 |
 | emendation | 4 |
-| note moved | 1 |
 | grammar | 1 |
 
 ## emendation
