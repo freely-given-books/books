@@ -1,0 +1,3612 @@
+# Esther, John Gill’s Exposition. The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 153-177. As printed.
+# Format as jude/orig.final.txt: #page <printed> <frame>; #head/#sig/#catch = furniture; #block h|a|b; printed lines; {x} = note marker;
+# #notes = one note per line 'x | text'; long s as printed (ſ); italics marked <i>..</i>; #dropcap X before the line a drop cap begins;
+
+#page 153 f159
+#head [ 153 ]
+#block h
+The Book of E S T H E R.
+#block a
+#dropcap T
+THIS book has its name from the
+perſon, who is the principal ſub-
+ject of it; it is by <i>Clemens</i> of <i>Alex-</i>
+<i>andria</i>{a} called the book of <i>Mor-</i>
+<i>decai</i> alſo; it is commonly called
+in the <i>Hebrew</i> copies, <i>Megillat</i>
+<i>Eſther</i>, the volume of <i>Eſther</i>; and
+ſometimes in the <i>Jewiſh</i> writings only <i>Megillah</i>, by
+way of eminency, <i>the volume.</i> It was written, ac-
+cording to the <i>Talmudiſts</i>{b}, by the men of the
+great ſynagogue compoſed by <i>Ezra</i>; and ſome
+think it was written by <i>Ezra</i> himſelf{c}; but <i>Aben</i>
+<i>Ezra</i> is of opinion it was written by <i>Mordecai</i>, ſince
+he was concerned in, and had perfect knowledge
+of all things related in it; which is rejected by
+<i>Spinoſa</i>{d}, who conceits that this, and the books of
+<i>Daniel</i>, <i>Ezra</i>, and <i>Nehemiah</i>, were written by one
+and the ſame hiſtorian long after the times of <i>Ju-</i>
+<i>das Maccabæus</i>: as to the canonical authority of
+it, it has been generally received by <i>Jews</i> and chri-
+ſtians; our wiſe men, ſays <i>Maimonides</i>{e}, openly
+and plainly affirm of the book of <i>Eſther</i>, that it
+was dictated by the Holy Spirit; ſo <i>Aben Ezra</i> on
+ch. vi. 6. and he himſelf{f} affirms, that “all the
+books of the prophets, and all the <i>Hagiographa</i>
+(or holy writings) ſhall ceaſe in the days of the
+Meſſiah, except the volume of <i>Eſther</i>; and lo, that
+ſhall be as ſtable as the pentateuch, and as the con-
+ſtitutions of the oral law, which ſhall never ceaſe.”
+Though the verſions of other books of ſcripture
+might not be read in the ſynagogues, verſions of
+this book might to thoſe who did not underſtand
+<i>Hebrew</i>{g}; and ſo <i>Luther</i>{h} ſays, the <i>Jews</i> more
+eſteem the book of <i>Eſther</i> than any of the pro-
+phets. Whence Mr. <i>Baxter</i>{i} had that notion, I
+#block b
+can’t deviſe, that the <i>Jews</i> uſed to caſt to the ground
+the book of <i>Eſther</i> before they read it, becauſe the
+name of God was not in it: nor is that any ob-
+jection to its authenticity, ſince the hand and pro-
+vidence of God may be moſt clearly ſeen in it; in
+raiſing <i>Eſther</i> to ſuch grandeur, and that for the
+deliverance of the people of the <i>Jews</i>, and in
+counter-working and bringing to nought the plots
+of their enemies, and in ſaving them: nor that it
+is not quoted in the New Teſtament; it is ſuffi-
+cient there is no diſagreement between them, yea
+an entire agreement, particularly in the account of
+the captivity of <i>Jeconiah</i>, which is expreſſed al-
+moſt in the ſame words in ch. ii. 6. as in <i>Matt.</i> i.
+11, 12. It ſtands in <i>Origen</i>’s catalogue{k} of the
+books of the Old Teſtament; nor is it any mate-
+rial objection that it appears not in the catalogue
+of <i>Melito</i>{l}, ſince in that liſt is comprehended un-
+der <i>Ezra</i> not <i>Nehemiah</i> only, but <i>Eſther</i> alſo,
+which <i>Jerom</i>{m} mentions along with it. This book
+is not only of uſe to the <i>Jews</i>, as it ſhews the ori-
+ginal and foundation of a feaſt of theirs, ſtill kept
+up by them, the feaſt of <i>Purim</i>, and makes for
+the glory of their nation, and therefore it is no
+wonder it ſhould be ſo highly eſteemed by them;
+but ſerves to ſhew the ſingular providence of God
+in taking care of his people in adverſity, in hum-
+bling the proud, and exalting the lowly, and ſav-
+ing thoſe that pray to him, and truſt in him; it
+furniſhes out various inſtructions in the conduct of
+the ſeveral perſons herein mentioned; it is a hi-
+ſtory but of ten or eleven years at moſt, from the
+third of <i>Ahaſuerus</i>, to the twelfth of his reign,
+ch. i. 3. and iii. 7.
+#block h
+C H A P. I.
+#block a
+#dropcap T
+THIS chapter relates, how that <i>Ahaſuerus</i>, a
+great king of <i>Perſia</i> made a feaſt, firſt for
+the grandees of his kingdom, and then for his
+#block b
+people, as his queen did for the women, ꝟ. 1—9.
+who being ſent for by him, and ſhe refuſing to
+come, was, by the advice of one of his counſel-
+#catch lors
+#sig Vol. III. N°. 5. R r
+#notes
+a | Stromat. l. 1. p. 329.
+b | T. Bava Bathra, fol. 15. 1.
+c | Auguſt. de Civ. Dei, l. 18. c. 36. Iſidor. Origin. l. 6. c. 2.
+d | Tract. Theolog. Politic. c. 10. p. 189, &c.
+e | Moreh Nevochim, par. 2. c. 45.
+f | Hilchot Megillah, c. 2. §. 18.
+g | Miſn. Megillah, c. 2. §. 1. T. Bab. Megillah, fol. 18. 1.
+h | Menſal. Colloq. c. 31. p. 358.
+i | The Saints everlaſting Reſt, part 4. c. 3. §. 1.
+k | Apud Euſeb. Eccl. Hiſt. l. 6. c. 25.
+l | Apud ib. l. 4. c. 26.
+m | Ad Domnion. & Rogat. tom. 3. fol. 7. F.
+
+#page 154 f160
+#head 154 <i>E S T H E R.</i> Ch. i. ꝟ. 1—5.
+#block a
+lors divorced from him, and an order made and
+publiſhed throughout his dominions, that every
+man ſhould bear rule in his own houſe, ꝟ. 10—22.
+ꝟ. 1. <i>Now it came to paſs in the days of Ahaſue-</i>
+<i>rus</i>, &c.] Who he was is not eaſy to ſay; almoſt
+all the kings of <i>Perſia</i> are ſo named by one or
+another writer. He cannot be the <i>Ahaſuerus</i> in
+<i>Dan.</i> ix. 1. he was <i>Aſtyages</i>, the father of <i>Cyaxares</i>
+or <i>Darius</i> the <i>Mede</i>; but this muſt be one who
+had his royal palace in <i>Shuſhan</i>, which was never
+the royal city of the <i>Medes</i>, but of the <i>Perſians</i>
+only; nor does he ſeem to be the <i>Ahaſuerus</i> in <i>Ezra</i>
+iv. 6. who is thought to be <i>Cambyſes</i>, the ſon and
+ſucceſſor of <i>Cyrus</i>; ſince, according to the canon
+of <i>Ptolemy</i>, he reigned but eight years, whereas
+this <i>Ahaſuerus</i> at leaſt reigned twelve, ch. iii. 7.
+though indeed ſome account for it by his reigning
+in his father’s life-time; beſides, <i>Cambyſes</i> was al-
+ways an enemy to the <i>Jews</i>, as this was not; and
+yet this way go many of the <i>Jewiſh</i> writers{n}; and
+ſo a very learned man, <i>Nicolaus Abram</i>{o}; according
+to biſhop <i>Uſher</i>{p}, this was <i>Darius Hyſtaſpis</i>, who
+certainly was a friend to the <i>Jewiſh</i> nation; but he
+is rather the <i>Artaxerxes</i> of <i>Ezra</i> and <i>Nehemiah</i>;
+and ſo ſays the <i>Midraſh</i>{q}. Dr. <i>Prideaux</i>{r} thinks,
+<i>Ahaſuerus</i> was <i>Artaxerxes Longimanus</i>, which is the
+ſenſe of <i>Joſephus</i>{s}, and who is thought by many
+to be the <i>Artaxerxes</i> in the foreſaid books. <i>Capel-</i>
+<i>lus</i>{t} is of opinion, that <i>Darius Ochus</i> is meant, to
+which biſhop <i>Patrick</i> inclines; but I rather think
+with <i>Vitringa</i>{u}, and others{w}, that <i>Xerxes</i> is the
+<i>Ahaſuerus</i> that was the huſband of <i>Eſther</i> here
+ſpoken of; ſo the <i>Arabic</i> writers{x}; and as he was
+the ſon and ſucceſſor of <i>Darius Hyſtaſpis</i>, if he is
+meant by <i>Artaxerxes</i> in the preceding books, the
+hiſtory of which is carried to the 32d year of his
+reign, <i>Neh.</i> xiii. 6. and who reigned but four
+years more; this book of <i>Eſther</i> ſtands in right
+order of time to carry on the hiſtory of the <i>Jewiſh</i>
+affairs in the <i>Perſian</i> monarchy; and Mr. <i>Brough-</i>
+<i>ton</i>{y} owns, that the name of <i>Xerxes</i> in <i>Greek</i>,
+agrees with <i>Achaſuerus</i> in <i>Hebrew</i>; and in ch. x. 1.
+his name is <i>Achaſhreſh</i>, which, with the <i>Greeks</i>, is
+<i>Axeres</i> or <i>Xerxes</i>{z}: <i>this</i> is <i>Ahaſuerus</i>, <i>which reigned</i>
+<i>from India even unto Ethiopia</i>; properly ſo called;
+the <i>Ethiopians</i> had been ſubdued by <i>Cambyſes</i> the
+ſon and ſucceſſor of <i>Cyrus</i>{a}, and the <i>Indians</i> by
+<i>Darius Hyſtaſpis</i> the ſon of <i>Xerxes</i>{b}; and both, with
+other great nations, were retained in ſubjection to
+him{c}; and many of both, as well as of other na-
+tions, were with him in his expedition into <i>Greece</i>{d}:
+<i>over</i> 127 <i>provinces</i>; there were now ſeven provinces
+more under his juriſdiction, than were in the times
+of <i>Darius</i> the <i>Mede</i>, <i>Dan.</i> vi. 1.
+ꝟ. 2. <i>That in thoſe days, when the king Ahaſuerus</i>
+<i>ſat on the throne of his kingdom</i>, &c.] Not only
+was placed upon it, but ſettled in it; after <i>Xerxes</i>
+had ſubdued <i>Egypt</i>, in the ſecond year of his reign{e},
+and enjoyed great peace and tranquility: <i>which</i>
+<i>was in Shuſhan the palace</i>; that is, the throne of
+his kingdom was in <i>Shuſhan</i>, the royal city of the
+kings of <i>Perſia</i>; of which ſee the notes on <i>Neh.</i> i.
+1. and <i>Dan.</i> viii. 2.
+#block b
+ꝟ. 3. <i>In the third year of his reign, he made a</i>
+<i>feaſt unto all his princes, and his ſervants</i>, &c.] The
+nobles and officers in his court; on what account
+this was, cannot be ſaid with certainty, whether
+the firſt day of it was his birth-day, or the day of
+his coming to the throne, on which day <i>Xerxes</i>
+uſed to make a feaſt annually, as <i>Herodotus</i> relates{f}:
+<i>the power of Perſia and Media</i>; the mighty men
+therein, the potentates thereof; or the <i>army</i>, the
+principal officers of it: <i>the nobles and princes of</i>
+<i>the provinces</i> being <i>with him</i>. The firſt word <i>Aben</i>
+<i>Ezra</i> declares his ignorance of, whether it is <i>He-</i>
+<i>brew</i> or <i>Perſic</i>; <i>Jarchi</i> interprets it governors; and
+the perſons intended by both ſeem to be the de-
+puty-governors of the 127 provinces who were
+preſent at this feaſt. <i>Xerxes</i> having reduced
+<i>Egypt</i>, meditated a war with <i>Greece</i>, to which he
+was preſſed by <i>Mardonius</i>, a relation of his; upon
+which he ſummoned the chief men of his king-
+dom, to have their advice about it{g}, which per-
+haps was taken at this time; for it was in the third
+year of his reign he reſolved upon the war, and
+began to make preparations for it; and it was uſual
+at banquets and feaſts, that the <i>Perſians</i> debated
+their moſt important affairs{h}.
+ꝟ. 4. <i>When he ſhewed the riches of his glorious</i>
+<i>kingdom</i>, &c.] <i>Xerxes</i> was the fourth king of the <i>Per-</i>
+<i>ſian</i> monarchy, and was <i>far richer than all</i> that went
+before him, all their riches coming into his hands,
+<i>Dan.</i> xi. 2. and now that prophecy began to be
+fulfilled, that <i>by his ſtrength, through his riches, he</i>
+<i>ſhould ſtir up all againſt the realm of Grecia</i>; which
+he began to do in the third year of his reign, and
+for which theſe his nobles might be called toge-
+ther, as to have their advice, ſo to animate them
+to come in the more readily into the expedition, by
+ſhowing them the riches he was poſſeſſed of; for
+to none of the kings of <i>Perſia</i> does this largeneſs
+of riches better belong than to <i>Xerxes: and the</i>
+<i>honour of his excellent majeſty</i>; the grandeur he
+lived in, the pomp and ſplendor of his court; he
+was the moſt grand and magnificent of all the
+kings of the <i>Medes</i> and <i>Perſians</i>{i}: <i>and this he did</i>
+<i>many days</i>, even 180 <i>days</i>; to which ſeven more
+being added, as in the following verſe, it made
+187, the ſpace of full ſix months; though ſome
+think the feaſt did not laſt ſo long, only ſeven days,
+and that the 180 days were ſpent in preparing for
+it; but the <i>Perſian</i> feaſts were very long, large,
+and ſumptuous. Dr. <i>Frye</i>{k} ſays, this cuſtom of
+keeping an annual feaſt 180 days: ſtill continues in
+<i>Perſia</i>. <i>Cheus</i>{l} a <i>Chineſe</i> emperor, uſed frequently
+to make a feaſt which laſted 120 days; tho’ it can’t
+be well thought that the ſame individual perſons
+here were feaſted ſo long, but when one company
+was ſufficiently treated, they removed and made
+way for another; and ſo it continued ſucceſſively
+ſuch a number of days, as here related, which
+was ſix months, or half a year; a year then in
+uſe conſiſting of 360 days, as was common with
+the <i>Jews</i>, and other nations, and ſo the <i>Perſians</i>{m}.
+ꝟ. 5. <i>And when theſe days were ended</i>, &c.] The
+180, in which the nobles, princes, and great men
+of the kingdom were feaſted: <i>the king made a feaſt</i>
+#catch <i>unto</i>
+#notes
+n | Targum & Jarchi in loc. Seder Olam Rabba, c. 29. Zuta, p. 108.
+o | Pharus Vet. Teſt. l. 11. c. 12. p. 305.
+p | Annal. Vet. Teſt. p. 160. ſo Broughton, Works, p. 38, 259, 581.
+q | Midraſh Eſther, fol. 86. 2.
+r | Connection, &c. par. 1. b. 4. p. 252, &c.
+s | Antiq. l. 11. c. 6. §. 1. and ſo Suidas in voce {grc:Εσθηρ}.
+t | Chronolog. Sacr. p. 294.
+u | Hypotypoſ. Hiſt. Sacr. p. 110.
+w | Schichart. de feſto Purim. Rainold. Prælect. 144. p. 231. Alſted. Chronolog. p. 126, 181.
+x | In Abulpharag. Hiſt. Dynaſt. p. 87.
+y | Ut ſupra.
+z | Vid. Hiller. Arcan. Keri & Ketib, p. 87. & Onomaſtic. Sacr. p. 639.
+a | Herodot. Thalia, ſive, l. 3. c. 97.
+b | Ib. Melpomena, ſive, l. 4. c. 44.
+c | Ib. Polymnia, ſive, l. 7. c. 9.
+d | Ib. c. 65, 69, 70.
+e | Herodot. ib. c. 7.
+f | Ib. Calliope, ſive, l. 9. c. 109.
+g | Ib. l. 7. c. 8.
+h | Ib. Clio, ſive, l. 1. c. 133.
+i | Pauſan. Laconica, ſive, l. 3. p. 165.
+k | Travels, p. 348. apud Patrick in loc.
+l | In Martin. Sinic. Hiſt. l. 3. p. 78.
+m | Prideaux’s Connect. par. 1. p. 197.
+
+#page 155 f161
+#head Ch. i. ꝟ. 6—8. <i>E S T H E R.</i> 155
+#block a
+<i>unto all the people that were preſent in Shuſhan the</i>
+<i>palace, both unto great and ſmall</i>; of every age,
+rank, ſtate and condition of life; theſe were the
+common people, whether inhabitants of the city
+or country-people there on buſineſs, whether na-
+tives or foreigners; according to the <i>Targum</i>, there
+were <i>Iſraelites</i> there, but not <i>Mordecai</i> and his fa-
+mily; yea, it is ſaid in the <i>Midraſh</i>{n}, that they
+were all <i>Jews</i>, and that their number was 18,500;
+but this is not probable; it is very likely there
+were ſome <i>Jews</i> among them, as there were many
+in the army of <i>Xerxes</i>, when he made his expedi-
+tion into <i>Greece</i>, according to the poet <i>Choerilus</i>{o};
+which is not to be wondered at, ſince there were ſo
+many of them in his dominions, and they men of
+valour and fidelity, and to whoſe nation he was ſo
+kind and favourable: and this feaſt was kept <i>ſeven</i>
+<i>days in the court of the garden of the king’s palace</i>;
+which no doubt was very large, and ſufficient to
+hold ſuch a number as was aſſembled together on
+this occaſion, when there was not room enough
+for them in the palace. There is in hiſtory an ac-
+count of a <i>Perſian</i> king that ſupped with 15,000
+men, and in the ſupper ſpent 40 talents{p}.
+ꝟ. 6. Where were <i>white, green and blue hang-</i>
+<i>ings</i>, &c.] Or curtains of fine linen, as the <i>Tar-</i>
+<i>gum</i>, which were of theſe ſeveral colours; the firſt
+letter of the word for <i>white</i> is larger than uſual,
+to denote the exceeding whiteneſs of them. The
+next word is <i>carpas</i>, which <i>Ben Melech</i> obſerves is
+a dyed colour, ſaid to be green. <i>Pauſanias</i>{q} makes
+mention of <i>Carpaſian</i> linen, and which may be here
+meant; the laſt word uſed ſignifies blue, ſky co-
+loured or hyacinth: <i>faſtened with cords of fine linen</i>
+<i>and purple, to ſilver rings, and pillars of marble</i>;
+theſe pillars are ſaid, in the <i>Targum</i>, to be of di-
+vers colours, red, green, and ſhining yellow and
+white, on which the ſilver rings were fixed, and
+into them were put linen ſtrings of purple colour,
+which faſtened the hangings to them, and ſo
+made an incloſure, within which the gueſts ſat at the
+feaſt: <i>the beds were of gold and ſilver</i>; the couches
+on which they ſat, or rather reclined at eating, as
+was the manner of the eaſtern nations; theſe, ac-
+cording to the <i>Targum</i>, were of lambs wool, the
+fineſt and the ſofteſt, and the poſts of them were
+of gold, and their feet of ſilver. Such luxury ob-
+tained among the <i>Romans</i> in after-times{r}: theſe
+were placed <i>in a pavement of red and blue, and</i>
+<i>white and black marble</i>; which according to ſome
+are the porphyrite, parian, alabaſter and marble of
+various colours; the marble of the <i>Perſians</i> is of
+four colours, white, black, red and black, and
+white and black{s}; but others take them to be pre-
+cious ſtones, as <i>Jarchi</i> and <i>Aben Ezra</i>; the firſt is by
+the <i>Targum</i> interpreted cryſtal, by others the eme-
+rald, one of which <i>Theophraſtus</i>{t} ſpeaks of, as four
+cubits long, and three broad, which might be laid
+in a pavement; the third is, by <i>Bochart</i>{u}, ſuppoſed
+to be the pearl; and in the <i>Talmud</i>{w}, it it ſaid to
+be of ſuch a nature, that if placed in the middle
+of a dining-room, will give light in it as at noon-
+day, which ſeems to be what is called <i>Lychnites</i>;
+to which <i>Lucian</i>{x} aſcribes a like property: nor need
+all this ſeem ſtrange, ſince great was the luxury
+#block b
+of the eaſtern nations. <i>Philoſtratus</i>{y} ſpeaks of a
+temple in <i>India</i> paved with pearls, and which he
+ſays all the <i>Barbarians</i> uſe in their temples; parti-
+cularly it is ſaid{z}, that the roofs of the palaces of
+<i>Shuſhan</i> and <i>Ecbatana</i>, the palaces of the kings of
+<i>Perſia</i>, ſhone with gold and ſilver, ivory and am-
+ber; no wonder then that their pavements were of
+very valuable and precious ſtones: and from hence
+it appears, that the <i>Lithroſtrata</i>, the word here
+uſed by the <i>Septuagint</i>, or teſſerated pavements,
+were in uſe 400 years before the times of <i>Sylla</i>;
+where the beginning of them is placed by <i>Pliny</i>{a};
+there was a <i>Lithoſtraton</i> in the ſecond temple at
+<i>Jeruſalem</i>, by us rendered the pavement, <i>John</i> xix.
+13. perhaps the ſame with the room <i>Gazith</i>, ſo
+called from its being laid with hewn ſtone. <i>Ariſ-</i>
+<i>teas</i>{b}, who lived in the times of <i>Ptolemy Philadel-</i>
+<i>phus</i>, teſtifies, that the whole floor of the temple
+was a <i>Lithoſtraton</i>, or was paved with ſtone: it is
+moſt likely therefore that theſe had their original
+in the eaſtern country, and not in <i>Greece</i>, as <i>Pliny</i>{c}
+ſuppoſed.
+ꝟ. 7. <i>They gave them drink in veſſels of gold, the</i>
+<i>veſſels being divers one from another</i>, &c.] In the
+pattern and workmanſhip of them, though of the
+ſame metal, which diverſity made the feſtival the
+more grand; earthen cups, with the <i>Perſians</i>,
+were reckoned very mean; when a king would
+diſgrace a man, he obliged him to uſe earthen cups{d}.
+The <i>Targum</i> repreſents theſe veſſels to be the golden
+veſſels of the temple at <i>Jeruſalem</i>, <i>Nebuchadnezzar</i>
+carried away; which could not be, ſince they had
+been delivered by <i>Cyrus</i> to <i>Zerubbabel</i>, <i>Ezra</i> i.
+7—10. <i>and royal wine in abundance, according to</i>
+<i>the ſtate of the king</i>; ſuch as the king was able to
+give, the beſt he had, and that in great plenty;
+the wine the kings of <i>Perſia</i> uſed to drink, as
+<i>Strabo</i>{e} relates, was <i>Chalybonian</i> wine, or wine of
+<i>Helbon</i>, as it is called, <i>Ezek.</i> xxvii. 18. ſee the note
+there; but by the wine of the kingdom, as it may
+be rendered, is meant wine of the country; the
+wine of <i>Schiras</i> is reckoned the beſt in <i>Perſia</i>{f}.
+ꝟ. 8. <i>And the drinking was according to the law</i>,
+<i>none did compel</i>, &c.] According to the law <i>Aha-</i>
+<i>ſuerus</i> gave to his officers next mentioned, which
+was not to oblige any man to drink more than
+he choſe; the <i>Targum</i> is, “according to the cuſ-
+tom of his body;” that is, as a man is able to
+bear it, ſo they drank: ſome{*} read it, <i>the drink-</i>
+<i>ing according to the law, let none exact</i>; or require
+it to be, according to the cuſtom then in uſe in
+<i>Perſia</i>; for they were degenerated from their for-
+mer manners, and indulged to intemperance, as <i>Xe-</i>
+<i>nophon</i>{g} ſuggeſts: the law formerly was not to carry
+large veſſels into feaſts; but now, ſays he, they
+drink ſo much, that they themſelves muſt be car-
+ried out, becauſe they can’t go upright: and ſo
+it became a law with the <i>Greeks</i>, at their feſtivals,
+that either a man muſt drink or go out{h}; ſo the
+maſter of a feaſt, at which <i>Empedocles</i> was, ordered
+either that he ſhould drink, or the wine be poured
+on his head{i}; but ſuch force or compulſion <i>Aha-</i>
+<i>ſuerus</i> forbad; and thus with the <i>Chineſe</i> now, they
+force none to drink, but modeſtly invite them{k}:
+<i>for ſo the king had appointed to all the officers of</i>
+#catch <i>his</i>
+#sig 8
+#notes
+n | Midraſh Eſther, fol. 94. 1.
+o | Apud Joſeph. contr. Apion. l. 1. c. 22.
+p | Cteſias & Dinon in Athenæi Deipnoſoph. l. 4.
+q | Attica, ſive, l. 1. p. 48.
+r | Plin. Nat. Hiſt. l. 33. c. 11. Sueton. vit. Cæſar. c. 49.
+s | Univerſal Hiſtory, vol. 5. p. 87.
+t | Apud Plin. l. 37. c. 5.
+u | Hierozoic. par. 2. l. 5. c. 8.
+w | T. Bab. Megillah, fol. 12. 1.
+x | De Dea Syria.
+y | Vit. Apollon. l. 2. c. 11.
+z | Ariſtot. de Mundo, c. 6. Apuleius de Mundo.
+a | Nat. Hiſt. l. 36. c. 25.
+b | De 70 Interpret. p. 32.
+c | Ut ſupra.
+d | Cteſias in Athenæi Deipnoſoph. l. 11.
+e | Geograph. l. 15. p. 505.
+f | Univerſal Hiſtory, vol. 5. p. 85.
+* | Vid. Druſium in loc.
+g | Cyropædia, l. 8. c. 51.
+h | Cicero. Tuſculan. Quæſt. l. 5.
+i | Laert. in vit. ejus, l. 8. p. 608.
+k | Semedo’s Hiſtory of China, par. 1. c. 13.
+
+#page 156 f162
+#head 156 <i>E S T H E R.</i> Ch. i. ꝟ. 9—16.
+#block a
+<i>his houſe, that they ſhould do according to every</i>
+<i>man’s pleaſure</i>; to let them have what wine they
+would, but not force them to drink more than
+was agreeable to them.
+ꝟ. 9. <i>Alſo Vaſhti the queen made a feaſt for the</i>
+<i>women</i>, &c.] For it was not cuſtomary with the
+<i>Perſians</i>, nor other eaſtern nations, to admit of
+women to their feſtivals{m}, but they feaſted by them-
+ſelves. Who <i>Vaſhti</i> was, is not known with any
+certainty. Biſhop <i>Uſher</i>, who takes <i>Ahaſuerus</i> to
+be <i>Darius Hyſtaſpis</i>, thinks <i>Vaſhti</i> was <i>Atoſſa</i>, the
+daughter of <i>Cyrus</i>, whom he married. The <i>Tar-</i>
+<i>gumiſt</i> ſays, ſhe was the daughter of <i>Evil-merodach</i>,
+the ſon of <i>Nebuchadnezzar</i>. Her name ſeems
+to be the ſame with <i>Veſta</i>, a deity worſhipped by
+the <i>Perſians</i>, as <i>Xenophon</i>{n}, and ſignifies vehement
+fire, which was in great veneration with them; and
+therefore this queen is moſt likely to be of <i>Perſian</i>
+original: ſhe kept her feaſt <i>in the royal houſe which</i>
+belonged <i>to Ahaſuerus</i>; her gueſts not being ſo
+many, there was room enough in the king’s palace
+for them, and where it was more decent for them to
+be, than in the open air in the garden, and expoſed
+to the ſight of men.
+ꝟ. 10. <i>On the ſeventh day</i>, &c.] Of the feaſt,
+the laſt day of it, which the <i>Rabbins</i>, as <i>Jarchi</i> ob-
+ſerves, ſay was the ſabbath-day, and ſo the <i>Targum</i>:
+<i>when the heart of the king was merry with wine</i>;
+when he was intoxicated with it, and knew not
+well what he ſaid or did; and the diſcourſe at table
+ran upon the beauty of women, as the latter <i>Tar-</i>
+<i>gum</i>; when the king aſſerted there were no women
+ſo beautiful as thoſe of <i>Babylon</i>, and as a proof of
+it, ordered his queen to be brought in: <i>he com-</i>
+<i>manded Mehuman, Biztha, Harbona, Bigtha, and</i>
+<i>Abagtha, Zethar, and Carcas, the ſeven chamber-</i>
+<i>lains, that ſerved in the preſence of Ahaſuerus the</i>
+<i>king</i>; or eunuchs, as the word is ſometimes ren-
+dered; and ſuch perſons were made uſe of in the
+eaſtern countries to wait upon women, and ſo were
+proper to be ſent on the king’s errand to the
+queen.
+ꝟ. 11. <i>To bring Vaſhti the queen before the king</i>,
+&c.] Not againſt her will, or by force; but they
+were ſent to let her know it was the king’s plea-
+ſure, that ſhe ſhould come to him immediately:
+<i>with the crown royal</i>; that is, upon her head, to
+make her look the more grand and majeſtic: <i>to</i>
+<i>ſhew the people and the princes her beauty</i>; <i>for ſhe</i>
+was <i>fair to look upon</i>; which was not wiſely done,
+neither was it comely nor ſafe.
+ꝟ. 12. <i>But the queen refuſed to come at the king’s</i>
+<i>commandment by his chamberlains</i>, &c.] Even tho’
+he ſent by them again, as the <i>Targum</i>; and ſo ſays
+<i>Joſephus</i>{o}; which might not purely ariſe from pride
+in her, and contempt of him, but becauſe ſhe
+might conclude he was drunk, and knew not well
+what he did; and therefore had ſhe come at his
+command, when he was himſelf and ſober, he might
+blame her for coming, nay uſe her ill for it, and eſ-
+pecially if ſhe was to come naked, as ſay the <i>Jews</i>{p};
+and beſides it was contrary to the law of the <i>Per-</i>
+<i>ſians</i>, as not only <i>Joſephus</i>{q}, but <i>Plutarch</i>{r} ob-
+ſerves, which ſuffered not women to be ſeen in pub-
+lic; and particularly did not allow their wives to
+be with them at feaſts, only their concubines and
+harlots, with whom they could behave with more
+indecency; as for their wives, they were kept out
+#block b
+of ſight, at home{s}; and therefore <i>Vaſhti</i> might
+think it an indignity to be treated as an harlot or
+concubine: <i>therefore was the king very wroth, and</i>
+<i>his anger burned in him</i>; which was the more fierce,
+as he was inflamed with wine.
+ꝟ. 13. <i>Then the king ſaid to the wiſe men that</i>
+<i>knew the times</i>, &c.] Aſtrologers, as <i>Aben Ezra</i>,
+that knew the fit time for doing any thing; or that
+had knowledge of ancient times, hiſtorians, well
+read in hiſtory, and knew things that had happen-
+ed ſimilar to this: <i>for ſo</i> was <i>the king’s manner to-</i>
+<i>wards all that knew law and judgment</i>; it was cuſ-
+tomary with him in any caſe of difficulty to have
+the opinion and advice of thoſe that were expert in
+the law, and well underſtood right and wrong.
+Theſe are called by <i>Herodotus</i>{t}, the king’s judges.
+ꝟ. 14. <i>And the next unto him</i>, &c.] That ſat
+next to the king, and was the chief in dignity and
+authority under him, was <i>Carſhena</i>; and ſo every
+one in their rank and order, as next mentioned:
+<i>Shethar, Admatha, Tarſhiſh, Meres, Marſena</i>, and
+<i>Memucan</i>; who, according to the latter <i>Targum</i>,
+were of different countries; the 1ſt of <i>Africa</i>, the
+2d of <i>India</i>, the third of <i>Idumea</i>, the 4th of <i>Egypt</i>,
+the 5th of <i>Reſen</i>, <i>Gen.</i> x. 12. which is framed out
+of <i>Marſena</i>, who is dropped, and the laſt of <i>Jeru-</i>
+<i>ſalem</i>, ſaid to be <i>Daniel</i>; though the former <i>Tar-</i>
+<i>gum</i> makes him to be <i>Haman: the ſeven princes of</i>
+<i>Perſia and Media</i>; which cuſtom of having ſeven
+counſellors with the kings of <i>Perſia</i>, aroſe from the
+ſeven princes that ſlew <i>Smerdis</i> the pretender, and
+made <i>Darius Hyſtaſpis</i> king, the father of <i>Xerxes</i>:
+<i>which ſaw the king’s face</i>; were intimate and fami-
+liar with him, often in his preſence; yea, might
+go into it when they pleaſed, without the ceremony
+of being introduced; which privilege the above
+perſons reſerved to themſelves, when they placed
+<i>Darius</i> on the throne, as <i>Herodotus</i> relates{u}: <i>and</i>
+<i>which ſat the firſt in the kingdom</i>; next to the king,
+and were aſſiſting to him in the adminiſtration of
+government, ſee <i>Ezra</i> vii. 14.
+ꝟ. 15. <i>What ſhall we do unto the queen Vaſhti</i>,
+<i>according to law</i>, &c.] The king deſired to know
+what law was provided in ſuch a caſe as her’s, and
+what to be done according to it: <i>becauſe ſhe hath</i>
+<i>not performed the commandment of the king by the</i>
+<i>chamberlains?</i> as this was the crime, diſobedience
+to his commands, he would have thoſe who had
+knowledge of the law, conſider what puniſhment
+was to be inflicted on her for it, according to for-
+mer laws, uſages and cuſtoms, or as reaſon and
+juſtice required; and it being a feſtival, and they
+heated with wine, was no objection to a conſulta-
+tion on this head; for it was the manner of the
+<i>Perſians</i> at feſtivals, and when inflamed with wine,
+to conſult and determine about matters of the
+greateſt moment{w}; yea, reckoned their counſels
+and decrees firmer than when made when they were
+ſober{x}; ſo the ancient <i>Germans</i>{y}.
+ꝟ. 16. <i>And Memucan anſwered before the king and</i>
+<i>the princes</i>, &c.] Who was the laſt, and perhaps
+the leaſt and the youngeſt of the counſellors; it
+being appointed by the king, according to the lat-
+ter <i>Targum</i>, that when his counſellors ſat, the leaſt
+ſhould give their counſel firſt; juſt as puiſne
+judges, and the youngeſt peers with us, give their
+opinion in a caſe firſt: <i>Vaſhti the queen hath not</i>
+<i>done wrong to the king only, but alſo to all the princes</i>,
+#catch <i>and</i>
+#sig 8
+#notes
+m | Juſtin. e. Trogo, l. 41. c. 3.
+n | Cyropædia, l. 1. c. 23.
+o | Antiq. l. 11. c. 6. §. 1.
+p | Targum in loc. Midraſh Eſther, fol. 90. 1.
+q | Antiq. l. 11. c. 6. §. 1.
+r | In Themiſtocle.
+s | Macrob. Saturnal. l. 7. c. 1.
+t | Thalia, ſive, l. 3. c. 14, 31. ſo in Ælian. Var. Hiſt. l. 1. c. 34.
+u | Ib. c. 84, 118.
+w | Clio, ſive, l. 1. c. 133.
+x | Strabo. Geograph. l. 15. p. 505. Alex. ab Alex. Genial. Dier. l. 4. c. 11. & l. 5. c. 21.
+y | Tacitus de mor. German. c. 22.
+
+#page 157 f163
+#head Ch. i. ꝟ. 17—22. <i>E S T H E R.</i> 157
+#block a
+<i>and to all the people that are in all the provinces of</i>
+<i>the king Ahaſuerus</i>; he means, by ſetting a bad ex-
+ample to their wives, as after explained; it is an
+exaggeration of her crime, and made with a deſign
+to incenſe the king the more againſt her.
+ꝟ. 17. <i>For</i> this <i>deed of the queen ſhall come abroad</i>
+<i>unto all women</i>, &c.] It will ſoon be ſpread all
+over the king’s dominions, and reach the ears of
+the wives of all his ſubjects, and become their ge-
+neral talk every where: <i>ſo that they ſhall deſpiſe</i>
+<i>their huſbands in their eyes</i>; make light of their
+authority, refuſe ſubjection to them, ſlight their
+commands, and neglect to yield obedience to them,
+and ſo not give them the honour that is due unto
+them: <i>when it ſhall be reported, the king Ahaſuerus</i>
+<i>commanded Vaſhti the queen to be brought in before</i>
+<i>him, and ſhe came not</i>; was diſobedient to his com-
+mands, refuſed to go along with the chamberlains
+ſent by the king to fetch her.
+ꝟ. 18. Likewiſe <i>ſhall the ladies of Perſia and Me-</i>
+<i>dia ſay this day unto the king’s princes, which have</i>
+<i>heard of the deed of the queen</i>, &c.] From hence-
+forward they’ll give a like anſwer to their huſ-
+bands, when they lay their commands upon them,
+as <i>Vaſhti</i> has to the king; they’ll tell them to their
+faces they’ll not obey their orders: <i>thus</i> ſhall there
+ariſe <i>too much contempt and wrath</i>; there will be in
+wives a general contempt of their huſbands, which
+will cauſe diſcord and ſtrife, quarrels, wrath and
+anger; contempt on one part, wrath on the other,
+and contention between both.
+ꝟ. 19. <i>If it it pleaſe the king, let there go a royal</i>
+<i>commandment from him</i>, &c.] Not only a procla-
+mation made, but a law enacted and publiſhed
+by royal authority: <i>and let it be written among the</i>
+<i>laws of the Perſians and Medes, that it be not al-</i>
+<i>tered</i>; for ſo it was, that when a law was made,
+and ſigned, and ſealed, and regiſtered among the
+laws of the kingdom, it remained unalterable, <i>Dan.</i>
+vi. 8, 15. this precaution <i>Memucan</i> took for his
+own ſafety; for had the king acted upon his ad-
+vice, without paſſing it into a law in ſuch form,
+he might change his mind, and recal <i>Vaſhti</i>, who
+would not fail of venting her wrath upon the
+counſellor, and ſo he be in danger of loſing his life
+for it: <i>that Vaſhti come no before king Ahaſuerus</i>;
+but be entirely divorced, never to be received any
+more: <i>and let the king give her royal eſtate unto an-</i>
+<i>other that is better than ſhe</i>; or <i>to her companion</i>{z};
+that was with her in the houſe of the women in
+the ſeraglio; one that was fairer, as the <i>Targum</i>,
+or of a better diſpoſition than her; let her be made
+queen, and enjoy all the honour, and dignity, and
+marks of royalty <i>Vaſhti</i> did; her throne, her crown,
+and royal apparel, as it is interpreted in an ancient
+<i>Jewiſh</i> writing{a}.
+ꝟ. 20. <i>And when the king’s decree which he ſhall</i>
+<i>make, ſhall be publiſhed throughout all his empire</i>,
+&c.] As it was proper it ſhould, ſince the report
+of the queen’s deed would be made every where:
+#block b
+<i>for it is great</i>; the empire conſiſting of 127 pro-
+vinces, ꝟ. 1. <i>Aben Ezra</i> and <i>Abendana</i> interpret
+it, <i>though</i> it is great, yet the decree ſhould be pub-
+liſhed throughout; the latter obſerves, that this
+may reſpect the king’s decree; and ſo the <i>Targum</i>
+is, “for his decree is great;” it reſpecting a mat-
+ter of great importance, and relating to a great
+perſonage, and would have great effect on the
+minds of perſons, when it was obſerved, that one
+ſo great was treated in this manner: and there-
+fore <i>all the wives ſhall give to their huſbands honour</i>,
+<i>both to great and ſmall</i>; ſpeaking reſpectfully to
+them, yielding a ready and chearful obedience to
+all their commands; which would be done to princes
+and peaſants, to high and low, to every rank of
+men.
+ꝟ. 21. <i>And the ſaying pleaſed the king and the</i>
+<i>princes</i>, &c.] The king, and the other ſix princes
+and counſellors approved of the propoſal, and una-
+nimouſly agreed to it: <i>and the king did according to</i>
+<i>the word of Memucan</i>; paſſed a law according to
+his advice, and ſigned and ſealed it, and regiſtered
+it among the laws of the kingdom, not to be re-
+voked.
+ꝟ. 22. <i>For he ſent letters unto all the king’s pro-</i>
+<i>vinces</i>, &c.] The 127 provinces, ꝟ. 1. which,
+according to the <i>Targum</i>, were written and ſealed
+with his own ſeal; which is very probable: <i>into</i>
+<i>every province according to the writing thereof, and</i>
+<i>to every people after their language</i>; that is, theſe
+letters were written in the language, and in the cha-
+racters in which that language was written, uſed
+in each of the provinces to which theſe letters were
+ſent, that they might be eaſily read and underſtood
+by all: the ſum of which was, <i>that every man</i>
+<i>ſhould bear rule in his own houſe</i>; be prince, lord,
+and maſter there, and his commands obeyed, not
+only by his children and ſervants, but by his wife
+alſo: <i>and that it ſhould be publiſhed according to the</i>
+<i>language of every people</i>; but as this is expreſſed,
+or at leaſt implied in the firſt clauſe of this verſe,
+it ſhould rather be rendered, <i>and that he ſhould</i>
+<i>ſpeak according to the language of his people</i>; and ſo
+is the latter <i>Targum</i>; it ſeems as if a man, who
+had married a woman in another country, in com-
+plaiſance to her had neglected his own native tongue,
+and uſed hers in the family, by which means he
+loſt, or ſeemed to loſe his authority in it: now to
+guard againſt this, this part of the law was made;
+and, according to <i>Jarchi</i>, the huſband was to com-
+pel his wife to learn and ſpeak his language, if
+ſhe was a foreigner; to which agrees the firſt <i>Tar-</i>
+<i>gum</i>, which paraphraſes the whole thus, “that a
+man rule over his wife, and oblige her to ſpeak ac-
+cording to the language of her huſband, and the
+ſpeech of his people;” and in after-times, <i>Bahram</i>
+<i>Gaur</i> forbid any other language, beſides the <i>Per-</i>
+<i>ſian</i>, to be uſed within his port, either in ſpeaking
+or writing{b}.
+#block h
+C H A P. II.
+#block a
+#dropcap B
+BY the advice of the miniſters of king <i>Ahaſue-</i>
+<i>rus</i>, fair virgins were ſought for throughout
+his dominions, and brought to his chamberlain,
+the keeper of the women, among whom was <i>Eſther</i>,
+#block b
+a <i>Jewiſh</i> virgin, ꝟ. 1—8. who found favour with
+the chamberlain, and afterwards with the king,
+who made her queen inſtead of <i>Vaſhti</i>, and a feaſt
+on that account, ꝟ. 9—18. <i>Mordecai</i>, to whom
+#catch <i>Eſther</i>
+#sig Vol. III. N°. 5. S ſ
+#notes
+z | {he:לרעותה} ſodali ejus, Montanus; ſociæ ejus, Tigurine verſion, Druſius, Rambachius.
+a | Tikkune Zohar, correct. 21. fol. 59. 2.
+b | Vid. Caſtel. Lexic. Perſic. col. 266.
+
+#page 158 f164
+#head 158 ESTHER. Ch. ii. ꝟ. 1—7.
+#block a
+<i>Eſther</i> was related, and according to whoſe advice
+ſhe acted, ſitting in the king’s gate, diſcovered a
+conſpiracy againſt the king, which he now made
+known to <i>Eſther</i>, ꝟ. 19—23.
+ꝟ. 1. <i>After theſe things, when the wrath of king</i>
+<i>Ahaſuerus was appeaſed</i>, &c.] Which went off
+with his wine, and ſo was quickly after, a few
+days at moſt; unleſs this can be underſtood as af-
+ter the expedition of <i>Xerxes</i> into <i>Greece</i>, from
+whence he returned to <i>Shuſhan</i>, in the 7th year of
+his reign; and if he is the <i>Ahaſuerus</i> here meant,
+he married <i>Eſther</i> that year, ꝟ. 16. and it ſeems
+certain, that after his expedition he gave himſelf
+up to his amours, and in his way at <i>Sardis</i> he fell
+in love with his brother’s wife, and then with his
+daughter{b}: <i>he remembered Vaſhti</i>; her beauty, and
+was grieved, as <i>Jarchi</i> obſerves, that ſhe was re-
+moved from him; and ſo <i>Joſephus</i> ſays{c}, that he
+paſſionately loved her, and could not bear parting
+with her, and therefore was grieved that he had
+brought himſelf into ſuch difficulties: the <i>Targu-</i>
+<i>miſts</i> carry it farther, and ſay, that he was wroth
+with thoſe that adviſed him to it, and ordered them
+to be put to death, and that they were: <i>and what</i>
+<i>ſhe had done</i>; that it was a trivial thing, and not
+deſerving of ſuch a ſentence as he had paſſed upon
+her; that it was not done from contempt of him,
+but from modeſty, and a ſtrict regard to the laws
+of the <i>Perſians</i>: <i>and what was decreed againſt her</i>;
+that ſhe ſhould come no more before him, but be
+divorced from him; the thought of which gave
+him great great pain and uneaſineſs.
+ꝟ. 2. <i>Then ſaid the king’s ſervants that miniſtered</i>
+<i>unto him</i>, &c.] Fearing that if <i>Vaſhti</i> ſhould be
+reſtored, vengeance would be taken on them; or
+however to remove the grief and melancholy of
+the king, they gave the following advice: <i>let there</i>
+<i>be fair young virgins ſought for the king</i>; that he
+might enjoy them, and chooſe one of them, the
+moſt agreeable to him, and put her in the room
+of <i>Vaſhti</i>.
+ꝟ. 3. <i>And let the king appoint officers in all the</i>
+<i>provinces of his kingdom</i>, &c.] Who beſt knew
+where beautiful virgins might be found in their re-
+ſpective provinces, in which they dwelt: <i>that they</i>
+<i>may gather together all the fair young virgins unto</i>
+<i>Shuſhan the palace</i>; the metropolis of the king-
+dom, where was the royal palace: <i>to the houſe of</i>
+<i>the women, unto the cuſtody of Hege the king’s cham-</i>
+<i>berlain, the keeper of the women</i>; in which houſe
+it ſeems were two apartments, one for the virgins
+before they were introduced to the king, the other
+for them when they were become his concubines,
+which had a keeper alſo; but this <i>Hege</i> ſeems to
+have been over the whole houſe, ꝟ. 14. it was
+not only uſual with the eaſtern people, as with the
+<i>Turks</i> now, for great perſonages to have keepers
+of their wives and concubines, but with the <i>Ro-</i>
+<i>mans</i> alſo{d}: <i>and let their things for purification be</i>
+<i>given</i> them; ſuch as oil of myrrh, ſpices, <i>&c.</i> to
+remove all impurity and ill ſcent from them, and
+make them look ſmooth and beautiful.
+ꝟ. 4. <i>And let the maiden which pleaſeth the king</i>
+<i>be queen inſtead of Vaſhti</i>, &c.] Have the royal
+eſtate that was taken from <i>Vaſhti</i>, given to her,
+the crown royal ſet on her head, <i>&c. and the thing</i>
+#block b
+<i>pleaſed the king, and he did ſo</i>; appointed officers
+in all his provinces to ſeek out the moſt beauti-
+ful virgins, and bring them to his palace; ſo with
+the <i>Chineſe</i> now, the king never marries with any
+of his kindred, though ever ſo remote; but there
+is ſought throughout his kingdom a damſel of
+12 or 14 years, of perfect beauty, good natural
+parts, and well inclined to virtue; whence, for the
+moſt part, the queen is the daughter of ſome ar-
+tiſan; and in their hiſtory{e}, mention is made of
+one that was the daughter of a maſon.
+ꝟ. 5. <i>Now in Shuſhan the palace was a certain</i>
+<i>Jew</i>, &c.] Not one of the tribe of <i>Judah</i>, for he
+was afterwards called a <i>Benjaminite</i>; but was ſo cal-
+led, becauſe he was of the kingdom of <i>Judah</i>, which
+conſiſted of both tribes. <i>Jarchi</i> ſays, all that were
+carried captive with the kings of <i>Judah</i> were called
+<i>Jews</i> among the nations, though of another tribe:
+<i>whoſe name</i> was <i>Mordecai, the ſon of Jair, the ſon</i>
+<i>of Shimei, the ſon of Kiſh, a Benjamite</i>; who was
+among thoſe that came with <i>Zerubbabel</i> from <i>Ba-</i>
+<i>bylon</i> to <i>Jeruſalem</i>, and returned to <i>Perſia</i> again,
+<i>Ezra</i> ii. 2. <i>Neh.</i> vii. 7. though ſome think this
+was another <i>Mordecai</i>; ſee the note on <i>Ezra</i> ii. 2.
+who deſcended not from <i>Kiſh</i>, the father of <i>Saul</i>,
+but a later and more obſcure perſon.
+ꝟ. 6. <i>Who had been carried away from Jeruſalem</i>,
+&c.] Which, according to ſome{f}, is to be con-
+nected, not with <i>Mordecai</i>, but with <i>Kiſh</i>, his great
+grandfather; and indeed otherwiſe <i>Mordecai</i> muſt
+be now a very old man, and <i>Eſther</i> his couſin-
+german, they being brothers children, muſt be at
+an age, one would think, not to be reckoned among
+young virgins, and not be ſo amiable as ſhe is re-
+preſented; and indeed, according to the former
+<i>Targum</i>, ſhe was 75 years of age, which is not
+credible; and yet this, and more ſhe muſt be, to
+be equal to <i>Mordecai</i>, if he was carried captive, as
+follows: <i>with the captivity which had been carried</i>
+<i>away with Jeconiah king of Judah, whom Nebu-</i>
+<i>chadnezzar the king of Babylon had carried away</i>;
+which was eleven years before the deſtruction of
+<i>Jeruſalem</i>, for ſo long <i>Zedekiah</i> reigned after that
+captivity of <i>Jeconiah</i>: hence Sir <i>John Marſham</i>{g}
+makes this affair of <i>Eſther</i> to be within the time
+of the <i>Babyloniſh</i> captivity, and places <i>Ahaſuerus</i>
+her huſband between <i>Darius</i> the <i>Mede</i> and <i>Cyrus</i>,
+contrary to hiſtory and ſcripture, ſee <i>Dan.</i> vi. 28.
+ꝟ. 7. <i>And he brought up Hadaſſah (that is Eſther)</i>
+<i>his uncle’s daughter</i>, &c.] Her <i>Hebrew</i> name was
+<i>Hadaſſah</i>, which ſignifies a myrtle, to which the
+<i>Iſraelites</i>, and good men among them, are ſome-
+times compared, <i>Zech.</i> i. 8. Her <i>Perſian</i> name
+was <i>Eſther</i>, which ſome derive from <i>Satar</i>, to hide,
+becauſe hidden in the houſe of <i>Mordecai</i>, ſo the
+former <i>Targum</i>, and by his advice concealed her
+kindred: or rather ſhe was ſo called by <i>Ahaſuerus</i>,
+when married to him, this word ſignifying in the
+<i>Perſian</i> language a <i>ſtar</i>{h}; and ſo the latter <i>Targum</i>
+ſays, ſhe was called by the name of the ſtar of <i>Ve-</i>
+<i>nus</i>, which in <i>Greek</i> is {grc:αστηρ}; though it is ſaid{i},
+that the myrtle, which is called <i>Hadaſſah</i> in <i>He-</i>
+<i>brew</i>, is in the <i>Syriac</i> language <i>Eſta</i>; ſo <i>Aſa</i> in the
+<i>Talmud</i>{k} ſignifies a myrtle; and, according to <i>Hille-</i>
+<i>rus</i>{l}, <i>Eſther</i> ſignifies the black myrtle, which is reckon-
+ed the moſt excellent; and ſo <i>Ameſtris</i>, according to
+him, ſignifies the ſole myrtle, the incomparable one.
+#catch <i>Xerxes</i>
+#notes
+b | Herodot. Calliope, ſive, l. 9. c. 107.
+c | Antiq. l. 11. c. 6. §. 2.
+d | Pone ſeram, cohibe, &c. Juvenal. Satyr. 6. ꝟ. 346, 347.
+e | Semedo’s Hiſtory of China, part 1. ch. 23.
+f | Vid. Rainold. de lib. Apocryph. Prælect. 113, 117, 146.
+g | Chronicon. ſec. 18. p. 609, 621.
+h | Caſtell. Lex. Perſic. Latin. col. 329. Vid. Pfeiffer. difficil. Script. cent. 3. loc. 28.
+i | Caphtor Uperah, fol. 60. 2.
+k | T. Bab. Sanhedrin, fol. 44. 1.
+l | Onomaſtic. Sacr. p. 621, 622.
+
+#page 159 f165
+#head Ch. ii. ꝟ. 8—15. ESTHER. 159
+#block a
+<i>Xerxes</i> had a wife, whoſe name was <i>Ameſtris</i>, which
+<i>Scaliger</i> thinks is as if it was {he:הם אסתר}, and the
+ſame with <i>Eſther</i>; but to this are objected, that her
+father’s name was <i>Otanes</i>, and her cruelty in the mu-
+tilation of the wife of <i>Maſiſtis</i>, her huſband’s brother,
+and burning alive 14 children of the beſt families of
+the <i>Perſians</i>, as a ſacrifice to the infernal gods; and
+beſides, <i>Xerxes</i> had a ſon by her marriageable, in
+the ſeventh year of this reign{m}, the year of <i>Aha-</i>
+<i>ſuerus</i>, in which he married <i>Eſther</i>: but it is ob-
+ſerved by ſome, that theſe things are confounded
+with the deſtruction of <i>Haman</i>’s family, or told by
+the <i>Perſians</i> to obliterate the memory of <i>Eſther</i>,
+from whom they paſſed to the <i>Greek</i> hiſtorians:
+<i>for ſhe had neither father nor mother</i>; according to
+the former <i>Targum</i>, her father died and left her
+mother with child of her, and her mother died as
+ſoon as ſhe was delivered of her: <i>and the maid</i>
+was <i>fair and beautiful</i>; which was both the reaſon
+why ſhe was taken and brought into the king’s
+houſe, and why <i>Mordecai</i> took ſo much care of
+her: <i>whom Mordecai, when her father and mother</i>
+<i>were dead, took for his own daughter</i>; loved her,
+and brought her up as if ſhe had been his daugh-
+ter, and called her ſo, as the <i>Targum.</i> The <i>Rab-</i>
+<i>bins</i>, as <i>Jarchi</i> and <i>Aben Ezra</i> obſerve, ſay, he
+took her in order to make her his wife; and ſo
+the <i>Septuagint</i> render it; though perhaps no more
+may be intended by that verſion, than that he
+brought her up to woman’s eſtate. <i>Joſephus</i>{n} calls
+him her uncle; and ſo the <i>Vulgate Latin</i> verſion,
+his brother’s daughter; but both are miſtaken.
+ꝟ. 8. <i>So it came to paſs, when the king’s com-</i>
+<i>mandment and decree was heard</i>, &c.] In the ſeve-
+ral provinces of his kingdom: <i>and when many</i>
+<i>maidens were gathered unto Shuſhan the palace, to the</i>
+<i>cuſtody of Hegai</i>; <i>Joſephus</i>{o} ſays, there were ga-
+thered to the number of 400: <i>that Eſther was</i>
+<i>brought alſo unto the king’s houſe, to the cuſtody of</i>
+<i>Hegai, the keeper of the women</i>; by force, as <i>Aben</i>
+<i>Ezra</i> and the former <i>Targum</i>, and ſo the word is
+ſometimes uſed.
+ꝟ. 9. <i>And the maiden pleaſed him</i>, &c.] Not the
+king, into whoſe preſence ſhe was not yet introdu-
+ced, but the chamberlain; her beauty and her beha-
+viour recommended her to him, and he concluded
+within himſelf that ſhe was the perſon that of all
+would be acceptable to the king: <i>and ſhe obtained</i>
+<i>kindneſs of him</i>; had favours ſhown others had not:
+<i>and he ſpeedily gave her her things for purification</i>;
+as oil, ſpices, <i>&c.</i> that ſhe might be the ſooner
+fitted to be had into the king’s preſence: <i>with ſuch</i>
+<i>things as belonged to her</i>; food and drink from the
+king’s table; the <i>Targum</i> interprets it gifts, as
+chains and royal apparel: <i>and ſeven maidens which</i>
+<i>were given her, out of the king’s houſe</i>; to wait
+upon her the ſeven days of the week, as the ſame
+<i>Targum</i>: <i>and he preferred her and her maids unto</i>
+<i>the beſt</i> place <i>of the houſe of the women</i>; removed
+her and them to it, which was the moſt ſplendid,
+had large, airy, and pleaſant rooms.
+ꝟ. 10. <i>Eſther had not ſhewed her people nor her</i>
+<i>kindred</i>, &c.] What nation or family ſhe was of;
+it not being aſked, ſhe was under no obligation to
+declare it; and being born in <i>Shuſhan</i>, as very pro-
+bable, ſhe was taken to be a <i>Perſian</i>: <i>for Mordecai</i>
+<i>had charged her, that ſhe ſhould not ſhew</i> it; leſt ſhe
+ſhould be deſpiſed and ill treated on that account;
+fearing if the king knew it, he would not marry her,
+#block b
+as <i>Aben Ezra</i>; or rather, as the ſame writer thinks,
+that ſhe might keep the law of God privately, ob-
+ſerve the ſabbath, <i>&c.</i>
+ꝟ. 11. <i>And Mordecai walked every day before the</i>
+<i>court of the womens houſe</i>, &c.] Being one of the
+court, and in an high poſt, as <i>Aben Ezra</i> thinks,
+he might walk there without being examined, and
+called to an account for it: <i>to know how Eſther</i>
+<i>did</i>; to enquire of her health and proſperity, or
+peace, the word here uſed ſignifies, even all ſorts
+of it: <i>and what ſhould become of her</i>; or was done
+to her, whether ſhe was well uſed, or as yet in-
+troduced to the king, how it fared with her, and
+what befel her.
+ꝟ. 12. <i>Now when every maid’s turn was come to</i>
+<i>go in to king Ahaſuerus, after that ſhe had been</i> 12
+<i>months, according to the manner of women</i>, &c.]
+That were prepared in the houſe of the women to
+be preſented to the king for his liking; for it
+ſeems that theſe virgins came in turns to him, ac-
+cording to the time they had been in the houſe;
+as did the wives of the kings of <i>Perſia</i>, as <i>Hero-</i>
+<i>dotus</i> relates{p}: <i>for ſo were the days of their purifi-</i>
+<i>cations accompliſhed</i>; that is, in the ſpace of 12
+months, which were thus divided: to wit, <i>ſix</i>
+<i>months with oil of myrrhe</i>; which <i>Ben Melech</i> inter-
+prets of muſk: <i>and ſix months with ſweet odours</i>;
+the former was uſed to make the ſkin ſmooth and
+ſoft, and theſe to remove all ill ſcents thro’ ſweat,
+or any other cauſe: <i>and with</i> other <i>things for the</i>
+<i>purifying of women</i>; by bathing, rubbing, <i>&c.</i> and
+ſuch a ſpace of time was obſerved not only for
+the thorough purification of them, but partly was
+of ſtate and grandeur, and partly that it might be
+a clear caſe they were not with child by another,
+before they came to the king.
+ꝟ. 13. <i>Then thus came every virgin unto the king</i>,
+&c.] When her 12 months were up, and ſhe
+was purified in the manner before obſerved: <i>what-</i>
+<i>ſoever ſhe deſired was given her, to go with her out</i>
+<i>of the houſe of the women unto the king’s houſe</i>;
+whatever ſhe demanded the chamberlain was obli-
+ged to furniſh her with, or grant it to her, whe-
+ther for ornament, as jewels, rich apparel, <i>&c.</i> or
+for attendance; whatever prince or peer ſhe re-
+quired to accompany her to the king, was to be ob-
+tained for her, as the <i>Targum</i>; and every thing
+for mirth, all kinds of ſongs, or inſtruments of
+muſic, as <i>Jarchi.</i>
+ꝟ. 14. <i>In the evening ſhe went, and on the mor-</i>
+<i>row ſhe returned into the ſecond houſe of the wo-</i>
+<i>men</i>, &c.] Or the other apartment of the houſe
+of the women, where were kept thoſe the king
+had made his concubines or ſecondary wives. <i>Aben</i>
+<i>Ezra</i> interprets it the ſecond time, and ſo the <i>Tar-</i>
+<i>gum</i> by <i>again</i>: <i>to the cuſtody of Shaaſhgaz the king’s</i>
+<i>chamberlain, which kept the concubines</i>; of which
+the kings of <i>Perſia</i> had a great number; <i>Darius</i>,
+whom <i>Alexander</i> conquered, had 360{q}: <i>ſhe came</i>
+<i>in unto the king no more, except the king delighted in</i>
+<i>her, and that ſhe was called by name</i>; but remained
+ſhut up in the houſe, and might not lie with, nor
+be married to another man.
+ꝟ. 15. <i>Now when the turn of Eſther the daughter</i>
+<i>of Abihail</i>, &c.] For this was her father’s name,
+and not <i>Aminadab</i>, as the <i>Septuagint</i> verſion: <i>the</i>
+<i>uncle of Mordecai, who had taken her for his daugh-</i>
+<i>ter</i>; which makes it quite clear that <i>Mordecai</i> was
+not <i>Eſther</i>’s uncle, as <i>Joſephus</i>, but her own couſin:
+#catch now
+#sig 7
+#notes
+m | Herodot. Calliope, ſive, l. 9. c. 107, 111. & Polymnia, ſive, l. 7. c. 61, 114.
+n | Ut ſupra.
+o | Ibid.
+p | Thalia, ſive, l. 3. c. 69.
+q | Curt. Hiſt. l. 3. c. 3.
+
+#page 160 f166
+#head 160 ESTHER. Ch. ii. ꝟ. 16—21.
+#block a
+now when her turn <i>was come to go in unto the king</i>;
+which the virgins under purification took by turns,
+ꝟ. 14. <i>ſhe required nothing but what Hegai the king’s</i>
+<i>chamberlain, the keeper of the women, appointed</i>; what
+he ordered her to have, or to do, ſhe ſubmitted to,
+being in his hands, and ſo obeyed his orders; but
+more ſhe aſked not, either for ornament or atten-
+dance, being not at all ſolicitous whether the king
+liked her or not; for it was not of choice, but by
+conſtraint ſhe went unto him; nor needed ſhe any
+thing to recommend her, her virtue, modeſty and
+beauty were ſufficient: <i>and Eſther obtained favour</i>
+<i>of all them that looked upon her</i>; when ſhe came to
+court, the eyes of all were attracted to her; all
+admired her beauty, her innocent and modeſt look,
+and her graceful mien and deportment.
+ꝟ. 16. <i>So Eſther was taken unto king Ahaſuerus</i>,
+<i>into his houſe royal</i>, &c.] Did not return on the
+morrow to the houſe of the women, as thoſe who
+only became the king’s concubines did, ꝟ. 14. but
+ſhe was taken to be his wife, and deſigned for his
+queen, and ſo was retained in his palace, and placed
+in an apartment ſuitable to the dignity ſhe was
+about to be advanced unto: and this was done <i>in the</i>
+<i>tenth month, which is the month Tebeth</i>; and an-
+ſwers to part of <i>December</i> and part of <i>January</i>;
+not the 12th month <i>Adar</i>, as the <i>Septuagint</i> ver-
+ſion, and ſo <i>Joſephus</i>{q}, contrary to the original
+text: either that law had not obtained among the
+<i>Perſians</i>, or the king thought himſelf not bound
+by it, which forbid marriage at any other time than
+the beginning of the vernal equinox{r}: <i>in the 7th</i>
+<i>year of his reign</i>; and the divorce of <i>Vaſhti</i> being
+in the third year of his reign; it was four years
+before <i>Eſther</i> was taken by him; who, if <i>Xerxes</i>, it
+may be accounted for by his preparation for, and
+engagement in a war with <i>Greece</i>, which took him
+up all this time; and from whence he returned in
+the ſeventh year of his reign, at the beginning of
+it, and married <i>Eſther</i> at the cloſe of it, ſee ꝟ. 1.
+as may be ſuggeſted.
+ꝟ. 17. <i>And the king loved Eſther above all the</i>
+<i>women</i>, &c.] The virgins he made his concu-
+bines, as next explained; though <i>Jarchi</i> interprets
+it of married women, for ſuch he ſuppoſes were
+gathered and brought to him, as well as virgins:
+<i>and ſhe obtained grace and favour in his ſight more</i>
+<i>than all the virgins</i>; who had been purified, and in
+their turns brought to him: <i>ſo that he ſet the</i>
+<i>royal crown upon her head, and made her queen in-</i>
+<i>ſtead of Vaſhti</i>; declared her queen, and gave her
+all the enſigns of royalty: ſo it was uſual with the
+eaſtern kings, to put a crown or diadem on the
+heads of their wives at the time of marriage, and
+declare them queens{s}.
+ꝟ. 18. <i>Then the king made a great feaſt unto all</i>
+<i>his princes and ſervants</i>, even <i>Eſther’s feaſt</i>, &c.]
+A feaſt to all his nobles, courtiers, and miniſters
+of ſtate, on account of his marriage with <i>Eſther</i>;
+which, according to the <i>Greek</i> verſion, was held
+ſeven days; but, according to <i>Joſephus</i>, it laſted a
+whole month{t}: <i>and he made a releaſe to the pro-</i>
+<i>vinces</i>; of taxes and tribute due to him, as was
+the cuſtom of the kings of <i>Perſia</i> when they came
+to the throne, as <i>Herodotus</i>{u} relates; ſo <i>Smerdis</i>
+the magus that mounted the throne after <i>Cambyſes</i>,
+pretending to be his brother, releaſed them for
+#block b
+three years to come{w}; and <i>Grotius</i> ſays, kings uſed
+to do it at their marriage, but gives no inſtance of
+it: <i>and gave gifts</i>; according to the latter <i>Targum</i>,
+to the provinces, all of them, that he might be
+ſure that the people of <i>Eſther</i> ſhared his favours,
+who were as yet unknown; but rather theſe
+gifts were given to his nobles, or it may be to
+<i>Eſther</i>; ſo the former <i>Targum</i>, “he gave to her a
+gift and portion:” <i>according to the ſtate of the king</i>;
+his royal ability and munificence, and ſuitable to
+his grandeur; and it was uſual with the <i>Perſian</i>
+kings to give to their wives whole cities for one
+thing or another, as for necklaces, hairlaces, ſhoes,
+<i>&c.</i>{x} <i>Socrates</i>{y} ſpeaks of a whole country in <i>Per-</i>
+<i>ſia</i> called the <i>Queen’s girdle</i>, and another her <i>Head-</i>
+<i>dreſs.</i>
+ꝟ. 19. <i>And when the virgins were gathered toge-</i>
+<i>ther the ſecond time</i>, &c.] Some think this ſecond
+collection is, that which was made when <i>Eſther</i>
+was taken and brought to the keeper of the wo-
+men, called the ſecond, in reference to a former
+collection of them, made when <i>Vaſhti</i> was taken
+and made queen; but as there is no proof of
+any ſuch collection then made, rather the caſe was
+this, ſuch was the luſt of the king, though he
+had a queen he loved, and a multitude of concu-
+bines, yet a ſecond collection of virgins was made
+for his gratification: <i>then Mordecai ſat in the king’s</i>
+<i>gate</i>; or court, being an officer in it, promoted by
+the intereſt of <i>Eſther</i>, though not as yet known
+to be a relation of her’s; ſo {grc:θυρα} in <i>Xenophon</i>{z} is
+uſed of the court of the king of <i>Perſia</i>, as the <i>Ot-</i>
+<i>toman</i> or <i>Turkiſh</i> court is now called the <i>Port.</i>
+ꝟ. 20. <i>Eſther had not ſhewed her kindred nor</i>
+<i>her people, as Mordecai had charged her</i>, &c.] As
+not before, ſo neither ſince ſhe was made queen,
+ſee ꝟ. 10. though, according to the <i>Targums</i>, ſhe
+was urged to it by the king himſelf: <i>for Eſther</i>
+<i>did the commandment of Mordecai, like as when ſhe</i>
+<i>was brought up with him</i>; which ſhewed great humi-
+lity in her, notwithſtanding her advancement, great
+reſpect to him, and a ſenſe of gratitude for the kind-
+neſs he had ſhown; and this charge to her was
+ſtill continued by <i>Mordecai</i>, partly that ſhe might
+not fall into contempt, and partly to prevent ha-
+tred and envy to the <i>Jewiſh</i> nation, through her
+promotion; but chiefly ſo it was ordered in pro-
+vidence, the proper time being not yet come.
+ꝟ. 21. <i>In thoſe days, while Mordecai ſat in the</i>
+<i>king’s gate</i>, &c.] Being, as before obſerved, an
+officer at court: <i>two of the king’s chamberlains</i>,
+<i>Bigthan and Tereſh, of thoſe that kept the door</i>; of
+the inner court, as <i>Aben Ezra</i>, of the doors of his
+bed-chamber; perhaps they were the chief of his
+body-guards, as the <i>Septuagint</i> verſion; in after-
+times, ſuch officers were about the chambers of
+great perſonages as their guards{a}: theſe <i>were</i>
+<i>wroth, and ſought to lay hand on the king Ahaſue-</i>
+<i>rus</i>; to poiſon him, as <i>Jarchi</i> and both the <i>Tar-</i>
+<i>gums</i>; however, to take away his life by ſome
+means or another. <i>Gorionides</i>{b} ſays, their deſign
+was, while the king was aſleep, to cut off his head,
+and carry it to the king of <i>Greece</i>; there being
+at that time great wars between the kingdom of
+<i>Greece</i>, and the kingdom of <i>Perſia</i>, which exactly
+agrees with the times of <i>Xerxes</i>, and with this part
+of his reign, about the ſeventh year of it; what
+#catch was
+#sig 4
+#notes
+q | Ut ſupra.
+r | Strabo. Geograph. l. 1. p. 504.
+s | Vid. Paſchalium de Coronis, l. 10. c. 8. p. 689.
+t | Ut ſupra
+u | Erato, ſive, l. 6. c. 59.
+w | Thalia, ſive, l. 3. c. 67.
+x | Herodot. Euterpe, ſive, l. 2. c. 98, Cicero in Verrem, l. 3. orat. 8.
+y | In Plat. Alcibiad.
+z | Cyropædia, l. 8. c. 2, 5, 11, 40.
+a | Vid. Pignorium de Servis, p. 408, &c. & Popma de Servis, p. 33. & Alſtorph. de Lectis vet. c. 12.
+b | Hiſt. Heb. l. 2. c. 1. p. 72.
+
+#page 161 f167
+#head Ch iii. ꝟ 1—4. ESTHER. 161
+#block a
+was the occaſion of this wrath is not ſaid; it is
+thought to be either the divorce of <i>Vaſhti</i>, whoſe
+creatures they were, or the marriage of <i>Eſther</i>,
+and particularly the promotion of <i>Mordecai</i>, fear-
+ing they ſhould be turned out of their places; ſo
+the former <i>Targum.</i>
+ꝟ. 22. <i>And the thing was known to Mordecai</i>,
+&c.] But by what means does not appear; the
+<i>Jewiſh</i> writers ſay{c}, theſe two men were <i>Tarſians</i>,
+and ſpoke in the <i>Tarſian</i> language, which they
+thought <i>Mordecai</i> did not underſtand; but he be-
+ing ſkilled in languages over-heard them, and un-
+derſtood what they ſaid; but, according to <i>Joſe-</i>
+<i>phus</i>{d}, it was diſcovered to him by <i>Barnabazus</i>, a
+ſervant of one of the chamberlains; the latter <i>Tar-</i>
+<i>gum</i> ſays, it was ſhewed unto him by the Holy
+Ghoſt: <i>who told it unto Eſther, and Eſther certi-</i>
+<i>fied the king</i> thereof <i>in Mordecai’s name</i>; whoſe
+name ſhe mentioned, partly as a voucher of the
+truth of what ſhe reported, and partly to ingra-
+#block b
+tiate <i>Mordecai</i> to the king, that he might be ſtill
+yet more promoted in due time.
+ꝟ. 23. <i>And when inquiſition was made of the mat-</i>
+<i>ter, it was found out</i>, &c.] That theſe two men
+had entered into a conſpiracy to take away the
+king’s life; full proof and evidence were given of
+it: <i>therefore they were both hanged on a tree</i>; <i>Joſe-</i>
+<i>phus</i>{e} ſays, they were crucified; but hanging was
+frequent among the <i>Perſians</i>, as <i>Grotius</i> obſerves,
+and better agrees with the word here uſed: <i>and it</i>
+was <i>written in the book of the Chronicles before the</i>
+<i>king</i>; in a diary kept by the king’s order, in which
+memorable events were ſet down, and might be
+done in the preſence of the king, as well as the
+book lay open before him to read at any time;
+and this is obſerved to agree with the manner of
+<i>Xerxes</i>, who is reported{f} to ſit on a throne of gold
+to behold a ſea-fight between the <i>Grecians</i> and <i>Per-</i>
+<i>ſians</i>, and had ſeveral ſcribes by him to take down
+whatever was done in the fight.
+#block h
+C H A P. III.
+#block a
+#dropcap T
+THIS chapter gives an account of the pro-
+motion of <i>Haman</i>, and of the mortification
+of him by <i>Mordecai</i>, who refuſed to bow to him,
+upon which he vowed revenge on him, and on all
+his people the <i>Jews</i>, ꝟ. 1—6. for which purpoſe,
+through a falſe repreſentation of them, he obtained
+letters of the king, and ſent to the deputies of all the
+provinces to deſtroy them all on a certain day fixed,
+ꝟ. 7—15.
+ꝟ. 1. <i>After theſe things</i>, &c.] After the mar-
+riage of <i>Eſther</i>, and the diſcovery of the conſpi-
+racy to take away the king’s life; five years after,
+as <i>Aben Ezra</i> obſerves, at leaſt more than four
+years, for ſo it appears from ꝟ. 7. <i>did king Ahaſue-</i>
+<i>rus promote Haman the ſon of Hammedatha the Aga-</i>
+<i>gite</i>; whom both the <i>Targums</i> make to deſcend
+from <i>Amalek</i>, and to be of the ſtock or family of
+<i>Agag</i>, the common name of the kings of <i>Amalek</i>;
+and ſo <i>Joſephus</i>{g}; but this is not clear and certain;
+in the apocryphal <i>Eſther</i>, he is ſaid to be a <i>Mace-</i>
+<i>donian</i>; and <i>Sulpitius</i> the hiſtorian ſays{h}, he was a
+<i>Perſian</i>, which is not improbable; and <i>Agag</i> might
+be the name of a family or city in <i>Perſia</i>, of which
+he was; and <i>Aben Ezra</i> obſerves, that ſome ſay
+he is the ſame with <i>Memucan</i>, ſee ch. i. 14. <i>and</i>
+<i>advanced him, and ſet his ſeat above all the princes</i>
+<i>that</i> were <i>with him</i>; erected a throne for him
+higher than the reſt, either of his own princes and
+nobles, or ſuch as were his captives, ſee 2 <i>Kings</i>
+xxv. 28. It was the cuſtom of the kings of <i>Per-</i>
+<i>ſia</i>, which it is probable was derived from <i>Cyrus</i>,
+to advance thoſe to the higheſt ſeats they thought
+beſt deſerved it: ſays he to his nobles, let there be
+ſeats with you as with me, and let the beſt be ho-
+noured before others;— and again, let all the beſt
+of thoſe preſent be honoured with ſeats above
+others{i}.
+ꝟ. 2. <i>And the king’s ſervants that</i> were <i>in the</i>
+<i>king’s gate</i>, &c.] Or court, all his courtiers: for
+it can’t be thought they were all porters, or ſuch
+only, that <i>bowed and reverenced Haman</i>; gave him
+#block b
+divine honours as to a deity; for ſuch were given
+to the kings of <i>Perſia</i>{k}, and might be given to
+their favourites, and ſeems to be the caſe; for
+though <i>Haman</i> might not erect a ſtatue of himſelf,
+or have images painted on his clothes, as the <i>Tar-</i>
+<i>gum</i> and <i>Aben Ezra</i>, for the <i>Perſians</i> did not allow
+of ſtatues and images{l}; yet he might make him-
+ſelf a god, as <i>Jarchi</i>, and require divine worſhip,
+with leave of the king, which he had, yea an or-
+der for it: <i>for the king had ſo commanded concern-</i>
+<i>ing him</i>; which ſhows that it was not mere civil
+honour and reſpect, for that in courſe would have
+been given him as the king’s favourite and prime
+miniſter by all his ſervants, without an expreſs or-
+der for it; this therefore muſt be ſomething uncom-
+mon and extraordinary: <i>but Mordecai bowed not</i>,
+<i>nor did</i> him <i>reverence</i>; which is a farther proof
+that it was not mere civil honour that was re-
+quired and given; for that the <i>Jews</i> did not re-
+fuſe to give, and that in the moſt humble and pro-
+ſtrate manner, and was admitted by them, 1 <i>Sam.</i>
+xxi. 8. 2 <i>Sam.</i> xiv. 4 and xviii. 28. 1 <i>Kings</i> i. 16.
+nor can it be thought that <i>Mordecai</i> would refuſe
+to give it from pride and ſullenneſs, and thereby
+riſque the king’s diſpleaſure, the loſs of his office,
+and the ruin of his nation; but it was ſuch kind
+of reverence to a man, and worſhip of him, which
+was contrary to his conſcience, and the law of his
+God.
+ꝟ. 3. <i>Then the king’s ſervants which</i> were <i>in the</i>
+<i>king’s gate</i>, &c.] Obſerving the behaviour of <i>Mor-</i>
+<i>decai</i> towards <i>Haman</i> from time to time: <i>ſaid unto</i>
+<i>Mordecai, why tranſgreſſeſt thou the king’s command-</i>
+<i>ment?</i> of giving reverence to <i>Haman</i>, which they
+knew he could not be ignorant of.
+ꝟ. 4. <i>Now it came to paſs, when they ſpake daily</i>
+<i>unto him</i>, &c.] Putting him in mind of his duty
+to obey the king’s command, ſuggeſting to him
+the danger he expoſed himſelf to, preſſing him to
+give the reaſons of his conduct: <i>and he hearkened</i>
+<i>not unto them</i>; regarded not what they ſaid, and
+continued diſobedient to the king’s order, and diſ-
+#catch reſpectful
+#sig VOL. III. N°. VI. T t
+#notes
+c | T. Bab. Megillah, fol. 13. 2. Targum prius & Jarchi in loc.
+d | Antiq. l. 11. c. 6. §. 4.
+e | Ibid.
+f | Plutarch. in Themiſtocle.
+g | Ut ſupra, §. 5.
+h | Hiſt. Sacr. l. 2. p. 78.
+i | Xenophon, Cyropædia, l. 8. c. 41.
+k | Vid. Salden. Otia Theolog. l. 3. Exercitat. 1. ſec. 4, 5.
+l | Laert. Proœm. ad vit. Philoſoph. p. 5, 6.
+
+#page 162 f168
+#head 162 ESTHER. Ch. iii ꝟ. 5—9.
+#block a
+reſpectful to <i>Haman</i>: <i>that they told Haman to ſee</i>
+<i>whether Mordecai his matters would ſtand</i>; they in-
+formed <i>Haman</i> that <i>Mordecai</i> refuſed to give him
+reverence as the king had ordered; this they did to
+try whether ſuch a conduct would be ſuffered and
+bore with; and whether <i>Mordecai</i> would perſevere
+in it when taken notice of: <i>for he had told them</i>
+<i>that he</i> was <i>a Jew</i>; which was all the reaſon he
+gave why he would not reverence <i>Haman</i>; and a
+reaſon ſufficient; becauſe, by a fundamental law
+of his religion, he was not to worſhip mere man,
+but God only: and this confirms what has been
+before obſerved; for this would have been no rea-
+ſon for refuſing civil reſpect and honour, but was
+a ſtrong one for denying religious worſhip and re-
+verence; and no wonder that the <i>Jews</i> ſhould re-
+fuſe it, when even the <i>Grecians</i>, though heathens,
+refuſed to give the <i>Perſian</i> kings the divine honours
+they required{m}; yea, the <i>Athenians</i> put <i>Timagoras</i>
+to death for proſtrating himſelf in ſuch a manner
+to <i>Darius</i>{n}; for the <i>Perſian</i> kings were, as <i>Ariſtotle</i>
+ſays{o}, called Lord and God, and ſaid to hear and
+ſee all things.
+ꝟ. 5. <i>And when Haman ſaw that Mordecai bowed</i>
+<i>not, nor did him reverence</i>, &c.] For after the in-
+formation given him, he obſerved and watched
+him, to ſee whether he bowed and did him reve-
+rence or no: <i>then was Haman full of wrath</i>; ex-
+ceedingly diſpleaſed and angry; it was ſuch a mor-
+tification to him he could not bear.
+ꝟ. 6. <i>And he thought ſcorn to lay hands on Mor-</i>
+<i>decai alone</i>, &c.] That would not be a ſufficient
+gratification of his revenge; he was too low and
+mean a perſon only to reak his vengeance on; no-
+thing ſhort of his whole nation would ſatisfy him:
+<i>for they had ſhewed him the people of Mordecai</i>; that
+they were the <i>Jews</i>; for <i>Mordecai</i> had told the
+king’s ſervants that talked with him on the ſubject,
+that he was a <i>Jew</i>, and gave that as a reaſon why
+he could not and would not reverence <i>Haman</i>:
+<i>wherefore Haman ſought to deſtroy all the Jews that</i>
+were <i>throughout the whole kingdom of Ahaſuerus</i>,
+even the people of <i>Mordecai</i>; and that not merely
+to be revenged on <i>Mordecai</i>, but becauſe he plainly
+ſaw, that both by his example, and upon the ſame
+principle with him, they would all to a man refuſe
+to give him reverence; and therefore he was re-
+ſolved to root them out of the whole empire, that
+he might not be mortified by them.
+ꝟ. 7. <i>In the firſt month, that</i> is <i>the month Niſan</i>,
+&c.] Which was the 1ſt month of the ſacred year
+of the <i>Jews</i>, by divine appointment, <i>Exod.</i> xii. 2.
+and xiii. 4. there called <i>Abib</i>, and anſwers to part
+of <i>February</i> and part of <i>March</i>; from hence it is
+clear this book was written by a <i>Jew</i>, and very
+probably by <i>Mordecai</i>: <i>in the</i> 12<i>th year of king</i>
+<i>Ahaſuerus</i>; four years and near two months after
+his marriage of <i>Eſther</i>, ch. ii. 16. <i>they caſt pur</i>,
+<i>that</i> is, <i>the lot, before Haman</i>; being a <i>Perſian</i>
+word, it is explained in <i>Hebrew</i> a lot, the word ſig-
+nifying <i>ſteel</i> in the <i>Perſian</i> language; <i>Reland</i>{p} con-
+jectures that this was that ſort of lot called <i>Sidero-</i>
+<i>mantia</i>: who caſt this lot is not ſaid; whether <i>Ha-</i>
+<i>man</i> himſelf, or one of his ſervants; perhaps a di-
+viner; the latter <i>Targum</i> calls him <i>Shimſhai</i> the
+ſcribe: <i>from day to day, and from month to month</i>,
+to <i>the</i> 12<i>th</i> month, <i>that</i> is <i>the month Adar</i>; which
+#block b
+anſwers to part of <i>January</i> and part of <i>February</i>;
+ſo that the lot was caſt for every month and every
+day of the month throughout the year, to find out
+which was the moſt lucky month, and which the
+moſt lucky day in that month to deſtroy the <i>Jews</i>
+in; and none could be found till they came to the
+laſt month, and the 13th day of that month, ꝟ. 13.
+the providence of God ſo over-ruling the lot, that
+there might be time enough for the <i>Jews</i>, through
+the mediation of <i>Eſther</i> to the king, to prevent
+their deſtruction; ſo in other nations the heathens
+had their lucky and unlucky days{q}.
+ꝟ. 8. <i>And Haman ſaid unto king Ahaſuerus</i>, &c]
+Or <i>had ſaid</i>{r}, as ſome chuſe to render it; nor in-
+deed is it likely, that <i>Haman</i> ſhould caſt lots to
+know when would be a proper time to deſtroy the
+<i>Jews</i>, until he he had got leave of the king to do
+it: <i>There is a certain people ſcattered abroad, and</i>
+<i>diſperſed among the people in all the provinces of thy</i>
+<i>kingdom</i>; for though many of the <i>Jews</i> returned to
+their own land on the proclamation of <i>Cyrus</i>, yet
+others remained, being well ſettled as to world-
+ly things, and not having that zeal for God and
+his worſhip as became them, and not caring to be
+at the trouble and expence of ſuch a journey, and
+eſpecially thoſe of the 10 tribes; now <i>Haman</i>,
+through contempt of them, mentions them not by
+name, only deſcribes them as a ſcattered inſignifi-
+cant people: <i>and their laws</i> are <i>different from all</i>
+<i>people</i>; concerning their diet and obſervation of
+days, and other things; ſo <i>Empedocles</i>, an heathen,
+obſerves{s} of the <i>Jews</i>, that they were a ſeparate
+people from all others in thoſe things, for he ſays,
+“They ſeparated not only from the <i>Romans</i>, but
+even from all men; for having found out an un-
+mixed way of living, they have nothing common
+with men, neither table nor libations, nor prayers,
+nor ſacrifices, but are more ſeparate from us than
+the <i>Suſians</i> or <i>Bactrians</i>, or the more remote <i>In-</i>
+<i>dians</i>:” <i>neither keep they the king’s laws</i>; and no
+doubt he had a ſpecial reſpect to the non-obſer-
+vance of the king’s command to give him reverence;
+and in like manner the <i>Jews</i> are repreſented by
+heathen writers, as by <i>Tacitus</i>{t}, <i>Juvenal</i>{u}, and others:
+<i>therefore it is not for the king’s profit to ſuffer them</i>:
+that is, to dwell in his dominions; he got nothing
+by them, and they might be prejudicial to his ſub-
+jects, and poiſon them with their notions; and ſince
+they were not obedient to the laws of the kingdom,
+it was not fit and equitable that they ſhould be
+continued in it.
+ꝟ. 9. <i>If it pleaſe the king, let it be written, that</i>
+<i>they may be deſtroyed</i>, &c.] That is, a law made,
+ſigned and ſealed, for their deſtruction, and letters
+written and ſent every where, ordering it to be put
+in execution: <i>and I will pay</i> 10,000 <i>talents of ſilver</i>
+<i>to the hands of thoſe who have the charge of the buſi-</i>
+<i>neſs, to bring</i> it <i>into the king’s treaſury</i>; this he pro-
+poſed to prevent any objection that might be made
+from the loſs of tribute paid by this people to the
+king; and this was a very large ſum for him to
+pay out of his own eſtate, it being near four mil-
+lions of our money; it is computed by <i>Brerewood</i>{x}
+at 3,750,000 pounds; for as to what is ſuggeſted
+by ſome, that he intended to repay himſelf out of
+the ſpoil of the <i>Jews</i>, it may he obſerved, that ac-
+cording to the king’s letter, they that were em-
+#catch ployed
+#sig 7
+#notes
+m | Herodot. Polymnia, ſive l. 7. c. 136. Juſtin. e Trogo. l. 6. c. 2. Ælian. Var. Hiſt. l. 1. 21.
+n | Plutarch. in Artaxerxe, Valer. Maxim. l. 6. c. 3.
+o | De mundo, c. 6.
+p | Antiqu. Heb. par. 4. c. 12. § 1.
+q | Vid. Macrob. Saturnal. l. 1. c. 16. Alex. ab Alex. Genial Dier. l. 4. c. 20.
+r | {he:ויאמר} dixerat enim, Junius & Tremellius, Piſcator, Druſius, ſo Patrick.
+s | Apud Philoſtrat. vit. Apollon. l. 5. c. 11.
+t | Hiſt. l. 5. c. 4.
+u | Romanas autem ſoliti, &c. Satyr. 14. ꝟ. 99.
+x | De pret. & ponder. vet. num. c. 5.
+
+#page 163 f169
+#head Ch. iii. ꝟ. 10—15. <i>ESTHER.</i> 163
+#block a
+ployed in deſtroying the <i>Jews</i> were to have the ſpoil
+for a prey or booty to themſelves, ꝟ. 13. Now
+this ſum of money he propoſed not to put into the
+hands of them that ſhould ſlay the <i>Jews</i>, but into
+the hands of the king’s receivers of the dues, that
+they might lay it up in the king’s treaſury or ex-
+chequer.
+ꝟ. 10. <i>And the king took his ring from his hand</i>,
+<i>and gave it unto Haman, the ſon of Hammedatha the</i>
+<i>Agagite, the Jews enemy.</i>] As a token of his af-
+fection for him, and a mark of honour to him;
+with the <i>Perſians</i>{w} for a king to give a ring to any
+one, was a token and bond of the greateſt love and
+friendſhip imaginable; and it may be this was given
+to <i>Haman</i>, to ſeal with it the letters that were or
+ſhould be written, giving order for the deſtruction
+of the <i>Jews.</i> It ſeems as if as yet <i>Eſther</i> had not
+acquainted the king who her kindred and people
+were; or it can hardly be thought he would have ſo
+eaſily come into ſuch a ſcheme, or ſo highly fa-
+voured an enemy of her people.
+ꝟ. 11. <i>And the king ſaid unto Haman, the ſilver</i>
+is <i>given unto thee</i>, &c.] The 10,000 talents of ſil-
+ver <i>Haman</i> propoſed to pay into the treaſury, were
+returned to him, or the king out of his great muni-
+ficence refuſed to take them: <i>the people alſo, to do</i>
+<i>with them as ſeemeth good unto thee</i>; that is, the
+people of the <i>Jews</i>; he gave him full power to do
+with them as he thought fit, and who breathing
+revenge upon them, would not ſpare them.
+ꝟ. 12. <i>Then were the king’s ſcribes called, on the</i>
+<i>13th day of the 1ſt month</i>, &c.] The month <i>Niſan</i>,
+ꝟ. 9. after <i>Haman</i> had leave and power from the
+king to deſtroy the <i>Jews</i>, and his ring given him
+in token of it; the king’s ſcribes or ſecretaries of
+ſtate were called together on that day, to write the
+letters for that purpoſe: <i>and there was written ac-</i>
+<i>cording to all that Haman had commanded</i>; whatever
+he would have done; he had an unlimited power
+to do what he pleaſed, and he made uſe of it, and
+directed the ſcribes what they ſhould write: <i>unto</i>
+<i>the king’s lieutenants, and to the governors that</i> were
+<i>over every province</i>; the deputy-governors of the
+127 provinces, ch. i. 1. <i>and to the rulers of every</i>
+<i>people, of every province</i>; it ſeems there were diffe-
+rent people in every province, which had their
+rulers; and theſe were ſent to: <i>according to the</i>
+<i>writing thereof, and to every people after their lan-</i>
+<i>guage</i>; and letters were written in the language
+and character of the language each people ſpoke,
+that they might be underſtood by them: <i>in the</i>
+<i>name of king Ahaſuerus was it written, and ſealed</i>
+<i>with the king’s ring.</i> All this <i>Haman</i> took care to
+have done ſo early as the 13th of <i>Niſan</i>, though
+the execution was not to be until the 13th of <i>Adar</i>,
+eleven months after; partly that there might be
+time enough to ſend the letters every where, even to
+the moſt diſtant parts; and chiefly, leaſt <i>Ahaſuerus</i>
+ſhould change his mind, and be prevailed upon to
+#block b
+revoke his grant; and it may be, either to keep the
+<i>Jews</i> in continual dread, or cauſe them to flee.
+ꝟ. 13. <i>And the letters were ſent by poſt into all</i>
+<i>the king’s provinces</i>, &c.] Or by the runners{x}; by
+which it ſeems as if theſe letters were carried by
+running footmen, men ſwift of foot; or rather
+they were running horſes, on which men rode poſt
+with letters, and which the <i>Perſians</i> called <i>Angari</i>;
+a ſcheme invented by <i>Cyrus</i>, for the quick diſpatch
+of letters from place to place, by fixing horſes and
+men to ride them at a proper diſtance, to receive
+letters one from another, and who rode night and
+day{y}, as our poſt-boys do now; and nothing could
+be ſwifter, or done with greater ſpeed; neither
+ſnow, nor rain, nor heat, nor night, could ſtop
+their courſe, we are told{z}: the purport of theſe
+letters was, <i>to deſtroy, to kill, and to cauſe to periſh</i>,
+<i>all Jews, both young and old, little children and wo-</i>
+<i>men, in one day</i>, even <i>upon the</i> 13<i>th</i> day <i>of the</i> 12<i>th</i>
+<i>month, which</i> is <i>the month Adar</i>; ſee ꝟ. 7. The or-
+ders were to deſtroy, by any means whatſoever, all
+the <i>Jews</i>, of every age and ſex, all in one day, in
+all the provinces which are here named, that they
+might be cut off with one blow: <i>and</i> to take <i>the</i>
+<i>ſpoil of them for a prey</i>; to be their own booty;
+which was propoſed to engage them in this bar-
+barous work, to encourage them in it to uſe the
+greater ſeverity and diſpatch.
+ꝟ. 14. <i>The copy of the writing, for a command-</i>
+<i>ment to be given in every province, was publiſhed unto</i>
+<i>all people</i>, &c.] Not only letters were ſent to the
+governors, but a copy, or the ſum of the contents
+of them, was publiſhed by heralds, or ſtuck up as
+with us, in various places, that it might be pub-
+lickly known by the common people every where:
+<i>that they ſhould be ready againſt that day</i>; and fall
+upon the people of the <i>Jews</i>, and ſlay them, and
+ſeize on their goods as a prey.
+ꝟ. 15. <i>The poſt went out, being haſtened by the</i>
+<i>king’s command</i>, &c.] Both to ſet out and make as
+much diſpatch as poſſible: <i>and the decree was given</i>
+<i>in Shuſhan the palace</i>, by the king, and with the
+advice of his courtiers: <i>and the king and Haman ſat</i>
+<i>down to drink</i>; at a banquet which perhaps <i>Haman</i>
+had prepared, in gratitude to the king for what he
+had granted him, both being highly delighted with
+what had been done: <i>but the city Shuſhan was per-</i>
+<i>plexed</i>; the court was agreed, but the city was di-
+vided, as the former <i>Targum</i> ſays, with the joy
+of ſtrange nations, and the weeping of the people
+of <i>Iſrael</i>, there being many <i>Jews</i> in the city; with
+whom no doubt there were many in connection,
+through affinity or friendſhip, or commerce, that
+were concerned for them; or however, were
+ſhocked at ſuch a barbarous ſcheme; and which
+they knew not where it would end, and how far
+they themſelves might be involved in it, when once
+a mob had ſuch a power granted to them.
+#block h
+C H A P. IV.
+#block a
+#dropcap T
+THIS chapter relates the mourning of <i>Mor-</i>
+<i>decai</i>, and of the <i>Jews</i> in every province, on
+account of the edict to deſtroy them, ꝟ. 1—3. The
+information <i>Eſther</i> had of it, and what paſſed be-
+tween her and <i>Mordecai</i>, through <i>Hatach</i>, a cham-
+berlain, by whom he put her upon making a re-
+#block b
+queſt to the king in their favour, ꝟ. 4—8. to which
+ſhe at firſt objected, becauſe of a law in <i>Perſia</i>
+which forbids any to come to the king unleſs called,
+ꝟ. 9—12. but being preſſed to it by <i>Mordecai</i>, ſhe
+agreed, and ordered a general faſt among the <i>Jews</i>,
+ꝟ. 13—17.
+#catch ꝟ. 1.
+#notes
+w | Alex. ab Alex. Genial. Dier. l. 1. c. 26. & l. 2. c. 19.
+x | {he:בירה צים} in manu curſorum, Montanus; ſo the Tigurine verſion, Druſius, V. L. Junius & Tremellius, Piſcator.
+y | Xenophon. Cyropœdia, l. 8. c. 43.
+z | Herodot. Urania, ſive, l. 8. c. 98.
+
+#page 164 f170
+#head 164 <i>ESTHER.</i> Ch. iv. ꝟ. 1—11.
+#block a
+ꝟ. 1. <i>When Mordecai perceived all that was done</i>,
+&c.] By the king, at the inſtigation of <i>Haman</i>,
+againſt the <i>Jews</i>; which he came to the knowledge
+of, either by ſome of the courtiers or by common
+fame, or on the ſight of the edicts which were pub-
+liſhed in <i>Shuſhan</i>; though the <i>Jews</i> think it was
+made known to him in a ſupernatural way, either
+by <i>Elijah</i>, as the former <i>Targum</i>{x}, or by the Holy
+Ghoſt, as the latter: <i>Mordecai rent his cloaths</i>, both
+behind and before, according to the ſame <i>Targum</i>;
+and this was a cuſtom uſed in mourning, not only
+with the <i>Jews</i>, but with the <i>Perſians</i> alſo, as <i>Hero-</i>
+<i>dotus</i>{y} relates: <i>and put on ſackcloth with aſhes</i>; upon
+his head, as the former <i>Targum</i>; which was uſual
+in mourning, even both; Job. ii. 8. 12, Dan. ix.
+3. <i>and went out into the midſt of the city</i>; not <i>Elam</i>
+the province, as <i>Aben Ezra</i>, but the city <i>Shuſhan</i>:
+<i>and cried with a loud and bitter cry</i>; that all the <i>Jews</i>
+in the city might be alarmed by it, and enquire
+the reaſon of it, and be affected with it; and a
+clamorous mournful noiſe was uſed among the <i>Per-</i>
+<i>ſians</i>, as well as others, on ſad occaſions.{z}
+ꝟ. 2. <i>And came even before the king’s gate</i>, &c.]
+Or court, that <i>Eſther</i> might if poſſible be made ac-
+quainted with this dreadful calamity coming upon
+her people: <i>for none</i> might <i>enter into the king’s</i>
+<i>gate clothed with ſackcloth</i>; or appear in ſuch a dreſs
+at court, where nothing was admitted to damp the
+pleaſures of it.
+ꝟ. 3. <i>And in every province whitherſoever the</i>
+<i>king’s commandment and his decree came</i>, &c.] For
+deſtroying the <i>Jews</i> on ſuch a day, in every place
+where they were to be found: there was <i>great</i>
+<i>mourning among the Jews, and weeping, and wail-</i>
+<i>ing</i>; which continued all day: <i>and many lay in</i>
+<i>ſackcloth and aſhes</i>; all night; made uſe of no other
+bed to lie on, nor clothes to cover them with.
+ꝟ. 4. <i>So Eſther’s maids and her chamberlains came</i>
+<i>and told</i> it <i>her</i>, &c.] Her maids of honour and
+eunuchs that attended her, which they might
+tell her merely as a piece of news, there being
+ſomething ſhocking in it to tender minds; or per-
+haps nothing more than that <i>Mordecai</i> was in ſack-
+cloth; and they might have obſerved by ſome in-
+cidents or another, that there was ſome connection
+between <i>Mordecai</i> and <i>Eſther</i>, and that ſhe had a
+peculiar reſpect for him: <i>then was the queen exceed-</i>
+<i>ingly grieved</i>; even tho’ ſhe might not know the
+whole of the matter; but perceiving whatever it
+was it greatly affected <i>Mordecai</i>, with whom ſhe
+ſympathized: <i>and ſhe ſent raiment to clothe Morde-</i>
+<i>cai, and to take away his ſackcloth from him</i>; that
+ſo he might appear at court, and ſhe get better in-
+telligence of the cauſe of all this: <i>but he received</i> it
+<i>not</i>; refuſing to be comforted, or appear chearful
+under ſuch melancholy circumſtances.
+ꝟ. 5. <i>Then called Eſther for Hatach</i>, one <i>of the</i>
+<i>king’s chamberlains, whom he had appointed to attend</i>
+<i>upon her</i>, &c.] Which, according to the <i>Targum</i>,
+was <i>Daniel</i>{a}; but it is not likely that <i>Daniel</i> ſhould
+nave lived to this time; however, this officer was
+not only entruſted with the care of the queen by
+the king, but ſhe had alſo an high opinion of him,
+and therefore employed him in this affair: <i>and</i>
+<i>gave a commandment to Mordecai, to know what it</i>
+was, <i>and why it</i> was; what was the reaſon of his
+appearing in ſackcloth, and why he did not receive
+the cloaths ſhe ſent him.
+ꝟ. 6. <i>So Hatach went forth to Mordecai, unto the</i>
+<i>ſtreet of the city</i>, &c.] Where he was, in a public
+#block b
+manner, expreſſing his grief and ſorrow: <i>which</i>
+was <i>before the king’s gate</i>; that led to the royal
+palace.
+ꝟ. 7. <i>And Mordecai told him of all that had hap-</i>
+<i>pened unto him</i>, &c.] How that, for refuſing to
+reverence <i>Haman</i>, he was incenſed againſt him,
+and againſt all the <i>Jews</i> for his ſake; and had
+vowed revenge on them, and had formed a ſcheme
+for the ruin of them: <i>and of the ſum of money that</i>
+<i>Haman had promiſed to pay to the king’s treaſuries</i>
+<i>for the Jews, to deſtroy them</i>; the 10,000 talents of
+ſilver he propoſed to pay into the king’s exchequer
+in lieu of the <i>Jews</i> tribute; which <i>Mordecai</i> ob-
+ſerves, to ſhew how bent he was upon the deſtruc-
+tion of the <i>Jews</i>, and cared not what it coſt him to
+gain his point; and perhaps <i>Mordecai</i> as yet might
+not know that the king had remitted it.
+ꝟ. 8. <i>Alſo he gave him the copy of the writing of</i>
+<i>the decree that was given at Shuſhan to deſtroy them</i>,
+&c.] Which had now been publiſhed in the city;
+by which means <i>Mordecai</i> had had a ſight of it,
+and had tranſcribed it; ſee ch. iii. 14. <i>to ſhew</i> it
+<i>unto Eſther, and to declare</i> it <i>unto her</i>; what <i>Haman</i>
+intended againſt the people of the <i>Jews</i>; as the
+<i>Targum</i> adds: <i>and to charge her</i>; in his name;
+whoſe charges ſhe had always regarded, both be-
+fore and ſince ſhe was queen; or in the name of
+God: <i>that ſhe ſhould go in unto the king to make ſup-</i>
+<i>plication unto him, and to make requeſt before him for</i>
+<i>her people</i>; ſignifying there was a neceſſity of doing
+it ſpeedily, and of urging her requeſt with great
+earneſtneſs and importunity, ſince it was not the
+life of a ſingle perſon, but the lives of a body of
+people, and her own, that lay at ſtake.
+ꝟ. 9. <i>And Hatach came and told Eſther the words</i>
+<i>of Mordecai.</i>] Both the caſe of the <i>Jews</i>, and the
+cauſe of it, and what he would have her do at this
+critical juncture.
+ꝟ. 10. <i>Again Eſther ſpake unto Hatach</i>, &c.] For
+there was no other way of correſponding and con-
+verſing, but by an eunuch; the wives of kings
+being altogether under their watch and care: <i>and</i>
+<i>gave him commandment unto Mordecai</i>; to go unto
+him, and what he ſhould ſay to him from her,
+which is as follows:
+ꝟ. 11. <i>All the king’s ſervants and the people of the</i>
+<i>king’s provinces do know</i>, &c.] Not only the princes
+and courtiers, but all the king’s ſubjects, the
+meaneſt of them; there is ſcarce a perſon through-
+out the whole empire, to whom the following law
+is not known; this is ſaid, to ſhew how notorious
+it was: <i>that whoſoever, whether man or woman</i>,
+<i>ſhall come unto the king into the inner court, who is</i>
+<i>not called</i>, there is <i>one law of his to put</i> him <i>to death</i>;
+according to the former <i>Targum, Haman</i> got this
+law to be made now, to prevent any application to
+the king about this affair; but then it would not
+have been ſo univerſally known as before declared;
+and it appears that there was ſuch a law among the
+<i>Medes</i>, made by <i>Dejoces</i>, that none ſhould go into
+the king’s preſence, but all ſhould be done by meſ-
+ſengers{b}; and this was altered among the <i>Perſians</i>,
+for the ſeven princes that ſlew <i>Smerdis</i> made an
+agreement, that whoever of them was choſen king,
+the reſt ſhould have the liberty of going unto him
+when they pleaſed, without a meſſenger to intro-
+duce them{c}; it ſeems by this account it was death
+to go into the inner parlour, where the king uſually
+was, without leave, or being called; this was
+made both for the king’s ſafety, and for awe and
+#catch reverence
+#sig 7
+#notes
+x | So Midraſh Eſther, fol. 94. 1.
+y | Thalia, ſive, l. 3. c.——, Urania, ſive, l. 8. c. 99.
+z | Calliope ſive, l. 9. c. 24.
+a | So Midraſh Eſther, fol. 94. 3. & Jarchi in Dan. 4. 5.
+b | Herodot. Clio, ſive, l. 1. c. 99.
+c | Ib. Thalia, ſive l. 3. c. 84.
+
+#page 165 f171
+#head Ch. iv. ꝟ. 12—17. <i>ESTHER.</i> 165
+#block a
+reverence of his majeſty, and to prevent any inſi-
+nuations into him by ill deſigning perſons: <i>except</i>
+<i>ſuch to whom the king ſhall hold out the golden ſceptre</i>,
+<i>that he may live</i>; which, whether he would or no,
+was very precarious; ſo that a perſon ran a great
+riſque to go in uncalled: <i>but I have not been called</i>
+<i>to go in unto the king theſe thirty days</i>; which
+looked as if the king had not that fond affection
+for her he formerly had; and therefore there was
+greater danger in going in to him uncalled, and the
+leſs hope of ſucceſs.
+ꝟ. 12. <i>And they told to Mordecai Eſther’s words.</i>]
+The meſſengers ſhe ſent to him,
+ꝟ. 13. <i>Then Mordecai commanded to anſwer Eſther</i>,
+&c.] Gave in charge to the meſſengers what they
+ſhould ſay to <i>Eſther</i> from him, by way of reply:
+<i>Think not with thyſelf that thou ſhalt eſcape in the</i>
+<i>king’s houſe, more than all the Jews</i>; ſignifying that
+her being queen, and in the king’s palace, would
+be no protection to her; and ſhe would be no ſafer
+there than the <i>Jews</i> elſewhere, ſince they had no
+greater enemies any where than in the king’s court;
+and it was or would be known of what nation ſhe
+was, and therefore muſt not expect to eſcape the
+fury of the enemy.
+ꝟ. 14. <i>For if thou altogether holdeſt thy peace at</i>
+<i>this time</i>, &c.] And will not ſpeak to the king in
+favour of the <i>Jews</i>, becauſe of the danger ſhe would
+be expoſed to in doing it: <i>then ſhall there enlarge-</i>
+<i>ment and deliverance ariſe to the Jews from another</i>
+<i>place</i>; <i>Mordecai</i> ſeemed confident of it, that by
+ſome means or another the <i>Jews</i> would be deli-
+vered; if not through the interceſſion of <i>Eſther</i>,
+yet from ſome other quarter, or by ſome other
+hand: <i>but thou and thy father’s houſe ſhall be de-</i>
+<i>ſtroyed</i>; for ſuch neglect of the people of God when
+in diſtreſs, want of pity to them, and not exerting
+herſelf as ſhe might in their behalf; ſo that ſeeing
+ſhe and her family muſt periſh, it was better to pe-
+riſh in a good cauſe than in a bad one: <i>and who</i>
+<i>knoweth whether thou art come to the kingdom for</i>
+ſuch <i>a time as this?</i> he intimates that he believed
+that the providence of God had raiſed her to that
+dignity, that ſhe might be an inſtrument of ſaving
+his people in the time of their diſtreſs; and this he
+ſaid to encourage her to make the experiment.
+ꝟ. 15. <i>Then Eſther bade</i> them <i>return Mordecai</i>
+this anſwer,] which follows, and was ſent by the
+meſſengers ſhe ſent the above to him.
+#block b
+ꝟ. 16. <i>Go, gather together all the Jews that are</i>
+<i>preſent in Shuſhan</i>, &c.] To acquaint them with
+what follows; but not to continue in a body toge-
+ther, which might cauſe ſuſpicion of an ill deſign
+in them; according to the latter <i>Targum</i>, 12,000
+choſen prieſts were found in it; but that muſt be an
+exaggeration of their number; it can hardly be
+thought there were ſo many <i>Jews</i> in all there: <i>and</i>
+<i>faſt ye for me</i>; that is, pray for her, that ſhe might
+have courage to go in to the king, and meet with
+ſucceſs; for prayer was the principal thing, faſting
+only an acceſſary to it, and as fitting for it, and
+expreſſive of affliction and humiliation of ſoul: <i>and</i>
+<i>neither eat nor drink three days, night nor day</i>; it was
+to be a continued faſt unto the third day; as <i>Aben-</i>
+<i>ezra</i> interprets it, they were not to eat at evening,
+but faſt two whole days, and two whole nights,
+until the third day came, on which <i>Eſther</i> went in
+to the king, ch. v. 1. <i>I alſo and my maidens will</i>
+<i>faſt likewiſe</i>; in the ſame manner, and as long;
+theſe maids of honour were either proſelytes, per-
+haps of her making, or <i>Jewiſh</i> ladies, ſhe being
+allowed by the king to chooſe whom ſhe pleaſed:
+<i>and ſo will I go in unto the king, which</i> is <i>not accord-</i>
+<i>ing to the law</i>; or <i>afterwards</i>, or <i>and then</i>{d}, when
+they, and ſhe and her maids, had faſted and prayed
+ſo long, then ſhe was determined in the ſtrength of
+the Lord to go into the king’s preſence with her pe-
+tition, though it was contrary to law: <i>and if I pe-</i>
+<i>riſh, I periſh</i>; ſignifying, that ſhe readily and cheer-
+fully riſqued her life for the good of her people;
+and if ſuch was the pleaſure of God, that ſhe ſhould
+loſe it, ſhe was content, and acquieſced in his will,
+leaving herſelf entirely in his hands, to diſpoſe of
+her as he thought fit.
+ꝟ. 17. <i>So Mordecai went his way</i>, &c.] About
+the buſineſs he was directed to; the word uſed hav-
+ing ſometimes the ſignification of paſſing over or
+tranſgreſſing, <i>Jarchi</i> interprets it of <i>Mordecai</i>’s
+tranſgreſſing the command, by faſting on a feſtival;
+the letter being written on the 13th of <i>Niſan</i>, ch.
+iii. 12. the next day was the paſſover, on which he
+ſuppoſes the faſt began; and the three days were,
+the 14th, 15, and 16th of the month, and belonged
+to the feaſt of the paſſover and of unleavened bread;
+ſo the <i>Targum: and did according to all that Eſther</i>
+<i>had commanded him</i>; got the <i>Jews</i> together, and
+kept a faſt three days; according to the <i>Midraſh</i>{e},
+they were the 13th, 14th, and 15th of <i>Niſan</i>.
+#block h
+C H A P. V.
+#block a
+#dropcap T
+THIS chapter gives an account of <i>Eſther</i>’s
+going in to the king, and of his holding out
+the golden ſceptre to her, on which ſhe invited him
+and <i>Haman</i> to a banquet of wine that day, and to
+another the next day, ꝟ. 1.—8. which highly de-
+lighted <i>Haman</i>; and he went to his houſe and fa-
+mily with great joy, and yet chagrined at <i>Morde-</i>
+<i>cai</i>’s not bowing to him; wherefore, at the advice
+of his wife and friends, he erected a gallows to
+hang him upon, propoſing to get a grant for it
+from the king the next day; ꝟ. 9—14.
+ꝟ. 1. <i>Now it came to paſs on the third day</i>, &c.]
+#block b
+Of the faſt; though the former <i>Targum</i> paraphraſes
+it the third day of the paſſover, the 16th of <i>Niſan</i>,
+ſee the note on ch. iv. 17. though it is probable this
+was nearer the time fixed for the deſtruction of the
+<i>Jews</i>, ſee ch. viii. 9. yet the <i>Jews</i> have fixed the
+faſt of <i>Eſther</i> on that very day, the 13th of <i>Adar</i>{f}:
+<i>that Eſther put on</i> her <i>royal</i> apparel; in order to go
+in to the king, and appear before him; which to
+do in a mournful habit, ſuch as ſhe had on when
+faſting, was not proper; for then ſhe put off her
+crown royal, as is intimated in the additions to the
+book of <i>Eſther</i>, ch. xix. 11. and as was uſual for
+princes to do in times of mourning{g}; but now
+#catch ſhe
+#sig Vol. III. N°. 5. U u
+#notes
+d | {he:ובכן} & poſtea, Noldius, p. 198. No. 899. ſo the Targum, {grc:καὶ τοτε}, Sept. & tunc V. L. Pagninus, Montanus; tum, Tigurine Verſion.
+e | Midraſh Eſther, fol. 94. 4.
+f | Vid. Reland. Antiqu. Heb. par. 4. c. 13. §. 5.
+g | Vid. Paſchalium de coronis, l. 10. c. 11. p. 699.
+
+#page 166 f172
+#head 166 <i>ESTHER.</i> Ch. v. ꝟ. 2—11.
+#block a
+ſhe put it on, as both <i>Ben Gorion</i>{h} and the latter
+<i>Targum</i> affirm: <i>and ſtood in the inner court of the</i>
+<i>king’s houſe, over againſt the king’s houſe</i>; into
+which none might go but ſuch as were called; yet
+<i>Eſther</i> being queen, the keepers of the door could
+not forbid her, as <i>Aben Ezra</i> obſerves: <i>and the</i>
+<i>king ſat upon his royal throne, in the royal houſe, over</i>
+<i>againſt the gate of the houſe</i>; ſo that he could ſee
+whoever came in at it, into the inner court.
+ꝟ. 2. <i>And it was ſo when the king ſaw Eſther the</i>
+<i>queen ſtanding in the court</i>, that <i>ſhe obtained favour</i>
+<i>in his ſight</i>, &c.] Which no doubt was of God,
+who has the hearts of kings in his hand, and turns
+them as he pleaſes; the king had not called her
+for thirty days paſt, or more, which ſhewed cool-
+neſs of affection to her, and now ſhe tranſgreſſed
+a law by coming uncalled for, which might have
+provoked his wrath; and for a leſſer matter than
+this was <i>Vaſhti</i> divorced; but yet his mind was in-
+clined to her, and ſhe appeared very amiable and
+pleaſing to him: <i>and the king held out to Eſther the</i>
+<i>golden ſceptre that</i> was <i>in his hand</i>; as a token of
+his well pleaſedneſs in her, and acceptance of her;
+and that no harm ſhould come to her for tranſgreſ-
+ſing the law: <i>So Eſther drew near, and touched the</i>
+<i>top of the ſceptre</i>; as acknowledging his kindneſs,
+and her thankfulneſs for it, as well as ſubjection and
+obedience to him.
+ꝟ. 3. <i>Then ſaid the king unto her, What wilt thou</i>,
+<i>queen Eſther?</i> &c.] He ſuppoſed ſhe had ſome bu-
+ſineſs with him, ſome ſuit to make to him, by
+her coming in in this manner: <i>and what</i> is <i>thy re-</i>
+<i>queſt?</i> ſignifying he was ready to grant it, be it
+what it would: <i>it ſhall be even given thee to the half</i>
+<i>of the kingdom</i>; as it was uſual with the <i>Perſian</i>
+kings to give their wives cities for certain purpoſes,
+ſee the note on ch. ii. 18. here <i>Ahaſuerus</i>, out of
+his great affection to <i>Eſther</i>, offers half of his do-
+minions, his 127 provinces; meaning that he would
+grant her any thing, and every thing that was rea-
+ſonable, and even magnificent; it is an hyperbolical
+and courtly way of ſpeaking, and which has been
+uſed in after times, and in other countries; ſee
+<i>Mark</i>, vi. 23.
+ꝟ. 4. <i>And Eſther anſwered, If</i> it ſeem <i>good unto</i>
+<i>the king</i>, &c.] She humbly ſubmits it to his plea-
+ſure, ſuggeſting it would be exceeding grateful to
+her, could it be granted: <i>let the king and Haman</i>
+<i>come this day unto the banquet that I have prepared</i>
+<i>for him</i>; for the king; and ſuppoſing it would be
+acceptable to him, and the rather engage him to
+come to it, ſhe invited his favourite; and chiefly,
+that ſhe might have an opportunity of accuſing him
+before the king to his face, and when alone.
+ꝟ. 5. <i>Then the king ſaid, Cauſe Haman to make</i>
+<i>haſte, that he may do as Eſther hath ſaid</i>, &c.] That
+is, he ordered ſome of his ſervants to make haſte
+and acquaint <i>Haman</i> with the queen’s invitation,
+and to preſs him to make haſte to comply with it:
+<i>ſo the king and Haman came to the banquet that Eſther</i>
+<i>had prepared</i>; which was wiſely done, to prepare
+for what ſhe had to ſay to the king, when chearful
+with wine, and when ſhe had her adverſary with
+him alone.
+ꝟ. 6. <i>And the king ſaid unto Eſther at the banquet</i>
+<i>of wine</i>, &c.] For ſuch it ſeems the banquet was
+ſhe prepared; it was not properly a meal, neither
+dinner nor ſupper, but a drinking-bout; or how-
+ever, it was at that part of the banquet in which
+wine was drank, that the king accoſted <i>Eſther</i>, when
+#block b
+he began to be chearful with it. The <i>Perſians</i> at
+their meals had two courſes; the firſt conſiſted of
+meats, <i>&c.</i> at which they drank water, the other
+of fruits, when they drank wine; <i>Ælianus</i>{i} ſays,
+the <i>Perſians</i>, after they are filled with food, indulge
+themſelves in drinking wine: <i>What</i> is <i>thy petition?</i>
+<i>and it ſhall be granted thee: and what is thy requeſt?</i>
+<i>even to the half of the kingdom it ſhall be performed</i>;
+by which it appears he retained the ſame affection
+for <i>Eſther</i>, and the ſame diſpoſition to ſhew her
+kindneſs. See ꝟ. 3.
+ꝟ. 7. <i>Then anſwered Eſther and ſaid, My petition</i>
+<i>and my requeſt</i> is;] What ſhe ſhould for the preſent
+make; the principal one ſhe had to aſk, for wiſe
+reaſons, ſhe ſtill deferred.
+ꝟ. 8. <i>If I have found favour in the ſight of the</i>
+<i>king</i>, &c.] Or, ſeeing ſhe had; for it was a clear
+caſe ſhe had, both by his holding out the golden
+ſceptre to her, and by accepting her invitation to
+her banquet: <i>and if it pleaſe the king to grant my</i>
+<i>petition, and to perform my requeſt</i>; as he had been
+ſo gracious as to promiſe in ſuch a large and liberal
+manner as before expreſſed: <i>let the king and Ha-</i>
+<i>man come to the banquet that I ſhall prepare for</i>
+<i>them</i>; the <i>Targum</i> ſays, in the evening; but from
+ꝟ. 12. it appears to be on the morrow; and which
+agrees with what follows: <i>and I will do to-morrow</i>
+<i>as the king hath ſaid</i>; make her petition and requeſt
+to him; which ſhe had deferred, partly in hope of
+ſtill increaſing his affection to her, and partly to
+prepare him to expect ſomething of moment and
+importance to be aſked of him. <i>Jarchi</i> reſtrains
+this to what he ſuppoſes the king had often impor-
+tuned her to tell, namely, who were her people
+and her kindred.
+ꝟ. 9. <i>Then went Haman forth that day, joyful</i>,
+<i>and with a glad heart</i>, &c.] From court to his own
+houſe: <i>but when Haman ſaw Mordecai in the king’s</i>
+<i>gate, that he ſtood not up, nor moved for him</i>; did
+not ſhew him the leaſt degree even of civil reſpect;
+which he refuſed to do, partly leſt it ſhould be in-
+terpreted an adoration of him, and partly becauſe
+it was well known to him he had formed a ſcheme
+for the deſtruction of him and all his people; and
+the rather he refuſed it to him, as <i>Eſther</i> was about
+to make interceſſion with the king to revoke his
+decree, of the ſucceſs of which he had no doubt;
+and therefore had nothing to fear from him, but
+treated him with the utmoſt contempt, as he de-
+ſerved: <i>he was full of wrath againſt Mordecai</i>; it
+was a ſad mortification to him, and a great allay of
+that joy and elation of mind on account of the fa-
+vour he was in; not with the king only, but the
+queen alſo, as he imagined.
+ꝟ. 10. <i>Nevertheleſs Haman refrained himſelf</i>, &c.]
+From ſhewing any outward reſentment to <i>Mordecai</i>,
+from laying hands upon him or taking revenge on
+him, as being too much below him to avenge him-
+ſelf on a ſingle perſon, when the whole body of the
+people <i>Mordecai</i> belonged to would ſhortly feel the
+power of his hand for ſuch inſolent treatment of
+him: <i>and when he came home, he ſent and called for</i>
+<i>his friends, and Zereſh his wife</i>; who, the <i>Targum</i>
+ſays, was the daughter of <i>Tatnai</i>, the governor on
+the other ſide the river, <i>Ezra</i>, v. 3.
+ꝟ. 11. <i>And Haman told them of the glory of his</i>
+<i>riches</i>, &c.] Of the multitude of them; which he
+did partly in a way of oſtentation, and partly, if he
+could, to make his mind eaſy under the mortifica-
+tion he received from <i>Mordecai</i>; and it may be,
+#catch chiefly
+#notes
+h | Hiſt. Heb. Jud. l. 2. c. 4.
+i | Var. Hiſt. l. 12. c. 1.
+
+#page 167 f173
+#head Ch. vi. ꝟ. 1—5. <i>ESTHER.</i> 167
+#block a
+chiefly to aggravate his rudeneſs and ill behaviour
+towards him, a man of ſo much wealth: <i>and the</i>
+<i>multitude of his children</i>; he had ten, as we learn
+from ch. ix. 10. but the former <i>Targum</i> enlarges
+them beyond credit, to the number of 208, beſides
+his ten ſons, and <i>Shimſhai</i> the ſcribe; ſuch were had
+in great eſteem with the <i>Perſians</i> who had many
+children; to ſuch the king uſed to ſend gifts an-
+nually{k}: <i>and all</i> the things <i>wherein the king had</i>
+<i>promoted him</i>; the high offices of honour and truſt
+he had put him into: <i>and how he had advanced him</i>
+<i>above the princes and ſervants of the king.</i> See
+ch. iii. 1.
+ꝟ. 12. <i>Haman ſaid moreover</i>, &c.] To all which
+he added, and what ſeemed to delight him moſt of
+all, or however was a new additional honour done
+him: <i>Yea, Eſther the queen did let no man come in</i>
+<i>with the king unto the banquet that ſhe had prepared</i>,
+<i>but myſelf</i>; which he judged was doing him ſingu-
+lar honour; and, by the joint affection of the king
+and queen to him, he thought himſelf eſtabliſhed
+in his dignity and grandeur: <i>and to-morrow am I</i>
+<i>invited unto her alſo with the king</i>; had been invited,
+not by a meſſenger, but by the queen herſelf, which
+was a double honour.
+ꝟ. 13. <i>Yet all this availeth me nothing</i>, &c.] Is
+not equal or ſufficient for me; it gives me no ſa-
+#block b
+tisfaction and contentment: <i>ſo long as I ſee Mordecai</i>
+<i>the Jew ſitting at the king’s gate</i>; not riſing up to
+bow unto him; this ſingle circumſtance ſpoiled all
+his joy and pleaſure.
+ꝟ. 14. <i>Then ſaid Zereſh his wife, and all his</i>
+<i>friends unto him</i>, &c.] His wife very probably firſt
+moved it, and all his friends preſent approved of it
+and united in it: <i>Let a gallows be made of</i> 50 <i>cubits</i>
+<i>high</i>; that the perſon hanged thereon might be ſeen
+at a diſtance, and ſo be a greater reproach to him,
+and a terror to others, to take care they were not
+guilty of the ſame offence: <i>Cartalo</i> was ordered by
+his father to be fixed to the higheſt croſs in the ſight
+of the city{l}; and it was uſual for croſſes to be erected
+very high{m}, both for that purpoſe, and for greater
+infamy and diſgrace{n}: <i>and to-morrow ſpeak thou unto</i>
+<i>the king that Mordecai may be hanged thereon</i>; get
+a grant from him for it; of which they made no
+doubt, ſince <i>Haman</i> had ſuch an intereſt in him,
+and had already obtained an order to deſtroy all
+<i>Jews</i> in his dominions: <i>then go thou in merrily with</i>
+<i>the king unto the banquet</i>; eaſed of the burden of his
+mind, and honoured to be a gueſt with the royal
+pair: <i>and the thing pleaſed Haman, and he cauſed the</i>
+<i>gallows to be made</i>; but it was for himſelf, as it
+proved in the iſſue. See ch. vii. 10.
+#block h
+C H A P. VI.
+#block a
+#dropcap A
+<i>AHASUERUS</i> not being able to ſleep in the
+night, ordered the book of records to be
+brought and read to him, where a fact of <i>Morde-</i>
+<i>cai</i>’s was regiſtred, and upon enquiry, it appeared
+that nothing had been done to him for it, ꝟ. 1, 2,
+3. and <i>Haman</i> being in the outward court, was or-
+dered in, with whom the king conſulted what
+ſhould be done to the man the king delighted to
+honour; to which <i>Haman</i> gave anſwer, and was
+bid to do as he ſaid, ꝟ. 4—10. which he did, but
+went home after it confounded and ſorrowful, and
+told his mournful caſe to his wife and friends, who
+plainly foreſaw his downfal, ꝟ. 11—14.
+ꝟ. 1. <i>On that night could not the king ſleep</i>, &c.]
+The night after he had been at <i>Eſther</i>’s banquet,
+which it might be thought would rather have
+cauſed ſleep; and therefore <i>Jarchi</i> calls it a mira-
+cle; and no doubt it was owing to the over-ruling
+providence of God, and not to anxious thoughts
+about his neglect of <i>Eſther</i> ſo long, nor what ſhould
+be her requeſt to him, nor jealouſy of any amorous
+intrigue with <i>Haman</i>, nor of any conſpiracy of
+theirs againſt his life: <i>and he commanded to bring</i>
+<i>the book of records of the chronicles</i>; the diaries or
+journal, in which memorable facts were recorded;
+this he did to divert himſelf, and paſs away time;
+though here alſo the providence of God was ſpe-
+cially concerned; for otherwiſe he might have ſent
+for any of his wives and concubines, or ſinging
+men and women, to have diverted him: <i>and they</i>
+<i>were read before the king</i>; until the morning, until
+it was time to riſe, as appears by what follows.
+ꝟ. 2. <i>And it was found written</i>, &c.] Upon
+reading, and in which there was alſo a peculiar
+hand of providence, directing to the reading of
+that part of them, in which the affair of <i>Mordecai</i>
+was regiſtered; and if what the latter <i>Targum</i> ſays
+is true, it was the more remarkable, that when
+#block b
+<i>Shimſhai</i> the ſcribe, who was ordered to bring the
+book and read, and who, according to the former
+<i>Targum</i>, was <i>Haman</i>’s ſon, ſeeing what was recor-
+ded of <i>Mordecai</i>, turned over the leaves of the book,
+being unwilling to read it; but the leaves rolled
+back again, and he was obliged to read it: <i>that</i>
+<i>Mordecai had told of Bigthana and Tereſh, two of</i>
+<i>the king’s chamberlains, the keepers of the door, who</i>
+<i>ſought to lay hand on the king Ahaſuerus</i>; ſee ch. ii.
+21. and it was uſual in ſuch diaries to record the
+names of perſons, who, by any actions, had de-
+ſerved well of the king, that they might be re-
+warded as there was an opportunity for it; and
+ſuch, in the <i>Perſian</i> language, were called <i>Oroſan-</i>
+<i>gæ</i>, as <i>Herodotus</i> relates{o}.
+ꝟ. 3. <i>And the king ſaid, What honour and dignity</i>
+<i>hath been done to Mordecai for this?</i> &c.] He
+judged it an action worthy of regard, and what
+ought to be rewarded, as it was the ſaving of his
+life; but had forgot whether any royal favour had
+been ſhewn to the perſon for it: <i>then ſaid the king’s</i>
+<i>ſervants that miniſtred unto him</i>; the lords of his
+bed-chamber then in waiting: <i>there is nothing done</i>
+<i>for him</i>; not on that account, nothing more than
+what he had; he had an office at court before, but
+was not advanced to any thing higher on this ac-
+count.
+ꝟ. 4. <i>And the king ſaid, Who</i> is <i>in the court</i>,
+&c.] Being in haſte to confer ſome honour on
+<i>Mordecai</i> for what he had done: <i>now Haman was</i>
+<i>come into the outward court of the king’s houſe</i>; tho’
+it was early in the morning, being eager to get to
+the ſpeech of the king before he was engaged in any
+buſineſs, to obtain a grant from him: <i>to hang</i>
+<i>Mordecai on the gallows that he had prepared for</i>
+<i>him</i>; of which he made no doubt of having, and
+therefore had prepared for it.
+ꝟ. 5. <i>And the king’s ſervants ſaid unto him, Be-</i>
+#catch <i>hold</i>,
+#sig 3
+#notes
+k | Herodot. Clio, ſive, l. 1. c. 136.
+l | Juſtin. e Trogo, l. 18. c. 7. Vid. l. 22. c. 7.
+m | Vid. Lipſium de cruce, l. 3. c. 13. Strabo. Geograph. l. 15. p. 504.
+n | Suetonius in Galba, c. 9.
+o | Urania, ſive, l. 8. c. 85.
+
+#page 168 f174
+#head 168 E S T H E R. Ch. vi ꝟ. 6—11.
+#block a
+<i>hold, Haman ſtandeth in the court</i>, &c.] In the
+outward court; for into the inward court none
+might enter without being called, for which he was
+waiting: <i>and the king ſaid, Let him come in</i>; into
+his bed-chamber; and it was of God, no doubt,
+that <i>Haman</i> ſhould be on the ſpot at this very time,
+when the king was in the humour to do honour to
+<i>Mordecai</i>, and by him.
+ꝟ. 6. <i>So Haman came in</i>, &c.] But was pre-
+vented ſpeaking to the king about the buſineſs he
+came upon by the following ſpeech of the king:
+<i>What ſhall be done unto the man whom the king de-</i>
+<i>lighteth to honour?</i> he mentions not the name of
+any man, that he might the more freely, and un-
+biaſſedly, and diſintereſtedly give his advice; nor
+might the king know of any reſentment of <i>Haman</i>
+to <i>Mordecai</i>: (<i>Now Haman thought in his heart, To</i>
+<i>whom would the king delight to do honour more than</i>
+<i>to myſelf?)</i> who had been advanced above all the
+princes and nobles of the realm, and was now in
+ſuch high honour both with the king and queen,
+with whom he was to be at a banquet that day;
+and he might conclude, that by putting this que-
+ſtion to him, he could have in view none but him-
+ſelf: <i>Aben Ezra</i> obſerves, that ſome from hence
+gather, that this book was written by the ſpirit of
+prophecy, becauſe none could know the thoughts
+of the heart but God; but though he believes it to
+be written by the Holy Ghoſt, yet, as he obſerves,
+<i>Haman</i> might diſcloſe this thought of his heart to
+his friends afterwards.
+ꝟ. 7. <i>And Haman anſwered the king</i>, &c.] At
+once, being very prompt to ſuggeſt the honours he
+hoped to have done to himſelf: <i>for the man whom</i>
+<i>the king delighteth to honour</i>; let the following
+things be done.
+ꝟ. 8. <i>Let the royal apparel be brought which the</i>
+<i>king</i> uſeth <i>to wear</i>, &c.] Not a whole ſuit of
+clothes, but a ſingle garment; the purple robe, as
+both the <i>Targums</i>, ſuch as kings wore; that which
+<i>Cyrus</i> appeared in public in was half purple, and
+half white, and no other perſon beſides might wear
+ſuch an one{p}; it was a capital crime with the <i>Per-</i>
+<i>ſians</i> to wear any of the king’s apparel; <i>Trebazus</i>,
+an intimate of <i>Artaxerxes</i>, having begged an old
+gown of him, it was granted, on condition that he
+would not wear it, it being contrary to the laws of
+<i>Perſia</i>; but he, regardleſs of the order, appeared
+in it at court; which affront to the king was ſo re-
+ſented by the <i>Perſians</i>, that they were for puniſhing
+him rigorouſly, according to the law, had not <i>Ar-</i>
+<i>taxerxes</i> declared, that he had ordered him to ap-
+pear in that dreſs as his fool{q}; hence <i>Artabanus</i>,
+though uncle to <i>Xerxes</i>, was very unwilling to obey
+his orders, to put on his royal robes, ſit on his
+throne, and ſleep on his bed{r}; ſo that this was a
+daring propoſal in <i>Haman</i>, which he would never
+have ventured to have made, had it not been for
+the great confidence he had in the king’s favour:
+<i>and the horſe that the king rideth upon</i>; the kings of
+<i>Perſia</i>, as <i>Herodotus</i>{s} relates, had horſes peculiar
+to them, and thoſe were <i>Niſæan</i> horſes, which
+were brought from <i>Armenia</i>, as <i>Strabo</i> ſays{t}, and
+were remarkable for their beauty{u}; and if the ſame
+law obtained in <i>Perſia</i> as did in <i>Judea</i>, no man
+might ride on the king’s horſe any more than ſit
+on his throne, or hold his ſceptre{w}; and perhaps
+this horſe here was not propoſed for the perſon to
+#block b
+ride on, but to be led in ſtate before him; and
+though it is afterwards ſaid that <i>Mordecai</i> rode on
+horſeback, yet it might not be on the king’s horſe,
+which might be only led; and what follows ſeems
+to confirm it: <i>and the crown royal which is ſet upon</i>
+<i>his head</i>; or, <i>let it be ſet</i>, &c. not on the head of
+the man, but on the head of the horſe; and ſo
+<i>Aben Ezra</i>; and which ſenſe is countenanced by
+the <i>Targum</i>, and by the <i>Syriac</i> verſion, and is ap-
+proved of by <i>Vatablus</i> and <i>De Dieu</i>; and which the
+order of the words require, the horſe being the im-
+mediate antecedent; and no mention is made of
+the crown afterwards, as ſet on the head of <i>Mor-</i>
+<i>decai</i>; nor would <i>Haman</i> have dared to adviſe to
+that, nor could it be granted; but this was what
+was wont to be done, to put the crown royal on
+the head of a horſe led in ſtate; and this we are
+aſſured was a cuſtom in <i>Perſia</i>{x}, as it is with the
+<i>Ethiopians</i> to this day{y}; and ſo with the <i>Romans</i>,
+horſes drawing triumphal chariots were crowned{z};
+which <i>Tertullian</i> calls{a} public horſes with their
+crowns.
+ꝟ. 9. <i>And let this apparel and horſe be delivered</i>
+<i>to the hand of one of the king’s moſt noble princes</i>,
+&c.] The one, <i>that they may array the man</i> withal
+<i>whom the king delighteth to honour</i>; and the other
+to be led in ſtate before him: <i>and bring him on</i>
+<i>horſeback through the ſtreet of the city</i>; on another
+horſe, that all might ſee what honour was done
+him: <i>and proclaim before him</i>; as before <i>Joſeph</i>,
+when advanced next to <i>Pharaoh, Gen.</i> xli. 43. this
+was not to be done by an herald, but by a noble-
+man, to whom the apparel and horſe were to be
+delivered, and was done by <i>Haman</i>, ꝟ. 11. <i>Thus</i>
+<i>ſhall it be done to the man whom the king delighteth</i>
+<i>to honour</i>; theſe were the words ſaid in the procla-
+mation, ſignifying this was the man the king de-
+lighted to honour, and this the manner in which
+he would have it done.
+ꝟ. 10. <i>Then the king ſaid to Haman, Make haſte</i>,
+&c.] And without delay go into the royal trea-
+ſury, or wardrobe, as the <i>Targum</i> adds: and <i>take</i>
+<i>the apparel</i>; the royal robe, the purple one, or one
+of the precious purple robes; and then, as the
+ſame <i>Targum</i>, go to the king’s ſtable, and take
+thence the king’s <i>horſe</i>, that ſtands in the chief
+place in the ſtable, whoſe name is <i>Shiphregaz</i>; but
+how the <i>Targumiſt</i> came by the name of it, I know
+not; however, it was not unuſual for kings to give
+a name to their favourite horſe, as <i>Alexander</i> the
+great did to his called <i>Bucephalus</i>, and even for all
+kings of <i>Perſia</i>, as <i>Darius Hyſtaſpis</i>{b}: <i>as thou haſt</i>
+<i>ſaid, and do even ſo to Mordecai the Jew, that</i>
+<i>ſitteth at the king’s gate</i>; the perſon he meant this
+honour for he deſcribes by name, by nation, and
+by office, that there might be no miſtake: <i>let no-</i>
+<i>thing fail of all that thou haſt ſpoken</i>; the king ob-
+jected not to any thing that had been propoſed,
+and inſiſted on it, that every thing be done punc-
+tually by <i>Haman</i> as he had adviſed, and from which
+he could not with honour recede; though nothing
+could be more mortifying to him to do, to a man
+he came to court to get a grant to hang on a gal-
+lows he had prepared.
+ꝟ. 11. <i>Then took Haman the apparel, and the</i>
+<i>horſe</i>, &c.] The one out of the wardrobe, the
+other out of the ſtable, and the crown alſo no
+doubt, though no mention is made of it, ſince the
+#catch king
+#sig 3
+#notes
+p | Xenophon. Cyropœdia, l. 8. c. 23.
+q | Plutarch. in Artaxerxe.
+r | Herodot Polymnia, ſive, l. 7. c. 15, 16.
+s | Clio, ſive, l. 1. c. 192.
+t | Geograph. l. 11. p. 365.
+u | Julian. Opera, par. 1. orat. 2. p. 94.
+w | Miſn. Sanhedrin, c. 2. §. 5.
+x | Briſſon. apud Caſtel. Lexic. col. 4008.
+y | Alvarez Hiſt. Ethiop. c. 105. apud ib. col. 3869.
+z | Paſchal. de coronis, l. 8. c. 5. p. 536.
+a | Ce corona militis, c. 13.
+b | Herodot. Thalia, ſive, l. 3, c. 88.
+
+#page 169 f175
+#head Ch. vii. ꝟ. 1—4. E S T H E R. 169
+#block a
+king made no objection to it, yea, commanded
+that nothing fail of what had been ſpoken; but
+this was included in the pomp and ſtate of the led
+horſe: <i>and brought him on horſeback through the</i>
+<i>ſtreet of the city</i>; the moſt grand and public part of
+it, thus arrayed, and in this ſtate: <i>and proclaimed</i>
+<i>before him, Thus ſhall it be done to the man whom</i>
+<i>the king delighteth to honour</i>; ſee the note on ꝟ. 9.
+ꝟ. 12. <i>And Mordecai came again to the king’s</i>
+<i>gate</i>, &c.] To attend his poſt and office at court;
+which confirms what has been already hinted, that
+he was in ſome office in the court, which this
+phraſe is expreſſive of, and not a porter at the gate;
+for it is not probable he ſhould return to ſuch a
+ſtation, after ſo much honour had been done him;
+and much leſs that he returned to his ſackcloth and
+faſting, as <i>Jarchi</i> and the former <i>Targum</i>; ſince he
+might reaſonably conclude things were taking a
+turn in his favour, and that of his people; though
+as yet he knew not what ſucceſs <i>Eſther</i> had had, to
+wait for which he returned to court: <i>but Haman</i>
+<i>haſted to his houſe</i>; puſhed forward as faſt as he
+could: <i>mourning</i>; at his ſad diſappointment: <i>and</i>
+<i>having his head covered</i>; through grief and ſorrow,
+confuſion and ſhame; ſo <i>Demoſthenes</i>, being hiſſed,
+went home with his head covered{c}, as confounded
+and aſhamed to be ſeen{d}.
+ꝟ. 13. <i>And Haman told Zereſh his wife, and all</i>
+<i>his friends, every</i> thing <i>that had befallen him</i>, &c.]
+How he was prevented ſpeaking to the king on the
+errand he went; inſtead of which, he had the mor-
+tification of being obliged to do the honour to
+<i>Mordecai</i> which he thought would never have been
+given to any but himſelf, and ſo related the whole
+affair as above: <i>then ſaid his wiſe men</i>; before
+#block b
+called his friends; perhaps they were magicians
+and ſooth-ſayers he kept in his houſe, to adviſe
+with about the proper methods and times of ad-
+vancing himſelf, and deſtroying his enemies: <i>and</i>
+<i>Zereſh his wife unto him</i>; who joined with the wiſe
+men in giving her opinion, and who ſet up for a
+knowing woman, and of whom <i>Haman</i> thought
+highly: <i>if Mordecai</i> be <i>of the ſeed of the Jews</i>; as
+it was ſaid he was; and therefore <i>Haman</i> had vowed
+and plotted revenge on the people of the <i>Jews</i> for
+his ſake: <i>before whom thou haſt begun to fall</i>; as he
+did, by being obliged to execute the king’s will in
+doing him ſo much honour: <i>thou ſhalt not prevail</i>
+<i>againſt him</i>; to get him hanged, or his people de-
+ſtroyed, though he had prepared a gallows for the
+one, and had got an edict for the other: <i>but ſhalt</i>
+<i>ſurely fall before him</i>; which might be concluded
+from his being ſet above him, who would not fail
+of uſing his power and intereſt to cruſh him, who
+had ſhewed himſelf to be ſuch an implacable enemy
+to him; or they might have ſome knowledge of
+the hiſtory of the <i>Jews</i>, and of what wonderful
+things God often did for them, in defeating the
+deſigns of their enemies, and in raiſing them up
+from a low to an high eſtate.
+ꝟ. 14. <i>And while they</i> were <i>yet talking with him</i>,
+&c.] About theſe things, and giving their opi-
+nion of the iſſue of them, upon the preſent appear-
+ance of them: <i>came the king’s chamberlains, and</i>
+<i>haſted to bring Haman unto the banquet that Eſther</i>
+<i>had prepared</i>; the time appointed for it being very
+near, or quite up, and <i>Haman</i> being backward and
+dilatory, having no ſtomach to go to it, and per-
+haps fearing worſe things were coming upon him
+he ſhould hear of there.
+#block h
+C H A P. VII.
+#block a
+#dropcap E
+<i>ESTHER</i>, being ſolicited by the king to tell
+him her petition, aſks for her life and the lives
+of her people, who were ſold to be deſtroyed, ꝟ.
+1—4. the king, amazed at her requeſt, enquires
+who was the perſon that dared to do ſo vile a thing;
+and was told by her, it was <i>Haman</i> there preſent,
+ꝟ. 5, 6. on which the king went out into the gar-
+den in wrath, and returning, found <i>Haman</i> on
+<i>Eſther’s</i> bed, which ſtill more incenſed him; and
+being told that <i>Haman</i> had prepared a gallows for
+<i>Mordecai</i>, the king ordered that he himſelf ſhould
+be hanged upon it, which was done accordingly,
+ꝟ. 7—10.
+ꝟ. 1. <i>So the king and Haman came to banquet with</i>
+<i>Eſther the queen.</i>] Or, <i>to drink with her</i>{e}, that is,
+wine; for in the next verſe it is called a banquet of
+wine; ſo they did according to the invitation the
+queen had given them, ch. v. 8.
+ꝟ. 2. <i>And the king ſaid again to Eſther on the</i>
+<i>ſecond day, at the banquet of wine</i>, &c.] This was
+the third time he put the following queſtion to her,
+being very deſirous of knowing what ſhe had to
+aſk of him; and it was of God that this was kept
+upon his mind, and he was moved to ſolicit her
+petition, or otherwiſe it would not have been ſo
+eaſy for her to have introduced it: <i>What</i> is <i>thy pe-</i>
+#block b
+<i>tition, queen Eſther? and it ſhall be granted thee</i>:
+<i>and what is thy requeſt? and it ſhall be performed</i>,
+even <i>to the half of my kingdom</i>; ſee ch. v. 3. 6.
+ꝟ. 3. <i>Then Eſther the queen anſwered and ſaid</i>,
+&c.] Not rolling herſelf at the king’s knees, as
+<i>Severus</i>{f} writes; but rather, as the former <i>Tar-</i>
+<i>gum</i>, lifting up her eyes to heaven, and perhaps
+putting up a ſecret ejaculation for direction and
+ſucceſs: <i>if I have found favour in thy ſight</i>, O <i>king</i>;
+as ſhe certainly had heretofore, and even now: <i>and</i>
+<i>if it pleaſe the king, let my life be given me at my pe-</i>
+<i>tition</i>; not riches, nor honour, nor any place, or
+poſt at court, or in any of the king’s dominions
+for any friend of her’s, was her petition; but for
+her own life, that that might not be taken away,
+which was included in the grant the king had made
+to <i>Haman</i>, though ignorantly, to ſlay all the <i>Jews</i>,
+ſhe being one of them: <i>and my people at my requeſt</i>;
+that is, the lives of her people alſo, that was her
+requeſt; her own life and her people’s were all ſhe
+had to aſk.
+ꝟ. 4. <i>For we are ſold, I and my people, to be de-</i>
+<i>ſtroyed, to be ſlain, and to periſh</i>, &c.] She makes
+uſe of theſe ſeveral words, to expreſs the utter de-
+ſtruction of her and her people, without any excep-
+tion; not only the more to impreſs the king’s mind
+with it, but ſhe has reſpect to the preciſe words of
+#catch the
+#sig Vol. III. N°. 6. X x
+#notes
+c | Plutarch in Demoſthene.
+d | See more inſtances in Lively’s Chronology of the Perſian monarchy, p. 18, 19.
+e | {he:לשתות} ut biberent, V. L. Tigurine verſion; ad bibendum, Pagninus, Montanus, Druſius, Vatablus.
+f | Hiſt. Sacr. l. 2.
+
+#page 170 f176
+#head 170 E S T H E R. Ch. vii. ꝟ. 5—8.
+#block a
+the decree, ch. iii. 13. as ſhe has alſo to the 10,000
+talents of ſilver <i>Haman</i> offered to pay the king for
+the grant of it, when ſhe ſays, <i>we are ſold</i>, or de-
+livered to be deſtroyed: <i>but if we had been ſold for</i>
+<i>bond-men, and bond-women, I had held my tongue</i>;
+ſhould never have aſked for deliverance from bon-
+dage, but have patiently ſubmitted to it, however
+unreaſonable, unjuſt, and afflictive it would have
+been; becauſe it might have been borne, and there
+might be hope of deliverance from it at one time
+or another; though it is ſaid, ſlaves with the <i>Per-</i>
+<i>ſians</i> were never made free{g}; but that being the
+caſe, would not have been ſo great a loſs to the
+king, who would have reaped ſome advantage by
+their ſervitude; whereas, by the death of them, he
+muſt ſuſtain a loſs which the enemy was not equal
+to, and which he could not compenſate with all
+his riches; which, according to <i>Ben Melech</i>, is the
+ſenſe of the next clauſe: <i>although the enemy could</i>
+<i>not countervail the king’s damage</i>; or, <i>for the enemy</i>
+<i>cannot</i>, &c. the 10,000 talents offered by him,
+and all the riches that he has, are not an equiva-
+lent to the loſs the king would ſuſtain by the death
+of ſuch a multitude of people, from whom he re-
+ceived ſo large a tribute; but this the enemy re-
+garded not; and ſo <i>Jarchi</i> interprets it, the enemy
+took no care of, or was concerned about the king’s
+damage; but there is another ſenſe, which <i>Aben</i>
+<i>Ezra</i> mentions, and is followed by ſome learned
+men, who take the word for <i>enemy</i> to ſignify <i>di-</i>
+<i>ſtreſs, trouble</i>, and <i>anguiſh</i>, as in <i>Pſ.</i> iv. 1. and cxix.
+143. and read the words, <i>for this diſtreſs would not</i>
+<i>be reckoned the king’s damage</i>{h}, or loſs; though it
+would have been a diſtreſs to the <i>Jews</i> to have
+been ſold for ſlaves, yet the loſs to the king would
+not be ſo great as their death, ſince he would re-
+ceive benefit by their ſervice.
+ꝟ. 5. <i>Then the king Ahaſuerus anſwered and ſaid</i>
+<i>unto Eſther the queen</i>, &c.] The words in the ori-
+ginal text lie thus, <i>and the king Ahaſuerus ſaid, and</i>
+<i>he ſaid to Eſther the queen</i>; which doubling of the
+word does not ſignify, as <i>Jarchi</i> ſuggeſts, that be-
+fore he ſpoke to her by a meſſenger, or middle
+perſon, but now he knew ſhe was of a royal fami-
+ly, he ſpoke to her himſelf; but it is expreſſive of
+the ruffle of his mind, and the wrath and fury he
+was in, that he ſaid it again and again, with a ſtern
+countenance and great vehemence of ſpeech: <i>who</i>
+<i>is he? and where is he?</i> who is the man? and
+where does he live? <i>that durſt preſume in his heart</i>
+<i>to do ſo</i>; that has boldneſs, impudence, and cou-
+rage enough to perpetrate ſo vile an action: or <i>that</i>
+<i>has filled his heart</i>{i}; the devil no doubt filled his
+heart to do it, ſee <i>Acts</i> v. 3. but the king had ei-
+ther forgot the decree he had granted, and the
+countenance he had given him to execute it; or if
+he remembred it, he was now enraged that he
+ſhould be drawn in to ſuch an action by him; and
+perhaps till now was ignorant of <i>Eſther’s</i> deſcent,
+and knew not that ſhe would be involved in the
+decree.
+ꝟ. 6. <i>And Eſther ſaid, The adverſary and enemy</i>
+is <i>this wicked Haman</i>, &c.] Who was not only
+an enemy to her and her people, but an adverſary
+to the king, by adviſing and perſuading him to
+that which was to the loſs of his revenues, as well
+as of his reputation; alſo, ſhe pointed at him, and
+gave him his juſt character; her charge of wicked-
+#block b
+neſs upon him, as it was true, it was honourably
+made to his face before the king, of which, if he
+could, he had the opportunity of exculpating him-
+ſelf: <i>then Haman was afraid before the king and the</i>
+<i>queen</i>; gave viſible ſigns of his confuſion, conſter-
+nation, and trouble of mind, by the fall of his
+countenance, his pale looks, his trembling limbs,
+and quivering lips, being ſtruck dumb, and not
+able to ſpeak one word for himſelf.
+ꝟ. 7. <i>And the king ariſing from the banquet of</i>
+<i>wine in his wrath</i>, went <i>into the palace-garden</i>, &c.]
+Not being able to bear the ſight of <i>Haman</i>, who
+had done ſuch an injury both to himſelf and to the
+queen; as alſo that his wrath might ſubſide, and
+he become more compoſed and ſedate, and be able
+coolly to deliberate what was fitting to be done in
+the preſent caſe: <i>and Haman ſtood up to make requeſt</i>
+<i>for his life to Eſther the queen</i>; hoping that her
+tender heart might be wrought upon to ſhew mercy
+to him, and be prevailed on to intreat the king to
+ſpare his life; and this requeſt he made in the moſt
+ſubmiſſive manner: <i>for he ſaw that there was evil</i>
+<i>determined againſt him by the king</i>; he perceived it
+both by the king’s countenance, by the rage he went
+out in, and by the threatning words which he very
+probably uttered as he went out.
+ꝟ. 8. <i>Then the king returned out of the palace-gar-</i>
+<i>den, into the place of the banquet of wine</i>, &c.]
+Being a little cooler, and more compoſed in his
+mind, ſee ch. i. 5. <i>and Haman was fallen upon the</i>
+<i>bed whereon Eſther</i> was; not the bed ſhe lay on to
+ſleep in the night; (for it cannot be thought that it
+was a bed-chamber in which the banquet was) but
+on the bed or couch on which ſhe ſat or reclined at
+the banquet, as was the cuſtom in the eaſtern coun-
+tries; now, <i>by</i>, or <i>near</i> this, as the word may be
+rendered, <i>Haman</i> fell down, even at the feet of the
+queen, begging for mercy; and ſome think he
+might embrace her feet or knees, as was the cu-
+ſtom of the <i>Greeks</i> and <i>Romans</i> as they were ſuppli-
+cating{k}; and ſo it ſeems to have been with the
+<i>Jews</i>, ſee 2 <i>Kings</i> iv. 27. and being in this po-
+ſture, it might appear the more indecent, and give
+the king an opportunity to ſay as follows: <i>then ſaid</i>
+<i>the king, Will he force the queen alſo before me in the</i>
+<i>houſe?</i> that is, raviſh her; not that he really
+thought ſo; it was not a time nor place for ſuch an
+action; nor can it be thought that <i>Haman</i>, in ſuch
+terror and confuſion he was in, could be ſo diſ-
+poſed; and beſides there were others preſent, as
+the next clauſe ſhews: but this he ſaid, putting
+the worſt conſtruction on his actions, and plainly
+declaring his opinion of him, that he thought him
+a man capable of committing the vileſt of crimes,
+and that his ſupplications were not to be regarded:
+<i>as the word went out of the king’s mouth, they covered</i>
+<i>Haman’s face</i>; the ſervants preſent, as a man un-
+worthy to ſee the light; and they took what the
+king ſaid to amount to a ſentence of condemnation,
+and that it was his will he ſhould die; and they
+covered his face, as condemned malefactors uſed to
+be; which was a cuſtom among the <i>Greeks</i> and
+<i>Romans</i>, of which many inſtances may be given{l};
+though <i>Aben Ezra</i> ſays, it was the cuſtom of the
+kings of <i>Perſia</i>, that their ſervants covered the
+face of him the king was angry with, that he
+might not ſee his face any more, which was well
+known in the <i>Perſian</i> writings.
+#catch ꝟ. 9.
+#sig 8
+#notes
+g | Alex. ab. Alex. Genial. dier. l. 3. c. 20.
+h | {he:הצר} adverſitas, Druſius, De Dieu; anguſtia, Cocc. Lexic. in rad. {he:שוה}.
+i | {he:אשר מלאו לבו} qui replevit cor ſuum, Druſius; implevit, De Dieu.
+k | Genibuſque ſuas, &c. Claudian. de raptu Proſerpin. l. 1. ꝟ. 50. & Barthius in ib. Vid. Homer. Iliad. 21. l. 75. Plin. l. 1. Ep. 18.
+l | Caput obnubito, &c Ciceron. Orat. 18. pro Rabirio, Liv. Hiſt. l. 1. p. 15. Curt. Hiſt. l. 6. c. 11. Vid. Solerium de pileo, §. 2. p. 20. & Lipſii not. in lib. 1. c. 1. de cruce, p. 203, 204.
+
+#page 171 f177
+#head Ch. viii. ꝟ. 1—7. E S T H E R. 171
+#block a
+ꝟ. 9. <i>And Harbonah, one of the chamberlains</i>,
+<i>ſaid before the king</i>, &c.] One of the ſeven cham-
+berlains, ſee ch. i. 10. his name, with <i>Joſephus</i>{y},
+is <i>Sabouchadas: behold alſo the gallows</i> 50 <i>cubits</i>
+<i>high, which Haman had made for Mordecai, who</i>
+<i>had ſpoken good for the king, ſtandeth in the houſe of</i>
+<i>Haman</i>; this man perhaps had ſeen it there, when
+he went with others to fetch <i>Haman</i> to the banquet,
+ch. vi. 14. the ſin of <i>Haman</i> is aggravated by pre-
+paring a gallows for a man before he was accuſed
+to the king, or condemned, or had a grant for his
+execution, and for a man that had well deſerved of
+the king for diſcovering a conſpiracy againſt him,
+and whom now the king had delighted to honour:
+<i>then the king ſaid, Hang him thereon</i>; immediately,
+#block b
+being ready prepared; the king’s word was enough,
+being a ſovereign and tyrannical prince.
+ꝟ. 10. <i>So they hanged Haman on the gallows that</i>
+<i>he had prepared for Mordecai</i>, &c.] Not within
+his houſe, ꝟ. 9. but more probably in his court-
+yard, in the ſight of his family and friends; or it
+may be, the gallows was taken from thence, and
+ſet up without the city, where he was hanged; for
+ſo ’tis ſaid in the additions of the book of <i>Eſther</i>, ch.
+xvi. 18. that he was hanged without the gates of
+<i>Shuſhan</i>, ſee <i>Pſ.</i> vii. 15, 16. <i>then was the king’s</i>
+<i>wrath pacified</i>; having inflicted puniſhment on ſuch
+a wicked counſellor of his, and the contriver of
+ſuch miſchief.
+#block h
+C H A P. VIII.
+#block a
+#dropcap T
+THIS chapter relates the gifts <i>Ahaſuerus</i> gave
+to <i>Eſther</i> and <i>Mordecai</i>, ꝟ. 1, 2. the ſuit
+<i>Eſther</i> made to him to reverſe the letters for the de-
+ſtruction of the <i>Jews</i>, ꝟ. 3—6. which, though it
+could not be formally granted, was in effect done
+by letters ſent to the <i>Jews</i>, giving them power to
+riſe in their own defence, and ſlay their enemies,
+ꝟ. 7—14. the conſequence of which, and the ad-
+vancement of <i>Mordecai</i>, were matter of great joy
+to the <i>Jews</i>, ꝟ. 15, 16, 17.
+ꝟ. 1. <i>On that day did the king Ahaſuerus give the</i>
+<i>houſe of Haman the Jews enemy, unto Eſther the</i>
+<i>queen</i>, &c.] That and all the goods in it, and
+eſtate belonging to it; which being confiſcated to
+the king, he gave to <i>Eſther</i>, who would have been
+the ſufferer had his ſcheme taken place; ſo the <i>Tar-</i>
+<i>gum</i> adds, “and the men of his houſe, and all his
+treaſures, and all his riches:” <i>and Mordecai came</i>
+<i>before the king</i>; was introduced into his preſence,
+became one of his privy counſellors, one of thoſe
+that ſaw the king’s face, and ſat firſt in the king-
+dom, ch. i. 14. <i>for Eſther had told what he</i> was
+<i>unto her</i>; what relation he ſtood in to her; her un-
+cle, according to the <i>Vulgate Latin</i> verſion, and ſo
+<i>Aben Ezra</i> and <i>Joſephus</i>; but wrongly, for ſhe was
+his uncle’s daughter; ſo that they were brother’s
+children, or own couſins, ſee ch. ii. 7.
+ꝟ. 2. <i>And the king took off his ring which he had</i>
+<i>taken from Haman, and gave it unto Mordecai</i>, &c.]
+Which, with the <i>Perſians</i>, was a token of the
+ſtrongeſt affection and ſtricteſt friendſhip{z}; the
+<i>Targum</i> calls it his ſignatory ring, that with which
+he ſigned laws, edicts, letters, patents, <i>&c.</i> and
+ſo hereby made him keeper of the ſeals: <i>and Eſther</i>
+<i>ſet Mordecai over the houſe of Haman</i>; appointed
+him her ſteward of the eſtate of <i>Haman</i>, the king
+had given her.
+ꝟ. 3. <i>And Eſther ſpake yet again before the king</i>,
+&c.] Went into his preſence, without being called
+for as before, with a new petition: <i>and fell down</i>
+<i>at his feet, and beſought him with tears</i>; the more
+to work upon his affections, and move him to grant
+her requeſt; which ſhe might be the more encou-
+raged to hope for, through the ſucceſs ſhe had al-
+ready had: <i>to put away the miſchief of Haman the</i>
+<i>Agagite, and his device that he had deviſed againſt</i>
+<i>the Jews</i>; to revoke, aboliſh, and make void a
+miſchievous ſcheme <i>Haman</i> had deviſed againſt the
+<i>Jews</i>, to root out the whole nation of them in the
+<i>Perſian</i> empire.
+#block b
+ꝟ. 4. <i>Then the king held out the golden ſcepter to-</i>
+<i>wards Eſther</i>, &c.] As a token that ſhe had not
+incurred his diſpleaſure by coming into his preſence
+without leave, and that ſhe was admitted to ſpeak
+and make her requeſt; ſee ch. v. 2, 3. <i>ſo Eſther</i>
+<i>aroſe and ſtood before the king</i>; ſhe roſe from the
+ground on which ſhe lay proſtrate, and ſtood upon
+her feet, in an humble manner to make her ſpeech,
+and preſent her petition to the king.
+ꝟ. 5. <i>And ſaid, if it pleaſe the king, and if I have</i>
+<i>found favour in his ſight, and the thing ſeem right be-</i>
+<i>fore the king, and I be pleaſing in his eyes</i>, &c.] This
+heap of phraſes, which ſignify much the ſame
+thing, are uſed to work upon the king’s affections,
+and to ſhew how ſubmiſſive ſhe was to his will: <i>let</i>
+<i>it be written to reverſe the letters deviſed by Haman</i>
+<i>the ſon of Hammedatha, the Agagite, which he wrote</i>
+<i>to deſtroy the Jews which are in all the king’s pro-</i>
+<i>vinces</i>; ſhe wiſely takes no notice of any concern
+the king had in them, but ſuggeſts as that ſhe
+looked upon them as forged by <i>Haman</i>, who put
+the king’s name and ſeal to them, without his
+knowledge and conſent.
+ꝟ. 6. <i>For how can I endure to ſee the evil that</i>
+<i>ſhall come unto my people</i>, &c.] I can’t bear it; it
+will break my heart; I ſhall die to ſee all my peo-
+ple maſſacred throughout the realm; the thought
+of it is ſhocking and ſhuddering, to ſee it intole-
+rable: <i>or how can I endure to ſee the deſtruction of</i>
+<i>my kindred?</i> the ſame thing in different words, and
+ſomewhat more expreſs and explanative; ſhe ex-
+plains the evil coming upon her people of the ut-
+ter deſtruction of them, not barely an oppreſſion,
+but an extermination of them; and ſhe makes uſe
+of a word expreſſive of their relation to her, as
+more indearing, being her kindred; ſhe and they
+being as it were of the ſame family, and with
+whom ſhe could not but ſympathize in diſtreſs.
+ꝟ. 7. <i>Then the king Ahaſuerus ſaid unto Eſther</i>
+<i>the queen, and to Mordecai the Jew</i>, &c.] Who was
+preſent at the ſame time, either at the deſire of
+<i>Eſther</i>, or by virtue of his office, being now one
+of thoſe that ſaw the king’s face, ꝟ. 1. <i>behold I</i>
+<i>have given Eſther the houſe of Haman</i>; ſee the note
+on ꝟ. 1. <i>and him they have hanged upon the gallows</i>;
+which he had prepared for <i>Mordecai</i>, ch. vii. 10.
+<i>becauſe he laid his hand upon the Jews</i>; intended to
+do ſo, and had prepared for it, and wrote letters
+ordering their deſtruction on ſuch a day; now as
+the king had ſhewn favour to <i>Eſther</i> and <i>Mordecai</i>,
+#catch and
+#notes
+y | Antiqu. l. 11. c. 6. §. 11.
+z | Alex. ab Alex. Genial. Dier. l. 1. c. 26. & l. 2. c. 19.
+
+#page 172 f178
+#head 172 E S T H E R. Ch. viii. ꝟ. 8—14.
+#block a
+and had puniſhed <i>Haman</i> for contriving miſchief
+againſt them and the <i>Jews</i>, which was publickly
+known, the people would be fearful of doing any
+thing againſt them, leſt they ſhould incur the king’s
+diſpleaſure; and therefore might make themſelves
+eaſy about this matter; but however to give them
+all the ſatisfaction he could, he directs them to do
+as follows.
+ꝟ. 8. <i>Write ye alſo for the Jews as it liketh you</i>,
+&c.] Whatever may be thought fit and proper for
+their ſafety and ſecurity: <i>in the king’s name, and</i>
+<i>ſeal it with the king’s ring</i>; as the former letters
+were: <i>for the writing which is written in the king’s</i>
+<i>name, and ſealed with the king’s ring, may no man</i>
+<i>reverſe</i>; which is a reaſon both for the writing and
+ſealing of the preſent letters in this manner, and
+why the former could not be reverſed; nor does it
+appear that they were, but that in virtue of them
+the people had power to riſe and kill the <i>Jews</i> on
+the day appointed if they durſt, or were ſo diſpoſed;
+and theſe impowered the <i>Jews</i> to riſe in their own
+defence, and kill all that made any attempts upon
+them, for which they had the royal anthority; and
+theſe letters coming after the other, though they
+did not formally reverſe them, which might not be
+done, yet rendered them ineffectual.
+ꝟ. 9. <i>Then were the king’s ſcribes called at that</i>
+<i>time</i>, &c.] As they were to write the former letter,
+ch. iii. 12. <i>in the</i> 3<i>d month, that is the month Sivan</i>,
+<i>on the</i> 23<i>d day thereof</i>; which anſwers to part of
+<i>May</i>, and part of <i>June</i>; this was two months and
+ten days after the writing of the former letters; ſo
+long the <i>Jews</i> had been in diſtreſs by reaſon of them,
+and was a juſt rebuke upon them for not returning
+to their own land when they might, as well as for
+other ſins: <i>and it was written (according to all that</i>
+<i>Mordecai commanded) to the Jews</i>; <i>Mordecai</i> dic-
+tated to the ſcribes, and ordered what they ſhould
+write; and which were ſent to the <i>Jews</i> in the firſt
+place, partly to eaſe them of their preſent diſtreſs,
+and partly that they might prepare againſt that
+time for their defence, for which they had ſufficient
+time, it being now more than nine months to it:
+<i>and to the lieutenants, and the deputies, and the ru-</i>
+<i>lers of the provinces, which are from India unto</i>
+<i>Ethiopia</i>, 127 <i>provinces</i>; the letters were directed to
+the ſame magiſtrates, in the ſeveral provinces as
+the former, giving orders to them, that notwith-
+ſtanding them they were to ſuffer the <i>Jews</i> to de-
+fend themſelves, and not puniſh them for what
+ſhould be done by them in ſelf-defence; ſee ch. i.
+1. and ii. 12. <i>unto every province according to the</i>
+<i>writing thereof, and unto every people after their lan-</i>
+<i>guage, and to the Jews according to their writing</i>,
+<i>and according to their language</i>; ſome provinces
+ſpoke the <i>Perſian</i> language, and uſed the character
+of it, others <i>Chaldee</i>, others <i>Syriac</i>, &c. and wrote
+in the uſual characters, as the <i>Jews</i> did in <i>Hebrew</i>,
+and in the characters of that language; and now
+theſe letters were written in the language and cha-
+racter of the people of the ſeveral provinces they
+were ſent to, that they might be eaſily read and
+underſtood.
+ꝟ. 10. <i>And he wrote in the king Ahaſuerus his</i>
+<i>name, and ſealed it with the king’s ring</i>, &c.] Which
+gave the letters authority, and made them irrever-
+ſible, and for this <i>Mordecai</i> had the king’s order,
+ꝟ. 8. <i>and ſent letters by poſts</i>; by runners or cou-
+riers: <i>on horſeback</i>; that rode on horſes that were
+#block b
+racers, that ran ſwiftly: <i>and riders on mules, ca-</i>
+<i>mels, and young dromedaries</i>; which were all diffe-
+rent creatures, and ſwift ones, according to our
+verſion, eſpecially the latter; ſee <i>Jer.</i> ii. 23. which
+were a kind of camels, but ſwifter, and would go
+more than 100 miles a day{a}; and as <i>Diodorus Si-</i>
+<i>culus</i> ſays{b}, not leſs than 1500 furlongs: though
+it may be only one ſort are meant, namely <i>mules</i>,
+for the next word <i>Ahaſhteranim</i> in the <i>Perſian</i> lan-
+guage figuifies <i>mules</i>{c}, and ſo <i>Aben Ezra</i> interprets
+it, and likewiſe <i>Kimchi</i> and <i>Ben Melech</i>; and the laſt
+words may be rendered <i>ſons of mares</i>, ſo <i>David de</i>
+<i>Pomis</i>; that is, ſuch mules as are gendered by he-
+aſſes and mares; and ſo the ſame writer obſerves,
+that the word in the <i>Arabic</i> language ſignifies
+<i>mares</i>; and ſuch mules that come from them he
+ſays are ſtronger than thoſe that come from ſhe-
+aſſes; ſo that the whole may be rendered to this
+ſenſe, <i>riders on mules</i>, (which in the <i>Perſian</i> lan-
+guage are called <i>Ahaſhteranim)</i>, namely, ſuch as are
+<i>ſons of mares</i>; and which, according to <i>Ælianus</i>{d}
+and <i>Pliny</i>{e} are the ſwifteſt; though the <i>Perſians</i>
+had camels ſwifter than are common elſewhere,
+called <i>revatrie</i>, the <i>goer</i>, which trot as faſt as an
+horſe can gallop{f}.
+ꝟ. 11. <i>Wherein the king granted the Jews which</i>
+were <i>in every city to gather themſelves together</i>, &c.]
+In ſome part of the city they ſhould chuſe, and re-
+main in a body, being ſufficiently armed: <i>and to</i>
+<i>ſtand for their life</i>; to defend themſelves, and fight
+for their life, ſhould any attack them, or attempt
+to take it away; in ſuch caſe they might act offen-
+ſively, ſo as to <i>deſtroy, to ſlay, and to cauſe to periſh</i>
+<i>all the power of the people and province that would</i>
+<i>aſſault them</i>; every army of them, or as many as
+ſhould join in a body to attack them, any mighty
+or powerful mob; and not men only, but both
+<i>little ones and women, and to take the ſpoil of them for</i>
+<i>a prey</i>; the ſame words are uſed, and the ſame
+power is given them as were to their enemies, ch.
+iii. 13. not that they made uſe of it to the utmoſt
+extremity, it is certain they did not in one point,
+in taking the ſpoil, ch. ix. 10, 15, 16. and ſince
+they ſpared that, it is highly probable they ſpared
+women and children.
+ꝟ. 12. <i>Upon one day, in all the provinces of king</i>
+<i>Ahaſuerus, namely, upon the</i> 13<i>th day of the</i> 12<i>th</i>
+<i>month, which is the month Adar</i>;] The day ap-
+pointed and fixed in the former letters for the de-
+ſtruction of the <i>Jews</i>, ch. iii. 13.
+ꝟ. 13. <i>The copy of the writing for a commandment</i>,
+<i>to be given in every province was publiſhed to all peo-</i>
+<i>ple</i>, &c.] A copy of the letters ſent to the gover-
+nors of provinces; the ſum and ſubſtance of them
+was publiſhed by an herald, or fixed in public
+places, that all might know the contents thereof;
+and take care not to aſſault the <i>Jews</i>, as it would
+be to their peril: <i>and that the Jews ſhould be ready</i>
+<i>againſt that day to avenge themſelves on their enemies</i>;
+<i>Abendana</i> thinks this is to be reſtrained to thoſe that
+were of the ſeed of <i>Amalek</i>, who were their prin-
+cipal enemies; but no doubt it includes all that
+ſhould riſe up againſt them.
+ꝟ. 14. <i>So the poſts that rode upon mules and camels</i>
+<i>went out</i>, &c.] Or on the mules, which in the <i>Per-</i>
+<i>ſian</i> language were called <i>Ahaſhteranim</i>; ſee ꝟ. 10.
+<i>being haſtened and preſſed on by the king’s command-</i>
+<i>ment</i>; who gave them a ſpecial order to make what
+haſte they could, that the <i>Jews</i> might have time to
+#catch prepare
+#sig 3
+#notes
+a | Iſidor. Origin. l. 12. c. 1. Vid. Strabo. Geograph. l. 15. p. 498.
+b | Bibliothec. l. 19. p. 683.
+c | Caſtell. Dictionar. Perſic. col. 29. Hottinger. Smegma Oriental. l. 1. c. 5. p. 75.
+d | De Animal. l. 16. c. 9.
+e | Nat. Hiſt. l. 8. c. 44.
+f | Univerſal Hiſtory, vol. 5. p. 88.
+
+#page 173 f179
+#head Ch. viii. ꝟ. 15—17. <i>E S T H E R.</i> 173
+#block a
+prepare for their defence, and their enemies be the
+more intimidated: <i>and the decree was given at Shu-</i>
+<i>ſhan the palace</i>; the king’s counſellors agreeing to
+it, and perhaps ſigning it, as they did the former;
+ſee ch. iii. 15.
+ꝟ. 15. <i>And Mordecai went out from the preſence</i>
+<i>of the king</i>, &c.] And walked or rode about in
+the city to ſhew himſelf to his friends: <i>in royal ap-</i>
+<i>parel of blue and white</i>; ſuch as the <i>Perſian</i> kings
+wore, and were not allowed to any other, as <i>Xeno-</i>
+<i>phon</i> writes{g}: <i>and with a great crown of gold</i>; a co-
+ronet, ſuch as princes and nobles wear; the latter
+<i>Targum</i> calls it a great golden chain, and ſuch the
+eaſtern kings uſed to give to their favourites; ſee
+<i>Dan.</i> v. 29. <i>and with a garment of fine linen, and</i>
+<i>purple</i>; this muſt be an inner garment, ſince it is
+diſtinct from the royal robe before mentioned;
+though as the word ſignifies a wrap, or roll, it may
+deſign a turbant, which was a roll of linen wrapped
+about the head; and ſuch was the <i>Perſian</i> diadem,
+according to <i>Curtius</i>{h}, which was of a purple co-
+lour, mixed with white; and ſo the <i>Septuagint</i>
+verſion is, <i>and a diadem of fine linen, of a purple</i>
+colour; and if ſo, the crown of gold was not worn
+on his head, nor is it likely it ſhould be al-
+lowed, but was carried before him, ſee the note on
+ch. vi. 8. <i>and the city of Shuſhan rejoiced and was</i>
+<i>glad</i>; not only the <i>Jews</i> in it, but the native inha-
+bitants of it, that had any ſenſe of humanity, ex-
+preſſed their joy at the ſight of <i>Mordecai</i> thus
+arrayed; that ſo good a man was advanced at court,
+and ſo bad a man as <i>Haman</i> was diſplaced and put
+to death; ſee <i>Prov.</i> xxix. 2.
+ꝟ. 16. <i>And the Jews had light</i>, &c.] Proſperity,
+as oppoſed to the darkneſs of adverſity in which
+they had been, ſee <i>Iſ.</i> viii. 22. and ix. 1. 2. or
+#block b
+lightſomeneſs and chearfulneſs of ſpirit, as ex-
+plained by the two next words: <i>and gladneſs and</i>
+<i>joy</i>; at the good news of their deliverance, ſo un-
+expected by them; thus light is explained by glad-
+neſs, <i>Pſ.</i> xcvii. 11. <i>and honour</i>; among men; from
+their neighbours, who before were held in con-
+tempt, as a people doomed to deſtruction.
+ꝟ. 17. <i>And in every province, and in every city</i>,
+<i>whitherſoever the king’s commandment and his decree</i>
+<i>came</i>, &c.] As they did to every province in the
+realm, and to every city in the province, where
+there were any <i>Jews</i>: <i>the Jews had joy and glad-</i>
+<i>neſs, a feaſt and a good day</i>; they expreſſed their
+joy on this occaſion by keeping a feſtival, which in
+their language is called a good day; and ſuch an
+one is annually kept by them unto this day, on
+account of their deliverance; of which ſee ch. ix.
+27, 28. <i>and many of the people of the land became</i>
+<i>Jews</i>; or were proſelyted, as both the <i>Targums</i> and
+<i>Jarchi</i> interpret it; they embraced the <i>Jewiſh</i> reli-
+gion, and ſubmitted to the rites and ceremonies of
+it; were circumciſed, as in the <i>Septuagint</i> verſion,
+and ſo were proſelytes of righteouſneſs; and indeed
+no other could they be, dwelling in their own land;
+many of them very probably were ſerious in it, ob-
+ſerving the wonderful manner in which the <i>Jews</i>
+were delivered; wherein manifeſtly appeared to
+them the providence of God, the hand of the ſu-
+preme being, and from hence concluded their God
+muſt be the true God, and they his favourite
+people, and their religion righteſt; though others
+might only do it to gain the favour of <i>Eſther</i> and
+<i>Mordecai</i>, who had now ſuch great power and in-
+fluence at court: <i>for the fear of the Jews fell upon</i>
+<i>them</i>; leſt they ſhould be ſlain by them, in virtue
+of this new edict.
+#block h
+C H A P. IX.
+#block a
+#dropcap I
+IN this chapter we have an account of the <i>Jews</i>
+gathering together on the day fixed for their
+deſtruction to defend themſelves, which they did in
+all the provinces, and ſmote their enemies; ꝟ.
+1—5. In <i>Shuſhan</i> the palace they ſlew the ten ſons
+of <i>Haman</i> and 500 men on that day, ꝟ. 6—11.
+and at the requeſt of the queen they were allowed
+the next day to hang up his ſons, when they ſlew
+300 men more, ꝟ. 12—15. in the provinces they
+ſlew 75,000, and thoſe in one day only, and
+the following days they kept as a feſtival, but
+they in <i>Shuſhan</i> kept the two days following; ꝟ.
+16—19. and which two days were eſtabliſhed by
+<i>Eſther</i> and <i>Mordecai</i> as feſtivals, to be obſerved as
+ſuch in future ages, by the name of the days of
+<i>Purim</i>, ꝟ. 20—32.
+ꝟ. 1. <i>Now in the 12th month, that</i> is <i>the month</i>
+<i>Adar, on the 13th day of the ſame</i>, &c.] Of which
+ſee ch. iii. 13. <i>when the king’s commandment and his</i>
+<i>decree drew near to be put in execution</i>; even both
+his commandments and decrees, the one impower-
+ing the enemies of the <i>Jews</i> on that day to deſtroy
+them, and the other impowering the <i>Jews</i> to act
+both defenſively and offenſively againſt their ene-
+mies: <i>in the day that the enemies of the Jews hoped</i>
+<i>to have power over them</i>; by virtue of the firſt de-
+#block b
+cree of the king; and notwithſtanding the ſecond,
+they might hope to have it becauſe of their ſupe-
+rior numbers: <i>though it was turned to the contrary</i>,
+<i>that the Jews had rule over them that hated them</i>;
+it proved the reverſe, partly through the ſecond
+decree in favour of the <i>Jews</i>, and partly through
+the fear of them that fell upon their enemies; be-
+cauſe the court was on their ſide, and the officers
+every where, and eſpecially their God filled them
+with courage, and their enemies with terror.
+ꝟ. 2. <i>The Jews gathered themſelves together in</i>
+<i>their cities, throughout all the provinces of king Aha-</i>
+<i>ſuerus</i>, &c.] Wherever they lived: <i>to lay hand on</i>
+<i>ſuch as ſought their hurt</i>; who not only threatned
+them what they would do on this day, but were
+riſen up in arms in queſt of them: <i>and no man</i>
+<i>could withſtand them, for the fear of them fell upon</i>
+<i>all people</i>; when they underſtood that <i>Haman</i> was
+hanged, and <i>Mordecai</i> the <i>Jew</i> advanced, and that
+the queen herſelf was a <i>Jew</i>, and that the <i>Jews</i>
+had the royal grant to act both defenſively and
+offenſively; and no doubt but the panic was of
+God.
+ꝟ. 3. <i>And all the rulers of the provinces, and the</i>
+<i>lieutenants, and the deputies, and officers of the king</i>,
+<i>bleſſed the Jews</i>, &c.] Countenanced them and en-
+couraged them, and gave them all aſſiſtance in their
+#catch power;
+#sig Vol. III. N°. 6. Y y
+#notes
+g | Cyro-pœdia, l. 8. c. 23.
+h | Hiſt. l. 3. c. 3. & l. 6. c. 6. vid. Solerium de pileo, §. 9.
+
+#page 174 f180
+#head 174 <i>E S T H E R.</i> Ch. ix. ꝟ. 4—17.
+#block a
+power; extolled them, as the word ſignifies, lifted
+them them up, and ſpoke well of them, or praiſed
+them, as the <i>Targum</i>: <i>becauſe the fear of Mordecai</i>
+<i>was upon them</i>; he being now chief miniſter, they
+might fear, if they took part with the enemies of
+the <i>Jews</i> againſt them, they might be turned out
+of their places.
+ꝟ. 4. <i>For Mordecai</i> was <i>great in the king’s houſe</i>,
+&c.] Not only over <i>Eſther</i>’s affairs, but was one
+of the king’s counſellors, and was the chief mini-
+ſter of ſtate: <i>and his fame went out throughout all the</i>
+<i>provinces</i>; what a favourite he was of the king, as
+well as a relation of the queen, and how wiſe and
+juſt his adminiſtrations were: <i>for this man Morde-</i>
+<i>cai waxed greater and greater</i>; was more and more
+in the king’s favour, and had offices of honour and
+truſt heaped upon him, and increaſed both in
+wealth and power.
+ꝟ. 5. <i>Thus the Jews ſmote all their enemies with</i>
+<i>the ſtroke of the ſword, and ſlaughter, and deſtruc-</i>
+<i>tion</i>, &c.] Some with ſwords, and others with
+clubs and ſtaves; as the <i>Targum</i>; and ſuch like
+ſlaughtering weapons of deſtruction: <i>and did what</i>
+<i>they would unto thoſe that hated them</i>; being then
+entirely at their will, and under their power.
+ꝟ. 6. <i>And in Shuſhan the palace the Jews ſlew and</i>
+<i>deſtroyed</i> 500 <i>men.</i>] Not in the royal palace; where
+it cannot be thought the <i>Jews</i> had ſo many enemies,
+or ſuch a bloody ſlaughter of them ſhould be made
+there; but in the city, where the palace was: and
+this may ſeem ſomewhat wonderful, that there
+ſhould ſo many riſe there againſt the <i>Jews</i>, ſo near
+the court, now altogether in the intereſt of the
+<i>Jews</i>; but theſe were men no doubt of <i>Haman</i>’s
+faction, and enraged at his diſgrace and death, and
+headed by his ten ſons, who took the advantage of
+the decree to avenge his death; the <i>Targum</i> ſays,
+theſe were princes of the houſe of <i>Amalek</i>.
+ꝟ. 7. 8. 9. 10. <i>And Parſhandatha, and Dalphon</i>,
+<i>and Aſpatha, and Poratha, and Adalia, and Arida-</i>
+<i>tha, and Parmaſhta, and Ariſai, and Aridai, and</i>
+<i>Vajezatha, the ten ſons of Haman the ſon of Hamme-</i>
+<i>datha, the enemy of the Jews, ſlew they</i>, &c.]
+Along with the 500 men, at the head of which
+they were: <i>but on the ſpoil laid they not their hands</i>;
+though they were allowed by the edict to do it, ch.
+viii. 11. but this they did not, that it might appear
+that they did not take away their lives from a co-
+vetous deſire of their eſtates, but purely in ſelf-de-
+fence; and they might do this, the more to ingra-
+tiate themſelves to the king, to whom the goods
+and eſtates of theſe men would be confiſcated.
+ꝟ. 11. <i>On that day the number of thoſe that were</i>
+<i>ſlain in Shuſhan the palace, was brought before the</i>
+<i>king.</i>] Either by order of the king, that he might
+know how many enemies the <i>Jews</i> had in the city,
+and how many of his ſubjects had been ſlain; or
+officiouſly by others, with an intention to irritate
+the king againſt the <i>Jews</i>.
+ꝟ. 12. <i>And the king ſaid unto Eſther the queen</i>,
+&c.] After the account had been brought in to
+him: <i>The Jews have ſlain and deſtroyed</i> 500 <i>men in</i>
+<i>Shuſhan the palace</i>; the <i>Targum</i> adds, of the ſeed
+of <i>Amalek</i>: <i>and the ten ſons of Haman</i>; which very
+probably were all he had; though the <i>Targum</i>, in
+ꝟ. 14, makes mention of 70 ſons that <i>Zereſh</i> his
+wife fled with: <i>what have they done in the reſt of</i>
+<i>the king’s provinces?</i> that could not be ſaid; but it
+might be concluded, that if ſo many were ſlain in
+#block b
+<i>Shuſhan</i>, the number muſt be great in all the pro-
+vinces: <i>now what</i> is <i>thy petition? and it ſhall be</i>
+<i>granted thee: or what</i> is <i>thy requeſt further? and it</i>
+<i>ſhall be done</i>; if this was not ſufficient and ſatisfac-
+tory, whatever elſe ſhe ſhould aſk for ſhould be
+granted.
+ꝟ. 13. <i>Then ſaid Eſther, If it pleaſe the king</i>,
+&c.] For ſhe was all ſubmiſſion to his will: <i>let</i>
+<i>it be granted to the Jews which</i> are <i>in Shuſhan</i>; for
+no farther did ſhe deſire the grant to be extended:
+<i>to do to-morrow alſo according to this day’s decree</i>;
+one <i>Targum</i> makes the requeſt only that they might
+keep the morrow as a feſtival, but the other more
+rightly, to do according to the decree of this day;
+which was, to ſlay as many of their enemies as roſe
+up againſt them; and whereas many might flee and
+hide themſelves, who were implacable enemies of
+the <i>Jews</i>, <i>Eſther</i> moves for a grant that the decree
+might be continued for the next day, that theſe
+might be found out and ſlain; in which ſhe ſought
+the glory of divine juſtice, in their righteous de-
+ſtruction, and the peace of the people of God, and
+not private revenge, or to indulge malice: <i>and let</i>
+<i>Haman’s ten ſons be hanged upon the gallows</i>; on
+which their father was; this was deferred, though
+they were already ſlain, for their greater reproach,
+and for a terror to others, not to injure the people
+of God; and it was uſual with the <i>Perſians</i> to hang
+perſons on a gallows, or fix them to a croſs, after
+they were dead; as <i>Polycrates</i> was by <i>Oroites</i>{i}, and
+<i>Bagapates</i> by <i>Paryſatis</i>{k}.
+ꝟ. 14. <i>And the king commanded it ſo to be done</i>:
+<i>and the decree was given at Shuſhan</i>, &c. That the
+<i>Jews</i> might have leave to ſeek out and ſlay the reſt
+of their enemies in <i>Shuſhan</i>, on the 14th day, in
+like manner as they had on the 13th: <i>and they</i>
+<i>hanged Haman’s ten ſons</i>; on the ſame gallows very
+probably their father was hanged; the <i>Targum</i>
+gives us the diſtance between each perſon hanged
+thereon.
+ꝟ. 15. <i>For the Jews that</i> were <i>in Shuſhan, ga-</i>
+<i>thered themſelves together, on the fourteenth day alſo</i>
+<i>of the month Adar</i>, &c.] As they had on the 13th:
+<i>and ſlew</i> 300 <i>men at Shuſhan</i>; the <i>Targum</i> adds, of
+the family of <i>Amalek</i>; but there is no reaſon to
+confine it to them; it reſpects all ſuch as were the
+enemies of the <i>Jews</i>, and roſe up againſt them;
+ſo that the whole number ſlain in <i>Shuſhan</i> were 800
+perſons, beſides the ſons of <i>Haman</i>: <i>but on the</i>
+<i>prey they laid not their hand</i>; ſee the note on ꝟ. 10.
+ꝟ. 16. <i>But the other Jews that</i> were <i>in the king’s</i>
+<i>provinces, gathered themſelves together</i>, &c.] In a
+body, in their reſpective provinces and cities: <i>and</i>
+<i>ſtood for their lives</i>; defended themſelves againſt
+thoſe that attacked them: <i>and had reſt from their</i>
+<i>enemies</i>; that ſelf ſame day; all being deſtroyed by
+them, and none daring to appear againſt them:
+<i>and ſlew of their foes</i> 75,000 <i>men</i>; that is, in all
+the provinces put together: <i>but they laid not their</i>
+<i>hands on the prey</i>; ſee the note, ꝟ. 10.
+ꝟ. 17. <i>On the 13th day of the month Adar</i>, &c.]
+This belongs to the preceding verſe; and the mean-
+ing is, that on this day the <i>Jews</i> gathered toge-
+ther and ſlew ſo many thouſand of their enemies as
+before related: <i>and on the 14th day of the ſame</i>,
+<i>reſted they, and made it a feaſt of gladneſs</i>; rejoicing
+that they were delivered out of the hand of their
+enemies, who hoped and expected on that day to
+have made an utter end of them; according to the
+#catch <i>Jewiſh</i>
+#notes
+i | Herodot. Thalia, ſive, l. 3. c. 125.
+k | Cteſias in Perſicis, c. 58.
+
+#page 175 f181
+#head Ch. ix. ꝟ. 18—25. <i>E S T H E R.</i> 175
+#block a
+<i>Jewiſh</i> canons{l}, mourning and faſting on this day
+were forbidden, but feaſting and gladneſs were to
+be multiplied.
+ꝟ. 18. <i>But the Jews that were at Shuſhan aſſem-</i>
+<i>bled together on the 13th day thereof, and on the 14th</i>
+<i>day thereof</i>, &c.] Of the month <i>Adar</i>; that is,
+they gathered together to defend themſelves, and
+deſtroy their enemies, on both theſe days, having
+the decree renewed for the 14th they had for the
+13th: <i>and on the 15th day of the ſame they reſted</i>,
+<i>and made it a day of feaſting and gladneſs</i>; as the
+<i>Jews</i> in the provinces did on the 14th.
+ꝟ. 19. <i>Therefore the Jews of the villages, that</i>
+<i>dwelt in the unwalled towns, made the 14th day of</i>
+<i>the month Adar</i> a day of <i>gladneſs and feaſting</i>, &c.]
+<i>Jarchi</i> obſerves that thoſe in the villages, who are
+they that don’t dwell in walled towns, obſerved the
+14th, and they in towns ſurrounded with walls the
+15th, as <i>Shuſhan</i>; and this circumvallation, he
+ſays, muſt be what was from the days of <i>Joſhua</i>;
+according to the <i>Jewiſh</i> canons, every place that was
+walled from the days of <i>Joſhua</i> the ſon of <i>Nun</i>,
+whether in the land of <i>Iſrael</i> or out of it, though
+not now walled, they read <i>(i. e.</i> the book of <i>Eſther)</i>
+on the 15th of <i>Adar</i>, and this is called a walled
+town; but a place which was not walled in the
+days of <i>Joſhua</i>, though now walled, they read in
+the 14th, and this is called a city; but the city
+<i>Shuſhan</i>, though it was not walled in the days of
+<i>Joſhua</i>, they read on the 15th, becauſe in it was
+done a miracle{m}; and each of theſe was kept as a
+day of public rejoicing for their great deliverance
+and freedom from their enemies: <i>and a good day</i>;
+as the <i>Jews</i> uſually call the ſeveral days of the
+paſſover, pentecoſt, and tabernacles: <i>and of ſending</i>
+<i>portions one to another</i>; expreſſive of mutual joy,
+and congratulating one another upon the happineſs
+they ſhared in; ſee <i>Rev.</i> xi. 10. and particularly
+this may reſpect ſending gifts to the poor, who
+had not that to rejoice and make merry with, others
+had; ſee <i>Neh.</i> viii. 10. though theſe ſeem to be
+diſtinct from them, ꝟ. 22.
+ꝟ. 20. <i>And Mordecai wrote theſe things</i>, &c.]
+The tranſactions of thoſe two days, and the cauſes
+of them, as well as the following letter; ſome con-
+clude from hence, that he was the pen-man of the
+book; and ſo he might be, but it does not neceſ-
+ſarily follow from hence: <i>and ſent letters unto all</i>
+<i>the Jews that</i> were <i>in all the provinces of the king</i>
+<i>Ahaſuerus</i>, both <i>nigh and far</i>; ſuch as were near
+the city <i>Shuſhan</i>, and thoſe that were at the greateſt
+diſtance from it; theſe were more eſpecially the
+things he wrote.
+ꝟ. 21. <i>To ſtabliſh</i> this <i>among them</i>, &c.] That
+it might be a ſettled thing, and annually obſerved
+in all future generations, what they had now done:
+<i>that they ſhould keep the 14th day of the month Adar</i>,
+<i>and the 15th day of the ſame, yearly</i>; as the former
+had been obſerved by the <i>Jews</i> in the provinces,
+and both by thoſe in <i>Shuſhan</i>, ꝟ. 17, 18, 19. as
+feſtivals in commemoration of their great deli-
+verance; hence the 14th of <i>Adar</i> is called the day
+of <i>Mordecai</i>, being eſtabliſhed by him; 2 <i>Maccab.</i>
+xv. 37.
+ꝟ. 22. <i>As the days wherein the Jews reſted from</i>
+<i>their enemies</i>, &c.] Having ſlain all thoſe that roſe
+up againſt them, and aſſaulted them: <i>and the</i>
+<i>month which was turned unto them from ſorrow to</i>
+#block b
+<i>joy, and from mourning unto a good day</i>; for in this
+month <i>Adar</i>, on the 13th day of it, they expected to
+have been all deſtroyed, which had occaſioned great
+ſorrow and mourning in them; but beyond their
+expectation, in the ſame month, and on the ſelf-
+ſame day of the month, they had deliverance and
+freedom from their enemies; which was matter of
+joy, and made this day a good day to them: <i>that</i>
+<i>they ſhould make them days of feaſting and joy</i>; keep
+both the 14th and 15th days of the month as feſti-
+vals, eating and drinking, and making all tokens
+of joy and gladneſs, though not in the <i>Bacchana-</i>
+<i>lian</i> way, in which they now obſerve them; for
+they ſay{n}, a man is bound at the feaſt of Purim to
+exhilarate or inebriate himſelf until he does not
+know the difference between curſed be <i>Haman</i> and
+bleſſed be <i>Mordecai</i>: <i>and of ſending portions one to</i>
+<i>another</i>; and theſe now conſiſt of eatables and drink-
+ables; and according to the <i>Jewiſh</i> canons{o}, a man
+muſt ſend two gifts to his friend, at leaſt; and they
+that multiply them are moſt commendable; and
+thoſe are ſent by men to men, and by women to wo-
+men, and not on the contrary: <i>and gifts to the poor</i>;
+alms money, as the <i>Targum</i>, to purchaſe food and
+drink with, nor may they uſe it to any other pur-
+poſe; tho’ ſome ſay they may do what they will with
+it{p}; and a man muſt not give leſs than two gifts
+to the poor; theſe are called the monies of Purim{q}.
+ꝟ. 23. <i>And the Jews undertook to do as they had</i>
+<i>begun, and as Mordecai had written unto them.</i>]
+They engaged to keep theſe two days as feſtivals
+annually, as they had at this time done; not in a
+religious but in a civil way, not as parts of reli-
+gious worſhip, and as additions to and innovations
+of the law, but by way of commemoration of a ci-
+vil benefit which they had received; and yet we
+find in after times that this was ſcrupled by ſome
+as an innovation; for we are told{r} that there were
+85 elders, and more than 30 of them prophets,
+who were diſtreſſed about this matter, fearing it
+was an innovation.
+ꝟ. 24. <i>Becauſe Haman the ſon of Hammeda tha the</i>
+<i>Agagite, the enemy of all the Jews, had deviſed</i>
+<i>againſt the Jews to deſtroy them</i>, &c.] Had formed
+a deſign to exterminate them from the whole <i>Per-</i>
+<i>ſian</i> empire in one day: <i>and had caſt Pur, (that</i> is,
+<i>the lot) to conſume them, and to deſtroy them</i>; had
+caſt lots to find out what would be the moſt lucky
+day in the year for him to do it on, and the moſt
+unlucky and unfortunate to the <i>Jews</i>; and, ac-
+cording to the lot, the 13th of <i>Adar</i> was pitched
+upon; this and the following verſe give the reaſons
+for obſerving the above two days as feſtivals.
+ꝟ. 25. <i>But when</i> Eſther <i>came before the king</i>,
+&c.] To requeſt of him her life, and the life of
+her people: <i>he commanded by letters, that his wicked</i>
+<i>device which he deviſed againſt the Jews, ſhould re-</i>
+<i>turn upon his own head</i>; that whereas his wicked
+ſcheme was to deſtroy all the <i>Jews</i>, the king, by
+his ſecond letter, gave orders that the <i>Jews</i> ſhould
+have liberty to defend themſelves, and deſtroy their
+enemies which roſe up againſt them; and the
+friends and party of <i>Haman</i> were entirely cut off:
+<i>and that he and his ſons ſhould be hanged on the gal-</i>
+<i>lows</i>; which he had prepared for <i>Mordecai</i>; not
+that they were ordered to be hanged together, nor
+were they; <i>Haman</i> was hanged before on the
+23d day of the month, but his ſons not till
+#catch the
+#sig 3
+#notes
+l | Lebuſh, c. 697. Schulchan Aruch, par. 1. c. 697.
+m | Maimon. Hilchot Megillah, c. 1. §. 4. 5. T. Bab. Megillah, fol. 2. 2.
+n | T. Bab. Megillah, fol. 7. 2. Lebuſh, par. 1. c. 695. §. 2. Schulchan Aruch, par. 1. c. 695. §. 2.
+o | Lebuſh. & Schulchan. Ib. §. 4.
+p | Ib. c. 694. §. 1. 2.
+q | Ib. §. 2. 3.
+r | T. Hieroſ. Megillah, fol. 70. 4.
+
+#page 176 f182
+#head 176 <i>E S T H E R.</i> Ch. ix. ꝟ. 26—32.
+#block a
+the 14th day of the 12th month; ſee ch. vii. 10.
+and viii. 9. and ix. 13. 14.
+ꝟ. 26. <i>Wherefore they called theſe days Purim</i>,
+<i>after the name of Pur</i>, &c.] The lot; becauſe of
+the lots caſt by <i>Haman</i>; ſee ch. iii. 1. <i>Therefore for</i>
+<i>all the words of this letter</i>; in obedience to what
+<i>Mordecai</i> wrote in his letter to the <i>Jews</i>, and be-
+cauſe of the things contained in it: <i>and</i> of that
+<i>which they had ſeen concerning this matter</i>; with
+their own eyes, in the ſeveral provinces where
+their enemies roſe up to aſſault them, but were de-
+ſtroyed by them: <i>and what had come unto them</i>; by
+report; as the fall of <i>Haman</i>, and advancement
+of <i>Mordecai</i>, and the favours ſhewn to <i>Eſther</i> and
+her people; all this belongs to the following verſe,
+containing the reaſons of the <i>Jews</i> appointment
+and engagement to obſerve the days of <i>Purim</i>.
+ꝟ. 27. <i>The Jews ordained, and took upon them</i>,
+<i>and upon their ſeed, and upon all ſuch that joined</i>
+<i>themſelves unto them</i>, &c.] Who became proſe-
+lytes to their religion; that is, they appointed the
+above two days as feſtivals, and engaged for them-
+ſelves, for their children, and all proſelytes, to
+obſerve them as ſuch; and one of their canons{s}
+runs thus, “all are obliged to read the <i>Megillah</i>
+(the book of <i>Eſther</i>, which they always read on
+thoſe days) prieſts, <i>Levites, Nethinim, Iſraelites</i>,
+men, women, and proſelytes, and ſervants made
+free, and they train up little ones to read it:” <i>ſo</i>
+<i>as it ſhould not fail</i>; of being obſerved, ſo as no
+man ſhould tranſgreſs it, or paſs it over: <i>that they</i>
+<i>ſhould keep theſe two days</i>; the 14th and 15th of
+the month <i>Adar</i> or <i>February</i>: <i>according to their wri-</i>
+<i>ting</i>; in this book, the book of <i>Eſther</i>, which was to
+be read, as <i>Aben Ezra</i>; written in the <i>Hebrew</i> cha-
+racter, as the <i>Targum</i>; that is, in the <i>Aſſyrian</i> cha-
+racter, as <i>Jarchi</i>; the ſquare character as they call
+it: <i>and according to their</i> appointed <i>time every year</i>;
+whether ſimple or intercalated, as <i>Aben Ezra</i> ob-
+ſerves: in an intercalary year, the <i>Jews</i> have two
+<i>Adars</i>, and though they keep the feaſt of <i>Purim</i> on
+the 14h of the firſt <i>Adar</i>, yet not with ſo much
+mirth, and call it the leſſer <i>Purim</i>; but in the 2d
+<i>Adar</i>, they obſerve it with all its ceremonies{t}; ſo in
+their canon, they don’t keep <i>Purim</i>, but in <i>Adar</i> that
+is next to <i>Niſan</i> or <i>March</i>, that redemption might
+be near redemption; the redemption of <i>Mordecai</i>,
+near the redemption of <i>Moſes</i>{u}.
+ꝟ. 28. <i>And that theſe days</i> ſhould be <i>remembered</i>,
+<i>and kept throughout every generation, every family</i>,
+<i>every province, and every city</i>, &c.] And accord-
+ingly theſe days are commemorated by them now,
+and by all their families, and all in their families
+capable of it; and theſe words, <i>every province</i>, and
+<i>every city</i>, are uſed, as <i>Aben Ezra</i> obſerves, leſt a
+man ſhould think he was not bound to keep this feaſt
+where there were no <i>Jews</i>; for let him be where he
+may, he is obliged to keep it: <i>and that theſe days</i>
+<i>of Purim ſhould not fail among the Jews</i>; or the
+obſervance of them be neglected and ceaſe: <i>nor the</i>
+<i>memorial of them periſh from their ſeed</i>; neither the
+memorial of them, nor of the reaſon of keeping
+them; wherefore on thoſe days they read the whole
+book of <i>Eſther</i>, fairly written on a roll of parch-
+ment, and are careful that none omit the reading
+of it; rather, they ſay{w}, the reading and learning
+#block b
+the law ſhould be omitted, and all commands and
+ſervice, than the reading this volume, that ſo all
+might be acquainted with this wonderful delive-
+rance, and keep it in mind.
+ꝟ 29. <i>Then Eſther the queen, the daughter of</i>
+<i>Abihail, and Mordecai the Jew, wrote with all au-</i>
+<i>thority</i>, &c.] Strongly preſſing the obſervance
+of this feſtival; before, <i>Mordecai</i> only recommended
+it, but now the queen gave a ſanction to it, and
+laid her obligation on the <i>Jews</i> to obſerve it; per-
+haps ſome of the <i>Jews</i> were backward to it, or
+neglected to obſerve it, and therefore <i>Eſther</i> and <i>Mor-</i>
+<i>decai</i> joined in a letter to them, to preſs them to
+it: the <i>Jewiſh</i> chronologer{x} ſays, this was written
+the year following; the former <i>Targum</i> is, they
+wrote this whole volume, and the ſtrength of the
+miracle, or ſet the miraculous deliverance in the
+ſtrongeſt light, with this view, <i>to confirm this ſe-</i>
+<i>cond letter of Purim</i>; that it might have its weight
+and influence upon them, to engage them to keep
+it, as the latter <i>Targum</i> adds; that when it was
+an intercalary year, they might not read the <i>Me-</i>
+<i>gillah</i> (or book of <i>Eſther</i>) in the firſt <i>Adar</i>, but
+in the ſecond <i>Adar</i>.
+ꝟ. 30. <i>And he ſent letters unto all the Jews</i>, &c.]
+That is, <i>Mordecai</i> did, ſigned in the queen’s name,
+and his own: <i>to the</i> 127 <i>provinces of the kingdom</i>
+<i>of Ahaſuerus</i>; among which was <i>Judea</i>, that was
+become a province, firſt of the <i>Chaldean</i>, now of
+the <i>Perſian</i> empire, ſee <i>Ezra</i> v. 8. to whom alſo
+theſe letters were ſent, directing and ordering the
+<i>Jews</i> there to obſerve theſe days, who were alſo
+concerned in the deliverance wrought: with <i>words</i>
+<i>of peace and truth</i>; exhorting them to live in peace
+with one another, and their neighbours, and to
+conſtancy in the true religion; or wiſhing them all
+peace and proſperity in the moſt loving and ſin-
+cere manner.
+ꝟ. 31. <i>To confirm theſe days of Purim in their</i>
+<i>times</i> appointed, &c.] The 14th and 15th of <i>Adar</i>:
+<i>according as Mordecai the Jew, and Eſther the queen</i>
+<i>had enjoined them</i>; in the letters written and ſigned
+by them both: <i>and as they had decreed for them-</i>
+<i>ſelves, and for their ſeed</i>; ſee ꝟ. 27. <i>the matters of</i>
+<i>their faſtings and their cry</i>; in commemoration of
+their deliverance from thoſe diſtreſſes and calami-
+ties which occaſioned faſtings and prayers during
+the time of them; and to this ſenſe is the former
+<i>Targum</i>; though it is certain the <i>Jews</i> obſerve the
+13th day, the day before the two days, as a faſt,
+and which they call the faſt of <i>Eſther</i>{y}, and have
+prayers on the feſtival days peculiar to them; but
+the ſenſe <i>Aben Ezra</i> gives ſeems beſt, that as the
+<i>Jews</i> had decreed to keep the faſts, mentioned in
+<i>Zech.</i> vii. 5. ſo they now decreed to rejoice in the
+days of <i>Purim</i>.
+ꝟ. 32. <i>And the decree of Eſther confirmed theſe</i>
+<i>matters of Purim</i>, &c.] As a feſtival to be ob-
+ſerved by the <i>Jews</i> in future generations: <i>and it</i>
+<i>was written in the book</i>; either in this book of
+<i>Eſther</i>; or in the public acts and chronicles of the
+kings of <i>Perſia</i>; or in a book by itſelf, now loſt,
+as <i>Aben Ezra</i> thinks, as many others are, we read
+of in ſcripture, as the books of the <i>Chronicles</i> of
+the kings of <i>Iſrael</i> and <i>Judah</i>, &c.
+#catch CHAP.
+#notes
+s | Lebuſh & Schulchan, ib. c. 689. §. 1.
+t | Vid. Buxtorf. Synagog. Jud. c. 29. p. 563.
+u | Lebuſh, par. 1. c. 697. §. 1.
+w | Lebuſh & Schulchan, ib. c. 687. §. 2.
+x | Seder Olam Rabba, c. 29. p. 87.
+y | Lebuſh & Schulchan, ut ſupra, c. 686. §. 1.
+
+#page 177 f183
+#head Ch. x. ꝟ. 1—3. <i>E S T H E R.</i> 177
+#block h
+C H A P. X.
+#block a
+#dropcap T
+THIS chapter is very ſhort, and juſt makes
+mention of a tribute <i>Ahaſuerus</i> laid on his
+realm, ꝟ. 1. refers to the <i>Perſian</i> chronicles, both
+for the greatneſs of him, and of <i>Mordecai</i>, and
+is cloſed with the character of the latter, ꝟ. 3.
+ꝟ. 1. <i>And the king Ahaſuerus laid a tribute on the</i>
+<i>land, and upon the iſles of the ſea.</i>] Which include
+all his dominions, both on the continent, and on
+the ſea, the <i>Ægæan</i> ſea; though <i>Aben Ezra</i> thinks
+it regards ſuch as were not under his government,
+but ſtood in fear of him, of whom he demanded
+tribute. If <i>Ahaſuerus</i> was <i>Xerxes</i>, perhaps his ex-
+chequer might be drained by his wars with the <i>Gre-</i>
+<i>cians</i>, which put him upon this; though ſome un-
+derſtand this of his renewing the taxes and tribute,
+which he remitted upon his marriage with <i>Eſther</i>,
+ch. ii. 18.
+ꝟ. 2. <i>And all the acts of his power, and of his</i>
+<i>might</i>, &c.] As <i>Xerxes</i> was a very mighty and
+powerful prince: <i>and the declaration of the great-</i>
+<i>neſs of Mordecai, whereunto the king advanced him</i>;
+the hiſtory of that, and which tended not a little
+to the greatneſs, dignity and proſperity of the king
+himſelf, and his whole kingdom: are <i>they not writ-</i>
+<i>ten in the book of the chronicles of the kings of Media</i>
+<i>and Perſia?</i> to which the reader is referred by the
+writer of this book, the which were in being in
+his times, but now loſt: had they been preſerved,
+they might have been of great uſe to lead into the
+hiſtory of the <i>Medes</i> and <i>Perſians</i>, which for want
+of them is very dark and intricate; the writer of
+this book having nothing farther to do with it, than
+as it related to the affairs of the <i>Jews</i>.
+#block b
+ꝟ. 3. <i>For Mordecai the Jew</i> was <i>next unto Aha-</i>
+<i>ſuerus</i>, &c.] The ſecond man in the kingdom,
+the principal of the counſellors, and prime mini-
+ſter of ſtate: <i>and great among the Jews</i>; highly
+reſpected by them, in great honour and eſteem
+with them, for which there was great reaſon: <i>and</i>
+<i>accepted of the multitude of his brethren</i>; or of many,
+of moſt, of the greateſt part of them; for let a
+man be ever ſo deſerving, there are ſome that will
+envy his greatneſs, cavil at every thing done by
+him, and ſpeak evil of him without any juſt rea-
+ſon: <i>ſeeking the wealth of his people</i>; their good,
+their welfare and happineſs, temporal and ſpiritual:
+<i>and ſpeaking peace to all his ſeed</i>; not only to his
+family, but to all the <i>Jews</i> who were of the ſame
+ſeed with him, the ſeed of <i>Abraham</i>; either ſpeak-
+ing to them in an humble and condeſcending man-
+ner, being very humane, affable, and courteous;
+or ſpeaking <i>for</i> them to the king, aſking of him
+for them what might conduce to their peace, pro-
+ſperity and happineſs. No mention is made in this
+hiſtory of the death and burial, either of <i>Mordecai</i>
+or <i>Eſther</i>; but the author of <i>Cippi Hebraici</i> ſays{z},
+that <i>Mordecai</i> was buried in the city of <i>Shuſhan</i>,
+and that all the <i>Jews</i> in thoſe parts aſſemble at his
+grave on the day of <i>Purim</i>, and ſing ſongs, play-
+ing on tabrets and pipes, rejoicing that there was
+a miracle wrought; and the ſame writer ſays{a}, they
+do the like at that time at the grave of <i>Eſther</i>, half
+a mile from <i>Tzephat</i>, read this book that bears her
+name, eat, drink and rejoice. <i>Benjamin</i> of <i>Tudela</i>
+ſays{h}, they were both buried before a ſynagogue,
+at a place called <i>Hamdan</i>.
+#catch J O B.
+#sig Vol. III. N°. 6. Z z
+#notes
+z | P. 70. Ed. Hottinger.
+a | Ib. p. 64.
+b | Itinerar. p. 96.
