@@ -4,7 +4,7 @@
 | --- | --- |
 | punctuation | 129 |
 | emendation | 115 |
-| spelling | 98 |
+| spelling | 95 |
 | spacing | 56 |
 | italic | 27 |
 | note moved | 1 |
@@ -263,7 +263,6 @@
 
 - Maccab → Macc (×7)
 - Psal → Ps (×3)
-- blesings → blessings (×3)
 - Numb → Num (×2)
 - commited → committed (×2)
 - cuting → cutting (×2)
