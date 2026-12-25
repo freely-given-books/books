@@ -3,12 +3,13 @@
 | kind | count |
 | --- | --- |
 | spelling | 9 |
+| emendation | 2 |
 | punctuation | 2 |
-| emendation | 1 |
 
 ## emendation
 
 - [ezra-9.typ] the → 
+- [ezra-9.typ] upon → upon us
 
 ## punctuation
 

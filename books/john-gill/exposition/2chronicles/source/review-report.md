@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 10 |
+| spelling | 12 |
 | emendation | 3 |
 
 ## emendation
@@ -14,11 +14,13 @@
 ## spelling
 
 - Acording → According
+- Ahab → Ahaz
 - arayed → arrayed
 - betwen → between
 - chilren → children
 - close → closed
 - din → in
+- extirpation → expiation
 - founaation → foundation
 - smeet → sweet
 - suceeeded → succeeded
