@@ -1,0 +1,2313 @@
+# The three prefaces of John Gill's Exposition: New Testament (1746), Prophets (1757), Old Testament (1763). As printed.
+# Format as jude/orig.final.txt: #page <printed> <frame>; #head/#sig/#catch = furniture; #block h|a|b; printed lines; {x} = note marker;
+# #notes = one note per line 'x | text'; long s as printed (ſ); italics marked <i>..</i>; #dropcap X before the line a drop cap begins;
+
+#page - f103
+#block h
+THE
+PREFACE.
+#block a
+#p
+#dropcap T
+THE ſacred books, of which the following work is an expoſition, are of equal
+authority with the oracles of God, the writings of the Old Teſtament; being
+as they, divinely inſpired; and are profitable to the ſame ends and purpoſes, of
+doctrine, reproof, correction, and inſtruction in righteouſneſs: they contain
+things of the greateſt moment and importance, to the ſpiritual and eternal welfare of men,
+to the honour and intereſt of the great Redeemer, and to the glory of God; and there-
+fore ſhould be moſt carefully peruſed, moſt diligently ſearched into, and as much as in
+us lies, ſhould be ſtudiouſly, diſtinctly, and rightly explained, and which is attempted in
+this performance.
+#p
+The <i>four Evangeliſts</i>, have recorded every thing material, relating to the great author
+and inſtitutor of the Chriſtian religion, the ſum and ſubſtance of the Goſpel, our Lord
+Jeſus Chriſt: they give us an account of his harbinger and forerunner, <i>John</i> the Baptiſt;
+of his parents, his wonderful conception and birth, with ſeveral amazing circumſtances
+belonging thereunto; they deſcribe his qualifications for his important office, his mien and
+deportment, his dreſs and diet, his conduct and converſation, his preaching and baptiſm,
+his ſucceſs and his followers, his impriſonment and death; and point at ſeveral prophecies as
+fulfilled in him: but above all, they are chiefly concerned with Chriſt himſelf; they de-
+clare him to be the Son of God, and the Son of man; they ſhew his deſcent as man, to
+be from the kings of <i>Judah</i>, and from the ancient patriarchs <i>Abraham, Iſaac</i>, and <i>Jacob</i>;
+yea, they trace it to the firſt man <i>Adam</i>; they tell us who his real mother, and ſuppoſed
+father were; of what family they were, and where they lived; what their characters,
+worldly circumſtances, and buſineſs of life; they ſpeak of his miraculous conception,
+through the power of the Holy Ghoſt, and of the time and place of his birth; and of
+what went before, or followed after, neceſſary to be known; they record ſome things
+done in his infancy, and childhood; they give us an account of his baptiſm, and of his
+entrance on his publick miniſtry; they have written down his ſermons to his diſciples,
+and the multitude; his ſeveral diſcourſes with the <i>Jews</i>, chief prieſts, <i>Scribes, Phariſees</i>,
+and <i>Sadducees</i>; his parables, proverbial ſayings, and pithy ſentences; they make mention
+of various ſurprizing miracles wrought by him, which were proofs of his deity, divine
+miſſion, and Meſſiahſhip; they inform us of the names and number of his apoſtles, whom
+he ſent forth to preach in his name; and they relate his fatiguing journeys which he
+took, to do good to the bodies and ſouls of men, by healing diſeaſes, and preaching the
+Goſpel; as alſo the temptations of ſatan he was exerciſed with, in the wilderneſs; the re-
+proaches and inſults of men, he endured; his ſufferings and death, with all the circum-
+ſtances attending it; and likewiſe his reſurrection from the dead, and aſcenſion to heaven:
+and the whole is a compleat hiſtory of the life of Chriſt, for what one Evangeliſt omits,
+another relates; and all is done with the utmoſt impartiality, ſimplicity, and truth; and
+there is an entire harmony and agreement between the ſacred hiſtorians; for though there
+are ſome things, in which at firſt ſight they may ſeem to contradict each other, theſe will
+admit of a fair reconciliation, and which is obſerved in the following expoſition.
+#p
+That divine hiſtory called, <i>the Acts of the Apoſtles</i>, is a narrative of what was done by
+them, after our Lord's aſcenſion to heaven, in purſuance of the commiſſion and inſtruc-
+tions which he had given them. This book informs us, how that the Apoſtles, by the
+orders of Chriſt, waited at <i>Jeruſalem</i> until the day of <i>Pentecoſt</i>, when they were filled
+with the extraordinary gifts of the Spirit; particularly with the gift of ſpeaking with
+divers tongues, whereby they were qualified to preach the Goſpel to people of all lan-
+#catch guages,
+#page iv f104
+#head The PREFACE.
+#block a
+guages, for which they had received a commiſſion from Chriſt: here we are told what ſuc-
+ceſs they met with at <i>Jeruſalem</i>, where, according to the expreſs command of Chriſt,
+they began to preach; what numbers of converts were made, and what a famous church
+was there raiſed; and how, that after the death of <i>Stephen</i> a perſecution aroſe, by which
+havock was made of the church, and many that had miniſterial gifts, were ſcattered
+abroad, and went every where preaching the word; but at firſt to the <i>Jews</i> only, by
+which means churches were alſo raiſed in other parts of <i>Judea</i>, and in <i>Samaria</i>, and <i>Ga-</i>
+<i>lilee</i>, and likewiſe in <i>Syria</i> and <i>Phœnicia</i>, and in other places. Particularly this book gives
+an account of the travels of the Apoſtle <i>Paul</i> in the <i>Gentile</i> world; of his miniſtry, and
+the ſucceſs of it among them; of the miracles wrought by him; of his ſermons, diſ-
+courſes, and diſputations; of the ſpeeches he made before kings and councils, before the
+<i>Jewiſh Sanhedrim</i>, and the <i>Roman</i> governours; of the many hardſhips he endured, and
+the many dangers he was expoſed unto; and of his great ſervice and uſefulneſs, in promot-
+ing the Goſpel and intereſt of Chriſt: in ſhort, this book acquaints us with the progreſs
+of the Goſpel, both in <i>Judea</i>, and among the <i>Gentiles</i>; with the firſt planting of Goſpel
+churches, and the eſtabliſhment of Chriſtianity in the world; with the time when, the
+manner in which, the means whereby, all this was done; and is a wonderful diſplay of
+the wiſdom, power, and goodneſs of God; and muſt be read with pleaſure and profit,
+by all thoſe that love the Lord Jeſus Chriſt in ſincerity and truth.
+#p
+The <i>Epiſtles</i>, written by ſeveral Apoſtles to the churches, which were planted by them,
+or to particular perſons they were concerned with, are of the utmoſt conſequence: theſe
+contain all things in them, relating to faith and practice; here the doctrines of the Goſpel,
+are ſet in a clear and diſtinct light; the ſeveral duties of religion to be performed, whether
+perſonal or relative, whether to be done in publick or in private, in the world or in the
+church, in the cloſet or in the family, are exhorted to, and preſſed upon the beſt of mo-
+tives, with the ſtrongeſt arguments, from right principles, and to right ends and purpoſes;
+every thing belonging to the nature and conſtitution of a Goſpel church, to the rule and
+government of it, to its officers, its order and diſcipline, is to be collected from hence:
+for whatever is written in them, was written, not only for the uſe of the then churches,
+and the miniſters and members of them, but for the uſe of the churches of Chriſt, in all
+ages of time; in them are milk for babes, and meat for ſtrong men; and rules are laid
+down, inſtructive to ſocieties, and particular perſons; and which are uſeful in moral and
+civil, as well as in chriſtian life; or which ſerve to regulate and influence the outward life
+and converſation, as well as direct and encourage to the exerciſe of ſpiritual graces, and
+to an obſervance of evangelical ordinances.
+#p
+The book of the <i>Revelation</i> of the Apoſtle <i>John</i>, with which the canon of ſcripture is
+cloſed, is a prophetic hiſtory of what ſhould befal the churches of Chriſt; and of the
+moſt remarkable things that ſhould come to paſs in the world, eſpecially in the <i>Roman</i> em-
+pire, from the reſurrection of Chriſt, unto the end of the world; ſo that theſe ſacred
+books, put them all together, are an account of things from the firſt, to the ſecond com-
+ing of Chriſt; and ſhew, what has been, and will be done in the world; and what the
+followers of Chriſt are to believe and do, and what they muſt expect will be accompliſhed
+in the world, in the churches, and in them; until he ſhall appear, who is the author of
+their religion, the object of their faith, hope, and love; and whoſe coming they ſincerely
+deſire, and heartily wiſh and pray for.
+#p
+Now to have a true knowledge, and right underſtanding of books of ſo much concern
+as theſe are, muſt be deſirable to all, who have a juſt value for them, and eſteem of them;
+but who is ſufficient for theſe things? It is certain, that the Holy Spirit, who has dictated
+the ſacred ſcriptures, and inſpired holy men of God to write them, is the beſt interpreter
+of them; and he does lead and guide his people, more or leſs, into the truths contained
+in them; his aſſiſtance is therefore in the firſt place to be implored, and without it, no-
+thing of this kind is to be attempted: to compare ſpiritual things with ſpiritual, or in
+other words, to compare ſcripture with itſelf; the more obſcure and difficult parts of it,
+with thoſe that are more plain and clear, muſt be of conſiderable ſervice, for the better
+underſtanding them: and to obſerve the analogy of faith, the agreement of truth with
+itſelf, and of one truth with another; the form of ſound words, the ſummary of Goſpel
+truths, to be collected out of the ſacred writings, with which the ſenſe of every paſſage
+muſt agree, is of exceeding great uſe in this affair; to which may be added, the gracious
+experience that the man of God has in himſelf, of the truth, power, influence, and
+weight of the word of God upon his own ſoul; for next to the ſcriptures themſelves, in
+general, it ſhould be conſidered, whether ſuch an interpretation of a particular paſſage, is
+#catch agreeable
+#page v f105
+#head The PREFACE.
+#block a
+agreeable to the common experience of the ſaints, and to a man's own: a competent
+knowledge of the languages, in which the ſcriptures are written, cannot fail of being very
+helpful in the ſtudy of them, in many inſtances; and indeed, all arts and ſciences; liberal
+or mechanical, yea, every thing within the compaſs of knowledge, natural, moral, and
+civil, contribute more or leſs unto, and aſſiſt in the underſtanding of the books of the
+New Teſtament; and among the many helps, and ſeveral means which ſhould be, and
+are made uſe of for ſuch a purpoſe, knowledge of the affairs of the <i>Jews</i>, of their rites
+and ceremonies, of their laws, uſages, cuſtoms, and traditions, as they were in and about
+the times of Chriſt and his Apoſtles, is not the moſt inconſiderable; which will appear,
+if it be obſerved,
+#p
+That our Lord Jeſus Chriſt, whoſe life is written by the four Evangeliſts, was a <i>Jew</i>
+himſelf; he was born of <i>Jewiſh</i> parents, in the land of <i>Judea</i>; he was brought up in
+the <i>Jewiſh</i> religion; he conformed to their laws, rites, and cuſtoms, throughout the whole
+of his life, which were lawful to conform unto; he was ſent to the people of the <i>Jews</i>,
+as a prophet, and to them only; to them he delivered his ſermons, with them he fre-
+quently diſcourſed, and among them he wrought his miracles; in ſhort, among them he
+lived and died: now it can't be thought, but that he ſhould ſpeak in the dialect of that
+nation, ſhould expreſs himſelf in words and phraſes, which were in common uſe; and
+refer to various things, and allude to rites and cuſtoms in practice among them; wherefore
+the knowledge of their phraſeology, or way of ſpeaking, of their uſages and cuſtoms,
+muſt be of ſingular uſe, for the underſtanding of many things ſaid by Chriſt, which are
+recorded in the four Evangeliſts: let it alſo be further obſerved,
+#p
+That all the Apoſtles of Chriſt, and all the writers of the New Teſtament, were <i>Jews</i>;
+they were educated in the <i>Jewiſh</i> religion; they preached to the <i>Jews</i> only, in the times
+of Chriſt; and firſt to them, after their commiſſion was enlarged, to preach to the <i>Gentiles</i>;
+and the firſt churches even among the <i>Gentiles</i>, greatly conſiſted of <i>Jews</i>, to whom the
+Epiſtles were written, as the Epiſtles themſelves ſhew: now can it be imagined, but that
+notwithſtanding divine inſpiration, and though they wrote in the <i>Greek</i> language, they
+would retain the idioms and forms of ſpeech, to which they had been uſed; and that they
+would allude to rites and cuſtoms, they had been obſervant of, and the people alſo to whom
+they wrote? had the books of the New Teſtament been written by <i>Engliſhmen</i>, though
+inſpired by the Holy Ghoſt, doubtleſs there would have appeared many <i>Angliciſms</i> in
+them, as it is notorious enough there are in them abundance of <i>Hebraiſms</i>; and that they
+would have referred to the rites and cuſtoms of their own nation, as theſe have done:
+wherefore the knowledge of the <i>Jewiſh</i> language and cuſtoms, muſt be of ſervice for the
+better underſtanding of various things, to be met with in the writings of theſe men:
+to which may be added,
+#p
+That <i>Judaiſm</i> properly ſo called, as it was a peculiar religion, and diſtinct from Chriſti-
+anity, though not contrary to it, was in being, and in full force, in Chriſt's time, though
+near its end, and was aboliſhed in the times of the Apoſtles, and Chriſtianity was eſta-
+bliſhed by them: now it is not reaſonable to believe, that an affair of this nature ſhould
+be tranſacted, that there ſhould be an abrogation of <i>Jewiſh</i> rites and ceremonies, and a
+ſetting up of Goſpel ordinances, which were to continue to the end of time, that in the
+diſputes with the <i>Jews</i> upon this ſubject, and the account that is given of this matter,
+there ſhould be no references and expreſſions, which the knowledge of <i>Jewiſh</i> affairs can
+give us light into.
+#p
+Being convinced by theſe conſiderations many years ago, I ſet about the reading of the
+moſt ancient writings of the <i>Jews</i>, I could come at, in order to ſatisfy myſelf of the truth
+of theſe things, and the better to underſtand the New Teſtament; and though this has
+been attended with great difficulty, fatigue, and labour, and may have hindered the pur-
+ſuit of other uſeful ſtudies, I cannot ſay I repent of it. The method I took at firſt, and
+which I all along followed, was to write down in an <i>Adverſaria</i>, or note-book, what oc-
+curred in reading, which I thought might be of any ſervice, to give light to any paſſage
+in the New Teſtament, and which I put againſt that paſſage: in a courſe of time this
+book began to ſwell, which put me on thoughts of making theſe notes publick; which I
+ſometimes inclined to do in one way, and ſometimes in another; but at length deter-
+mined to do with them I have done, in the following work: the writings I have chiefly
+read with this view, are the <i>Targums</i>, or <i>Chaldee</i> paraphraſes of the Old Teſtament; the
+<i>Miſnah</i>, or the <i>Jews</i> oral law; the two <i>Talmuds, Jeruſalem</i> and <i>Babylonian</i>; the <i>Rabbot</i>,
+or myſtical expoſitions of the ancient doctors of the <i>Jewiſh</i> ſynagogue; the book of
+#catch <i>Zohar</i>,
+#page vi f106
+#head The PREFACE.
+#block a
+<i>Zohar</i>, with others of a later date, and leſs note; and ſince I have made ſo much uſe of
+theſe writings in the following expoſition, eſpecially in the firſt volume, I think myſelf
+obliged to give my readers ſome account of them, ſhewing their antiquity and uſefulneſs,
+and ſhall begin with,
+#p
+The TARGUMS, or <i>Chaldee</i> paraphraſes, theſe being the moſt ancient writings
+the <i>Jews</i> have: it is certain there were <i>Targums</i>, before the compoſition of the <i>Talmud</i>,
+and even of the <i>Miſnah</i>, ſince there is expreſs mention made of them in both{a}; and it is
+no leſs certain, that they were in being and uſe, in the times of Chriſt and his Apoſtles.
+The text in <i>Iſa</i>. lxi. 1. as read by our Lord in the ſynagogue of <i>Nazareth, Luke</i> iv. 18.
+better agrees with the <i>Chaldee</i> paraphraſe of it, than with the <i>Hebrew</i> text, or the <i>Septua-</i>
+<i>gint</i> verſion; and it is a clear caſe, and which was doing great honour to the <i>Targum</i> on
+<i>Pſal</i>. xxii. 1. that Chriſt expreſſed himſelf when he hung upon the croſs, not in the <i>He-</i>
+<i>brew</i> words of the text, but in the <i>Chaldee</i> paraphraſe of it; ſaying, <i>Eli, Eli, lama Sabach-</i>
+<i>thani</i>; not <i>Azabthani</i>, as in the <i>Hebrew</i> text, but <i>Sabachthani</i>, which is the word uſed
+in the <i>Targum</i> we now have; and it is very likely the Apoſtle <i>Paul</i> had the names of the
+<i>Egyptian</i> magicians <i>Jannes</i> and <i>Jambres</i>, out of the ancient paraphraſes; ſince theſe are
+mentioned in the <i>Targum</i> of <i>Jonathan</i>, on <i>Exod</i>. i. 15. and vii. 11. and on <i>Numb</i>. xxii.
+21. The word <i>Targum</i> ſignifies an interpretation, or expoſition of any book, or the
+tranſlation of one language into another; and the <i>Targums</i> are tranſlations of the <i>Hebrew</i>
+text, into the <i>Chaldee</i> language, with an explanation of it; for they are not bare literal
+verſions, though that of <i>Onkelos</i> is pretty much ſo; but they alſo expound the text, and
+explain the ſenſe: the riſe and original of theſe paraphraſes, is generally thought to have
+been the corruption of the <i>Hebrew</i> language, in the <i>Babyloniſh</i> captivity; where the <i>Jews</i>
+having diſuſed, greatly forgot their mother tongue; wherefore upon their return to their
+own land, it became neceſſary, that men ſkilful both in the <i>Hebrew</i> and <i>Chaldee</i> languages,
+ſhould explain to the common people in the <i>Chaldee</i> tongue, the ſcriptures, which were
+read to them every ſabbath-day in <i>Hebrew</i>, in order to their underſtanding them with pro-
+fit; and this practice, both of reading the ſcriptures every ſabbath-day, and which <i>James</i>
+ſays was of old time, <i>Acts</i> xv. 21. and of interpreting them in the <i>Chaldee</i> language, is
+ſaid by <i>Maimonides</i>{b}, to be from the times of <i>Ezra</i>: and ſo the <i>Jews</i> in the <i>Talmuds</i>{c},
+explain thoſe words in <i>Neh</i>. viii. 8. <i>So they read in the book, in the law of God</i>, this is the
+ſcripture; <i>diſtinctly</i>, this is the <i>Targum; and gave the ſenſe</i>, theſe are the verſes; in the
+<i>Jeruſalem Talmud</i>, it is, theſe are the accents; <i>and cauſed them to underſtand the reading</i>,
+this is the diſtinction of the accents; in the above <i>Talmud</i> it is, this is the <i>Maſoreth</i>;
+though it may be this practice might not obtain quite ſo ſoon, but rather ſome time before
+the coming of Chriſt; for the <i>Syrians</i> being mixed with the <i>Jews</i> after the times of <i>Anti-</i>
+<i>ochus Epiphanes</i>, their language began to be corrupted, and the <i>Syriac</i> dialect prevailed;
+and ſtill more ſo, when <i>Judea</i> came to be reduced into the form of a <i>Roman</i> province,
+and was reckoned to <i>Syria</i>, and was ſubject to the governours of <i>Syria</i>; by which means
+the <i>Syro-chaldean</i> language became the common dialect of the <i>Jews</i>, and was ſo in Chriſt's
+time; which made thoſe <i>Targums</i>, or <i>Chaldee</i> paraphraſes neceſſary: and by all accounts
+it appears, to have been the cuſtom in the ſynagogue, for the reader to read a verſe in the
+<i>Hebrew</i> tongue, and then for the interpreter to render it in <i>Chaldee</i>; and this he did from
+his own judgment, <i>viva voce</i>, and without book{d}: for though he might write for his
+own uſe, and for the private uſe of others, which might be the original of written para-
+phraſes; yet it does not appear that there were any committed to writing for publick uſe,
+until thoſe of <i>Jonathan ben Uzziel</i>, and <i>Onkelos</i> were compoſed, of which it will be ne-
+ceſſary to give a particular account.
+#p
+JONATHAN BEN UZZIEL, was a ſcholar of <i>Hillell</i> the elder; <i>Hillell</i> 'tis
+ſaid{e}, had fourſcore ſcholars, and the greateſt of them was <i>Jonathan ben Uzziel</i>: this
+<i>Hillell</i> was prince, or preſident of the <i>Sanhedrim</i>, a <i>hundred</i> years before the deſtruction
+of <i>Jeruſalem</i>{f}, and ſo thirty years before the birth of Chriſt; it was at the beginning of
+the reign of <i>Herod</i>{g}, about three years after he began to reign, that he entered upon his
+preſidentſhip{h}, and he governed <i>Iſrael</i> forty years{i}. This his ſcholar wrote a paraphraſe
+upon the prophets, as is agreed on all hands. The <i>Jews</i> extol it as a divine work, and
+ſay that the ſubſtance and doctrine of it, were handed down to him from the inſpired pro-
+phets <i>Zechariah, Haggai</i>, and <i>Malachi</i>; they ſpeak even of miraculous operations per-
+formed, whilſt it was compoſing{k}, and that even angels themſelves pay a regard to it: now
+#catch though
+#notes
+a | Miſn. Megilla, c. 4. §. 10. T. Bab. Sabbat, fol. 115. 1. Megilla, fol. 3. 1. & Kidduſhin, fol. 13. 1. & 49. 1. Sanhedrin, fol. 94. 2.
+b | Hilchot Tephilla, c. 12. §. 10.
+c | T. Bab. Nedarim, fol. 37. 2. Megilla, fol. 3. 1. & T. Hieroſ. Megilla, fol. 74. 4.
+d | Maimon. Hilchot Tephilla, c. 12. §. 10, 11.
+e | T. Bab. Succa, fol. 28. 1. & Bava Bathra, fol. 134. 1.
+f | Juchaſin, fol. 19. 2. Tzemach David, par. 1. fol. 24. 2.
+g | Juchaſin ib.
+h | Shalſhelet Hakabala, fol. 18. 1.
+i | Juchaſin, fol. 19. 1.
+k | T. Bab. Megilla, fol. 3. 1. Bava Bathra, fol. 134. 1.
+#page vii f107
+#head The PREFACE.
+#block a
+though theſe are extravagant flights of theirs, yet by how much the greater is the authority
+of this work with them, by ſo much the greater is its uſe to refute them, when it can be
+made uſe of for that purpoſe, and in favour of Chriſtianity, as it often may.
+#p
+This is the only paraphraſe which is generally allowed to be written by him. The
+<i>Jews</i> ſay{l}, that he attempted to write one upon the <i>Hagiographa</i>, but was forbidden by
+a voice from heaven, becauſe therein was the end of the Meſſiah, or the time of his com-
+ing. There is a paraphraſe upon the law which bears his name, but it is generally thought
+to be falſly aſcribed to him, becauſe of its ſtile, the traditional ſenſes of ſcripture which
+are in it, and other things which it is obſerved, ſhew it to be of a later date than the true
+<i>Jonathan</i>. Yet there are ſome, both <i>Jewiſh</i>{m} and Chriſtian{n} writers, that do affirm that
+he did write a <i>Targum</i> upon the law: and indeed it ſeems ſtrange, as <i>Elias Levita</i>{o} ob-
+ſerves, might be objected, that he ſhould write a paraphraſe upon the prophets, and not
+begin with the law; and it is certain, that the traditional ſenſe of ſcripture obtained in his
+time; and the <i>Talmudiſts</i> may as well be thought to borrow from him, as that paraphraſt
+from them; and as to the main thing objected to, that there is mention made in it of the
+ſix orders of the <i>Miſnah</i>, and therefore muſt be of a later date than that, it may be ob-
+ſerved, that <i>Hillell</i>, the maſter of <i>Jonathan</i>, firſt reduced the ſubſtance of the traditions
+of the elders into ſuch an order, as will be ſeen hereafter; and as for exotic words, and
+names of places of a more modern date, they may be interpolations ſince: the ſtile, I
+confeſs, is with me the greateſt objection; however, ſeeing it is not agreed upon, I ſhall
+not inſiſt upon its being his. I go on to conſider the paraphraſe of
+#p
+ONKELOS, its antiquity and authority. This writer ſeems to be cotemporary with
+<i>Jonathan ben Uzziel</i>: it is affirmed, that they ſaw each other{p}. <i>Onkelos</i>, according to
+what is ſaid of him, was a diſciple of <i>Hillell</i>, as well as <i>Jonathan</i>; for it is aſſerted{q}, that
+<i>Hillell</i> and <i>Shammai</i> would not teach him one word of the law until he was circumciſed;
+and he is frequently called <i>Onkelos</i> the proſelyte, and is ſaid to be proſelyted in their days{r};
+and, by what is reported of him, he lived to the times of <i>R. Gamaliel</i>, the maſter of the
+Apoſtle <i>Paul</i>, who died about eighteen years before the deſtruction of <i>Jeruſalem</i>: for it
+is ſaid{s}, that when <i>R. Gamaliel</i> died, <i>Onkelos</i> the proſelyte burned as much goods at his
+funeral, for the honour of him, as amounted to ſeventy <i>Tyrian</i> pounds of ſilver. His
+paraphraſe, which is only upon the five books of <i>Moſes</i>, is, for the moſt part, a ſtrict ver-
+ſion of the <i>Pentateuch</i> into <i>Chaldee</i>, and is rather a mere tranſlation than a paraphraſe.
+It is written in a very clean ſtile, and neareſt to the Bible, which have made ſome think,
+that it is the oldeſt paraphraſe extant: and even Dr. <i>Owen</i>{t}, who expreſſes himſelf with a
+great deal of warmth againſt ſome other paraphraſes, yet ſays of this, that “ it keeps cloſe
+“ to the text, for the moſt part, rendering the words in the ſenſe of the Holy Ghoſt; nor
+“ does he purpoſely wander into old wives fables, as is uſual with all the reſt: led by
+“ which reaſon alone, adds he, I conjecture, that this paraphraſt lived before the de-
+“ ſtruction of the city.” His <i>Targum</i> is in great eſteem with the <i>Jews</i>, as appears from
+its being inſerted after the text of <i>Moſes</i>, verſe for verſe, in the ancient manuſcripts of the
+<i>Pentateuch</i>, and is in continual uſe with them. <i>Elias Levita</i> ſays{u}, we are obliged,
+every week, to read a ſection (of the law) twice, once in the ſcripture, and once in the
+<i>Targum</i> of <i>Onkelos</i>. Indeed, they too much magnify this verſion, and make it equal
+with the ſacred ſcripture; the ſenſe of it they repreſent as traditionally handed down from
+mount <i>Sinai</i>, which being delivered from one to another, he received it from the mouth
+of <i>R. Eliezer</i> and <i>R. Jeſhua</i>{w}; and they ſay, that when he added any thing, it was not
+from his own judgment, but was given him from <i>Sinai</i>{x}; and, as before obſerved con-
+cerning <i>Jonathan</i>'s paraphraſe, the greater the authority of this verſion is with them, the
+more preſſing it is upon them, when it is uſed with advantage againſt them.
+#p
+There are other paraphraſes of leſs authority, and of an uncertain age, which notwith-
+ſtanding have their uſefulneſs. The <i>Jeruſalem Targum</i> contains only fragments upon the
+<i>Pentateuch</i>, upon here and there a verſe, written in a very coarſe and different ſtile. The
+paraphraſes of the five books, <i>Eſther, Eccleſiaſtes, Solomon's Song, Ruth</i>, and the <i>Lamen-</i>
+<i>tations</i>, and of the <i>Hagiographa</i>, the books of the <i>Pſalms, Job</i>, and <i>Proverbs</i>, com-
+monly aſcribed to <i>R. Joſe</i> the blind, it is not known by the <i>Jews, Elias Levita</i> ſays{y},
+#catch who
+#notes
+l | T. Bab. ib.
+m | R. Menachem apud Eliam Levitam in Prefat. Methurgeman. & Shalſhalet Hakabala, fol. 20. 1. Aſarias in Meor Enaim, c. 9. fol. 50. 2.
+n | Galatin. de Arcan. Cathol. ver. l. 1. c. 3. Helvicus de Paraphr. Chald. c. 2. Schickard. Jus Regium, c. 1. p. 20.
+o | Prefat. Methurgeman.
+p | Shalſhalet Hakabala, fol. 19. 2. Tzemach David, par. 1. fol. 28. 2.
+q | Zohar in Lev. fol. 30. 2.
+r | Zohar in Gen. fol. 28. 4. Tzemach David ib.
+s | T. Bab. Avoda Zara, fol. 11. 1.
+t | Theologoumena, p. 425.
+u | Prefat. Methurg.
+w | T. Bab. Megilla, fol. 3. 1.
+x | Gloſſ. in T. Bab. Kidduſhin, fol. 49. 1.
+y | Prefat. Methurgeman.
+#page viii f108
+#head The PREFACE.
+#block a
+who are the authors of them. Until of late years there were no <i>Targums</i> upon the two
+books of <i>Chronicles</i> made public: theſe were firſt publiſhed by <i>Beckius</i> in the years 1680,
+1683, with notes upon them; and in the year 1715, <i>David Wilkins</i> publiſhed ano-
+ther edition of them from a <i>Cambridge</i> manuſcript. Some have thought that the author
+of theſe was <i>Jonathan ben Uzziel</i>{z}. The general uſe of theſe <i>paraphraſes</i> is to aſſiſt in
+the explication of words of difficult interpretation, and eſpecially ſuch as are but once uſed
+in the Bible; and for the confirming the ſenſe of many paſſages reſpecting the Meſſiah, and
+are uſeful in many controverſies, eſpecially with the <i>Jews, Papiſts</i>, and <i>Socinians</i>. That wor-
+thy and learned prelate, biſhop <i>Kidder</i>{a}, expreſſes his ſenſe and judgment of them in the
+following manner: “ I muſt own, that I have from my youth had a mighty veneration for
+“ the <i>Chaldee</i> paraphraſts, and think them, next to the ſacred text, one of the choiceſt
+“ treaſures the learned Chriſtians do enjoy: they are of marvellous uſe to us in our diſ-
+“ putes againſt the <i>Jews</i>, not to ſay <i>Socinians</i> alſo. It is no hard matter to ſhew the
+“ various and vaſt uſefulneſs and advantages, which we may receive by them; but this
+“ would require a treatiſe by itſelf. I have always thought that we were obliged to bleſs
+“ God for ſuch a treaſure.” I proceed
+#p
+To give an account of the <i>Talmuds</i>, both <i>Jeruſalem</i> and <i>Babylonian</i>. The word <i>Tal-</i>
+<i>mud</i> ſignifies <i>doctrine</i>; and the work, ſo called, contains in it the ſum and ſubſtance of the
+doctrine of the law, according to the <i>Jews</i>: it conſiſts of two parts, the <i>Miſnah</i> and <i>Ge-</i>
+<i>mara</i>; the former is the text, the latter is made up of the diſputations and deciſions of
+the doctors upon it. I begin with
+#p
+The MISNAH, which may be rendered <i>Deuteroſis</i>, or <i>Deuteronomy</i>, a ſecondary
+or repeated law; for the <i>Jews</i> ſuppoſe, that the law was repeated to <i>Moſes</i>, and an ex-
+planation of it given, which they call the oral law. The book that bears this name was
+compoſed by <i>R. Judah</i>, called the ſaint, who lived in the times of <i>Antoninus</i> the <i>Roman</i>
+emperor: he flouriſhed, according to <i>Buxtorf</i>{b}, <i>Anno Chriſti</i> 150. It is ſaid, by the
+<i>Jews</i>{c}, to be compiled one hundred and twenty years after the deſtruction of the temple:
+the occaſion of it was this; <i>R. Judah</i> obſerving that the <i>Jews</i> were in a ſtate of exile, and
+were ſcattered among the nations, and fearing leſt the traditional law, which had been
+handed down from their fathers, ſhould be entirely loſt in proceſs of time, collected to-
+gether as much of it as he could himſelf; and wrote to the <i>Jews</i>, in all parts, to ſend
+to him what they could recollect they had received from their anceſtors; or had by them
+in papers and ſchedules; which being communicated to him, he put together, and being
+finiſhed, it was at once received by the <i>Jews</i>, as the <i>pandect</i>, or body of their civil and
+canon law. But now, though this body of laws was compiled, and put together in this
+form and order, it muſt not be thought that this was the riſe and date of the traditions,
+or laws themſelves, any more than the body of laws collected in <i>Juſtinian</i>'s time out of
+writers that were three hundred years before, can be imagined to be of no earlier date
+than his times. It is a clear caſe, that the materials of the <i>Miſnah</i> were in being before
+the compilation of it by this <i>Rabbin</i>; yea, that many of the traditions were <i>written</i> be-
+fore for private uſe, and which was allowed. <i>Maimonides</i>{d} ſays, that “ from the days
+“ of <i>Moſes</i> our maſter, unto <i>R. Judah</i>, there was nothing compoſed which was taught
+“ publickly, concerning the oral law; but in every age the head of the <i>Sanhedrim</i>, or
+“ a prophet that was in that generation, might write for himſelf a memorial of the things
+“ he heard from his maſter; and he taught them publickly by word of mouth, and
+“ ſo every one wrote for himſelf.” To which agrees what another writer ſays{e}, “ be-
+“ fore <i>R. Judah</i>, no book was written concerning the oral law; but this before was the
+“ law and cuſtom in <i>Iſrael</i>, the wiſe men received one from another, and taught the
+“ <i>Miſnah</i> by word of mouth, as it was delivered; but the ſcholars made marks to their
+“ traditions, and wrote them, leſt they ſhould forget them; but they hid them, and
+“ called them, {he:מגלת סתרים}, <i>the volume of ſecrets</i>.” And it is eaſy to trace theſe tra-
+ditions of which the <i>Miſnah</i> conſiſts, from the times of the compiler of it, up to the
+times of Chriſt and his Apoſtles, and beyond them. <i>Egeſippus</i>, a writer of the ſecond
+century, and who was a converted <i>Jew</i>, is ſaid, by <i>Euſebius</i>{f}, to make mention of ſe-
+veral things which he had from the unwritten traditions of the <i>Jews</i>: and the ſame{g} writer
+obſerves of <i>Joſephus</i>, who lived in the firſt century, before and after the deſtruction of
+<i>Jeruſalem</i>, that being an <i>Hebrew</i> of the <i>Hebrews</i>, he very accurately related ſome things
+out of the <i>Jewiſh Deuteroſis</i>, or <i>Miſnah</i>, or rather their <i>Miſnic Baraita</i>, or exotic doc-
+#catch trine.
+#notes
+z | S. Clark apud Caſtell. Lex. Polyglott. col. 2613. Vid. Beckii Not. in Targ. 1 Chron. ii. 54.
+a | Preface to the 3d Part of his Demonſtration of the Meſſiah, p. 12. Ed. fol.
+b | Recenſio Oper. Talmud, p. 229.
+c | Ganz Tzemach David, par. 1. fol. 30. 2. Shalſhalet Hakabala, fol. 23. 2
+d | Prefat. ad Yad Chazaka.
+e | R. Joſhua Hallevi Halichot Olam, c. 1. p. 12, 13.
+f | Hiſt. Eccleſ. l. 4. c. 22.
+g | Demonſtrat. Evang. l. 6. p. 291.
+#page ix f109
+#head The PREFACE.
+#block a
+trine. And ſome learned men{h}, as <i>Bochartus, Van Dale</i>, and <i>Hudſon</i>, have been of opi-
+nion, that the <i>Hebrew</i> books <i>Joſephus</i> ſpeaks of, not only deſign the ſacred ſcriptures, but
+<i>Rabbinical</i> writings extant in his time. At the time <i>Veſpaſian</i> deſtroyed <i>Jeruſalem</i>, and
+burnt the houſes of it, there were in it, 'tis ſaid, four hundred and eighty ſynagogues,
+and in every one were a library and a ſchool; the library was for reading, or for the ſcrip-
+ture, and the ſchool for the <i>Miſnah</i>{i}; and in one of theſe ſchools the Apoſtle <i>Paul</i> was
+brought up at the feet of <i>Gamaliel</i>; where he was taught the <i>Miſnah</i>, the law of the fathers,
+and became exceedingly zealous of their traditions, <i>Acts</i> xxii. 3. <i>Gal</i>. i. 14. and ſome
+have thought, that the <i>parchments</i> he left at <i>Troas</i>, 2 <i>Tim</i>. iv. 13. were of the ſame kind
+with the ſchedules, or volumes of ſecrets, in which the ſcholars of the wiſe men wrote
+the traditions they received from their maſters: and certain it is, that the traditions of
+the elders were in being in the times of Chriſt, which were riſen to a conſiderable bulk,
+which he takes notice of, and of which the <i>Scribes</i> and <i>Phariſees</i> were very tenacious,
+<i>Matt</i>. xv. 2—6. <i>Mark</i> vii. 3—13. Before the times of Chriſt lived <i>Hillell</i> and <i>Shammai</i>,
+the heads of the <i>Miſnic</i> ſchools, and who oppoſed each other in the ſenſe of the traditions,
+and added new ones. <i>Jerom</i>{k} ſays of them, “ <i>Sammai</i> and <i>Hillell</i> aroſe in <i>Judea</i> not
+“ long before the Lord was born; the firſt of which may be interpreted <i>a deſtroyer</i>, and
+“ the other <i>prophane</i>; becauſe by their traditions, and {grc:δευτερωσεις}, <i>Miſnic</i> doctrines, they
+“ deſtroyed and defiled the precepts of the law.” And though theſe traditions were not
+committed to writing, ſo as to be publickly read, yet they were reduced into a compen-
+dium, and ranged into an order under certain heads, <i>viva voce</i>. Before the days of <i>Hil-</i>
+<i>lell</i>, 'tis ſaid{l}, “ they read ſix hundred orders of the <i>Miſnah</i>, from the times of <i>Moſes</i>,
+“ on whom be peace, unto the ſons of <i>Bethira</i>; but <i>Hillell</i> put them into ſix orders by
+“ word of mouth, which comprehended the law henceforwards, that ſo it might not be
+“ forgotten; and this was done at the beginning of the reign of <i>Herod</i>.” And in ſuch a
+diviſion, and order, is the written <i>Miſnah</i> compiled. Long before theſe men were the ſects
+of the <i>Phariſees</i> and <i>Sadducees</i> in being; the latter had their name from <i>Sadock</i>, a diſciple
+of <i>Antigonus</i>, a man of <i>Socho</i>; which <i>Antigonus</i> was the ſucceſſor of <i>Simeon</i> the juſt, the
+laſt of <i>Ezra</i>'s great ſynagogue, who lived in the times of <i>Alexander</i> the great: theſe,
+among other things, denied the oral law, or <i>Miſnah</i>, rejected the traditions, and profeſſed
+to adhere to the ſcripture only, and therefore were called <i>Karaites</i>, or <i>Scripturarians</i>{m}.
+This diviſion was made in the times of the <i>Maccabees</i>, or <i>Haſmoneans</i>; ſo that it ſeems
+manifeſt, that before this ſect aroſe the traditionary ſenſe of ſcripture, and the law, gene-
+rally obtained. And it may well be concluded, that the foundation of traditions was laid
+quickly after the times of <i>Ezra</i>, and the return of the <i>Jews</i> from the <i>Babyloniſh</i> captivity,
+which, by degrees, came to a conſiderable bulk before the times of Chriſt. The <i>Jews</i> in-
+deed date their oral law from mount <i>Sinai</i>, and even prefer it to the written law, and
+ſay very extravagant things in favour of it; and even a very grave writer{n} of theirs ob-
+ſerves, concerning the <i>Miſnah</i>, that “ the brevity of its words, the elegance of its compo-
+“ ſition, its beautiful order, the manner of handling things, with the diviſion of it, if a
+“ man looks upon them in a true light, muſt own, that fleſh and blood could never com-
+“ poſe any thing like it, but by divine aſſiſtance.” However, this muſt be ſaid, that it is
+a work of ſingular advantage and uſefulneſs; by which we learn what were the ancient
+uſages and cuſtoms of that people, what the traditions of the elders the ſcriptures ſpeak of,
+what are agreeable to the word of God, and what not: and, as the learned <i>Wagenſeil</i>{o} ob-
+ſerves, “ in the whole of it no blaſphemy is to be found, nothing in oppoſition to Chri-
+“ ſtians, even no fable, yea, nor any thing that is very foreign from reaſon: it contains only
+“ the mere traditions of the fathers, and is the body of the <i>Jewiſh</i> law, which formerly was
+“ not written:” and, for my own part, I am obliged to ſay, that no one book in the
+world, excepting the holy ſcriptures, has been of that uſe and ſervice to me, as this has
+been, together with the following.
+#p
+The TALMUD, or <i>Gemara</i>, is the commentary on the <i>Miſnic</i> text, and conſiſts of
+the diſputations and decrees of the doctors concerning the ſenſe of the traditions, and is
+two-fold; the one is called the <i>Jeruſalem Talmud</i>, and the other the <i>Babylonian Talmud</i>.
+#p
+The <i>Jeruſalem Talmud</i> is ſo called, either from the place where, or from the dialect in
+which it was written, or from the <i>Jews</i> in the land of <i>Iſrael</i>, for the ſake of whom it was
+compoſed. The author of it was <i>R. Jochanan</i>, preſident of a ſchool in the land of <i>Iſrael</i>,
+with the help of two of the diſciples of <i>R. Judah, Raf</i> and <i>Samuel</i>; and it was finiſhed
+#catch about
+#notes
+h | Vid. Hudſoni Notas in Joſeph. Antiqu. l. 9. c. 10. §. 2.
+i | T. Hieroſ. Megilla, fol. 73. 4. & Cetubot, fol. 35. 3.
+k | Comment. in Iſaiam, l. 3. Tom. V. fol. 17. I.
+l | Juchaſin, fol. 19. 2. Shalſhelet Hakabala, fol. 18. 1.
+m | Maimon. in Miſn. Abot, c. 1. §. 3. Ganz Tzemach David, par. 1. fol. 20. 2.
+n | R. Sangari, Sepher Coſri, par. 3. §. 67. p. 247, 248. Ed. Buxtorf.
+o | Prefat. ad Tela Ignea, p. 57.
+#page x f110
+#head The PREFACE.
+#block a
+about the year 230{p}: but being written in a coarſe ſtile, and nothing near ſo pure and
+clean as the <i>Miſnah</i>, and abounding with exotic words, was not had in great eſteem by the
+<i>Jews. Jerom</i>{q} ſeems to have reſpect to this when he ſays, “ how many are the traditions
+“ of the <i>Phariſees</i>, which to this day they call <i>Deuteroſies</i>, or <i>Miſnic</i> laws? and how many
+“ doting fables I cannot turn over? neither will the bulk of the book admit of it;” ſince
+there is nothing of the fabulous kind in the <i>Miſnah</i>, nor is the bulk of that book large; not
+ſo large as a Bible, and is ſometimes publiſhed in almoſt as ſmall a compaſs as one of our Teſta-
+ments; tho' indeed there is not much that can be called fable in the <i>Jeruſalem Talmud</i>.
+#p
+The <i>Babylonian Talmud</i> was written for the ſake of the <i>Jews</i> in <i>Babylon</i>, and other
+parts, the former not meeting with general acceptance; this was not the work of a ſingle
+man, but of many ſucceſſively, who were employed for the ſpace of two or three hun-
+dred years in collecting the diſputations, deciſions, and ſenſe of the ancient doctors, about
+the civil and canon laws of the <i>Jews</i>: this was begun by <i>R. Aſe</i>, purſued by <i>Maremar</i>, and
+at length finiſhed by <i>R. Avina</i>, about the year of Chriſt 500{r}. There were 311 years
+between the <i>Miſnah</i>, and this, according to the computation of ſome{s}. This work does
+not contain the ſenſe of the compilers of it, or of the <i>Rabbins</i> in their age, but the deci-
+ſions of the ancient doctors, even of <i>Hillell</i> and <i>Shammai</i>, and others who were before the
+times of Chriſt. For, as the learned <i>Buxtorf</i>{t} well obſerves, tho' the <i>Talmudic</i> work was
+collected into one body ſome hundreds of years after Chriſt; yet the matter of it was diſ-
+puted in the famous ſchools of <i>Babylon, Sora, Nahardea</i>, and <i>Pombeditha</i>, and written
+down in books, partly before Chriſt, and partly in the time of Chriſt, and a little after.
+It is generally received by the <i>Jews</i>, and is of wonderful uſe in various reſpects. Says
+the learned <i>Braunius</i>{u}, “ tho' it is a work merely human, and not delivered by God, as
+“ the <i>Jews</i> raſhly imagine; yet nevertheleſs, if ever any book was written beſides the ſa-
+“ cred ſcriptures, of great uſe, not only for the better underſtanding of tongues, eſpecially
+“ the <i>Hebrew</i> and <i>Chaldee</i>, by which God has manifeſted ſalvation to us in his word, but
+“ in order to ſearch out the antiquity, and the more hidden learning of the <i>Chaldeans, Syrians</i>,
+“ <i>Egyptians</i>, and other people, their manners, rites, and cuſtoms, and all the myſteries both
+“ of the <i>Jewiſh</i> religion and polity, and eſpecially thoſe things which make for a <i>clearer ex-</i>
+“ <i>poſition of the Old and New Teſtament</i>, that, beyond all doubt, is the <i>Talmudic</i> work.”
+And a little after he adds, “ what ſlothfulneſs is that? what perverſeneſs? what ignorance?
+“ to neglect, contemn, and even ſend to hell the <i>Talmudic</i> work; a work <i>moſt ancient</i>, which
+“ is compoſed for this end only, that poſterity might have an expoſition of the law and
+“ prophets? what is the <i>Miſnah</i> elſe but a continued expoſition of the law of <i>Moſes</i>, di-
+“ geſted into certain books? what is the whole <i>Talmudic</i> work, but a moſt rich treaſure of
+“ <i>Jewiſh</i> antiquities, rites, manners, and all myſteries, both of polity and religion, from the
+“ times of <i>Alexander</i> the great, at leaſt, to the ſixth century, after the birth of Chriſt?” Of
+the ſame opinion was the learned <i>Wagenſeil</i>{w}; “ we are are not afraid, ſays he, likewiſe to
+“ defend this, that in the <i>Gemara</i>, as well as in the <i>Miſnah</i>, are many profitable things; nor can
+“ any kind of learning be mentioned, which out of that may not be helped and adorned.—
+“ Eſpecially the <i>Talmud</i> ſerves to illuſtrate the holy ſcriptures, and is of ſo great uſe truly
+“ to underſtand the words, laws, manners, and inſtitutions of the <i>Jews</i> mentioned in them,
+“ that there is no book in the world which can be of more ſervice that way.”
+#p
+MAIMONIDES, as he is commonly called, or <i>R. Moſes ben Maimon</i>, has abridged
+the whole <i>Talmud, Miſnah</i>, and <i>Gemara</i>, in a work of his which is called <i>Yad Chazaka</i>;
+which is written in pure <i>Hebrew</i>, in a clean, neat, and eaſy language, clear of that crabbed
+and rugged ſtile, in which the <i>Gemara</i> eſpecially is written; and free of all the knotty queſ-
+tions, and objections, and intricate diſputes of the doctors, and of every thing which has the
+appearance of fable: the whole contains nothing but the traditions of the <i>Jews</i>, their rites,
+cuſtoms, and uſages, civil and religious, digeſted in the beſt order and manner; and is the
+beſt ſyſtem of their civil and canon law that is extant: it is juſtly an admired work, and of
+excellent uſe. The <i>Jews</i> have a common ſaying concerning him, “ from <i>Moſes</i> to <i>Moſes</i>
+“ there is none like this <i>Moſes</i>.” Of what ſervice this performance of his is for the better
+underſtanding the laws of <i>Moſes</i>, may be ſeen in thoſe extracts which our learned coun-
+tryman, Mr. <i>Ainſworth</i>, has made out of it in his excellent commentaries upon the <i>Pen-</i>
+<i>tateuch</i>. And now, tho' this work was compiled about the beginning of the <i>thirteenth</i>
+<i>century</i>, yet inaſmuch as it is only a compendium of the <i>Miſnah</i> and <i>Talmud</i>, and a col-
+lection of the various traditions of the elders, and of the civil and canon law of the <i>Jews</i>
+in ages paſt, it is to be conſidered, as to the matter and ſubſtance of it, as of equal an-
+#catch tiquity
+#notes
+p | Ganz Tzemach David, par. 1. fol. 31. 2.
+q | Epiſt. Algaſiæ, qu. 10. fol. 55. I. tom. III.
+r | Ganz Tzemach David, par. 1. fol. 33. 1, 2. & 34. 1. Buxtorf. Rab. Biblioth. p. 425.
+s | Kabala R. Abraham ben David apud Ganz. ib. fol. 34. 1.
+t | Gram. Chald. & Syr. p. 402, 403.
+u | Selecta Sacra, l. 5. Exercitat. 2. §. 26, 27. p. 611, 612.
+w | Prefat. ad Tela Ignea, p. 63, 64, 65, 68. Vid. Confutat. Carmin. Lipman. p. 581.
+#page xi f111
+#head The PREFACE.
+#block a
+tiquity with the <i>Miſnic</i> and <i>Talmudic</i> writings; and he is as good a voucher for the an-
+cient rites and uſages of the <i>Jews</i>, as can well be deſired, and whoſe fidelity is to be
+depended upon, as well as his judgment. In the laſt edition of the <i>Talmud</i>, his work
+is referred to in almoſt every page.
+#p
+The RABBOT, are ancient commentaries on the five books of <i>Moſes</i>, and upon
+five others, <i>viz. Solomon's Song, Ruth, Lamentations, Eccleſiaſtes</i>, and <i>Eſther</i>; and are
+written, partly in an hiſtorical, and partly in an allegorical and myſtical way. The author
+of them was <i>Rabba bar Nachmoni</i>, who lived about the year of Chriſt 300{x}; or rather
+he may be ſaid to be a compiler of them, for he does not give his own ſenſe and inter-
+pretation of ſcripture, but collects together the explanations of the doctors, that had lived
+in preceding ages: for as a <i>Jewiſh</i>{y} chronologer obſerves, “ though he was the head of
+“ the univerſity at <i>Pombeditha</i> in <i>Babylon</i>, yet he gathered and collected together, all the
+“ myſtical explications of the land of <i>Iſrael</i>, (<i>i. e</i>. of the doctors that had lived there)
+“ and wrote them in order.” And ſo <i>Jarchi</i>{z} calls the firſt part of this work, an hiſto-
+rical and myſtical interpretation of the land of <i>Iſrael, i. e</i>. of the <i>Rabbins</i> in it; ſo that
+this work, as to the antiquity of it, anſwers at leaſt to the three firſt ages of Chriſtianity.
+#p
+The book of ZOHAR, is a <i>Cabaliſtic</i> commentary upon the <i>Pentateuch</i>; it is gene-
+rally aſcribed to <i>R. Simeon ben Jochai</i>, as the author of it, who was a diſciple of <i>R. Akiba</i>,
+who died about fifty years after the deſtruction of the temple, and about the year of Chriſt
+120{a}; though ſome ſay he only began it, and his diſciples finiſhed it{b}, which will make
+no very conſiderable difference in the antiquity of it; others affirm{c}, that he wrote no-
+thing of it, nor his ſon, but their diſciples diſciples wrote it, about ſixty years after his death;
+but then, as another writer who obſerves the ſame ſays{d}, they compoſed it as they received
+it from him; ſo that the ſubſtance of it was his, being communicated by him, or his ſon,
+unto them; but by the ſtile of it, which is even and uniform, it does not ſeem to be the
+work of different perſons; and be it wrote by whomſoever, it is a collection, not only of
+the diſcourſes of <i>R. Simeon</i>, and his ſon <i>Eleazar</i>, and of their cotemporaries, but of the
+<i>Jewiſh</i> doctors, that lived in <i>Paleſtine</i>, both before and after the deſtruction of <i>Jeruſalem</i>;
+it is of great fame and authority with the <i>Jews</i>, and is agreed on by them, that whatever
+in it does not diſagree with the <i>Talmud</i>, and what is not explained in the <i>Talmud</i>, and is
+explained there, ſhould be received as authentic{e}: and it is worthy of notice what the
+<i>Jews</i> remark, that there is no mention made of the <i>Talmud</i> throughout the book; from
+whence they conclude, that it muſt be written before it; and certain it is, that the ſtile of
+it does not at all ſavour of novelty, but ſeems to be as near to the ſtile uſed in the times of
+Chriſt, as any thing extant; but whether it is ſo ancient as they ſuppoſe, I will not ſay;
+yet evident it is, that in abundance of inſtances, there is a very great likeneſs in it, with
+the phraſeology of the New Teſtament. The editors of the <i>Sultzbach</i> edition of it, gave
+their readers reaſon to expect, there would be publiſhed by them in a ſhort time, <i>Zohariſtic</i>
+<i>Paralleliſms</i>, on the New Teſtament; whether ever ſuch a work was publiſhed, I know
+not; if it has been, I have not had the happineſs to have ſeen it, which might have been
+helpful to me in this work: to which may be added, that there are interſperſed in it ſeveral
+ancient treatiſes, or extracts out of them, or fragments of them; particularly the ancient
+book of <i>Bahir</i>, ſaid to be the moſt ancient of all the <i>Rabbinical</i> books; the author of it
+was <i>R. Nechunia ben Kanah</i>, who lived under the ſecond temple, before the deſtruction
+of it, 30 or 40 years before Chriſt, and was cotemporary with <i>Jonathan</i> the paraphraſt{f}:
+this ſame <i>Rabbi</i>, whom <i>Grotius</i>{g} calls <i>Nehumias</i>, is ſaid by him to be fifty years before
+Chriſt; and who reports that he ſhould ſay, that the time of the Meſſiah ſignified by
+<i>Daniel</i>, could not be deferred longer than thoſe fifty years. There are other writers of a
+later date, which are made uſe of by me, though ſparingly; as, <i>Jarchi, Aben Ezra</i>,
+<i>Kimchi, R. Abraham Seba</i>, and others; ſome learned men affect to ſmile, when ſuch are
+referred to, with reſpect to the uſe of a phraſe or a cuſtom, for the illuſtration of any part
+of ſcripture; but there will be no reaſon to indulge the ſneer, when it is conſidered, that
+there is very little difference in the cuſtoms and uſages of the <i>Jews</i>, in one age from ano-
+ther; they are a people tenacious of their rites and ceremonies; and beſides, the ſame book
+of traditions is the rule of their conduct now, which was in ages paſt; and it may be ob-
+ſerved, that ſuch of their writers who are moſt converſant with their ancient books, fre-
+quently uſe words and phraſes peculiar to them.
+#p
+The general objection to <i>Talmudic</i> and <i>Rabbinical</i> writings is, that they are ſtuffed with
+fables, idle tales, impertinencies, and fooleries; and nothing is more common, than to
+#catch repreſent
+#notes
+x | Buxtorf. Rab. Biblioth: p. 326.
+y | Ganz Tzemach David, par. 1. fol. 32. 2.
+z | Comment. in Gen. xlvii. 2.
+a | Buxtorf. de Abbreviat. p. 190.
+b | Ganz Tzemach David, par. 1. fol. 30 1.
+c | Shalſhelet Hakabala, fol. 23. 1.
+d | Juchaſin, fol. 42. 1.
+e | Ib.
+f | Buxtorf. Rab. Biblioth. p. 319, 320. Juchaſin, fol. 63. 2.
+g | De Veritat. Relig. Chriſt. l. 5. §. 14.
+#page xii f112
+#head The PREFACE.
+#block a
+repreſent the <i>Rabbins</i> as a ſett of romantic and fabulous writers, as fooliſh, ſtupid, and do-
+tards; and this is plentifully done for the moſt part, by ſuch who have never read them.
+That there are no fables in the <i>Talmud</i>, and other <i>Jewiſh</i> writings, I will not ſay; there
+were <i>Jewiſh</i> fables in the Apoſtle's time, <i>Tit</i>. i. 14. and if they can be thought to be the
+ſame as in the <i>Talmud</i>, it is a proof of the antiquity of it, as to that part of the things
+contained in it: however, I will venture to ſay, that many, if not moſt of the things
+that are reckoned fables, are not ſtrictly ſuch; but have ſomething ſignificantly ſolid and
+inſtructive in them. Mythology, or delivering things divine, moral, philoſophical, and
+hiſtorical, by way of fable, was much in uſe in the <i>Eaſtern</i> nations, and very early ob-
+tained, and particularly among the <i>Jews; Jotham</i>'s fable of the trees, of the olive-tree,
+fig-tree, vine, and bramble, diſcourſing together, is a very known one, and a flagrant in-
+ſtance of what is ſuggeſted; and from them, the <i>Greeks</i> and <i>Romans</i> received their <i>Mythic</i>
+way of ſpeaking and writing; <i>Pythagoras</i>, and other philoſophers, learnt from them, or
+the <i>Egyptians</i>, or both, the way of communicating their ſecrets by ſymbols, and enigma's.
+The fables of <i>Æſop</i>, which introduce birds and beaſts ſpeaking, are notorious to every
+one, and whom I greatly ſuſpect to be a <i>Jew</i>{h}, and his fables <i>Jewiſh</i> ones; or if not, his
+way of writing ſeems to be taken from them: theſe, if conſidered only in their literal
+ſenſe, muſt be ridiculous and abſurd; and ſome have been ſo ſimple and fooliſh, as to un-
+derſtand them in no other way; and have fancied there was a time, when beaſts and birds
+could ſpeak; and have been confirmed in it, by the ſcriptural inſtance of <i>Balaam</i>'s aſs:
+but when a man is maſter of the morals of them, he perceives there's ſomething ſolid
+and inſtructive in them, and that they are the fruit and produce of a fine invention,
+and an ingenious mind. Many things, hiſtorical, moral, and civil, and others in natu-
+ral philoſophy, and even as ſome think in chymiſtry, are delivered in fables by <i>Ovid</i>,
+in his <i>Metamorphoſes</i>; and why ſhould not the <i>Jewiſh</i> writers, be thought to take
+ſuch a method; partly by theſe pleaſant and artificial ſtories, to allure the more
+ſimple to reading, and partly to exerciſe the ingenious, in the ſearch of the hidden
+things of wiſdom and knowledge, as well as to relieve and recreate their minds, in hard and
+difficult ſtudies? And this is not my own private ſenſe, but the ſenſe, as of <i>Jewiſh</i> writers
+of the beſt note{i}, ſo of many Chriſtian writers, as <i>Galatinus</i>{k}, <i>Fagius</i>{l}, <i>Dilherrus</i>{m},
+<i>Selden</i>{n}, <i>Wulferus</i>{o}, <i>Muhlius</i>{p}, <i>Vorſtius</i>{q}, <i>Gaffarellus</i>{r}, <i>Buxtorf</i>{s}, and others. I
+will not undertake to be an <i>Oedipus</i>, to unriddle the mythology of the <i>Jews</i>; but I'll
+ſingle out one or two inſtances, which appear, at firſt ſight, to be moſt monſtrous and
+abſurd, and attempt their explanation. They tell us{t} of the firſt man <i>Adam</i>, that when
+he was created, his ſtature was ſo high, that he reached from heaven to earth; that
+his body was ſo large, that it extended from one end of the earth to the other; or, as
+elſewhere ſaid{u}, he looked from one end of the world to the other; and that when he
+rebelled againſt God, he laid his hand upon him, and leſſened him, and ſo reduced him
+to the bulk and ſize that men are generally of: but now, who are moſt to be laughed at,
+the authors of this fable, or thoſe who take it in the literal ſenſe, and laugh at them?
+Can any man in his ſenſes think, that any man, or ſett of men, could deviſe and tell ſuch
+a ſtory as this, in hopes of meeting with credit among any rational creatures? The ſenſe
+of the fable is, that the power of man at his firſt creation reached to all things under the
+heavens, and upon the earth; that he had dominion over the fowls of the air, the beaſts
+of the field, and the fiſhes in the ſea; and that his knowledge was extended to all crea-
+tures and things in the univerſe; but that when he ſinned againſt God, his authority over
+the creatures was weakened, and his knowledge leſſened: and ſo, in a few words, it re-
+preſents the ſtate of man in innocence, his fall, and the ſad effects of it. Again, it is a
+very common thing with them to ſpeak of a feaſt that God will make for the righteous
+in the world to come; againſt which time the <i>Leviathan</i> is ſalted, and when a large ox,
+the <i>Behemoth</i> of <i>Job</i> will be ſerved up, and a fowl of an incredible ſize will be a part
+of the entertainment, and a deſart of the moſt delightful fruits of the garden of <i>Eden</i> will
+be ſet, and wine will be drank, which has been kept in the grape from the ſix days of
+the creation{w}. Now, tho' there might be ſome perſons who took all this in the groſs
+and literal ſenſe, as I have obſerved in the note on <i>Luke</i> xiv. 15. yet they ſadly miſtook
+the ſenſe of the authors of it; for as <i>Gaffarellus</i> obſerves{x}, “ what madneſs is it to ima-
+“ gine, that God ſhould ſalt up this dragon, or whale, called <i>Leviathan</i>, and that it ſhould
+“ afterwards be kept till the laſt day, to make a feaſt for thoſe that ſhall then have no
+#catch “ more
+#notes
+h | Vid. Wolf. Heb. Biblioth. Vol. I. p. 135.
+i | R. Iſaac Sangari in Sepher Coſri, par. 3. p. 253, 254. Maimon. in Miſn. Sanhedrin, c. 11. §. 1.
+k | De Arcan. Cath. ver. l. 1. c. 7.
+l | In Pirke Abot, c. 3. §. 16.
+m | In Atrio Ling. S. p. 89. apud Wagenſeil. Prefat. ad Tela Ignea, p. 61.
+n | Prolegomena de Succeſſ. ad Leg. Ebr.
+o | Theriaca Judaica, p. 369, &c.
+p | Prefat. ad Coccei Sanhedrin.
+q | Prefat. ad Pirke Eliezer.
+r | Unheard of Curioſities, par. 1. c. 2.
+s | Epiſt. Dedicat. ad Lex. Talmud.
+t | T. Bab. Chagiga, fol. 12. 1. & Sanhedrin, fol. 38. 2.
+u | Shirhaſhirim Rabba, fol. 28. 3.
+w | See my notes on the <i>Targum</i> on Cant. viii. 2.
+x | Curioſities, ib. [the numbers cannot be read]
+#page xiii f113
+#head The PREFACE.
+#block a
+“ more need to eat? And what excellent entertainment ſhould God beſtow upon his
+“ children, when their chear ſhould only be the fleſh of a poudered dragon? This were
+“ one of the groſſeſt fooleries that could be, were there no other doctrine couched under
+“ this tradition, than what the bare letter affords; and who can poſſibly imagine the
+“ <i>Jews</i> to be a people ſo void of ſenſe, as ſimply to believe this, without looking after
+“ any other meaning of the thing?” However, they muſt be very ſtupid that ſo did
+believe. <i>Fagius</i>{y} directs to another ſenſe of this fable; “ by the feaſt, ſays he, under-
+“ ſtand, that chief and everlaſting happineſs, which the righteous ſhall enjoy in the world
+“ to come; then truly they ſhall eat and devour that <i>Leviathan</i>, that is, <i>ſatan</i>, when they
+“ ſhall ſee him with all his miniſters, thruſt into hell.” And to this agrees the ſenſe
+which <i>Menaſſeh ben Iſrael</i>{z} gives of the ſame: “ by theſe and the like, ſays he, are ſig-
+“ nified the ſpiritual delight, pleaſure, and joy of ſouls, which they ſhall be poſſeſſed of
+“ in that ſtate; for as here, wine uſually delights and exhilarates the minds of men,
+“ ſo likewiſe that ſpiritual ſtate ſhall fill the raiſed ones, with all joy everlaſting; but of
+“ theſe allegories of the <i>Rabbins</i>, and of the <i>Talmud</i>, adds he, my purpoſe is to treat elſe-
+“ where and ſeparately, in a ſingular tract;” but whether he ever publiſhed any thing of
+that kind, I do not know: and <i>Maimonides</i>{a} ſome hundred years before him declared,
+that he ſhould compoſe a treatiſe to explain every thing of this kind in the <i>Talmud</i>, and
+other writings; ſhewing, what were to be taken literally, and what parabolically; but
+this work, I ſuppoſe, was never finiſhed; or however, never ſaw the light: and who alſo
+obſerves{b}, that the readers of ſuch writings, may be divided into three claſſes; the one
+ſort conſiſts of ſuch, who underſtand all things in a literal ſenſe, and believe them, though
+ever ſo abſurd, irrational, and impoſſible; which ſect he repreſents as miſerable and fooliſh,
+and to be pitied; the other is, of ſuch who alſo take things in the literal ſenſe, but reproach
+the wiſe men, and laugh at them for them; this claſs he makes to be more ſtupid than the
+former; and the third ſort is of them, and who are few, that conſider the internal ſenſe
+of things, and underſtand them in an enigmatical and parabolical way: and ſince therefore
+the <i>Jews</i> themſelves affirm, that theſe things which have the appearance of fable, are not
+to be underſtood in a literal, but in an allegorical ſenſe, it is an abuſe of them, and doing
+them a real injury, to interpret them otherwiſe: and as it would not be adviſeable for any
+man to repeat one of <i>Æſop</i>'s fables, unleſs he is maſter of the moral of it, that ſo he may
+inſtruct by it; and eſpecially to do it for the ſake of diverſion and laughter, unleſs he has a
+child upon his knee to amuſe; ſo neither is it adviſeable to relate a <i>Jewiſh</i> fable, merely to
+laugh at it; let ſuch conſider, at whoſe expence the laugh is; it would be much more be-
+coming them, to endeavour to ſearch out the hiſtory, divinity, morality, or philoſophy of
+them, if they can, of themſelves; or read thoſe books directed to in the margin{c}, with others
+which are written for that purpoſe; out of the laſt of which, the learned <i>David Millius</i>
+has produced an explication of two or three very remarkable fables, in the <i>Talmud</i>{d}.
+#p
+The <i>Jewiſh</i> writers are commonly ſet in a very odious light, as a parcel of ignorant and
+ſenſeleſs men, as devoid of common judgment and underſtanding: it is certain, their an-
+ceſtors were not ſuch, they excelled all other people in wiſdom and knowledge, as it is
+reaſonable to conclude they ſhould; ſince they had a peculiar revelation from God, and
+were directed by him in things natural, civil, and religious; and as they had the advantage
+above all mankind in the knowledge and worſhip of God, ſo in polity, morality, and natural
+philoſophy; all the wiſdom of the heathens, was derived from them; letters, hiſtory, arts and
+ſciences, literal and mechanic, owe their riſe or improvement to them. <i>Pythagoras, Plato</i>, and
+<i>Ariſtotle</i>, borrowed their beſt things from them; of which learned men may be convinced,
+by what <i>Joſephus, Clemens Alexandrinus, Juſtin Martyr, Euſebius Cæſarienſis</i>, and others,
+who were maſters both of <i>Hebrew</i> and heathen philoſophy, have obſerved; and the
+<i>Engliſh</i> reader may be ſatisfied of the truth of this, by reading <i>Gale</i>'s <i>court of the Gentiles</i>:
+what men were there ever in any nation under the ſun, to be compared with <i>Abraham</i>,
+<i>Moſes, Solomon</i>, and <i>Daniel</i>? and even after the <i>Babyloniſh</i> captivity, and when they were
+greatly ſunk and degenerated, between that and the times of Chriſt, there were writers of
+conſiderable note among them, in divinity, morality, and hiſtory; as the books of <i>the</i>
+<i>Wiſdom of Solomon, Eccleſiaſticus</i>, the <i>Maccabees</i> ſhew; which though <i>apocryphal</i>, and not of
+divine inſpiration, have many things very valuable and uſeful in them, and are thought pro-
+per to be bound up with our bibles, and read by the common people. <i>Joſephus</i> and <i>Philo</i>
+the <i>Jew</i>, who wrote about the time of the deſtruction of <i>Jeruſalem</i>, are in great credit
+with learned men; though the former has his miſtakes, and many things of the mythic
+or fabulous kind; and the other, is a writer in the allegorical way; it may be the reaſon
+why theſe are had in eſteem, and not the <i>Miſnic</i> and <i>Talmudic</i> writers is, becauſe they
+#catch wrote
+#notes
+y | In loco ſupra citato.
+z | De Reſurrectione Mortuorum, l. 2. c. 19. p. 225.
+a | In Miſn. Sanhedrin ut ſupra. Vid. Pocock. Porta Moſis, p. 162.
+b | Ib. p. 144—147.
+c | Caphtor Uperah, Beer Haggolah, Deraſh Moſeh, Leb haarjeh, Ammudeah Shibgnah, Ollelot Ephraim.
+d | Prefat. ad Catalecta Rabbinica.
+#page xiv f114
+#head The PREFACE.
+#block a
+wrote in <i>Greek</i>, and are more eaſily underſtood than the latter, whoſe language is difficult,
+and their ſtile crabbed and rugged: and ſince I have mentioned theſe two writers, I cannot
+but declare my opinion, that ſuch who make it their ſtudy to illuſtrate the New Teſtament
+with <i>Greek</i> authors, would do well to compare the <i>Greek</i> of theſe two writers, and alſo
+that of the <i>Septuagint</i>, with the New Teſtament; ſince their writings were neareſt the
+times of the New Teſtament writers, and they were <i>Jews</i>, as they were: but to proceed,
+though ſince the rejection of the Meſſiah and his Goſpel, the <i>Jews</i> are given up to a judi-
+cial blindneſs and hardneſs, yet it is only in thoſe things which relate thereunto; they are
+not deprived of their common ſenſe and reaſon; and many of them ſince, have been fa-
+mous for their knowledge and learning, particularly in <i>phyſic</i> and <i>aſtronomy</i>; and ſome of
+them have made a very great figure in the courts of princes, and have been made uſe of
+in forming and executing political ſchemes. <i>Menaſſeh ben Iſrael</i>, who lived in the laſt
+century, was a man of conſiderable reading and learning, and held a correſpondence with
+many learned men among the Chriſtians of his day; and by his writings, appears to be
+well verſed in divinity, and in ancient and modern philoſophy: and though learning in all
+its parts, and even <i>Talmudic</i> learning itſelf, is now much neglected by that people, as one
+of their <i>Rabbins</i> here in <i>London</i>, complained to me ſome years ago, yet do we find that
+they want capacity? that they are men void of common ſenſe and underſtanding? do we
+not find them acute enough in their trade and commerce among us? what reaſon is there
+for this general calumny? are not they able to give an account of their own nation, their
+rites, cuſtoms, and uſages?
+#p
+But be they as fabulous and as fooliſh, as unfaithful and wicked, as they can be ſaid, or
+thought to be, dc they exceed the heathen writers, poets, hiſtorians, and philoſophers in
+ſuch a character? who were not only all of them idolaters, but many of them very pro-
+fane perſons; whoſe writings are ſtuffed with lies, lewdneſs, and all manner of wicked-
+neſs; yet many learned men have employed their time in the ſtudy of them, and have
+taken many things from them, for the illuſtration of the ſacred text; and how have they
+rejoiced, as if they had found a great ſpoil, when they have lighted upon any thing, that
+has ſerved to explain a word or phraſe in the New Teſtament, or ſettle and eſtabliſh the
+ſenſe of one; or could obſerve any uſage, rite, or ceremony among the heathens, to which
+it has been thought there might be an alluſion in it; though it has been, as <i>Braunius</i> ob-
+ſerves{e}, in a <i>Gentile Ariſtotle</i> or <i>Epicurus</i>; in an impure <i>Ariſtophanes, Martial, Lucian</i>,
+<i>Catullus, Petronius</i>, thoſe miniſters of wickedneſs; or in a lying <i>Homer, Heſiod</i>, and
+<i>Ovid</i>, thoſe makers of fables, and others of the ſame ſtamp: for my part, I do not object
+to ſuch a method of illuſtrating ſcripture; I am of opinion, that all kind of learning con-
+tributes to the knowledge of the ſcripture, and all ſhould be employed that way, and be
+ſubſervient to it: <i>Eraſmus</i> and <i>Beza</i> formerly, and of late <i>Elſner, Bos, Wolfius</i>, and <i>Ra-</i>
+<i>phelius</i>, have done much this way, to great profit and advantage. I don't diſlike the il-
+luſtration of the paſſage in <i>Rev</i>. ii. 17. concerning the white ſtone, and new name in it,
+by thoſe lines of <i>Ovid</i>,
+#p
+<i>Mos erat antiquis niveis atriſque lapillis</i>
+<i>His damnare reos, illis abſolvere culpa</i>.
+#p
+Though they are taken out of the <i>Fables</i> of his <i>Metamorphoſes</i>: all that I inſiſt upon is,
+that <i>Jewiſh</i> writers ſhould ſtand at leaſt upon an equal foot with Heathen ones, in things
+relating to their own language, rites, and cuſtoms; and this is no unreaſonable demand; and
+in it I have a very learned{f} ancient writer on my ſide: “ The things of the <i>Hebrews</i> are to be
+“ taken from themſelves, and not elſewhere; as we learn the things of the <i>Phœnicians</i> from
+“ the <i>Phœnicians</i>; and the things of the <i>Egyptians</i> from the <i>Egyptians</i>; as alſo the things of
+“ the <i>Grecians</i> from thoſe that are moſt famous among them; and the things of Philo-
+“ ſophers from the Philoſphers, and not from thoſe who are unſkilful in philoſophy: ſo
+“ I reckon it muſt follow, ſays he, that the things of the <i>Hebrews</i> muſt be taken from
+“ their writings, and not elſewhere.” And indeed it ſhould ſeem as if theſe ought to
+have the preference to Heathen writers; ſince they profeſs the worſhip of the one, true,
+and living God, believe a divine revelation, receive the books of the Old Teſtament, which
+many of their commentators have wrote, in many things, well upon; who when they
+write well, as it is confeſſed, none do better. And eſpecially, they ought ſurely to be
+regarded and credited, when what they ſay agrees with the New Teſtament, and ſerves to
+illuſtrate and confirm it; of which kind are the things produced in the following Expoſition.
+#p
+Theſe men are indeed enemies to the Goſpel of Chriſt, but <i>fas eſt & ab hoſte doceri</i>;
+and the conceſſions of an enemy may be made uſe of to great advantage againſt him, and
+for the confirmation of truth: beſides, the people of the <i>Jews</i> are to be converted in the
+#catch latter
+#notes
+e | Selecta Sacra, l. 5. Exerc. 2. §. 27. p. 611, 612.
+f | Euſeb. Evangel. prepar. l. 7. c. 8. p. 306.
+#page xv f115
+#head The PREFACE.
+#block a
+latter day, and it is worth our while to be at pains to convince them of their errors, to
+urge their ancient writings againſt them, and in favour of Chriſtianity, to retort their own
+arguments upon them, to recommend the reading of the New Teſtament unto them, by
+ſhewing the argreement of its ſtile with their writings, and by proving facts in it out of
+them, and ſo remove their prejudices againſt it; but if nothing of this kind can be hoped
+for from ſuch a method of proceeding, ſurely it muſt be of uſe to us Chriſtians. Is it
+of no moment and importance to the cauſe of Chriſtianity, that the <i>Jews</i> themſelves allow
+that there was ſuch a perſon as Jeſus of <i>Nazareth</i>, about the time he is ſaid to live; that
+the names of his parents were <i>Joſeph</i> and <i>Mary</i>; that he was born in <i>Bethlehem</i> of <i>Ju-</i>
+<i>dah</i>; that he was for ſome time in <i>Egypt</i>; that he preached very much in <i>Galilee</i>; that
+he wrote miracles, cleanſed lepers, &c. that he rode to <i>Jeruſalem</i> on an aſs, and was put
+to death by the <i>Jews</i> at the time of the paſſover? All which, with other things related
+by them, agree with the evangelic hiſtory, and confirm it: they own there was ſuch a
+perſon as <i>John</i> the <i>Baptiſt</i>, who adminiſtered baptiſm in thoſe times; they give us the
+names of ſeveral of the diſciples of Chriſt, whom they allow to have had the gift of heal-
+ing diſeaſes. Is it of no uſe to us, nor any ſatisfaction to our minds, to obſerve from
+the <i>Jews</i> themſelves, that there were ſuch traditions among them the New Teſtament
+ſpeaks of, and condemns? and that we are able, not only to ſhew in the groſs that there
+were ſuch things as the traditions of the elders, but that we can produce the particu-
+lar ones our Lord mentions, and ſuch cuſtoms and uſages as are referred to by him and
+his Apoſtles? beſides, are there not many, not only words and phraſes, but things, which
+would have been morally impoſſible to underſtand in an ordinary way, without the aſſiſtance
+of <i>Jewiſh</i> learning? What could we have known of their ſynagogues, and ſynagogue-wor-
+ſhip? of the ſeveral ſects of religion among them? of their <i>Sanhedrim</i>, and other courts of
+judicature? of their ſcourging with forty ſtripes ſave one? of their phylacteries? of being
+uncircumciſed after circumciſion? of a ſabbath-day's journey, with a multitude of other
+things, as will appear by the following expoſition? Upon ſuch conſiderations as theſe
+many great men have declared their ſenſe of the great uſefulneſs of <i>Jewiſh</i> writings for the
+underſtanding of the New Teſtament: and that it may appear I am not alone in my ſenti-
+ments on this head, I ſhall produce the teſtimonies of ſeveral of them.
+#p
+Our countryman Mr. <i>Hugh Broughton</i>, a man of great knowledge in the languages,
+and eſpecially in the <i>Eaſtern</i> languages, thus expreſſes himſelf: “ The ſpeech of the New
+“ Teſtament, in every part, doth ſhew clearly that God is the author of it, inſomuch that
+“ the <i>Jews</i> might know by the ſtile that it came from heaven: in it we ſhall find the
+“ phraſe, firſt, of the common <i>Greek</i> writers, ſecondly, of the <i>ſeventy-two</i> interpreters,
+“ thirdly, of the <i>Talmudicks</i>, and fourthly, words made by the Apoſtles.—There is
+“ no other way to make Chriſtians ready in the Bible, but by handling the Goſpel by
+“ <i>Talmudicks</i>, to whoſe tenor of ſtudy all the New Teſtament's ſtile is bent.——The
+“ New Teſtament, ſpeaking to <i>Jews</i>, is applied to their manner of ſpeech, and plain,
+“ to a <i>Talmudic</i>, where it is hardeſt to us. The holy Spirit uſeth the unlearned <i>Jews</i>—
+“ in Scribes learning, in writing for Scribes, to paſs them in their <i>Talmudical</i> ſcience;
+“ every part of the New Teſtament ſheweth this to <i>Talmudicks</i>; and St. <i>Paul</i>, in ſchool-
+“ education, heard <i>Gamaliel</i> their doctor, and frameth all that Epiſtle which he wrote to
+“ them to meet with their <i>Talmudicks</i>{g}.” And the Evangeliſt <i>Matthew</i>, he calls the <i>Tal-</i>
+<i>mudick</i> of <i>Talmudiſts</i>.
+#p
+The learned <i>Buxtorf</i>{h} ſays of the <i>Talmud</i>, that there are in it many things of great
+moment, to illuſtrate in a very remarkable manner, an infinite number of places in the
+New Teſtament, as to words, phraſes, and hiſtory.
+#p
+<i>Cocceius</i>{i}, ſpeaking of the traditions of the <i>Jews</i>, has theſe words: “ theſe are of uſe
+“ either to the fuller underſtanding of the law of <i>Moſes</i>, as ritual, judicial, and moral; or
+“ for the illuſtration of foreign laws; or to give light into the hiſtories of <i>Jewiſh</i> affairs;
+“ or which is greateſt of all, for the confirmation of the evangelic hiſtory; where much
+“ mention is made of <i>Jewiſh</i> cuſtoms, laws, and traditions—the knowledge of the
+“ <i>Talmud</i>, and of <i>Talmudic</i> writings, affords very remarkable light for the illuſtration of the
+“ New Teſtament.—Seeing that language was in uſe in the age of Chriſt, and his
+“ Apoſtles, which is with the <i>Talmudiſts</i>; and they ſpoke in no other, as is evident by
+“ clear arguments and teſtimonies of learned men: the comparing of that language with
+“ the phraſeology of the New Teſtament, muſt needs contribute much for the illuſtration
+“ of it. Verily, if any one would but try to tranſlate places into <i>Hebrew</i>, he will find
+“ that in many, <i>Talmudic</i> words and phraſes are nearer than Bible ones.”
+#catch <i>Rhenferdius</i>,
+#notes
+g | Works, Tom. II. p. 416, 422, 693, 707.
+h | Epiſt. Dedicat. ad Lex. Talmud.
+i | Prefat. ad Sanhedrin & Maccot.
+#page xvi f116
+#head The PREFACE.
+#block a
+#p
+<i>Rhenferdius</i>{k} begins a very learned diſſertation of his after this manner: “ Seeing all
+“ they deſerve praiſe among Chriſtians, who being furniſhed with various ſorts of learning,
+“ employ their thoughts and cares for the illuſtration of the ſacred ſcripture, I know none
+“ that better deſerve it than thoſe, who being ſkilled in the <i>Hebrew</i> language and laws,
+“ from thence, as from its proper ſeat, borrow and hold forth light to the hiſtory and
+“ phraſeology of the New Teſtament. <i>Greece</i> has much, <i>Rome</i> alſo, formerly miſtreſs
+“ of the nations, has much; which being neglected, or not rightly enough underſtood,
+“ in vain you labour to underſtand the New Teſtament; yet as much as that is, which
+“ indeed is great, it is but as a drop from the ocean, in compariſon of thoſe things which
+“ the monuments of the <i>Hebrews</i> pour in for the ſame uſe, not by buſhels, and meaſures
+“ of three buſhels, but by whole barns full.”
+#p
+<i>Muhlius</i>{l}, in an apology of his for the ſtudy of the <i>Talmud</i>, delivers himſelf in the fol-
+lowing manner: “ The <i>Talmudic</i> writings are of great moment for the underſtanding of
+“ the ſacred ſcripture; for in the verſions of the holy Bible, how many faults and errors
+“ are there ariſing from ignorance of things in the <i>Talmud</i>? Such an ignorant interpreter
+“ eaſily ſlips, and alſo leads others by the ſame precipices. What will he do in the Old
+“ Teſtament, where all things are full of <i>Talmudic</i> argument? What in the New? where
+“ indeed the context is <i>Greek</i>, the words, I confeſs, are <i>Greek</i>, and the types are <i>Greek</i>,
+“ but the ſtile is plainly <i>Jewiſh</i>, and full of <i>Talmudic</i> ſavour; ſo that the <i>Talmudic</i> vo-
+“ lumes may ſeem like a verbal commentary upon the New Teſtament, which no one
+“ will deny but he that is determined to maintain an hypotheſis.” And after giving
+many inſtances in the New Teſtament, ſhewing and proving what he had aſſerted, he
+further adds; without the reſolution and ſolid explanation of the <i>Talmudiſts</i>, theſe things
+would remain entirely inexplicable, and be only known to ſuch who have learned them
+from the <i>Miſnic</i> and <i>Talmudic</i> fountains: and hence it is, that the moſt learned men who
+know this full well, have employed their chief ſtudies this way, that from <i>Talmudic</i> and
+<i>Rabbinical</i> writings they might moſt happily illuſtrate the books of the New Teſtament;
+and then particularly mentions <i>Druſius, Grotius, Capellus, Cartwright</i>, and <i>Lightfoot</i>.
+#p
+<i>Surenhuſius</i>{m} relates, what by experience he had found to be true, how that in his younger
+days he applied himſelf to the reading of <i>Greek</i> authors for the better underſtanding of the
+New Teſtament; but did not receive that advantage from them he expected, the ſtile
+and language not agreeing, by reaſon of the diſtance between the writers of the New Teſta-
+ment, and them: and he goes on to inform his readers, how when he came to engage in
+<i>Hebrew</i> ſtudies, they not only led him in a right way to the underſtanding of the Old
+Teſtament, but beyond his expectation gave him no ſmall light into the more difficult
+paſſages of the New Teſtament; and for which, when he rightly conſidered the thing, he
+found there was good reaſon, ſince the writers of it were <i>Hebrews</i>, who had had an
+<i>Hebrew</i> maſter, whoſe doctrine they had heard both in the ancient <i>Hebrew</i> language uſed
+in Bible exercitations among the doctors, and in the <i>Syriac</i> dialect, then common in
+converſation, and in ſermons to the unlearned.
+#p
+<i>Wagenſeil</i>{n}, I have before obſerved, affirms, that there is no book in the world, that
+can be of that ſervice for the illuſtration of the holy ſcriptures, as the <i>Talmud</i>; and adds,
+“ that the inſtitutions (or traditions) which are mentioned in the <i>Talmud</i>, did certainly of
+“ old obtain among the <i>Jews</i>, the authority of the New Teſtament openly convinces us;
+“ in which many of them are found, in the moſt expreſs words; wherefore <i>John Light-</i>
+“ <i>foot</i> an <i>Engliſhman</i>, a man well verſed in <i>Hebrew</i> literature, performed a laudable work,
+“ in explaining the four Evangeliſts; when out of the <i>Talmud</i> chiefly, he ſtudied to bring
+“ light to the ſacred writers, and to illuſtrate ſome of the more obſcure ſayings in them:
+“ that laborious work I highly value, for the whole is filled with deep learning, and fur-
+“ niſhes out many things, of which no interpreter ever thought, nor could think of,
+“ without ſkill in the <i>Talmud</i>: would to God he had lived, to handle all the ſacred books
+“ in the ſame manner; but ſeeing death has prevented it, it would be a deſireable thing,
+“ if another, by the way ſhowed him, would endeavour to go on with it to the end; who
+“ would certainly gain great favour and thanks, among all thoſe that have a juſt value for
+“ ſuch things.” More teſtimonies of this kind might have been produced, but theſe may
+ſuffice; nor ſhould I have mentioned theſe, but to ſhow that I am not ſingular in my opi-
+nion and ſentiments, concerning the manner of explaining paſſages in the New Teſtament,
+out of <i>Jewiſh</i> writings; and that this is not a raſh ſtart and ſally of mine, which ſome, who
+are utter ſtrangers to theſe things, might have imagined, but is what has been thought of,
+#catch well
+#notes
+k | Diſſert. 1. de decem otioſis Synagog. Theſ. 1. p. 1, 2.
+l | Prefat. Apologet. pro ſtudio Thalmudico ad Coccei Titul. Sanhedrin & Maccot.
+m | Prefat. ad Miſnam.
+n | Prefat. ad Tela Ignea, p. 65, 66.
+#page xvii f117
+#head The PREFACE.
+#block a
+well weighed, conſidered, and approved of by men of the greateſt figure, and with whom
+I am not be named.
+#p
+What ſome learned men on the other ſide of the queſtion have affirmed, is monſtrous and
+ſhocking, that whatever the <i>Jews</i> have delivered in their <i>Miſnah</i> and <i>Gemara</i>, all the wiſ-
+dom of the ancient <i>Hebrews</i>, the traditions of the elders, whatever they have in them con-
+cerning their antiquities, rites, and cuſtoms, eſpecially thoſe which give any light to the New
+Teſtament, are taken from the New Teſtament itſelf, from the ſayings of Chriſt, and his
+Apoſtles, from the fathers, and from chriſtian apoſtates; and that Chriſt, and his Apoſtles,
+have no reſpect to the rites, manners, and cuſtoms of the <i>Jews</i>, in uſe before their time; and
+therefore nothing can be learned out of the <i>Talmud</i> to expound places in the New Teſtament.
+<i>Braunius</i>{o} has given a full anſwer to all this with a great deal of ſpirit and juſt reaſon-
+ing. I fret at my heart, ſays he, to ſee men, meaning particularly <i>Voſſius</i> and <i>Owen</i>,
+otherwiſe well verſed in <i>Greek</i> and <i>Latin</i> authors, teach things ſo abſurd and manifeſtly
+falſe, with ſo much boldneſs; and they muſt pardon me, if I ſay with ſo much igno-
+rance, for I ſay the truth: whoever has but juſt dipped into the <i>Miſnah</i> and <i>Gemara</i>, and
+other ancient books, will at once obſerve, that they that aſſert ſuch things, are moſt igno-
+rant of <i>Jewiſh</i> antiquity, and have never read the above writings; and have only took
+ſome things, and theſe often both bad and falſe, out of the obſervations of others. He
+rightly takes notice of the <i>Jews</i> implacable hatred of Chriſt, his apoſtles, and the fathers
+of the Chriſtian church, who had their writings in the utmoſt abhorrence and deteſta-
+tion, and would never borrow any thing from them. He obſerves, that this is as ridicu-
+lous as to ſuggeſt, that the <i>Greek</i> and <i>Roman</i> writers, took out of the New Teſtament,
+what they ſay concerning <i>Cæſar Auguſtus, Cyrenius, Pontius Pilate</i>, and other things which
+relate to the <i>Roman</i> hiſtory; that it is equally as great a piece of madneſs, to imagine that
+the <i>Jews</i> took what they have written concerning the rites and cuſtoms of their own nation,
+out of the New Teſtament, as it would be to ſuppoſe that the Heathen writers have taken
+from thence what they ſay concerning the <i>Olympic</i> games, and other cuſtoms alluded to
+by the Apoſtles. He expoſes, in a very juſt manner, the folly of ſuch an aſſertion, by
+obſerving that the <i>Jews</i>, according to it, would have known nothing of ſynagogues in
+<i>Judea</i>; nor ever thought of phylacteries, and the enlarging the borders of their garments;
+of paying tithes of mint, aniſe, cummin, and other herbs; of a ſabbath-day's journey;
+of drawing on the foreſkin after circumciſion; and of the law of ſcourging with forty
+ſtripes, ſave one; nor perhaps would they have ſworn by heaven and earth, by <i>Jeruſa-</i>
+<i>lem</i>, by the temple, and by their head, or have made uſe of pipers and mourners at fune-
+rals, or forbid the plucking ears of corn on the ſabbath-day, except they had met with theſe
+things in our New Teſtament; all which would be monſtrouſly ridiculous to ſuppoſe;
+and yet no more ſo than what theſe writers ſuggeſt.
+#p
+Some may think I have made too much uſe of <i>Jewiſh</i> authorities in the following ex-
+poſition; my concern is, that I have made no more uſe of them; and that my reading
+and obſervations have not furniſhed me with more materials of this kind, which I am
+very well ſatisfied, might be obtained from them; for which reaſon I ſhould have choſe
+to have deferred the publication of it, hoping I might be able, by ſuch means, to give
+further light to ſome paſſages of ſcripture; and only the importunity of my friends, and
+the conſideration of the uncertainty of life, have prevailed upon me to let it go into the
+world as it is. I have uſed all diligence, both from my own reading, and from the ob-
+ſervations of others, to make it as perfect in this way as I could; and from none have I
+had ſo much help and aſſiſtance as from the great Dr. <i>Lightfoot</i>, who has broke the ice
+for me, and pointed out the way in which I ſhould proceed, as <i>Wagenſeil</i> obſerves. On
+conſulting my <i>Adverſaria</i>, and comparing my notes with what the doctor has obſerved, I
+found ſome things taken notice of which he has publiſhed: and indeed, it can hardly be
+thought it ſhould be otherwiſe in reading the ſame writings, and with the ſame view; but
+I have not thought proper to drop them on that account, but have rather choſe to make uſe
+of others produced by him, unobſerved by me, in order to make this work as complete as
+I could, and which lovers of <i>Hebrew</i> learning will thank me for; tho' the reader will
+not be able to obſerve ſcarce any thing but what is either corrected, improved, or con-
+firmed. And as for thoſe who may not have a taſte for theſe things, I hope they will find
+without them a ſatisfactory expoſition of the ſacred text; and I may further obſerve, that
+citations of this ſort will not appear ſo frequently and largely in the other parts of the
+work, as in the firſt volume. It is very poſſible, that my fondneſs for this kind of litera-
+ture may have betrayed me into ſome weakneſſes, which I hope will be overlooked. And
+no doubt but there are miſtakes made by me in this ſort of learning itſelf, which men
+#catch of
+#notes
+p | Selecta ſacra, l. 5. Exercitat. 2. p. 617, 621—626.
+#page xviii f118
+#head The PREFACE.
+#block a
+of candour and ingenuity, eſpecially ſuch who know the difficulty and intricacy of ſuch
+ſtudies, will not bear hard upon me for, but gently correct. Some of my readers may be
+offended with ſome things they may meet with in the citations out of <i>Jewiſh</i> writings,
+not being uſed to ſuch reading; and this is an infelicity that attends teſtimonies produced
+out of both Heatheniſh and <i>Jewiſh</i> authors, that there is often ſomething not pleaſing and
+grateful to Chriſtian ears; I have, as much as I could, pared off what might not be ſo
+agreeable; but ſometimes it has been neceſſary to recite more than is eligible, in order to
+finiſh the ſentence, and complete the ſenſe; and the reader ſhould obſerve, that he is no
+further to regard the citation, than as it concerns that for which it is made, the phraſe-
+ology, hiſtory, rite, or cuſtom referred unto.
+#p
+As for the <i>Oriental</i> verſions I have chiefly made uſe of in this work, they are thoſe
+that are publiſhed in the <i>London Polyglott</i> Bible; and I have, for the moſt part, followed
+the tranſlations of them in it, chuſing rather that my readers ſhould truſt to the labours
+of thoſe learned men concerned in that work, than to that little knowledge and ſkill I
+have in thoſe languages. The various readings of the text I have not entered into a cri-
+tical examination of; I have only ſelected ſome of the moſt material ones, which differ
+moſt from the commonly received reading, or agree with the <i>Vulgate Latin</i> and <i>Eaſtern</i>
+verſions, or furniſh out an uſeful obſervation. Nor need the reader be uneaſy, leſt the
+authority of the ſcripture ſhould be weakened, and become doubtful by theſe different
+readings: for as a learned man of our own nation has obſerved{q}, “ it is an invincible
+“ reaſon for the ſcriptures part, that other eſcapes ſhould be ſo purpoſely and infinitely let
+“ paſs, and yet no ſaving or ſubſtantial part at all ſcarce moved out of its place. To ſay
+“ the truth, theſe varieties of readings in a few bye-places do the ſame office to the main
+“ ſcripture, as the variations of the compaſs to the whole magnet of the earth; the mari-
+“ ner knows ſo much the better for theſe how to ſteer his courſe.”
+#p
+I have nothing more to obſerve, only that I have here and there taken notice of the
+more material objections of the <i>Jews</i> to the writings of the New Teſtament, and have
+given a ſhort anſwer to them; and the rather, as they may partly ſerve to remove their
+prejudices againſt them, and partly to confirm Chriſtians in them; ſo likewiſe to obviate
+the exceptions of deiſts, who join with them in them, and make uſe of the ſame, and im-
+prove them to the ſame purpoſe.
+#p
+As to my religious principles from which I am denominated by men, they are pretty
+much known in the world by the writings I have already publiſhed, and my notes on the
+ſeveral parts of ſcripture will be found to correſpond with them. I have ſtudied con-
+ſiſtency with truth, and with myſelf; and I hope nothing will appear contradictory to
+the form of ſound words, and the analogy of faith, or be yea and nay, but harmonious,
+uniform, and all of a-piece.
+#p
+And now I do, in the moſt ſincere and grateful manner, give thanks to God for that
+meaſure of health and ſtrength of body, and for all the gifts and graces of his Spirit af-
+forded me, by which I have been enabled to go through this arduous work thus far, and
+would be depending upon him for freſh ſupplies of grace and ſtrength for the publication
+of the whole. I moſt freely acknowledge, that all I have of nature, literature, and grace,
+I have from him, from whom every good and perfect gift comes; I have nothing but
+what I have received; nor would I glory as though I had received it not: and if I have
+wrote any thing contrary to the divine perfections, or what may reflect any diſhonour on
+the dear name of Jeſus, or be any way injurious to the truth, as it is in him, or be detri-
+mental to the intereſt of pure and undefiled religion, I do moſt humbly intreat forgive-
+neſs at the hands of God: I am ſure I have not wrote any thing of this kind knowingly,
+and on purpoſe. To conclude, I do moſt earneſtly deſire and implore the bleſſing of
+God upon theſe labours of mine, that they might be uſeful to many in reading them, that
+their minds may be enlightened, their faith may be eſtabliſhed, their knowledge of divine
+things may be increaſed, and God may be glorified.
+#catch A
+#notes
+q | J. Gregory's Preface to his Works.
+#page iii f203
+#head [ iii ]
+#block h
+THE
+PREFACE.
+#block a
+#p
+#dropcap T
+THE prophets I have undertaken an Expoſition of, are thoſe, whom the <i>Jews</i> call,
+the <i>latter prophets</i>; taking the hint from <i>Zech</i>. i. 4. The <i>former prophets</i> with them,
+are, the writers of <i>Joſhua, Judges</i>, the two books of <i>Samuel</i>, and the two books of
+<i>Kings</i>; which are ſo called by them, as <i>Huetius</i>{a} obſerves, becauſe, tho' they are hi-
+ſtories, yet contain ſignifications and figures of things future. They are not indeed
+all agreed in this matter; for ſome ſay{b}, <i>David</i>, and <i>Samuel</i>, and <i>Solomon</i>, were the former pro-
+phets; and even ſome{c} diſtinguiſh the latter prophets, into former and latter; and make the
+former prophets to be all, excepting <i>Haggai, Zechariah</i>, and <i>Malachi</i>, to whom they give the name
+of the latter prophets; but generally in the <i>Hebrew</i> copies of the Bible, the latter prophets begin with
+<i>Iſaiah</i>, and end with <i>Malachi</i>; and theſe are divided into the greater and leſſer prophets. The greater
+prophets are <i>Iſaiah, Jeremiah</i>, and <i>Ezekiel</i>; to which we chriſtians add <i>Daniel</i>; but he ſtands excluded
+from the claſs of prophets by the <i>Jews</i>, for a reaſon that is eaſily diſcerned; not being willing to
+own the famous prophecy in him concerning the coming of the Meſſiah. They unanimouſly agree,
+as <i>Maimonides</i> affirms{d}, to put him among the <i>Cetubim</i> or <i>Hagiographa</i>, the holy writings, but not
+among the prophets; they allow his book was written by the inſpiration of the Holy Ghoſt, but not
+by the ſpirit of prophecy; wrongly diſtinguiſhing between the one and the other; nor ſhould ſuch a
+diſtinction of the ſacred writings, as of prophets and Hagiographa, be admitted; ſince all the inſpired
+writings are {grc:γραφαι αγιαι}; and ſo the ſcriptures are called, <i>Rom</i>. i. 2. and xvi. 26. The latter pro-
+phets are the twelve, which begin with <i>Hoſeah</i>, and end with <i>Malachi</i>; and with the greater, are in
+all ſixteen. Of theſe I ſhall not ſay any thing in particular here; as who they were; what time they
+propheſied; what, or to whom, or of whom, they propheſied; or of their ſtile and manner of wri-
+ting; for which, with other things, I refer the reader to the arguments and titles of the ſeveral books;
+but ſhall obſerve ſome things concerning prophets and prophecy in general.
+#p
+THE word {he:נביא} a <i>prophet</i>, comes from {he:נבא}, which, in the <i>Arabic</i> language, primarily ſig-
+nifies to be lifted up on high, to be in an eminence{e}; hence there is a mountain called <i>Nebo</i>, from its
+height and eminence, where <i>Moſes</i> died, and from whence he had a view of the land of <i>Canaan</i>,
+<i>Deut</i>. xxxii. 49, 50. and xxxiv. 1. and the <i>Chaldeans</i> had an idol of this name, which, <i>Hillerus</i>{f} thinks,
+was ſo called from its height and diſtance, <i>Iſ</i>. xlvi. 1. and it may be, prophets had their name from
+hence; either becauſe they ſometimes ſtood on an eminence, when they delivered their prophecies, that
+they might be the better heard; and when they cried aloud, and lift up their voice like a trumpet:
+or rather becauſe they were raiſed to great dignity, and inveſted with an high and honourable office;
+and indeed the higheſt office in the church, under the Old Teſtament, unleſs that of prieſts, and
+particularly of the high-prieſt, can be thought to be above it; and ſo under the New Teſtament,
+prophets are ſet in the ſecond place in the church, next to the apoſtles, 1 <i>Cor</i>. xii. 28. <i>Eph</i>. iv. 11.
+This word alſo in the ſame language ſignifies to ſhew, declare, publiſh, and proclaim any thing; or
+deliver a meſſage{g}, which was one part of the buſineſs of the prophets, not only to predict things
+future, but to declare the will of God, whether it reſpected things preſent, or to come; their work
+lay very much in ſhewing the people, to whom they were ſent, their ſins and tranſgreſſions; to con-
+#catch vince
+#notes
+a | Demonſtrat. Evangel. prop. 7. §. 11. p. 339.
+b | T. Bab. Sota, fol. 48. 2.
+c | Ibid. & Miſn. Sota, c. 9. §. 12. & Maimon. & Bartenora in ib.
+d | More Nevochim, Par. 2. c. 45.
+e | {ar:نبا} editus, elatus fuit, Golius, col. 2287. So Caſtel, col. 2183, {he:נבא} Ar. editus, elatus fuit, Hottinger. Smegma Oriental. l. 1. c. 7. p. 170.
+f | Onomaſtic. Sacr. p. 595, 604.
+g | {he:נבא} indicavit, Schindler. col. 1056. annuntiavit, Hottinger. ib. {he:נבא}, annuntiavit, apud Arabes, Stockius, p. 634.
+#page iv f204
+#head PREFACE.
+#block a
+vince them of them; to reprove them for them; to call them to repentance and reformation; or
+otherwiſe to tell them they would iſſue in their ruin; and much of this kind may be obſerved in the
+writings of the prophets we are about to explain; and with this ſenſe of the word agrees <i>Jarchi</i>'s deri-
+vation of the word for prophet; which, whether juſt, or no, I will not ſay. He derives it from {he:נוב},
+which ſignifies to bud, to bring forth fruit; and metaphorically to ſpeak, or utter any thing, as in
+<i>Prov</i>. x. 13. <i>the mouth of the juſt</i> {he:ינוב} <i>bringeth forth</i>, or <i>uttereth wiſdom</i>; hence ſpeech is called
+{he:ניב שפתים} <i>the fruit of the lips</i>, <i>Iſ</i>. lvii. 19. and ſo, according to him, a prophet is a man that pro-
+claims and cauſes people to hear the words of reproof; and who, in common ſpeech, is called <i>pre-</i>
+<i>diger</i>{h}, or a preacher. So <i>Piſcator</i>{i} takes the word to be a-kin to {he:נבע}, and to have much the ſame
+meaning; which ſignifies to pour, or throw out, as water out of a fountain; and ſo deſigns ſuch per-
+ſons, who, with great force and energy, and in great plenty, pour out in their miniſtry things ſecret
+and divine, revealed unto them, which appertain to the glory of God, and the good of his church.
+The prophets were faithful publiſhers of the mind and will of God, made known unto them; they
+were, as <i>Kimchi</i> calls them, an eccho to the voice of God; they ſaid nothing, but what they heard
+and received from God, and that they fully and freely declared to the people; they were interpreters
+of the word of God, and taught the people both doctrine and duty. Thus the Lord ſaid to <i>Moſes</i>,
+<i>Exod</i>. vii. 1. <i>Aaron thy brother ſhall be thy prophet</i>. The <i>Targum</i> of <i>Onkelos</i> renders it, {he:יהי מתורגמנך}
+<i>ſhall be thine interpreter</i>; his ſpokeſman, inſtead of a mouth to him; rehearſe what he ſaid, and ex-
+plain it when not ſo well underſtood; <i>Aaron</i> being one that could ſpeak well, plainly and clearly;
+when <i>Moſes</i> had ſome difficulty in his ſpeech; ſee ch. iv. 10, 14, 16. and prophets in <i>Jer</i>. xxix. 15.
+are explained, in the <i>Targum</i> of <i>Jonathan</i>, by {he:מלפין} doctors or teachers; and by ſcribes, in 1 <i>Sam</i>. x.
+10. all which agrees with the meaning of the words prophets and propheſying, as they are uſed in the
+New Teſtament; where they ſignify ſuch as had gifts for the public miniſtry of the word, for the
+preaching of the goſpel, and exerciſed them, 1 <i>Cor</i>. xiv. 1, 4, 5, 6, 22, 24, 29, 31, 32. for, as the
+apoſtle ſays, ꝟ. 3. <i>he that propheſieth ſpeaketh unto men, to edification, and exhortation, and comfort</i>; yea
+praying and praiſing are called propheſying, 1 <i>Cor</i>. xi. 4. agreeable to the uſe of the word in the
+Old Teſtament. So the Lord ſaid to <i>Abimelech</i> concerning <i>Abraham, he is a prophet, and he ſhall pray</i>
+<i>for thee</i>, <i>Gen</i>. xx. 7. prayer for others being one part of a prophet's work, which the prophet <i>Jeremiah</i>
+was ſometimes forbid to do; ſee <i>Jer</i>. vii. 16. and xi. 14. and xiv. 11. and alſo the ſons of <i>Aſaph</i>, and
+others, are ſaid to propheſy with the harp, to give thanks and to praiſe the Lord, 1 <i>Chron</i>. xxv. 1, 2, 3.
+and the company of the prophets propheſying in 1 <i>Sam</i>. xix. 20. are by the <i>Targum</i> interpreted, <i>a</i>
+<i>company of ſcribes praiſing</i>; and it was no uncommon thing with perſons of this character to uſe in-
+ſtruments of muſic; and which have been thought to have been of ſervice, to diſpoſe their minds
+for the prophetic influence; ſee <i>Exod</i>. xv. 20. 1 <i>Sam</i>. x. 5, 6. but, after all, the word is frequently
+uſed of foretelling things to come, or however of declaring things, whether paſt, preſent, or to
+come, which were ſo ſecret, as could never be known nor publiſhed without a divine revelation; and
+from hence it is, that perſons ſo extraordinarily gifted, are called prophets; and ſuch were thoſe whoſe
+writings are under our preſent conſideration; for it is eaſy to obſerve, that beſides ordinary inſtructions
+and teachings, whether with reſpect to doctrine or practice, there are in them all, predictions of fu-
+ture events, which have had, for the moſt part, their certain accompliſhment already; and which is
+a proof of their being the true prophets of the Lord.
+#p
+THE firſt time we meet with the word <i>prophet</i> in ſcripture, is in <i>Gen</i>. xx. 7. where <i>Abraham</i> is
+called a prophet, as before obſerved. The learned <i>Witſius</i>{k} thinks, by it is meant no more than his
+being a <i>friend of God</i>, as he is elſewhere called, <i>Iſ</i>. xli. 8. <i>Jam</i>. ii. 23. one that was familiar with him;
+a favourite of his, whom he would not ſuffer to be wronged; and to which the <i>Pſalmiſt</i> ſeems to
+allude, when ſpeaking of his poſterity in ſtrange kingdoms, who were alſo much in the favour and
+friendſhip of God, ſays, that he reproved kings for their ſakes; <i>ſaying, touch not mine anointed, and do</i>
+<i>my prophets no harm</i>, <i>Pſ</i>. cv. 15. but, tho' this was true of <i>Abraham</i> and his ſeed, as it is of all other
+true prophets of the Lord, whom he uſes as his intimate friends, and therefore diſcloſes his ſecrets to
+them, as he did to <i>Abraham</i>, <i>Gen</i>. xviii. 17. for the Lord does nothing, but he reveals his ſecrets to
+his ſervants the prophets, <i>Amos</i> iii. 7. yet he might be called a prophet from his knowledge of future
+events, revealed to him by the Lord, which he no doubt ſpoke of to others; as of the deſtruction of
+<i>Sodom</i> and <i>Gomorrha</i>; of the Meſſiah ſpringing from his ſeed, whoſe day he is ſaid to have ſeen, and
+rejoiced at; and of his offspring ſuffering affliction in a land not theirs; and of their continuance
+there, and their deliverance from thence at a certain time; all which had their exact accompliſhment;
+#catch ſee
+#notes
+h | Comment. in Exod. vii. 1.
+i | Prolegomena in prophetas, p. 7.
+k | Miſcell. Sacr. Tom. I. l. 1. c. 1. §. 3.
+#page v f205
+#head PREFACE.
+#block a
+ſee <i>Gen</i>. xviii. 22, 23. and xxii. 18. and xv. 13, 14, 16. but tho' the word <i>prophet</i> is not expreſsly uſed
+of any before <i>Abraham</i>, yet it is a clear caſe there were prophets before his time. <i>Noah</i> was a pro-
+phet; for <i>he was warned of God of things not ſeen as yet</i>, as the author of the Epiſtle to the <i>Hebrews</i>
+ſays, ch. xi. 7. and by deeds, in preparing the ark, as well as by words, being a preacher of righte-
+ouſneſs, foretold the deſtruction of the world, by a flood; likewiſe the curſe that ſhould come on his
+grandſon <i>Canaan</i>, and his poſterity; the enlargement of <i>Japhet</i> and his offspring, and their dwelling
+in the tents of <i>Shem</i>, <i>Gen</i>. ix. 25, 26, 27. and <i>Lamech</i> his father propheſied of him, that he ſhould com-
+fort them, concerning their work, and the toil of their hands, <i>Gen</i>. v. 29. and <i>Enoch</i> the ſeventh from
+<i>Adam</i>, propheſied of the mockers and ſcoffers in the laſt days; and of the general judgment, as <i>Jude</i>
+expreſsly ſays, ꝟ. 14, 15. yea <i>Adam</i> the firſt man was a prophet; who, upon <i>Eve</i>'s being brought unto
+him, not only knew her, and for what end ſhe was preſented to him; but foretold that for the future
+<i>a man</i> would <i>leave his father and mother, and cleave to his wife, and they</i> ſhould become <i>one fleſh</i>,
+<i>Gen</i>. ii. 24. a prophecy that has been always fulfilling ever ſince; and after the times of <i>Abra-</i>
+<i>ham</i>, quite down to thoſe, whoſe books of prophecies are extant, and before us, there were many
+prophets. <i>Jacob</i> on his death-bed foretold what would befal the ſeveral tribes in future times, and
+even in the laſt days. <i>Moſes</i> was the chief of all the prophets; the <i>Jews</i> give high encomiums of him
+as ſuch; and indeed it is expreſsly ſaid of him, that there aroſe not ſince ſuch a prophet in <i>Iſrael</i>,
+with whom God ſpake face to face; and to whom the Meſſiah, the great prophet of all, was to be
+like, <i>Deut</i>. xxxiv. 10. and xviii. 15. in whoſe time the ſeventy elders, and <i>Eldad</i> and <i>Medad</i> propheſied,
+<i>Numb</i>. xi. 25, 26. <i>Job</i>, tho' not of the <i>Iſraelitiſh</i> nation, yet had a ſpirit of prophecy, and foretold
+the appearance of Chriſt on earth, and the reſurrection of the dead, ch. xix. 25, 26, 27. <i>Samuel</i> is
+placed at the head of the prophets that followed him, <i>Acts</i> iii. 24. and <i>David</i> is expreſsly called a
+prophet, <i>Acts</i> ii. 30. in whoſe days alſo <i>Nathan</i> the prophet lived, 2 <i>Sam</i>. vii. 2. and after his times
+there were <i>Ahijah</i> the <i>Shilonite, Elijah</i> and <i>Eliſha</i>, and many in their days, of whom we ſhall take
+notice hereafter; but theſe delivered their prophecies by word of mouth; there are no prophetic wri-
+tings of theirs extant, only of thoſe ſixteen before-mentioned; and who are eminently called the <i>pro-</i>
+<i>phets</i>, and are always meant in the New Teſtament, when the prophets are appealed unto; or any thing
+quoted from them; or any thing ſaid to be fulfilled that was written in them.
+#p
+NOW prophecy, from whence theſe men are chiefly denominated prophets, is, by the celebrated
+<i>Witſius</i>{l}, truly defined, “ a knowledge and manifeſtation of ſecret things, which a man knows, not
+“ from his own ſagacity, nor from the relation of others, but by an extraordinary revelation of God
+“ from heaven.” It is called knowledge, with reſpect to the prophet himſelf; and a manifeſtation
+or diſcovery, with reſpect to others, to whom it is made known. The things it is concerned with are
+ſecrets, whether they are things paſt, or preſent, or to come{m}; for a man may be denominated a pro-
+phet, from his knowledge and diſcovery of the one, as of the other; when they are ſuch things
+as his own ſagacity, and that of others, could never ſuggeſt to him; or he could never attain to
+by any means, but by a revelation from God himſelf: it was in this way that <i>Moſes</i> became acquainted
+with the creation of the world, and the order of it; the fall of our firſt parents, and the means of
+it; the univerſal deluge, and the repeopling of the world, with other things that were paſt; which no
+man could have given that regular and orderly account of from himſelf, or the relation of others,
+had not God made it known unto him. <i>Daniel</i> ſhewed himſelf a prophet, by telling <i>Nebuchadnezzar</i>
+his dream, that was paſt; as well as by the interpretation of it; ſhewing what would be the fate of
+the four monarchies: and the woman of <i>Samaria</i> perceived that Chriſt was a prophet, by his being
+able to give an account of her paſt life and behaviour. It was by a prophetic ſpirit that <i>Eliſha</i> knew
+that <i>Gehazi</i> his ſervant took gifts of <i>Naaman</i> the <i>Syrian</i>; ſo that things paſt and preſent are the ſub-
+ject of prophecy, as well as things to come; and thoſe that are future, are ſuch as are not to be
+known by any ſettled laws and courſe of nature; ſuch as the revolutions of day and night; of ſum-
+mer and winter; the ebbing and flowing of the tide; the eclipſes of the luminaries, and the return
+of comets at certain pericds; the knowledge and diſcovery of theſe is not prophecy; but it is the
+knowledge and diſcovery of things in themſelves, and with reſpect to ſecond cauſes, which are contin-
+gent and free; as the birth of perſons; the names they ſhall be called by; and the actions they ſhall
+perform; ſuch as theſe have been declared in prophecy, and have exactly come to paſs, as in the
+inſtances of <i>Joſiah, Cyrus</i>, and others.
+#catch SUCH
+#notes
+l | Miſcell. Sacr. Tom. I. l. 1. c. 2. §. 1.
+m | —Novit namque omnia vates Quæ ſint, quæ fuerint, quæ mox ventura trahantur. Virgil. Georgic. l. 4. ꝟ. 391.
+#page vi f206
+#head PREFACE.
+#block a
+#p
+SUCH kind of prophecy as this is not natural to men; it is not owing to the genius of the
+mind; or the temperament of the body; or the influence of the ſtars; but to the ſovereign will and
+pleaſure of God. <i>Maimonides</i>{n} makes a perfection of the corporal faculties, particularly the imagi-
+nation, the ſubject of which is the brain, ariſing from the good temperament, proportion, meaſure
+and humour of that member, to be requiſite to prophecy; but we ſee that men of a different genius,
+capacity, education, and manner of living, have been endowed with the ſpirit of prophecy, as <i>Iſaiah</i>
+and <i>Amos</i>: nor is this to be acquired by any means that man can make uſe of. It is true indeed,
+there were, as it ſhould ſeem, ſchools or colleges of prophets, which were very early, and continued
+long: there ſeems to have been one at the hill of God in <i>Samuel</i>'s time, where was a garriſon of the
+<i>Philiſtines</i>, where <i>Saul</i> met a company of the prophets that dwelt there; from whence probably it
+had its name, 1 <i>Sam</i>. x. 5. and there was another at <i>Naioth</i> in <i>Ramah</i>, where <i>Samuel</i> was at the head of
+them, being appointed over them, 1 <i>Sam</i>. xix. 20. and in the times of <i>Elijah</i> and <i>Eliſha</i>, there were
+of this ſort at <i>Bethel</i> and <i>Gilgal</i>, 2 <i>Kings</i> ii. 3, 5, and iv. 38. in thoſe ſchools or ſeminaries of learning,
+young men, who are called the ſons, that is, the diſciples of the prophets, were educated and trained
+up in religious exerciſes; in prayer, and ſinging praiſes to God; and were inſtructed in the knowledge
+of God and his perfections; in the knowledge of the Meſſiah, his perſon and office, ſo far as they
+were then known; they were inſtructed in the doctrines and duties of morality; and in the inſtitu-
+tions of the ceremonial law; and in all the parts of divine worſhip and ſervice: and this will ac-
+count for the number of prophets in thoſe days; the companies that <i>Saul</i> met; the hundred which
+<i>Obadiah</i> hid by fifty in a cave, after a great ſlaughter <i>Jezabel</i> had made of others; and the fifty men
+of the ſons of the prophets, that were ſent to ſeek <i>Elijah</i> after his tranſlation: now, tho' theſe are
+called the ſons and diſciples of the prophets, and prophets alſo; being by ſuch means fitted for, and
+were capable of, inſtructing the people in the common principles and duties of religion; yet they did
+not hereby attain to that kind of prophecy, we are ſpeaking of. God might indeed, and no doubt
+he ſometimes did, take out from among theſe, being ſober, religious, and truly gracious men, at leaſt,
+ſome of them, and make them prophets extraordinary; juſt as he now does, takes ſome perſons in
+our days, who are brought up in ſchools and academies, and makes them miniſters of the goſpel; tho'
+all the learning they there obtain, will not give them ſuch a character, nor qualify them for ſuch a
+work, unleſs God gives them grace and miniſterial gifts. So the Lord was pleaſed to take the apo-
+ſtle <i>Paul</i>, who was brought up at the feet of <i>Gamaliel</i>, and by his grace make him a preacher of his
+goſpel, when the other apoſtles were generally illiterate perſons; ſo ſome of theſe ſons of the pro-
+phets might be taken, and made extraordinary prophets; but not all of them; nor were all that
+were prophets, ſuch originally; for <i>Amos</i> ſays, that he was not a <i>prophet</i>, that was at the head of one
+of theſe ſchools or colleges; nor a <i>prophet's ſon</i>, a diſciple of any of them; but an <i>herdman</i>, and a
+<i>gatherer of ſycamore fruit</i>; and the Lord <i>took</i> him, as he <i>followed the flock</i>, and bid him <i>propheſy</i>,
+<i>Amos</i> vii. 14, 15. in ſhort, <i>prophecy came not in old time by the will of man</i>, 2 <i>Pet</i>. i. 21. no man could
+make himſelf a prophet, or make any other man one, at his own will and pleaſure; only the Lord,
+who, according to the counſel of his own will, determined upon, and appointed ſuch and ſuch per-
+ſons to be prophets; as he did <i>Jeremy</i>, even before he was born; and on whom, according to his ſo-
+vereign will, and when he pleaſed, he cauſed his Spirit to deſcend, move, and influence them to ſpeak
+and declare what he would have them do; or by ſome way or other conveyed unto them the know-
+ledge of what he would have them make known to others, and preſſed them by his Spirit to declare
+it; nor could they propheſy when they would themſelves, but only when it was the pleaſure of the
+Lord they ſhould.
+#p
+THERE were various ways and means by which prophecy came unto them, eſpecially by dream
+and viſion, according to <i>Numb</i>. xii. 6. <i>if there be a prophet among you, I the Lord will make myſelf known</i>
+<i>unto him in a viſion, and will ſpeak unto him in a dream. Maimonides</i>{o} ſays, that in theſe two, dream
+and viſion, all the degrees of prophecy are contained; and that there is not a third way or manner
+beſides them, tho' there are diſtinct degrees in them. Prophecy of things was ſometimes delivered to
+the prophets in viſion; whether in the day, or in the night; whether waking or ſleeping; and whe-
+ther by external appearances to the bodily ſight, or by mental repreſentations made in the fancy or
+imagination. In ſuch ways as theſe, the prophets before us had their prophecies by viſion. <i>Iſaiah</i> had
+his prophecy, which is called in general, the viſion of <i>Iſaiah</i>, which he ſaw, ch. i. 1. and particularly
+he had a viſion of the Lord on a throne, high and lifted, very magnificently deſcribed, ch. vi. 1, 2.
+So to <i>Ezekiel</i> the heavens were opened, and he ſaw the viſions of God; as the viſions of the cheru-
+#catch bim,
+#notes
+n | More Nevochim, par. 2. c. 36.
+o | Idem, ibid. & c. 43.
+#page vii f207
+#head PREFACE.
+#block a
+bim, the image of jealouſy, and others, ch. i. 1, 28. and viii. 3, 5. So <i>Daniel</i> had his viſions of the
+four beaſts; and of the ram and he-goat, <i>Darius</i> and <i>Alexander</i>, ch. vii. and viii. <i>Zechariah</i> had alſo
+ſeveral viſions; of the man on a red horſe among the myrtle-trees; of the four carpenters; of an-
+other man with a meaſuring-line; of <i>Joſhua</i> the high prieſt in filthy garments; of the golden candle-
+ſtick; of the flying roll; and of the four chariots from between two mountains; recorded in the ſix
+firſt chapters of his prophecy. Sometimes they received their prophecies in dreams; ſo <i>Jeremiah</i> had
+ſeveral evangelical prophecies in this way, ch. xxxi. 26. and <i>Daniel</i> had the prophecy of the four mo-
+narchies repreſented in a dream, ch. vii. 1. Sometimes the Lord inſtructed the prophets immediately
+from himſelf, by an inſtinct and impulſe upon their minds; and ſometimes made known his will to
+them by an angel; ſometimes by a created one, as by <i>Gabriel</i> to <i>Daniel</i>, ch. viii. 16, 17. and ix. 21.
+and ſometimes by Chriſt, the increated angel, appearing in a viſible form, as to the ſame <i>Daniel</i>, ch.
+x. 5—12. and to <i>Zechariah</i>, ch. i. 8, 9. and ii. 3, 4. And ſometimes, as they were taught by ſym-
+bolical repreſentations what ſhould be hereafter; as <i>Jeremiah</i> by an almond-tree, a boiling pot, a linen
+girdle, and two baſkets of figs; and <i>Amos</i> by graſhoppers, a plumb-line, and a baſket of ſummer-
+fruits; ſo they likewiſe conveyed the knowledge of things that would be, which were revealed unto
+them by various ſymbols alſo; as <i>Iſaiah</i> by walking naked and bare-foot; and <i>Jeremiah</i> by wearing
+yokes upon his neck; and <i>Ezekiel</i> by lying on his ſide ſuch a number of days he did, and by taking
+two ſticks and making them one in his hand: and ſometimes they communicated what was revealed
+to them by parables; as <i>Ezekiel</i> by the parables of the two eagles and vine, and of the boiling pot;
+and <i>Hoſea</i> by the parable of taking a wife of whoredoms, and children of whoredoms: but be it in
+what way ſoever the knowledge of things to come were conveyed to them, or they communicated it
+to others, it was all by divine revelation, and from the Holy Spirit of God, and as under his influ-
+ence; for <i>holy men of God ſpake as they were moved by the Holy Ghoſt</i>, 2 <i>Pet</i>. i. 21. In vain does
+<i>Maimonides</i>{p} diſtinguiſh between the gift of prophecy, the firſt degree of it, and the Holy Ghoſt, which
+he makes a lower degree of it; or between the Spirit of God, and the Holy Ghoſt: and in which he
+is confronted by another <i>Jewiſh</i> writer{q}, who makes the Holy Spirit and prophecy to be the ſame;
+for ſpeaking of the ſeveral things wanting in the ſecond temple, mentions the Holy Ghoſt; and adds,
+by way of explanation, {he:שהיא נבואה}, <i>which</i>, ſays he, <i>is prophecy</i>. And the <i>Jews</i> have a ſaying{r},
+that after the death of the latter prophets, <i>Haggai, Zechariah</i>, and <i>Malachi</i>, {he:רוח הקדש} <i>the Holy</i>
+<i>Ghoſt</i>, departed from <i>Iſrael</i>, meaning prophecy; they being the laſt prophets. Nor is any ſuch di-
+ſtinction to be ſupported by any thing that is ſaid in the ſacred writings; from the whole of which
+it appears, that all prophecy is to be aſcribed to the inſpiration and influence of the holy Spirit, or
+Spirit of God. And they were <i>holy men</i> that were moved and influenced by him; ſuch were theſe ſix-
+teen prophets, whoſe writings make ſo conſiderable a part of the oracles of God, of the canon of the
+Old Teſtament. It will not be denied, but that wicked men have ſometimes been under this divine
+afflatus, and have propheſied true things, even of the Meſſiah himſelf, which have come to paſs; as
+<i>Balaam</i>, <i>Numb</i>. xxiv. 17. and <i>Caiaphas, John</i> xi. 49—52. but ordinarily ſpeaking, the Spirit of God,
+as a Spirit of prophecy, reſted only upon pious and good men.
+#p
+NOW prophecy of this ſort eſpecially, or foretelling things to come, has always been in high
+eſteem in all nations. <i>Cicero</i>{s} ſays, “ it is an ancient opinion, handed down from times of old, and
+“ which is confirmed by the conſent of the <i>Roman</i> people, and of all nations, that there is a ſort of di-
+“ vination among men, which the <i>Greeks</i> call {grc:μαντικη}; that is, a foreſight and knowledge of future
+“ things.” We learn from <i>Clemens Alexandrinus</i>{t}, that the <i>Egyptians</i> had their prophets, who were
+in great eſteem among them; and there was one that was called an arch-prophet: and among the
+<i>Grecians</i>, he gives a long liſt of prophets, who pretended to foreknowledge, and to foretel things to
+come, and give reſponſes about them; but at the cloſe ſays, theſe were all thieves and robbers, as ſays
+the ſcripture; what they foretold being chiefly from obſervation and probabilities, and thro' the influ-
+ence of the devil, and other things: but the <i>Hebrew</i> prophets, he obſerves, were men of another ſort,
+being inſpired of God{u}. <i>Jupiter</i> had his prophets in <i>Crete</i>{w}. The apoſtle <i>Paul</i> quotes a paſſage from
+one of them, <i>Tit</i>. i. 12. <i>one of themſelves</i>, even <i>a prophet of their own ſaid, the Cretians are always liars</i>,
+&c. this was <i>Epimenides</i>, whom <i>Cicero</i>, in the book referred to, reckons along with <i>Bacchis</i>, and <i>Sy-</i>
+<i>billa Erythrea</i>, who propheſied, <i>per furorem</i>; and whom <i>Apuleius</i>{x} calls, <i>inclytum fatiloquum</i>, a famous
+fortune-teller and poet. The many and renowned oracles among the heathens are notorious: among
+#catch the
+#notes
+p | Ibid. c. 45.
+q | Baal Aruch in voce {he:כבד}, fol 75. 3.
+r | T. Bab. Sanhedrin, fol. 11. 1.
+s | De Divinatione, l. 1. ab initio.
+t | Stromat. l. 1. p. 300, 303, 305. & l. 6. p. 634.
+u | Ibid. l. 1. p. 333, 334, 335.
+w | Alex. ab Alex. Genial. Dier. l. 4. c. 17.
+x | Florida, c. 15.
+#page viii f208
+#head PREFACE.
+#block a
+the <i>Egyptians</i>, beſides the famous one of <i>Jupiter Ammon</i>, there were the oracles of <i>Hercules, Apollo</i>,
+<i>Minerva, Diana</i>, and <i>Mars</i>; and what was had in the greateſt eſteem, the oracle of <i>Latona</i>, in the
+city <i>Butus</i>: and among the <i>Grecians</i>, beſides the noted one of <i>Apollo Pythius</i> at <i>Delphos</i>; there were the
+oracles of the <i>Branchidæ</i>, or <i>Apollo Didymæus</i>, at <i>Miletus</i>; of <i>Trophonius</i> in <i>Lebadia</i>; and <i>Amphiaraus</i>
+in <i>Thebes</i>; and others at <i>Abæ</i> and <i>Dodona</i>. There were alſo the oracles of <i>Mars</i> and <i>Bacchus</i> among
+the <i>Thracians</i>; and ſeveral others among the <i>Ethiopians</i>. There was an oracle of <i>Apollo Thyrkxeus</i> at
+<i>Cyaneis</i>, upon the borders of <i>Lycia</i>; of <i>Mercury</i> at <i>Pharæ</i> in <i>Achaia</i>; of <i>Hercules Buraicus</i> at <i>Bura</i>; of
+<i>Apollo Ptous</i>, at mount <i>Ptous</i>; with others, which <i>Herodotus</i>{y}, <i>Diodorus Siculus</i>{z}, <i>Pauſanias</i>{a}, and other
+writers, make mention of. To theſe, kings and countries, cities and towns, and perſons of every rank,
+had recourſe on emergent occaſions, and when difficulties aroſe thro' war or otherwiſe; and there were
+the <i>vates</i> or prophets at theſe oracles, who gave the reſponſes, at leaſt ſecretly; and who were loaded
+with gifts and preſents, and became very rich. But above all, the <i>Sybils</i> were the moſt famous for
+their prophecies of future things, and were highly eſteemed. Well known is the ſtory of one of them,
+who offered to ſale, to <i>Tarquinius Superbus</i>, the laſt king of the <i>Romans</i>, nine books, in which were
+contained the fate of the <i>Roman</i> people; for which ſhe aſked three hundred <i>Philips</i> (a gold coin of
+<i>Philip</i> king of <i>Macedon)</i> which were then very ſcarce and valuable; but being refuſed with contempt,
+ſhe went away, and burnt three of them; and returned another day to the king, and aſked the ſame
+price, as before, for what remained; but her ſecond offer being rejected, ſhe burnt three more; and
+came a third time, and received for the remaining three, the whole ſum ſhe aſked for them all:
+theſe were put into a ſtone-cheſt in the Capitol at <i>Rome</i>, where they were firſt under the care of two men,
+afterwards ten, then fifteen; and which came at laſt to forty, ſome ſay ſixty; and were burnt with
+the Capitol, in the times of <i>Auguſtus Cæſar</i>; who ſent men into various countries afterwards, to gather
+up all the verſes of the <i>Sybils</i> that could be come at; and being examined, laid them up in the tem-
+ple of <i>Apollo</i>; and theſe were burnt alſo with <i>Rome</i> by <i>Stilico</i>{b}; ſo that thoſe which are now publiſhed
+under their name, cannot be the work of the ancient <i>Sybils</i>: and indeed, they ſeem to be the pious
+frauds of ſome chriſtians, to the diſgrace of chriſtianity, which needs no ſuch methods to ſup-
+port it.
+#p
+NOW, if ſuch prophecies as theſe, which were all impoſture and deceit, and the work of ſatan,
+and of thoſe under his influence, were ſo highly valued, and had in ſuch eſteem, what a precious trea-
+ſure ſhould we reckon the books of the divine prophets! we have a <i>more ſure word of prophecy</i> in-
+deed, to which we do well to have reſpect, as to a light that ſhines in a dark place. The writings
+of the prophets, are the ſcriptures which our Lord chiefly had in view, when he directed his hearers
+to ſearch into them, for teſtimonies concerning him; and it was out of theſe principally, that he ex-
+pounded to his diſciples, after his reſurrection, the things relating to himſelf: it was from hence the
+apoſtles fetched their proofs of the perſon, office, and grace of Chriſt, in their miniſtry; particularly
+the apoſtle <i>Paul</i>: and it was by theſe the noble <i>Bereans</i> were concluded, whether the things preached
+by him were ſo or no. Theſe are the propheſyings we are not to deſpiſe, but entertain the higheſt
+eſteem of. And there are many things which may invite us to read and ſtudy them; as the divine
+inſpiration of them; the certain accompliſhment of many already, from whence we may be ſure of the
+reſt; the vaſt extent of them, reaching to many kingdoms, nations, and ſtates, in all ages, to the
+end of the world; the many uſeful inſtructions contained in them, with reſpect to our duty both to
+God and man; the many excellent doctrines of grace they bear teſtimony to; and eſpecially our
+Lord Jeſus Chriſt, being the principal ſubject, ſcope, and center of them. Theſe are a principal
+part of <i>all ſcripture given by inſpiration of God</i>, and are eminently uſeful for <i>doctrine, for reproof, for</i>
+<i>correction, and inſtruction in righteouſneſs</i>; their agreement with each other, tho' delivered <i>at ſundry times</i>,
+and <i>in divers manners</i>; the ſublimity and majeſty of their ſtile; the holy precepts, and holy doctrines,
+contained in them; and the holy lives, and godly ſimplicity, of thoſe to whom, and by whom, they
+were communicated; and eſpecially, the certain, preciſe, and exact fulfilment of ſuch a vaſt number
+of them, put it out of all doubt that they are of God; for who but the omniſcient God, that fore-
+knows and foreſees all things, could have revealed to men, with ſuch clearneſs and exactneſs, things
+ſo very remote and contingent, as many of them were? and from which we may conclude, the ſure
+and certain fulfilment of what are yet to come, and which are every day fulfilling; and we may
+hope, that in a ſhort time, they will open to our view yet more and more. Theſe prophecies not
+#catch only
+#notes
+y | Clio, ſive l. 1. c. 46. & Euterpe, ſive l. 2. c. 52, 54, 83, 139, 152, 155. & Polymnia, ſive l. 7. c. 76, 111. & Urania, ſive l. 8. c. 134.
+z | Bibliothec. l. 2. p. 102. & l. 3. p. 206.
+a | Achaia, ſive l. 7. p. 440, 449. Bœotia, ſive l. 9. p. 576.
+b | Servius in Virgil. Æneid. l. 6. p. 999, 1000. Alex. ab Alex. Genial. Dier. l. 3. c. 16. Vid. Fabritii Bibl. Græc. l. 1. c. 31. §. 1, 2, 8, 9, 10.
+#page ix f209
+#head PREFACE.
+#block a
+only have reſpect to various kingdoms and nations then in being and flouriſhing, when they were given
+out, and ſhew for what ſins, and by what means, they would come to deſtruction, which are now
+no more; as the <i>Egyptians, Aſſyrians, Babylonians, Moabites, Edomites, Ammonites</i>, and <i>Philiſtines</i>, and
+others; but they have in a peculiar manner a regard to the people of the <i>Jews</i>; predict their cap-
+tivity in <i>Babylon</i>, and their deliverance from thence; their after-ſufferings under <i>Antiochus Epiphanes</i>,
+in the times of the <i>Maccabees</i>; their ſtate and condition before, and at the coming of Chriſt; their
+deſtruction by the <i>Romans</i>; their diſperſion throughout the nations of the world; and their conver-
+ſion in the latter day: and they not only deſcribe the ſeveral monarchies that have been, the <i>Baby-</i>
+<i>lonian, Perſian, Grecian</i>, and <i>Roman</i>, and ſettle the ſeveral fates of them, but plainly point at the fall
+of the <i>Ottoman</i> empire; the riſe and ruin of antichriſt, and all the antichriſtian ſtates; and foretell
+things that ſhall be to the end of the world. The duties of religion they inculcate; the exhortations,
+cautions and reproofs they abound with, cannot fail of being uſeful, for the direction and improve-
+ment of every good man in his life and converſation, that ſeriouſly conſiders them; and every evan-
+gelic truth is to be illuſtrated and confirmed by them, particularly the great doctrines of juſtification
+by the righteouſneſs of Chriſt, and pardon thro' him, and eternal life and ſalvation by him; for the
+righteouſneſs of God, which is revealed in the goſpel from faith to faith, tho' it is without the law,
+yet it is <i>witneſſed to by the law and prophets</i>; and this teſtimony they all bear, that <i>through the name</i> of
+Chriſt, <i>whoever believes in him ſhall receive the remiſſion of ſins</i>, <i>Rom</i>. iii. 21. <i>Acts</i> x. 43. and indeed, the
+apoſtle <i>Paul</i> aſſures us, that he ſaid <i>none other things</i>, throughout his miniſtry, <i>than what Moſes and the</i>
+<i>prophets did ſay ſhould come</i>; namely, ſuch as reſpect the ſufferings, death, and reſurrection of Chriſt;
+for into theſe two things may the diſtribution be made, of what the Spirit of God in the prophets teſti-
+fied before-hand, even <i>the ſufferings of Chriſt, and the glory that ſhould follow</i>. Jeſus of <i>Nazareth</i>, the
+true Meſſiah, is he of whom <i>Moſes in the law, and the prophets did write</i>; he, in his perſon, office, and
+grace, is the ſum and ſubſtance of theſe writings; ſee <i>Acts</i> xxvi. 22, 23. 1 <i>Pet</i>. i. 10, 11. <i>John</i> i. 45.
+And the <i>Jews</i>{c} themſelves ſay, that the prophets propheſied not, but of the days of the Meſſiah, and
+of redemption and ſalvation by him; with which agrees what <i>Zechariah</i> ſays, that he was ſpoken of <i>by</i>
+<i>the mouth of the holy prophets</i> which <i>have been ſince the world began, Luke</i> i. 70. With what pleaſure
+muſt a man, to whom Chriſt is precious, read thoſe ſacred pages, where in one place he'll obſerve him
+to be ſpoken of as the mighty God, the everlaſting Father, and prince of peace; and in the ſame
+place, as the child to be born, and the ſon given; and in another, he'll read of his wonderful and
+myſterious incarnation of a virgin. One prophet points out the place by name, where he was to have
+his birth, <i>Bethlehem Ephratah</i>; and another where his converſation would chiefly be, <i>Galilee</i> of the
+<i>Gentiles</i>; and another deſcribes his public entry into <i>Jeruſalem</i>, as riding upon an aſs, upon a colt the
+fole of an aſs, meek and lowly, and having ſalvation. Some of theſe prophecies repreſent him as
+mean and deſpicable; as a man of ſorrows, and acquainted with griefs; as ſmitten and ſtricken for the
+ſins of his people; as cut off, but not for himſelf; as pouring out his ſoul unto death, and being
+numbered among the tranſgreſſors; and as having his grave made with the wicked, and with the rich
+in his death: and others repreſent him, as to riſe on the third day; and as triumphing over death
+and the grave, and redeeming his people from them, and from all their ſins; and as the Lord their
+righteouſneſs, by whom they ſhould be ſaved, and under whom they ſhould dwell ſafely: and it ſeems
+no very difficult taſk, by joining at leaſt the book of <i>Pſalms</i> with the prophets, to extract out of
+them a narrative of the perſon, character, birth, life, actions, ſufferings, and death of Chriſt; his
+burial, reſurrection, aſcenſion, and ſeſſion at the right-hand of God, and ſecond coming to judg-
+ment. Something of this kind I attempted to do many years ago, in a Treatiſe, entitled, “ The
+“ prophecies of the Old Teſtament reſpecting the Meſſiah conſidered, and proved to be literally
+“ fulfilled in Jeſus;” this was wrote in anſwer to the author of <i>A diſcourſe of the grounds and rea-</i>
+<i>ſons of the chriſtian religion</i>, &c. and of <i>The ſcheme of literal prophecy conſidered</i>, &c. who is generally
+known to be <i>Anthony Collins</i>, Eſq; which occaſioned a famous controverſy on this ſubject, and brought
+out many excellent defences of the chriſtian religion. The very learned <i>Fabritius</i> of <i>Hamburgh</i>, has
+given a liſt of the writers in that controverſy, for or againſt, ſo far as he had knowledge of them,
+and which is pretty extenſive, in a volume he ſince publiſhed in favour of the truth of chriſtianity,
+called, <i>Salutaris lux evangelii</i>, &c{d}. The crafty author of the <i>Grounds</i>, &c. and <i>of literal prophecy</i>,
+&c. plainly ſaw that chriſtianity was founded on prophecy; at leaſt that this was, tho' not the only,
+yet a principal proof and evidence of it; which he endeavoured to undermine and remove, by ſhew-
+ing that the prophecies had another meaning, and did not reſpect a Meſſiah, and much leſs our Jeſus,
+and were miſapplied by the writers of the New Teſtament; but the contrary has been fully made to
+#catch appear,
+#notes
+c | T. Bab. Sanhedrin, fol. 99. 1.
+d | P. 172—180.
+#page x f210
+#head PREFACE.
+#block a
+appear, and the prophecies to be a glorious confirmation of the truth of divine revelation, and which
+is a continual and increaſing one; for, as Dr. <i>Newton</i>{e} of late moſt truly obſerves, “ this is one great
+“ excellency of the evidence drawn from prophecy for the truth of revelation, that it is a <i>growing</i>
+“ evidence; and the more prophecies are fulfilled, the more teſtimonies there are, and confirmations
+“ of the truth and certainty of divine revelation.”
+#p
+IT muſt be owned, that there are ſome things in the prophets difficult and hard to be underſtood;
+but the knowledge, ſenſe, and meaning of them, are in a good meaſure attainable by prayer, medita-
+tion and reading, and by comparing ſcripture with ſcripture, eſpecially with the writings of the New
+Teſtament, and particularly the book of the <i>Revelation</i>; and there are ſome general rules, which, if
+attended to, will greatly facilitate the underſtanding of them. The learned <i>Vitringa</i>, in his <i>Typus</i>
+<i>Doctrinæ Propheticæ</i>, has laid down ſeveral rules or canons, very uſeful and helpful in inveſtigating
+the true ſenſe of the prophets; which I ſhall not think it too much labour to tranſcribe; and are as
+follow: 1. In all interpretation of prophecies, care and pains muſt be taken, and means uſed, in the
+firſt place, that the ſubject of the prophecy may be truly known; whether the prophet ſpeaks of him-
+ſelf, or of others; and whether of things in his own time, or of things to come; and of theſe,
+whether he ſpeaks of them properly and literally, or improperly and figuratively; ſee <i>Acts</i> viii. 34.—
+2. That we may come to an accurate and diſtinct knowledge of the ſubject, we ſhould diligently at-
+tend to all the attributes and characters which are applied to that ſubject in the prophecy: for, if the
+ſubject is not mentioned by name, it may be found out by the characteriſtics of it; ſuch are many of
+the predictions concerning Chriſt; and if it is expreſsly named, it ſhould be enquired, whether it is to
+be taken properly or myſtically; or partly properly, and partly myſtically; as when any one by name
+is ſpoken of, as a type of the Meſſiah.— 3. From the literal ſenſe of the ſubject, when called by its
+own proper name, we muſt never depart; if all the attributes, or the more remarkable, noted and
+principal ones, agree with the ſubject of the prophecy, this rule is of conſiderable uſe in the prophecies
+concerning <i>Iſrael, Judah, Babylon, Egypt, Tyre</i>, and others.— 4. If the attributes by no means agree
+with the ſubject expreſſed in prophecy by its own name, we muſt think of another ſubject anſwerable
+to it, which is myſtically called by this name, becauſe of the agreement between the type and the
+antitype; examples of this are in <i>Edom</i>, <i>Iſ</i>. lxiii. 1. in <i>David</i>, <i>Jer</i>. xxx. 20. <i>Ezek</i>. xxxiv. 23, 24. in
+<i>Elijah</i>, <i>Mal</i>. iv. 5.— 5. If, in prophecies, the ſubject is treated of under its expreſs name, ſo that it
+will bear both the proper and myſtical interpretation; and the attributes of the prophetic diſcourſe
+are ſuch, that ſome of them more rightly agree with the ſubject myſtically taken; and others are more
+rightly predicated of it, in a literal and grammatic ſenſe; we muſt take the ſubject of the prophecy
+not to be ſimple, but complex; and that the prophet, being acted and illuminated by the Spirit, ſo
+ſpeaks, as that he would be underſtood of both; and the reader is to be adviſed of the myſtical or
+allegorical ſenſe, as wrapped up in the literal ſenſe: thus, in many of the prophecies concerning
+<i>Egypt, Babylon, Tyre</i>, and <i>Edom</i>, there are ſuch auguſt and magnificent things, which, if properly
+taken, will admit but of a very poor and barren expoſition; and therefore it muſt be preſumed, that
+the Holy Ghoſt deſigned ſomething more, and to lead our minds to ſpiritual <i>Egypt</i>, &c. and ſo ſome-
+times, ſuch grand things are ſaid of the people of the <i>Jews</i> returning from the <i>Babyloniſh</i> captivity,
+and of ſuch bleſſings beſtowed upon them, as neceſſarily oblige us to look out for a further accom-
+pliſhment in redemption by Chriſt, and the ſpiritual bleſſings of grace beſtowed upon the people of
+God under the goſpel-diſpenſation; ſpecimens of which may be ſeen in <i>Iſ</i>. lii. 1, 2, 3. <i>Jer</i>. iii. 14, 15,
+16.— 6. In continued prophecies, which are not diſtinguiſhed one from another by titles or inſcriptions,
+we ſhould carefully attend both to the beginning and end of the prophetic ſermons; both to the epo-
+cha of the time in which the ſcene of the prophetic viſion is fixed, and the terminus in which it ends;
+the former of theſe eſpecially has its uſe in the ſermons of <i>Iſaiah</i>, which follow the <i>fortieth</i> chapter
+of that book.— 7. It is probable, that thoſe prophecies, whoſe <i>terminus a quo</i> demonſtrates the begin-
+ning of the time of Chriſt's kingdom, and the <i>terminus ad quem</i> the end of that time, give a narration
+of the chief things that ſhall befal the church in a continued ſeries, unleſs any thing hinders, which
+obliges us to go back to former times. The interpretation of the prophecy of <i>Iſaiah</i>, from ch. liv.
+1. to ch. lx. 22. depends on this foundation. The beginning of this prophecy, without all doubt,
+is to be applied to the beginning of the kingdom of Chriſt: the term or end falls upon the moſt
+flouriſhing ſtate of that kingdom, which is to follow the converſion of the <i>Jewiſh</i> nation, and the vin-
+dication of the afflicted church; of which <i>Iſ</i>. lix. 19, 20, 21. which flouriſhing ſtate of the kingdom
+of Chriſt, is deſcribed throughout the whole <i>ſixtieth</i> chapter. It is very likely therefore, that what is
+intermediate, treats of the affairs or fates of both terms.— 8. Yet it is to be obſerved, that ſome pro-
+#catch phecies,
+#notes
+e | Diſſertations on the prophecies, &c. p. 6.
+#page xi f211
+#head PREFACE.
+#block a
+phecies, whoſe context is continued, admit of reſumptions, repetitions of ſayings, and retrograde leaps
+and ſkips, or ſcattered or detached pieces, belonging to ſuperior times, which are inſerted into the con-
+text, for the ſake of illuſtrating this or that part of the prophecy; examples of which are in <i>Zech</i>. xiii.
+7. and in <i>Iſ</i>. ch. xl. xli. xlii.— 9. To theſe alſo may be rightly referred the excurſions and digreſſions,
+in which the prophets, whilſt they really have before their eyes ſome object of more remote time, ſud-
+denly leave it, and by way of excurſion turn themſelves to men of their own time, or the next; that
+from the ſubject of their prophecy, they may admoniſh, exhort, and convince them; which when
+they have done, they reſume the thread of their prophecy; an inſtance of which is in <i>Joel</i> iii. from
+ꝟ. 4. to ꝟ. 9.— 10. That interpretation of the word of God, and eſpecially of the prophecies, is to
+be accounted the beſt, which attends to, purſues, and demonſtrates the greateſt emphaſis of the ora-
+tion or ſpeech, and the wiſdom of the Holy Ghoſt; a good and ſure rule, and yet to be applied pru-
+dently to the ſubject-context of the prophecy.— 11. A ſure key for the interpretation of prophecy is,
+a true underſtanding of Chriſt Jeſus, and of righteouſneſs to be procured by him for the church, and
+of the ſpiritual kingdom to be founded by him in the world; according to that of the apoſtle, <i>Rom</i>.
+xii. 6. <i>let us propheſy according to the proportion</i> or <i>analogy of faith</i>; for the prophets propheſied chiefly
+of the Meſſiah and his kingdom, and of the times and prerogatives of it.— 12. Wherefore, when
+there is a twofold method of interpreting prophecies, the one barren, the other liberal; of which,
+thoſe that follow that, with difficulty, and more rarely, find Chriſt Jeſus and his kingdom; and thoſe
+who adopt this, more frequently find Chriſt, and things that belong to him: it ſeems not to be
+doubted of, but the latter is to be preferred to the former. This is a rule of great uſe and profit;
+certainly the Spirit, which was in the prophets, either is not Chriſt's, or he directly ſpeaks of Chriſt;
+if he ſpeaks directly and clearly of Chriſt, it is the buſineſs of a good interpreter, firſt indeed to ſeek
+diligently after Chriſt in the prophetic word; then, if occaſion favours, to demonſtrate it; but never
+to ſhun any opportunity, when it offers itſelf, but willingly take it.— 13. Since it is not only probable,
+but certain, that there are in the prophetic part of the word, diſtinct delineations of the whole counſel
+of God, interpreters act rightly, who in prophecies, which, 'tis plain, treat of the kingdom of Chriſt,
+and the affairs of it, induſtriouſly attend to the events of the church of Chriſt, known from hiſtory,
+and produce them from the ſame; ſo that it is done without offering any violence to the ſcripture; ſince
+God does nothing but he reveals his ſecret to his ſervants the prophets, <i>Amos</i> iii. 7.— 14. The inter-
+pretation of the word of prophecy made by Chriſt, and by the apoſtles, and by the Holy Ghoſt, in
+the <i>Revelation</i>, is a rule and key of rightly explaining the prophecies which they have touched upon;
+who can doubt of this? ſince every one is the beſt interpreter of his own words; ſo it ſhould be
+thought that the Holy Ghoſt, in more recent prophecies, alludes to ancient ones; yea, often uſes the
+ſame words, phraſes and images, and the like, which he did formerly; deſigning thereby, to lead us
+by the hand to the true underſtanding of thoſe oracles.— 15. Whatſoever excellently, gloriouſly, em-
+phatically, characteriſtically, is predicted of ſome certain perſon, not called by his own name, in the
+prophecies, or in the pſalms, ſo that the ſingular predicates can be demonſtrated in no ſingular ſubject
+of that or any other time, it muſt be taken as ſaid, and predicted of the Meſſiah. This rule will
+deceive no man.— 16. In prophecies, which treat of Chriſt and his kingdom, that ſenſe is the beſt,
+which is the moſt ſpiritual. This canon hath a certain and eaſy demonſtration; for the kingdom of
+Chriſt is no other foretold in prophecies, than it is manifeſt in time; but that is not of this world, it
+is ſpiritual, <i>John</i> xviii. 36. <i>Rom</i>. xiv. 17. therefore no interpretation is of avail, none is right and
+good, which underſtands thoſe things corporally, which are predicated of a thing ſpiritual; for the
+attributes and predicates of a ſpiritual thing are ſpiritual.— 17. In prophecies, in ſome places prudently
+to be diſtinguiſhed, there obtains an {grc:υστερον πρότερον}?; ſo that on which we muſt dwell, ſhould be put in
+the laſt place, that it may be carried on without interruption to the end.— 18. The writers of the
+New Teſtament, in confirmation of their doctrines from the prophetic writings, oftentimes borrow
+words from one prophet, and take the thing from another.— 19. In things future, we muſt not in-
+dulge our conjectures, but as it becomes the faith and modeſty of chriſtians; what are indefinitely
+ſaid, and not determined by parallel prophecies, we muſt reckon that God wills thoſe things ſhould
+be put in his own power, as to mode, perſons, times, places, and ſpecies.
+#p
+NOW, how far the following Expoſition of the prophets comports with theſe canons and rules,
+muſt be left to the judgment of the intelligent reader. I am very ſenſible, that beſides the ſpiritual
+means before-mentioned, of prayer, meditation, and comparing ſcripture with ſcripture, there are
+other things requiſite to the right interpretation of prophecies; as knowledge of the language in which
+the prophets wrote, and of its ſiſter dialects; the <i>Arabic, Syriac</i>, and <i>Chaldee</i>; as well as of hiſtory,
+philoſophy, geography, geometry, chronology, &c. in conſideration of all which, I have ſometimes
+#catch been
+#page xii f212
+#head PREFACE.
+#block a
+been fearful I have undertaken a work I am not equal to; however, being engaged in it, with what
+aſſiſtance I have obtained, I have done as well as I could, and hope it will be candidly received.
+#p
+I greatly regret the learned <i>Vitringa</i>'s large and excellent commentary on <i>Iſaiah</i> not falling into my
+hands ſooner; I had finiſhed my expoſition of that prophet, before I had the favour of ſeeing his;
+however, before mine went to the preſs, I obtained a copy of his; and have been able to make ſome
+references to it, eſpecially to his verſion; and have extracted ſome few things from it, and improved
+ſome paſſages of mine by it; and, upon the whole, think myſelf happy, that I agree with ſo great a
+man, in ſo many things I do, when unknown to me; and had I been more early acquainted with him,
+I ſhould not have thought fit to have followed him in <i>all</i> things; but in many ſhould have ſteered
+the courſe I have taken; tho' his commentary muſt be allowed to be the beſt that is written on that
+prophecy.
+#p
+<i>POOL</i>'s <i>Synopſis Criticorum</i>, I expected great advantage from, with reſpect to the various verſions
+and tranſlations. I thought I ſhould have had no more trouble than to have ſelected from thence ſuch
+of them as I ſhould judge would be of moſt uſe in the interpretation of paſſages; but the quota-
+tions of them in that work are ſo blended together, or included in ſo many parentheſes, that it is very
+difficult, if poſſible, to diſtinguiſh and aſſign them to their proper authors; ſo that I ſoon found, I
+ſhould be led into many miſtakes, if I truſted to that collection; and therefore was obliged to have
+recourſe to the verſions and tranſlations themſelves, which has been no ſmall fatigue unto me; not
+but that that performance has been uſeful and beneficial on more accounts than one; and I cannot but
+wonder, that ſo learned and laborious a work, ſhould be ſo much neglected, as it ſeems to be, by ſuch
+who are ſtudious of the ſacred writings.
+#p
+IN the preface to my Expoſition of the New Teſtament, I have given an account of the <i>Jewiſh</i>
+writings quoted and referred to in that work; and therefore ſuch of them as are made uſe of in this,
+I have no need to ſay much concerning, eſpecially the <i>Talmud</i> and <i>Targums</i>, which are there largely
+treated of. The former of theſe is but ſparingly made uſe of in this work. In the Expoſition of
+the New Teſtament, I conſulted that, and other <i>Jewiſh</i> writings, purely for the ſake of phraſeology,
+rites, cuſtoms, and ceremonies, which might ſerve to illuſtrate any part of it, or paſſages in it; but
+in this I have had chiefly to do with it, only for the interpretation of ſcripture itſelf; but the ſenſe it
+gives of it, is for the moſt part ſo foreign, barren, and impertinent, that it has furniſhed me with very
+little of any avail or worth; only this I obſerve, that the ſcriptures are quoted in it with ſcarce any
+variation, if any at all, from the preſent copy of the <i>Hebrew</i> text in common uſe; which is no in-
+conſiderable proof of the antiquity of it; for, tho' according to <i>Buxtorf</i>{f}, the <i>Jeruſalem Talmud</i> was not
+finiſhed until the year of Chriſt 230; and the <i>Babylonian Talmud</i>, not till the year 500{g}; yet both
+conſiſt of reaſonings, diſputations, and deciſions on paſſages of ſcripture, quoted by men that lived
+in and about the times of Chriſt, or quickly after, and even of ſome before; and give their ſenſe, and
+not the ſenſe of the compilers of them; and, I ſuppoſe, no copy or manuſcript can be produced of
+an earlier date; and which ſhows the <i>Jews</i>, however blind and ignorant they be in the underſtanding
+of the Old Teſtament; a veil being over their hearts in the reading of it, as the apoſtle ſays{h}; yet
+the oracles of God being committed to them, as the ſame inſpired writer obſerves{i}, they have been
+faithful keepers of them; and we are much indebted to the <i>Maſorites</i>, for the ſtrict care they have
+taken to preſerve the whole intire and incorrupt, both with reſpect to words, letters and points; and
+here I can't forbear tranſcribing a paſſage from the celebrated <i>Vitringa</i>, in his preface to the reader,
+before the firſt volume of his commentary on <i>Iſaiah</i>: “ I am verily of opinion (ſays he) that no
+“ mortal man, tho' ever ſo well verſed in the <i>Hebrew</i> language, has ſuch ſharpneſs of wit, ſkill, and
+“ quickneſs of underſtanding, as that he could give the true genuine ſenſe of our prophet <i>(Iſaiah)</i>
+“ in very many places; unleſs the reading of the ancient ſynagogue had been preſerved by tradition
+“ in the ſchools of the <i>Hebrews</i>, as we have it now expreſſed by the <i>Maſoretic</i> points; whoſe ſtudy
+“ and labour therefore no man can ſufficiently commend; for what pleaſure we take in this delight-
+“ ful garden, we owe it to them, men ſo learned, and very judicious. An inſtance of this we have
+“ in the <i>Greek</i> interpreter of <i>Alexandria</i>, who came forth under the name, and in the number of the
+“ <i>Septuagint</i>; who being unacquainted with the <i>Jeruſalem</i> reading, has very often, by his unhappy
+“ and unlearned verſion, ſo deformed the prophet's diſcourſe, in the more obſcure places, that you
+“ can't know <i>Iſaiah</i> again in <i>Iſaiah</i>”.
+#catch THE
+#notes
+f | Biblioth. Rab. p. 425.
+g | So Ganz, Tzemach David, par. 1. fol. 31. 2. & 33. 1, 2. & 34. 1.
+h | 2 Cor. iii. 14, 15.
+i | Rom. iii. 2.
+#page xiii f213
+#head PREFACE.
+#block a
+#p
+THE <i>Targum</i> on the prophets, tho' it is uncertain with ſome chriſtian writers, who he was that
+wrote it, and in what age he lived; yet the <i>Jews</i> unanimouſly aſcribe it to <i>Jonathan Ben Uzziel</i>{k}; who
+lived and wrote about the times of Chriſt: of him I have given an account in the preface to my Ex-
+poſition of the New Teſtament, to which I refer the reader; only would obſerve, that this paraphraſe
+of his is free from the fables and traditionary ſenſes, with which that upon the pentateuch abounds,
+which is falſly aſcribed to him; that he interprets many paſſages concerning the Meſſiah, which truly
+belong to him, and may be improved againſt the <i>Jews</i>; that he is very happy in a multitude of
+places, in explaining figurative phraſes and expreſſions; and may very well be thought to tranſmit to
+us the ſenſe of the ancient ſynagogue in many things. <i>Vitringa</i>, in the place juſt now referred to,
+calls him, <i>a learned man</i>. There is no <i>Targum</i> on the book of <i>Daniel</i>, great part of that being written
+in the <i>Chaldean</i> language; and the book of <i>Lamentations</i> not being placed among the prophets by the
+<i>Jews</i>, is paraphraſed not by <i>Jonathan</i>, but by another; but, by whom, is not certain. The <i>Jews</i>
+themſelves are at a loſs about the author of the paraphraſe of that book, and the reſt of the <i>Megillot</i>,
+<i>Ruth, Eſther, Canticles</i>, and <i>Eccleſiaſtes</i>. It is wrote in the <i>Jeruſalem</i> dialect, and abounds with <i>Tal-</i>
+<i>mudic</i> fables, and is the laſt of the <i>Targums</i>: in it mention is made of places, as of <i>Conſtantinople</i>, and
+others; which ſhew it to be of later date than the reſt.
+#p
+THE <i>Jewiſh</i> commentators I have moſt frequently made mention of in this Expoſition, are,
+<i>Jarchi, Aben Ezra</i>, and <i>Kimchi</i>; and ſince they are writers whoſe names the <i>Engliſh</i> reader is not much
+uſed to, I ſhall give ſome ſhort account of them. They all lived in the <i>twelfth</i> century: <i>R. Solo-</i>
+<i>mon Jarchi</i>, as he is commonly called, and by abbreviation <i>Raſhi</i>; tho' his true name was <i>R. Solomon</i>
+<i>Ben Iſaack</i>, was born in <i>France</i>; hence he uſes many <i>French</i> words in his writings. The <i>Jews</i> extol
+him very highly; they ſay, there never roſe up one in the kingdom of <i>France</i> like him{l}; he wrote
+commentaries on the whole Bible. His ſtile is ſomewhat obſcure, having a conciſe way of writing,
+and uſing many exotic words; and being converſant with the <i>Talmud</i>, frequently goes according to
+that, and indulges too much to fable; tho' there are many things in him aſſiſting and uſeful. <i>Lyra</i>
+frequently makes mention of him, and follows him in many places in his Expoſition of the Bible.
+<i>Aben Ezra</i> muſt be allowed to be a much better writer, and has obtained with the <i>Jews</i> the name of
+{he:חכם} <i>the wiſe</i>; he was a native of <i>Toledo</i> in <i>Spain</i>; he lived ſome time in the city of <i>Rhodes</i>, where
+he finiſhed his commentary on <i>Daniel</i>, in the year 4916; that is, in the year of Chriſt 1157; from
+whence it appears, that he lived in the middle of the <i>twelfth</i> century. He wrote upon the whole Bible;
+and father <i>Simon</i> ſays{m}, no man among the <i>Jews</i> ever interpreted ſcripture ſo literally, and ſo wiſely;
+he was well ſkilled in the <i>Arabic</i> language, as appears by his frequent uſe of it in his commentaries,
+by which he interprets many paſſages of ſcripture; he was a very great grammarian, aſtronomer, phi-
+loſopher, poet, and phyſician; and wrote various things in each ſcience. <i>R. David Kimchi</i> lived in the
+ſame century; and was the ſon of <i>R. Joſeph Kimchi</i>, a <i>Spaniard</i> alſo; whoſe interpretation of ſcripture
+his ſon often makes mention of in his commentaries. He had a brother named <i>Moſes</i>, a very great
+<i>grammarian</i>, as he himſelf was; which two brothers are reckoned the principal of that ſort among the
+<i>Jews. David</i> wrote on the greateſt part of the Bible, in a clear ſtile; free from every thing of the
+fabulous kind; and very happy, for the moſt part, in his ſenſe of ſcripture. The <i>Jews</i>{n} have a ſaying
+of him, that <i>Kimchi</i>'s meal, alluding to his name, is fine flour; and there is no bran in his words.
+<i>Vatablus</i> often quotes him, by this deſcriptive title only, <i>doctus inter Hebræos</i>, the learned <i>Jew</i>. I have
+made but very little uſe of <i>Abarbinel</i>, a <i>Portugueſe Jew</i>, of the <i>fifteenth</i> century; ſince he only, or
+for the moſt part, collects the ſenſes of others, particularly of the above; and rejects better ſenſes than
+he ſubſtitutes in their room. The author I ſometimes mention by the name of <i>Ben Melech</i>, is <i>R. So-</i>
+<i>lomon Ben Melech</i>, a <i>Spaniſh Jew</i>, who lived in the <i>ſixteenth</i> century; he wrote a commentary on the
+whole Old Teſtament, a literal and grammatical one, collected from the beſt interpreters among the
+<i>Jews</i>, eſpecially <i>David Kimchi</i>, of whom he is a ſtrict and cloſe follower; his work being taken very
+much out of his commentaries, grammar, and lexicon.
+#p
+THE <i>Jews</i> have a common and frequent ſaying{o}, as has been before obſerved, that from the time
+the latter prophets died, <i>Haggai, Zechariah</i>, and <i>Malachi</i>, the Holy Ghoſt removed from <i>Iſrael</i>; that
+is, as a ſpirit of prophecy; they being the laſt of the prophets in the canon of the Old Teſtament;
+for tho' our Lord ſays, <i>the law and</i> the prophets were until <i>John, Luke</i> xvi. 16. His meaning is not,
+that there were prophets in a ſucceſſion down to his time; only that until his time, the writings of the
+#catch law
+#notes
+k | T. Bab. Megilla, fol. 3. 1.
+l | Shalſhelet Hakabala, fol. 37. 2.
+m | Hiſt. Critic. l. 3. c. 5. p. 18.
+n | Vid. Wolfii Biblioth. Hebr. vol. i. p. 299.
+o | T. Bab. Yoma, fol. 9. 2. Sota, fol. 48. 2. & Sanhedrin, fol. 11. 1.
+#page xiv f214
+#head PREFACE.
+#block a
+law and the prophets were the only ones the <i>Jews</i> had; for certain it is, that after <i>Malachi</i>, to the
+times of <i>John</i>, there aroſe none under the character of prophets; hence, in the lxxivth <i>Pſalm</i>, which
+ſeems to be penned either about, or at leaſt on occaſion of, or however has reſpect unto the times of
+the <i>Maccabees</i>, in ꝟ. 9. it is complained of by the people of God, we <i>ſee not our ſigns; there is no more</i>
+<i>any prophet; neither is there among us any that knoweth how long</i>; which was matter of concern unto
+them; prophets and prophecy from the Lord being accounted a ſpecial and peculiar favour; but when
+this favour was withdrawn, that either there were no prophets, or no viſion ſeen by them, it was a
+token of ſad and melancholy times; hence <i>Jeremiah</i> laments the ſtate of the church in captivity, after
+this manner, <i>the law is no more</i>, her <i>prophets alſo find no viſion from the Lord</i>, <i>Lam</i>. ii. 9. and this is
+threatened as a ſore evil to the people of the <i>Jews</i>, that the time ſhould come when they ſhould ſeek
+a <i>viſion of the prophet</i>, but <i>the law</i> ſhould <i>periſh from the prieſt, and counſel from the ancients</i>, <i>Ezek</i>. vii.
+26. but then we are not to underſtand this, as tho' prophecy entirely ceaſed in <i>Malachi</i>, and never
+revived more; for <i>John</i> the <i>Baptiſt</i> is expreſsly called the <i>prophet of the higheſt</i>, yea <i>more than a pro-</i>
+<i>phet</i>; and it is ſaid, that <i>among thoſe that are born of women, there is not a greater prophet than</i> he,
+<i>Luke</i> i. 76. and vii. 26, 28. who foretold in his miniſtry, that the kingdom of heaven, or of the
+Meſſiah, or goſpel-diſpenſation, was at hand, juſt ready to take place; and our Lord himſelf was the
+great prophet that <i>Moſes</i> ſpake of, that ſhould be raiſed up unto <i>Iſrael</i>, like unto him; and for whom
+the people, when they heard his doctrines, and ſaw his miracles, bleſſed God, that a <i>great prophet</i> was
+<i>riſen up among</i> them, <i>Deut</i>. xviii. 15. <i>Luke</i> vii. 16. and who not only preached the goſpel as none ever
+did before or ſince, but he foretold things to come, particularly his ſufferings, and death, and reſur-
+rection; and tho' he is ſaid to <i>ſeal up viſion and prophecy</i>, <i>Dan</i>. ix. 24. the meaning is not to put an
+end to it, but to fulfil and accompliſh it; and certain it is, that he gave gifts to men, whereby they
+were qualified to be <i>prophets</i>; which ſeem to be a diſtinct ſort of perſons, as from apoſtles, ſo from
+ordinary paſtors and teachers; and who not only had the gift of propheſying, or explaining ſcripture,
+and preaching the word, but of foretelling things to come; ſuch there were in the firſt chriſtian
+churches at <i>Jeruſalem</i> and <i>Antioch</i>; as particularly <i>Agabus</i>, who, by the Spirit, ſignified the dearth that
+ſhould be in all the world, and which came to paſs in the days of <i>Claudius Cæſar</i>; ſee <i>Eph</i>. iv. 11.
+<i>Acts</i> xi. 27, 28. and xiii. 1. and what is the book of the <i>Revelation</i>, but a prophecy of future events,
+to be accompliſhed in the world and church, from the firſt ages of chriſtianity, to the ſecond coming
+of Chriſt? and is expreſsly called a prophecy; and the things in it, the ſayings of the prophecy of
+this book; and the words of the book of this prophecy, <i>Rev</i>. i. 3. and xxii. 7, 18, 19. and tho' we
+are not to expect, at leaſt with any frequency, a ſpirit of prophecy to deſcend on men under the pre-
+ſent diſpenſation; nor are we ever to give credit to pretended prophecies and revelations, which are
+not agreeable to, but apparently contradict the word of God; or that propoſe to us new doctrines
+and modes of worſhip; every thing of this kind being ſettled in the ſacred ſcriptures, to continue to
+the end of time; yet God may vouchſafe to make known ſometimes to certain holy good men, his
+ſecrets, what he is about to do in the world, before it comes to paſs; of which our biſhop <i>Uſher</i> is a
+remarkable inſtance; but things of this nature are not in common to be looked for; we have a ſure
+word of prophecy, the teſtimony of Jeſus, which is the ſpirit of prophecy, ſufficient to direct us in all
+things neceſſary to faith and practice; and have abundant reaſon to bleſs God for the writings of both
+Teſtaments, Old and New.
+#p
+I have nothing more to add, only to obſerve, that I have ſeveral other commentaries on other parts
+of the Old Teſtament, particularly on what are commonly called the poetical books, finiſhed in the
+ſame manner as theſe; which I purpoſe to publiſh, ſhould theſe volumes meet with acceptance from
+the public; and which I now commit to the bleſſing of God, to make them uſeful, for the increaſe of
+ſpiritual light and knowledge; for the better underſtanding of the holy ſcriptures; and for the glory of
+his name; giving him praiſe for all the gifts of nature and grace beſtowed upon me for ſuch ſervice.
+#page iii f303
+#head [ iii ]
+#block h
+THE
+PREFACE.
+#block a
+#p
+#dropcap T
+THE great apoſtle of the <i>Gentiles</i> aſſures us, that <i>all ſcripture is given by inſpira-</i>
+<i>of God</i>{a}; which ſaying of his, as it ſtands in an Epiſtle, ſuppoſed to be the
+laſt he wrote, may be thought to reſpect the greater part of the New Teſtament,
+which muſt be then written, as well as is true of what was written after; and
+eſpecially it includes, and may chiefly refer to all the books of the Old Teſtament. And
+whereas what I now publiſh, and have propoſed to publiſh, will compleat my Expoſition
+of the whole Bible, it will not be improper to ſay ſomewhat of the inſpiration of the
+ſacred ſcriptures, and of the proof and evidence of it. That God could, if he would,
+make known his mind and will to men in ſuch a way, no one can doubt, who believes that
+God is the maker of the bodies and ſouls of men, of the organs of the body, and of the
+faculties of the ſoul, and therefore can, if he pleaſes, operate upon them in ſuch a man-
+ner as to raiſe right and proper ideas of things in the brain, and to convey to the mind
+what he thinks fit to make known unto it, and to continue it on it, and direct and aſſiſt
+in writing it, that it may remain. And indeed it is certain, that God in ſome inſtances
+did communicate his mind and will to men before the written word was, either in a
+viſion, or by a dream, or by an articulate voice, or by an impulſe of ſpirit making ſtrong
+impreſſions on the mind, as his appearances to, and diſcourſes with the patriarchs, ſhew,
+as with <i>Adam, Noah, Abraham</i>, and others; ſee <i>Gen</i>. xx. 3. <i>Job</i> iv. 16, 17, and xxxii. 8.
+and xxxiii. 14, 15, 16. <i>Numb</i>. xii. 6, 7. Moreover, divine inſpiration has never been
+thought unreaſonable nor incredible among the heathens; perſons of different profeſſions
+have laid claim to it in the performance of any great and uncommon undertakings of
+theirs, to give the greater credit and ſanction to them. The prieſts and prieſteſſes of the
+ſeveral <i>Gentile</i> oracles gave out, that they delivered their oracles, being divinely inſpired;
+the poets, when they began any large and arduous work, expected divine inſpiration, and
+invoked <i>Apollo</i>, and the Muſes, to aſſiſt them in it; <i>Orpheus, Heſiod, Homer</i>, and others
+affirmed what they learnt and publiſhed was by divine inſpiration{b}; and indeed <i>Cicero</i>
+ſays{c}, no man was ever a great man without ſome divine <i>afflatus</i>. People of almoſt all
+nations, religions and intereſts have pretended to have books among them which came
+from God, or that the authors of them were inſpired by him, and which they have at-
+tended to as the rule of their civil, moral and religious conduct. <i>Numa Pompilius</i> de-
+clared to the <i>Roman</i> people, that he had a converſation with the goddeſs <i>Egeria</i>, from
+whom he received his body of laws{d}; and ſo <i>Lycurgus, Zaleucus</i>, and others, made the
+like pretences; and who has not heard of the books of the <i>Sibyls</i>? whoſe name in the
+ſignification of it carries in it the counſel, mind and will of God{e}, which they were ſuppoſed
+to be made acquainted with, and to publiſh; and whoſe writings, reſponſes and ſayings
+were thought to be under divine inſpiration{f}. The <i>Egyptians</i> had, in great veneration,
+the books of <i>Taaut</i>, or <i>Hermes Triſmegiſtus</i>, as a rule to them in things civil and ſacred{g};
+and the <i>Chineſe</i> have the writings of <i>Confucius</i> in the ſame eſteem as we have the ſacred
+ſcriptures{h}: ſo the <i>Perſians</i> had the books of <i>Zoroaſtres</i>, particularly that which they call
+<i>Zend</i> or <i>Zendeveſta</i>; and which the <i>Magians</i> have the ſame reſpect for as we have for
+our bible{i}. The <i>Indian Brachmans</i> report in their hiſtories, that the book of their law,
+which they call <i>Caſter</i>, was delivered by God on a mountain out of a cloud to <i>Brema-</i>
+<i>vius</i>, and that he alſo gave to <i>Brammon</i> another book of laws in the firſt age of the
+#catch world;
+#notes
+a | 2 Tim. iii. 16.
+b | Theophilus ad Autolyc. l. 3. p. 128. {grc:Θεος δε μοι—ενεφυσεν}. Homer. Odyſſ. 22. ꝟ. 310, 311.
+c | De Natura Deorum, l. 2. c. 66.
+d | Flor. Hiſt. l. 1. c. 2. Ovid. Faſt. l. 3.
+e | {grc:Σιος βιλη}, Varro apud Lactant. de falſ. Relig. l. 1. c. 6.
+f | —— afflata eſt numine quando, Virgil. Æneid. l. 6. ꝟ. 50. Vid. Juſtin. Martyr. ad Græc. Cohort. p. 35. & Suidam in voce {grc:Σιβυλλα}.
+g | Clement. Alex. Stromat. l. 6. p. 633, 634.
+h | Martin. Sinic. Hiſt. l. 6. p. 211.
+i | Calmet on the word Zoroaſtres.
+#page iv f304
+#head PREFACE.
+#block a
+world{k}; and at this day the <i>Turks</i> have their <i>Al-koran</i>, or <i>the Scripture</i>, as they call it,
+which they believe is from heaven, and is the foundation of their religion. Now, tho'
+theſe are ſatanical deceptions, yet they ſeem to be forged in imitation of the ſacred wri-
+tings, and ſerve to confirm the notion and neceſſity of inſpiration, and to ſhew the com-
+mon ſenſe of mankind about it. And indeed, conſidering the wiſdom and goodneſs of
+God, and the depraved ſtate and condition of men, it ſeems abſolutely neceſſary, that
+there ſhould be a revelation of his mind and will in ſome ſuch manner; otherwiſe they
+muſt have been left without the true knowledge of God, and in danger of going into
+<i>Polytheiſm</i>, as it is certain many without it have; and ſuch as had any knowledge of
+him, glorified him not as God{l}. Now it is not reaſonable to ſuppoſe, that God would
+leave all mankind in ſuch a ſtate and condition, whoſe chief end is to glorify him.
+Without a revelation, men muſt have been ignorant of the true worſhip of God, and
+the mode of it; and however juſt and reaſonable it might be judged by them, that God
+ſhould be worſhipped, yet they could never have formed of themſelves a plan of worſhip
+that could be acceptable to him; and eſpecially that part of worſhip muſt have for ever
+been unknown to them, which depends upon the arbitrary will of God, and conſiſts of
+poſitive precepts and inſtitutions: and hence it is that the heathens, deſtitute of divine
+revelation, have gone into the moſt abſurd and ridiculous modes of worſhip, as well as
+have groſsly betrayed their weakneſs and ignorance; wherefore, ſays the Apoſtle, <i>whom</i>
+<i>ye ignorantly worſhip, him declare I unto you</i>{m}. And indeed, they muſt have been not
+only ſtrangers to the external form of worſhip, and more ſo to truly ſpiritual and devo-
+tional ſervices; but even to the duties of morality, the contrary to which many of the
+heathen philoſophers have given into, as fornication, polygamy, community of wives, in-
+ceſt, unnatural luſts, the uſe of obſcene words, ſuicide, and private revenge. Some of
+them indeed are ſaid to be ſenſible of the depravity of human nature, and of the diſeaſe
+it labours under; but then they were altogether ignorant of the way of its cure, or whe-
+ther it ever would be cured. They lamented the miſt and darkneſs that were about
+them, but were at a loſs for the manner, means and method of the removal of it. <i>So-</i>
+<i>crates</i> is made to ſay, “it was neceſſary to wait till ſome one teaches us how we ſhould
+“behave towards God and man:”{n} and yet this, the relater of it, who travelled into the
+eaſt, might have picked up and borrowed from the <i>Jews</i>, he met with there; and be-
+ſides, he does not appear to have any clear knowledge of the perſon that was to be the
+inſtructor, nor of the ways and means he ſhould make uſe of to bring men to true know-
+ledge and happineſs. Men may, by the light of nature, be convinced, that they have
+ſinned, and by ſinning have angred God, and incenſed him againſt them, who muſt be
+appeaſed; but then of the way in which this is to be done, they are quite ignorant:
+hence men deſtitute of divine revelation have introduced the moſt abſurd, ſhocking, im-
+pious and deteſtable methods of reconciling God to them, and of recommending them-
+ſelves to him, that could be thought of. A man ſenſible that he is a ſinner from a ge-
+neral notion of the mercy of God, and from ſome particular inſtances of his goodneſs
+to him, may fancy and entertain ſome faint hope that God will pardon him; but with-
+out a divine revelation he cannot be certain of it, and even that God will pardon ſin at
+all, the ſin of any man: nor can he have any notion of the way and method in which
+God can do it conſiſtent with his holineſs and juſtice; ſo that without a revelation a
+ſinner is left under the load of guilt, and in black deſpair, having no well-grounded hope
+of a remedy. To which may be added, that it may be eaſily diſcerned, that if God had
+not favoured men with a divine revelation, they would have been in doubt, as the hea-
+thens were, about the immortality of the ſoul; and left without hope of the reſurrec-
+tion of the dead, and with very confuſed and uncertain notions of a future ſtate, and
+altogether ignorant of the way of life and ſalvation, all which are clearly revealed in
+the ſacred ſcriptures: upon the whole, it ſeems abſolutely neceſſary in the preſent ſtate
+of things, we ſhould have an infallible rule of faith and practice to apply and appeal
+unto, and try doctrines and duties by, in caſes of doubt and difficulty, that we may not
+be at a loſs about theſe things; and ſuch a rule can only be given us of God: yea, the
+knowledge of divine things which <i>Adam</i> himſelf had in a ſtate of innocence, was by
+inſpiration; what knowledge he had of God, of his mind and will, of the worſhip of
+him, and of his own ſalvation, was by divine revelation; and even the moral law of
+God was inſpired into his heart, and written upon it, or he would not have had ſuch
+certain and diſtinct knowledge of it; and eſpecially he could not have known any thing
+of the poſitive law of God, to abſtain from the fruit of the tree of knowledge of good
+and evil, without a revelation; and if man, in ſuch a ſtate, ſtood in need of it, then
+much more man in his fallen ſtate. That the ſcripture is {grc:θεοπνευστος}, inſpired of God,
+or is his breath, and comes from him, may be evinced by the following obſervations.
+#catch I. The
+#notes
+k | Huet. Alnetan. Quæſt. l. 2. c. 12. §. 19.
+l | Rom. i. 21, 22, 23.
+m | Acts xvii. 23.
+n | Plato in Alcibiad. 2. c. 11.
+#page v f305
+#head PREFACE.
+#block a
+#p
+I. The ſubject-matter of the ſcriptures, or the things contained in them, are ſuch as
+could never come from any other but God, and are ſuch as are entirely worthy of him;
+whereas all other writings before obſerved, pretended to come from him, are full of con-
+tradiction and falſhood, and contain in them things abſurd, indecent and unworthy of
+God, quite ſcandalous, as well as contrary to right reaſon. — 1. Some paſt facts record-
+ed in the ſacred writings could never have been known, had not God revealed them; as the
+creation of all things out of nothing, the original of mankind, who were the firſt pa-
+rents of men, when and how made, and in what form and order all things were cre-
+ated; hence, without this guide, men have entertained ſtrange and extravagant notions
+about theſe things: nay, the ſcriptures inform us what was done in eternity, which
+God himſelf could only reveal and make known to men, as the council of peace between
+the divine perſons concerning the ſalvation of men; the ſcheme of it formed, and
+agreed upon among them; the choice of perſons in Chriſt unto it before the founda-
+tion of the world; the donation of the bleſſings of grace to them in him, before the
+world began; the covenant of grace made with Chriſt on their behalf from eternity;
+the ſetting up of Chriſt as the mediator of it from everlaſting, or ever the earth was;
+and his goings forth in it ſo early, becoming a ſurety for them, repreſenting their per-
+ſons, and taking care of them, and of all bleſſings and promiſes of grace made unto
+them; all which could not have been known without a revelation from God himſelf. —
+2. There are ſome things recorded in the ſcriptures as future, which God only could
+foreknow would be, and foretel ſhould be, and which have accordingly come to paſs,
+which ſhows the revelation of them to be of God. Some of them relate to particular
+perſons and contingent events; as the prophecy of the birth of <i>Joſiah</i> by name, and of
+what he ſhould do, and which was delivered out between three and four hundred years
+before he was born; and of <i>Cyrus</i> alſo by name, and what ſhould be done by him, and
+this predicted upwards of two hundred years before his birth. Others relate to king-
+doms and nations, what ſhould befal them, and the utter deſtruction of them, as the
+<i>Egyptians, Moabites, Edomites, Aſſyrians, Babylonians</i>, and others, which now are no more,
+as was foretold; and eſpecially to the <i>Jews</i>, to their deſcent into <i>Egypt</i>, and coming from
+thence; their ſeveral captivities and return from them; their many afflictions and diſtreſſes,
+and their preſent ſtate and circumſtances; all which are juſt as they are deſcribed in the ſacred
+writings: but above all, the many prophecies concerning Chriſt deſerve regard; as of his
+birth of a virgin, the place of his birth, and the exact time of his coming into the world,
+the miracles done by him, his ſufferings and death, and the ſeveral minute circumſtances
+thereof; of his reſurrection from the dead, aſcenſion to heaven, and ſeſſion at the right-hand
+of God; together with other prophecies concerning the calling of the <i>Gentiles</i>, the abolition
+of paganiſm in the <i>Roman</i> empire, and the riſe and power of Antichriſt; which prove,
+beyond all contradiction, the divine inſpiration of the ſcriptures. — 3. There are other
+things in them, which, though not contrary to reaſon, yet are above the capacity of men
+ever to have made a diſcovery of; as the Trinity of perſons in the God-head, the eternal
+generation of the Son of God, his myſterious incarnation, the union of the two natures,
+divine and human, in his perſon; the regeneration of men by the Spirit of God, and the
+manner of his operations on the ſouls of men, and the reſurrection of the ſame body
+at the laſt day. — 4. The things contained in them are holy, and becoming the purity and
+holineſs of God, from whom they come; and they are truly called {grc:γραφαι αγιαι}, <i>holy ſcrip-</i>
+<i>tures</i>{o}: there are in them none of the impurities which are in the Pagan <i>Theogony</i>, which
+is full of the murders, thefts and adulteries of their deities, nor of the carnal and ſen-
+ſual gratifications, and unclean luſts promiſed and allowed in the <i>Al-koran</i> of <i>Mahomet</i>.
+The matter of them is holy; the truths they inculcate, and the precepts they enjoin,
+are holy; the doctrines of them are according to godlineſs, and teach men to deny un-
+godlineſs and worldly luſts, and to live ſoberly, righteouſly and godly; the commands in
+them require nothing but what is agreeable to the perfections of God, nor any thing but
+what is for the good of men; they forbid whatſoever is evil, diſcover and ſtrike at all
+ſorts of ſin in men, and condemn them: and hence it may be obſerved in favour of the
+ſcriptures being of God, that in natural men, whoſe carnal minds are enmity to God,
+there is ſuch a backwardneſs, and even an averſion to the reading of them. The manner
+in which they are written, or the ſtyle of them, is pure, holy, chaſte and clean, free
+from all levity and obſcenity, and from every thing that may be offenſive to the ear of
+the chaſte and pious: to prevent this, there are remarkable inſtances in the marginal
+readings of ſome paſſages in the <i>Hebrew</i> text; and care ſhould be taken in all tranſla-
+tions, to make uſe of language neat and pure.
+#p
+II. The writers or penmen of the ſcriptures were ſuch as plainly make it appear, that
+what they wrote were not of themſelves, but that they ſpake and wrote as they were
+moved by the Holy Ghoſt. For, 1. though they were men that lived in different ages
+#catch of
+#notes
+o | Rom. i. 2.
+#page vi f306
+#head PREFACE.
+#block a
+of the world, and in different parts of it, and were of different intereſts and capacities,
+and in different conditions and circumſtances, yet they are all of the ſame ſentiment; they
+ſpeak and write the ſame things, deliver out the ſame doctrines and truths, enjoin the
+ſame moral duties of religion, and the ſame poſitive precepts, according to the different diſ-
+penſations under which they were, and relate the ſame hiſtorical facts: there are no contra-
+dictions to one another, no jar nor diſcord between them, but all uniform, and of a piece;
+what ſeeming contradictions may be obſerved, are eaſily reconciled with a little care, dili-
+gence and ſtudy; and ſome of theſe ariſe from the careleſſneſs of the tranſcribers, putting
+one word or letter for another; and even thoſe inſtances are but few, and not very mate-
+rial, and which never affect any article of faith or practice; ſuch care has divine Provi-
+dence taken of theſe peculiar and important writings. — 2. Many of the writers of the
+ſcriptures were men of no education, and in a low ſtation of life, being taken from the
+flock or herd, or from their nets, or other mean employments; and what they wrote, both
+as to matter and manner, were above and beyond their ordinary capacities, and therefore muſt
+be of God. — 3. As they were holy men, and of good morals, ſo they appear to be plain,
+honeſt, faithful and diſintereſted men, that ſought not popular applauſe, nor worldly
+wealth, neither to aggrandize themſelves, nor their families; but on the contrary expoſed
+themſelves to poverty, vexation and trouble, yea, to perſecution and death itſelf, which
+they never would have done, had they not been fully ſatisfied they were ſent of God, and
+inſpired by him. Take <i>Moſes</i> for an inſtance and example; he was a holy good man,
+meek and modeſt beyond all others; as untainted in his life and converſation, as perhaps
+ever any man was; and what blemiſhes were in his conduct, he was not careful to conceal,
+as none of the inſpired writers were; not even the blemiſhes of his family, of his more
+remote anceſtor <i>Levi</i> in the affair of the <i>Shechemites</i>, and of the illegal marriage of his
+immediate parents, his father with his own aunt; and, on the contrary, ſays not a word
+of the learning and wiſdom he was brought up in; nor of his honour and grandeur in <i>Pha-</i>
+<i>raoh</i>'s court; nor of his warlike exploits, recorded by <i>Joſephus</i> and other writers: he
+ſought not to make himſelf and family great; for though he was at the head of the
+<i>Jewiſh</i> nation as their civil governor, yet he was not ſolicitous to have any of his poſte-
+rity to ſucceed him in his office; and though the prieſthood was conferred on <i>Aaron</i> his
+brother, and his ſons, yet no other proviſion was made for the tribe he was of, nor of
+his family in particular, than to attend the common and lower ſervices of the tabernacle;
+nay, when it was offered to him by the Lord to make his family a great nation, and cut
+off the reſt of the people, he refuſed it more than once, preferring the public good of
+<i>Iſrael</i> to his private advantage: and though ſuch was his great affection for and cloſe at-
+tachment to that people, yet he ſpares them not, nor conceals their ill carriage and be-
+haviour, both to God and himſelf; and which may be obſerved in all the inſpired wri-
+ters in after-ages, that though they were their own nation, they ſpared them not, but
+ſharply reproved them for their rebellion, obſtinacy and idolatry, and publiſhed the ſame;
+whereas it is uſual with hiſtorians to conceal the faults of their own people and favourite
+nations, the ſubject of their hiſtory. In ſhort, the writers of the ſcriptures ſeem to be
+men that neither could be impoſed upon themſelves, nor ſought to impoſe on others; nor
+would it have been eaſy, had they been bad men, for them to have ſucceeded, had they
+attempted it.
+#p
+III. The many and wonderful effects the ſacred writings, attended with a divine power
+and influence, have had upon the hearts and lives of men, ſhew them to be of God;
+how many thouſands and millions by reading the ſcriptures, or hearing them explained,
+have been converted from a vicious life, and from error, ſuperſtition and idolatry, to em-
+brace and profeſs the truth, and to live a holy life and converſation; and ſome of theſe, men
+of great natural parts and learning, as <i>Juſtin Martyr, Origen</i>, and others. This word
+of God, in the hand of the divine Spirit, is quick and powerful, ſharper than a two-
+edged ſword; it pierces and penetrates into the ſecret receſſes of the heart, and lays open
+the ſecrets of it; it is the means of enlightening the mind, quickening the ſoul, regene-
+rating and ſanctifying the heart, and of producing faith, and every other grace there; of
+ſtrengthening, comforting and reviving the ſpirits of the people of God, when in diſtreſs
+by afflictions, or ſatan's temptations. It is profitable for doctrine, for reproof, for cor-
+rection, and for inſtruction in righteouſneſs, and is indeed the power of God unto ſalva-
+tion; all which it would not be, were it not of God: ſo that every good man has a
+teſtimony within himſelf of the divinity of the holy ſcriptures; the Spirit of God wit-
+neſſes to his ſpirit the truth of them.
+#p
+IV. The teſtimony bore to the ſcriptures, and to the veracity of them, and to the miſſion
+of the writers of them, by miracles, abundantly confirms the genuineneſs of them, and
+that they are by inſpiration of God; ſuch as thoſe done by <i>Moſes</i> more eſpecially, and by
+other prophets of the Old Teſtament, and by the apoſtles of the New; even ſuch as ex-
+ceed the laws of nature, and are above the power of a creature to perform, and which
+#catch only
+#page vii f307
+#head PREFACE.
+#block a
+only Omnipotence itſelf could work; now theſe God would never do to eſtabliſh the cha-
+racter of impoſtors, or to confirm a lye.
+#p
+V. To theſe might be added, in favour of the divine inſpiration of the ſcriptures, the
+authoritative manner in which they are expreſſed, not aſking, but requiring the accep-
+tance of them, and aſſent unto them, coming with the power and authority of Jehovah
+himſelf, and in his name, with a <i>Thus ſaith the Lord</i>; the force and energy of which are
+felt by men, and which commands reverence of them, and attention to them; the figures
+uſed to excite hereunto are inimitable by creatures, and ſuch as it would be daring and
+preſumptuous for any to make uſe of, and which only become the moſt high God, with
+whom is <i>terrible majeſty</i>; as <i>Hear, O heavens</i>, and <i>I will ſpeak</i>, &c. <i>Deut</i>. xxxii. 1. <i>Iſ</i>. i. 2.
+with which agrees,
+#p
+VI. The ſublimity of their ſtile, which is ſuch as exceeds all other writings. <i>Longinus</i>,
+an heathen writer, in his treatiſe <i>on the Sublime</i>, admired ſome paſſages in them, particu-
+larly <i>Gen</i>. i. 3. That early compoſition, the book of <i>Job</i>, is full of ſuch ſtrong figures and
+lofty expreſſions as are not to be found in any human writings, and eſpecially the ſpeeches
+Jehovah himſelf delivered out of the whirlwind, ch. xxxviii, xxxix, xl, and xli. The
+book of <i>Pſalms</i> is full of bright figures, and of inimitable language; take, for example,
+<i>Pſ</i>. xviii. 7—15. and xxix. 3—10. and cxiii. 3—8. cxxxix. 7—12. The propheſies of
+<i>Iſaiah</i> are fraught with a rich treaſure of divine elocution, which ſurpaſſes all that is to be
+obſerved in human writings; and which is remarkable, that in ſome of the inſpired wri-
+ters, who have been bred in a ruſtic manner, are found ſome of the moſt grand images,
+the moſt lively pictureſques, and higheſt flights of language, as particularly in <i>Amos</i> the
+herdman, ch. iv. 13. and ix. 2—6. And yet,
+#p
+VII. There is a moſt amazing perſpicuity in the ſacred writings, beyond any to be found
+in human compoſures; according to a common obſervation, though there are in them ſuch
+depths that an elephant may ſwim, yet ſuch ſhallows that a lamb may wade in them;
+that is, though there is enough to exerciſe the talents of men of the greateſt capacities to
+ſearch into, and find out the things contained therein, yet what are eſſential to ſalvation,
+or neceſſary to be known by men with reſpect to their faith and practice, are clear, and
+plain, and eaſy to be underſtood by an enlightened mind, though otherwiſe of the meaneſt
+capacity. This divine book contains in it intereſting things to perſons of every rank and
+claſs, of every different capacity, of every age and ſex: it is written for the uſe of all ſorts,
+men, women and children, and therefore the main and eſſential things in it are writ-
+ten in ſuch a manner as to be underſtood by them all: thus <i>Timothy</i> from a child knew
+the holy ſcriptures, 2 <i>Tim</i>. iii. 15. and herein the wiſdom of God is wonderfully diſplayed,
+and is a plain mark of the divinity of them: to which may be added,
+#p
+VIII. The long continuance and wonderful preſervation of them, notwithſtanding the
+hatred of men to them, the attempts of the moſt fierce and powerful perſecutors to ex-
+tirpate them, is very remarkable; and the malice of ſatan againſt them, ſhown not only
+in tempting men not to read them, but in ſtirring up others to corrupt and deſtroy them,
+is no inconſiderable evidence of their being divinely inſpired. For were they of men,
+there would not have been ſuch an hatred of them, and ſuch an oppoſition to them; and
+by this are to be known the ſpirit of truth, and the ſpirit of error; ſuch that ſpeak of the
+world, and in a mere worldly and human manner, the world hears them, receives and
+applauds them; but they that ſpeak of God, and under a divine influence, are not heard,
+but are diſapproved of, rejected and deſpiſed, even whatever they ſay or write, 1 <i>John</i> iv.
+5, 6. and if theſe writings were of ſatan, or the work of forgery, impoſture and deceit, that
+wicked ſpirit would never have ſhewn ſuch deſpite unto them, nor have taken ſo much pains
+to prevail upon men not to read them, and to perſuade them to uſe their utmoſt efforts to
+extirpate them; wherefore it remains that they muſt be of God, who has in a moſt won-
+derful manner preſerved them, ſome of them, ſome thouſands of years, when other
+writings are loſt and periſhed.
+#p
+IX. The awful judgments of God on ſuch who have deſpiſed them, and have en-
+deavoured to root them out of the world, deſerve regard, and are an evident teſtimony
+of the divine authority of them. Inſtances of <i>Antiochus Epiphanes</i> king of <i>Syria</i>, and
+<i>Diocleſian</i> the <i>Roman</i> emperor, may ſuffice for many others; the firſt of theſe cut to pieces
+the copies of the book of the law wherever he found them, and burnt them, and put to
+death all with whom they were, and who obſerved them, 1 <i>Maccab</i>. i. 59, 60. the hand
+of God, and his diſpleaſure againſt him was very remarkable in his death; he died of a
+violent diſorder in his bowels, his body was covered with worms, his fleſh flaked off,
+and was attended with an intolerable ſtench, 1 <i>Maccab</i>. vi. 8. 2 <i>Maccab</i>. ix. 5, 9. The
+latter, <i>Diocleſian</i>, by an edict, ordered all the ſacred books to be burnt{p}, that if poſſible
+he might root out chriſtianity from the world. This tyrant and perſecutor lived in con-
+tinual fear of thunder, and his palace was burnt down with lightening{q}; and becauſe he
+#catch could
+#notes
+p | Euſeb. Eccl. Hiſt. l. 8. c. 2.
+q | Conſtantin. Orat. c. 25.
+#page viii f308
+#head PREFACE.
+#block a
+could not accompliſh his deſign to deſtroy the chriſtian religion by burning the ſacred
+books, through madneſs and deſpair, in the height of his imperial glory, he abdicated the
+empire, and retired to a private life{r}, and at laſt poiſoned himſelf{s}; the one ſhewed de-
+ſpite to the books of the Old Teſtament, the other more eſpecially to the books of the
+New; and both were highly reſented by the Divine Being, who appears hereby to be the
+author of them.
+#p
+X. The venerable antiquity of the ſacred writings is worthy of notice with reſpect to their
+authority; the books of <i>Moſes</i> particularly being more antient than any prophane writings,
+by many hundred years: the moſt early of that ſort extant, are the poems of <i>Homer</i> and
+<i>Heſiod</i>, who yet were no earlier than the times of <i>Iſaiah</i> the prophet: nor is the teſti-
+mony of the <i>Jewiſh</i> ſynagogue to the books of the Old Teſtament, and of the chriſtians
+to thoſe of both New and Old, to be diſregarded; the catalogues of <i>Melito</i>{t}, as to the Old
+Teſtament, and <i>Origen</i>{u}, as to both Teſtaments, and that of <i>Joſephus</i>{w} with reſpect to
+the former, agree with the preſent canon.
+#p
+XI. The inſpiration pleaded for extends to all the books of the ſacred ſcripture, and to
+all the writers of them, and principal ſpeakers introduced in them; and though all that
+is contained in them is not of God, or inſpired by him, as the quotations from heathen
+writers, the words of ſatan, the ſpeeches of bad men, and even of good men, in which
+ſome things not right are ſaid of God, as by <i>Job</i> and his three friends; yet the writers of
+the books, in which theſe ſayings are, were under a divine impulſe, inſpiration and direc-
+tion to commit theſe ſeveral things to writing, partly for the truth of hiſtorical facts, and
+partly to ſhew the malice of devils and wicked men, as well as the weakneſſes and frailties
+of good men, and all are for our caution and inſtruction. And ſo in the hiſtorical books,
+though there are many things that ſome of the writers of them were eye and ear-witneſſes
+of, and could from their knowledge and memory record them, and others they might take
+from diaries, journals and annals of former times; yet in all theſe they were directed by
+the impulſe and inſpiration of the unerring Spirit of God, what to leave out, and what
+to take and inſert in their writings, and tranſmit to poſterity; ſo that in all they wrote,
+they may be truly ſaid to be divinely inſpired.
+#p
+XII. Some think this inſpiration only furniſhed the ſacred writers with matter, and gave
+them general ideas of things, and left them to clothe them with their own words, and to
+uſe their own ſtile, and which they think accounts for the difference of ſtile to be obſerved
+in them: but if this was the caſe; as it ſometimes is, that men have clear and ſatisfactory
+ideas of things in their own minds, and yet are at a loſs for proper words to expreſs and con-
+vey the ſenſe of them to others, ſo it might be with the ſacred writers; and then we ſhould
+be left at an uncertainty about the real ſenſe of the Holy Spirit, if not led into a wrong one.
+It is beſt therefore to ſuppoſe that words, as well as matter, were given by inſpiration; and
+as for the difference of ſtile, as it was eaſy with God to direct to the uſe of proper words, ſo
+he could accommodate himſelf to the ſtile ſuch perſons were wont to uſe, and which was
+ſuitable to them, to their genius and circumſtances.
+#p
+XIII. The authenticity of each book is obſerved in the argument thereof in the follow-
+ing work, ſo far as may be ſatisfactory to chriſtians, taken from quotations out of them in
+the New Teſtament, and from the general reception of them into the canon of ſcripture, by
+the church in all ages. The five books of <i>Moſes</i> are an hiſtory, reaching from the creation
+of the world to the coming of the <i>Iſraelites</i> to the borders of the land of <i>Canaan</i>, whoſe
+lineage, travels, and things appertaining to them, are chiefly treated of throughout the
+whole. The hiſtorical books, from thence to the end of the books of <i>Chronicles</i>, give an
+account of the ſame people under their judges and kings, to the time of the <i>Babyloniſh</i> cap-
+tivity; and the reſt of the hiſtorical books, <i>Ezra, Nehemiah</i>, and <i>Eſther</i>, treat of their affairs
+at, and after their return from captivity, ſo far as the ſcripture-account goes, even unto the
+times of <i>Ahaſuerus</i> king of <i>Perſia</i>. The poetical books are a treaſure of truths, moral, ſpi-
+ritual and evangelical, which cannot fail of yielding pleaſure and profit to all good men.
+#p
+As I have in the preface to the Expoſition of the books of the prophets, and eſpecially of
+thoſe of the New Teſtament, given an account of <i>Jewiſh</i> writers and their writings, made
+uſe of by me, I have no need to ſay any more concerning them, ſince what are uſed in
+this part of the Expoſition are chiefly the ſame. I have only the pleaſure to obſerve to
+the Encouragers of this work, that my copy of the whole is compleatly finiſhed; and
+therefore ſhould the wiſe and ſovereign Diſpoſer of all things think fit to remove me into
+another world, before the publication of the whole, they may expect to have a perfect
+work delivered out to them; which I humbly commit to the bleſſing of God, to make
+uſe of, for ſuch purpoſes as he ſhall in his wiſdom and goodneſs ſee meet and proper.
+#catch The
+#notes
+r | Magdeburg. Hiſt. cent. 4. c. 16. col. 909.
+s | Aurel. Victor. Epitome in Diocleſian.
+t | Euſeb. Eccl. Hiſt. l. 4. c. 26.
+u | Ib. l. 6. c. 25.
+w | Contr. Apion. l. 1. c. 8.

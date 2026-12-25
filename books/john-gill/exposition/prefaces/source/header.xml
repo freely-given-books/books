@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title>An Exposition of the Old and New Testaments: the three prefaces</title>
+<author>Gill, John, 1697-1771.</author>
+</titleStmt>
+<editionStmt><edition>The first editions: New Testament vol. 1 (1746), pp. iii-xviii; Prophets vol. 1 (1757), pp. iii-xiv; Old Testament vol. 1 (1763), pp. iii-viii, transcribed for Freely Given Books</edition></editionStmt>
+<publicationStmt>
+<publisher>Freely Given Books</publisher>
+<availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0: this transcription of a public-domain print is dedicated to the public domain.</licence></availability>
+</publicationStmt>
+<sourceDesc>
+<biblFull>
+<titleStmt><title>An Exposition of the New Testament; An Exposition of the Books of the Prophets of the Old Testament; An Exposition of the Old Testament</title><author>Gill, John, 1697-1771.</author></titleStmt>
+<editionStmt><edition>The first editions, vol. 1 of each.</edition></editionStmt>
+<publicationStmt><publisher>London</publisher><date>1746-1763</date></publicationStmt>
+<notesStmt><note>The prefaces of the 1746 and 1763 volumes transcribed from the microfilm scans, that of the 1757 volume from the colour scan (Internet Archive expositionofbook0001gill). Every page typed cold from the image twice, by two readers apart, and every place where they differed settled on the image. The long s is kept as printed (ſ); line-end hyphens are &lt;g ref="char:EOLhyphen"/&gt;; Gill's drop capitals are marked &lt;hi rend="dropcap"&gt;.</note></notesStmt>
+</biblFull>
+</sourceDesc>
+</fileDesc>
+</teiHeader>

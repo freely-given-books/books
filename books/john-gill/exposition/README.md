@@ -84,6 +84,10 @@ released or for sale yet.
   references stand here as Gill prints them ("Rom. x. 16."); the build puts them into the house style ("Rom 10:16") as its last
   step (`REFSTYLE` in `source/editorial.py`), so the master and everything made from it have the modern form.
 
+`prefaces/` holds Gill's three prefaces, in the same form as a book: to the New Testament (1746, vol. 1, pp. iii-xviii), to the
+Prophets (1757, vol. 1, pp. iii-xiv) and to the Old Testament (1763, vol. 1, pp. iii-viii), 146 notes in all. In one note of the first
+(p. xii, note x) the numbers cannot be read in the scan, and the text says so.
+
 `errata/` holds Gill's own lists of printer's errors, volume by volume.
 
 ## How it will be used
