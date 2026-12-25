@@ -1,0 +1,5 @@
+== 2 Chronicles 7
+
+=== CHAP. IX. and X.
+
+#emph[T]HE ixth chapter is the same with 1 #emph[Kings] x. see the notes there, excepting ꝟ. 26, which agrees with 1 #emph[Kings] iv. 21. and ꝟ. 29, 30, 31. the same with 1 #emph[Kings] xi. 41, 42, 43. only in ꝟ. 29, it is more largely expressed, that the acts of #emph[Solomon]’s reign were written in the book of #emph[Nathan] the prophet, and in the prophecy of #emph[Ahijah] the #emph[Shilonite], and in the visions of #emph[Iddo] the seer, against #emph[Jeroboam] the son of #emph[Nebat]\; or rather, #emph[concerning Jeroboam], as the #emph[Septuagint] and some other versions#footnote[על περι Sept. de, Junius & Tremellius, Piscator.], in which #emph[Iddo] is called #emph[Joel]\; and by #emph[Theodoret] said to be the same that prophesied of #emph[Jeroboam] and his altar, 1 #emph[Kings] xiii. 1. see the note there; the books mentioned are since lost: and ch. x. is not only in sense the same, but is expressed almost in the selfsame words as 1 #emph[Kings] xii. 1—19. so that there needs not any thing to be added to the notes there, which the reader is referred to.
