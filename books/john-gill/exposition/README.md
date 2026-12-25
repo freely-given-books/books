@@ -20,6 +20,7 @@ released or for sale yet.
 | 1 Chronicles | 29 | 768 | 158 | 1763-66, vol. 3 (the 1765 volume), pp. 1-45 |
 | 2 Chronicles | 36 | 622 | 167 | 1763-66, vol. 3 (the 1765 volume), pp. 46-96 |
 | Ezra | 10 | 280 | 101 | 1763-66, vol. 3 (the 1765 volume), pp. 97-120 |
+| Nehemiah | 13 | 406 | 91 | 1763-66, vol. 3 (the 1765 volume), pp. 121-152 |
 | Ruth | 4 | 85 | 84 | 1763-66, vol. 2 (the 1765 volume), pp. 365-382 |
 | Isaiah | 66 | 1,292 | 1,319 | 1757-58, vol. 1 (the 1757 volume), pp. 1-374 |
 | Jeremiah | 52 | 1,364 | 1,125 | 1757-58, vol. 1 (the 1757 volume), pp. 375-657 |
