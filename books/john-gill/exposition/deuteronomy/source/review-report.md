@@ -2,12 +2,13 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 27 |
-| emendation | 18 |
+| spelling | 28 |
+| emendation | 20 |
 
 ## emendation
 
 - [deuteronomy-7.typ] A braham → Abraham
+- [deuteronomy-7.typ] of → 
 - [deuteronomy-8.typ] to → 
 - [deuteronomy-12.typ] ren dered → rendered
 - [deuteronomy-12.typ] re spect → respect
@@ -25,6 +26,7 @@
 - [deuteronomy-32.typ] testa ment → testament
 - [deuteronomy-33.typ] the → 
 - [deuteronomy-33.typ] Heze kiah → Hezekiah
+- [deuteronomy-33.typ] fa ther → father
 
 ## spelling
 
@@ -41,6 +43,7 @@
 - forbiden → forbidden
 - gonorhea → gonorrhea
 - hnsband’s → husband’s
+- inlaw → in-law
 - o → so
 - oneratis → onerabis
 - particucularly → particularly

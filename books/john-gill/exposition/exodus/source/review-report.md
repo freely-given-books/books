@@ -2,19 +2,21 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 42 |
-| emendation | 18 |
+| spelling | 44 |
+| emendation | 21 |
 | note moved | 2 |
 
 ## emendation
 
 - [exodus-2.typ] not → not to
 - [exodus-5.typ] the → 
+- [exodus-5.typ] bon dag → bondage
 - [exodus-8.typ] every → one
 - [exodus-11.typ] h s → his
 - [exodus-12.typ] may → may be
 - [exodus-12.typ] of → from
 - [exodus-12.typ] not → not to be
+- [exodus-14.typ] morn ing → morning
 - [exodus-15.typ] things → 
 - [exodus-16.typ] 15th → 15th of
 - [exodus-16.typ] as → 
@@ -23,6 +25,7 @@
 - [exodus-21.typ] the → 
 - [exodus-25.typ] at → 
 - [exodus-27.typ] temple → altar
+- [exodus-29.typ] infir mity → infirmity
 - [exodus-30.typ] high → 
 - [exodus-30.typ] those → 
 - [exodus-34.typ] of → 
@@ -39,6 +42,7 @@
 - Sankedrim → Sanhedrim
 - Teshuah → Jeshuah
 - a → an
+- antytipe → antitype
 - bleast → breast
 - colour → colours
 - come → came
@@ -53,6 +57,7 @@
 - ftom → from
 - govenor → governor
 - illnd → illud
+- inlaw → in-law
 - intercesiion → intercession
 - interpets → interprets
 - mattter → matter

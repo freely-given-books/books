@@ -17,6 +17,7 @@ released or for sale yet.
 | 2 Samuel | 24 | 644 | 427 | 1763-66, vol. 2 (the 1764 volume), pp. 528-625 |
 | 1 Kings | 22 | 816 | 466 | 1763-66, vol. 2 (the 1764 volume), pp. 626-720 |
 | 2 Kings | 25 | 719 | 317 | 1763-66, vol. 2 (the 1764 volume), pp. 721-790 |
+| 1 Chronicles | 29 | 768 | 158 | 1763-66, vol. 3 (the 1765 volume), pp. 1-45 |
 | Ruth | 4 | 85 | 84 | 1763-66, vol. 2 (the 1765 volume), pp. 365-382 |
 | Isaiah | 66 | 1,292 | 1,319 | 1757-58, vol. 1 (the 1757 volume), pp. 1-374 |
 | Jeremiah | 52 | 1,364 | 1,125 | 1757-58, vol. 1 (the 1757 volume), pp. 375-657 |

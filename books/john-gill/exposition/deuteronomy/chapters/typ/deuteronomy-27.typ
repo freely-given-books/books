@@ -48,7 +48,7 @@
 
 ꝟ. 22. #emph[Cursed be he that lieth with his sister], etc.\] Which is forbid, #emph[Lev.] xviii. 9. #emph[the daughter of his father, or the daughter of his mother]\; whether his sister by father or mother’s side: #emph[and all the people shall say Amen]\; detesting such uncleanness.
 
-ꝟ. 23. #emph[Cursed be he that lieth with his mother-inlaw], etc.\] See #emph[Lev.] xviii. 7, 8. All these incestuous or brutal copulations, may well be supposed to be done in secret: #emph[and all the people shall say Amen]\; as abhorring such incest.
+ꝟ. 23. #emph[Cursed be he that lieth with his mother-in-law], etc.\] See #emph[Lev.] xviii. 7, 8. All these incestuous or brutal copulations, may well be supposed to be done in secret: #emph[and all the people shall say Amen]\; as abhorring such incest.
 
 ꝟ. 24. #emph[Cursed be he that smiteth his neighbour secretly], etc.\] And kills him, and the murder is not known; the curse of God follows such, and overtakes them sooner or later. Some interpret this of smiting with the tongue, of secret backbiting and slander; so the #emph[Targum] of #emph[Jonathan], “that smiteth with the third tongue;” or false accusation: #emph[and all the people shall say Amen]\; as disapproving of and condemning such a practice, even slander, and especially murder.
 
