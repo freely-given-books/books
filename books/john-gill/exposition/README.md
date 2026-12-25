@@ -13,6 +13,7 @@ released or for sale yet.
 | Deuteronomy | 34 | 959 | 688 | 1763-66, vol. 2 (the 1764 volume), pp. 1-163 |
 | Joshua | 24 | 657 | 541 | 1763-66, vol. 2 (the 1764 volume), pp. 164-257 |
 | Judges | 21 | 618 | 445 | 1763-66, vol. 2 (the 1764 volume), pp. 258-364 |
+| Ruth | 4 | 85 | 84 | 1763-66, vol. 2 (the 1765 volume), pp. 365-382 |
 | 1 Samuel | 31 | 810 | 580 | 1763-66, vol. 2 (the 1764 volume), pp. 383-527 |
 | 2 Samuel | 24 | 644 | 427 | 1763-66, vol. 2 (the 1764 volume), pp. 528-625 |
 | 1 Kings | 22 | 816 | 466 | 1763-66, vol. 2 (the 1764 volume), pp. 626-720 |
@@ -27,10 +28,9 @@ released or for sale yet.
 | Proverbs | 31 | 915 | 968 | 1763-66, vol. 4 (the 1765 volume), pp. 306-511 |
 | Ecclesiastes | 12 | 222 | 312 | 1763-66, vol. 4 (the 1765 volume), pp. 512-587 |
 | Song of Solomon | 8 | 117 | 520 | 1763-66, vol. 4 (the 1765 volume), pp. 588-645 |
-| Ruth | 4 | 85 | 84 | 1763-66, vol. 2 (the 1765 volume), pp. 365-382 |
 | Isaiah | 66 | 1,292 | 1,319 | 1757-58, vol. 1 (the 1757 volume), pp. 1-374 |
 | Jeremiah | 52 | 1,364 | 1,125 | 1757-58, vol. 1 (the 1757 volume), pp. 375-657 |
-| Lamentations | 5 | 154 | 151 | 1757-58, vol. 1, pp. 658-690 |
+| Lamentations | 5 | 154 | 151 | 1757-58, vol. 1 (the 1757 volume), pp. 658-690 |
 | Ezekiel | 48 | 1,273 | 840 | 1757-58, vol. 2 (the 1758 volume), pp. 3-256 |
 | Daniel | 12 | 357 | 596 | 1757-58, vol. 2 (the 1758 volume), pp. 257-357 |
 | Hosea | 14 | 197 | 302 | 1757-58, vol. 2 (the 1758 volume), pp. 358-435 |
@@ -44,7 +44,6 @@ released or for sale yet.
 | Zephaniah | 3 | 53 | 119 | 1757-58, vol. 2 (the 1758 volume), pp. 612-633 |
 | Haggai | 2 | 38 | 47 | 1757-58, vol. 2 (the 1758 volume), pp. 634-645 |
 | Zechariah | 14 | 211 | 326 | 1757-58, vol. 2 (the 1758 volume), pp. 646-717 |
-| Lamentations | 5 | 154 | 151 | 1757-58, vol. 1 (the 1757 volume), pp. 658-690 |
 | Malachi | 4 | 55 | 115 | 1757-58, vol. 2 (the 1758 volume), pp. 718-741 |
 | Matthew | 28 | 1,071 | 1,744 | 1746-48 (London: Aaron Ward and others), vol. 1, pp. 1-338 |
 | Mark | 16 | 678 | 290 | 1746-48 (London: Aaron Ward and others), vol. 1, pp. 339-447 |
