@@ -3,7 +3,7 @@
 | kind | count |
 | --- | --- |
 | spelling | 55 |
-| emendation | 30 |
+| emendation | 31 |
 | note moved | 3 |
 | spacing | 2 |
 
@@ -11,6 +11,7 @@
 
 - [genesis-2.typ] may → may be
 - [genesis-2.typ] it → is
+- [genesis-2.typ] Baltic → Caspian
 - [genesis-10.typ] the → 
 - [genesis-13.typ] ap peared → appeared
 - [genesis-13.typ] re port → report

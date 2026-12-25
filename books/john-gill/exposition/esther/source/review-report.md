@@ -3,12 +3,13 @@
 | kind | count |
 | --- | --- |
 | spelling | 11 |
-| emendation | 9 |
+| emendation | 10 |
 | punctuation | 1 |
 
 ## emendation
 
 - [esther-1.typ] son → father
+- [esther-1.typ] 40 → 400
 - [esther-1.typ] it → is
 - [esther-1.typ] it → 
 - [esther-2.typ] great → 

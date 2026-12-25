@@ -3,7 +3,7 @@
 | kind | count |
 | --- | --- |
 | spelling | 120 |
-| emendation | 18 |
+| emendation | 19 |
 | case | 3 |
 | punctuation | 2 |
 | split | 1 |
@@ -31,6 +31,7 @@
 - [john-14.typ] me tioned → mentioned
 - [john-15.typ] of → 
 - [john-15.typ] affection → affection of
+- [john-17.typ] ruin → ruin, and none of them is lost; none of the apostles of Christ, neither temporally nor eternally; though lost in Adam, and in themselves, and in their own apprehension of things; yet not really, nor totally and finally
 - [john-20.typ] theconfirmation → the confirmation
 
 ## punctuation

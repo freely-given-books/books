@@ -23,6 +23,7 @@ released or for sale yet.
 | Nehemiah | 13 | 406 | 91 | 1763-66, vol. 3 (the 1765 volume), pp. 121-152 |
 | Esther | 10 | 167 | 189 | 1763-66, vol. 3 (the 1765 volume), pp. 153-177 |
 | Job | 42 | 1,070 | 1,614 | 1763-66, vol. 3 (the 1765 volume), pp. 178-490 |
+| Psalms | 150 | 2,461 | 1,988 | 1763-66, vol. 3 (the 1765 volume), pp. 491-773, and vol. 4 (also dated 1765), pp. 3-305 |
 | Ruth | 4 | 85 | 84 | 1763-66, vol. 2 (the 1765 volume), pp. 365-382 |
 | Isaiah | 66 | 1,292 | 1,319 | 1757-58, vol. 1 (the 1757 volume), pp. 1-374 |
 | Jeremiah | 52 | 1,364 | 1,125 | 1757-58, vol. 1 (the 1757 volume), pp. 375-657 |

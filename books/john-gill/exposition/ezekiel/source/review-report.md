@@ -3,12 +3,13 @@
 | kind | count |
 | --- | --- |
 | spelling | 39 |
-| emendation | 8 |
+| emendation | 9 |
 | punctuation | 2 |
 | italic | 1 |
 
 ## emendation
 
+- [ezekiel-1.typ] Cocceius → Gerhard
 - [ezekiel-1.typ] he → be
 - [ezekiel-9.typ] de struction → destruction
 - [ezekiel-16.typ] well → well as
