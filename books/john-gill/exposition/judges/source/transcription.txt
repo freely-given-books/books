@@ -5345,7 +5345,7 @@ went up to the hill again with his 300 men only,
 #catch to
 #sig Vol. II. Nº. 10. F f f f
 #notes
-a | {he:אצרפם} defæcabo, Druſius, eliquabo, ſeu purgabo, Fiſcator.
+a | {he:אצרפם} defæcabo, Druſius, eliquabo, ſeu purgabo, Piſcator.
 b | Var. Hiſt. l. 1. c. 4,
 c | Hiſt. Animal. l. 8. c. 6.
 d | Achilles Tatius, l. 4.
@@ -14607,7 +14607,7 @@ and cities adjacent, to procure food for this large
 army; for they came from their homes without
 any proviſion, not knowing that the affair would
 retard them long; but perceiving that it would re-
-quire time before is could be determined, they
+quire time before it could be determined, they
 judged it the wiſeſt method for ſome to be appoint-
 ed to take care of proviſion for the army, that it
 might not be ſcattered about on that account, but

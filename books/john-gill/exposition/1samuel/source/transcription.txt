@@ -9700,7 +9700,7 @@ yet going on all four, as we ſay, he ſurmounted
 the difficulty; for he took this method of going
 on his hands and feet, not ſo much that he might
 not be ſeen; but becauſe otherwiſe he could not
-have got up, nor being able to ſtand on his feet;
+have got up, not being able to ſtand on his feet;
 ſome think it was the precipice called <i>Bozez</i> he
 climbed, which according to the <i>Targum</i> had its
 name from its being lubricous and ſlippery: <i>and</i>
@@ -15160,7 +15160,7 @@ on the table, and the proviſions of it.
 #catch ꝟ. 25.
 #sig 1
 #notes
-u | {he:ויסף} & addidit, Pagninus, Montanus, Vatablus; ſo the Tigurine ve ſion.
+u | {he:ויסף} & addidit, Pagninus, Montanus, Vatablus; ſo the Tigurine verſion.
 w | {he:אהבת נפשו} ſecundum dilectionem animæ ſuæ, Pagninus; amore ſui ipſius, Junius & Tremellius.
 x | {he:ביום המעשה} in die operis, Pagninus, Montanus, Vatablus; die profeſto, Tigurine verſion.
 y | {he:שלשת תרד מאד} tertiabis, deſcendes valde, Montanus; deſcendes ter, <i>vel</i> tertiabis deſcendere, Caſtalio; ſo Patrick.

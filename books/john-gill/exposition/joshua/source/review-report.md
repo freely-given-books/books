@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 25 |
+| spelling | 23 |
 | emendation | 12 |
 | note moved | 5 |
 | punctuation | 2 |
@@ -50,7 +50,5 @@
 - seveveral → several
 - strongst → strongest
 - then → than
-- tke → the
-- tkee → thee
 - veiw → view
 

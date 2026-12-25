@@ -14,6 +14,7 @@ released or for sale yet.
 | Joshua | 24 | 657 | 541 | 1763-66, vol. 2 (the 1764 volume), pp. 164-257 |
 | Judges | 21 | 618 | 445 | 1763-66, vol. 2 (the 1764 volume), pp. 258-364 |
 | 1 Samuel | 31 | 810 | 580 | 1763-66, vol. 2 (the 1764 volume), pp. 383-527 |
+| 2 Samuel | 24 | 644 | 427 | 1763-66, vol. 2 (the 1764 volume), pp. 528-625 |
 | Ruth | 4 | 85 | 84 | 1763-66, vol. 2 (the 1765 volume), pp. 365-382 |
 | Isaiah | 66 | 1,292 | 1,319 | 1757-58, vol. 1 (the 1757 volume), pp. 1-374 |
 | Jeremiah | 52 | 1,364 | 1,125 | 1757-58, vol. 1 (the 1757 volume), pp. 375-657 |
