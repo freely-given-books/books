@@ -2,11 +2,12 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 85 |
-| emendation | 47 |
+| punctuation | 129 |
+| emendation | 115 |
+| spelling | 98 |
+| spacing | 56 |
+| italic | 27 |
 | note moved | 1 |
-| punctuation | 1 |
-| spacing | 1 |
 
 ## emendation
 
@@ -14,16 +15,28 @@
 - [psalms-7.typ] for → 
 - [psalms-8.typ] the → that
 - [psalms-8.typ] and → 
+- [psalms-9.typ] xlv → 45
 - [psalms-9.typ] mu sician → musician
+- [psalms-9.typ] xvi → 
+- [psalms-9.typ] xix → 19
+- [psalms-9.typ] xx → 20
 - [psalms-10.typ] and → 
 - [psalms-12.typ] him → sin
+- [psalms-16.typ] lvi → 56
+- [psalms-16.typ] lvii → 57
+- [psalms-16.typ] lviii → 58
+- [psalms-16.typ] lix → 59
+- [psalms-16.typ] lx → 60
 - [psalms-19.typ note] sup - “ ported → supported
 - [psalms-19.typ] renit → render it
 - [psalms-22.typ] resi dence → residence
+- [psalms-22.typ] Exod → Exod 14:15
+- [psalms-22.typ] xiv . 15 . → 
 - [psalms-22.typ] the → 
 - [psalms-24.typ] of → 
 - [psalms-25.typ] break ings → breakings
 - [psalms-25.typ] right ousness → righteousness
+- [psalms-25.typ] iii → :
 - [psalms-29.typ] dayglory → day glory
 - [psalms-31.typ] by → any
 - [psalms-34.typ] the → 
@@ -31,40 +44,227 @@
 - [psalms-37.typ] and → 
 - [psalms-38.typ] here → 
 - [psalms-42.typ] and → 
+- [psalms-59.typ] lvii → 57
+- [psalms-60.typ] xi → 11
+- [psalms-60.typ] xvii → 17
+- [psalms-60.typ] xviii → 18
+- [psalms-62.typ] cii → 
+- [psalms-62.typ] cxlii → 142
 - [psalms-64.typ] by → in
 - [psalms-67.typ] repeti tition → repetition
 - [psalms-68.typ] her → his
 - [psalms-71.typ] ascribes → ascribes it
 - [psalms-74.typ] pro phanation → profanation
 - [psalms-74.typ] ot → of
+- [psalms-75.typ] iii → 
 - [psalms-75.typ] pro motion → promotion
+- [psalms-78.typ] xii → 
+- [psalms-78.typ] xiii → 13
+- [psalms-78.typ] xiv → 14
+- [psalms-78.typ] xvi → 16
+- [psalms-78.typ] xx → 20
+- [psalms-78.typ] xxi → 21
+- [psalms-78.typ] xvi → 
+- [psalms-78.typ] xxi → 21
 - [psalms-78.typ] on → 
 - [psalms-78.typ] at → it
 - [psalms-78.typ] ex cept → except
 - [psalms-78.typ] com mitted → committed
+- [psalms-79.typ] i → 
+- [psalms-79.typ] iii → 3
+- [psalms-79.typ] i → 
+- [psalms-79.typ] iii → 3
+- [psalms-79.typ] viii → 
+- [psalms-79.typ] i → 
+- [psalms-79.typ] viii → 
+- [psalms-79.typ] ix → 9
+- [psalms-79.typ] i → 
+- [psalms-79.typ] ii → 2
+- [psalms-79.typ] i → 
+- [psalms-79.typ] iii → 3
+- [psalms-83.typ] . iv . → 4:
+- [psalms-83.typ] v → 5
+- [psalms-86.typ] xi → 11
+- [psalms-86.typ] xii → 12
+- [psalms-88.typ] xxii → 
+- [psalms-88.typ] xl → 40
+- [psalms-89.typ] iii → 
+- [psalms-89.typ] xx → 20
+- [psalms-89.typ] xxii → 22
+- [psalms-89.typ] liii → 53
+- [psalms-89.typ] Es → Is
+- [psalms-89.typ] ii → 
+- [psalms-89.typ] Es → Is
+- [psalms-89.typ] xlii → 
+- [psalms-89.typ] xlii → 
+- [psalms-89.typ] lxiii → 63
+- [psalms-89.typ] . xliv . → 44:
 - [psalms-89.typ] re concileable → reconcileable
+- [psalms-90.typ] xvii → 
 - [psalms-94.typ] so → so they
 - [psalms-94.typ] thought → 
 - [psalms-94.typ] ex ceeding → exceeding
 - [psalms-95.typ] mi nistry → ministry
 - [psalms-98.typ] ro → to
+- [psalms-99.typ] xcth → 90
+- [psalms-103.typ] xxxiii → 
+- [psalms-103.typ] xxxiv → 34
+- [psalms-105.typ] vii → 
+- [psalms-105.typ] xxvi → 26:
 - [psalms-116.typ] bygod → by God
 - [psalms-118.typ] right → right hand
 - [psalms-119.typ] towalk → to walk
 - [psalms-119.typ] and → 
 - [psalms-119.typ] So dom → Sodom
 - [psalms-119.typ] Je shuah → Jeshuah
+- [psalms-121.typ] cxxiii → 123
+- [psalms-121.typ] Psal → Ps 118
+- [psalms-121.typ] cxviii . → 
 - [psalms-133.typ] bone → band
 - [psalms-138.typ] in tegrity → integrity
 - [psalms-139.typ note] Ohio → Clio
+- [psalms-143.typ] xlii → 
+- [psalms-143.typ] lxiii → 63:
+- [psalms-143.typ] lxxxiv → 84
 
 ## punctuation
 
+- [psalms-9.typ] . → ,
+- [psalms-9.typ] . → 
+- [psalms-9.typ] . → 16
+- [psalms-9.typ] . → ,
+- [psalms-16.typ] . → 
+- [psalms-25.typ] . → 3
+- [psalms-25.typ] . → ,
 - [psalms-38.typ] ; → ; none
+- [psalms-59.typ] . → :
+- [psalms-59.typ] . → ,
+- [psalms-60.typ] . → :
+- [psalms-60.typ] . → 
+- [psalms-60.typ] . → :
+- [psalms-60.typ] . → 
+- [psalms-60.typ] . → :
+- [psalms-60.typ] . → ,
+- [psalms-62.typ] . → 
+- [psalms-62.typ] . → 102,
+- [psalms-62.typ] . → :
+- [psalms-62.typ] . → ;
+- [psalms-75.typ] . → 
+- [psalms-75.typ] . → 
+- [psalms-75.typ] . → 3:
+- [psalms-78.typ] . → 
+- [psalms-78.typ] . → 12:
+- [psalms-78.typ] . → ,
+- [psalms-78.typ] . → 
+- [psalms-78.typ] . → :
+- [psalms-78.typ] . → 
+- [psalms-78.typ] . → :
+- [psalms-78.typ] . → 
+- [psalms-78.typ] . → :
+- [psalms-78.typ] . → ,
+- [psalms-78.typ] . → 
+- [psalms-78.typ] . → :
+- [psalms-78.typ] . → 
+- [psalms-78.typ] . → :
+- [psalms-78.typ] . → ,
+- [psalms-78.typ] . → 
+- [psalms-78.typ] . → 16:
+- [psalms-78.typ] . → ,
+- [psalms-78.typ] . → 
+- [psalms-78.typ] . → :
+- [psalms-79.typ] . → 
+- [psalms-79.typ] . → 1:
+- [psalms-79.typ] . → 
+- [psalms-79.typ] . → :
+- [psalms-79.typ] . → ;
+- [psalms-79.typ] . → 
+- [psalms-79.typ] . → 1:
+- [psalms-79.typ] . → ,
+- [psalms-79.typ] . → ,
+- [psalms-79.typ] . → ,
+- [psalms-79.typ] . → 
+- [psalms-79.typ] . → :
+- [psalms-79.typ] . → ;
+- [psalms-79.typ] . → 
+- [psalms-79.typ] . → 8:
+- [psalms-79.typ] . → ,
+- [psalms-79.typ] . → 
+- [psalms-79.typ] . → 1:
+- [psalms-79.typ] . → ;
+- [psalms-79.typ] . → 
+- [psalms-79.typ] . → 8:
+- [psalms-79.typ] . → 
+- [psalms-79.typ] . → :
+- [psalms-79.typ] . → ,
+- [psalms-79.typ] . → 
+- [psalms-79.typ] . → 1:
+- [psalms-79.typ] . → ,
+- [psalms-79.typ] . → ,
+- [psalms-79.typ] . → 
+- [psalms-79.typ] . → :
+- [psalms-79.typ] . → ;
+- [psalms-79.typ] . → 
+- [psalms-79.typ] . → 1:
+- [psalms-79.typ] . → 
+- [psalms-79.typ] . → :
+- [psalms-79.typ] . → ,
+- [psalms-83.typ] . → 
+- [psalms-83.typ] . → :
+- [psalms-83.typ] . → ;
+- [psalms-86.typ] . → :
+- [psalms-86.typ] . → ,
+- [psalms-86.typ] . → 
+- [psalms-86.typ] . → :
+- [psalms-86.typ] . → ,
+- [psalms-88.typ] . → 
+- [psalms-88.typ] . → 22:
+- [psalms-88.typ] . → ,
+- [psalms-88.typ] . → 
+- [psalms-88.typ] . → :
+- [psalms-89.typ] . → 
+- [psalms-89.typ] . → 3:
+- [psalms-89.typ] . → 
+- [psalms-89.typ] . → :
+- [psalms-89.typ] . → ,
+- [psalms-89.typ] . → 
+- [psalms-89.typ] . → :
+- [psalms-89.typ] . → :
+- [psalms-89.typ] . → ,
+- [psalms-89.typ] . → a
+- [psalms-89.typ] . → 2:
+- [psalms-89.typ] . → a
+- [psalms-89.typ] . → 42:
+- [psalms-89.typ] . → ;
+- [psalms-89.typ] . → a
+- [psalms-89.typ] . → 42:
+- [psalms-89.typ] . → ,
+- [psalms-89.typ] . → 
+- [psalms-89.typ] . → :
+- [psalms-89.typ] . → ,
+- [psalms-90.typ] . → 
+- [psalms-90.typ] . → 17,
+- [psalms-90.typ] . → ;
+- [psalms-103.typ] . → 
+- [psalms-103.typ] . → 33:
+- [psalms-103.typ] . → ,
+- [psalms-103.typ] . → 
+- [psalms-103.typ] . → :
+- [psalms-105.typ] . → 
+- [psalms-105.typ] . → 7:
+- [psalms-105.typ] . → 
+- [psalms-121.typ] . → :
+- [psalms-143.typ] . → 
+- [psalms-143.typ] . → 42:
+- [psalms-143.typ] . → 
+- [psalms-143.typ] . → 
+- [psalms-143.typ] . → :
 
 ## spelling
 
+- Maccab → Macc (×7)
+- Psal → Ps (×3)
 - blesings → blessings (×3)
+- Numb → Num (×2)
 - commited → committed (×2)
 - cuting → cutting (×2)
 - terrestial → terrestrial (×2)
@@ -84,6 +284,7 @@
 - at → a
 - bringth → bringeth
 - care → cares
+- chap → ch
 - chil → chill
 - commiting → committing
 - confovuded → confounded
