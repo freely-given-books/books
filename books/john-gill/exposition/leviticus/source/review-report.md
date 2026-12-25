@@ -3,7 +3,7 @@
 | kind | count |
 | --- | --- |
 | emendation | 33 |
-| spelling | 23 |
+| spelling | 28 |
 | grammar | 1 |
 | note moved | 1 |
 
@@ -58,12 +58,17 @@
 - Meta → Mela
 - Peach → Peah
 - atonment → atonement
+- bread → bread-
 - concering → concerning
 - confimed → confirmed
+- covetuousness → covetousness
 - frst → first
 - hastily → harshly
+- hegoats → he-goats
 - idolatrous → idolatries
 - inpurity → impurity
+- ofering → offering
+- priestood → priesthood
 - skekels → shekels
 - synagouges → synagogues
 - terrible → horrible

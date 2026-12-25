@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 46 |
+| spelling | 47 |
 | emendation | 17 |
 | grammar | 2 |
 
@@ -60,6 +60,7 @@
 - fo → for
 - gives → give
 - helamb → he-lamb
+- moveble → moveable
 - nanature → nature
 - pcccati → peccati
 - poople → people

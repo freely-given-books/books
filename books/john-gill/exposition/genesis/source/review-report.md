@@ -2,29 +2,46 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 49 |
-| emendation | 14 |
+| spelling | 54 |
+| emendation | 29 |
 | note moved | 3 |
+| spacing | 2 |
 
 ## emendation
 
 - [genesis-2.typ] may → may be
+- [genesis-2.typ] it → is
+- [genesis-10.typ] the → 
+- [genesis-13.typ] ap peared → appeared
 - [genesis-13.typ] re port → report
+- [genesis-14.typ] to → 
 - [genesis-14.typ] judg ment → judgment
+- [genesis-17.typ] cap tive → captive
 - [genesis-19.typ] no more than → 
 - [genesis-19.typ] 24 → 24 leagues
+- [genesis-26.typ] and → 
 - [genesis-29.typ] from → for
 - [genesis-30.typ] were → were not
+- [genesis-31.typ] mes senger → messenger
 - [genesis-31.typ] ke → he
+- [genesis-31.typ] the → 
+- [genesis-32.typ] bro ther → brother
+- [genesis-34.typ] ravish ment → ravishment
+- [genesis-34.typ] ab horred → abhorred
+- [genesis-35.typ] bu ried → buried
+- [genesis-37.typ] the → 
 - [genesis-44.typ] he → he was
+- [genesis-44.typ] bro ther → brother
 - [genesis-45.typ] be → 
 - [genesis-45.typ] perhaps → persons
 - [genesis-46.typ] them → him
 - [genesis-49.typ] ballu strade → ballustrade
 - [genesis-49.typ] the → 
+- [genesis-49.typ] bles sed → blessed
 
 ## spelling
 
+- inlaw → in-law (×3)
 - Accordiug → According
 - Cannan → Canaan
 - Capthtorim → Caphtorim
@@ -57,11 +74,13 @@
 - minstring → ministring
 - myrrrhe → myrrhe
 - particnlarly → particularly
+- refering → referring
 - remellius → Tremellius
 - rings → ring
 - says → say
 - servants → servant
 - sowing → sewing
+- subjecton → subjection
 - sun → son
 - swelling → smelling
 - tell → tells
