@@ -3,9 +3,9 @@
 | kind | count |
 | --- | --- |
 | spelling | 70 |
-| emendation | 27 |
+| emendation | 29 |
+| punctuation | 3 |
 | spacing | 2 |
-| punctuation | 2 |
 
 ## emendation
 
@@ -36,11 +36,14 @@
 - [isaiah-64.typ] trem bling → trembling
 - [isaiah-66.typ] mysti cal → mystical
 - [isaiah-66.typ] peo ple → people
+- [isaiah-66.typ] , not only → 
+- [isaiah-66.typ] but → but not
 
 ## punctuation
 
 - [isaiah-60.typ] ; → ;”
 - [isaiah-65.typ] , → , and treading
+- [isaiah-66.typ] : → ; see Rev. xx. 11.
 
 ## spelling
 
@@ -109,5 +112,5 @@
 - vengegance → vengeance
 - ways → way
 - xiii → xxiii
-- yearsreign → years-reign
+- yearsreign → years
 
