@@ -2,8 +2,8 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 54 |
-| emendation | 29 |
+| spelling | 55 |
+| emendation | 30 |
 | note moved | 3 |
 | spacing | 2 |
 
@@ -29,6 +29,7 @@
 - [genesis-34.typ] ravish ment → ravishment
 - [genesis-34.typ] ab horred → abhorred
 - [genesis-35.typ] bu ried → buried
+- [genesis-35.typ] is → it
 - [genesis-37.typ] the → 
 - [genesis-44.typ] he → he was
 - [genesis-44.typ] bro ther → brother
@@ -79,6 +80,7 @@
 - rings → ring
 - says → say
 - servants → servant
+- sible → visible
 - sowing → sewing
 - subjecton → subjection
 - sun → son
