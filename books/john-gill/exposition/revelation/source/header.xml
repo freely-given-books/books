@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title>An Exposition of the New Testament: the Revelation of St. John the Divine</title>
+<author>Gill, John, 1697-1771.</author>
+</titleStmt>
+<editionStmt><edition>The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 639-813, transcribed for Freely Given Books</edition></editionStmt>
+<publicationStmt>
+<publisher>Freely Given Books</publisher>
+<availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0: this transcription of a public-domain print is dedicated to the public domain.</licence></availability>
+</publicationStmt>
+<sourceDesc>
+<biblFull>
+<titleStmt><title>An Exposition of the New Testament</title><author>Gill, John, 1697-1771.</author></titleStmt>
+<editionStmt><edition>The first edition, 1746-48, vol. 3 (the 1746_3 volume).</edition></editionStmt>
+<publicationStmt><publisher>London</publisher><date>1746-1748</date></publicationStmt>
+<notesStmt><note>Transcribed from the ECCO microfilm of the 1746-48 folio (frames 641-817; printed page = frame - 2 to p. 801 (frame 803), then frame - 4, pp. 800-801 having been filmed twice; ECCO film bim_eighteenth-century_an-exposition-of-the-new_1746_3). Every page typed from the image by a cold reader, sample pages by a second; the notes read a second time; every Hebrew, Greek and Syriac run and every place the readers differed settled on the page image. The long s is kept as printed (ſ); line-end hyphens are &lt;g ref="char:EOLhyphen"/&gt;; Gill's drop capitals are marked &lt;hi rend="dropcap"&gt;; italics are the print's own, marked while reading; the lemma rule marks each verse's opening quotation.</note></notesStmt>
+</biblFull>
+</sourceDesc>
+</fileDesc>
+</teiHeader>

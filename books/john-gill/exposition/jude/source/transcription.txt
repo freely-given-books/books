@@ -1,0 +1,1887 @@
+# Jude, John Gill’s Exposition. The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 626-638. As printed.
+# Format as jude/orig.final.txt: #page <printed> <frame>; #head/#sig/#catch = furniture; #block h|a|b; printed lines; {x} = note marker;
+# #notes = one note per line 'x | text'; long s as printed (ſ); italics marked <i>..</i>; #dropcap X before the line a drop cap begins;
+
+#page 626 f628
+#head 626 III. JOHN. ꝟ. 14.
+#block h
+The General Epiſtle of J U D E.
+#block a
+THAT this Epiſtle was written by Jude,
+one of the twelve Apoſtles of Chriſt, and
+not by Jude the fifteenth biſhop of Je-
+ruſalem, who lived in the time of Trajan,
+a little before Bar Cocab, the falſe Meſſiah, as Grotius
+thought, is evident, from his being called in the
+Epiſtle itſelf, the brother of James, and which is
+confirmed by all copies; and its agreement with
+the ſecond Epiſtle of Peter ſhows it to have been
+written about the ſame time, and upon the ſame
+occaſion. As to Jude’s not calling himſelf an Apo-
+ſtle, but a ſervant of Jeſus Chriſt, it may be ob-
+ſerved, that the latter is much the ſame with the
+former, and the Apoſtle Paul ſometimes uſes them
+both, as in Rom. i. 1. Tit. i. 1. and ſometimes nei-
+ther, as in 1 Theſſ. i. 1. 2 Theſſ. i. 1. Philem. 1. and
+ſometimes only ſervant, as Jude does here, Phil. i. 1.
+tho’ in ſome copies of the title of this Epiſtle, he is
+called Jude the Apoſtle; and as to Jude’s making
+mention of the Apoſtles as if he was later than they,
+and not of their number, ver. 17. it may be re-
+turned for anſwer to it, that the Apoſtle Peter ex-
+preſſes himſelf much in the ſame manner, 2 Pet. iii.
+2. where ſome copies, inſtead of us the Apoſtles, read
+your Apoſtles; ſee the note there; moreover, Jude
+ſeems to cite a paſſage out of Peter, as Peter in the
+ſame chapter cites the Apoſtle Paul, which only
+ſhows agreement in their doctrine and writing; and
+at moſt it only follows from hence, that Jude wrote
+after ſome of the Apoſtles, as Paul and Peter, who
+had foretold there would be mockers in the laſt
+time; and that Jude had lived to be a witneſs of the
+truth of what they had ſaid; nor does he exclude
+himſelf from their number. And that this Epiſtle
+is a genuine one, appears from the majeſty of its
+ſtile, the truth of doctrine contained in it, and its
+agreement with the ſecond Epiſtle of Peter, and
+from the early reception of it in the churches. Eu-
+#block b
+ſebius{a} ſays, it was reckoned among the ſeven catho-
+lic Epiſtles, and was publiſhed in moſt churches;
+tho’ he obſerves, that many of the antients make no
+mention of it: but certain it is, that ſeveral of the
+antient writers before him do make mention of it,
+and cite it as genuine, as Clemens Alexandrinus{b}, Ter-
+tullian{c}, and Origen{d}: and as for the prophecy of
+Enoch, cited in this Epiſtle, it is not taken out of
+an apochrypal book, that bears that name, for the
+Apoſtle makes no mention of any writing of his,
+but of a prophecy; and had he cited it out of that
+book, as it was truth, it can no more prejudice
+the authority of this Epiſtle, than the citations made
+by the Apoſtle Paul out of the heathen poets, can
+affect his Epiſtles; and whereas there is an account
+alſo given in this Epiſtle of a diſpute about the body
+of Moſes, no where elſe to be met with, ſuppoſing
+it to be underſtood of his real body, of which ſee
+the note on the place; this can be no more an ob-
+jection to the genuineneſs of this Epiſtle, than the
+mention of Jannes and Jambres, who withſtood Mo-
+ſes, by the Apoſtle Paul, is an objection to an Epiſtle
+of his, whoſe names are not to be met with in other
+parts of ſcripture; but were what were known by
+tradition, as might be the caſe here. The Epiſtle is
+called catholic, or general, becauſe it is not written
+to any particular perſon or church, but to the ſaints
+in general, and it may be to the ſame perſons that
+Peter wrote his; ſee 1 Pet. i. 1. 2 Pet. i. 1. and
+who ſeem to be chiefly the believing Jews; ſee ver.
+5, 17. tho’ the Syriac verſion of ver. 1. reads, Jude,
+a ſervant of Jeſus Chriſt—{he:לעמים}, to the nations or
+Gentiles, called, &c. the deſign of the Epiſtle to both,
+is to exhort them to continue in the faith, and con-
+tend for it; and to deſcribe falſe teachers, to point
+out their principles, practices, and dreadful end,
+that ſo they might ſhun and avoid them.
+#block a
+THE writer of this Epiſtle deſcribes himſelf
+by his name, Jude; by his ſpiritual condition,
+a ſervant of Chriſt; and by his natural relation, a
+brother of James; and inſcribes it to perſons choſen
+of God, ſecured in Chriſt, and called by grace,
+ver. 1. whom he ſalutes, and wiſhes a multiplication
+of mercy, peace, and love unto, ver. 2. and then
+#block b
+points at the ſubject matter of his Epiſtle, the com-
+mon ſalvation; and his view in writing it, which was
+to exhort them to contend earneſtly for the Goſpel;
+which exhortation was neceſſary, ſince ſome repro-
+bate and wicked men, abuſers of the grace of God,
+and blaſphemers of the perſon of Chriſt, had got in
+among them, ver. 3, 4. and in order to deter them
+from
+#notes
+a | Hiſt. Eccleſ. l. 2. c, 23.
+b | Pædagog. l. 3. c. 8. p. 239. & Stromat. l. 3. p. 431.
+c | De Cultu Fœmin. l. 1. c. 3.
+d | In Joſh. Homil. 7. fol. 156. E. & Comment. in Matth. p. 223. Ed. Huet.
+
+#page 627 f629
+#head ꝟ. 1. J U D E. 627
+#block a
+from following their pernicious ways, he lays before
+them various inſtances of divine vengeance on ſin-
+ners; as the Iſraelites, whom God delivered out of
+Egypt, and yet deſtroyed them for their unbelief;
+the angels, who not content with their firſt eſtate,
+forſook their habitation, and are reſerved in chains
+of darkneſs to the day of judgment; and the inhabi-
+tants of Sodom and Gomorrha, and the adjacent cities,
+who for their uncleanneſs ſuffer the vengeance of
+eternal fire, as an example to others, ver. 5, 6, 7.
+in like manner the Apoſtle obſerves, theſe falſe
+teachers, who were filthy dreamers, defiled them-
+ſelves with ſuch ſins, and alſo deſpiſed and ſpoke
+evil of civil magiſtrates, ver. 8. which ſin of theirs
+is aggravated by Michael the archangel not railing
+at the devil, in a contention with him about the
+body of Moſes, but gently reproving him; by ſpeak-
+ing evil of what they were ignorant of, and by their
+brutiſh ſenſuality, in corrupting themſelves in things
+they had natural knowledge of, ver. 9, 10. and both
+their ſin and puniſhment are exemplified in the caſes
+of Cain, Balaam, and Core; being guilty of hatred
+of the brethren, of covetouſneſs, and of contra-
+diction, ver. 11. and by various metaphors are ſet
+forth their intemperance, hypocriſy, inſtability, un-
+fruitfulneſs, pride, wrath, and luſt, for whom the
+blackeſt darkneſs is reſerved for ever, ver. 12, 13.
+the certainty of which is proved from an antient pro-
+phecy of Enoch, concerning the coming of Chriſt
+to judgment, when vengeance will be taken on
+thoſe men for their ungodly deeds and hard ſpeeches,
+ver. 14, 15. who are further deſcribed by their
+murmurs and complaints; by their pride, reſpect
+of perſons, and covetouſneſs; by their ſcoffs, and
+walking after their own luſts, as had been foretold
+by the Apoſtles of Chriſt; by ſeparating themſelves
+from the ſaints, and by their ſenſuality, and not ha-
+ving the Spirit of God, ver. 16, 17, 18, 19. and
+the Apoſtle having thus at large deſcribed theſe falſe
+teachers, by reaſon of whom the ſaints were in dan-
+ger, directs them to the uſe of means by which they
+might be ſecured from them; ſuch as building
+themſelves up in their moſt holy faith, praying in
+the Holy Ghoſt, keeping themſelves in the love of
+God, and looking for the mercy of Chriſt unto
+eternal life, ver. 20, 21. and he teaches them not
+only to be concerned for themſelves, but for others
+alſo, who were in danger from theſe deceivers; to
+deal with ſome in a tender and compaſſionate way,
+with others more roughly, expreſſing an hatred to
+a filthy converſation, ver. 22, 23. and then the
+Epiſtle is concluded with a doxology, or an aſcrip-
+tion of glory to the only wiſe God our Saviour, who
+is able to keep his people from falling into ſuch
+pernicious principles and practices, and to preſent
+them faultleſs before his glorious preſence with ex-
+ceeding joy, ver. 24, 25.
+Ver. 1. Jude the ſervant of Jeſus Chriſt, &c.]
+The author of this Epiſtle is the ſame who is elſe-
+where called Judas, Luke vi. 16. and John xiv. 22.
+who was one of the twelve Apoſtles of Chriſt, whoſe
+name was alſo Lebbeus, and whoſe ſurname was
+Thaddeus, Matt. x. 3. the name is the ſame with
+Jehudah, Gen. xxix. 35. and xlix. 8. which comes
+from a word that ſignifies to praiſe or confeſs; and
+in the Rabbinical dialect is called {he:יהודא}, Juda{e}, as
+here. He ſtiles himſelf the ſervant of Jeſus Chriſt;
+ſee the note on Rom. i. 1. tho’ this is a title com-
+mon to all believers, yet here, and in ſome other
+places, it is peculiar to an Apoſtle, or miniſter of
+the Goſpel; and therefore is uſed not merely in hu-
+#block b
+mility, and to acknowledge obedience to Chriſt, but
+as a title of dignity and honour: and the Apoſtle
+goes on to deſcribe himſelf by his natural relation,
+and brother of James; not the ſon of Zebedee, but
+of Alpheus, Matt. x. 2, 3. and this he mentions
+partly to diſtinguiſh himſelf from others of that
+name, as Judas Iſcariot, and Judas called Barſabas;
+and partly for the ſake of honour and credit, James
+being a very great man, a man of great note and
+eſteem, and who ſeemed to be a pillar in the church,
+and was called the brother of our Lord, Gal. ii. 9.
+and i. 19. an account of the perſons to whom this
+Epiſtle is inſcribed next follows, to them that are
+ſanctified by God the Father; which is to be under-
+ſtood not of internal ſanctification, which is uſually
+aſcribed to the Spirit of God, but of the act of eter-
+nal election, which is peculiar to God the Father;
+in which ſenſe Chriſt is ſaid to be ſanctified by the
+Father, and men ordained and appointed to an of-
+fice, and veſſels are ſet apart for the owners uſe;
+John x. 36. Jer. i. 5. 2 Tim. ii. 21. the language
+is taken from the ceremonial law, by which perſons
+and things were ſanctified, or ſet apart for ſacred
+uſe and ſervice; ſee Exod. xiii. 2, 12. Lev. xxvii.
+14, 16. and ſo the elect of God are by God the
+Father ſanctified and ſet apart in the act of election,
+which is expreſſed by this word; partly becauſe of
+its ſeparating nature, men being by it ſeparated
+from the reſt of the world, to the uſe and ſervice of
+God, and for his glory, ſo that they are a diſtinct
+and peculiar people; and partly becauſe ſuch are
+choſen through ſanctification of the Spirit, and unto
+holineſs both in this world and that which is to come;
+ſo that the doctrine of election is no licentious doc-
+trine; for tho’ holineſs is not the cauſe of it, yet is
+a means fixed in it, and is certain by it, and an
+evidence of it: the Alexandrian copy, and ſome
+others, and the Vulgate Latin and Syriac verſions
+read, to them that are loved by God the Father;
+election is the fruit and effect of love; thoſe that
+are ſanctified or ſet apart by the Father in election,
+are loved by him. The Ethiopic verſion renders it
+quite otherwiſe, to them that love God the Father;
+which flows from the Father’s love to them: and
+preſerved in Jeſus Chriſt; thoſe who are ſanctified,
+or ſet apart by God the Father in election, are in
+Chriſt, for they are choſen in him; they have a
+place in his heart, and they are put into his hands,
+and are in him, and united to him as members to
+an head, and were repreſented by him in the cove-
+nant of grace; and being in him, they are preſerved
+by him, and that before they are called, as well as
+after; wherefore this character is put before that of
+being called, tho’ the Syriac verſion puts that in the
+firſt place: there is a ſecret preſervation of them in
+Chriſt before calling, from condemnation and the
+ſecond death; they were not preſerved from falling
+in Adam, with the reſt of mankind, nor from the
+corruption of human nature, nor from actual ſins
+and tranſgreſſions; yet, notwithſtanding theſe, were
+ſo preſerved that the law could not execute the ſen-
+tence of condemnation on them, nor ſin damn them,
+nor ſatan, who led them captive, hale them to pri-
+ſon; and after calling, they are preſerved not from
+indwelling ſin, nor from the temptations of ſatan,
+nor from doubts and fears and unbelief, nor from
+ſlips and falls into ſin; but from the tyranny and do-
+minion of ſin, from being devoured by ſatan; and
+from a total and final falling away: they are pre-
+ſerved in the love of God, and of Chriſt; in the co-
+venant of grace; in a ſtate of juſtification and adop-
+tion; and in the paths of truth, faith, and holineſs;
+and
+#notes
+e | Yalkut Simeoni, par. 2. fol. 50. 2.
+
+#page 628 f630
+#head 628 ꝟ.2, 3.
+#block h
+J U D E.
+#block a
+and are preſerved ſafe to the heavenly kingdom and
+glory: their other character follows, and called;
+not merely externally by the miniſtry of the word,
+but internally by the ſpirit and grace of God; ſo
+that this is to be underſtood of a ſpecial and effectual
+call, whereby ſouls are called out of darkneſs into
+light, and from bondage to liberty ; and from a
+dependance on themſelves to the grace and righteouſneſs
+of Chriſt; and from ſociety with the men
+of the world to fellowſhip with him; and to eternal
+glory, ſo as to have faith and hope concerning it.
+Ver. 2. Mercy unto you, and peace and love be
+multiplied.] In this ſalutation the Apoſtle wiſhes
+for a multiplication of mercy, from God the Father,
+by whom theſe perſons were ſanctified : mercy is a
+perfection in God; and ſhows itſelf in a ſpecial manner
+towards the elect, in the covenant of grace, in
+the proviſion of Chriſt as a ſaviour, in the miſſion
+of him into this world, in redemption by him, in
+the forgiveneſs of ſin, in regeneration, and in their
+whole ſalvation; and the multiplication of it intends
+an enlarged view and freſh application of it, which
+they ſometimes ſtand in need of, as under deſertions,
+when they want the ſenſe and manifeſtation of it to
+them; and under temptations and afflictions, when
+they need ſympathy and compaſſion; and when they
+fall into ſin they ſtand in need of the freſh diſcoveries
+and application of pardoning mercy to them. Moreover,
+herein is wiſhed for a multiplication of peace
+from Chriſt, in whom theſe choſen ones were preſerved;
+and may deſign a freſh and enlarged view
+of peace being made for them by his blood, and an
+increaſe of conſcience-peace in their own hearts, as
+the effect of it; and may include peace, and an abundance
+of it, among themſelves, as well as all proſperity,
+both external, internal, and eternal : like-
+wiſe in the ſalutation, love, and a multiplication of
+it is wiſhed for from the Spirit of God, by whom
+they were called ; and may be underſtood of
+the love with which God loved them; and which
+may be ſaid to be multiplied, when it is gradually
+ſhed abroad in their hearts by the Spirit, and they
+are by degrees led into it more and more, and the
+acts of it are drawn out and ſet before them one after
+another, and freſh manifeſtations of it are made
+unto them; as in afflictive providences, after the
+hidings of God’s face, and under temptations: and
+it may deſign the love with which they love God,
+which may be increaſed and made to abound more
+and more.
+Ver. 3. Beloved, when I gave all diligence to write
+unto you, &c.] The Apoſtle calls the perſons he
+writes unto beloved; as they were of God, and by
+him and other ſaints; and he ſignifies his diligence
+in writing to them : and the ſubject of his writing
+was, of the common ſalvation; which deſigns either
+the Goſpel, ſometimes called ſalvation, in oppo-
+ſition to the law, which is a miniſtration of condemnation;
+and becauſe it is a declaration of ſalvation,
+and a means of it; and may be ſaid to be
+common, becauſe preached to all, Jews and Gentiles:
+or Jeſus Chriſt the Saviour himſelf, who is alſo
+ſometimes called ſalvation, becauſe he was called
+and appointed to it, and undertook it, and is become
+the author of it; and may be ſaid to be a com-
+mon ſaviour, not of all men, but of all his people;
+of his whole body, the church, and every member
+of it, and of all ſorts of men, in all nations: or elſe
+that ſpiritual and eternal ſalvation wrought out by
+him, which is common, not to all men, for all are
+not ſaved with it, but to all the elect of God, and
+true believers in Chriſt ; the love of God is common
+to them all alike; the choice of them to eter-
+#block b
+nal ſalvation is the ſame; the covenant of grace,
+the bleſſings and promiſes of it, are equally ſhared
+by them; and they are bought with the ſame price
+of Chriſt's blood, and are juſtified by the ſame righteouſneſs,
+and are regenerated, ſanctified, and called
+by the ſame grace, and ſhall poſſeſs the ſame glory:
+there is but one way of ſalvation, and that is not confined
+to any nation, family, community, or ſect
+among men. The Alexandrian copy, and two of
+Beza's, and the Syriac verſion read, our common ſalvation;
+and two other of Beza’s copies, and the
+Vulgate Latin verſion read, your common ſalvation ;
+the ſenſe is the ſame :it was needful for me to write
+unto you, and exhort you, that ye ſhould earneſtly contend
+for the faith which was once delivered unto the ſaints;
+by the faith is meant the doctrine of faith, in which
+ſenſe it is uſed whenever faith is ſaid to be preached,
+obeyed, departed, or erred from, or denied, or made
+ſhipwrack of, or when exhortations are made to ſtand
+faſt, and continue in it, or to ſtrive and contend for
+it, as here; and which is ſometimes called the word
+of faith, the faith of the Goſpel, the myſtery of faith,
+or moſt holy faith, the common faith, and as here,
+faith only; and deſigns the whole ſcheme of evangelical
+truths to be believed; ſuch as the doctrine
+of the Trinity, the deity and Sonſhip of Chriſt, the
+divinity and perſonality of the Spirit; what regards
+the ſtate and condition of man by nature, as the
+doctrines of the imputation of Adam's ſin to his poſterity,
+the corruption of nature, and the impotence of
+men to that which is good; what concerns the acts
+of grace in the Father, Son, and Spirit, towards,
+and upon the ſons of men; as the doctrines of everlaſting
+love, eternal election, the covenant of grace,
+particular redemption, juſtification by the imputed
+righteouſneſs of Chriſt, pardon and reconciliation by
+his blood, regeneration and ſanctification by the grace
+of the Spirit, final perſeverance, the reſurrection of
+the dead, and the future glory of the ſaints with
+Chriſt. This is ſaid to be delivered to the ſaints; it
+was delivered by God the Father to Chriſt as mediator,
+and by him to his Apoſtles, who may more
+eſpecially be meant by the ſaints, or holy men; who
+were choſen to be holy, and to whom Chriſt was
+made ſanctification, and who were ſanctified by the
+Spirit of God; and this faith being a moſt holy
+faith, is fit for holy men, and only proper to be
+delivered to them, and preached by them; and by
+them it was delivered to the churches, both by word
+and writing; and this delivery of it ſuppoſes that it
+is
+not an invention of men, that it is of God, and
+a
+gift of his, and given in truſt in order to be kept,
+held
+forth, and held faſt; and it was but once delivered,
+in oppoſition to the ſundry times and divers
+
+manners in which the mind of God was formerly
+made known; and deſigns the uniformity, perfection,
+and continuance of the doctrine of faith; there is no
+alteration to be made in it, or addition to it; no new
+revelations are to be expected, it has been delivered
+all
+at once: and therefore ſhould be earneſtly contended
+for; for could it be loſt, another could not
+be
+had; and the whole of it is to be contended for;
+not
+only the fundamentals, but the leſſer matters of
+faith; and not things eſſential only, but alſo what
+are circumſtantial to faith and religion; every truth,
+ordinance, and duty, and particularly the purity of
+
+faith, and its conſiſtency: and this contention includes
+a care and ſolicitude for it, to have it, own
+it,
+and hold it faſt, and adorn it; and for the preſervation
+of it, and for the ſpread of it, and that it
+might
+be tranſmitted to poſterity : and it denotes a
+conflict,
+a combat, or a fighting for it, a ſtriving
+even
+to an agony: the perſons to be contended with
+
+#page 629 f631
+#head ꝟ. 4. J U D E. 629
+#block a
+on account of it, are ſuch who deny, or depreciate
+any of the perſons in the Godhead, the aſſerters
+of the purity and power of human nature, and
+the deniers of ſovereign, efficacious, and perſever-
+ing grace: the perſons who are to contend with them
+are all the ſaints in general, to whom it is deli-
+vered; which they may do by bearing an experi-
+mental teſtimony to it, by praying for the conti-
+nuance and ſucceſs of it, by ſtanding faſt in one
+ſpirit in it, and by dying for it; and particularly
+the miniſters of the Goſpel, by preaching it boldly,
+openly, fully, and faithfully, by diſputing for it,
+and writing in the defence of it, and by laying
+down their lives, when called for: the manner in
+which this is to be done, is earneſtly, heartily, in
+good earneſt, and without deceit, zealouſly, and
+conſtantly.
+Ver. 4. For there are certain men crept in unawares,
+&c.] Theſe words contain a reaſon, why the doc-
+trine of faith ſhould be contended for, becauſe of
+falſe teachers, who are deſcribed as being then upon
+the ſpot; the Apoſtles, Peter and Paul, had fore-
+told, that they would come, but Jude here ſpeaks
+of them as in being; wherefore preſent vigour and
+vigilance were neceſſary to be uſed: their names are
+not mentioned nor their number, only that there
+were certain, or ſome men; which is done to ſtir up
+the ſaints to ſelf-examination, whether they were in
+the faith; to diligence, in finding out theſe men;
+to vigour, in oppoſing them; and to care, to nip
+error and hereſy in the bud: and they are ſaid to
+have crept in unawares; either into private houſes,
+as was the cuſtom of thoſe men; or into the churches,
+and become members of them, being the tares the
+enemy ſows among the wheat; or into the miniſtry,
+aſſuming that office to themſelves, without being
+called and ſent of God; and ſo into the public aſſem-
+blies of the ſaints, ſpreading their poiſonous doc-
+trines among them; and alſo into their affections,
+until diſcovered; and ſo the Ethiopic verſion reads
+here, becauſe ungodly men have entred into your hearts;
+and all this was at an unawares, privily, ſecretly,
+without any thought about them, or ſuſpicion of
+them: who were before of old ordained to this con-
+demnation; or judgment; meaning either judicial
+blindneſs of heart, they were given up to, in em-
+bracing and ſpreading errors and hereſies; ſo that
+theſe are not caſual things, but fall under the ordi-
+nation and decree of God, which does not make
+God the author of them, nor excuſe the men that
+hold them; and they are ordained and ordered for
+many valuable ends; on the part of God, to ſhew
+his power and wiſdom; and on the part of truth,
+that it might be tried and appear the brighter, and
+to manifeſt his people and their graces: or elſe pu-
+niſhment is deſigned, even everlaſting condemna-
+tion, to which ſome are pre-ordained of God; for
+this act of pre-ordination reſpects perſons, and not
+mere actions and events; and is not a naked pre-
+ſcience, but a real decree, and which is ſure, certain
+and irrevocable; is God’s act, and ſprings from his
+ſovereignty, is agreeable to his juſtice and holineſs;
+nor is it contrary to his goodneſs, and is for his
+glory: the date of this act is of old; or as the Syriac
+verſion renders it, {he:מן שוריא}, from the beginning;
+that is, from eternity; ſee 2 Theſſ. ii. 13. Prov. viii.
+22. for reprobation is of the ſame date with election;
+if the one is from eternity, the other muſt be ſo too,
+ſince there cannot be one without the other: if ſome
+were choſen before the foundation of the world,
+others muſt be left or paſſed by as early; and if ſome
+were appointed unto ſalvation from the beginning,
+others muſt be fore-ordained to condemnation from
+#block b
+the beginning alſo; for theſe words cannot be un-
+derſtood of any prophecy of old, in which it was
+fore-written, or propheſied of theſe men, that they
+ſhould be condemned for their ungodlineſs; not in
+Matt. xxiv. in which no ſuch perſons are deſcribed,
+as here, nor any mention made of their puniſhment
+or condemnation; nor in 2 Pet. ii. 1, 2, 3. for then
+the Apoſtle would never have ſaid that they were
+of old, a long while ago, before written, or prophe-
+ſied of, ſince according to the common calculation,
+that Epiſtle of Peter’s, and this of Jude’s, were
+written in the ſame year; nor in the prophecy of
+Enoch, ver. 14. for Enoch’s prophecy was not
+written, as we know of; and therefore theſe men
+could not be ſaid to be before written in it; beſides,
+that prophecy is ſpoken of as ſomething diſtinct
+from theſe perſons being before written, to condem-
+nation; and after all, was a prophecy referred to,
+the ſenſe would be the ſame, ſince ſuch a prophecy
+concerning them muſt be founded upon an antece-
+dent ordination and appointment of God; the
+word here uſed does not intend their being fore-
+written in any book of the ſcriptures, but in the
+book of God’s eternal purpoſes and decrees; and
+the juſtice of ſuch a pre-ordination, appears by the
+following characters of them, ungodly men: all men
+are by nature ungodly, ſome are notoriouſly ſo, and
+falſe teachers are generally ſuch; here it ſignifies
+ſuch who are deſtitute of the fear of God, and of
+all internal devotion, and powerful godlineſs; and
+who did not worſhip God externally, according to
+his inſtitutions and appointments, and much leſs
+ſincerely, and in a ſpiritual manner; and who even
+ſeparated themſelves from the true worſhippers of
+God, and gave themſelves up to ſenſuality, and
+therefore their condemnation was juſt: turning the
+grace of our God into laſciviouſneſs; not the love and
+favour of God, as in his own heart, or as ſhed abroad
+in the hearts of others; for that can never be turned
+to ſuch a purpoſe, it always working in a contrary
+way; nor the principle of grace wrought in the ſoul,
+which being of a ſpiritual nature, luſteth againſt the
+fleſh, and cannot be turned into it; more likely
+the goodneſs of God in his providential diſpenſations,
+which is deſpiſed by ſome, and abuſed by others;
+but rather the doctrine of grace, which tho’ laſcivi-
+ouſneſs is not in its nature, nor has it any natural
+tendency to it, yet wicked men turn or transfer it
+from its original nature, deſign and uſe, to a fo-
+reign one: and they may be ſaid to turn it into laſci-
+viouſneſs, either by aſſerting it to be a licentious
+doctrine, when it is not; or by treating it in a wan-
+ton and ludicrous manner, ſcoffing at it, and lam-
+pooning it; or by making the doctrine of grace uni-
+verſal, extending it equally alike to all mankind,
+and thereby harden and encourage men in ſin. And
+denying the only Lord God; God the Father, who is
+the only ſovereign Lord, both in providence and
+grace; and the only God, not to the excluſion of
+the Son and Spirit, but in oppoſition to nominal and
+fictitious deities, or heathen gods; and he was de-
+nied by theſe men, if not in words, yet in works:
+the word, God, is left out in the Alexandrian copy
+and in the Vulgate Latin verſion. And our Lord
+Jeſus Chriſt; as his deity, or Sonſhip, or humanity,
+or that he was the Meſſiah, or the alone ſaviour,
+or his ſacrifice, ſatisfaction, and righteouſneſs; with
+reſpect to either of which he may be ſaid to be de-
+nied doctrinally, as he is alſo practically, when men
+don’t walk worthy of their profeſſion of him;
+and both might be true of theſe men, and there-
+fore their condemnation was righteous. The co-
+pulative and is omitted in the Syriac verſion,
+which
+
+#page 630 f632
+#head JUDE. ꝟ. 5, 6.
+#block a
+which ſeems to make this clauſe explanative of the
+former.
+Ver. 5. I will therefore put you in remembrance,
+tho' ye once knew this, &c.] The Alexandrian copy,
+and ſome others, and the Vulgate Latin verſion read,
+knew all things; but rather it is to be reſtrained by
+the following inſtance of God's vengeance on unbe-
+lievers; which with others is produced, to vindicate
+the divine conduct in the condemnation of the
+above perſons, and to ſhew that that is certain, and
+may be expected, ſince God has always dealt thus
+with ſuch perſons; and this they knew by reading
+of the ſcriptures; at leaſt they had known it once,
+tho' it might now be forgotten by them; and they
+had known it once, for all; they had been perfectly
+accquainted with it; which is ſaid, leſt the Apoſtle
+ſhould be thought to write to perſons ignorant, and
+rude in knowledge, and to ſhow that he wrote no-
+thing new and unheard-of, and ſo ſhould have the
+more weight and influence upon them; and he
+thought fit to remind them of it, tho' they had
+known it: it is one part of the work of the mini-
+ſters of the word, to put people in mind of what
+they have known; which is neceſſary, becauſe of the
+inattentiveneſs of hearers, their forgetfulneſs, and
+loſs of knowledge, and the weakneſs of ſome capa-
+cities to take in, and retain things; and if the judg-
+ment is not more informed hereby, yet the affections
+may be afreſh raiſed, and grace be drawn out into
+exerciſe, and the mind be eſtabliſhed and confirmed.
+The inſtance follows, how that the Lord having ſaved
+the people out of the land of Egypt; that is, the peo-
+ple of Iſrael, who were the choſen people of God,
+a ſpecial people, above all others, and had peculiar
+privileges; theſe the Lord brought out of the land
+of Egypt, with an high hand, and a mighty arm,
+and ſaved them out of their bondage, and delivered
+out of their oppreſſions and afflictions: the Alexan-
+drian copy, and ſome others, the Vulgate Latin, and
+Ethiopic verſions, inſtead of, the Lord, read, Jeſus:
+and yet, tho' they were a ſpecial people, and not-
+withſtanding this wonderful deliverance, and great
+ſalvation, he afterward deſtroyed them that believed
+not; their carcaſſes fell in the wilderneſs, by one
+judgment, or another, upon them; ſo that of all
+that came out of Egypt, but two entred into the land
+of Canaan: this ſhows the evil nature of unbelief;
+and that God will not ſuffer ſin to go unobſerved
+in any; no outward privileges and profeſſion will
+ſkreen any from divine vengeance; God ſometimes
+makes ſevere examples of mere nominal profeſſors;
+nor muſt falſe teachers, deniers of Chriſt, and per-
+verters of his Goſpel, expect to go free: moreover,
+it may be obſerved that God may do great things
+for perſons, and yet after all deſtroy them; great
+riches and honours may be conferred on ſome, great
+natural gifts on others; ſome may ſeem as if they
+had the grace of God, and were brought out of ſpi-
+ritual Egypt, and enjoy great mercies and favours,
+and have many deliverances wrought for them, and
+yet at laſt periſh.
+Ver. 6. And the angels which kept not their firſt
+eſtate, &c.] Or principality; that holy, honour-
+able, and happy condition, in which they were
+created; for they were created in perfect holineſs
+and righteouſneſs, ſtood in the relation of ſons to
+God, and were, for the luſtre of their nature, com-
+parable to the morning ſtars; they were among the
+thrones, dominions, principalities, and powers; were
+a ſuperior rank of creatures to men, and who be-
+held the face, and enjoyed the preſence of God;
+#block b
+but this eſtate they kept not, for being mutable
+creatures, one of them firſt ſinning, the reſt were
+were drawn into it, by him, and ſo were not what they
+were before, nor in the ſame eſtate, or place: but left
+their own habitation; by attempting to riſe higher;
+or by quitting their ſtation and poſts of honour,
+being unwilling to be ſubject to God, and eſpe-
+cially to the Son of God, who was to aſſume hu-
+man nature, and in it be above them, which they
+could not bear; and by gathering together in a body,
+in another place, with ſatan at the head of them;
+tho' this may be conſidered as a part of their pu-
+niſhment, and they may be ſaid to do, what they
+were forced to; for they were drove out of their
+native habitation, heaven; they were turned out of
+it, and caſt down to hell; ſee 2 Pet. ii. 4. And
+this their habitation, which they left, or fell from,
+or they were caſt out of, is by the Jews frequently
+called the place of their holineſs, or their holy
+place{g}. He hath reſerved in everlaſting chains, un-
+der darkneſs; by theſe everlaſting chains may be
+meant, the power and providence of God over
+them, which always abide upon them; or their
+ſins, and the guilt of them upon their conſciences,
+under which they are continually held; or the de-
+crees and purpoſes of God concerning their final
+puniſhment and deſtruction, which are immutable
+and irreverſible, and from which there is no freeing
+themſelves: the phraſe, under darkneſs, may refer
+to the chains, as in 2 Pet. ii. 4. where they are call-
+ed chains of darkneſs; either becauſe the power,
+providence, and purpoſes of God are inviſible; ſo
+the Syriac verſion reads, in unknown chains; or be-
+cauſe horror and black deſpair are the effects of
+ſin, and its guilt, with which their conſciences are
+continually filled: or it may denote the place and
+ſtate where they are, either in the darkneſs of the
+air, or in the dark parts of the earth, or in hell,
+where is utter darkneſs, even blackneſs of dark-
+neſs; or that they are under the power of ſin,
+which is darkneſs, and without the light of God's
+countenance, or any ſpiritual knowledge, or com-
+fort: and they are reſerved in theſe chains, and
+under this darkneſs; or in priſon, as the Arabic
+verſion renders it; which denotes the cuſtody of
+them, and their continuance in it, in which they
+are kept by Jeſus Chriſt, who can bind and looſe
+ſatan at his pleaſure; and it ſhows, that they are
+not as yet in full torment, but are like malefactors
+that are kept in priſon, until the aſſize comes: ſo
+theſe are laid in chains, and kept in cuſtody unto
+the judgment of the great day; that is, the future
+and laſt judgment of men and devils, which is cer-
+tain, and will be univerſal, and executed with the
+ſtricteſt juſtice: this is called a day, which is fixed
+by God, tho' unknown to men and angels; and be-
+cauſe of the evidence, and quick diſpatch of things,
+the matters judged will be as clear as the day, and
+finiſhed at once; and a great one, for the judge
+will appear in great glory; great things will be
+done, the dead will be raiſed, and all nations will
+be gathered together, and the proceſs will be with
+great ſolemnity; the thrones will be ſet, the books
+opened, the ſeveral ſentences pronounced, and all
+punctually executed; the judgment of the great
+day, is the ſame the Jews call, {he:יום דינא רבא},
+the day of the great judgment{h}. This account ſhews
+the impriſoned ſtate of the devils, that they are not
+their own lords, and can't do as they would; they
+are under reſtraints, and in chains, and not to be
+feared; which muſt be a great mortification to their
+proud
+#notes
+g | Yalkut Simeoni, par. 2. fol. 73. 1. Pirke Eliezer, c. 14, 22, 27. Zohar in Gen. fol. 28. 1. & Sepher Bahir in ib. fol. 27. 3.
+h | Targum in Pſ. l. 3.
+
+#page 631 f633
+#head ꝟ.7, 8. 631
+#block h
+J U D E.
+#block a
+proud and malicious ſpirits: and ſince this is the
+caſe of fallen angels, what ſeverity may be expected
+from God againſt the oppoſers of the truths of
+the Goſpel?
+Ver. 7. Even as Sodom and Gomorrha, and the
+cities about them, &c.] Admah
+
+ and Zeboim, for
+Zoar was ſpared. This is a third inſtance of God's
+vengeance on ſinners; and which, like that of the
+Iſraelites, and of the angels, was after great favours
+had been enjoyed: theſe places were delightfully
+ſituated, and very fruitful as the garden of
+God; they were under a form of government, had
+kings over them, and had lately had a very great
+deliverance from the kings, that carried them captive,
+being reſcued by Abraham; they had a righteous
+Lot among them, who was a reprover in the
+gate, and Abraham made interceſſion for them with
+God. But they in like manner giving themſelves over
+to fornication; not as the angels, who are not capable
+of ſinning in ſuch a manner; tho' the Jews
+make this to be a ſin of theirs, and ſo interpret
+Gen. vi. 2, 4{i}. but rather the Iſraelites, among
+whom this ſin prevailed, 1 Cor. x. 8. tho' it ſeems
+beſt of all to refer it to the falſe teachers that turned
+the grace of God into laſciviouſneſs, and were
+very criminal this way; and then the ſenſe is, that
+in like manner as they, the inhabitants of Sodom
+and Gomorrha, gave themſelves over to the ſin of
+fornication; wherefore theſe men might expect the
+ſame judgments that fell upon them, ſince their ſin
+was alike; which ſin is a work of the fleſh, contrary
+to the law of God, is againſt the body, and
+attended with many evils; expoſes to judgment
+here and hereafter, and unfits for the communion
+of the ſaints, and for the kingdom of heaven: and
+going after ſtrange fleſh ; or other fleſh ; meaning
+not other women beſides their own wives, but men;
+and deſigns that deteſtable and unnatural ſin, which,
+from theſe people, is called Sodomy to this day;
+and which is an exceeding great ſin, contrary to
+the light of nature, and law of God, diſhonourable
+to human nature, and ſcandalous to a nation
+and people, and commonly prevails where idolatry
+and infidelity do, as among the Papiſts and Mahometans;
+and aroſe from idleneſs and fullneſs of
+bread in Sodom, and was committed in the ſight of
+God, with great impudence: their puniſhment follows,
+are ſet forth for an example; being deſtroyed
+by fire from heaven, and their cities turned into
+a ſulphurous lake, which continues to this day, as
+a monument of God’s vengeance, and an example
+to all ſuch who commit the ſame ſins, and who
+may expect the ſame equitable puniſhment; and to
+all who live ungodly lives, tho' they may not be
+guilty of the ſame crimes; and to all that ſlight
+and reject the Goſpel revelation, with whom it will
+be more intolerable than for Sodom and Gomorrha;
+and to antichriſt, who bears the ſame name, and
+ſpiritually is called Sodom and Egypt; and particularly
+to all falſe teachers, who beſides their ſtrange
+doctrines, go after ſtrange fleſh: ſuffering the vengeance
+of eternal fire; which may be underſtood of
+that fire, with which thoſe cities, and the inhabitants
+of it, were conſumed; which Philo the {k}Jew
+ſays, burnt till his time, and muſt be burning when
+Jude wrote this Epiſtle. The effects of which ſtill
+continues, the land being now brimſtone, ſalt, and
+burning; and is an emblem and repreſentation of
+hell-fire, between which there is a great likeneſs; as
+in the matter of them, both being fire; in the efficient
+cauſe of them, both from the Lord; and in
+#block b
+the inſtruments thereof, the angels, who, as then,
+will hereafter be employed in the delivery of the
+righteous, and in the burning of the wicked; and
+in the circumſtance attending both, ſuddenly, at
+an unawares, when not thought of, and expected;
+and in the nature of them, being a deſtruction total,
+irreparable, and everlaſting: and this agrees
+with the ſentiments of the Jews, who ſay {l}, that
+“the men of Sodom have no part or portion in the
+“world to come, and ſhall not ſee the world to
+“come.” And ſays R. Iſaac, “Sodom is judged,
+“{he:בדינא דגיהנם},
+with the judgment of hell {m}.”
+Ver. 8. Likewiſe alſo theſe filthy dreamers defile the
+fleſh, &c.] Which may be literally underſtood,
+either of the Jewiſh doctors, who pretended to be
+interpreters of dreams, as R. Akiba, R. Lazar, and
+others {n}; or of the falſe teachers in the Apoſtle’s
+time, and of their filthy dreams, and nocturnal pollutions
+in them; which ſenſe the Arabic and Ethi-
+opic verſions confirm; the former rendering the
+words thus, ſo theſe retiring in the time of ſleep, defile
+their own fleſh; and the latter thus, and likewiſe
+theſe, who in their own ſleep, pollute their own fleſh;
+as alſo of their pretenſions to divine aſſiſtance and
+intelligence by dreams; and likewiſe may be figuratively
+underſtood of them; for falſe doctrines are
+dreams, and the teachers of them dreamers, Jer.
+xxiii. 25, 27, 28, 32. as are all thoſe doctrines of
+men that oppoſe the Trinity of perſons in the Godhead;
+that contradict the deity and Sonſhip of
+Chriſt; that depreciate any of his offices; that
+leſſen the glory of the perſon and grace of the Spirit;
+that cry up the purity, power, and righteouſneſs
+of human nature, and are contrary to the
+free grace of God. Theſe ariſe from the darkneſs
+of the underſtanding, and a ſpirit of ſlumber upon
+them; are the fictions of their own brain, and of
+their roving imagination; are illuſory and deceitful,
+and are in themſelves vanities, and like dreams
+paſs away. And the dreamers of theſe dreams
+may be ſaid to defile the fleſh; ſince they appear to
+follow and walk after the dictates of corrupt nature;
+and becauſe by their unclean practices, mentioned
+in the preceding verſe, they defile the fleſh,
+that is, the body: all ſin is of a defiling nature,
+and all men are defiled with it; but theſe were no-
+toriouſly ſo; and often ſo it is, that unclean practices
+follow upon erroneous principles. Deſpiſe dominion;
+either the government of the world by
+God, denying or ſpeaking evil of his providence;
+the Ethiopic verſion renders it, they deny their own
+God, either his being, or rather his providence;
+or the dominion and kingly power of Chriſt, to
+which they cared not to be ſubject; or rather civil
+magiſtracy, which they deſpiſed, as ſuppoſing it
+to be inconſiſtent with their chriſtian liberty, and
+rejected it as being a reſtraint on their luſts; chuſing
+rather anarchy and confuſion, that they might do
+as they pleaſed, though magiſtracy is God’s ordinance,
+and magiſtrates are God’s repreſentatives:
+and ſpeak evil of dignities; or glories; the Arabic
+verſion reads, the God of glory: this is to be underſtood
+either of angels, thoſe glorious creatures, called
+thrones, dominions, &c. or eccleſiaſtical governours,
+who are ſet in the firſt and higheſt place in
+the church, and are the glory of the churches; or
+elſe civil magiſtrates, as before, who are the higher
+powers, and ſit in high places of honour and
+grandeur. Falſe teachers are injurious to themſelves,
+diſturbers of churches, and pernicious to
+civil government.
+#notes
+i | Pirke Eliezer, c. 22. Joſeph, Antiq. l. 1. c. 3. §. 1.
+k | De Abrahamo, p. 370.
+l | T. Hieroſ. Sanhedrin, fol. 29. 3.
+m | Zohar in Gen. fol. 71. 3.
+n | T. Hieroſ. Maaſer Sheni, fol. 55. 2, 3.
+
+#page 632 f634
+#head JUDE. ꝟ. 9, 10.
+#block a
+Ver. 9. Yet Michael the archangel, &c.] By whom
+is meant, not a created angel, but an increated one,
+the Lord Jeſus Chriſt, as appears from his name
+Michael, which ſignifies, who is as God; and who
+is as God, or like unto him, but the Son of God,
+who is equal with God? and from his character as
+the archangel, or prince of angels, for Chriſt is the
+head of all principality and power; and from what
+is elſewhere ſaid of Michael, as that he is the great
+prince, and on the ſide of the people of God, and
+to have angels under him, and at his command,
+Dan. x. 21. and xii. 1. Rev. xii. 7. So Philo the
+Jew{o} calls the moſt ancient Word, firſt-born of
+God, the archangel; in 2 Eſdras iv. 36. Uriel is
+called the archangel: when contending with the devil
+he diſputed about the body of Moſes; which ſome
+underſtand literally of the fleſhly and natural body
+of Moſes, buried by the Lord himſelf, partly out
+of reſpect to him; and partly, as ſome think, leſt
+the Iſraelites ſhould be tempted to an idolatrous
+worſhip of him; but rather it was to ſhow that
+the law of Moſes was to be aboliſhed and buried by
+Chriſt, never to riſe more: and they think, that
+this diſpute was either about the burying of his
+body, or the taking of it up again; ſatan on the
+one hand inſiſting upon the taking of it up, in or-
+der to induce the Iſraelites to worſhip him, and Mi-
+chael, on the other hand, oppoſing it, to prevent
+this idolatry; but then the difficulty is, where Jude
+ſhould have this account, ſince the ſcriptures are
+ſilent about it. Some have thought, that he took
+it out of an Apocryphal book, called the Aſcenſion of
+Moſes, as Origen{p}, which is not likely; others,
+that he had it by tradition, by which means the
+Apoſtle Paul came by the names of the Egyptian
+magicians, Jannes and Jambres; and ſome paſſages
+are referred to in ſome of their writings{q}, as hav-
+ing ſome traces of this diſpute; but in them the
+diſcourſe is not concerning the body, but the ſoul of
+Moſes; not concerning burying or taking up of his
+body, when buried, but concerning the taking
+away of his ſoul, when he was alive; which none
+of the angels caring to undertake, at length Samael,
+the chief of devils, did, but without ſucceſs, where-
+fore God took it away with a kiſs himſelf: beſides,
+the Apoſtle produces this hiſtory as a thing well
+known; nor is it reaſonable to ſuppoſe that ſuch
+an altercation ſhould be between Michael, and the
+devil, on ſuch an account; or that it was in order
+to draw Iſrael into idolatry on the one hand, and on
+the other hand to prevent it; ſince it never was the
+cuſtom of the Iſraelites to worſhip their progenitors
+or heroes; nor did they ſeem ſo well-diſpoſed to Mo-
+ſes in his life-time; nor was there any neceſſity of
+taking up his body, were they inclined to give
+him honour and worſhip; yea, the ſight of his
+dead body would rather have prevented than have
+encouraged it: but this is to be underſtood figu-
+ratively; and reference is had to the hiſtory in Zech.
+iii. 1, 2. as appears from the latter part of this
+verſe: ſome think the prieſthood of Chriſt is in-
+tended, which was the end, the ſum and ſubſtance
+of the law of Moſes; and ſeeing that Joſhua, the
+high-prieſt, was a type of Chriſt, and the angel of
+the Lord contended with ſatan about him, he might
+be ſaid to diſpute with him about the body of
+Moſes; but this ſenſe makes a type of a type,
+and Chriſt to contend about himſelf; beſides, this
+ſhould rather be called the body of Chriſt, than of
+#block b
+Moſes. Others think that the temple of the Jews
+is meant, about the rebuilding of which the con-
+tention is thought to be; and which may be called
+the body of Moſes, as the church is called the body
+of Chriſt; tho' it ſhould be obſerved, that the tem-
+ple is never ſo called, and that not the place where
+the church meets, but the church itſelf, is called
+the body of Chriſt: but it is beſt of all to under-
+ſtand it of the law of Moſes, which is ſometimes
+called Moſes himſelf, John v. 45. Acts xv. 21. and
+xxi. 21. 2 Cor. iii. 15. and ſo the body of Moſes,
+or the body of his laws, the ſyſtem of them; juſt
+as we call a ſyſtem of laws, and of divinity, ſuch
+an one's body of laws, and ſuch an one's body of
+divinity: and this agrees with the language of the
+Jews, who ſay{r}, of ſtatutes, ſervice, purification,
+&c. that they are, {he:גופי התורה}, the bodies of the
+law; and ſo of Miſnic treatiſes, as thoſe which con-
+cern the offerings of turtle doves, and the pu-
+rification of menſtruous women, that they are, {he:גופי},
+the bodies of the traditions{s}, that is, the ſum and
+ſubſtance of them: ſo the decalogue is ſaid{t} to be
+the body of the Shema, or hear, O Iſrael, Deut. vi.
+4. ſo Clemens of Alexandria{u} ſays, that there are
+ſome who conſider the body of the ſcriptures, the
+words and names, as if they were, {grc:τὸ σῶμα τοῦ
+Μωσέως}, the body of Moſes{w}. Now the law of Moſes
+was reſtored in the time of Joſhua the high-prieſt,
+by Ezra and Nehemiah. Joſhua breaks ſome of
+theſe laws, and is charged by ſatan as guilty, who
+contended and inſiſted upon it, that he ſhould ſuffer
+for it; ſo that this diſpute or contention might be
+ſaid to be about the body of Moſes, that is, the
+body of Moſes's law, which Joſhua had broken; in
+which diſpute Michael, or the angel of the Lord,
+even the Lord Jeſus Chriſt himſelf, durſt not bring
+againſt him a railing accuſation; that is, not that he
+was afraid of the devil, but though he could have
+given harder words, or ſeverer language, and which
+the other deſerved, yet he choſe not to do it, he
+would not do it; in which ſenſe the word durſt,
+or dare, is uſed in Rom. v. 7. but ſaid, the Lord
+rebuke thee; for thy malice and inſolence; ſee Zech.
+iii. 2. and this mild and gentle way of uſing even
+the devil himſelf, agrees with Chriſt's conduct to-
+wards him, when tempted by him in the wilder-
+neſs, and when in his agony with him in the gar-
+den, and amidſt all his reproaches and ſufferings on
+the croſs. And now the argument is from the
+greater to the leſſer, that if Chriſt, the prince of
+angels, did not chuſe to give a railing word to the
+devil, who is ſo much inferior to him, and when
+there was ſo much reaſon and occaſion for it;
+then how great is the inſolence of theſe men,
+that ſpeak evil of civil and eccleſiaſtical rulers,
+without any juſt cauſe at all?
+Ver. 10. But theſe ſpeak evil of thoſe things which
+they know not, &c.] Which may more particularly
+refer to dignities, ver. 8. either angels, who are
+little known, and not at all, but by revelation, and
+yet were blaſphemed, or evil ſpoken of by theſe men;
+either by aſcribing too much to them, as the crea-
+tion of the world; or by ſaying ſuch things of
+them, as were below, and unworthy of them, as
+their congreſs with women, &c. Or civil magi-
+ſtrates; theſe men were ignorant of the nature,
+uſe, and end of magiſtracy, and civil government,
+and ſo treated it with contempt; or the miniſters
+of the Goſpel, whoſe uſefulneſs was not known, at
+leaſt
+#notes
+o | De Confuſ. Ling. p. 341. & quis rer. divin. Hæres, p. 509.
+p | {grc:Πεϱι αϱχων}, l. 3. c. 2.
+q | Debarim Rabba, fol. 245. 3,4. Abot R. Nathan, c. 12. fol. 4. 2, 3. Petirath Moſis, fol. 57. 1. &c.
+r | Miſn. Chagiga, c. 1. §. 8.
+s | Pirke Abot, c. 3. §. 18.
+t | T. Hieroſ. Beracot, fol. 6. 2.
+u | Stromat. l. 6. p. 680.
+w | Vid. Chion. Diſput. Theolog. par. 1. & 2. De Corpore Moſis, ſub Præſidio Trigland. Lugd. Batav. 1697.
+
+#page 633 f635
+#head ꝟ. 11, 12. JUDE.
+#block a
+leaſt not acknowledged by them, and ſo became
+the object of their ſcorn and reproach: or it may
+refer more generally to the ſcriptures, which falſe
+teachers are ignorant of, and yet ſpeak evil of; either
+by denying them to be the word of God, or by put-
+ting falſe gloſſes on them; and ſo to the ſeveral parts
+of the ſcriptures, as to the law, the nature, uſe,
+and end of which they are not acquainted with;
+and therefore blaſpheme it, by not walking accord-
+ing to it, or by denying it to be of God, and to
+be good, or by making the obſervance of it neceſ-
+ſary to juſtification and ſalvation; and alſo to the
+Goſpel, the doctrines and ordinances of it, which
+they ſpeak evil of, deſpiſe and reject, not knowing
+the nature, value, and deſign of them: but what
+they know naturally as brute beaſts; man originally
+had a large ſhare of natural knowledge, and there
+is in man ſtill, notwithſtanding the fall, by which
+his knowledge is impaired, a natural knowledge of
+God, and of things natural, civil, and moral; and
+there is a ſenſitive knowledge in man, which he
+has in common with the brutes, and which is here
+meant: and ſuch was the brutiſh ſenſuality of theſe
+men, that in thoſe things they corrupt themſelves;
+and act as brute beaſts without ſhame and fear;
+yea, worſe than brute beaſts, as in the acts of unna-
+tural luſt, mentioned in ver. 7. whereby they cor-
+rupt both their ſouls and bodies, and ſo ſhall be
+deſtroyed and periſh in their corruption.
+Ver. 11. Wo unto them, &c.] This may be con-
+ſidered as a commiſeration of their caſe, or as a
+denunciation of deſerved puniſhment, or as a pre-
+diction of what would befal them. The Arabic verſion
+prefaces theſe words with an addreſs to the ſaints,
+O my beloved; that what was about to be ſaid might
+be attended to, as a caution and inſtruction to
+them. For they have gone in the way of Cain;
+which was a way of envy, for Cain envied the ac-
+ceptance of his brother's gift, and that notice which
+the Lord took of him; ſo theſe men envied the
+gifts beſtowed on Chriſt's faithful miniſters, and the
+ſucceſs that attended their labours, and the honour that
+was put upon them by Chriſt, and that was given
+them by the churches; which ſhows, that they
+were deſtitute of grace, and particularly of the
+grace of charity, or love, which envies not, and
+that they were in an unregenerate eſtate, and upon
+the brink of ruin and deſtruction. Moreover,
+the way of Cain was a way of hatred, and mur-
+ther of his brother, which his envy led him to;
+ſo theſe men hated the brethren, perſecuted them
+unto death, as well as were guilty of the murder
+of the ſouls of men, by their falſe doctrine: to
+which may be added, as another of Cain's ways,
+in conſequence of the former, abſence from the pre-
+ſence of God, or the place of his worſhip; ſo theſe
+men ſeparated themſelves, and went out from the
+churches, forſook the aſſembling together with them,
+and ſo might expect Cain's puniſhment, to be driven
+from the face of God; yea, to be bid go as curſed
+into everlaſting burnings: and ran greedily after the
+error of Balaam for reward; Balaam's error which
+he himſelf was guilty of, was covetouſneſs, or an
+immoderate love of money, 2 Pet. ii. 15. which,
+as it is the root of all evil, is the bane of religion,
+and the ſource of hereſy, and what the falſe teachers
+were greatly addicted to; and where it prevails, it
+is inſatiable, and not to be checked, and ſtopped,
+as in theſe men; and is a damnable ſin, and excludes
+#block b
+from the kingdom of heaven, as well as is diſho-
+nourable to religion; hence ſuch particular notice is
+taken of it, leſt it be found in a miniſter of the
+word: this character exactly agrees with the follow-
+ers of Simon Magus. The error which Balaam led
+others into, was both idolatry and adultery, Rev. ii.
+14. which theſe falſe teachers were both guilty of
+themſelves, and taught others, and indulged them
+therein; and which, both teachers and people, ran
+greedily after. Balaam is one of the four private
+perſons, who, according to the Jews, ſhall have no
+part or portion in the world to come{w}. And periſh-
+ed in the gainſaying of Core; the ſame with Korah,
+Numb. xvi. 1. The Septuagint there call him Core,
+and ſo does Philo the Jew{x}, as the Apoſtle does
+here, and by Joſephus he is called{y} Cores: now the
+gainſaying or contradiction of theſe men, was like
+Korah's; as his was againſt Moſes, the ruler of the
+people, ſo theirs was againſt magiſtracy, ver. 8.
+which was gainſaying God's own ordinance, and a
+contradiction of that which is for the good of men;
+the ground of which contradiction was love of liber-
+ty, and their own luſts; and generally ſpeaking,
+men periſh in their factions and rebellions againſt
+good and lawful magiſtrates: alſo, as Korah gain-
+ſayed Aaron, the prieſt of the Lord, ſo theſe men
+contradicted and oppoſed the miniſters of Chriſt,
+whom they would have thruſt out, in order to put
+in themſelves, and whoſe perſons they reviled, and
+contradicted their doctrines, which to do is of dan-
+gerous conſequence; and they might be ſaid to pe-
+riſh in his gainſaying, as a type and example of their
+deſtruction, which would be ſwift and ſudden, as
+his was; and to denote the certainty of it. So the
+Jews{z} ſay of Korah, and his company, that they
+ſhall never aſcend, or riſe up and ſtand in judg-
+ment, and that they ſhall have no part or portion
+in the world to come{a}.
+Ver. 12. Theſe are ſpots in your feaſts of charity,
+&c.] Or love. The Jews ſpeak of, {he:סעודתיה},
+{he:דמהימנתא}, of a feaſt of faith{b}. Theſe here ſeem
+to be the Agapæ, or love-feaſts of the primitive
+chriſtians; the deſign of which was to maintain and
+promote brotherly love, from whence they took
+their name; and to refreſh the poor ſaints, that
+they might have a full and comfortable meal now
+and then: their manner of keeping them was this;
+they began and ended them with prayer and ſinging;
+and they obſerved them with great temperance and
+frugality; and they were attended with much joy
+and gladneſs, and ſimplicity of heart: but were
+quickly abuſed, by judaizing chriſtians, as ob-
+ſerving them in imitation of the paſſover; and by
+intemperance in eating and drinking; and by ex-
+cluding the poor, for whoſe benefit they were
+chiefly deſigned; and by ſetting up ſeparate meet-
+ings for them, and by admitting unfit perſons unto
+them; ſuch as here are ſaid to be ſpots in them,
+blemiſhes, which brought great reproach and ſcandal
+upon them, being perſons of infamous characters
+and converſations. The alluſion is either to ſpots
+in garments, or in faces, or in ſacrifices; or to a
+ſort of earth that defiles; or elſe to rocks and hol-
+low ſtones on ſhores, lakes, and rivers, which col-
+lect filth and ſlime; all which ſerve to expoſe and
+point out the perſons deſigned. The Alexandrian
+copy, and ſome others, read, theſe are in their own
+deceivings, ſpots, {grc:απαταις}, inſtead of {grc:αγαπαις}, as in
+2 Pet. ii. 13. when they feaſt with you; which ſhows,
+
+#notes
+w | Miſn. Sanhedrin, c. 11. §. 2.
+x | De Profugis, p. 471.
+y | Antiq. l. 4. c. 2. §. 2.
+z | Miſn. Sanhedrin, ib. §. 2. Yalkut Simeoni, par. 2. fol. 89. 3. Sanhed. Ib. §. 3.
+a | T. Hieroſ. Sanhedrin, fol. 49. 3.
+b | Zohar in Exod. fol. 36. 3, 4.
+
+#page 634 f636
+#head 634 .13,14.
+#block h
+J U D E.
+#block a
+that they were among them, continued members
+with them; and partook with them in their ſolemn
+feaſts; and were admitted to communion; and carries
+in it a kind of reproof to the ſaints, that they
+ſuffered ſuch perſons among them, and allowed
+them ſuch privilege, intimacy, and familiarity with
+them: feeding themſelves without fear; theſe were
+like the ſhepherds of Iſrael, who fed themſelves,
+and not the flock, and were very impious, and
+impudent, open and bare-faced in their iniquities,
+neither fearing God, nor regarding man. Clouds
+they are, without water; they are compared to
+clouds for their number, being many falſe prophets
+and antichriſts that were come out into the world;
+and for their ſudden riſe, having at once, and at
+an unawares, crept into the churches; and for the
+general darkneſs they ſpread over the churches,
+making it, by their doctrines and practices, to be a
+dark and cloudy day, a day of darkneſs, and gloomineſs,
+a day of clouds, and of thick darkneſs, a
+day of trouble, rebuke, and blaſphemy; and for
+the ſtorms, factions, rents, and diviſions they made;
+as alſo for their ſituation and height, ſoaring aloft,
+
+and being vainly puft up in their fleſhy mind; as
+well as for their ſudden deſtruction, diſappearing
+at once, And to clouds without water, becauſe
+deſtitute of the true grace of God, and of true evangelical
+doctrine; which, like rain, is from above,
+from heaven; and which, like that, refreſhes, ſoftens,
+and fructifies. Now theſe falſe teachers looked
+like clouds, that promiſed rain, boaſted of Goſpel-light,
+and knowledge, but were deſtitute of
+it, wherefore their miniſtry was uncomfortable, and
+unprofitable. Carried about of winds; either of
+falſe doctrines, or of their own luſts, and paſſions,
+or of ſatan's temptations: trees whoſe fruit wither-
+eth; or trees in autumn; either like to them, which
+put forth at that ſeaſon of the year, and ſo come
+to nothing; or like to trees which are bare of
+leaves, as well as fruit, it being the time when the
+leaves fall from the trees; and ſo may be expreſſive
+of theſe perſons caſting off the leaves of an
+outward profeſſion, of their going out from the
+churches, ſeparating from them, and forſaking the
+aſſembling together with them, when, what fruit
+of holineſs, and good works, they ſeemed to have,
+came to nothing; and ſo were without fruit, either
+of Goſpel doctrine, or of Goſpel holineſs and righteouſneſs;
+nor did they make any true converts,
+but what they made, were like the Phariſees, as
+bad, or worſe than themſelves; and from their unfruitfulneſs
+in all reſpects, it appeared that they
+were not in Chriſt the true vine, and were not ſent
+forth by him, nor with his Goſpel, and that they
+were deſtitute of the Spirit of God. Twice dead; that
+is, entirely, thoroughly, and really dead in treſpaſſes
+and ſins, notwithſtanding their pretenſions to
+religion and godlineſs; or the ſenſe may be, that
+they were not only liable to a corporal death, common
+to them with all mankind, but alſo to an eternal
+one, or to the death both of ſoul and body in
+hell. Homer calls{d} thoſe, {grc:διθανεις}, twice dead, that
+go to hell alive: or rather the ſenſe is this, that
+they were dead in ſin by nature, as all men are,
+and again having made a profeſſion of religion,
+were now become dead to that profeſſion; and ſo
+were twice dead, once as they were born, and a
+ſecond time as they had apoſtatized: plucked up by
+the roots; either by ſeparating themſelves from the
+churches, where they had been externally planted;
+or by the act of the church in cutting them off,
+#block b
+and caſting them out; or by the judgment of God
+upon them.
+Ver. 13. Raging waves of the ſea, &c.] Falſe
+teachers are ſo called, for their ſwelling pride and
+vanity; which,
+as it is what prevails in human nature,
+is a governing vice in ſuch perſons, for knowledge,
+without grace, puffs up; and this ſhows that they
+had not received the doctrine of grace in truth, for
+that humbles; as alſo for their arrogance, boaſting,
+and oſtentation; and for their noiſineſs, their reſtleſs,
+uneaſy, and turbulent ſpirits, for their furious and
+wrathful diſpoſitions;
+as well as for their levity and
+inconſtancy, and for their turpitude and filthineſs:
+foaming out their own ſhame; wrathful words, frothy
+and obſcene language, and filthy doctrines; and
+which expreſſes the iſſue of their noiſy and bluſtring
+miniſtry, which ends in uncleanneſs, ſhame, emptineſs,
+and ruin. Wandring ſtars; they are called
+ſtars, becauſe they have the appearance of ſuch,
+and blaze for a while, in ſeeming light, zeal, and
+warmth, and in fame and reputation; and wandring
+ones, not comparable to the planets, which go their
+regular courſe, but to fiery exhalations, gliding,
+and running ſtars; becauſe they wander about from
+houſe to houſe, as well as from one nation to another,
+and being never ſettled in their principles, nor at a
+point in religion; and wander alſo after their own
+carnal luſts, and cauſe others to wander likewiſe,
+and at laſt become falling ſtars; not from real grace
+and ſanctified knowledge, which they never had; but
+from truth to error, and from a ſeemingly holy life
+and converſation, to a vicious one; and from a profeſſion
+of religion, to open prophaneneſs; and whoſe
+fall is irrecoverable, as that of ſtars: to whom is
+reſerved the blackneſs of darkneſs for ever; or the
+blackeſt darkneſs, even utter darkneſs; which
+phraſe not only expreſſes the dreadful nature of
+their puniſhment, their moſt miſerable and uncomfortable
+condition; but alſo the certainty of it, it
+is reſerved for them among the treaſures of divine
+wrath and vengeance, by the righteous appointment
+of God, according to the juſt demerit of their ſins;
+and likewiſe the duration of it, it will be for ever;
+there will never be any light or comfort, but a continual
+everlaſting black deſpair, a worm that dieth
+not, a fire that will not be quenched, the ſmoke
+and blackneſs of which will aſcend for ever and
+ever; hell is meant by it, which the Jews repreſent
+as a place of darkneſs: the Egyptian darkneſs,
+they ſay, came from the darkneſs of hell, and in
+hell the wicked will be covered with darkneſs; the
+darkneſs which was upon the face of the deep, at
+the creation, they interpret of hell{e}.
+
+Ver. 14. And Enoch alſo, the ſeventh from Adam,
+&c.] This was Enoch the ſon of Jared; his name
+ſignifies one inſtructed, or trained up; as he doubtleſs
+was by his father, in the true religion, in the nurture
+and admonition of the Lord, and was one that had
+much communion with God; he walked with him,
+and was tranſlated by him, body and ſoul to heaven,
+and did not ſee death; Gen. v. 18, 22, 24. he is
+ſaid to be the ſeventh from Adam; not the ſeventh
+man from him that was born into the world, for
+there were no doubt thouſands born before him;
+but he was, as the Jews expreſs it{f},
+דור שביעי,
+the
+ſeventh generation from him{e}; and they have an obſervation
+{g} that all ſevenths are always beloved by
+God; the ſeventh in lands, and the ſeventh in generations;
+Adam, Seth, Enos, Cainan, Mahaleel,
+Jared, Enoch, as it is written, Gen. v. 24. and this
+is ſaid partly to diſtinguiſh him from others of the
+#notes
+c | Shemot Rabbi, §. 14. fol. 99. 3.
+d | Odyſſ. l. 12. lin. 22.
+f | Juchaſin, fol. 5. 2. Ganz. Tzemach David, par. 1. fol. 5. 1.
+g | Vajikra Rabba, §. 29. fol. 170. 1.
+
+#page 635 f637
+#head ꝟ. 15, 16. J U D E. 635
+#block a
+ſame name, and particularly from Enoch the ſon of
+Cain, the third from Adam in his line, as this was
+the ſeventh from Adam in the line of Seth; and partly
+to obſerve the antiquity of the following prophecy
+of his: for it is ſaid he propheſied of theſe; of theſe
+falſe teachers, and ſuch as they; what would be
+their ſad ſtate and condition at the ſecond coming
+of Chriſt to judgment: that he had a ſpirit of pro-
+phecy is evident, from the name he gave to his ſon
+Methuſelah, which ſignifies, when he dies is the emiſ-
+ſion, or the ſending out of the waters of the flood,
+which came to paſs the very year he did die.
+The Arabic writers{h} call him Edris the prophet; and
+the Jews ſay{i}, that he was in a higher degree than
+Moſes or Elias; they alſo call{k} him Metatron, the
+great ſcribe, a name which they ſometimes give to
+the angel that went before the children of Iſrael in
+the wilderneſs, and which ſeems to belong to the
+Meſſiah: that Enoch wrote a prophecy, and left it
+behind him in writing, does not appear from hence,
+or elſewhere; the Jews, in ſome of their writings,
+do cite and make mention of the book of Enoch;
+and there is a fragment now which bears his name,
+but is a ſpurious piece, and has nothing like this
+prophecy in it: wherefore Jude took this not from
+a book called the Apocalypſe of Enoch, but from tra-
+dition; this prophecy being handed down from age
+to age; and was in full credit with the Jews, and
+therefore the Apoſtle very appoſitely produces it;
+or rather he had it by divine inſpiration, and is as
+follows: ſaying; behold the Lord cometh with ten
+thouſand of his ſaints; by the Lord is meant the Lord
+Jeſus Chriſt, who is ordained the judge of quick
+and dead, and for which he is richly qualified, being
+omniſcient and omnipotent, and faithful and righte-
+ous, and who will certainly come again to judge the
+world in righteouſneſs; for not of his firſt coming,
+which was not to judge and condemn, but to ſeek
+and ſave, but of his ſecond coming at the laſt
+day is this to be underſtood; and this is expreſſed
+in the preſent tenſe, cometh, in the manner of the
+prophets, who ſpeak of things future as if they al-
+ready were, as Iſaiah does of the incarnation, ſuffer-
+ings, and death of Chriſt, and to awaken the atten-
+tion of perſons to it, as if it was near at hand; as al-
+ſo to ſignify the certainty of it: and when he comes,
+he'll be attended with ten thouſand of his ſaints;
+meaning either the ſouls of glorified ſaints, even all
+of them, 1 Theſſ. iii. 13. which will come with
+Chriſt, and meet the living ones, and be re-united
+to their own bodies, which will then be raiſed; or
+elſe the holy angels, as in Deut. xxxiii. 2. and ſo ſome
+copies, and the Arabic verſion read; which will be
+both for the ſhewing forth of his glory and majeſty,
+and for ſervice in gathering his elect together, as well
+as for terror to the wicked; and a behold is prefixed
+to all this, to denote the certainty of Chriſt's com-
+ing, and the importance and wonderfulneſs of it:
+the ends of his coming follow.
+Ver. 15. To execute judgment upon all, &c.]
+Quick and dead, ſmall and great, high and low,
+rich and poor, good and bad, righteous and wicked,
+ſheep and goats; to paſs the definitive ſentence on
+each, that of abſolution, life, and happineſs on his
+own people, and that of condemnation, death, and
+miſery on the wicked; which will be done in the
+moſt ſtrict and righteous manner: and to convince
+all that are ungodly among them; thoſe who are with-
+out God, the fear of him, love to him, or faith
+in him; who have lived without the worſhip of him,
+or in a falſe worſhip; and particularly falſe teachers
+#block b
+are here meant, the ſame as in ver. 4: who will then
+be convicted in their own conſciences, by that clear
+evidence, and full light in which things will be ſet:
+of all their ungodly deeds; both againſt law and Goſpel:
+which they have ungodly committed; which they lived
+in the commiſſion of, and continually practiſed in a
+vile manner, publickly, and in defiance of heaven,
+and with ſeared conſciences: and of all their hard
+ſpeeches, which ungodly ſinners have ſpoken againſt
+him; either againſt God, as the Vulgate Latin verſion
+reads, againſt his being, his perfections, his provi-
+dence, his purpoſes, his word, and worſhip; or
+rather againſt Jeſus Chriſt the Lord, who will come
+to judge them; againſt his perſon and offices, his
+blood, righteouſneſs, and ſacrifice; his miniſters
+and people, his truths and ordinances.
+Ver. 16. Theſe are murmurers, &c.] That is, at
+others; ſecretly, inwardly, in a muttering way,
+grunting out their murmurs like ſwine; to which,
+for their filthineſs and apoſtacy, falſe teachers may be
+fitly compared: and their murmurs might be both
+againſt God and men; againſt God, againſt the being
+of God, denying, or at leaſt wiſhing there was no
+God, and uneaſy becauſe there is one; againſt the
+perfections of God, particularly his ſovereignty over
+all, his ſpecial goodneſs to ſome; his wiſdom, juſ-
+tice, truth, and faithfulneſs; againſt his purpoſes and
+decrees, both with reſpect to things temporal, ſpi-
+ritual, and eternal; againſt the providence of God
+and his government of the world, and the unequal
+diſtribution of things in it; and eſpecially againſt
+the doctrines of free grace, and the ordinances of
+the Goſpel: and not only are they murmurers againſt
+God, and all divine things and perſons, but alſo
+againſt men; particularly againſt civil magiſtrates,
+who reſtrain them, and are a terror to them; and
+againſt the miniſters of the Goſpel, whoſe gifts and
+uſefulneſs they envy; and indeed againſt all men,
+their neighbours, and what they enjoy; and at every
+thing that goes beſides themſelves: it follows, com-
+plainers; ſome join the above character and this to-
+gether, and read, as the Vulgate Latin verſion, com-
+plaining murmurers; others, as the Syriac verſion,
+place not only a comma; but a copulative between
+them; and as the former may deſign ſecret and in-
+ward murmuring, this may intend outward com-
+plaining; in words; not of their own ſins and cor-
+ruptions, nor of the ſins of others, with any concern
+for the honour of religion; or of the decay of pow-
+erful godlineſs in themſelves or others; or of the
+unſucceſsfulneſs of the Goſpel, and the decreaſe of
+the intereſt of Chriſt; but either of God, that he
+has not made them equal to others in the good
+things of life, as the Arabic verſion renders it, com-
+plaining of their own lots; or that he lays ſo much
+affliction upon them more than on others; or of
+men, that their ſalaries are not ſufficient, and that
+they are not enough reſpected according to their
+merit; and indeed, as the Syriac verſion reads, they
+complain of every thing, and are never ſatisfied and
+eaſy: walking after their own luſts; which are car-
+nal and worldly, ſee the note on 2 Pet. iii. 3. and
+their mouth ſpeaketh great ſwelling words; both againſt
+God and men; and this may point at their boaſt of
+knowledge, their great oſtentation of learning, their
+vain and empty doctrines, their high flights, their
+rhetorical ſtile, and bombaſt language: having mens
+perſons in admiration becauſe of advantage; crying up
+men of their own ſtamp for the advantage of the
+party; and giving flattering titles to men of wealth
+and riches, for the ſake of their money; ſo the Ethi-
+opic
+#notes
+h | Elmacinus, p. 10. apud Hottinger. Smegma Orient. p. 240.
+i | Shalſhelet Hakabala, fol. 1. 2.
+k | Targum Jon. in Gen. v. 24. Toſephot in T. Bab. Yebamot, fol. 16. 2. Juchaſin, fol. 5 2.
+
+#page 636 f638
+#head 636 J U D E. ꝟ. 17—21.
+#block a
+opic verſion, they ſtudied to pleaſe perſons, to make
+gain of them; they were reſpecters of perſons; ſo
+the phraſe is uſed by the Septuagint in Deut. x. 17.
+and xxviii. 50. and in Job xxii. 8. and xxxii. 22.
+and xxxiv. 19. and in Prov. xviii. 5. and in Iſ.
+ix. 15.
+Ver. 17. But beloved, &c.] Or my beloved, as
+the Syriac and Arabic verſions read; or our brethren,
+as the Ethiopic verſion; the Apoſtle addreſſes the
+ſaints in this manner, to diſtinguiſh them from the
+falſe teachers, and to ſhow that he had a different
+opinion of them from them; and that he would have
+them beware of them, and not be ſurprized at them,
+ſince it was no other than what was foretold; and
+alſo to engage their attention and regard to the fol-
+lowing exhortation: remember ye the words which were
+ſpoken before of the Apoſtles of our Lord Jeſus Chriſt;
+theſe words mean not the doctrines of the Apoſtles
+in general, but particularly the prophecies delivered
+out by them, as by the Apoſtles Paul and Peter,
+concerning the falſe teachers that ſhould ariſe; and
+theſe being ſpoken of before, and by Apoſtles, even
+by the Apoſtles of our Lord Jeſus Chriſt, were
+worthy of regard, and deſerved to be remembred;
+a remembrance of which is a preſervative from er-
+ror, and a relief in the worſt of times, whether of
+perſecution, or hereſy. This does not ſuppoſe that
+Jude was not an Apoſtle, only that there were other
+Apoſtles beſides him; and that theſe, ſome of them
+at leaſt, had propheſied of theſe men, and that he
+had lived to ſee their predictions verified; nor does
+he exclude himſelf from being one of them; yea,
+the Ethiopic verſion reads, which we the Apoſtles of
+our Lord Jeſus Chriſt have formerly declared unto you;
+ſee 2 Pet. iii. 2.
+Ver. 18. How that they told you that there ſhould
+be mockers in the laſt time, &c.] See the note on
+2 Pet. iii. 3.
+Ver. 19. Theſe be they who ſeparate themſelves,
+&c.] Not from ſinners openly prophane; ſuch a
+ſeparation is commendable, being according to the
+will and word of God, to the mind and practice of
+Chriſt, and which tends to the good of men, and
+to the glory of God; but from the ſaints and people
+of God; it is poſſible that a child of God may for a
+time leave the fellowſhip of the ſaints, but an entire
+and total forſaking of them, and of aſſembling with
+them, looks with an ill aſpect; nor did they ſepa-
+rate themſelves from ſuperſtition and will-worſhip,
+and every falſe way of worſhip, which would have
+been right, but from the pure worſhip, ordinances,
+and diſcipline of God's houſe, by a perverſion of
+them, and as being above them, or unwilling to be
+under any notice and government; nor from errors
+and hereſies, and perſons that held them, with
+theſe they herded; but from the pure doctrines of
+the Goſpel, and miniſters of the word, and made
+diviſions and ſeparations among the churches, for
+worldly ends, and thro' pride and affectation of
+vain-glory, as if they were more knowing, more
+holy, and more ſpiritual than other men: when
+they were ſenſual; ſuch as gave themſelves up to
+ſenſual luſts and pleaſures; and at beſt were but na-
+tural men, who had only natural and rational abili-
+ties, but without ſpiritual and experimental know-
+ledge: hence it follows, having not the Spirit; tho'
+they might have ſome external gifts of the Spirit,
+yet not the graces and fruits of the Spirit; or he
+himſelf dwelling in them, as a ſpirit of conviction
+and illumination, as a ſpirit of regeneration and
+ſanctification, as a ſpirit of faith and comfort, as
+a ſpirit of adoption, and as the earneſt and pledge
+#block b
+of the heavenly glory; they were not under his in-
+fluence, nor did they feel the operations of his grace,
+nor had they communion with him: hence they ap-
+peared to be none of Chriſt's, nor could they claim
+intereſt in him, and were without life, and ſo could
+not perſevere.
+Ver. 20. But ye, beloved, &c.] See the note on
+ver. 17. building up yourſelves on your moſt holy faith;
+ſome copies, and the Complutenſian edition read, our
+moſt holy faith; meaning the doctrine of faith in all
+its branches, which is holy, a moſt holy doctrine;
+which diſplays the holineſs of God, and is a means
+of beginning and increaſing internal holineſs in the
+ſaints, and of encouraging and exciting them to ex-
+ternal holineſs of life and converſation: this phraſe,
+{he:מהימנותא קרישא}, holy faith, is in uſe with the
+Jews{k}: and it becomes the ſaints to build up one
+another upon this; the doctrine of faith is a foun-
+dation to build upon, particularly what regards the
+perſon, offices, and grace of Chriſt, and is itſelf of
+an edifying nature; and they ſhould not content
+themſelves with their preſent knowledge of it, but
+ſeek for an improvement in it; and tho' they were
+paſſive when firſt built on Chriſt and his doctrines,
+and tho' miniſters are greatly inſtruments in building
+of them up more and more; yet they are capable of
+building up themſelves, and one another, by attend-
+ing on the miniſtry of the word, and by private con-
+verſation with each other, and particularly by pray-
+ing in the Holy Ghoſt; which is a ſpecial means of
+increaſe and eſtabliſhment in the doctrine of faith:
+the Holy Ghoſt is the author and enditer of prayer,
+and an aſſiſter in it; without him ſaints cannot call
+God their father, nor pray with faith and fervency,
+or with freedom and liberty.
+Ver. 21. Keep yourſelves in the love of God, &c.]
+By which may be meant either the grace and favour
+of God, that love with which God loves his peo-
+ple; and then the exhortation to the ſaints to keep
+themſelves in it is, to ſet it always before them, to
+keep it conſtantly in view, to exerciſe faith on it,
+firmly believing their intereſt in it; as alſo to medi-
+tate on it, give themſelves up wholly to the contem-
+plation of it, and employ their thoughts conſtantly
+about it, which is the foundation of all grace here,
+and glory hereafter; or to preſerve themſelves by
+it, for ſo the words may be rendered, preſerve your-
+ſelves by the love of God; againſt ſatan's temptations,
+the ſnares of the world, and the luſts of the fleſh;
+whenever ſatan ſollicits to ſin, and any ſnare is laid
+to draw into it, and the fleſh attempts to be predo-
+minant, ſaints ſhould betake themſelves to the love
+of God, as to a ſtrong hold and preſervative againſt
+ſin, and reaſon as Joſeph did, Gen. xxxix. 9. for the
+love of God, and continuance in it, do not depend
+on any thing that can be done by men; nor is there
+any danger of real believers falling from it, or loſing
+it, ſince it is unchangeable, and is from everlaſting
+to everlaſting: or elſe by the love of God we are to
+underſtand that love with which his people love him,
+and of which he is the object, Luke xi. 42. and then
+the meaning of the exhortation is, that though this
+grace of love cannot be loſt, yet, inaſmuch as the
+fervour of it may be abated, and the people of God
+grow cold and indifferent in their expreſſions of it,
+it becomes them to make uſe of all proper means to
+maintain and increaſe it in themſelves and others;
+ſuch as are mentioned in the context, as converſing
+together in an edifying way about the doctrines of
+the Goſpel, and praying either ſeparately or together,
+under the influences of the Holy Spirit, and looking
+forward for the grace and mercy of Chriſt unto
+everlaſting
+#notes
+k | Zohar in Gen. fol. 47. 4.
+
+#page 637 f639
+#head JUDE. 8637 1.22—24.
+#sig Y
+#block a
+everlaſting life; all which, with many other things,
+by the bleſſing of God, may ſerve to maintain and
+revive the grace of love, and blow it up into a
+flame: tho' perhaps this phraſe may chiefly deſign
+that love, peace, and concord, which ought to ſubſiſt
+among ſaints as brethren, and which they ſhould
+be careful to preſerve; and may be called the love of
+God, juſt as the ſame thing is ſtiled the peace of
+God, Col. iii. 15. becauſe it is what God requires,
+what he calls unto, which is of him, and is taught
+by him in regeneration, and what his love engages
+to, and without which there is no true love to him;
+and he takes love ſhewn to his people as if ſhewn
+to himſelf; and this ſenſe is favoured by the context,
+both by the words in the preceding verſe, and
+in the following ones: looking for the mercy of our
+Lord Jeſus Chriſt unto eternal life. The mercy of
+Chriſt may be conſidered either as paſt, which was
+ſhown in eternity, in his covenant-tranſactions with
+his Father, in engaging in the cauſe of his people, in
+eſpouſing them to himſelf, and in the care of their perſons,
+grace and glory; and in time, in aſſuming their
+nature, in his tender concern for the bodies and ſouls
+of men, in bearing the ſins and ſorrows of his people,
+in the redemption of them, and in their regeneration,
+and vocation; and there is the preſent
+mercy of Chriſt, in interceding for his people, in
+ſympathizing with them under all their afflictions,
+in ſuccouring them under all their temptations, in
+ſuiting himſelf, as the great ſhepherd, to all the
+circumſtances of his flock; and there is the future
+mercy of Chriſt, which will be ſhown at death, in
+the grave, and at the reſurrection, at the day of
+judgment, and in the merciful ſentence he'll pronounce
+on his people; and this ſeems to be deſigned
+here; the conſequent of which, or what is annexed
+to it, and in which it iſſues, is eternal life; which is
+not owing to the works of men, but to the grace of
+God, and mercy of Chriſt; eternal life is in him,
+and is given thro' him, and to his mercy ſhould men
+look for it. Chriſt himſelf is to be looked for, who
+will certainly come a ſecond time; and eternal life
+is to be looked for by him; and this is only to be
+expected thro' his grace and mercy; and this is to
+be looked for by faith, in the love of it, with delight
+and pleaſure, and chearfulneſs, with eagerneſs,
+and yet with patience.
+Ver. 22. And of ſome have compaſſion, &c.] That
+is, of ſuch who have gone aſtray, being drawn aſide;
+who are ſimple and ignorant, and out of the way;
+who ſin thro' infirmity, and the force of temptation;
+and who are tractable and open to conviction, and
+whoſe miſtakes are in leſſer matters of religion; as
+alſo ſuch who are convicted and wounded in their
+conſciences for their ſins and miſtakes: and to theſe
+compaſſion is to be ſhewn, by praying with them,
+and for them, with ardency and affection; inſtruct-
+ing them in meekneſs; giving friendly and brotherly
+reproofs to them; expreſſing on all occaſions a tender
+concern for their good; doing them all the good
+that can be done, both for their ſouls and bodies:
+and good reaſon there is why compaſſion ſhould be
+ſhown them, becauſe God is a God of compaſſion;
+Chriſt is a merciful high-prieſt; a contrary ſpirit is
+grieving to the Holy Ghoſt; ſaints ſhould conſider
+what they themſelves were, and what they now are,
+and that compaſſion has been ſhewn to them, and
+
+they may want it again. The Alexandrian copy,
+and ſome others, and the Vulgate Latin and Ethiopic
+verſions read, reprove. Making a difference; be-
+#block b
+tween one and another; uſing ſome more tenderly,
+others more ſeverely, as the nature and circumſtances
+of their caſe appear to be. The Syriac
+verſion renders the whole, when they repent, have
+compaſſion on them.
+Ver. 23. And others ſave with fear, &c.] Meaning
+falſe teachers, who lead others into errors, and
+ſuch as give themſelves over unto ſin, whether
+teachers or hearers, and who are obſtinate and irreclaimable;
+even ſuch as theſe, means ſhould be
+uſed to ſave, if poſſible, by ſharp admonitions and
+ſevere language; by denouncing the awful judgments
+of God, which threaten them; by inflicting
+on them church cenſures in a terrible manner; by
+declaring the terrors of the Lord, and of hell, and
+of everlaſting damnation: pulling them out of the
+fire; of their ſoul-deſtroying doctrines, and of their
+filthy and unnatural luſts, and as it were out of the
+fire of hell, of which they are in great danger!
+hating even the garment ſpotted by the fleſh; by which
+may be meant the converſation of thoſe men, even
+their filthy converſation, which is to be hated, tho'
+their perſons are not; but all ways and means ſhould
+be uſed to ſave them; and this is one way, by ſhowing
+a diſlike unto, and a reſentment at their wicked
+way of living, excluding them from church communion
+for it, and ſhunning all converſation with
+them. The alluſion is not to garments defiled by
+profluvious perſons, or menſtruous women, as
+ſome think, but to garments ſpotted with noctur-
+nal pollutions, or thro' unnatural luſts, which theſe
+perſons were addicted to {l}. It was reckoned very
+diſhonourable for religious perſons, in the time of
+divine ſervice, or on a ſabbath-day, to have on a
+garment ſpotted with any thing; if a prieſt's gar-
+ments were ſpotted, and he performed ſervice in
+them, that ſervice was not right{m}; and if a diſ-
+ciple of a wiſe man had any greaſe on his garments
+(on a ſabbath-day) he was guilty of death {n}.
+Ver. 24. Now unto him that is able to keep you from
+falling, &c.] The people of God are liable to falling,
+into temptation, into ſin, into errors and miſtakes,
+from an exerciſe of grace, or from a degree
+of ſtedfaſtneſs in Goſpel truths, and even into a final
+and total apoſtacy, were it not for divine power;
+and they are not able to keep themſelves. Adam,
+in his ſtate of innocence, could not keep himſelf
+from falling; nor could the angels, many of whom
+fell, and the reſt are preſerved by the grace of God;
+wherefore, much leſs can imperfect ſinful men keep
+themſelves, they want both ſkill and power to do
+it; nor can any, ſhort of Chriſt, keep them, and
+it is his work and office to preſerve them; they were
+given to him with this view, and he undertook to
+do it; and ſenſible ſinners commit themſelves to him,
+as being appointed for that purpoſe; and this is a
+work Chriſt has been, and is employed in, and he
+is every way qualified for it: he is able to do it, for
+he is the mighty God, the creator and upholder
+of all things; and as mediator, he has all power in
+heaven and in earth; inſtances of perſons kept by
+him prove it; and there is ſuch evidence of it, that
+believers may be, and are perſuaded of it: and he
+is as willing as he is able; it is his Father's will he
+ſhould keep them, and in that he delights; and as
+he has undertook to keep them, he is accountable
+for them; beſides, he has an intereſt in them, and
+the greateſt love and affection for them; to which
+may be added, that the glory of the Father, Son,
+and Spirit, in man's ſalvation, depends on the keep-
+#notes
+l | Vid. Sueton. in Vita Neronis, c. 28.
+m | T. Bab. Peſachim, fol. 65. 2. & Zebachim, fol. 18. 2. & Piſke Toſephot in Yoma, art. 9. & Maimon. Cele Hamikdaſh, c. 8. §. 4.
+n | T. Bab. Sabbat, fol. 114. 1,
+
+#page 638 f640
+#head 638 J U D E. ꝟ. 25.
+#block a
+ing of them: and what he keeps them from is, from
+falling by temptations, not from being tempted by
+ſatan, but from ſinking under his temptations, and
+from being devoured by him; and from falling by
+ſin, not from the being or commiſſion of ſin, but
+from the dominion of it, and from falling into it,
+ſo as to periſh by it; and from falling into damnable
+hereſies; and from the true grace of God, and into
+final impenitence, unbelief, and total apoſtacy. In-
+ſtead of you, the Alexandrian copy reads, us, and
+ſome copies them: and to preſent you faultleſs before
+the preſence of his glory with exceeding joy; to himſelf,
+in this preſent ſtate of things, as waſhed in his blood,
+and juſtified by his righteouſneſs, and hereafter in
+the millennium ſtate, and in the ultimate glory;
+and alſo to his Father, and this he died to do, and
+in ſome ſenſe did it at his death, even in the body
+of his fleſh thro' death, and now as the repreſenta-
+tive of his people in heaven; and will at the laſt day
+when he'll deliver them up compleat and perfect; all
+which is in conſequence of his ſuretyſhip-engage-
+ments: and this preſentation is made before the pre-
+ſence of his glory; either before the glorious preſence
+of Chriſt, or Chriſt himſelf, who is glorious and
+will appear in glory, in his own, and in his Father's,
+and in his holy angels; or elſe before the glorious
+preſence of God the Father, and who is glory itſelf:
+and the condition in which the ſaints are, and will be
+preſented, is faultleſs; tho' they have ſinned in Adam,
+and were ſo wretchedly guilty and filthy in their
+nature-ſtate, ſo prone to backſlidings, and guilty of
+ſo many after converſion, and tho' a body of ſin
+and death is carried by them to the grave; yet they
+will at laſt be preſented by Chriſt in perfect holineſs,
+in compleat righteouſneſs, and in the ſhining robes
+of immortality and glory. The manner in which
+they will be preſented, is with exceeding joy; in
+themſelves, for what they ſhall be delivered from,
+from ſin and ſorrow, and every enemy, and for the
+glory and happineſs they ſhall then enjoy; and alſo
+#block b
+in the miniſters of the Goſpel, who will then bring
+their ſheaves with joy, and then will their converts
+be their joy and crown of rejoicing; and likewiſe this
+preſentation will be with the joy of angels, for if they
+rejoice at the converſion of men, much more at
+their glorification; and even with the joy of Father,
+Son, and Spirit.
+Ver. 25. To the only wiſe God our ſaviour,
+&c.] By whom is meant, not the Trinity of per-
+ſons in general, nor the Father in particular; but
+the Lord Jeſus Chriſt, who is truly God, tho' not
+to the excluſion of the Father and Spirit; and is
+the wiſdom of God, and the author of all wiſdom,
+natural and ſpiritual; and is the only ſaviour of his
+people; and to him may be, as is aſcribed the glory
+of his deity, and divine Sonſhip, of his mediatorial
+works, and of ſalvation: and majeſty; which be-
+longs to him as God, and which he has in his hu-
+man nature, being crowned with glory, and ho-
+nour, and enthroned and ſet down at the right
+hand of God: dominion; both natural, the king-
+dom of nature and providence belonging to him,
+and mediatorial, which is above all, reaches far
+and wide, and will laſt for ever: and power; in
+making and upholding all things; in redeeming his
+people; in protecting and defending them, and
+in deſtroying his and their enemies; in raiſing the
+dead, and judging the world. Tho' the Alexandrian
+copy, and ſome others, and the Vulgate Latin ver-
+ſion read, to the only God our ſaviour, by Jeſus Chriſt
+our Lord, and leave out the word wiſe; and ſo
+they are to be underſtood of God the Father; but
+the Ethiopic verſion reads, this is the only God our
+ſaviour Jeſus Chriſt, to whom, &c. And all this
+is to be attributed to him, both now, and ever;
+in the preſent life, and to all eternity. Amen;
+which is an aſſent unto it, that ſo it ſhould be; and
+a wiſh, that ſo it may be; and an expreſſion of faith,
+and ſtrong aſſeveration, that ſo it ſhall be.

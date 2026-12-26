@@ -43,6 +43,9 @@ Cost measured: about 330,000 tokens for 2,200 words of Greek, half of it the ind
 
 ## The new translation
 
+**From Latin** (Jerome, Augustine, Tertullian…): the `latin-translation` skill is the standard, and Jerome on Malachi the pattern (D-131). From Greek: the Didache,
+with the rules below. The level is the same for both: natural English like the Berean Standard Bible, not the more literal NASB.
+
 - **Level** (approved): plain, warm, modern American English that a church member reads aloud without stumbling, with the author's force and order of thought kept. Sentences may be
   divided, never thinned. "Whatever happens to you, accept it as good, knowing that nothing takes place apart from God."
 - `MODERN-ENGLISH-RULES.md` applies (you⁺ on every plural, modern references, capitals), **except the wording of Scripture**: these writers quote the Greek Old Testament, or from memory. Translate *their* words;

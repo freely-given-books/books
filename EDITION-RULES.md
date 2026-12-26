@@ -298,10 +298,19 @@ editor, 2026-12-13, card #273, Wyclif *On Simony*; Hus *On Simony* follows the s
 1. **The original-language text is the Classic**: our transcription of the base printing, checked
    against the scan under rules 1–2 (Latin readings are Claude's). It goes on the site, with a PDF
    download; it is not printed or listed on Lulu. It is signed like a Classic.
-2. **Our English translation is the Modern**, under `MODERN-ENGLISH-RULES.md` (BSB quotations, house
-   reference style), with `based_on` = the original-language version. Print, EPUB, reader and audio.
-   Where the author's argument rests on the wording of his own Bible, his reading stays and the BSB
-   goes in a note. Where a passage is obscure, the translation stays close and a note explains it.
+2. **Our English translation is the Modern**, under `MODERN-ENGLISH-RULES.md` (you⁺, house reference
+   style), with `based_on` = the original-language version. Print, EPUB, reader and audio. Where a
+   passage is obscure, the translation stays close and a note explains it. **Level and method (the
+   editor, 2026-12-25, D-131):** Jerome on Malachi is the pattern for every new translation from Latin.
+   - The English is as natural as the Berean Standard Bible, not as literal as the NASB.
+   - Scripture is translated **as the author quotes it**, with the reference in a note; the BSB's
+     words are used only where they say what his Latin says. (Wyclif and Hus *On Simony*, signed
+     before this rule, quote the BSB and stay so.)
+   - A word, tense or image the author builds on is kept, in the verse and in his comment alike.
+   - A variant reading or a correction of the printed Latin is never followed without a note; plain
+     misprints are corrected and listed.
+
+   Method and examples: the `latin-translation` skill.
 3. **The editors' notes of the base edition are kept** (the 1898 Wyclif side-notes, Novotný's notes
    to Hus), credited to them. **Our own notes start with `‡`** so the editor can review them apart.
 4. **The site shows the original beside the English**, paragraph by paragraph, in place of Then &
