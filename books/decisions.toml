@@ -1235,3 +1235,45 @@ check = ".claude/skills/latin-translation/scripts/align_check.py (phrase matches
 back_apply = "none"
 pending = []
 note = "Changes section 8 point 2 for new books: there the quotations were BSB, with the author's reading kept only where his argument needs it. Wyclif and Hus On Simony were signed under the earlier rule and stay as they are."
+
+[[decision]]
+id = "D-132"
+date = 2026-12-26
+by = "editor"
+scope = "john-gill/exposition"
+edition = "classic"
+rule = "Gill's Exposition in print: 22 paperbacks, 6x9, two columns (New Testament I-VIII, Old Testament I-XIV, each numbered by itself), inside margin 1.125in for all, covers navy (New) and soft brown (Old). Print only, no ebooks."
+source = "Chat, the editor 2026-12-25 (no ebooks; colours; 22 volumes; margin) and 2026-12-26: 'The insides look good'"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "The text is read on the commentary site."
+
+[[decision]]
+id = "D-133"
+date = 2026-12-26
+by = "editor"
+scope = "john-gill/exposition"
+edition = "classic"
+rule = "On the book site Gill's Exposition is two sets, the New Testament and the Old Testament, each one page with its volumes, not 22 books."
+source = "Chat, the editor 2026-12-26: 'I think 2 sets'"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "Each set is one release unit, signed off together: john-gill/exposition-of-the-new-testament and john-gill/exposition-of-the-old-testament (volume.toml texts)."
+
+[[decision]]
+id = "D-134"
+date = 2026-12-26
+by = "editor"
+scope = "john-gill/commentary"
+edition = "classic"
+rule = "The older 'Gill's Commentary: 1 & 2 Timothy' is taken off the book site; the new sets replace it."
+source = "Chat, the editor 2026-12-26: 'Remove the older Gill book'"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "It was never released, so no address or download goes away; its files stay in books/john-gill/commentary/."
