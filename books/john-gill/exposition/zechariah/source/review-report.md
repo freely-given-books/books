@@ -4,6 +4,7 @@
 | --- | --- |
 | spelling | 18 |
 | emendation | 3 |
+| case | 2 |
 | punctuation | 1 |
 
 ## emendation
@@ -15,6 +16,10 @@
 ## punctuation
 
 - [zechariah-9.typ] , → 
+
+## case
+
+- holy → Holy (×2)
 
 ## spelling
 

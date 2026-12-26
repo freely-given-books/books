@@ -5,6 +5,7 @@
 | spelling | 44 |
 | emendation | 21 |
 | note moved | 2 |
+| case | 1 |
 
 ## emendation
 
@@ -29,6 +30,10 @@
 - [exodus-30.typ] high → 
 - [exodus-30.typ] those → 
 - [exodus-34.typ] of → 
+
+## case
+
+- holy → Holy
 
 ## spelling
 

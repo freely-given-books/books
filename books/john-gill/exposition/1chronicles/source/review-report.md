@@ -5,6 +5,7 @@
 | spelling | 19 |
 | emendation | 4 |
 | spacing | 1 |
+| case | 1 |
 | punctuation | 1 |
 
 ## emendation
@@ -17,6 +18,10 @@
 ## punctuation
 
 - [1chronicles-27.typ] . → ,
+
+## case
+
+- holy → Holy
 
 ## spelling
 

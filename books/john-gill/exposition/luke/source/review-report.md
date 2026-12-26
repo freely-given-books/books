@@ -5,7 +5,7 @@
 | spelling | 82 |
 | emendation | 15 |
 | punctuation | 6 |
-| case | 2 |
+| case | 3 |
 | note moved | 1 |
 | grammar | 1 |
 
@@ -43,6 +43,7 @@
 ## case
 
 - and → And
+- holy → Holy
 - whoever → Whoever
 
 ## spelling

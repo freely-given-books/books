@@ -4,7 +4,7 @@
 | --- | --- |
 | spelling | 8 |
 | emendation | 3 |
-| case | 1 |
+| case | 2 |
 
 ## emendation
 
@@ -15,6 +15,7 @@
 ## case
 
 - and → And
+- holy → Holy
 
 ## spelling
 

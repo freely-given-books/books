@@ -4,8 +4,8 @@
 | --- | --- |
 | spelling | 50 |
 | emendation | 8 |
+| case | 2 |
 | grammar | 1 |
-| case | 1 |
 
 ## emendation
 
@@ -24,6 +24,7 @@
 
 ## case
 
+- holy → Holy
 - who → Who
 
 ## spelling

@@ -7,7 +7,13 @@ summary = "John Gill's Exposition of the New Testament, a comment on every verse
 
 # Notes set a page from their marker or broken over a page that the editor
 # accepts, each by its message:
-accepted_print = []
+accepted_print = [
+  "exposition-of-the-new-testament-vol-1.pdf: a footnote is set on page 12, its marker on page 11",
+  "exposition-of-the-new-testament-vol-1.pdf: a footnote is broken over from page 65 to page 66",
+  "exposition-of-the-new-testament-vol-1.pdf: a footnote is broken over from page 365 to page 366",
+  "exposition-of-the-new-testament-vol-2.pdf: a footnote is set on page 446, its marker on page 445",
+  "exposition-of-the-new-testament-vol-7.pdf: a footnote is set on page 259, its marker on page 258",
+]
 
 # The transcriptions this set is made from, written by
 # ./fgb release record john-gill/exposition-of-the-new-testament from the masters' folders.
@@ -20,7 +26,7 @@ sha256 = "832a687794e457a9c25ff2e259a7194d6adccd05e76a43d32e5ca133d7fee548"
 [[source]]
 file = "../exposition/matthew/source/matthew-1746.tcp.xml"
 description = "An Exposition of the New Testament: the Gospel according to St. Matthew; The first edition, 1746-48 (London: Aaron Ward and others), vol. 1, pp. 1-338, transcribed for Freely Given Books"
-sha256 = "57cf68cf056cffed34712623749bdaab815dd1f1fca6c5706b47cb24e88a3be1"
+sha256 = "758fb205374f4d347ebe8458c9673df877b2c7cb8bc9b65bcfba23db30b98c4b"
 
 [[source]]
 file = "../exposition/mark/source/mark-1746.tcp.xml"
@@ -35,7 +41,7 @@ sha256 = "b87ec8ec44e363b23fb26dbe30296db9ce396639c6c2f7eeee74cc0e3a8e59f5"
 [[source]]
 file = "../exposition/john/source/john-1746.tcp.xml"
 description = "An Exposition of the New Testament: the Gospel according to St. John; The first edition, 1746-48 (London: Aaron Ward and others), vol. 1, pp. 667-776, and vol. 2, pp. 3-126, transcribed for Freely Given Books"
-sha256 = "0bb460c8e54b68490ee930ec1b917348f13565f11533c00331f1f2d69e20bfa6"
+sha256 = "6ee483688b0c3123ec196abbf685024ca332779b55d2fe25280c5ebe9f8bca8f"
 
 [[source]]
 file = "../exposition/acts/source/acts-1746.tcp.xml"
@@ -45,7 +51,7 @@ sha256 = "b53459bf03ce5b6be0b16495fb8bfc9e06daf666da156dadb9265ef3913e514e"
 [[source]]
 file = "../exposition/romans/source/romans-1746.tcp.xml"
 description = "An Exposition of the New Testament: the Epistle of Paul the Apostle to the Romans; The first edition, 1746-48 (London: Aaron Ward and others), vol. 2, pp. 378-546, transcribed for Freely Given Books"
-sha256 = "5aa366b75bfeeb9dfefeba2148c914675ad71d6a3ffb612eccfc23b74234374b"
+sha256 = "d0341efc9d1c8dee19295d40623f13ab7ba880d1881a3ed7825457d706348e3c"
 
 [[source]]
 file = "../exposition/1corinthians/source/1corinthians-1746.tcp.xml"
@@ -145,7 +151,7 @@ sha256 = "4e7aba73f9922e266120dde40b6956732e0411631506da7db3a434a0b3eab11d"
 [[source]]
 file = "../exposition/jude/source/jude-1748.tcp.xml"
 description = "An Exposition of the New Testament: the General Epistle of Jude; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 626-638, transcribed for Freely Given Books"
-sha256 = "89b0cc6628425f74687f025db7949eb1334302862c5295aa624ec7ac01cefc0c"
+sha256 = "9924674c30793328a7dfaa523ebc001d3030f7e14433095d8996e5067a2b32ec"
 
 [[source]]
 file = "../exposition/revelation/source/revelation-1746.tcp.xml"

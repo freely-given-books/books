@@ -3,9 +3,9 @@
 | kind | count |
 | --- | --- |
 | spelling | 15 |
+| case | 14 |
 | emendation | 5 |
 | punctuation | 2 |
-| case | 1 |
 
 ## emendation
 
@@ -22,6 +22,7 @@
 
 ## case
 
+- holy → Holy (×13)
 - cant → Cant
 
 ## spelling

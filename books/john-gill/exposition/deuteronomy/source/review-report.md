@@ -4,6 +4,7 @@
 | --- | --- |
 | spelling | 28 |
 | emendation | 20 |
+| case | 2 |
 
 ## emendation
 
@@ -27,6 +28,10 @@
 - [deuteronomy-33.typ] the → 
 - [deuteronomy-33.typ] Heze kiah → Hezekiah
 - [deuteronomy-33.typ] fa ther → father
+
+## case
+
+- holy → Holy (×2)
 
 ## spelling
 

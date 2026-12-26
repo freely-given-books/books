@@ -5,6 +5,7 @@
 | spelling | 55 |
 | emendation | 31 |
 | note moved | 3 |
+| case | 2 |
 | spacing | 2 |
 
 ## emendation
@@ -40,6 +41,10 @@
 - [genesis-49.typ] ballu strade → ballustrade
 - [genesis-49.typ] the → 
 - [genesis-49.typ] bles sed → blessed
+
+## case
+
+- holy → Holy (×2)
 
 ## spelling
 

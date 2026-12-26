@@ -7,7 +7,35 @@ summary = "John Gill's Exposition of the Old Testament, a comment on every verse
 
 # Notes set a page from their marker or broken over a page that the editor
 # accepts, each by its message:
-accepted_print = []
+accepted_print = [
+  "exposition-of-the-old-testament-vol-1.pdf: a footnote is set on page 6, its marker on page 5 (2 of them)",
+  "exposition-of-the-old-testament-vol-1.pdf: a footnote is set on page 51, its marker on page 52",
+  "exposition-of-the-old-testament-vol-1.pdf: a footnote is set on page 130, its marker on page 131",
+  "exposition-of-the-old-testament-vol-1.pdf: a footnote is set on page 300, its marker on page 301",
+  "exposition-of-the-old-testament-vol-3.pdf: a footnote is set on page 74, its marker on page 75",
+  "exposition-of-the-old-testament-vol-3.pdf: a footnote is set on page 208, its marker on page 209",
+  "exposition-of-the-old-testament-vol-4.pdf: a footnote is set on page 24, its marker on page 25",
+  "exposition-of-the-old-testament-vol-4.pdf: a footnote is set on page 191, its marker on page 192",
+  "exposition-of-the-old-testament-vol-7.pdf: a footnote is set on page 6, its marker on page 5",
+  "exposition-of-the-old-testament-vol-7.pdf: a footnote is broken over from page 440 to page 441",
+  "exposition-of-the-old-testament-vol-7.pdf: a footnote is set on page 444, its marker on page 443",
+  "exposition-of-the-old-testament-vol-9.pdf: a footnote is set on page 359, its marker on page 360",
+  "exposition-of-the-old-testament-vol-10.pdf: a footnote is broken over from page 281 to page 282",
+  "exposition-of-the-old-testament-vol-10.pdf: a footnote is set on page 420, its marker on page 421",
+  "exposition-of-the-old-testament-vol-11.pdf: a footnote is broken over from page 174 to page 175",
+  "exposition-of-the-old-testament-vol-11.pdf: a footnote is set on page 175, its marker on page 174",
+  "exposition-of-the-old-testament-vol-11.pdf: a footnote is set on page 249, its marker on page 250",
+  "exposition-of-the-old-testament-vol-11.pdf: a footnote is broken over from page 397 to page 398",
+  "exposition-of-the-old-testament-vol-11.pdf: a footnote is broken over from page 520 to page 521",
+  "exposition-of-the-old-testament-vol-12.pdf: a footnote is broken over from page 419 to page 420",
+  "exposition-of-the-old-testament-vol-12.pdf: a footnote is broken over from page 455 to page 456",
+  "exposition-of-the-old-testament-vol-13.pdf: a footnote is broken over from page 8 to page 9",
+  "exposition-of-the-old-testament-vol-13.pdf: a footnote is broken over from page 480 to page 481",
+  "exposition-of-the-old-testament-vol-14.pdf: a footnote is set on page 346, its marker on page 345",
+  "exposition-of-the-old-testament-vol-14.pdf: a footnote is set on page 399, its marker on page 398",
+  "exposition-of-the-old-testament-vol-14.pdf: a footnote is broken over from page 564 to page 565",
+  "exposition-of-the-old-testament-vol-14.pdf: a footnote is set on page 565, its marker on page 564",
+]
 
 # The transcriptions this set is made from, written by
 # ./fgb release record john-gill/exposition-of-the-old-testament from the masters' folders.
@@ -20,7 +48,7 @@ sha256 = "832a687794e457a9c25ff2e259a7194d6adccd05e76a43d32e5ca133d7fee548"
 [[source]]
 file = "../exposition/genesis/source/genesis-1763.tcp.xml"
 description = "An Exposition of the Old Testament: Genesis; The first edition, 1763-66, vol. 1 (the 1763 volume), pp. 1-290, transcribed for Freely Given Books"
-sha256 = "41d74b33c08e0fb78800eecce6af82df3cb4b1426d106ba159bfa331139e4efc"
+sha256 = "570a734f45bf080bedcef1fe590fea90ccbc9d8eea51c563f519af64380c8cb4"
 
 [[source]]
 file = "../exposition/exodus/source/exodus-1763.tcp.xml"
@@ -195,7 +223,7 @@ sha256 = "dde82fa1cdf0e362cc0be2de34e97d2fe7adb811090f48138e07adbac4a77d42"
 [[source]]
 file = "../exposition/zephaniah/source/zephaniah-1758.tcp.xml"
 description = "An Exposition of the Books of the Prophets of the Old Testament: Zephaniah; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 612-633, transcribed for Freely Given Books"
-sha256 = "45c42e2b8a6775626f9f8782a3e64f46002c3370f1f0918524b4eaec82e3ee30"
+sha256 = "92b421615ac319eaee45551f21d5ea70493b65892d48032d4942ab0b6f3b7eaf"
 
 [[source]]
 file = "../exposition/haggai/source/haggai-1758.tcp.xml"

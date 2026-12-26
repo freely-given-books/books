@@ -2,6 +2,7 @@
 
 | kind | count |
 | --- | --- |
+| spacing | 8 |
 | spelling | 2 |
 | emendation | 1 |
 

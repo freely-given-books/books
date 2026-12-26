@@ -6,6 +6,7 @@
 | emendation | 12 |
 | note moved | 5 |
 | punctuation | 2 |
+| case | 1 |
 
 ## emendation
 
@@ -26,6 +27,10 @@
 
 - [joshua-7.typ] ( → 
 - [joshua-15.typ] . → ,
+
+## case
+
+- holy → Holy
 
 ## spelling
 

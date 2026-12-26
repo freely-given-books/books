@@ -9975,7 +9975,7 @@
 #cl[Isaac]#cl[ and] his sons, an account is given from hence to the end of v. 34; entirely agreeing with that in Genesis 25.
 
 #vs(1, 35, 37)
-#vl[Verse 35.] #cl[The sons of Esau]#cl[,] etc.\] The first\-born of #emph[Isaac]#none;; his posterity are named in this and the two following verses, as in Genesis 36, only it should be observed, that #emph[Timna], v. 36 is not the name of a man, but was the concubine of #emph[Eliphaz], the eldest son of #emph[Esau], and the mother of #emph[Amalek, ]#emph[Gen]#none;. xxxvi. 12. and so in the #emph[Arabic] version it is read, “and #emph[Timna], which was the concubine of #emph[Eliphaz], the son of #emph[Esau], bare him #emph[Amalek]#none;;” and so the #emph[Alexandrian] copy of the #emph[Septuagint]#none;.
+#vl[Verse 35.] #cl[The sons of Esau]#cl[,] etc.\] The first\-born of #emph[Isaac]#none;; his posterity are named in this and the two following verses, as in Genesis 36, only it should be observed, that #emph[Timna], v. 36 is not the name of a man, but was the concubine of #emph[Eliphaz], the eldest son of #emph[Esau], and the mother of #emph[Amalek, ]Gen 36:12, and so in the #emph[Arabic] version it is read, “and #emph[Timna], which was the concubine of #emph[Eliphaz], the son of #emph[Esau], bare him #emph[Amalek]#none;;” and so the #emph[Alexandrian] copy of the #emph[Septuagint]#none;.
 
 #vs(1, 38, 42)
 #vl[Verse 38.] #cl[And the sons of Seir]#cl[,] etc.\] This man and his posterity were not of the race of #emph[Esau], but are mentioned because they were a family into which #emph[Esau], and a son of his, married, and whose possessions he and his obtained. The account from hence, to the end of v. 42 is the same with Genesis 36:20–28 with some little variation of names.
@@ -10021,7 +10021,7 @@
 #cl[Zimri, and Ethan, and Heman, and Calcol, and Dara: five of them in all]#cl[;] the #emph[Targum] calls them governors, and adds, on whom the spirit of prophecy dwelt; and in the #emph[Jewish] chronology#footnote[Seder Olam Rabba, c. 20. p. 52.], they are said to prophesy in #emph[Egypt]#none;; and the four last are supposed to be the same with those in 1 Kings 4:31; see the note there.
 
 #vs(2, 7, 7)
-#vl[Verse 7.] #cl[And the sons of Carmi]#cl[,] etc.\] The #emph[Targum] adds, this is #emph[Zimri]#none;; but in Joshua 7:1. #emph[Carmi] is said to be the son of #emph[Zabdi], who seems to be the same with #emph[Zimri]#none;; and some supply the word here, and read#footnote[So Junius & Tremellius, & Piscator.], the sons of #emph[Zimri, Carmi, Achar], who was the grandson of #emph[Zimri]#none;; his proper name was #emph[Achan, ]#emph[Josh]#none;. vii. 1. but called #emph[Achar] here by way of reproach, as #emph[Jarchi] and others observe; being, as it follows,
+#vl[Verse 7.] #cl[And the sons of Carmi]#cl[,] etc.\] The #emph[Targum] adds, this is #emph[Zimri]#none;; but in Joshua 7:1. #emph[Carmi] is said to be the son of #emph[Zabdi], who seems to be the same with #emph[Zimri]#none;; and some supply the word here, and read#footnote[So Junius & Tremellius, & Piscator.], the sons of #emph[Zimri, Carmi, Achar], who was the grandson of #emph[Zimri]#none;; his proper name was #emph[Achan, ]Josh 7:1, but called #emph[Achar] here by way of reproach, as #emph[Jarchi] and others observe; being, as it follows,
 
 #cl[the troubler of Israel]#cl[,] as #emph[Achar] signifies:
 
@@ -10036,7 +10036,7 @@
 #cl[Jerahmeel, and Ram]#cl[, ]#cl[and Chelubai]#cl[;] afterwards called #emph[Caleb]#none;.
 
 #vs(2, 10, 12)
-#vl[Verses 10, 11, 12.] #cl[And Ram begat Amminadab]#cl[,] etc.\] #emph[Ram] is the same with #emph[Aram, ]#emph[Matt]#none;. i. 3, 4. the genealogy is carried down from him to #emph[Jesse] in the same order as there, and in Ruth 4:19–22, only here #emph[Nahshon] the son of #emph[Amminadab] is called #emph[the prince of the children of Judah]#none;; which #emph[Kimchi] and #emph[Jarchi] say is written for the honour of #emph[David], who descended from him; and #emph[Salmon] his son is here called #emph[Salma]#none;.
+#vl[Verses 10, 11, 12.] #cl[And Ram begat Amminadab]#cl[,] etc.\] #emph[Ram] is the same with #emph[Aram, ]Matt 1:3, 4; the genealogy is carried down from him to #emph[Jesse] in the same order as there, and in Ruth 4:19–22, only here #emph[Nahshon] the son of #emph[Amminadab] is called #emph[the prince of the children of Judah]#none;; which #emph[Kimchi] and #emph[Jarchi] say is written for the honour of #emph[David], who descended from him; and #emph[Salmon] his son is here called #emph[Salma]#none;.
 
 #vs(2, 13, 15)
 #vl[Verses 13, 14, 15.] #cl[And Jesse begat his first\-born Eliab, and Abinadab the second, and Shimma the third, Nathaneel the fourth, Raddai the fifth, Ozem the sixth, David the seventh]#cl[.]\] But #emph[Jesse] had eight sons, 1 Sam 16:10, 11 and 17:12; one of them therefore is not reckoned, either because he was by another woman, and the writer only mentions those that were of the same mother with #emph[David]#none;; this is the opinion of #emph[Aben Ezra] and #emph[Kimchi]#none;; some say he was dead before #emph[David] came to the kingdom; #emph[Kimchi] mentions a #emph[Midrash], or exposition of theirs, according to which his name was #emph[Elihu], and was younger than #emph[David], who is mentioned in ch. 27:18, and #emph[Jarchi] observes, that the writer, having found the pearl, #emph[(David)] reckons not the 8th son #emph[Elihu], though the #emph[Syriac] and #emph[Arabic] versions have inserted him in this order, #emph[Elihu the 7th], #emph[David the 8th]#none;; some take the 8th to be a grandson of #emph[Jesse, Jonathan] the son of #emph[Shimea], 2 Sam 21:21; the third son of #emph[Jesse], here called #emph[Shimma], as he is #emph[Shammah], 1 Sam 16:9 and 17:13.
@@ -10083,7 +10083,7 @@
 
 #cl[with Kenath and the towns thereof]#cl[;] which #emph[Jair] took by #emph[Nobah] his general, and called it after his name, Num 32:42, even 60 #emph[cities]#none;; see Deut 3:4–14; Josh 13:30.
 
-#cl[all these]#cl[ belonged to ]#cl[the sons of Machir, the father of Gilead]#cl[;] being given him by #emph[Moses, ]#emph[Numb]#none;. xxxii. 40. Deut 3:15.
+#cl[all these]#cl[ belonged to ]#cl[the sons of Machir, the father of Gilead]#cl[;] being given him by #emph[Moses, ]Num 32:40; Deut 3:15.
 
 #vs(2, 24, 24)
 #vl[Verse 24.] #cl[And after that Hezron was dead in Calebephratah]#cl[,] etc.\] Supposed to be the same with #emph[Bethlehem]#none;; and was so called, both from #emph[Caleb] the son of #emph[Hezron], and #emph[Ephrath] his wife, v. 19.
@@ -10148,7 +10148,7 @@
 #vs(2, 42, 42)
 #vl[Verse 42.] #cl[Now the sons of Caleb the brother of Jerahmeel]#cl[,] etc.\] Called #emph[Chelubai], v. 9 and is the same #emph[Caleb] spoken of in v. 18, and his sons next reckoned were by a third wife, #emph[Azubah, Ephrath] being dead, v. 19, and these sons were
 
-#cl[Mesha his first\-born, which]#cl[ was ]#cl[the father of Ziph]#cl[;] who gave name to the city of #emph[Ziph]#none;; there were two of this name in the tribe of #emph[Judah, ]#emph[Josh]#none;. xv. 24. 55. or this is the title of #emph[Mesha] governour of the city of #emph[Ziph]#none;; so the #emph[Targum] calls him, prince of the #emph[Ziphites: ]
+#cl[Mesha his first\-born, which]#cl[ was ]#cl[the father of Ziph]#cl[;] who gave name to the city of #emph[Ziph]#none;; there were two of this name in the tribe of #emph[Judah, ]Josh 15:24. 55. or this is the title of #emph[Mesha] governour of the city of #emph[Ziph]#none;; so the #emph[Targum] calls him, prince of the #emph[Ziphites: ]
 
 #cl[and the sons of Maresha the father of Hebron]#cl[;] according to #emph[Kimchi] and #emph[Ben Melech], the words are to be supplied thus, #emph[and the sons of Ziph were Maresha the father of Hebron]#none;; which, though sometimes the name of a city in the tribe of #emph[Judah], is here the name of a man, from whom, perhaps, the city had its name, since #emph[Hebron] is said to have sons in the next verse; #emph[Jarchi] makes #emph[Mesha] to be the prince of #emph[Ziph], and prince of the children of #emph[Maresha], and prince of #emph[Hebron]#none;.
 
@@ -10173,7 +10173,7 @@
 #vs(2, 47, 47)
 #vl[Verse 47.] #cl[And the sons of Jahdai]#cl[,] etc.\] Who is not mentioned by this name before; perhaps the same with #emph[Moza], who might have two names; though, according to #emph[Hillerus]#footnote[Ib. p. 841.], he was the son of #emph[Moza]#none;; some take it to be the name of another of #emph[Caleb]’s concubines, by whom he had the six following sons:
 
-#cl[Regem, and Jotham, and Geshan, and Pelet, and Ephah, and Shaaph]#cl[;] one of these, #emph[Pelet] perhaps, gave name to #emph[Beth\-Pelet] in the tribe of #emph[Judah, ]#emph[Josh]#none;. xv. 27.
+#cl[Regem, and Jotham, and Geshan, and Pelet, and Ephah, and Shaaph]#cl[;] one of these, #emph[Pelet] perhaps, gave name to #emph[Beth\-Pelet] in the tribe of #emph[Judah, ]Josh 15:27.
 
 #vs(2, 48, 48)
 #vl[Verse 48.] #cl[Maachah Caleb’s concubine]#cl[,] etc.\] Another concubine of his:
@@ -10181,7 +10181,7 @@
 #cl[bare Sheber, and Tirhanah]#cl[;] or of whom #emph[Caleb] begot those two; for the verb is masculine; so #emph[Kimchi]#none;.
 
 #vs(2, 49, 49)
-#vl[Verse 49.] #cl[She bare also Shaaph the father of Madmannah]#cl[,] etc.\] Prince of a place so called, in the tribe of #emph[Judah, ]#emph[Josh]#none;. xv. 31.
+#vl[Verse 49.] #cl[She bare also Shaaph the father of Madmannah]#cl[,] etc.\] Prince of a place so called, in the tribe of #emph[Judah, ]Josh 15:31.
 
 #cl[Sheva the father of Machbenah, and the father of Gibeah]#cl[;] prince of two cities of those names in the same tribe; of the latter see Josh 15:57.
 
@@ -10190,12 +10190,12 @@
 #vs(2, 50, 50)
 #vl[Verse 50.] #cl[These were the sons of Caleb the son of Hur, the first\-born of Ephratah]#cl[,] etc.\] This is another #emph[Caleb], the grandson of #emph[Caleb] the son of #emph[Hezron], called after his name; he was the son of #emph[Hur], the first\-born of his wife #emph[Ephratah], v. 19.
 
-#cl[Shobal the father of Kirjath\-jearim]#cl[;] of the inhabitants of that place; they sprung from him; or, as the #emph[Targum], he was prince of #emph[Kirjath\-jearim], a city in the tribe of #emph[Judah, ]#emph[Josh]#none;. xv. 60.
+#cl[Shobal the father of Kirjath\-jearim]#cl[;] of the inhabitants of that place; they sprung from him; or, as the #emph[Targum], he was prince of #emph[Kirjath\-jearim], a city in the tribe of #emph[Judah, ]Josh 15:60.
 
 #vs(2, 51, 51)
 #vl[Verse 51.] #cl[Salma the father of Beth\-lehem]#cl[,] etc.\] Or prince of #emph[Beth\-lehem], as the #emph[Targum]#none;; not the same as in v. 11; he was the son of #emph[Nahshan], this of the younger #emph[Caleb: ]
 
-#cl[Hareph, the father of Beth\-gader]#cl[;] prince of a place of that name called #emph[Gador], ch. 4:4, and where this man’s name is #emph[Penuel; Gader] was in the tribe of #emph[Judah, ]#emph[Josh]#none;. xv. 58.
+#cl[Hareph, the father of Beth\-gader]#cl[;] prince of a place of that name called #emph[Gador], ch. 4:4, and where this man’s name is #emph[Penuel; Gader] was in the tribe of #emph[Judah, ]Josh 15:58.
 
 #vs(2, 52, 52)
 #vl[Verse 52.] #cl[And Shobal, the father of Kirjath\-jearim, had sons]#cl[,] etc.\] Which shows that #emph[Kirjath\-jearim] is not the name of a man, or of any of #emph[Shobal]’s sons, who are next mentioned, but of a place of which he was prince: the first is #emph[Haroeh], who is called #emph[Reajah], ch. 4:2; a word of the same signification: and
@@ -10214,7 +10214,7 @@
 
 #cl[Beth\-lehem]#cl[,] the inhabitants of the place, at least many of them, of which he was prince, v. 51.
 
-#cl[and the Netophathite]#cl[;] the inhabitants of #emph[Netophah], a place in the tribe of #emph[Judah], mentioned along with #emph[Beth\-lehem, ]#emph[Neh]#none;. vii. 26. these sprung from #emph[Salma: ]
+#cl[and the Netophathite]#cl[;] the inhabitants of #emph[Netophah], a place in the tribe of #emph[Judah], mentioned along with #emph[Beth\-lehem, ]Neh 7:26; these sprung from #emph[Salma: ]
 
 #cl[Ataroth, the house of Joab;]#emph[ Ataroth] seems to be the name of a place in the tribe of #emph[Judah], where the family of #emph[Joab] lived, the inhabitants of which were the descendants of #emph[Salma: ]
 
@@ -10227,7 +10227,7 @@
 
 #cl[the Tirathites, the Shimeathites]#cl[, and ]#cl[Suchathites]#cl[;] who sprung from men whose names were #emph[Tira, Shimea], and #emph[Sucha]#none;; and if they were not the posterity of #emph[Salma], yet dwelt among his, and so are reckoned with them; perhaps the latter might have their name from dwelling in tents; the former clause may be rendered, #emph[that dwelt] with #emph[Jabez], who was their master, and they his scholars; in the #emph[Vulgate Latin] version the words are rendered as appellatives, #emph[singing and resounding, and dwelling in tents: Conrad Pellican], on the place, goes a middle way, and interprets these families as dwelling with #emph[Jabez] their master, and they his scholars, and that they were called by their progenitors #emph[Tirathites], because learned and ingenious, and præcentors of the divine oracles; #emph[Shimeathites], because they diligently hearkened to the sacred songs, and the doctrines of the law of God; and #emph[Suchathites], because they dwelt not in cities, but in tents, despisers of all worldly things, that they might freely attend to learn:
 
-#cl[these]#cl[ are ]#cl[the Kenites]#cl[;] that is, the #emph[Suchathites] are the #emph[Kenites], who, it is well known, dwelt in tents, and not in cities; though #emph[Jarchi] takes these #emph[Kenites] to be the inhabitants of #emph[Cain], a city in the tribe of #emph[Judah, ]#emph[Josh]#none;. xv. 57. but they seem rather to be the #emph[Kenites] that sprung from #emph[Jethro], here made mention of, because some of them dwelt in the tribe of #emph[Judah], and among the posterity of #emph[Salma], see Judg 1:16.
+#cl[these]#cl[ are ]#cl[the Kenites]#cl[;] that is, the #emph[Suchathites] are the #emph[Kenites], who, it is well known, dwelt in tents, and not in cities; though #emph[Jarchi] takes these #emph[Kenites] to be the inhabitants of #emph[Cain], a city in the tribe of #emph[Judah, ]Josh 15:57, but they seem rather to be the #emph[Kenites] that sprung from #emph[Jethro], here made mention of, because some of them dwelt in the tribe of #emph[Judah], and among the posterity of #emph[Salma], see Judg 1:16.
 
 #cl[that came of Hemath, the father of the house of Rechab]#cl[;] the prince of that family, and who from #emph[Rechab] were called #emph[Rechabites], Jer 35:2.
 
@@ -12259,7 +12259,7 @@
 
 #cl[of the sons of Asaph, and of Heman]#cl[, ]#cl[and of Jeduthun]#cl[;] or #emph[Ethan], the three precenters, or chief of the singers:
 
-#cl[who should prophesy with harps, with psalteries, and with cymbals]#cl[;] sing psalms, hymns, and spiritual songs, indited by the holy Spirit of God; which contained in them prophecies concerning things to come, particularly relating to the Messiah, of which there are many in the book of #emph[Psalms]#none;; and to the tunes of these they played on the above instruments of music:
+#cl[who should prophesy with harps, with psalteries, and with cymbals]#cl[;] sing psalms, hymns, and spiritual songs, indited by the Holy Spirit of God; which contained in them prophecies concerning things to come, particularly relating to the Messiah, of which there are many in the book of #emph[Psalms]#none;; and to the tunes of these they played on the above instruments of music:
 
 #cl[and the number of the workmen, according to their service was]#cl[;] as follows.
 
@@ -16057,7 +16057,7 @@
 #cl[and he made himself treasuries for silver]#cl[, ]#cl[and for gold]#cl[, ]#cl[and for precious stones]#cl[, ]#cl[and for spices]#cl[, ]#cl[and for shields]#cl[, ]#cl[and for all manner of pleasant jewels]#cl[;] which were houses both for rich and curious things, and for armour, he showed to the ambassadors of #emph[Babylon], Isa 39:2; see the note there.
 
 #vs(32, 28, 28)
-#vl[Verse 28.] #cl[Store\-houses also for the increase of corn, and wine, and oil]#cl[,] etc.\] The produce of his fields, vineyards, and olive\-yards, such as #emph[David] had, with persons over them, see 1 Chr 27:25–28. #emph[and stalls for all manner of beasts]#none;; as oxen, horses, camels, and asses, see ch, ix. 25.
+#vl[Verse 28.] #cl[Store\-houses also for the increase of corn, and wine, and oil]#cl[,] etc.\] The produce of his fields, vineyards, and olive\-yards, such as #emph[David] had, with persons over them, see 1 Chr 27:25–28. #emph[and stalls for all manner of beasts]#none;; as oxen, horses, camels, and asses, see ch. 9:25.
 
 #cl[and cotes for flocks]#cl[;] folds for sheep.
 
@@ -16394,7 +16394,7 @@
 #vs(35, 11, 11)
 #vl[Verse 11.] #cl[And they killed the passover]#cl[,] etc.\] The lambs for the passover, which was done by the #emph[Levites: ]
 
-#cl[and the priests sprinkled]#cl[ the blood ]#cl[from their hands]#cl[;] which they received from the #emph[Levites], see ch xxx. 16.
+#cl[and the priests sprinkled]#cl[ the blood ]#cl[from their hands]#cl[;] which they received from the #emph[Levites], see ch. 30:16.
 
 #cl[and the Levites flayed]#cl[ them;] the passover\-lambs, took off their skins.
 
@@ -16989,7 +16989,7 @@
 #cl[and it is found, that this city of old time hath made insurrection against kings, and]#cl[ that ]#cl[rebellion and sedition have been made therein]#cl[;] and yet this could not be carried higher than to the times of #emph[Zedekiah] and #emph[Jehoiakim], as before observed, which was not 100 years ago, unless the rebellion of #emph[Hezekiah] against the king of #emph[Assyria] could be thought to be in these records, 2 Kgs 18:7, and yet from hence it is concluded, as if in ages past they had been guilty of rebellion and sedition, and even always.
 
 #vs(4, 20, 20)
-#vl[Verse 20.] #cl[There have been mighty kings also over Jerusalem, which have ruled over all countries beyond the river]#cl[,] etc.\] As #emph[David] and #emph[Solomon]#none;; and the account of these they had in their records, see 2 Sam 8:1 Kings. iv. 21. 24.
+#vl[Verse 20.] #cl[There have been mighty kings also over Jerusalem, which have ruled over all countries beyond the river]#cl[,] etc.\] As #emph[David] and #emph[Solomon]#none;; and the account of these they had in their records, see 2 Sam 8; 1 Kgs 4:21. 24.
 
 #cl[and toll, tribute, and custom was paid unto them]#cl[;] as appears from the places referred to; and this served to strengthen the insinuation made to the king, that if these people were suffered to go on building, he would lose his tribute and taxes in those parts.
 
@@ -18305,7 +18305,7 @@
 
 #cl[and the tower which lieth out from the king’s high house]#cl[:] which might be built for prospect, or his upper house:
 
-#cl[that]#cl[ was ]#cl[by the court of the prison]#cl[;] and we often read in #emph[Jeremiah] of the court of the prison being in or near the king’s house, see ch xxxii. 2.
+#cl[that]#cl[ was ]#cl[by the court of the prison]#cl[;] and we often read in #emph[Jeremiah] of the court of the prison being in or near the king’s house, see ch. 32:2.
 
 #cl[after him, Pedaiah the son of Parosh]#cl[;] went on from hence with the repair.
 
@@ -19362,7 +19362,7 @@
 
 #cl[Nehemiah the Tirshatha, the son of Hachaliah]#cl[;] the governor of the #emph[Jews: ]
 
-#cl[and Zidkijah]#cl[;] who seems also to have been a prince, since without, it could not be said it was sealed by their princes, ch ix. 38. though some think both these were priests, and then the princes must be supposed to be among the chief of the people, v. 14, from hence to the end of the 27th their names follow; the names of the priests, vv. 2–8, who were in all 21; no mention is made either of #emph[Eliashib] the high\-priest, nor of #emph[Ezra] the priest and scribe; some think the former had not behaved well in his office, and that the latter was either sick, or returned to #emph[Babylon], or however hindered by some providence or another, since we hear of him both a little before and after, ch. 8:2. 13. and xii. 36. then the names of the #emph[Levites], vv. 9–13, in all 17, most of which we have met with in this book before; next follow the names of the chief of the people, vv. 14–27; their number in all 44; and their names may be observed in the list of those that came out of #emph[Babylon] with #emph[Zerubbabel]#none;; the whole number of those that sealed, princes, priests, #emph[Levites], and chief of the people, were 84.
+#cl[and Zidkijah]#cl[;] who seems also to have been a prince, since without, it could not be said it was sealed by their princes, ch. 9:38, though some think both these were priests, and then the princes must be supposed to be among the chief of the people, v. 14, from hence to the end of the 27th their names follow; the names of the priests, vv. 2–8, who were in all 21; no mention is made either of #emph[Eliashib] the high\-priest, nor of #emph[Ezra] the priest and scribe; some think the former had not behaved well in his office, and that the latter was either sick, or returned to #emph[Babylon], or however hindered by some providence or another, since we hear of him both a little before and after, ch. 8:2. 13. and xii. 36. then the names of the #emph[Levites], vv. 9–13, in all 17, most of which we have met with in this book before; next follow the names of the chief of the people, vv. 14–27; their number in all 44; and their names may be observed in the list of those that came out of #emph[Babylon] with #emph[Zerubbabel]#none;; the whole number of those that sealed, princes, priests, #emph[Levites], and chief of the people, were 84.
 
 #vs(10, 28, 28)
 #vl[Verse 28.] #cl[And the rest of the people]#cl[,] etc.\] That did not sign and seal:

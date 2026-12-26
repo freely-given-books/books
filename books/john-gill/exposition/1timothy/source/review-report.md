@@ -2,6 +2,7 @@
 
 | kind | count |
 | --- | --- |
+| spacing | 25 |
 | spelling | 17 |
 | emendation | 3 |
 | note moved | 1 |

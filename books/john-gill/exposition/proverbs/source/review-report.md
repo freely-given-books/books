@@ -3,6 +3,7 @@
 | kind | count |
 | --- | --- |
 | spelling | 19 |
+| case | 16 |
 | emendation | 14 |
 | grammar | 4 |
 | note moved | 1 |
@@ -29,6 +30,10 @@
 - foreseth → foreseeth (×2)
 - chasteest → chastest
 - voweth → vows
+
+## case
+
+- holy → Holy (×16)
 
 ## spelling
 

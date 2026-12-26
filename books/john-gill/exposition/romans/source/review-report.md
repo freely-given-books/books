@@ -3,8 +3,8 @@
 | kind | count |
 | --- | --- |
 | spelling | 81 |
+| case | 15 |
 | emendation | 11 |
-| case | 3 |
 | note moved | 1 |
 
 ## emendation
@@ -23,6 +23,7 @@
 
 ## case
 
+- holy → Holy (×12)
 - another → Another
 - is → Is
 - to → To

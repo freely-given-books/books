@@ -2,6 +2,7 @@
 
 | kind | count |
 | --- | --- |
+| case | 7 |
 | emendation | 5 |
 | spelling | 3 |
 | punctuation | 2 |
@@ -24,6 +25,10 @@
 
 - [song-of-solomon-4.typ note] , → .
 - [song-of-solomon-5.typ] , → , yet
+
+## case
+
+- holy → Holy (×7)
 
 ## spelling
 

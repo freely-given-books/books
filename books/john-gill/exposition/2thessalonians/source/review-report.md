@@ -3,7 +3,7 @@
 | kind | count |
 | --- | --- |
 | spelling | 3 |
-| case | 2 |
+| case | 3 |
 | emendation | 2 |
 
 ## emendation
@@ -15,6 +15,7 @@
 
 - Vith → VIth
 - Xxiid → XXIId
+- holy → Holy
 
 ## spelling
 

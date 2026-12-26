@@ -5,6 +5,7 @@
 | spelling | 47 |
 | emendation | 17 |
 | grammar | 2 |
+| case | 1 |
 
 ## emendation
 
@@ -30,6 +31,10 @@
 
 - righest → rightest
 - stoodeth → stoodest
+
+## case
+
+- holy → Holy
 
 ## spelling
 

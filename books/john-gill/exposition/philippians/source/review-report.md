@@ -4,6 +4,7 @@
 | --- | --- |
 | spelling | 25 |
 | emendation | 4 |
+| case | 1 |
 
 ## emendation
 
@@ -11,6 +12,10 @@
 - [philippians-2.typ] princi ple → principle
 - [philippians-2.typ] a → 
 - [philippians-3.typ] Gos pel → Gospel
+
+## case
+
+- holy → Holy
 
 ## spelling
 

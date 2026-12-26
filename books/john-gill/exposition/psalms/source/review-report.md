@@ -5,6 +5,7 @@
 | punctuation | 129 |
 | emendation | 115 |
 | spelling | 95 |
+| case | 58 |
 | spacing | 56 |
 | italic | 27 |
 | note moved | 1 |
@@ -258,6 +259,10 @@
 - [psalms-143.typ] . → 
 - [psalms-143.typ] . → 
 - [psalms-143.typ] . → :
+
+## case
+
+- holy → Holy (×58)
 
 ## spelling
 
