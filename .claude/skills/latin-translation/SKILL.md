@@ -33,17 +33,21 @@ Two rules pull against each other. This is where the line falls:
 - Abstract nouns where English has a verb: "for dread of slavery" → "the dread … should have turned you⁺".
 
 ### What smoothing destroys (each happened in Jerome, each was caught by the second check)
+- the order of events: *mari terrisque circuitis … genuere* is "after traveling over sea and land, fathered", not "traveled … to father";
 - a purpose (*ut*) turned into a prediction; a reason (*ne*, *quia*) cut loose from what it explains;
 - small words the argument rests on: *etiam* (also), *merito* (rightly), *nunc* (now), *et* joining two things;
 - a word he repeats on purpose ("our labor … we labored … the labor of the road");
 - a plural "you" lost when the sentence is turned round; two quoted versions of a verse mixed ("at once" / "suddenly");
-- an explanation of ours slipped into his sentence. Put it in a note.
+- an explanation of ours slipped into his sentence. Put it in a note;
+- a pronoun left without its noun when a sentence is divided ("cleansing as if **it** were silver");
+- an English phrase whose everyday sense is another one: *simul vixisse* is "lived at the same time", not "lived together".
 
 ## Scripture
 
 - Translate the verse **as he quotes it**, never the English Bible we remember. Paul in Jerome's Latin has "by one act of union
   with our father Isaac", not "by one man". Use the BSB's words where they say what his Latin says.
-- Where he sets two or three versions side by side, keep every difference between them.
+- Where he sets two or three versions side by side, keep every difference between them. If his comment later tells two words apart
+  (*pubertatis* "early youth", *adolescentiæ* "youth"), the verse above must show the same two words.
 - Reference in a note: `Rom 9:10–13`; `Compare …` for an echo. Modern English verse and psalm numbers; if he names a number that
   differs, say so once in the note.
 
@@ -51,6 +55,8 @@ Two rules pull against each other. This is where the line falls:
 
 - The base is a public-domain edition, typed from its images (`foreign-text-transcription`). Plain misprints are corrected and listed.
 - **Never follow a variant or a conjecture silently**, in the verse or in the comment. Say what the print has, what we read, and why.
+  Keep a guess apart from a reading that some print or manuscript has: for the second give the work, volume and page; do not write that the author
+  "may have written" something without a witness.
   A grammatical oddity that a familiar verse seems to explain away is still flagged.
 - A translation in copyright is not opened, nor a machine translation on the web.
 - Our notes start with `‡`: one to three short sentences, only where the reader would be lost or misled. They do not defend, correct or
@@ -68,7 +74,8 @@ Two rules pull against each other. This is where the line falls:
 6. **Notes**: a sourced check of every `‡` note, and every reference read against the words beside it.
 7. **Phrase matches**, if the page lights up partners: **only now**, when the English is settled. Matching before step 4 meant repairing about 800 matches in Jerome.
    `references/align-brief.md`; `scripts/align_check.py <folder> <chapter>` must end "problems: 0".
-8. **Build** the preview and the PDF from the same files. If notes were added, correct the count the site expects. Look at the pages.
+8. **Build** the preview and the PDF from the same files. If notes were added, correct the count the site expects. Look at the pages, and see that every
+   footnote stands on its marker's page.
 9. **The editor and one other reader** read it. An outside review is judged point by point against the Latin and the page image before anything is
    changed: in Jerome most of its points were right, and two corrections it proposed were declined with reasons.
 
