@@ -3,11 +3,16 @@
 | kind | count |
 | --- | --- |
 | spelling | 17 |
+| case | 1 |
 | emendation | 1 |
 
 ## emendation
 
 - [james-4.typ] said → said to
+
+## case
+
+- holy → Holy
 
 ## spelling
 

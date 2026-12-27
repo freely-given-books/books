@@ -3,6 +3,7 @@
 | kind | count |
 | --- | --- |
 | spelling | 18 |
+| case | 5 |
 | emendation | 5 |
 | spacing | 2 |
 
@@ -13,6 +14,10 @@
 - [colossians-3.typ] done → 
 - [colossians-4.typ] di stresses → distresses
 - [colossians-4.typ] him self → himself
+
+## case
+
+- holy → Holy (×5)
 
 ## spelling
 

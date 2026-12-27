@@ -4,6 +4,7 @@
 | --- | --- |
 | spelling | 39 |
 | emendation | 7 |
+| case | 5 |
 
 ## emendation
 
@@ -14,6 +15,10 @@
 - [galatians-4.typ] ser vants → servants
 - [galatians-4.typ] were → was
 - [galatians-4.typ] may → may be
+
+## case
+
+- holy → Holy (×5)
 
 ## spelling
 

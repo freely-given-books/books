@@ -4,7 +4,7 @@
 | --- | --- |
 | spelling | 264 |
 | emendation | 46 |
-| case | 8 |
+| case | 14 |
 | note | 5 |
 | note moved | 3 |
 | punctuation | 3 |
@@ -71,6 +71,7 @@
 
 ## case
 
+- holy → Holy (×6)
 - the → The (×4)
 - bar → Bar (×2)
 - ob → Ob (×2)

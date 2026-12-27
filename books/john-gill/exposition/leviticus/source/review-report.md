@@ -4,6 +4,7 @@
 | --- | --- |
 | emendation | 33 |
 | spelling | 28 |
+| case | 3 |
 | grammar | 1 |
 | note moved | 1 |
 
@@ -46,6 +47,10 @@
 ## grammar
 
 - siteth → sitteth
+
+## case
+
+- holy → Holy (×3)
 
 ## spelling
 

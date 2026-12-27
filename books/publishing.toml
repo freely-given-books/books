@@ -358,3 +358,44 @@ description = "Jan Hus on simony, the buying and selling of spiritual things, ne
 ready = { date = "2026-12-18", commit = "a7c74545" }
 # the Modern English edition's own (the Classic's names the 1644 printing as transcribed); year as the book's
 description = "Samuel Rutherford's Lex, Rex in modern English: his argument, in forty-four Questions, that the king is under the law, made by the people and bound to them by covenant, and that subjects may lawfully defend themselves against a king's violence. Brought into today's words from the 1644 London printing."
+
+["john-gill/exposition-of-the-new-testament"]
+paperback = true
+# a print set, 8 paperbacks, no ebook (the editor, 2026-12-25; one site page for the set, 2026-12-26)
+year = 1746
+description = "John Gill's Exposition of the New Testament (1746–48), a comment on every verse, in 8 paperback volumes, newly transcribed from the first edition."
+volume_descriptions = [
+  "Volume I of John Gill's Exposition of the New Testament: his comments on every verse of Matthew, from the first edition of 1746–48.",
+  "Volume II of John Gill's Exposition of the New Testament: his comments on every verse of Mark and Luke, from the first edition of 1746–48.",
+  "Volume III of John Gill's Exposition of the New Testament: his comments on every verse of John, from the first edition of 1746–48.",
+  "Volume IV of John Gill's Exposition of the New Testament: his comments on every verse of Acts, from the first edition of 1746–48.",
+  "Volume V of John Gill's Exposition of the New Testament: his comments on every verse of Romans and 1 Corinthians, from the first edition of 1746–48.",
+  "Volume VI of John Gill's Exposition of the New Testament: his comments on every verse of 2 Corinthians to Colossians, from the first edition of 1746–48.",
+  "Volume VII of John Gill's Exposition of the New Testament: his comments on every verse of 1 Thessalonians to Hebrews, from the first edition of 1746–48.",
+  "Volume VIII of John Gill's Exposition of the New Testament: his comments on every verse of James to Revelation, from the first edition of 1746–48.",
+]
+lulu = ["", "", "", "", "", "", "", ""]   # volumes 1-8
+
+["john-gill/exposition-of-the-old-testament"]
+paperback = true
+# a print set, 14 paperbacks, no ebook (the editor, 2026-12-25; one site page for the set, 2026-12-26)
+# year: the first volumes printed, the Prophets (1757); the rest followed in 1763-66
+year = 1757
+description = "John Gill's Exposition of the Old Testament (1757–66), a comment on every verse, in 14 paperback volumes, newly transcribed from the first edition."
+volume_descriptions = [
+  "Volume I of John Gill's Exposition of the Old Testament: his comments on every verse of Genesis, from the first edition of 1757–66.",
+  "Volume II of John Gill's Exposition of the Old Testament: his comments on every verse of Exodus and Leviticus, from the first edition of 1757–66.",
+  "Volume III of John Gill's Exposition of the Old Testament: his comments on every verse of Numbers and Deuteronomy, from the first edition of 1757–66.",
+  "Volume IV of John Gill's Exposition of the Old Testament: his comments on every verse of Joshua, Judges, and Ruth, from the first edition of 1757–66.",
+  "Volume V of John Gill's Exposition of the Old Testament: his comments on every verse of 1 and 2 Samuel, from the first edition of 1757–66.",
+  "Volume VI of John Gill's Exposition of the Old Testament: his comments on every verse of 1 Kings to Esther, from the first edition of 1757–66.",
+  "Volume VII of John Gill's Exposition of the Old Testament: his comments on every verse of Job, from the first edition of 1757–66.",
+  "Volume VIII of John Gill's Exposition of the Old Testament: his comments on every verse of Psalms 1–72, from the first edition of 1757–66.",
+  "Volume IX of John Gill's Exposition of the Old Testament: his comments on every verse of Psalms 73–150, from the first edition of 1757–66.",
+  "Volume X of John Gill's Exposition of the Old Testament: his comments on every verse of Proverbs to the Song of Solomon, from the first edition of 1757–66.",
+  "Volume XI of John Gill's Exposition of the Old Testament: his comments on every verse of Isaiah, from the first edition of 1757–66.",
+  "Volume XII of John Gill's Exposition of the Old Testament: his comments on every verse of Jeremiah and Lamentations, from the first edition of 1757–66.",
+  "Volume XIII of John Gill's Exposition of the Old Testament: his comments on every verse of Ezekiel and Daniel, from the first edition of 1757–66.",
+  "Volume XIV of John Gill's Exposition of the Old Testament: his comments on every verse of Hosea to Malachi, from the first edition of 1757–66.",
+]
+lulu = ["", "", "", "", "", "", "", "", "", "", "", "", "", ""]   # volumes 1-14

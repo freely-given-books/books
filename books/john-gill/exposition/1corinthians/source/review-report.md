@@ -3,8 +3,8 @@
 | kind | count |
 | --- | --- |
 | spelling | 94 |
+| case | 12 |
 | emendation | 6 |
-| case | 1 |
 
 ## emendation
 
@@ -17,6 +17,7 @@
 
 ## case
 
+- holy → Holy (×11)
 - and → And
 
 ## spelling

@@ -3,6 +3,7 @@
 | kind | count |
 | --- | --- |
 | skipped | 85 |
+| spacing | 27 |
 | spelling | 5 |
 | italic | 1 |
 | emendation | 1 |

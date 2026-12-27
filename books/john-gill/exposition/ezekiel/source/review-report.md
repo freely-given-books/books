@@ -4,6 +4,7 @@
 | --- | --- |
 | spelling | 39 |
 | emendation | 9 |
+| case | 2 |
 | punctuation | 2 |
 | italic | 1 |
 
@@ -23,6 +24,10 @@
 
 - [ezekiel-12.typ] , → 
 - [ezekiel-44.typ] : → 
+
+## case
+
+- holy → Holy (×2)
 
 ## spelling
 

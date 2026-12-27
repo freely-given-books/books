@@ -5,6 +5,7 @@
 | spelling | 31 |
 | emendation | 19 |
 | spacing | 1 |
+| case | 1 |
 | note moved | 1 |
 | punctuation | 1 |
 
@@ -33,6 +34,10 @@
 ## punctuation
 
 - [1samuel-12.typ] , → 
+
+## case
+
+- holy → Holy
 
 ## spelling
 

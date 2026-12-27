@@ -4,11 +4,16 @@
 | --- | --- |
 | spelling | 12 |
 | emendation | 2 |
+| case | 2 |
 
 ## emendation
 
 - [preface-new-testament.typ] dc → do
 - [preface-old-testament.typ] inspira - → inspiration
+
+## case
+
+- holy → Holy (×2)
 
 ## spelling
 

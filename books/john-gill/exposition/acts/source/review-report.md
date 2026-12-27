@@ -3,10 +3,10 @@
 | kind | count |
 | --- | --- |
 | spelling | 116 |
+| case | 30 |
 | emendation | 24 |
 | grammar | 2 |
 | note moved | 2 |
-| case | 1 |
 | italic | 1 |
 
 ## emendation
@@ -43,6 +43,7 @@
 
 ## case
 
+- holy → Holy (×29)
 - than → Than
 
 ## spelling

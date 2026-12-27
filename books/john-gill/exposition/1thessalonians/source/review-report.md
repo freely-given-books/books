@@ -3,11 +3,16 @@
 | kind | count |
 | --- | --- |
 | spelling | 14 |
+| case | 2 |
 | emendation | 1 |
 
 ## emendation
 
 - [1thessalonians-4.typ] a → 
+
+## case
+
+- holy → Holy (×2)
 
 ## spelling
 

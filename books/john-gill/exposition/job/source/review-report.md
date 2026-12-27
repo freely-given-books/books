@@ -4,6 +4,7 @@
 | --- | --- |
 | spelling | 52 |
 | emendation | 43 |
+| case | 3 |
 | punctuation | 1 |
 
 ## emendation
@@ -55,6 +56,10 @@
 ## punctuation
 
 - [job-2.typ] , → , of
+
+## case
+
+- holy → Holy (×3)
 
 ## spelling
 

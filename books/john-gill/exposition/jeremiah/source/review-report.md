@@ -3,7 +3,8 @@
 | kind | count |
 | --- | --- |
 | spelling | 35 |
-| emendation | 7 |
+| emendation | 8 |
+| case | 1 |
 | note moved | 1 |
 
 ## emendation
@@ -13,8 +14,13 @@
 - [jeremiah-14.typ] the → 
 - [jeremiah-17.typ] me → me be
 - [jeremiah-31.typ] posterity of → patriarch
+- [jeremiah-34.typ note] επ ‘ → επ’
 - [jeremiah-46.typ] it → is
 - [jeremiah-51.typ] to → and
+
+## case
+
+- holy → Holy
 
 ## spelling
 

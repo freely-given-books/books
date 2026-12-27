@@ -3,6 +3,7 @@
 | kind | count |
 | --- | --- |
 | spelling | 5 |
+| case | 5 |
 | emendation | 4 |
 | note moved | 1 |
 
@@ -12,6 +13,10 @@
 - [ecclesiastes-3.typ] ij → ii
 - [ecclesiastes-4.typ] him → man
 - [ecclesiastes-8.typ] plea sure → pleasure
+
+## case
+
+- holy → Holy (×5)
 
 ## spelling
 

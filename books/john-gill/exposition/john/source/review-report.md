@@ -4,13 +4,7 @@
 | --- | --- |
 | spelling | 120 |
 | emendation | 19 |
-| case | 3 |
-| punctuation | 2 |
-| split | 1 |
-
-## split
-
-- [john-9.typ] paragraph → 1 split(s) at Ver
+| case | 18 |
 
 ## emendation
 
@@ -34,13 +28,9 @@
 - [john-17.typ] ruin → ruin, and none of them is lost; none of the apostles of Christ, neither temporally nor eternally; though lost in Adam, and in themselves, and in their own apprehension of things; yet not really, nor totally and finally
 - [john-20.typ] theconfirmation → the confirmation
 
-## punctuation
-
-- [john-8.typ] . → . The E N D of the First V O L U M E.
-- [john-9.typ] . → . A N E X P O S I T I O N O F T H E New Teſtament. The Goſpel according to St. J O H N.
-
 ## case
 
+- holy → Holy (×15)
 - as → As
 - how → How
 - or → Or

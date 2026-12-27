@@ -2,10 +2,10 @@
 
 | kind | count |
 | --- | --- |
+| spacing | 86 |
 | spelling | 47 |
 | emendation | 6 |
-| spacing | 2 |
-| case | 2 |
+| case | 4 |
 | note | 2 |
 
 ## emendation
@@ -19,6 +19,7 @@
 
 ## case
 
+- holy → Holy (×2)
 - such → Such (×2)
 
 ## spelling
