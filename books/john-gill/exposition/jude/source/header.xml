@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title>An Exposition of the New Testament: the General Epistle of Jude</title>
+<author>Gill, John, 1697-1771.</author>
+</titleStmt>
+<editionStmt><edition>The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 626-638, transcribed for Freely Given Books</edition></editionStmt>
+<publicationStmt>
+<publisher>Freely Given Books</publisher>
+<availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0: this transcription of a public-domain print is dedicated to the public domain.</licence></availability>
+</publicationStmt>
+<sourceDesc>
+<biblFull>
+<titleStmt><title>An Exposition of the New Testament</title><author>Gill, John, 1697-1771.</author></titleStmt>
+<editionStmt><edition>The first edition, 1746-48, vol. 3 (the 1746_3 volume).</edition></editionStmt>
+<publicationStmt><publisher>London</publisher><date>1746-1748</date></publicationStmt>
+<notesStmt><note>Transcribed from the ECCO microfilm of the 1746-48 folio (frames 628-640; frame 628 shares its page with the end of 3 John, of which nothing is kept but the running head). Read by Kraken, PaddleOCR and PaddleOCR-VL, every place the engines disagreed read on the page image, then a cold read of each page and a second read of the notes. The long s is kept as printed (ſ); line-end hyphens are &lt;g ref="char:EOLhyphen"/&gt;; Gill's drop capitals are marked &lt;hi rend="dropcap"&gt;; italics come from the lemma rule and the page readers' phrase lists.</note></notesStmt>
+</biblFull>
+</sourceDesc>
+</fileDesc>
+</teiHeader>

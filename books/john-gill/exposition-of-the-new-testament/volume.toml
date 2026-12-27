@@ -1,0 +1,58 @@
+# John Gill's Exposition of the New Testament in print: 8 paperbacks, one set, signed off
+# together. Print only (the editor, 2026-12-25: no ebooks; the text is read on the commentary
+# site). The volumes are set from the masters named in texts; how: README.md.
+title = "Exposition of the New Testament"
+author = "John Gill"
+texts = [
+  "john-gill/exposition/prefaces",
+  "john-gill/exposition/matthew",
+  "john-gill/exposition/mark",
+  "john-gill/exposition/luke",
+  "john-gill/exposition/john",
+  "john-gill/exposition/acts",
+  "john-gill/exposition/romans",
+  "john-gill/exposition/1corinthians",
+  "john-gill/exposition/2corinthians",
+  "john-gill/exposition/galatians",
+  "john-gill/exposition/ephesians",
+  "john-gill/exposition/philippians",
+  "john-gill/exposition/colossians",
+  "john-gill/exposition/1thessalonians",
+  "john-gill/exposition/2thessalonians",
+  "john-gill/exposition/1timothy",
+  "john-gill/exposition/2timothy",
+  "john-gill/exposition/titus",
+  "john-gill/exposition/philemon",
+  "john-gill/exposition/hebrews",
+  "john-gill/exposition/james",
+  "john-gill/exposition/1peter",
+  "john-gill/exposition/2peter",
+  "john-gill/exposition/1john",
+  "john-gill/exposition/2john",
+  "john-gill/exposition/3john",
+  "john-gill/exposition/jude",
+  "john-gill/exposition/revelation",
+]
+print = [
+  "exposition-of-the-new-testament-vol-1.typ",
+  "exposition-of-the-new-testament-vol-2.typ",
+  "exposition-of-the-new-testament-vol-3.typ",
+  "exposition-of-the-new-testament-vol-4.typ",
+  "exposition-of-the-new-testament-vol-5.typ",
+  "exposition-of-the-new-testament-vol-6.typ",
+  "exposition-of-the-new-testament-vol-7.typ",
+  "exposition-of-the-new-testament-vol-8.typ",
+]
+covers = [
+  "cover-vol-1.typ",
+  "cover-vol-2.typ",
+  "cover-vol-3.typ",
+  "cover-vol-4.typ",
+  "cover-vol-5.typ",
+  "cover-vol-6.typ",
+  "cover-vol-7.typ",
+  "cover-vol-8.typ",
+]
+# one inside margin for all the volumes (the editor, 2026-12-25)
+inside = 1.125
+note_pages = true

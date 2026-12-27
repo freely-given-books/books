@@ -1,6 +1,6 @@
 {
-  "release": "2026.12.22",
-  "colophon": "0.88.0",
+  "release": "2026.12.26",
+  "colophon": "0.89.0",
   "books": [
     {
       "book": "1689-baptist-confession/1689-baptist-confession",
@@ -2754,6 +2754,1334 @@
           "name": "institutes-of-the-christian-religion-v1-cover-vol-6-modern-front.webp",
           "bytes": 34308,
           "sha256": "6222edca5ea0c574b659920772d413db2f2dc240458ac8baa5e0c9eae0280a83"
+        }
+      ]
+    },
+    {
+      "book": "john-gill/exposition-of-the-new-testament",
+      "unit": "john-gill/exposition-of-the-new-testament",
+      "edition": "classic",
+      "folder": "exposition-of-the-new-testament",
+      "title": "Exposition of the New Testament",
+      "author": "John Gill",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "John Gill's Exposition of the New Testament, a comment on every verse, in eight paperback volumes: newly transcribed from the first edition (London, 1746–48), in modern spelling, with his preface and every note.",
+      "signed_off": {
+        "tag": "john-gill/exposition-of-the-new-testament/v1",
+        "commit": "4052a729e4e2af83d663033a2ca5027c58fc2c5a",
+        "date": "2026-12-26",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "",
+      "sources": [
+        {
+          "file": "../exposition/prefaces/source/prefaces.tcp.xml",
+          "description": "An Exposition of the Old and New Testaments: the three prefaces; The first editions: New Testament vol. 1 (1746), pp. iii-xviii; Prophets vol. 1 (1757), pp. iii-xiv; Old Testament vol. 1 (1763), pp. iii-viii, transcribed for Freely Given Books",
+          "sha256": "832a687794e457a9c25ff2e259a7194d6adccd05e76a43d32e5ca133d7fee548"
+        },
+        {
+          "file": "../exposition/matthew/source/matthew-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Gospel according to St. Matthew; The first edition, 1746-48 (London: Aaron Ward and others), vol. 1, pp. 1-338, transcribed for Freely Given Books",
+          "sha256": "758fb205374f4d347ebe8458c9673df877b2c7cb8bc9b65bcfba23db30b98c4b"
+        },
+        {
+          "file": "../exposition/mark/source/mark-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Gospel according to St. Mark; The first edition, 1746-48 (London: Aaron Ward and others), vol. 1, pp. 339-447, transcribed for Freely Given Books",
+          "sha256": "40ced3e0b50fded9be9e6dda348612389e2dabf91e455fcd979aa959615e809e"
+        },
+        {
+          "file": "../exposition/luke/source/luke-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Gospel according to St. Luke; The first edition, 1746-48 (London: Aaron Ward and others), vol. 1, pp. 448-666, transcribed for Freely Given Books",
+          "sha256": "b87ec8ec44e363b23fb26dbe30296db9ce396639c6c2f7eeee74cc0e3a8e59f5"
+        },
+        {
+          "file": "../exposition/john/source/john-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Gospel according to St. John; The first edition, 1746-48 (London: Aaron Ward and others), vol. 1, pp. 667-776, and vol. 2, pp. 3-126, transcribed for Freely Given Books",
+          "sha256": "6ee483688b0c3123ec196abbf685024ca332779b55d2fe25280c5ebe9f8bca8f"
+        },
+        {
+          "file": "../exposition/acts/source/acts-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Acts of the Apostles; The first edition, 1746-48 (London: Aaron Ward and others), vol. 2, pp. 127-377, transcribed for Freely Given Books",
+          "sha256": "b53459bf03ce5b6be0b16495fb8bfc9e06daf666da156dadb9265ef3913e514e"
+        },
+        {
+          "file": "../exposition/romans/source/romans-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Epistle of Paul the Apostle to the Romans; The first edition, 1746-48 (London: Aaron Ward and others), vol. 2, pp. 378-546, transcribed for Freely Given Books",
+          "sha256": "d0341efc9d1c8dee19295d40623f13ab7ba880d1881a3ed7825457d706348e3c"
+        },
+        {
+          "file": "../exposition/1corinthians/source/1corinthians-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the First Epistle of Paul the Apostle to the Corinthians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 2, pp. 547-695, transcribed for Freely Given Books",
+          "sha256": "f591fd86821638fa3b714d864d05b7938209c48929cb535ffa6d5c8074dc762d"
+        },
+        {
+          "file": "../exposition/2corinthians/source/2corinthians-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Second Epistle of Paul the Apostle to the Corinthians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 2, pp. 696-785, transcribed for Freely Given Books",
+          "sha256": "ef105d78347901521eed482d4b9c7cd74da71cdfa6de830b25a31bf710547597"
+        },
+        {
+          "file": "../exposition/galatians/source/galatians-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Epistle of Paul the Apostle to the Galatians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 2, pp. 787-799, and vol. 3, pp. 3-56, transcribed for Freely Given Books",
+          "sha256": "a023a1ed3a6c568fc7d109c4f86f9e7f01a2524872a687519deee257fb149767"
+        },
+        {
+          "file": "../exposition/ephesians/source/ephesians-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Epistle to the Ephesians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 57-107, transcribed for Freely Given Books",
+          "sha256": "beeb408031f003e903fb79d2dbc99022dd9824c76e95c235ee91fca19f253e33"
+        },
+        {
+          "file": "../exposition/philippians/source/philippians-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Epistle of Paul the Apostle to the Philippians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 108-153, transcribed for Freely Given Books",
+          "sha256": "de0c2b712bc6f2256116861f16316811dcb7bac08017e6d1270730157d8083af"
+        },
+        {
+          "file": "../exposition/colossians/source/colossians-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Epistle of Paul the Apostle to the Colossians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 154-199, transcribed for Freely Given Books",
+          "sha256": "1cc679ec0dbe4c8898d3a05bfbb6eb5fe33527a3b504a9ecb9fea7a7795f169f"
+        },
+        {
+          "file": "../exposition/1thessalonians/source/1thessalonians-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the First Epistle of Paul the Apostle to the Thessalonians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 200-233, transcribed for Freely Given Books",
+          "sha256": "5bf3a24586d51e05353761c5f36e5a7345b58de1157865d43689aac53aec6dcc"
+        },
+        {
+          "file": "../exposition/2thessalonians/source/2thessalonians-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Second Epistle of Paul the Apostle to the Thessalonians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 234-254, transcribed for Freely Given Books",
+          "sha256": "5cb3d5ae02e105aa20502c52fcd0f11af4bbac920e7dc2d1fe5b4fd28aff2b35"
+        },
+        {
+          "file": "../exposition/1timothy/source/1timothy-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the First Epistle to Timothy; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 255-297, transcribed for Freely Given Books",
+          "sha256": "2176e7b404496b221e58b2e9aadbd0f927dad9e926dd68570cb39d3175c71d86"
+        },
+        {
+          "file": "../exposition/2timothy/source/2timothy-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Second Epistle to Timothy; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 298-325, transcribed for Freely Given Books",
+          "sha256": "c828550f4c35e8dbd556266cbe6c220401e9167f849fec40ebf2c3d1358b7b29"
+        },
+        {
+          "file": "../exposition/titus/source/titus-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Epistle to Titus; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 326-343, transcribed for Freely Given Books",
+          "sha256": "927df2df84abb3ac507554e1d64f4e9243baf9ef7c2de6fc0ca58a970d010ab4"
+        },
+        {
+          "file": "../exposition/philemon/source/philemon-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Epistle of Paul the Apostle to Philemon; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 344-350, transcribed for Freely Given Books",
+          "sha256": "0c4ecc9cc8abf0a54dfc1dd4cf31d94a8e34ab9db51f13bd0fd50d52bad71ba4"
+        },
+        {
+          "file": "../exposition/hebrews/source/hebrews-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Epistle of Paul the Apostle to the Hebrews; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 351-462, transcribed for Freely Given Books",
+          "sha256": "15a2eecb5a0d91d88273fddfedaa0cf98881323d2b2409e26099849c95aceda4"
+        },
+        {
+          "file": "../exposition/james/source/james-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the General Epistle of James; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 463-493, transcribed for Freely Given Books",
+          "sha256": "3057ed60cb6bbd4977789f31498af906ad1b7fe735663bf0b662484a6d60334a"
+        },
+        {
+          "file": "../exposition/1peter/source/1peter-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the First Epistle General of Peter; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 494-547, transcribed for Freely Given Books",
+          "sha256": "d536c504da5fe892fe666a998b464b0110cb8fd8a7b6333023dd943f65b5c7b8"
+        },
+        {
+          "file": "../exposition/2peter/source/2peter-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Second Epistle General of Peter; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 548-577, transcribed for Freely Given Books",
+          "sha256": "3843b4dcdd5a3983549b10842a43fe946e7ca6bff07ce598b7a26ec2e93fdfab"
+        },
+        {
+          "file": "../exposition/1john/source/1john-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the First Epistle General of John; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 578-618, transcribed for Freely Given Books",
+          "sha256": "37efe5acfd1bb6980d5f952073d89be7d576973774a7e5dae706f85a0eff2c0c"
+        },
+        {
+          "file": "../exposition/2john/source/2john-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Second Epistle of John; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 619-622, transcribed for Freely Given Books",
+          "sha256": "43c5f0e21d86d17b01cf0370834c28be09b17f8bcfc5d42420d8e56a3ef8cc4a"
+        },
+        {
+          "file": "../exposition/3john/source/3john-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Third Epistle of John; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 622-626, transcribed for Freely Given Books",
+          "sha256": "4e7aba73f9922e266120dde40b6956732e0411631506da7db3a434a0b3eab11d"
+        },
+        {
+          "file": "../exposition/jude/source/jude-1748.tcp.xml",
+          "description": "An Exposition of the New Testament: the General Epistle of Jude; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 626-638, transcribed for Freely Given Books",
+          "sha256": "9924674c30793328a7dfaa523ebc001d3030f7e14433095d8996e5067a2b32ec"
+        },
+        {
+          "file": "../exposition/revelation/source/revelation-1746.tcp.xml",
+          "description": "An Exposition of the New Testament: the Revelation of St. John the Divine; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 639-813, transcribed for Freely Given Books",
+          "sha256": "dc9385dbfb24262d75aaf3350450b19b2306a0b0e5ae297f0c9499c8a3b57f6e"
+        }
+      ],
+      "witnesses": [],
+      "set": true,
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.89.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-1-front.png",
+          "bytes": 182285,
+          "sha256": "87bb90188269b39f40c8e40d835bcb7bd3439eb617be3a2198ab946808d454f0"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-1.pdf",
+          "bytes": 648635,
+          "sha256": "e1b2c051e537de1661a3b3d9ac2cf0baa53c2fe67672bbe37d26050391722c89",
+          "wrap": {
+            "spine": 1.321,
+            "color": "#1a2841",
+            "back": "exposition-of-the-new-testament-v1-cover-vol-1-back.webp",
+            "spine_image": "exposition-of-the-new-testament-v1-cover-vol-1-spine.webp",
+            "front": "exposition-of-the-new-testament-v1-cover-vol-1-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-2-front.png",
+          "bytes": 189012,
+          "sha256": "72d2122ea4524758c5300063e0e73eec049f45b2b987b00f34bde86e8ed60c0d"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-2.pdf",
+          "bytes": 636004,
+          "sha256": "2e28d9fe693b9e068f3c06ed4ffc167c3660f3f4a05e5d8944e060d45ddb8d8d",
+          "wrap": {
+            "spine": 1.231,
+            "color": "#1f314d",
+            "back": "exposition-of-the-new-testament-v1-cover-vol-2-back.webp",
+            "spine_image": "exposition-of-the-new-testament-v1-cover-vol-2-spine.webp",
+            "front": "exposition-of-the-new-testament-v1-cover-vol-2-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-3-front.png",
+          "bytes": 180668,
+          "sha256": "4b4faad9bfa11ac3267c6ebc5b1353cab959db1c928a6e64d356e4dc2bc96eae"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-3.pdf",
+          "bytes": 643961,
+          "sha256": "bae97e018bf89f0c2fc34919962ec9278d71cbb112537753c9a8c7ccf21462ee",
+          "wrap": {
+            "spine": 0.887,
+            "color": "#253a59",
+            "back": "exposition-of-the-new-testament-v1-cover-vol-3-back.webp",
+            "spine_image": "exposition-of-the-new-testament-v1-cover-vol-3-spine.webp",
+            "front": "exposition-of-the-new-testament-v1-cover-vol-3-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-4-front.png",
+          "bytes": 178838,
+          "sha256": "752fe11ef042d925a2d1d82adf0a32f634a54073063059b968ba415afe1c4e74"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-4.pdf",
+          "bytes": 639487,
+          "sha256": "8d726d254f91cfea1ed38f697f79993e8fc03d395b4a0f5405d33e4a49a6ce8d",
+          "wrap": {
+            "spine": 0.961,
+            "color": "#2a4365",
+            "back": "exposition-of-the-new-testament-v1-cover-vol-4-back.webp",
+            "spine_image": "exposition-of-the-new-testament-v1-cover-vol-4-spine.webp",
+            "front": "exposition-of-the-new-testament-v1-cover-vol-4-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-5-front.png",
+          "bytes": 194902,
+          "sha256": "b8e73c0c0be5bd865318f740cc2d584e8fe73a48bc4d8423a8acce655274d6f6"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-5.pdf",
+          "bytes": 642934,
+          "sha256": "77d515f348e0ea1d223c9417b272d2e7a6876f5b3aedfa577e7360c8663dd96a",
+          "wrap": {
+            "spine": 1.175,
+            "color": "#314d70",
+            "back": "exposition-of-the-new-testament-v1-cover-vol-5-back.webp",
+            "spine_image": "exposition-of-the-new-testament-v1-cover-vol-5-spine.webp",
+            "front": "exposition-of-the-new-testament-v1-cover-vol-5-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-6-front.png",
+          "bytes": 193070,
+          "sha256": "39c2aa792659584f0c028c300469972a7d892641e73dd64cca1532189b2293f9"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-6.pdf",
+          "bytes": 642501,
+          "sha256": "f7a78af7e25319a6ab5b3627b87d53bc5d1d394bc3d1ca2529cd634b4359e7cb",
+          "wrap": {
+            "spine": 1.116,
+            "color": "#38577b",
+            "back": "exposition-of-the-new-testament-v1-cover-vol-6-back.webp",
+            "spine_image": "exposition-of-the-new-testament-v1-cover-vol-6-spine.webp",
+            "front": "exposition-of-the-new-testament-v1-cover-vol-6-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-7-front.png",
+          "bytes": 194029,
+          "sha256": "d6418319a9be326dbc2992fb894c21c40291add1cede1e07877d1b7700a1d427"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-7.pdf",
+          "bytes": 642816,
+          "sha256": "379c225bfc0904e52b6b14f3f96c56ad3ac465a3e7d5c0d6fff1e2494d641acd",
+          "wrap": {
+            "spine": 0.986,
+            "color": "#406185",
+            "back": "exposition-of-the-new-testament-v1-cover-vol-7-back.webp",
+            "spine_image": "exposition-of-the-new-testament-v1-cover-vol-7-spine.webp",
+            "front": "exposition-of-the-new-testament-v1-cover-vol-7-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-8-front.png",
+          "bytes": 191796,
+          "sha256": "5cf1423b4da15a7efaf03af8d3a2ddb2e4fab6c006d89226602b6cf5f5bd5f79"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-8.pdf",
+          "bytes": 638211,
+          "sha256": "e7b2784c32dfd8ada378edf0313e7de2327cabfdc734b359241b83c57d4f9def",
+          "wrap": {
+            "spine": 1.306,
+            "color": "#466a8f",
+            "back": "exposition-of-the-new-testament-v1-cover-vol-8-back.webp",
+            "spine_image": "exposition-of-the-new-testament-v1-cover-vol-8-spine.webp",
+            "front": "exposition-of-the-new-testament-v1-cover-vol-8-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-vol-1.pdf",
+          "bytes": 11329881,
+          "sha256": "3b00eb932bd0525d1f7ad9fdd32141c38132e62bc66899f6dbf18c050920513e",
+          "print": {
+            "pages": 560,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-vol-2.pdf",
+          "bytes": 9750518,
+          "sha256": "29c6f3ecd1f274ce9ccfa678f953953307beb2add72a9907399dfc83d6169475",
+          "print": {
+            "pages": 520,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-vol-3.pdf",
+          "bytes": 6735690,
+          "sha256": "5604631b25f9597bbe79278909fd778a0acd197a138e04d90f5a6ad557f35169",
+          "print": {
+            "pages": 367,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-vol-4.pdf",
+          "bytes": 9207277,
+          "sha256": "6f0639e6049f1152c2a221f3e9d957779ef23c932e63427bab93a504b91e95ea",
+          "print": {
+            "pages": 400,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-vol-5.pdf",
+          "bytes": 7916361,
+          "sha256": "8d028789472f61ca54c6e5521742cd47e6135ec766f0afbf5e0f55e2bca2dceb",
+          "print": {
+            "pages": 495,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-vol-6.pdf",
+          "bytes": 7041551,
+          "sha256": "df6ffb6c47503776f31442943f6ac72e45e2dc5f0706940e79017f799bd42904",
+          "print": {
+            "pages": 469,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-vol-7.pdf",
+          "bytes": 6535005,
+          "sha256": "e8952af744be45beec7df43b3bb98a66738451eec932c7ea472111a6bab409da",
+          "print": {
+            "pages": 411,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-vol-8.pdf",
+          "bytes": 9136307,
+          "sha256": "bb6f73f3dd48075094cb021bc67adb0b5ce3f282d66209c61ab5c8061942d9a8",
+          "print": {
+            "pages": 553,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-1-back.webp",
+          "bytes": 11184,
+          "sha256": "f3679d01998dcb55578cde88855f551e14c1829e54c6c3bab57df6ad7a10f43d"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-1-spine.webp",
+          "bytes": 5994,
+          "sha256": "38475c8f6ea61270a27b44025ddad5e5981adba5524c4e20cea89d036128e87a"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-1-front.webp",
+          "bytes": 42798,
+          "sha256": "6f4debcf05f61abbac4ede882a9baf771864893413e031a0f7a4ddd2d0c2462f"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-2-back.webp",
+          "bytes": 11790,
+          "sha256": "98fbe512863f4576255132a62bbad444b80891cd8f7ff9731d705c2f7efe03ef"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-2-spine.webp",
+          "bytes": 6540,
+          "sha256": "ffae86f023ae9eb121971b40cd6c57c202ad8a8df08a463a8c297ef5bce2a85e"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-2-front.webp",
+          "bytes": 44650,
+          "sha256": "e3e3b4730f0355c07dbbe64b2524bdc0e91821ea93b43bd9350508f71950eea2"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-3-back.webp",
+          "bytes": 10964,
+          "sha256": "7b04dcc10f76f806ccf912c2211a63fdf42d13a5f8f973c74775edf47141a91e"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-3-spine.webp",
+          "bytes": 5340,
+          "sha256": "a49679f45599aac0fa8ceb220f0655fa9ed1c5a5f81de2f9f1430f8e25900e5c"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-3-front.webp",
+          "bytes": 41164,
+          "sha256": "aa3c1a51945a06b3bcefb7429bea55a2653187c17c9c25100c2fc1e51ad7f1ef"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-4-back.webp",
+          "bytes": 11152,
+          "sha256": "b621da9271c714e97f216b1ca372f4d3e38ef4f34a1370b42e4060c19a19552c"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-4-spine.webp",
+          "bytes": 5322,
+          "sha256": "af6a8d56a8036a462220422a7757873c6da5de2141d6f28140ef3ec6241aadc4"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-4-front.webp",
+          "bytes": 40336,
+          "sha256": "530885ebfb821f244d6c0dd3d172757c49d69056e5594a282df84ce397ca6a55"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-5-back.webp",
+          "bytes": 12362,
+          "sha256": "503258b8628ec7af83c06a85c5062e59551682720074681bd17c3b7d7d068403"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-5-spine.webp",
+          "bytes": 7466,
+          "sha256": "8c6daaad90bed258dbcd258b8303fc1c18bb59c836cd1652bfcb5bda68a5fa74"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-5-front.webp",
+          "bytes": 45910,
+          "sha256": "a387cb707e117621bebbaaedee3e135806ac53dfe08291471e34e0147f748e85"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-6-back.webp",
+          "bytes": 12546,
+          "sha256": "f72d1578b03a33df8d01439c68d6f32b1c00f336198b1844fe1d4886d9d193cc"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-6-spine.webp",
+          "bytes": 8054,
+          "sha256": "be56fe6dbff41ff1162165a39d828fff1720fbf91431a13977e898fb317d8a30"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-6-front.webp",
+          "bytes": 46396,
+          "sha256": "b432ef2a67d4b099a7b04802fc5ae76d4fcf941d797f19a9825a24e2617dc3d3"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-7-back.webp",
+          "bytes": 11798,
+          "sha256": "fd905d58e310f9acd5e388ae79624908ec48442d5dd0d2ed6c8afaf3f053231a"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-7-spine.webp",
+          "bytes": 7436,
+          "sha256": "c213118fece35f5953b8a4e67b31a10f544d2be566dd846fa27fbfce2c0332c5"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-7-front.webp",
+          "bytes": 45824,
+          "sha256": "6bff5abf1fbde43a6fa0aa0c0d71282440e65f8ff82735405154f7d4103d6de2"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-8-back.webp",
+          "bytes": 11692,
+          "sha256": "85cb58b08edf247c7db8371105111a511d60b4834e42fe55159f1f639e9dd675"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-8-spine.webp",
+          "bytes": 6944,
+          "sha256": "d279c4ffabc5afc4f36201e5fa405d3228d46cfc03edaf56bb2cdd9e192af99e"
+        },
+        {
+          "name": "exposition-of-the-new-testament-v1-cover-vol-8-front.webp",
+          "bytes": 44802,
+          "sha256": "7c2a464061f8ec80ced9f025dfb1f4c376eaeb3285fd8fbaf7bd4812684c1af5"
+        }
+      ]
+    },
+    {
+      "book": "john-gill/exposition-of-the-old-testament",
+      "unit": "john-gill/exposition-of-the-old-testament",
+      "edition": "classic",
+      "folder": "exposition-of-the-old-testament",
+      "title": "Exposition of the Old Testament",
+      "author": "John Gill",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "John Gill's Exposition of the Old Testament, a comment on every verse, in fourteen paperback volumes: newly transcribed from the first edition (London, the Prophets 1757–58, the rest 1763–66), in modern spelling, with his two prefaces and every note.",
+      "signed_off": {
+        "tag": "john-gill/exposition-of-the-old-testament/v1",
+        "commit": "4052a729e4e2af83d663033a2ca5027c58fc2c5a",
+        "date": "2026-12-26",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "",
+      "sources": [
+        {
+          "file": "../exposition/prefaces/source/prefaces.tcp.xml",
+          "description": "An Exposition of the Old and New Testaments: the three prefaces; The first editions: New Testament vol. 1 (1746), pp. iii-xviii; Prophets vol. 1 (1757), pp. iii-xiv; Old Testament vol. 1 (1763), pp. iii-viii, transcribed for Freely Given Books",
+          "sha256": "832a687794e457a9c25ff2e259a7194d6adccd05e76a43d32e5ca133d7fee548"
+        },
+        {
+          "file": "../exposition/genesis/source/genesis-1763.tcp.xml",
+          "description": "An Exposition of the Old Testament: Genesis; The first edition, 1763-66, vol. 1 (the 1763 volume), pp. 1-290, transcribed for Freely Given Books",
+          "sha256": "570a734f45bf080bedcef1fe590fea90ccbc9d8eea51c563f519af64380c8cb4"
+        },
+        {
+          "file": "../exposition/exodus/source/exodus-1763.tcp.xml",
+          "description": "An Exposition of the Old Testament: Exodus; The first edition, 1763-66, vol. 1 (the 1763 volume), pp. 291-500, transcribed for Freely Given Books",
+          "sha256": "3ae9a86e1cd116844f2d9c1b08e93ee898a96e3130c5f64c53f42856c348c4d3"
+        },
+        {
+          "file": "../exposition/leviticus/source/leviticus-1763.tcp.xml",
+          "description": "An Exposition of the Old Testament: Leviticus; The first edition, 1763-66, vol. 1 (the 1763 volume), pp. 501-654, transcribed for Freely Given Books",
+          "sha256": "8037d8329f4138f93f7c241aae800a45bef2f01800aa4e0d5206fef074455c2e"
+        },
+        {
+          "file": "../exposition/numbers/source/numbers-1763.tcp.xml",
+          "description": "An Exposition of the Old Testament: Numbers; The first edition, 1763-66, vol. 1 (the 1763 volume), pp. 655-809, transcribed for Freely Given Books",
+          "sha256": "470abfd3e72c01183f4690ae2a1b90cf59d7d8d9c844b4b37f71221e40307331"
+        },
+        {
+          "file": "../exposition/deuteronomy/source/deuteronomy-1764.tcp.xml",
+          "description": "An Exposition of the Old Testament: Deuteronomy; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 1-163, transcribed for Freely Given Books",
+          "sha256": "acbd632b285255962339c763b7a654d2e5eca61fc24cee7330e50caee26d0cf5"
+        },
+        {
+          "file": "../exposition/joshua/source/joshua-1764.tcp.xml",
+          "description": "An Exposition of the Old Testament: Joshua; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 164-257, transcribed for Freely Given Books",
+          "sha256": "427836790663271dc8d9eedd12597dc71918febca4958cb36a535c1237781ee5"
+        },
+        {
+          "file": "../exposition/judges/source/judges-1764.tcp.xml",
+          "description": "An Exposition of the Old Testament: Judges; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 258-364, transcribed for Freely Given Books",
+          "sha256": "d6ebf6772f54df2755ea7a2335a4550a11b038d30d2ad39e7ed670f73c726b10"
+        },
+        {
+          "file": "../exposition/ruth/source/ruth-1765.tcp.xml",
+          "description": "An Exposition of the Old Testament: the Book of Ruth; The first edition, 1763-66, vol. 2 (the 1765 volume), pp. 365-382, transcribed for Freely Given Books",
+          "sha256": "2266aa5dafec70bcd6fe6b3e474b2f0b797e3407bfeb02b3b5ae68d83d406717"
+        },
+        {
+          "file": "../exposition/1samuel/source/1samuel-1764.tcp.xml",
+          "description": "An Exposition of the Old Testament: 1 Samuel; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 383-527, transcribed for Freely Given Books",
+          "sha256": "ec377f842c0be38b928771c3a6101341badf2c4ebe726b6e5c3748bbcf1130af"
+        },
+        {
+          "file": "../exposition/2samuel/source/2samuel-1764.tcp.xml",
+          "description": "An Exposition of the Old Testament: 2 Samuel; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 528-625, transcribed for Freely Given Books",
+          "sha256": "ac5adfe0dd5da60e3c20629ed25e2f04c045d3c608c7f0b302e725460e7519ee"
+        },
+        {
+          "file": "../exposition/1kings/source/1kings-1764.tcp.xml",
+          "description": "An Exposition of the Old Testament: 1 Kings; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 626-720, transcribed for Freely Given Books",
+          "sha256": "f04250be24f74eb8f0c97302d36f23e8435741e10a1e96a3a8c5ce1761ccba45"
+        },
+        {
+          "file": "../exposition/2kings/source/2kings-1764.tcp.xml",
+          "description": "An Exposition of the Old Testament: 2 Kings; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 721-790, transcribed for Freely Given Books",
+          "sha256": "e22b99c47113edef115dddf1cb0771315b8c41899d2beddbb3c259edea028aaa"
+        },
+        {
+          "file": "../exposition/1chronicles/source/1chronicles-1765.tcp.xml",
+          "description": "An Exposition of the Old Testament: 1 Chronicles; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 1-45, transcribed for Freely Given Books",
+          "sha256": "2798fb560f15682d7bdb2fdf4682534419b22cc1aed57a63934e7654ff2b23e4"
+        },
+        {
+          "file": "../exposition/2chronicles/source/2chronicles-1765.tcp.xml",
+          "description": "An Exposition of the Old Testament: 2 Chronicles; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 46-96, transcribed for Freely Given Books",
+          "sha256": "1d0480db03cd070e93c785ea3ac37c7a500986ebe4c9dd2de41621ab2fbdfa34"
+        },
+        {
+          "file": "../exposition/ezra/source/ezra-1765.tcp.xml",
+          "description": "An Exposition of the Old Testament: Ezra; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 97-120, transcribed for Freely Given Books",
+          "sha256": "453be2d5a79e96f7928b4399b4ae38025a4a000a8489bef56c2d7a640d527990"
+        },
+        {
+          "file": "../exposition/nehemiah/source/nehemiah-1765.tcp.xml",
+          "description": "An Exposition of the Old Testament: Nehemiah; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 121-152, transcribed for Freely Given Books",
+          "sha256": "8d76a4e3255ef14f81d012910f8fb0d8b9a1d6c570227683cf00873cc6b6ffd2"
+        },
+        {
+          "file": "../exposition/esther/source/esther-1765.tcp.xml",
+          "description": "An Exposition of the Old Testament: Esther; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 153-177, transcribed for Freely Given Books",
+          "sha256": "20a604afe464a7606510b4095d2cd6d3408e1763920946d40e5eaa3f2394aa30"
+        },
+        {
+          "file": "../exposition/job/source/job-1765.tcp.xml",
+          "description": "An Exposition of the Old Testament: Job; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 178-490, transcribed for Freely Given Books",
+          "sha256": "e1497cc6710a1c68e93deeb3ad724e368ed69737832748c9f6cd4f36f8377da2"
+        },
+        {
+          "file": "../exposition/psalms/source/psalms-1765.tcp.xml",
+          "description": "An Exposition of the Old Testament: Psalms; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 491-773, and vol. 4 (also dated 1765), pp. 3-305, transcribed for Freely Given Books",
+          "sha256": "beb76719a492071f8dd4f1541e42c1075c07db7570316e7de7db8d0d68d89bdb"
+        },
+        {
+          "file": "../exposition/proverbs/source/proverbs-1765.tcp.xml",
+          "description": "An Exposition of the Old Testament: Proverbs; The first edition, 1763-66, vol. 4 (the 1765 volume), pp. 306-511, transcribed for Freely Given Books",
+          "sha256": "0dd936c5e093ba37125462ce48827c1ffc4bd8b0ccec8070419a12931aac4d38"
+        },
+        {
+          "file": "../exposition/ecclesiastes/source/ecclesiastes-1765.tcp.xml",
+          "description": "An Exposition of the Old Testament: Ecclesiastes; The first edition, 1763-66, vol. 4 (the 1765 volume), pp. 512-587, transcribed for Freely Given Books",
+          "sha256": "ce2614914fb0f03401038d620506e5476da35ea740317ca7c592f0fa7cfea06d"
+        },
+        {
+          "file": "../exposition/song-of-solomon/source/song-of-solomon-1765.tcp.xml",
+          "description": "An Exposition of the Old Testament: The Song of Solomon; The first edition, 1763-66, vol. 4 (the 1765 volume), pp. 588-645, transcribed for Freely Given Books",
+          "sha256": "ed6e275feeeb1c7a8f1545e09cedc7d9e48588bcb240168061aaa2cbfc1d2b67"
+        },
+        {
+          "file": "../exposition/isaiah/source/isaiah-1757.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Isaiah; The first edition, 1757-58, vol. 1 (the 1757 volume), pp. 1-374, transcribed for Freely Given Books",
+          "sha256": "96e932f3341c8ef7778818b3d9809da0048527e83e3bbd27a1ad053805fa1f55"
+        },
+        {
+          "file": "../exposition/jeremiah/source/jeremiah-1757.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Jeremiah; The first edition, 1757-58, vol. 1 (the 1757 volume), pp. 375-657, transcribed for Freely Given Books",
+          "sha256": "d46a6dac047ba5f6be0fc6dad661db13db566f770abce6f9f1fd8a31741360b4"
+        },
+        {
+          "file": "../exposition/lamentations/source/lamentations-1757.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Lamentations; The first edition, 1757-58, vol. 1 (the 1757 volume), pp. 658-690, transcribed for Freely Given Books",
+          "sha256": "cb6418a07709c8e19cd765d97a2cc92ce01a128269523e88b9c1e91255bb98c5"
+        },
+        {
+          "file": "../exposition/ezekiel/source/ezekiel-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Ezekiel; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 3-256, transcribed for Freely Given Books",
+          "sha256": "ebad9a67b556ca4c92a0bf1ee6a9ab00f951391a9565d422bc19d7cfc12d705b"
+        },
+        {
+          "file": "../exposition/daniel/source/daniel-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Daniel; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 257-357, transcribed for Freely Given Books",
+          "sha256": "76d89e8d76344af0e81a1088dbb451a96c2ef9b67236fb917243fecb2b9f369f"
+        },
+        {
+          "file": "../exposition/hosea/source/hosea-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Hosea; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 358-435, transcribed for Freely Given Books",
+          "sha256": "f9588972d4ad712248189bbaa1122652ee1114fbf70acdb110a07fbc81f21a49"
+        },
+        {
+          "file": "../exposition/joel/source/joel-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Joel; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 436-455, transcribed for Freely Given Books",
+          "sha256": "0a0d86e1b983074e6fd98f37e6e7a2f707a62d85636de7a2fba383f58cf4c6a4"
+        },
+        {
+          "file": "../exposition/amos/source/amos-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Amos; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 456-499, transcribed for Freely Given Books",
+          "sha256": "bcc5b5d986d6a6d62a179a4e6859bd35dba5245c71be2126e2190687499f3ccd"
+        },
+        {
+          "file": "../exposition/obadiah/source/obadiah-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Obadiah; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 500-507, transcribed for Freely Given Books",
+          "sha256": "9d0c4ae7024a57afc3752a9ed9bdef28a575b8f273034cfa320af747d86b6c31"
+        },
+        {
+          "file": "../exposition/jonah/source/jonah-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Jonah; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 508-524, transcribed for Freely Given Books",
+          "sha256": "68099893dbb86dd1dd5336a73a8f7a976c0dbd2b1cc4313db8d55f616b319510"
+        },
+        {
+          "file": "../exposition/micah/source/micah-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Micah; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 525-566, transcribed for Freely Given Books",
+          "sha256": "91accb1d2550e58624b8c294da16be57b1e1d4aaf5c5ce035f735ad240b74752"
+        },
+        {
+          "file": "../exposition/nahum/source/nahum-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Nahum; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 567-582, transcribed for Freely Given Books",
+          "sha256": "f52390bd7183d5baf1be558338f29d78207493ab4fbf2d1e852fca0f3973d37d"
+        },
+        {
+          "file": "../exposition/habakkuk/source/habakkuk-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Habakkuk; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 583-611, transcribed for Freely Given Books",
+          "sha256": "dde82fa1cdf0e362cc0be2de34e97d2fe7adb811090f48138e07adbac4a77d42"
+        },
+        {
+          "file": "../exposition/zephaniah/source/zephaniah-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Zephaniah; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 612-633, transcribed for Freely Given Books",
+          "sha256": "92b421615ac319eaee45551f21d5ea70493b65892d48032d4942ab0b6f3b7eaf"
+        },
+        {
+          "file": "../exposition/haggai/source/haggai-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Haggai; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 634-645, transcribed for Freely Given Books",
+          "sha256": "c2438a836360ae069f4c1e12e75a8e5b0390072a60c6805ffa53919910d56a3b"
+        },
+        {
+          "file": "../exposition/zechariah/source/zechariah-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Zechariah; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 646-717, transcribed for Freely Given Books",
+          "sha256": "673b51c92e8e404f347eeca60962a5395cbbab1ffb416f2c2945599c178b798b"
+        },
+        {
+          "file": "../exposition/malachi/source/malachi-1758.tcp.xml",
+          "description": "An Exposition of the Books of the Prophets of the Old Testament: Malachi; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 718-741, transcribed for Freely Given Books",
+          "sha256": "86e98995cf22da252316b29bf0fc6a559deae0be17ee12ff716d4c18f2dbac9b"
+        }
+      ],
+      "witnesses": [],
+      "set": true,
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.89.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-1-front.png",
+          "bytes": 173410,
+          "sha256": "fd618e9df2e99f724c3338a9eb8e3a69c9ef900892cecfbb59773afe0c649620"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-1.pdf",
+          "bytes": 647790,
+          "sha256": "6fb4b48c0a16f2555b0b2dcefba05400b99c8ba03b7cc9416f6fec3510c27aeb",
+          "wrap": {
+            "spine": 1.105,
+            "color": "#302b26",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-1-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-1-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-1-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-10-front.png",
+          "bytes": 189318,
+          "sha256": "ce8da1e2ba082e45e28fc4b224442aa11b90c918eeb05869d8b6d48c295fe3a9"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-10.pdf",
+          "bytes": 644558,
+          "sha256": "97f5bf4e0a93e516e62c775af37932603a857607baad39b7caa9da95a1aeee1a",
+          "wrap": {
+            "spine": 1.233,
+            "color": "#4f473f",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-10-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-10-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-10-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-11-front.png",
+          "bytes": 170563,
+          "sha256": "a01a32fd667799cf684e7b332992741d8921c6e91df0a3980438465b99025846"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-11.pdf",
+          "bytes": 643360,
+          "sha256": "2a760379a0810c97a181529ea6041d6d45aa7b8c22cc6c15e4f674bd3e264c64",
+          "wrap": {
+            "spine": 1.396,
+            "color": "#524940",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-11-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-11-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-11-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-12-front.png",
+          "bytes": 184731,
+          "sha256": "a1b8d52671f667c4869240946adb1873cb2d60fc529309e615d31972509e2658"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-12.pdf",
+          "bytes": 644515,
+          "sha256": "c4845ac7918c64f24af4eedd25afbc611c677c68be8be7946ebe8ffb613647f0",
+          "wrap": {
+            "spine": 1.152,
+            "color": "#564d44",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-12-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-12-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-12-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-13-front.png",
+          "bytes": 182463,
+          "sha256": "0c14d6e605b2a7a5489b0d16b445d178b263a3b8c3e51f8955b29752afef1c6e"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-13.pdf",
+          "bytes": 642702,
+          "sha256": "9f649f3496168ada9f9844a51f10b9227d0bf7bb67abb41e53205ccdff928a6a",
+          "wrap": {
+            "spine": 1.283,
+            "color": "#594f46",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-13-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-13-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-13-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-14-front.png",
+          "bytes": 182110,
+          "sha256": "e17fd93bafd67560335cd6a729ff4544198c1da289a353f842a48232a8349ff0"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-14.pdf",
+          "bytes": 641286,
+          "sha256": "b0d0f7606b6f4414899bbd1b67ef31a5a454201844215c4eeab6ec746bc25b51",
+          "wrap": {
+            "spine": 1.375,
+            "color": "#5c5249",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-14-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-14-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-14-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-2-front.png",
+          "bytes": 185261,
+          "sha256": "7ece0a1764fd285352069f71619570bcbb8296cf0887a42ede0ccc5af89292b1"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-2.pdf",
+          "bytes": 647725,
+          "sha256": "46da8ed7b56bfb4eb73414a37359a91d8dd9945daad2600b6932741c7c16aa3d",
+          "wrap": {
+            "spine": 1.33,
+            "color": "#342e28",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-2-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-2-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-2-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-3-front.png",
+          "bytes": 187801,
+          "sha256": "986e98b65cf568b3533271d9b5a79d03901993eb8d7166ce97cfdf16ac6d555b"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-3.pdf",
+          "bytes": 650234,
+          "sha256": "18bc07d7c667b8daf5a29a98a90ad539354ee3c7d6620331cd26d1dcced2a3d7",
+          "wrap": {
+            "spine": 1.177,
+            "color": "#38312b",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-3-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-3-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-3-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-4-front.png",
+          "bytes": 185943,
+          "sha256": "442bad2e0a56d8f87d365c0fcd062eceec4a28395067cab2ed50c06b9ccd1d88"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-4.pdf",
+          "bytes": 650677,
+          "sha256": "8dd37e4a52fd01a488c211fb0e0b20c8448c0d0ae98c887ed779a5b922b00f96",
+          "wrap": {
+            "spine": 0.835,
+            "color": "#3c352e",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-4-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-4-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-4-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-5-front.png",
+          "bytes": 178738,
+          "sha256": "757d3b1bc56ad696aea93791ec17dce5ac4bb7e7b024b46d92a98d4aef425cfc"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-5.pdf",
+          "bytes": 647797,
+          "sha256": "53991d21b48c985e476f273d6e20366f21b9b3f0f56330ebde10fad35e774f58",
+          "wrap": {
+            "spine": 0.918,
+            "color": "#3f3730",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-5-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-5-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-5-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-6-front.png",
+          "bytes": 180625,
+          "sha256": "84cc0e3642d415f1ac237cb0d4ee6e96a56be55d632619482ea7da4410be54e7"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-6.pdf",
+          "bytes": 647959,
+          "sha256": "2ca5b3f31f5268b9c9c4a92234d2ad6c71919430921b9affe25eca4ed0e31298",
+          "wrap": {
+            "spine": 1.265,
+            "color": "#413a33",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-6-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-6-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-6-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-7-front.png",
+          "bytes": 168624,
+          "sha256": "e24e867db3bb959f41c96d96cb2e30619e4cf097f6917fa5311ed7822123c3b8"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-7.pdf",
+          "bytes": 642467,
+          "sha256": "8f7446224e28123c104942902d8bdb8d624d18c2ad022aa01ec990a1bf42c716",
+          "wrap": {
+            "spine": 1.137,
+            "color": "#453c35",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-7-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-7-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-7-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-8-front.png",
+          "bytes": 175282,
+          "sha256": "aa051006faa4442f3f58425d1a1261ee4edd7e0000e45b8739b5012c7c76d349"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-8.pdf",
+          "bytes": 644725,
+          "sha256": "5daed98d5ddd1b12d6bf5c7a651fb9ad3858a5995a6d80957906e8d1b3b364a9",
+          "wrap": {
+            "spine": 1.033,
+            "color": "#484039",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-8-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-8-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-8-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-9-front.png",
+          "bytes": 179077,
+          "sha256": "043429101e3b625727786134208e89065672995d17b5e3fb25b1d87db6e2f044"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-9.pdf",
+          "bytes": 644898,
+          "sha256": "f3cb3fcd025fbb6abac1072b29485ca9452345fca52343e2e44d64aa2138b309",
+          "wrap": {
+            "spine": 1.089,
+            "color": "#4c433b",
+            "back": "exposition-of-the-old-testament-v1-cover-vol-9-back.webp",
+            "spine_image": "exposition-of-the-old-testament-v1-cover-vol-9-spine.webp",
+            "front": "exposition-of-the-old-testament-v1-cover-vol-9-front.webp"
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-1.pdf",
+          "bytes": 11065303,
+          "sha256": "3314215955f2c3de13bf0a8ae8fa103a258e72865a0ce7ffdb22fc87548f2585",
+          "print": {
+            "pages": 464,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-10.pdf",
+          "bytes": 9991875,
+          "sha256": "d07deb0c6f2f2842c191954b2d7a9ee49e5aac0113d95c2af0d22bcd6c9e84fd",
+          "print": {
+            "pages": 521,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-11.pdf",
+          "bytes": 11229847,
+          "sha256": "744cab966d993d46e7f02acc00363fd55fb6b0bd2f3668a77eb016c5507489ef",
+          "print": {
+            "pages": 593,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-12.pdf",
+          "bytes": 9763922,
+          "sha256": "052db99109ff2c10e873c2b5eb18649106be51c9fd6ab2bbb011734844a6844d",
+          "print": {
+            "pages": 485,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-13.pdf",
+          "bytes": 10897110,
+          "sha256": "8845435d8790d8881d0a7aab5b14e05bca6a172f8217ee211baa1eb8dfbb7f92",
+          "print": {
+            "pages": 543,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-14.pdf",
+          "bytes": 12352995,
+          "sha256": "757644225d340faa5a5e41d3554420e082ce8f7cd0ca31728b36f43eab3683d6",
+          "print": {
+            "pages": 584,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-2.pdf",
+          "bytes": 11665511,
+          "sha256": "a8a57c1b067797a2aca58a9f6b71e2a1fc73c6c25767233844ce7a4c4f069f4c",
+          "print": {
+            "pages": 564,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-3.pdf",
+          "bytes": 9868264,
+          "sha256": "efcd1a24a50b4714c2836b3ad18e509e2cc21924baad1558eeaa6935d4d6bc00",
+          "print": {
+            "pages": 496,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-4.pdf",
+          "bytes": 7695373,
+          "sha256": "3465f01e258bc904a0247298dca5dc0fc001f145afb63d46e1115922f43a9e0a",
+          "print": {
+            "pages": 344,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-5.pdf",
+          "bytes": 8003555,
+          "sha256": "d7cbb3ead792474f1f8bd67e43fc5848772799266138d2d3262f78520ec69f52",
+          "print": {
+            "pages": 381,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-6.pdf",
+          "bytes": 11656664,
+          "sha256": "c8182ae6697cc89a180bcc7c2e22445cb3b0d51efb06a0e4dde5f6726ad07e88",
+          "print": {
+            "pages": 535,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-7.pdf",
+          "bytes": 9132401,
+          "sha256": "c9d4af2b5ec18b45d2ad2bc92756bb06dcfbbb1bf9b488cfd0d52358b80823d2",
+          "print": {
+            "pages": 478,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-8.pdf",
+          "bytes": 7937201,
+          "sha256": "588f9ec3ba690d2e90f5ff27125e0c2a97682a05122f306dc4a07774d26cfe0d",
+          "print": {
+            "pages": 432,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-vol-9.pdf",
+          "bytes": 8408044,
+          "sha256": "17e5563af93b7e28e720e61158bef3c16af4c3baec8d7ab0511d82e9113c8c08",
+          "print": {
+            "pages": 457,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-1-back.webp",
+          "bytes": 9702,
+          "sha256": "3718558e9d389f3452f87cdc0ccf98d931526b35d90f09c841479db2b0ce17a0"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-1-spine.webp",
+          "bytes": 5088,
+          "sha256": "911e4997214cf923dc1b0f91790a5a08d46375d3c8171c4bb9d62a22807c45f5"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-1-front.webp",
+          "bytes": 38204,
+          "sha256": "424b479fce5551de54be191a5edc813e92860dffff1e2e3cfd6b5b0db1956e0b"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-10-back.webp",
+          "bytes": 10534,
+          "sha256": "d8ca150c9da6012d31c4e768d34146753065e978f982d90e0adf7139fcc5b18e"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-10-spine.webp",
+          "bytes": 7352,
+          "sha256": "9223023465a061dd60512e7696901591c6f1792a32ddb18b085af4835d2ab12b"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-10-front.webp",
+          "bytes": 41776,
+          "sha256": "a4eb999c12d077612e83342a58eed747711f08228f048342ba8edbcb02ea12ba"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-11-back.webp",
+          "bytes": 9476,
+          "sha256": "ece6f90c8eafcb67c9338a2f603237cbdffd8a6334ab17d87fa411d8259515da"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-11-spine.webp",
+          "bytes": 4936,
+          "sha256": "479d375376ed807c2995fcb677a22ac6eac2f63fffb0fb00c9dbd787ba0ddc8d"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-11-front.webp",
+          "bytes": 36504,
+          "sha256": "34ccacb51c9b5267820d240a9a78be96870226050c841a9cc177f06a00e39b8a"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-12-back.webp",
+          "bytes": 10050,
+          "sha256": "23771d3208e135618a3da39df9d7f276a188a9c69d603aa34d640a7127ff83b9"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-12-spine.webp",
+          "bytes": 6516,
+          "sha256": "e6cc716ebc922be5312bed2437ed5e2530e0d5b5a30c5fba6960fadc91b001f4"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-12-front.webp",
+          "bytes": 40360,
+          "sha256": "94e1944ead96c48f2c1bf5499804452f8cd3becb11fb216aad714a55aaa8709a"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-13-back.webp",
+          "bytes": 9614,
+          "sha256": "fa0216c5fc13d4fe2dbe92a1ed229172c912d261882e66aece03934a159d5fe8"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-13-spine.webp",
+          "bytes": 5918,
+          "sha256": "9d369377d6b1babb65eaf4faa9f468d3d755e20dcb2e874cd333518a2089ef04"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-13-front.webp",
+          "bytes": 39224,
+          "sha256": "7c53ef8910e0d5a2179102157146f5f229cbcec425860e73e186f548b6878b6d"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-14-back.webp",
+          "bytes": 9524,
+          "sha256": "3b35fae4c21672cf70153e6946c94a484221eeb0bf4410b09d9ff47efc3c07f7"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-14-spine.webp",
+          "bytes": 5790,
+          "sha256": "34daf2219bbf926312c2abb440efe1b06564ee7d2a39dceec0ea022935e50490"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-14-front.webp",
+          "bytes": 38568,
+          "sha256": "142da4dd09b74617a0283a65f6d71e6db71ecf9bda0c0f8b6b8c6ee8a0a827b6"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-2-back.webp",
+          "bytes": 10446,
+          "sha256": "369d883c4c7e1e460234a271f151a5f1d1269eb1178d42b102a8f53e84a66f7f"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-2-spine.webp",
+          "bytes": 6382,
+          "sha256": "e284f19f64c08785d26e1be7f162dd01a11a868a2d1a3bbec4eca889249fd143"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-2-front.webp",
+          "bytes": 42060,
+          "sha256": "2d837715c6973d3fdc8e2db2dc2514219b4062079770df41a89cdb61ed2f592b"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-3-back.webp",
+          "bytes": 10712,
+          "sha256": "0498d4d5211d49af4384b5bda5eb51833c451afb1b23768b1183e140819954a9"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-3-spine.webp",
+          "bytes": 7020,
+          "sha256": "b0a85ab842426c8f494a7b1e567e0a1a9213025515ee3c8506b0c7e31ffaddfb"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-3-front.webp",
+          "bytes": 42438,
+          "sha256": "bc6a787cfd7b2a1732b72dd601b319428f7a2973f937d4acc16316f7a9501aca"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-4-back.webp",
+          "bytes": 10766,
+          "sha256": "b46b4926ab49e9ddf181606b792d90c3143ff16b56ce74fd387fb409b71d82b4"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-4-spine.webp",
+          "bytes": 6334,
+          "sha256": "168494a6bb80d0fef24d64c6da15a80d6ed9eaed07367b173d2701b4286c8ce0"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-4-front.webp",
+          "bytes": 42118,
+          "sha256": "25c66e3ca5047778c864689b720fadd5b25eab5d6cfd1da6c956150d6eade2b4"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-5-back.webp",
+          "bytes": 9940,
+          "sha256": "30e3d1c286bedc72e7aef1ee4decd30781cfbb3c7aee5e2d84b6175a71fcbf75"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-5-spine.webp",
+          "bytes": 5410,
+          "sha256": "276968df1f866a3a027999d257b94838d40f41648e318e322e8058eeb1f4378f"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-5-front.webp",
+          "bytes": 39316,
+          "sha256": "c9b794d1a27a1189e57102791229cc86c9d9b09d3e31650588cb14a67c0f378f"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-6-back.webp",
+          "bytes": 9964,
+          "sha256": "3a9324c444110e2678ddf7c866e9640c7037b84458a849b6bcd76d22574d55f8"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-6-spine.webp",
+          "bytes": 5866,
+          "sha256": "4717443fe17ee5b5d805a51aa578f5b6af51a9f6bf4980d5794396edf6206424"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-6-front.webp",
+          "bytes": 39976,
+          "sha256": "cd85d87e78c9396d4522abb1301b1cedaa91c65cfa9972aa682569081aeeedb1"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-7-back.webp",
+          "bytes": 9192,
+          "sha256": "f30b8aef1ba5ed82e358998167fe353b32deba655317985c16f85eb531895ddb"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-7-spine.webp",
+          "bytes": 4718,
+          "sha256": "4a9a7a6cf92a1f274e7c162d65e0cd3f140b6b8ba90b6b5b7fd8cb2533931fc4"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-7-front.webp",
+          "bytes": 35980,
+          "sha256": "2b1c34f52a09c431a9c9fd147b191bc9650e88b7e35c5e68370c319f4e9e8caa"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-8-back.webp",
+          "bytes": 9538,
+          "sha256": "d12c946c4b8e67a87d7d91826ef4e8a510d4f73c3e8e079d34690e6d07990dba"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-8-spine.webp",
+          "bytes": 5206,
+          "sha256": "9f951f820092362a477d1574bd08a71f7897638cd26b5cfbf5792bad4945f17e"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-8-front.webp",
+          "bytes": 38182,
+          "sha256": "6228b31fbdc86f7a431c1dddab74847f49be83fc62f81a07a5ce013f48d18c19"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-9-back.webp",
+          "bytes": 9584,
+          "sha256": "bc949466538b4668a9ee3e3420a0354cad7e8605be19a850c85a59131e36c592"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-9-spine.webp",
+          "bytes": 5274,
+          "sha256": "82f73e685a624e26ec24123d9674582f5b22209d75bf6ad1525de241147a0662"
+        },
+        {
+          "name": "exposition-of-the-old-testament-v1-cover-vol-9-front.webp",
+          "bytes": 38530,
+          "sha256": "3e03e4dd9d34bed7859619034cf6523d933edb212cb07e73cd8d8e44114ace36"
         }
       ]
     },

@@ -1,0 +1,3392 @@
+# Ezra, John Gill’s Exposition. The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 97-120. As printed.
+# Format as jude/orig.final.txt: #page <printed> <frame>; #head/#sig/#catch = furniture; #block h|a|b; printed lines; {x} = note marker;
+# #notes = one note per line 'x | text'; long s as printed (ſ); italics marked <i>..</i>; #dropcap X before the line a drop cap begins;
+
+#page 97 f103
+#head [ 97 ]
+#block h
+E Z R A.
+#block a
+#dropcap T
+THIS book in the <i>Vulgate Latin</i>
+and <i>Arabic</i> verſions, is called the
+<i>firſt</i> book of <i>Ezra</i>, <i>Nehemiah</i> be-
+ing reckoned the <i>ſecond</i>; but with
+the <i>Jews</i> both were accounted
+but one book{a}; in the <i>Syriac</i>
+verſion, it is called the writing
+or book of <i>Ezra</i> the prophet; and this title is
+given him, both by <i>Jews</i>{b} and Chriſtians{c}; in the
+<i>Arabic</i> verſion, it is called the firſt book of <i>Ezra</i>
+the prieſt, ſkilful in the law; and that he was a
+prieſt, is clear, ſince he was the ſon of <i>Seraiah</i> the
+high-prieſt, who was ſlain by <i>Nebuchadnezzar</i>, and
+the younger brother of <i>Joſedeck</i>, who ſucceeded
+his father as high-prieſt, and uncle to <i>Joſhua</i> that
+ſucceeded him; and he was alſo a ready ſcribe in
+the law of <i>Moſes</i>, ſee ch.vii.1, 6, 10, 11, 12. That
+<i>Ezra</i> was the writer of this book, is believed by
+#block b
+the <i>Jews</i>{d}, and by the generality of Chriſtians;
+only <i>Huetius</i>{e} thinks, that the ſix firſt chapters were
+written by another hand, but his reaſons are not
+ſatisfactory; and it has been univerſally received as
+canonical by all; it agrees with the prophecies
+of <i>Haggai</i> and <i>Zechariah</i>, and ſerves to illuſtrate
+them; it is of uſe for the continuation of the ſa-
+cred hiſtory, to point at the fulfilment of prophe-
+cies concerning the return of the <i>Jews</i> from cap-
+tivity, and the rebuilding of the temple; and to
+give us an account of the ſtate of the church in
+thoſe times, the troubles and difficulties it met
+with, and what care was taken to keep the tribes
+and families diſtinct, that it might be known from
+whom the Meſſiah ſprung; this book contains an
+hiſtory of 70 years, according to the calculation of
+biſhop <i>Uſher</i>{f}, from A. M. 3468, to A. M. 3538.
+#block h
+C H A P. I.
+#block a
+#dropcap T
+THIS chapter informs us of the proclamation
+of <i>Cyrus</i> king of <i>Perſia</i>, for the <i>Jews</i> to re-
+turn to their own country, and rebuild their tem-
+ple, ꝟ. 1—4. and that upon it, the chief of them
+roſe up for that purpoſe, whoſe hands were ſtrength-
+ened and ſupplied by thoſe about them, ꝟ. 5, 6.
+and particularly by <i>Cyrus</i>, who gave orders that
+the veſſels belonging to the temple ſhould be deli-
+red to them, ꝟ. 7—11.
+ꝟ. 1. <i>Now in the firſt year of Cyrus king of Perſia</i>,
+&c.] Not in the firſt of his reign over <i>Perſia</i>, for
+he had been many years king over that, and now
+had all the kingdoms of the earth given him, ꝟ. 2.
+but over <i>Babylon</i>, and the dominions belonging to
+it, which commenced with <i>Darius</i> upon the taking
+of <i>Babylon</i>; he reigned in all 30 years, as <i>Cicero</i>{g}
+from a <i>Perſian</i> writer relates; or 29, according to
+<i>Herodotus</i>{h}; but in what year this was, is not cer-
+tain; <i>Africanus</i>{i} has proved, from various hiſto-
+rians, that it was the firſt year of the 55th Olym-
+piad, perhaps about the 20th of <i>Cyrus</i>’s <i>Perſian</i>
+government{k}; ſee the note on <i>Dan.</i> x. 1. <i>that</i>
+#block b
+<i>the word of the Lord, by the mouth of Jeremiah</i>,
+<i>might be fulfilled</i>; which foretold that the <i>Jews</i>
+ſhould return from their captivity at the end of
+70 years, which fell on the firſt of <i>Cyrus</i>, reckoning
+from the 4th of <i>Jehoiakim</i>, and the firſt of <i>Nebu-</i>
+<i>chadnezzar</i>, ſee <i>Jer.</i> xxv. 1, 11, 12. and xxix. 10.
+<i>the Lord ſtirred up the ſpirit of Cyrus king of Perſia</i>;
+who has the hearts of all men in his hands, and
+even of the kings of the earth, and can turn them
+as he pleaſes; he wrought upon him, put it into
+his heart, enlightened his mind, ſhewed him what
+was right, and his duty to do, and preſſed him to
+the performance of it; ſo that he could not be eaſy
+until he had done it, and he was made thoroughly
+willing, and even eager to do it: <i>that he made a</i>
+<i>proclamation throughout all his kingdom, and</i> put it
+<i>alſo in writing</i>; gave it in writing to his heralds to
+read and proclaim throughout all his dominions:
+<i>ſaying</i>; as follows.
+ꝟ. 2. <i>Thus ſaith Cyrus king of Perſia</i>, &c.] Of
+whom, and this edict of his, <i>Iſaiah</i> propheſied 200
+years before he was born, <i>Iſ.</i> xliv. 28. <i>the Lord</i>
+<i>God of heaven hath given me all the kingdoms of the</i>
+#catch <i>earth</i>;
+#sig Vol. III. N°. IV. C c
+#notes
+a | Origen apud Euſeb. Hiſt. Eccl. l. 6. c. 25. Hieron. Opera, tom. 3. Epiſt. ad Paulin. fol. 6. B. & ad Domnion. & Rogat. fol. 7. G.
+b | Seder Olam Zuta, p. 108.
+c | Lactant. Inſtitut. l. 4. c. 11.
+d | T. Bab. Bava Bathra, fol. 15. 1.
+e | Demonſtr. Evangel. prop. 4. p. 208, 209.
+f | Annal. Vet. Teſt. p. 146, 193.
+g | De Divinatione, l. 1.
+h | Clio, ſive, l. 1. c. 214.
+i | Apud Euſeb. Præpar. Evangel. l. 10. c. 10. p. 488.
+k | Nic. Abrami Pharus, p. 303.
+
+#page 98 f104
+#head 98 <i>E Z R A.</i> Ch.i. ꝟ. 3—9.
+#block a
+<i>earth</i>; many he had conquered before he took <i>Ba-</i>
+<i>bylon</i>, and then the whole <i>Babylonian</i> monarchy fell
+into his hands. <i>Herodotus</i>{l} ſays, he ruled over all
+<i>Aſia</i>; <i>Xenophon</i>{m} reckons up many nations that
+were under his government, <i>Medes</i> and <i>Hyrcanians</i>,
+<i>Syrians</i>, <i>Aſſyrians</i>, <i>Arabians</i>, <i>Cappadocians</i>, both the
+<i>Phrygians</i>, <i>Carians</i>, <i>Phœnicians</i>, <i>Babylonians</i>, <i>Bac-</i>
+<i>trians</i>, <i>Indians</i>, <i>Cilicians</i>, <i>Sacæ</i> or <i>Scythians</i>, <i>Paph-</i>
+<i>lagonians</i>, <i>Megadinians</i>, and many other nations,
+the <i>Greeks</i> inhabiting <i>Aſia</i>, and the <i>Cyprians</i>, and
+<i>Egyptians</i>; and elſewhere he ſays{n}, the borders of
+his kingdom were, to the eaſt the <i>Red-ſea</i>, to the
+north the <i>Euxine Pontus</i>, to the weſt <i>Cyprus</i> and <i>Egypt</i>,
+and to the ſouth <i>Ethiopia</i>. And the poſſeſſion of
+theſe kingdoms <i>Cyrus</i> aſcribes, not to his own mar-
+tial courage and ſkill, but to the providence and
+diſpoſal of the God of heaven, which he ſeems to
+have had ſome notion of: <i>and he hath charged me to</i>
+<i>build him an houſe at Jeruſalem, which</i> is <i>in Judah</i>;
+in the prophecy of <i>Iſaiah</i>, which, according to <i>Jo-</i>
+<i>ſephus</i>{o}, he had ſeen and read, and believed it to be
+a charge upon him, and a command unto him to
+rebuild the temple at <i>Jeruſalem</i>; however, to give
+leave for the rebuilding of it, and to encourage to
+it, and aſſiſt in it; an <i>Arabic</i> writer ſays{p}, that <i>Cy-</i>
+<i>rus</i> married a ſiſter of <i>Zerubbabel</i>, and that it was
+at her requeſt that the <i>Jews</i> had leave to return;
+which is merely fabulous.
+ꝟ. 3. <i>Who</i> is there <i>among you of all his people</i>,
+&c.] The people of God, the <i>Iſraelites</i>, as well
+of the 10 tribes, as of the two of <i>Judah</i> and <i>Ben-</i>
+<i>jamin</i>; for this edict was publiſhed throughout all
+his dominions, where were the one as well as the
+other: <i>his God be with him</i>; to incline his heart
+to go, to protect him in his journey, and ſucceed
+and proſper him in what he goes about: <i>and let</i>
+<i>him go up to Jeruſalem, which</i> is <i>in Judah, and build</i>
+<i>the houſe of the Lord God of Iſrael, he</i> is <i>the God</i>;
+the one only living and true God: <i>which</i> is <i>in Je-</i>
+<i>ruſalem</i>; who has been in former times, and is to
+be worſhipped there; though <i>Aben Ezra</i> ſays, this
+is to be connected with <i>the houſe of the Lord</i>; as
+if the ſenſe was, to build the houſe, that was in
+<i>Jeruſalem</i>, or to be built there; and ſo our verſion
+connects them, putting thoſe words into a paren-
+theſis, <i>he is God</i>; but this is contrary to the ac-
+cents.
+ꝟ. 4. <i>And whoſoever remaineth in any place where</i>
+<i>he ſojourneth</i>, &c.] Is left behind, and can’t go up
+thro’ poverty, not having a ſufficiency to bear his
+charges in his journey to <i>Jeruſalem: let the men of his</i>
+<i>place help him with ſilver, and with gold, and with</i>
+<i>goods, and with beaſts</i>; with money to bear the ex-
+pences of his journey, with goods to furniſh his
+houſe, or trade with, when he came to <i>Judea</i>, and
+with cattle to carry him, and his goods, and to till
+the ground with, when he came thither; and the
+men exhorted to this are either the <i>Gentiles</i> that
+dwelt in the cities where theſe poor <i>Jews</i> were, or
+the richer <i>Jews</i>, who choſe as yet not to go up until
+they ſaw how things would ſucceed; and are there-
+fore called upon to aſſiſt their brethren who had
+a will, but not ability: <i>beſides the will-offering for</i>
+<i>the houſe of God that</i> is <i>in Jeruſalem</i>; which they
+freely gave, and ſent by them for the rebuilding
+of the temple.
+ꝟ. 5. <i>Then roſe up the chief of the fathers of</i>
+<i>Judah and Benjamin</i>, &c.] Princes of theſe tribes,
+and heads of families in them, and of ſome other
+tribes too, though chiefly of theſe, as appears from
+#block b
+1 <i>Chron.</i> ix. 3. <i>and the prieſts and the Levites</i>;
+whoſe preſence was neceſſary both to direct in the
+building of the temple, and to animate to it, and
+to ſet the veſſels in their proper places; and par-
+ticularly to aſſiſt in the ſetting up of the altar, and
+to offer ſacrifices on it, which was the firſt thing
+done when come to <i>Jeruſalem</i>, ch. iii. 2, 3. <i>with</i>
+<i>all</i> them <i>whoſe ſpirit God raiſed to go up, to build</i>
+<i>the houſe of the Lord which is in Jeruſalem</i>; God
+who <i>works</i> in men <i>both to will and to do</i>, wrought
+powerfully by his Spirit on their hearts, inclined
+their minds, and made them willing to go up, and
+ſet about this work; and ſuch a divine, powerful,
+and efficacious operation upon them, was neceſſary
+to engage them in it, ſince the embaraſſments,
+difficulties, diſcouragements and objections were
+many: ſome of them were well ſettled, and had
+contracted a pleaſing acquaintance with many of
+their neighbours, and indeed to moſt of them it
+was their native place; and as for <i>Judea</i> and <i>Jeruſa-</i>
+<i>lem</i>, they knew nothing of, but what their fathers
+had told them; the way to it unknown, long and
+dangerous, at leaſt fatiguing and troubleſome to
+their wives and children; and <i>Judea</i> and <i>Jeruſalem</i>
+deſolate and in ruins, and in the hands of enemies,
+from whom they had reaſon to expect trouble.
+ꝟ. 6. <i>And all they that</i> were <i>about them</i>, &c.]
+Their neighbours, the <i>Chaldeans: ſtrengthened their</i>
+<i>hands with veſſels of ſilver, with gold, with goods</i>,
+<i>and with beaſts, and with precious things</i>; which
+they either did of themſelves at their own motion,
+or by the direction and example of <i>Cyrus</i>, ꝟ. 4.
+and perhaps many of them to ingratiate themſelves
+into the favour of their new monarch: <i>beſides all</i>
+<i>that</i> was <i>willingly offered</i>: by the rich <i>Jews</i>, who
+thought fit, at leaſt for the preſent, to remain in
+<i>Babylon</i>.
+ꝟ. 7. <i>And Cyrus brought forth the veſſels of the</i>
+<i>houſe of the Lord</i>, &c.] Or ordered them to be
+brought forth: <i>which Nebuchadnezzar had brought</i>
+<i>forth out of Jeruſalem</i>; out of the temple there,
+when he took it and burnt it: <i>and had put them</i>
+<i>in the houſe of his gods</i>; in the temple of <i>Belus</i> at
+<i>Babylon</i>, ſee 2 <i>Chron.</i> xxxvi. 7. <i>Dan.</i> i. 2. and v.
+2, 3. by which means they were providentially pre-
+ſerved.
+ꝟ. 8. <i>Even theſe did Cyrus king of Perſia bring</i>
+<i>forth by the hand of Mithredath the treaſurer</i>, &c.]
+Or <i>Mithridates</i>, a name common with the <i>Perſians</i>,
+from their god <i>Mithras</i>, the ſun they worſhipped:
+<i>and numbered them unto Sheſhbazzar prince of Ju-</i>
+<i>dah</i>; delivered them by tale to him; who, accord-
+ing to the <i>Jewiſh Rabbins</i>, as <i>Jarchi</i> ſays, was <i>Da-</i>
+<i>niel</i>, who was ſo called, becauſe he ſtood in ſix tri-
+bulations; but it does not appear that <i>Daniel</i> went
+up to <i>Jeruſalem</i> with the captivity, as this man
+did, but remained at <i>Babylon</i>; rather, with <i>Aben</i>
+<i>Ezra</i>, it is beſt by him to underſtand <i>Zerubbabel</i>,
+who did go up, and was the prince of <i>Judah</i>; and
+<i>Cyrus</i> in his letter{q} to the governors of <i>Syria</i>, ex-
+preſsly ſays, that he delivered the veſſels to <i>Zerub-</i>
+<i>babel</i>, the prince of the <i>Jews</i>. He had two names,
+<i>Sheſhbazzar</i>, which ſignifies he rejoiced in tribu-
+lation, and <i>Zerubbabel</i>, which ſignifies either the
+ſeed of <i>Babylon</i>, being born there, or diſperſed, or
+a ſtranger there, as others.
+ꝟ. 9. <i>And this</i> is <i>the number of them</i>, &c.] Of
+the veſſels delivered, as follows: 30 <i>chargers of</i>
+<i>gold</i>, 1000 <i>chargers of ſilver</i>; theſe, according to
+<i>Ben Melech</i>, were veſſels in which water was put to
+#catch waſh
+#sig 5
+#notes
+l | Clio, ſive, l. 1. c. 130. So Salluſt, Bell. Catalin. p. 2.
+m | Cyropædia, l. 1. in principio.
+n | L. 8. c. 48.
+o | Antiq. l. 11. c. 1. §. 1, 2.
+p | Abulpharag. Hiſt. Dynaſt. dyn. 5. p. 82.
+q | Apud Joſeph. Antiq. l. 11. c. 1. §. 3.
+
+#page 99 f105
+#head Ch. ii. ꝟ. 1—43. <i>E Z R A.</i> 99
+#block a
+waſh hands in; but rather they were, as <i>Aben</i>
+<i>Ezra</i> obſerves from the <i>Jeruſalem Talmud</i>{r}, veſ-
+ſels in which they gathered the blood of lambs and
+bullocks ſlain for ſacrifices: 29 <i>knives</i>; which be-
+cauſe the handles of them were of gold or ſilver,
+were valuable, and might be very large knives,
+and what the prieſts uſed in ſlaying and cutting up
+the ſacrifices.
+ꝟ. 10. <i>Thirty baſons of gold</i>, &c.] Cups or diſhes
+with covers, as the word ſeems to ſignify; but,
+according to <i>Jarchi</i> and <i>Aben Ezra</i>, they were veſ-
+ſels in which the blood of ſacrifices was received,
+and out of which it was ſprinkled on the altar:
+<i>ſilver baſons of a ſecond ſort</i> 410; perhaps leſſer
+than the other, however not ſo valuable, being of
+ſilver; in the <i>apocryphal Ezra</i>, ch. ii. 13. the num-
+ber is 2410; and in the letter of <i>Cyrus</i>, before re-
+#block b
+ferred to, it is 2400: <i>and other veſſels</i> 1000; which
+are not particularly mentioned; <i>Junius</i> and <i>Tre-</i>
+<i>mellius</i> render the words, <i>other veſſels by thouſands</i>,
+there being near 3000 that are not deſcribed.
+ꝟ. 11. <i>All the veſſels of gold, and of ſilver, were</i>
+5400, &c.] Thoſe that are mentioned make no
+more than 2499, which <i>Aben Ezra</i> thinks were the
+larger veſſels; but this general ſum takes in great
+and ſmall, as in 2 <i>Chron.</i> xxxvi. 18. in the letter
+of <i>Cyrus</i>, before mentioned, theſe veſſels are more
+particularly deſcribed, and their ſeveral numbers
+given, which together amount to the exact num-
+ber in the text 5400; the <i>apochryphal Ezra</i> makes
+them 5469: <i>all</i> theſe <i>did Sheſhbazzar bring up with</i>
+them of <i>the captivity, that were brought up from</i>
+<i>Babylon unto Jeruſalem</i>; of whom there is a large
+and particular account in the following chapter.
+#block h
+C H A P. II.
+#block a
+#dropcap T
+THIS chapter contains a liſt of thoſe that
+went up from <i>Babylon</i> to <i>Jeruſalem</i>, of their
+leaders, their chief men, princes and prieſts, ꝟ. 1,
+2. of the people deſcribed by their families, towns
+and cities, and number of perſons, ꝟ. 3—35. of
+the prieſts, <i>Levites</i>, and <i>Nethinim</i>, ꝟ. 36—58. and
+of thoſe that could not make out their genealogy,
+people and prieſts, ꝟ. 59—63. and then the ſum
+total of the whole congregation is given, ꝟ. 64.
+beſides men and maid-ſervants, ſinging men and
+women, and cattle of divers ſorts, ꝟ. 65—67.
+and the chapter is cloſed with an account of the
+free-will-offerings of the principal men towards
+the building of the temple, and of the ſettlement
+of the people in their reſpective cities, ꝟ. 68, 69,
+70.
+ꝟ. 1. <i>Now theſe</i> are <i>the children of the province</i>,
+&c.] Either of the province of <i>Babylon</i>, as <i>Aben</i>
+<i>Ezra</i>, where they were either born, or had dwelt
+for many years; or elſe rather, according to <i>Jar-</i>
+<i>chi</i>, of the province of <i>Judea</i>, as it is called, ch.
+v. 8. once a flouriſhing kingdom, but reduced to
+a province of the <i>Babylonian</i> monarchy, now in the
+hands of the <i>Medes</i> and <i>Perſians</i>, of which pro-
+vince they and their fathers originally were: <i>that</i>
+<i>went out of the captivity, of thoſe which had been</i>
+<i>carried away, whom Nebuchadnezzar king of Baby-</i>
+<i>lon had carried away unto Babylon</i>; who either in
+perſon, or in their parents, were carried captive by
+him, and who were the tribes of <i>Judah</i> and <i>Ben-</i>
+<i>jamin</i>; and they are only mentioned, becauſe they
+were the principal that returned, though there were
+ſome of the other tribes that alſo came up with
+them: <i>and came again unto Jeruſalem and Judah</i>,
+<i>every one unto his city</i>; that he dwelt in before, or
+was now aſſigned to him by lot, ſee <i>Neh.</i> xi. 1,
+&c.
+ꝟ. 2. <i>Which came with Zerubbabel</i>, &c.] The
+head of them, the prince of <i>Judah</i>; and the chief
+that came with him, are the 10 following; <i>Jeſhua</i>,
+<i>Nehemiah</i>, <i>Seraiah</i>, <i>Reelaiah</i>, <i>Mordecai</i>, <i>Bilſhan</i>,
+<i>Miſpar</i>, <i>Bigvai</i>, <i>Rehum</i>, <i>Baanah</i>; the firſt of theſe
+<i>Jeſhua</i>, was <i>Joſhua</i> the high-prieſt, the ſon of <i>Jo-</i>
+<i>ſedeck</i>, <i>Hagg.</i> i. 1. Dr. <i>Lightfoot</i>{s} thinks, that
+<i>Nehemiah</i> is the ſame, whoſe name the following
+book bears; and that <i>Mordecai</i> is he who was uncle
+to <i>Eſther</i>, ſo <i>Aben Ezra</i>; but if ſo, they muſt both
+#block b
+return again; for that <i>Nehemiah</i> came to <i>Jeruſa-</i>
+<i>lem</i> in the 20th year of <i>Artaxerxes</i>, <i>Neh.</i> i. 1. and
+that <i>Mordecai</i> brought up his niece in the city of
+<i>Shuſhan</i>, in the times of <i>Ahaſuerus</i>, is certain; and
+this with reſpect to both, is denied by others{t},
+who take them to be different men of the ſame
+name; and the ſame writer is of opinion, that <i>Se-</i>
+<i>raiah</i>, and who is called <i>Azariah</i>, <i>Neh.</i> vii. 7. is
+the ſame with <i>Ezra</i>, who therefore muſt, and did
+return, ſince he went up to <i>Jeruſalem</i> in the 7th
+year of <i>Artaxerxes</i>, ch. vii. 1, 7, 8. as for the
+others, we know nothing more of them than their
+names: <i>the number of the men of the people of Iſ-</i>
+<i>rael</i>; either of the principal of them before named,
+or of the common people, which next follows.
+ꝟ. 3. <i>The children of Paroſh</i>, 2172.] From
+hence, to the end of ꝟ. 35. a liſt is given of the
+captives that returned, deſcribed by the families they
+were of, their anceſtors from whence they ſprung,
+or the towns and cities to which they originally be-
+longed, and by their numbers; otherwiſe nothing
+more of them is known.
+ꝟ. 36. <i>The prieſts</i>, &c.] An account of them
+is given in this, and the three following verſes, and
+only four families are mentioned, thoſe of <i>Jedaiah</i>,
+<i>Immer</i>, <i>Paſhur</i>, and <i>Harim</i>, and the number of
+them amounted to 4289; theſe, according to the
+<i>Jews</i>, were heads of four courſes, which were all
+that returned from <i>Babylon</i>{u}.
+ꝟ. 40. <i>The Levites</i>, &c.] Singers and porters,
+who are reckoned in this, and the two following
+verſes, whoſe numbers were no more than 341;
+whereas in the times of <i>David</i>, they were 38,000,
+1 <i>Chron.</i> xxiii. 3.
+ꝟ. 43. <i>The Nethinims</i>, &c.] Suppoſed by <i>Aben</i>
+<i>Ezra</i> and <i>Jarchi</i> to be the <i>Gibeonites</i>, who were
+<i>given</i> by <i>Joſhua</i>, as the word <i>Nethinim</i> ſignifies, to
+the congregation, to be hewers of wood and drawers
+of water; but rather were thoſe that were given by
+<i>David</i> to aſſiſt the <i>Levites</i>; of theſe is an account
+from hence to the end of ꝟ. 58, together with
+thoſe who deſcended from <i>Solomon</i>’s ſervants, who
+ſeem to be the remains of the <i>Canaanites</i> in the
+land, whom <i>Solomon</i> made bond-ſervants of, 1 <i>Kings</i>
+ix. 20, 21. 2 <i>Chron.</i> ii. 17. who, and their poſte-
+rity, became proſelytes; or thoſe ſprung from men
+that were domeſtic ſervants of <i>Solomon</i>’s, and va-
+lued themſelves on that account; the number of
+#catch the
+#notes
+r | T. Hieroſ. Yoma, fol. 41. 1:
+s | Works, vol. 1. p. 137. So Broughton, Works, p. 258.
+t | Vid. Rainold. de libr. Apocryph. Prælect. 111, 117, 148.
+u | T. Hieroſ. Taanioth, fol. 68. 1.
+
+#page 100 f106
+#head 100 <i>E Z R A.</i> Ch. ii. ꝟ. 59—69.
+#block a
+the <i>Nethinim</i>, and theſe together, were three hun-
+dred ninety and two.
+ꝟ. 59. <i>And theſe were they that went up from</i>
+<i>Tel-melah, Tel-harſa</i>, &c.] Places in the land of
+<i>Babylon</i>, ſee <i>Iſ.</i> xxxvii. 12. <i>Ezek.</i> iii. 15. <i>Cherub</i>,
+<i>Addan</i>, and <i>Immer, but they could not ſhew their fa-</i>
+<i>ther’s houſe, and their ſeed, whether they</i> were <i>of Iſ-</i>
+<i>rael</i>; theſe were ſuch that profeſſed the <i>Jewiſh</i> re-
+ligion, and went for <i>Jews</i> in <i>Babylon</i>, but could
+not trace their pedigree, and tell what family they
+were of, who their anceſtors, and where they had
+lived in <i>Judea</i>; they had loſt their genealogical
+tables, if they ever had any, and could not make
+it out, whether their parents were <i>Iſraelites</i>, or pro-
+ſelyted <i>Gentiles</i>; or they were ſuch who had been
+expoſed, and taken out of the ſtreets, and their
+parents unknown.
+ꝟ. 60. <i>The children of Delaiah, Tobiah</i>, and <i>Ne-</i>
+<i>koda</i>, 652.] Theſe, though their immediate pa-
+rents, were known, yet by their being mentioned
+here, it ſeems as if they could not carry their ge-
+nealogy farther, and make it clearly appear what
+was the houſe of their fathers, or what their fa-
+mily.
+ꝟ. 61. <i>And of the children of the prieſts</i>, &c.] Who
+could not make out their pedigree, for thoſe that
+could are mentioned before: <i>the children of Ha-</i>
+<i>baiah, the children of Koz, the children of Barzillai</i>;
+how the latter came by this name, follows: <i>which</i>
+<i>took a wife of the daughters of Barzillai the Gileadite</i>,
+<i>and was called after their name</i>; this man married
+a woman that deſcended from the famous <i>Barzillai</i>
+the <i>Gileadite</i>, in the times of <i>David</i>; and the prieſt-
+hood being in diſuſe, and mean, and deſpicable in
+<i>Babylon</i>, he choſe to take the name of his wife’s
+family, and paſs for a deſcendant from that, and
+perhaps deſtroyed, or at leaſt neglected to take care
+of the genealogy of his own family.
+ꝟ. 62. <i>Theſe ſought their regiſter</i> among <i>thoſe that</i>
+<i>were reckoned by genealogy</i>, &c.] To find their
+names written and regiſtered there; for the <i>Jews</i>
+kept public regiſters of their prieſts, their deſcent,
+marriages, and offspring, that it might be known
+who were fit, and who not, to officiate as ſuch:
+<i>but they were not found</i>; their names were not there,
+nor any account taken of them: <i>therefore were they</i>,
+<i>as polluted, put from the prieſthood</i>; were not ſuf-
+fered to attend at the altar, and offer ſacrifice, and
+enjoy the privileges belonging to that office.
+ꝟ. 63. <i>And the Tirſhatha ſaid unto them</i>, &c.]
+By whom <i>Jarchi</i> underſtands <i>Nehemiah</i>, and ob-
+ſerves, that their <i>Rabbins</i> ſay, he was ſo called,
+becauſe the wiſe men allowed him to drink the
+wine of the <i>Gentiles</i>, he being cup-bearer to the
+king; but <i>Aben Ezra</i>, with greater probability,
+takes it to be a name of honour and grandeur
+in the <i>Chaldee</i> language, as a prince or governor;
+and no doubt <i>Zerubbabel</i> is meant, the prince of
+the <i>Jews</i>, the ſame with <i>Sheſhbazzar</i>, ch. i. 8. ac-
+cording to <i>Guſſetius</i>{w}, this office was the ſame with
+that of the king’s commiſſary in a province, dele-
+gated to carry his orders, make them known, and
+ſee them put in execution; and that this name
+<i>Tirſhatha</i>, is the ſame with <i>Tithrauſtes</i> in <i>Ælian</i>{x};
+but that ſeems to be not the title of an office, but
+the perſonal name of a man that was a chiliarch:
+<i>that they ſhould not eat of the moſt holy things</i>; as
+of the ſhew-bread, and thoſe parts of the ſin-offer-
+#block b
+ings, and of the peace-offerings and meat-offerings,
+which belonged to the prieſts, which the governor
+forbid theſe to eat of, who were rejected from the
+prieſthood: <i>till there ſtood up a prieſt with Urim and</i>
+<i>Thummim</i>; as yet there was not any prieſt that
+had them; they were not to be found at the return
+from <i>Babylon</i>; the governor might hope they would
+be found, and a prieſt appear clothed with them,
+when it might be enquired of the Lord by them,
+whether ſuch prieſts, before deſcribed, might eat
+of the holy things or no; but ſince the <i>Jews</i>{y}
+acknowledge, that theſe were one of the five things
+wanting in the ſecond temple; it is all one, as the
+<i>Talmudiſts</i>{z} expreſs it, as if it had been ſaid, until
+the dead riſe, or the Meſſiah comes; and who is
+come, the true high-prieſt, and with whom are the
+true <i>Urim</i> and <i>Thummim</i>, lights and perfections to
+the higheſt degree, being full of grace and truth;
+of the <i>Urim</i> and <i>Thummim</i>, ſee the note on <i>Exod.</i>
+xxviii. 30.
+ꝟ. 64. <i>The whole congregation together</i>, was
+42,360.] But the ſums before given make no
+more, with <i>Zerubbabel</i>, and the 10 principal men,
+than 29,829, ſo that there are more than 12,000
+wanting; wherefore in anſwer to the queſtion,
+where are the 12,000? the <i>Jews</i> ſay in their chro-
+nology{a}, theſe are they of the other tribes, who
+ſet up the altar on its baſes, and gave money to
+the maſons, <i>&c.</i> ch. iii. 1, 3, 7. this was a much
+larger number than were carried captive; ſee
+2 <i>Kings</i> xxiv. 14, 15. <i>Jer.</i> lii. 28, 29, 30. but not
+to be compared with the number that came out
+of <i>Egypt</i>, <i>Exod.</i> xii. 37. An <i>Arabic</i> writer{b} makes
+them 50,000, but wrongly.
+ꝟ. 65. <i>Beſides their ſervants and their maids, of</i>
+<i>whom</i> there were 7337, &c.] This ſhows, that the
+greater part of thoſe that returned were of the
+poorer ſort, ſince there were ſo few ſervants that be-
+longed unto them; theſe came not into the above
+account: <i>and</i> there were <i>among them</i> 200 <i>ſinging</i>
+<i>men, and ſinging women</i>; among the ſervants, who
+were kept by perſons of figure for their pleaſure and
+recreation; ſee <i>Eccl.</i> ii. 8. for that theſe were ſuch
+as were employed in ſacred ſervice, is not ſo clear,
+eſpecially the latter, though ſome conclude it from
+1 <i>Chron.</i> xxv. 5, 6. but rather they were ſuch as
+were employed at marriages, feſtivals, and fune-
+rals; though <i>Jarchi</i> thinks they were employed by
+the returning captives, to make them chearful as
+they travelled along, ſee <i>Iſ.</i> lv. 12.
+ꝟ. 66, 67. <i>Their horſes</i> were 736, <i>their mules</i>
+245, <i>their camels</i> 435, <i>their aſſes</i> 6720.] So that
+the far greateſt part of them muſt walk on foot,
+ſince theſe can be thought to be little more than
+ſufficient to carry their goods or baggage; ſome
+copies of the <i>Vulgate Latin</i> read 636 horſes{c}.
+ꝟ. 68. <i>And</i> ſome <i>of the chief of the fathers, when</i>
+<i>they came to the houſe of the Lord that</i> is <i>at Jeruſa-</i>
+<i>lem</i>, &c.] That is, when they came to the place
+where it formerly ſtood, and where were ſtill the
+ruins of it: <i>offered freely for the houſe of God, to</i>
+<i>ſet it up in its place</i>; to rebuild it upon the ſpot
+where it formerly ſtood; this they did beſides the
+free-will-offerings they brought with them from
+<i>Babylon</i>.
+ꝟ. 69. <i>They gave after their ability unto the trea-</i>
+<i>ſure of the work</i>, 61,000 <i>drams of gold</i>, &c.] Theſe
+<i>Darcemons</i> or <i>Darics</i> were a <i>Perſian</i> coin; one of
+#catch which,
+#sig 5
+#notes
+w | Ebr. Comment. p. 809.
+x | Var. Hiſt. l. 1. c. 21. Vid. Corn. Nep. vit. Conon. l. 9. c. 3.
+y | T. Bab. Yoma, fol. 21. 2.
+z | T. Bab. Sotah, fol. 48. 2. & Gloſſ. in Kidduſhin, fol. 60. 2.
+a | Seder Olam Rabba, c. 29. p. 86.
+b | Abulpharag. Hiſt. Dynaſt. dyn. 5. p. 82.
+c | Ed. of Sixtus V. and the Lovain in James’s Contrariety of Popiſh bibles, p. 295.
+
+#page 101 f107
+#head Ch. iii. ꝟ. 1—6. <i>E Z R A.</i> 101
+#block a
+which, according to <i>Brerewood</i>{k}, was of the va-
+lue of fifteen ſhillings of our money, and ſo this
+quantity of them amounted to 45,750 pounds; but
+according to biſhop <i>Cumberland</i>{l} they were of the va-
+lue of twenty ſhillings and four pence of our money,
+and ſo came to upwards of 61,000 pounds; theſe
+every one, according to his ability, put into the
+common ſtock or treaſury for the work of building
+the temple; the <i>Vulgate Latin</i>{m} reads 40,000: <i>and</i>
+5000 <i>pound of ſilver</i>; and an <i>Hebrew mina</i>, or
+pound, being of our money ſeven pounds, ten ſhil-
+lings, according to <i>Brerewood</i>{n}, amounted to
+31,250 pounds; but others{o} reckoning a dram of
+gold at 10 ſhillings, and a mina or pound of ſil-
+#block b
+ver at 9 pounds, make the whole to amount only
+to 75,500 pounds of our money: <i>and</i> 100 <i>prieſts</i>
+<i>garments</i>; which as they were laid up among trea-
+ſures, ſo were neceſſary for the ſervice of the tem-
+ple.
+ꝟ. 70. <i>So the prieſts and the Levites, and ſome of</i>
+<i>the people, and the ſingers, and the Nethinim, dwelt</i>
+<i>in their cities</i>, &c.] Which were aſſigned to them
+out of the ſeveral tribes, and in which they or their
+forefathers had dwelt before the captivity: <i>and all</i>
+<i>Iſrael in their cities</i>; as thoſe of the tribes of <i>Ju-</i>
+<i>dah</i> and <i>Benjamin</i>, ſo of the other ten, as many as
+returned and joined thoſe who were left in the
+land.
+#block h
+C H A P. III.
+#block a
+#dropcap T
+THIS chapter relates how that the people of
+<i>Iſrael</i> returned from captivity, gathered to
+<i>Jeruſalem</i>, and ſet up the altar, where ſacrifices were
+offered, ꝟ. 1, 2, 3. and kept the feaſt of taberna-
+cles, and offered the ſacrifices of that, beſides the
+daily ſacrifice, and of other feſtivals; and contri-
+buted to the workmen that prepared for the build-
+ing of the temple, ꝟ. 4—7. and began it by lay-
+ing the foundation of it; which to ſome was mat-
+ter of joy, to others of grief, on different accounts,
+ꝟ. 8—13.
+ꝟ. 1. <i>And when the ſeventh month was come</i>,
+&c.] The month <i>Tiſri</i>, which anſwers to part of
+<i>September</i> and <i>October</i>; or when it <i>was approaching</i>{p},
+for before it was actually come ſome following
+things were done, the people met, and an altar
+was built; for on the firſt day of it ſacrifices were
+offered, ꝟ. 6. <i>and the children of Iſrael</i> were <i>in the</i>
+<i>cities</i>; their reſpective cities, ſettling their domeſtic
+affairs: <i>the people gathered themſelves together as one</i>
+<i>man to Jeruſalem</i>; the thing was univerſal, and
+done with as much diſpatch, as if only one man
+was concerned; and it ſeems to denote as if they
+were under a divine impulſe, and came together,
+without any conſultation, or knowledge of each
+other’s deſigns, and without ſummons.
+ꝟ. 2. <i>Then ſtood up Jeſhua the ſon of Jozadak</i>,
+&c.] Who was the high-prieſt, and the proper per-
+ſon to give the lead in the following work: <i>and his</i>
+<i>brethren the prieſts</i>; the common prieſts, very fit
+to join him, and aſſiſt him in it: <i>and Zerubbabel</i>,
+<i>the ſon of Shealtiel</i>; the prince and governor of <i>Ju-</i>
+<i>dah</i>, whoſe preſence was neceſſary to give counte-
+nance to the work, and animate to it: <i>and his bre-</i>
+<i>thren</i>; the princes and heads of the people, parti-
+cularly thoſe mentioned ch. ii. 2. <i>and builded the al-</i>
+<i>tar of the God of Iſrael</i>; the altar of burnt-
+offering, gave orders for the building of it, and di-
+rections about it: <i>to offer burnt-offerings thereon, as</i>
+<i>it is written in the law of Moſes the man of God</i>; or
+prophet of God, as the <i>Syriac</i> verſion; ſee <i>Lev.</i>
+i. 1—17.
+ꝟ. 3. <i>And they ſet the altar upon his baſes</i>, &c.]
+Which might remain of the old altar; or the
+meaning is, that it was fixed and ſettled on the
+ſame ſpot where it ſtood before: <i>for fear</i> was <i>upon</i>
+<i>them, becauſe of the people of thoſe countries</i>; and
+therefore they haſtened to erect an altar, and offer
+#block b
+ſacrifices to the Lord, in hope that he would ap-
+pear for them, and help them againſt their ene-
+mies; or rather, as ſome render the words{q}, <i>tho’</i>
+<i>fear was upon them</i>, &c. yet they were not deter-
+red from the work, worſhip, and ſervice of God:
+<i>and they offered burnt-offerings unto the Lord</i>, even
+<i>burnt-offerings, morning and evening</i>; the daily ſa-
+crifice, as directed to <i>Exod.</i> xxix. 38, 39.
+ꝟ. 4. <i>They kept alſo the feaſt of tabernacles, as it</i>
+<i>is written</i>, &c.] According to the rules preſcribed
+for the obſervation of it in <i>Lev.</i> xxiii. 34—42. this
+began on the 15th day of the ſeventh month: <i>and</i>
+<i>offered the daily burnt-offerings by number, according</i>
+<i>to the cuſtom, as the duty of every day required</i>; for
+on all the eight days of the feaſt, there was a cer-
+tain number of ſacrifices fixed for every day; and
+exactly according to the law concerning them did
+they offer them at this time; ſee <i>Numb.</i> xxix.
+12——38.
+ꝟ. 5. <i>And afterwards</i> offered <i>the continual burnt-</i>
+<i>offering</i>, &c.] Not after the feaſt of tabernacles,
+as if they then began to offer the daily ſacrifice; for
+that they did as ſoon as the altar was ſet up, and
+on the firſt day of the month, ꝟ. 3, 6. rather the
+ſenſe is, that after the daily burnt-offering of the
+morning, they offered the other ſacrifices peculiar
+to the ſeveral days of the feaſt of tabernacles; they
+never neglected that, yea always began with it; all
+the reſt were after it, and ſo on other feſtivals:
+<i>both of the new moons, and of all the ſet feaſts of the</i>
+<i>Lord that</i> were <i>conſecrated</i>; to the ſervice of the
+Lord, and the honour of his name, as every firſt
+day of the month, and every other appointed feſti-
+val, they offered the ſacrifices appropriate to each;
+but not to the neglect of that ſacrifice, and always
+after it: <i>and of every one that willingly offered a free-</i>
+<i>will offering unto the Lord</i>; theſe they were careful
+alſo to offer in their proper time.
+ꝟ. 6. <i>From the firſt of the ſeventh month began</i>
+<i>they to offer burnt-offerings unto the Lord</i>, &c.] And
+which day was not only a new moon, but a grand
+feſtival, the feaſt of blowing of trumpets, <i>Lev.</i>
+xxiii. 24, 25. and no doubt but they obſerved the
+10th day of this month, with all the rites of it,
+which was the day of atonement, <i>Lev.</i> xxiii.
+27—32. <i>but the foundation of the temple of the Lord</i>
+<i>was not yet laid</i>; they began firſt with ſacrifices,
+that having thereby given thanks to God for their
+return to their own land, and for all the benefits
+#catch they
+#sig Vol. III. N°. 4. D d
+#notes
+k | De pret. & ponder. vet. num. ch. iii. v.
+l | Scripture-Weights & Meaſures, ch. 4. p. 115.
+m | Sixtus V. Lovains & MSS. in James ut ſupra.
+n | Ut ſupra, c. iv. v.
+o | Univerſal Hiſtory, Vol. 10. p. 183. marg.
+p | {he:ויגע} cum appropinquaret, Piſcator.
+q | {he:כי} quamvis, Junius & Tremellius, Piſcator, Patrick.
+
+#page 102 f108
+#head 102 EZRA. Ch. iii. ꝟ. 7—12.
+#block a
+they enjoyed, and made atonement for their ſins in
+a typical way, they might be the more prepared and
+fit for the work of building the temple; or, <i>tho’</i>
+<i>the foundation</i> of it was not laid{z}, yet they offered
+the above ſacrifices.
+ꝟ. 7. <i>They gave money alſo to the maſons, and to</i>
+<i>the carpenters</i>, &c.] To buy ſtone and timber with
+for the building of the temple: <i>and meat and drink</i>
+<i>and oil unto them of Zidon, and to them of Tyre</i>;
+which were more agreeable to them than money,
+becauſe there was not plenty of ſuch things in their
+country, as in the land of <i>Iſrael: to bring cedar-</i>
+<i>trees from Lebanon to the ſea of Joppa</i>; as they did
+at the firſt building of the temple by <i>Solomon</i>; they
+cut down cedars at <i>Lebanon</i>, which belonged to
+them, and ſent them by ſea to <i>Joppa</i>, the neareſt
+ſea-port to <i>Jeruſalem</i>, about 40 miles from it; ſee
+2 <i>Chron.</i> ii. 16. <i>according to the grant that they had</i>
+<i>of Cyrus king of Perſia</i>; for <i>Tyre</i> and <i>Zidon</i> being
+under his dominion as well as <i>Judea</i>, he not only
+gave leave to the <i>Jews</i> to get cedar-wood from <i>Le-</i>
+<i>banon</i>, but gave orders to the <i>Zidonians</i> and <i>Ty-</i>
+<i>rians</i> to furniſh them with it, paying a valuable
+conſideration for it; and ſo ſome{a} render the word,
+<i>according to the commandment of Cyrus.</i>
+ꝟ. 8. <i>Now in the ſecond year of their coming unto</i>
+<i>the houſe of God at Jeruſalem</i>, &c.] The place
+where it formerly ſtood; the <i>Jews</i> ſeem to have ſet
+out from <i>Babylon</i>, in the ſpring of the preceding
+year, as it was now of this; which to <i>Jeruſalem</i>
+was a journey of about four months, as <i>Ezra</i> per-
+formed it, ch. vii. 9. but might take up longer
+time for ſuch a body of people to do it in, being
+larger than that with him; wherefore after they
+had viſited their reſpective cities, and ſettled their
+affairs there, they came to <i>Jeruſalem</i> on the 7th
+month, or <i>September</i>, and kept the feaſt of <i>Taber-</i>
+<i>nacles</i>, and then they returned to their cities again,
+the winter ſeaſon being an improper time to begin
+the building of the temple; having given money to
+workmen to purchaſe materials with, and no doubt
+left a ſufficient number to clear away the rubbiſh,
+and get things ready by the returning ſpring to ſet
+about the work: <i>in the ſecond month</i>; the month
+<i>Ijar</i>, as <i>Jarchi</i> obſerves, anſwering to part of <i>April</i>
+and <i>May</i>, having, as may be ſuppoſed, kept the
+paſſover the month before: <i>began Zerubbabel, the</i>
+<i>ſon of Shealtiel, and Jeſhua the ſon of Jozadak</i>; the
+prince, and the high prieſt: <i>and the remnant of their</i>
+<i>brethren, the prieſts and Levites, and all they that</i>
+<i>were come out of the captivity unto Jeruſalem</i>; whoſe
+names and numbers are given in the preceding
+chapter: <i>and appointed the Levites from</i> 20 <i>years</i>
+<i>old and upwards, to ſet forward the work of the houſe</i>
+<i>of the Lord</i>; to put men to work upon it, and di-
+rect them what to do, and urge them to attend
+cloſely to it; ever ſince <i>David</i>’s time the <i>Levites</i>
+were employed at 20 years of age, when before not
+till 30, or 25; ſee 1 <i>Chron.</i> xxiii. 24.
+ꝟ. 9. <i>Then ſtood Jeſhua</i>, with <i>his ſons</i>, &c.] Not
+<i>Jeſhua</i> the high-prieſt before-mentioned, but <i>Je-</i>
+<i>ſhua</i> the <i>Levite</i>, ch. ii. 40. <i>and his brethren, Kad-</i>
+<i>miel and his ſons, the ſons of Judah together</i>; the
+ſame with <i>Hodaviah</i>, ch. ii. 40. <i>to ſet forward the</i>
+<i>workmen in the houſe of God</i>; to give them orders to
+begin and lay the foundation, and haſten and ani-
+mate them to it: <i>the ſons of Henadad</i> with <i>their ſons</i>
+<i>and their brethren the Levites</i>; two of this man’s
+ſons are mentioned in <i>Neh.</i> iii. 18, 24. and x. 9.
+ꝟ. 10. <i>And when the builders laid the foundation</i>
+#block b
+<i>of the temple of the Lord</i>, &c.] The maſons, whoſe
+work it was, ꝟ. 7. <i>they ſet the prieſts in their appa-</i>
+<i>rel with trumpets</i>; theſe were ſet in a proper place
+by the prince and the high-prieſt, in their prieſtly
+garments, with trumpets in their hands to blow
+with, as the foundation was laying: <i>and the Levites</i>
+<i>the ſons of Aſaph, with cymbals to praiſe the Lord</i>,
+<i>after the ordinance of David king of Iſrael</i>; theſe
+were inſtruments of braſs, and made a tinkling
+ſound, and were by the order of <i>David</i>; and the
+perſons that made uſe of them; and the ſongs of
+praiſe they were played upon unto; all by his ap-
+pointment, as well as harps and pſalteries, which
+might now be uſed, though not expreſſed; ſee
+1 <i>Chron.</i> xv. 16. and xxv. 1. So the <i>Meſſe-</i>
+<i>nians</i>, when the walls of their city were raiſed by
+<i>Epaminondas</i>, and their houſes and temples erected,
+attended it with ſacrifices and prayer, and with pi-
+ping and ſinging{b}.
+ꝟ. 11. <i>And they ſang together by courſe</i>, &c.]
+They ſang by turns in reſponſes, and anſwered one
+another, as the word ſignifies; when one company
+had performed their part, another took theirs:
+<i>in praiſing and giving thanks to the Lord</i>; for re-
+turning them to their own land, and giving them
+opportunity, ability, and will, to ſet about the re-
+building of the temple of the Lord, and reſtoring
+the pure worſhip of God: <i>becauſe</i> he <i>is good, for his</i>
+<i>mercy endureth for ever towards Iſrael</i>; which words
+are often repeated in <i>Pſ.</i> cxxxvi. and which might
+be the pſalm the <i>Levites</i> now ſung by reſponſes:
+<i>and all the people ſhouted with a great ſhout when they</i>
+<i>praiſed the Lord</i>; to expreſs their joy, in the beſt
+manner they could, on this ſolemn occaſion: <i>be-</i>
+<i>cauſe the foundation of the houſe of the Lord was</i>
+<i>laid</i>; which gave them hope the temple in due
+time would be rebuilt, and the ſervice of it re-
+ſtored; ſee <i>Job</i> xxxviii. 6, 7.
+ꝟ. 12. <i>But many of the prieſts and Levites, and</i>
+<i>chief of the fathers, who were antient men</i>, &c.]
+Seventy or eighty years of age: <i>that had ſeen the</i>
+<i>firſt houſe</i>; the temple built by <i>Solomon</i>, as they
+very well might, ſince then it had been deſtroyed
+but 52 years; for the 70 years captivity are to
+be reckoned from the 4th of <i>Jehoiakim</i> when it be-
+gan, and which was 18 years before the deſtruction
+of the temple; the beginning of the next clauſe,
+<i>when in the foundation</i>, according to the <i>Hebrew</i>
+accents, is to be connected with this, <i>that had ſeen</i>
+<i>the firſt houſe</i>; not when firſt founded, for that was
+500 years ago, but <i>in its foundation</i>; they ſaw it
+ſtanding upon its foundation, in all its glory, and ſo
+the <i>Septuagint</i> verſion; and we may read on, when
+<i>this houſe</i> was <i>before their eyes, wept with a loud</i>
+<i>voice</i>; ſeeing what it was like to be by the founda-
+tion now laid, and was in their ſight as nothing in
+compariſon of the former; ſee <i>Hagg.</i> ii. 3. but
+<i>Aben Ezra</i> connects this clauſe as we do, <i>when the</i>
+<i>foundation of this houſe was laid</i>; not but that the
+dimenſions of this houſe ſtrictly taken were as
+large as the former; ſee ch. vi. 3, 4. but not the
+courts and appendages to it; beſides what might
+affect them, there was no likelihood of its being
+ſo richly decorated with gold and ſilver as the for-
+mer temple, and many things would be wanting in
+it, as the <i>Urim</i> and <i>Thummim</i>, &c. <i>and many</i>
+<i>ſhouted aloud for joy</i>; of the younger ſort, who had
+never ſeen the grandeur of the firſt temple, and
+were highly delighted with the beginning of this,
+and the hope of ſeeing it finiſhed.
+#catch ꝟ.
+#notes
+z | Etſi, Michaelis.
+a | {he:כרשיון} juxta præceptum, Vatablus; juxta quod præceperat, V. L. So Ben Melech.
+b | Pauſan. Meſſenica, ſive l. 4. p. 368.
+
+#page 103 f109
+#head Ch. iv. ꝟ. 1—7. EZRA. 103
+#block a
+ꝟ. 13. <i>So that the people could not diſcern the</i>
+<i>noiſe of the ſhout of joy, from the noiſe of the weeping</i>
+<i>of the people</i>, &c.] That is, not clearly and diſtinct-
+ly, they were ſo mixed and confounded together,
+and made ſuch a jarring and diſcord: <i>for the people</i>
+<i>ſhouted with a loud ſhout, and the noiſe was heard</i>
+<i>afar off</i>; the ſhouting being of young people,
+whoſe voice was ſtrongeſt, and they the moſt nu-
+#block b
+merous, the noiſe of ſhouting prevailed over the
+noiſe of weeping; and it was heard farther, and at a
+diſtance appeared more diſtinctly to be the noiſe of
+ſhouting, that of weeping not reaching ſo far;
+though <i>Jarchi</i> is of opinion, that the noiſe of weep-
+ing was heard farther than the noiſe of ſhouting,
+which is not likely.
+#block h
+C H A P. IV.
+#block a
+#dropcap T
+THE contents of this chapter are the offer the
+<i>Samaritans</i> made to the <i>Jews</i>, to aſſiſt them
+in building the temple, which having refuſed, they
+gave them all the trouble they could, ꝟ. 1—6.
+and a letter of theirs to <i>Artaxerxes</i>, king of <i>Perſia</i>,
+full of accuſations of them, ꝟ. 7—16. and the
+anſwer of <i>Artaxerxes</i> to it, giving orders to com-
+mand the <i>Jews</i> to ceaſe building the temple, ꝟ.
+17——22. which orders were accordingly executed,
+and the work ceaſed till the 2d year of <i>Darius</i>, ꝟ.
+23, 24.
+ꝟ. 1. <i>Now when the adverſaries of Judah and</i>
+<i>Benjamin</i>, &c ] The <i>Samaritans</i>, as appears from
+ꝟ. 2, 10. <i>heard that the children of the captivity</i>;
+the <i>Jews</i>, who had been in captivity 70 years, and
+were juſt come out of it, and ſtill were not quite
+free, but under the juriſdiction and controul of the
+king of <i>Perſia: builded the temple unto the Lord God</i>
+<i>of Iſrael</i>; that they were going about it, and had
+laid the foundation of it, which might ſoon come to
+their ears, the diſtance not being very great. <i>Jo-</i>
+<i>ſephus</i>{c} ſays they heard the ſound of the trumpets,
+and came to know the meaning of it.
+ꝟ. 2. <i>Then they came to Zerrubbabel, and the chief</i>
+<i>of the fathers</i>, &c.] Theſe they addreſſed, as know-
+ing that if they could not prevail with them, they
+could never ſucceed in their deſign; and theſe were
+no doubt the principal of the <i>Samaritans</i> that ap-
+plied: <i>and ſaid unto them, let us build with you</i>;
+that is, the temple, they propoſed to join with
+them, and aſſiſt them in it; which propoſal at firſt
+ſight might ſeem very agreeable and welcome, and
+would have been ſo had they been ſincere, but they
+were not; they hoped by getting among them, to
+have ſown diſcord among them, and diſunited
+them; and ſo by theſe or other means to have re-
+tarded the building; or if it went forward, that
+they might have a claim to it as theirs, at leaſt as
+to ſet up their own idols in a part of it; the rea-
+ſons they gave follow: <i>for we ſeek your God as ye</i>
+<i>do</i>; which was falſe, for they did not worſhip him
+alone, but with idols, nor in the ſame manner as
+the <i>Jews</i> did: <i>and we do ſacrifice unto him</i>; but
+even that could not recommend them to the <i>Jews</i>,
+ſince they ought not to ſacrifice even to the Lord
+himſelf, but at <i>Jeruſalem</i>: there is a various read-
+ing here; the textual reading is, <i>we do not ſacrifice</i>;
+that is, to idols; the marginal reading is, <i>we ſa-</i>
+<i>crifice to him</i>, which we follow; <i>Aben Ezra</i> takes
+in both, perhaps moſt rightly: <i>we do not ſacri-</i>
+<i>fice</i> to any other, <i>but to him</i>; which was alſo
+falſe: <i>ſince the days of Eſarhaddon, king of Aſ-</i>
+<i>ſur, who brought us up hither</i>; to <i>Samaria</i>, from
+<i>Babylon</i>, and other places; ſee 2 <i>Kings</i> xvii.
+24.
+#block b
+ꝟ. 3. <i>But Zerubbabel, and Jeſhua, and the reſt of</i>
+<i>the chief of the fathers, ſaid unto them</i>, &c.] The
+prince and high-prieſt, and chief of the people:
+<i>you have nothing to do with us, to build an houſe to our</i>
+<i>God</i>; being neither of the ſame nation, nor of the
+ſame religion: <i>but we ourſelves together will build</i>
+<i>to the Lord God of Iſrael</i>; we and we only, who
+are together as one man, united in one body of
+people, and in the ſame religious ſentiments, being
+<i>Iſraelites</i>; we ſeparately, without admitting ſtran-
+gers among us, will build a temple to the God of
+<i>Iſrael: as king Cyrus, the king of Perſia, hath com-</i>
+<i>manded us</i>; thereby letting them know that they
+acted by his authority, and the commiſſion they had
+from him only concerned themſelves, and not
+others.
+ꝟ. 4. <i>Then the people of the land weaken’d the</i>
+<i>hands of the people of Judah, and troubled them in</i>
+<i>building</i>;] By threatening them, or by diſſuading
+the workmen from going on, by endeavouring to
+hinder their having materials from the <i>Tyrians</i> and
+<i>Zidonians</i>, or money out of the king’s revenues to
+bear the expences as ordered; ſee ch. vi. 4.
+ꝟ. 5. <i>And hired counſellors againſt them, to fru-</i>
+<i>ſtrate their purpoſe</i>, &c.] Either to adviſe and per-
+ſuade the king of <i>Perſia</i>’s officers in thoſe parts
+not to ſupply them with money, or to influence
+the great men at his court to get the edict revoked:
+and this they did <i>all the days of Cyrus, king of Per-</i>
+<i>ſia</i>; who though the hearty friend and patron of
+the <i>Jews</i>, yet being engaged in wars abroad with
+the <i>Lydians</i> and <i>Scythians</i>, and leaving his ſon as
+vice-roy in his abſence, who was no friend unto
+them, the work went on but ſlowly, attended with
+interruptions and diſcouragements: <i>even until the</i>
+<i>reign of Darius, king of Perſia</i>; who was <i>Darius</i>
+<i>Hyſtaſpis</i>, between whom and <i>Cyrus</i> were <i>Cambyſes</i>
+the ſon of <i>Cyrus</i>, and <i>Smerdis</i> the impoſtor, who
+pretended to be <i>Smerdis</i>, the brother of <i>Cambyſes</i>;
+a ſpace of about 15 years.
+ꝟ. 6. <i>And in the reign of Ahaſuerus, in the begin-</i>
+<i>ning of his reign</i>, &c.] According to <i>Jarchi</i>, this
+was <i>Ahaſuerus</i> the huſband of <i>Eſther</i>; but, as moſt
+think{d}, was <i>Cambyſes</i>, the ſon and ſucceſſor of <i>Cy-</i>
+<i>rus</i>; ſo <i>Joſephus</i>{e}; who was an enemy to the <i>Egyp-</i>
+<i>tians</i>; and fearing the <i>Jews</i> might take part with
+them, was no friend to them; their enemies there-
+fore took the advantage of the death of <i>Cyrus</i>,
+and the firſt opportunity after <i>Cambyſes</i> reigned
+in his own right: <i>and wrote they</i> unto him <i>an ac-</i>
+<i>cuſation againſt the inhabitants of Judah and Jeru-</i>
+<i>ſalem</i>; full of hatred and enmity, ſpite and ma-
+lice, charging them as a turbulent, diſobedient, and
+rebellious people.
+ꝟ. 7. <i>And in the days of Artaxerxes</i>, &c.] The
+ſame with <i>Ahaſuerus</i>, in the preceding verſe; and
+#catch who
+#sig 5
+#notes
+c | Antiqu. l. 11. c. 4. §. 3.
+d | Spanhem. Introduct. Chron. ad Hiſt. Eccl. p. 54. & Univerſal Hiſtory, Vol. 5. p. 203. Prideaux, p. 175.
+e | Ut ſupra, §. 4, 6. vid. R. David Ganz. Tzemach David, par. 2. fol. 8. 2. So Dr. Lightfoot, Works, Vol. I. p. 139.
+
+#page 104 f110
+#head 104 EZRA. Ch. iv. ꝟ. 8—14.
+#block a
+who alſo is <i>Cambyſes</i>, which is his name in heathen
+authors, <i>Artaxerxes</i> being a common name to the
+kings of <i>Perſia</i>; though ſome{f} think this was
+<i>Smerdis</i>, the magician and impoſtor, who was be-
+tween <i>Cambyſes</i> and <i>Darius</i>; but as he reigned but
+ſeven months, it is not very likely that he ſhould
+be wrote unto, and an anſwer received from him;
+beſides he ſent to every nation he ruled over{g},
+and ſo to the <i>Jews</i>, and proclaimed to them free-
+dom from tribute and the militia for three years,
+to ingratiate himſelf to them: <i>wrote Biſhlam</i>,
+<i>Mithredath, Tabeel, and the reſt of their companions</i>;
+or his company; for <i>Jarchi</i> thinks only one per-
+ſon is meant; that <i>Mithredath Tabeel</i> is the name
+of one of the adverſaries of <i>Judah</i>; and that <i>Biſh-</i>
+<i>lam</i> is an appellative, and ſignifies that he wrote in
+peace, or in a way of ſalutation and greeting; but
+they ſeem to be the names of governors in the ci-
+ties of <i>Samaria</i> under the king of <i>Perſia</i>; theſe
+wrote to <i>Artaxerxes, king of Perſia</i>; inſtigated by
+the <i>Samaritans: and the writing of the letter</i> was
+<i>written in the Syrian tongue, and interpreted in the</i>
+<i>Syrian tongue</i>; or <i>Chaldee</i>, of which <i>Ezra</i> gives a
+copy in the <i>Chaldee</i> language; the meaning either
+is, that it was written both in <i>Syriac</i> letters and in
+the <i>Syriac</i> language; for ſometimes words are writ-
+ten in one language and in the character of another,
+as the <i>Syriac</i> is ſometimes written in <i>Hebrew</i> cha-
+racters, and the <i>Hebrew</i> in <i>Roman</i>; or elſe there
+was a poſtſcript added to this letter, explaining
+ſome things in it, which alſo was written in the ſame
+language: ſome take{h} the word <i>Niſhtevan</i>, ren-
+dred <i>written</i>, to be the name of a province on the
+borders of the country beyond <i>Euphrates</i>, whoſe
+figure and characters were in high eſteem, and fit
+to write in to kings; but the words and language
+were <i>Syrian</i>, and needed interpretation.
+ꝟ. 8. <i>Rehum the chancellor, and Shimſhai the</i>
+<i>ſcribe, wrote a letter againſt Jeruſalem to Artaxerxes</i>
+<i>the king in this ſort.</i>] This means the ſame letter
+as before; which, according to <i>Jarchi</i>, was ſent in
+the name of <i>Mithredath Tabeel</i> and his company,
+was indited by <i>Rehum</i>, maſter of words or ſenſe,
+and written by <i>Shimſhai</i> the ſcribe, whom he makes
+to be a ſon of <i>Haman</i>{i}; but it was written rather in
+all their names.
+ꝟ. 9. <i>Then</i> wrote <i>Rehum the chancellor, and Shim-</i>
+<i>ſhai the ſcribe, and the reſt of their companions</i>, &c.]
+Who all ſigned the letter; namely, the governors
+of the following nations; <i>the Dinaites, the Aphar-</i>
+<i>ſathchites, the Tarpelites, the Apharſites, the Arche-</i>
+<i>vites, the Babylonians, the Suſanchites, the Deha-</i>
+<i>vites</i>, and <i>the Elamites</i>; which were colonies from
+ſeveral parts of <i>Chaldea</i>, <i>Media</i>, and <i>Perſia</i>, and
+were ſettled in the ſeveral cities of <i>Samaria</i>, as ſeve-
+ral of their names plainly ſhew, as from <i>Perſia</i>,
+<i>Arech</i>, <i>Babylon</i>, <i>Shuſhan</i>, and <i>Elimais</i>; ſome ac-
+count for them all, but with uncertainty; accord-
+ing to R. <i>Joſe</i>{k}, theſe were the <i>Samaritans</i> who firſt
+were ſent out of five nations, to whom the king of
+<i>Aſſyria</i> added four more, which together make the
+nine here mentioned, ſee 2 <i>Kings</i> xvii. 24.
+ꝟ. 10. <i>And the reſt of the nations whom the great</i>
+<i>and noble Aſnapper brought over</i>, &c.] The river
+<i>Euphrates: and ſet in the cities of Samaria</i>; placed
+there in the room of the <i>Iſraelites</i> carried captive;
+this <i>Aſnapper</i> was, according to <i>Jarchi</i> and others{l},
+#block b
+<i>Sennacherib</i>; but with <i>Grotius</i>, <i>Salmaneſer</i>; rather he
+was <i>Eſarhaddon</i>, the ſon of the former, and grand-
+ſon of the latter; ſo Dr. <i>Prideaux</i>{m}; though he
+might be only ſome commander of the <i>Aſſyrian</i>
+monarch, who carried them over by his orders:
+<i>and the reſt</i> that are <i>on this ſide the river</i>; the river
+<i>Euphrates: and at ſuch a time</i>; which may reſpect
+the date of the letter, which, no doubt, was ex-
+preſſed, though not here given; or this, as ſome
+think, was the ſame with our <i>&c.</i> ſomething fol-
+lowing, unto king <i>Artaxerxes</i> greeting, or ſome-
+thing like that; though <i>David de Pomis</i>{n} takes it
+to be the general name of the people beyond the
+river.
+ꝟ. 11. <i>This</i> is <i>the copy of the letter they ſent unto</i>
+<i>him</i>, even <i>unto Artaxerxes the king</i>, &c.] Which
+<i>Ezra</i> brought with him from <i>Babylon</i>, and is con-
+tained in the five following verſes: <i>thy ſervants the</i>
+<i>men on this ſide the river, and at ſuch a time</i>; this
+was the inſcription of the letter, or the beginning
+of it.
+ꝟ. 12. <i>Be it known unto the king</i>, &c.] The in-
+tent of this letter was, that it might be known to
+the king what follows: <i>that the Jews which came</i>
+<i>up from thee to us, are come unto Jeruſalem</i>; this
+they obſerve partly out of contempt of the <i>Jews</i>,
+having been lately captive in <i>Babylon</i>, and partly
+to inſinuate what ingratitude they were guilty of;
+that having got their liberty, and come to <i>Jeruſa-</i>
+<i>lem</i>, they made uſe of it to the king’s detriment:
+<i>building the rebellious and the bad city</i>; as they ſug-
+geſt it had been to kings, even his predeceſſors, in
+former times, ꝟ. 15. <i>and have ſet up the walls</i>
+thereof, <i>and joined the foundations</i>; which was a
+falſhood; for the moſt they had done was ſetting
+up the walls of their houſes in <i>Jeruſalem</i>, and lay-
+ing the foundation of the temple; as for the walls
+of the city, they had not as yet done any thing
+unto them.
+ꝟ. 13. <i>Be it known now unto the king</i>, &c.]
+And let it be ſeriouſly and thoroughly conſidered
+by him and his counſellors: <i>that if this city be</i>
+<i>builded, and its walls ſet up</i> again, then <i>will they</i>
+<i>not pay toll, tribute, and cuſtom</i>; being able to de-
+fend themſelves againſt the king’s forces, ſent to
+reduce them to their obedience; theſe three words
+take in all ſorts of taxes and levies on perſons,
+goods, and merchandize: <i>and</i> ſo <i>thou ſhalt enda-</i>
+<i>mage the revenue of the kings</i>; not only his own,
+but his ſucceſſors; this they thought would be a
+very ſtriking and powerful argument with him.
+ꝟ. 14. <i>Now becauſe we have maintenance from</i>
+the king<i>’s palace</i>, &c.] Have poſts under the king,
+to which ſalaries were annexed, by which they were
+ſupported, and which they had from the king’s
+exchequer; or <i>ſalt</i>{o}, as in the original, ſome places
+of honour and truſt formerly being paid in ſalt;
+hence, as <i>Pliny</i>{p} obſerves, ſuch honours and re-
+wards were called <i>ſalaries: and it was not meet for</i>
+<i>us to ſee the king’s diſhonour</i>; to ſee any thing done
+injurious to his crown and dignity, to his honour
+and revenues, when we are ſupported by him; this
+would be ungrateful as well as unjuſt: <i>therefore</i>
+<i>have we ſent and certified the king</i>; of the truth of
+what is before related; and for the further confir-
+mation of it, refer him to the antient records of the
+kingdom, as follows.
+#catch ꝟ. 15.
+#sig 5
+#notes
+f | Prideaux’s Connect. par. 1. p. 175. Authors of the Univerſal Hiſtory, vol. 5. p. 199. 203. So Vitringa, Hypotypoſ. Hiſt. Sacr. p. 108.
+g | Herodot. Thalia, ſive, l. 3. c. 67. Juſtin. l. 1. c. 9.
+h | Præfat. Arugas Habboſem apud Buxtorf. de liter. Heb. add.
+i | So Midraſh Eſther, fol. 85. 3.
+k | Pirke Eliezer, c. 38.
+l | Kimchi Sepher Shoraſh. fol. 166. 2. & Vajikra Rabba in ib. T. Bab. Sanhedrin, fol. 94. 1.
+m | Connexion, &c, vol. 1. p. 30.
+n | Tzemach David, fol. 63. 3.
+o | {he:מלח} ſalem vel ſale, Montanus, Vatablus, Michaelis.
+p | Nat. Hiſt. l. 31. c. 7.
+
+#page 105 f111
+#head Ch. iv. ꝟ 15—24. EZRA. 105
+#block a
+ꝟ. 15. <i>That ſearch may be made in the book of</i>
+<i>the records of thy fathers</i>, &c.] That is, his pre-
+deceſſors in the <i>Babylonian</i> monarchy; though, as
+the <i>Medes</i> and <i>Perſians</i> were included in that, and
+joined the <i>Babylonians</i> in their wars with others,
+and particularly with the <i>Jews</i>; the records of the
+<i>Medes</i> and <i>Perſians</i> might alſo be applied to: <i>ſo</i>
+<i>ſhalt thou find in the book of the records, and know</i>,
+<i>that this city</i> is <i>a rebellious city, and hurtful unto</i>
+<i>kings and provinces, and that they have moved ſedi-</i>
+<i>tion within the ſame of old time</i>; againſt the king
+of <i>Babylon</i>, particularly in the times of <i>Jehoiakim</i>
+and <i>Zedekiah: for which cauſe was this city deſtroyed</i>;
+as it was by <i>Nebuchadnezzar</i>; ſee 2 <i>Kings</i> xxiv. 1.
+20. and xxv. 1. 9.
+ꝟ. 16. <i>We certify the king, that if this city be</i>
+<i>builded</i> again, <i>and the walls thereof ſet up</i>, &c.]
+As it formerly was, and now attempted, as they
+ſuggeſt: <i>by this means thou ſhalt have no portion on</i>
+<i>this ſide the river</i>; the river <i>Euphrates</i>; intimating
+that the <i>Jews</i> would not only ſhake off his yoke,
+and refuſe to pay tribute themſelves, but would
+ſeize on all his dominions on that ſide the river,
+and annex them to their own.
+ꝟ. 17. Then <i>ſent the king an anſwer unto Rehum</i>
+<i>the chancellor, and</i> to <i>Shimſhai the ſcribe</i>, &c.]
+This affair, upon examination, being found to be
+of importance, the king of <i>Perſia</i> thought fit to
+ſend an anſwer to the above letter, which was do-
+ing them an honour, and gave them the power and
+authority they wiſhed to have: <i>and to the reſt of</i>
+<i>their companions that dwelt in Samaria</i>; in the king-
+dom, province, and cities of <i>Samaria: and unto</i>
+<i>the reſt beyond the river</i>; the river <i>Euphrates</i>, the
+reſt of the nations before-mentioned, ꝟ. 9, 10.
+<i>Peace, and at ſuch a time</i>; that is, all health and
+proſperity, <i>&c.</i>
+ꝟ. 18. <i>The letter which ye ſent unto us</i>, &c.]
+The plural number is uſed, being now become
+courtly for kings thus to ſpeak of themſelves: <i>hath</i>
+<i>been plainly read before me</i>; by ſuch that underſtood
+both the <i>Syrian</i> and <i>Perſian</i> languages; the letter
+was written in the <i>Syrian</i> language, and the king
+being a <i>Perſian</i>, it was neceſſary it ſhould be inter-
+preted and explained to him.
+ꝟ. 19. <i>And I commanded, and ſearch hath been</i>
+<i>made</i>, &c.] In the records of his predeceſſors,
+whether <i>Chaldeans</i> or <i>Perſians: and it is found, that</i>
+<i>this city of old time hath made inſurrection againſt</i>
+<i>kings, and</i> that <i>rebellion and ſedition have been made</i>
+<i>therein</i>; and yet this could not be carried higher
+than to the times of <i>Zedekiah</i> and <i>Jehoiakim</i>, as
+before obſerved, which was not 100 years ago,
+unleſs the rebellion of <i>Hezekiah</i> againſt the king of
+<i>Aſſyria</i> could be thought to be in theſe records,
+2 <i>Kings</i> xviii. 7. and yet from hence it is concluded,
+as if in ages paſt they had been guilty of rebellion
+and ſedition, and even always.
+ꝟ. 20. <i>There have been mighty kings alſo over Je-</i>
+<i>ruſalem, which have ruled over all</i> countries <i>beyond</i>
+<i>the river</i>, &c.] As <i>David</i> and <i>Solomon</i>; and the
+account of theſe they had in their records, ſee 2 <i>Sam.</i>
+viii. 1 <i>Kings</i> iv. 21. 24. <i>and toll, tribute, and cuſ-</i>
+<i>tom was paid unto them</i>; as appears from the places
+#block b
+referred to; and this ſerved to ſtrengthen the inſi-
+nuation made to the king, that if theſe people were
+ſuffered to go on building, he would loſe his tri-
+bute and taxes in thoſe parts.
+ꝟ. 21. <i>Give ye now commandment to cauſe theſe</i>
+<i>men to ceaſe</i>, &c.] From building: <i>and that this</i>
+<i>city be not builded, until</i> another <i>commandment ſhall</i>
+<i>be given from me</i>; he might ſuſpect that this caſe,
+in all its circumſtances, was not truly ſtated, and
+that hereafter he might ſee reaſon to recede from
+the preſent orders he gave; and the rather, as by
+ſearching, and perhaps on his own knowledge, muſt
+have obſerved, that his father <i>Cyrus</i> had ſhewn fa-
+vour to the <i>Jews</i>, and had not only ſet them at li-
+berty, but had encouraged them to rebuild their
+temple; which might be what they were about,
+and was the caſe, and nothing elſe, except their
+houſes to dwell in.
+ꝟ. 22. <i>Take heed now that ye fail not to do this</i>,
+&c.] To put his orders into execution, and at
+once, without any loſs of time, oblige the <i>Jews</i> to
+deſiſt from rebuilding the walls of their city, which
+he was told they were doing, though a great falſe-
+hood: <i>why ſhould damage grow to the hurt of the</i>
+<i>kings?</i> of him and his ſucceſſors, to be deprived of
+their toll, tribute, and cuſtoms, and to have in-
+ſurrections, mutinies, and rebellions in the domi-
+nions belonging to them.
+ꝟ. 23. <i>Now when the copy of king Artaxerxes let-</i>
+<i>ter</i> was <i>read before Rehum, and Shimſhai the ſcribe</i>,
+<i>and their companions</i>, &c.] By him or them to
+whom it was particularly directed: <i>they went up in</i>
+<i>haſte to Jeruſalem unto the Jews</i>; not only in obe-
+dience to the king’s command, but from an eager-
+neſs of ſpirit to put a ſtop to the proceedings of the
+<i>Jews</i>, to whom they had an averſion, inſtigated
+by the <i>Samaritans: and made them to ceaſe by force</i>
+<i>and power</i>; from going on with the building of
+the temple, which they reckoned a part of the city,
+and within their commiſſion; this they did by
+ſhewing the power and authority they had under
+the king’s hand, and by the forces they brought
+with them to compel them to it, ſhould they refuſe
+to obey; or however, they threatened them highly
+what they would do, if they did not deſiſt.
+ꝟ. 24. <i>Then ceaſed the work of the houſe of God</i>,
+<i>which</i> is <i>at Jeruſalem</i>, &c.] How far they had
+proceeded is not ſaid, whether any farther than
+laying the foundation of it; though probably, by
+this time, it might be carried to ſome little height;
+however, upon this it was diſcontinued: <i>ſo it ceaſed</i>
+<i>unto the ſecond year of the reign of Darius king of</i>
+<i>Perſia</i>; not <i>Darius Nothus</i>, as ſome think, for
+from the firſt of <i>Cyrus</i> to the ſixth of his reign,
+when the temple was finiſhed, was upwards of 100
+years; yea, according to ſome, about 140; which
+would carry the age of <i>Zerubbabel</i>, who both laid
+the foundation of the temple, and finiſhed it, and
+the age of thoſe who ſaw the firſt temple, to a
+length that is not probable; but this was <i>Darius</i>
+<i>Hyſtaſpis</i>, who ſucceeded <i>Cambyſes</i> the ſon of <i>Cyrus</i>,
+there being only between, the ſhort uſurpation of
+<i>Smerdis</i> for ſeven months.
+#block h
+C H A P. V.
+#block a
+#dropcap T
+THIS chapter relates, how that the people of
+the <i>Jews</i> were ſtirred up by the prophecies of
+<i>Haggai</i> and <i>Zechariah</i> to ſet about the building of
+the temple again, notwithſtanding the orders to
+#block b
+the contrary from the deputy-governors of the king
+of <i>Perſia</i>; nor could the preſent ones cauſe them to
+ceaſe from it; though it muſt be owned they be-
+haved towards them in a better manner than the
+#catch former
+#sig Vol. III. N°. 4. E e
+#notes
+
+#page 106 f112
+#head 106 EZRA Ch. v. ꝟ.1—10.
+#block a
+former ones did, ꝟ. 1—5. and who, upon the an-
+ſwers received from the <i>Jews</i>, wrote a letter to
+<i>Darius</i>, to know the truth of things; and in
+which they ſeem to ſtate fairly the caſe of the <i>Jews</i>,
+as they had it from them, ſo far as they underſtood
+it, ꝟ. 6—17.
+ꝟ. 1. <i>Then the prophets, Haggai the prophet, and</i>
+<i>Zechariah the ſon of Iddo</i>, &c.] The grandſon of
+<i>Iddo</i>; for he was the ſon of <i>Barachiah</i>, <i>Zech.</i> i. 1.
+<i>propheſied unto the Jews that</i> were <i>in Judah and Je-</i>
+<i>ruſalem, in the name of the God of Iſrael</i>; this they
+both did in the ſecond year of <i>Darius</i>; the one be-
+gan in the ſixth month, and the other in the eighth
+month of the year, <i>Hag.</i> i. 1. <i>Zech.</i> i. 1. even <i>unto</i>
+<i>them</i>; or <i>againſt them</i>, as <i>De Dieu</i>; reproving them
+for their ſloth and neglect of building the temple,
+when they were careful enough to raiſe up goodly
+houſes for themſelves to dwell in; and for being in-
+timidated by the command of the king of <i>Perſia</i>,
+which only forbid the building of the city, that is,
+the walls of it, but not the temple any more than
+their own houſes; and beſides, there was now a
+new king, from whom they had not ſo much to
+fear.
+ꝟ. 2. <i>Then roſe up Zerubbabel the ſon of Shealtiel</i>,
+<i>and Jeſhua the ſon of Jozadak</i>, &c.] Whoſe ſpi-
+rits were ſtirred up and quickened by the miniſtry
+of the prophets, the Lord accompanying it by his
+ſpirit, <i>Hag.</i> i. 12. 14. <i>and began to build the houſe</i>
+<i>of God which</i> is <i>at Jeruſalem</i>; to go on with the
+building of it; for they had laid the foundation
+before, and perhaps had carried it up to ſome little
+height at leaſt, before they ceaſed from it, ch. ii.
+10. <i>and with them</i> were <i>the prophets of God helping</i>
+<i>them</i>; with words of counſel, comfort, and exhor-
+tation, directing and encouraging them, and pro-
+miſing them protection and ſucceſs; theſe are the
+prophets before named.
+ꝟ. 3. <i>At the ſame time came to them Tatnai, go-</i>
+<i>vernor on this ſide the river, and Shethar-boznai</i>,
+<i>and their companions</i>, &c.] Theſe were new go-
+vernors and officers under the king of <i>Perſia</i> in
+thoſe parts, the old ones, <i>Rehum</i>, <i>Shimſhai</i>, &c.
+being either dead, or removed upon this new king
+coming to the throne: theſe came to the <i>Jews</i>, <i>and</i>
+<i>ſaid thus unto them, Who hath commanded you to</i>
+<i>build this houſe, and to make up this wall?</i> for it
+ſeems by this time they had raiſed up the walls of
+the temple from its foundation to ſome height; for
+of theſe it muſt be underſtood, ſee ꝟ. 8. 9. for it
+can hardly be thought they were as yet incloſing it
+with a wall round about it; now they aſked them
+by what authority they did this? who ſet them to
+work? and what were their names? for that this
+queſtion was aſked, though not here expreſſed, is
+clear from ꝟ. 10. and to which an anſwer is given
+in the next verſe.
+ꝟ. 4. <i>Then ſaid we unto them after this manner</i>, &c.]
+In anſwer to their queſtions; namely, <i>Ezra</i> and other
+<i>Jews</i> replied; for though <i>Ezra</i> is ſaid after this to
+come from <i>Babylon</i> in the 7th year of <i>Artaxerxes</i>, he
+might go thither on ſome buſineſs, and then return
+again at that time; ſome indeed think theſe are
+the words of <i>Tatnai</i> and thoſe with him; ſo <i>Ben</i>
+<i>Melech</i>, which ſeems to be favoured by ꝟ. 10. and
+by reading the words with an interrogation, as we
+do; <i>Aben Ezra</i> ſays they are either the words of
+the builders, or of the ſcribes, the ſecretaries that
+came to queſtion them; but they are the words of
+the former, as order requires, or otherwiſe no an-
+#block b
+ſwer would be returned, at leaſt as expreſſed; and
+the next clauſe may be read without an interroga-
+tion, and the ſenſe be, that they told them not
+only that they acted according to an edict of <i>Cyrus</i>
+king of <i>Perſia</i>, for this was ſaid, as appears from
+ꝟ. 13, but they declared <i>what were the names of</i>
+<i>the men that did make this building</i>; or employed them
+in it, namely, <i>Zerubbabel</i>, <i>Jeſhua</i>, and the chief
+men of the <i>Jews</i>; they made no ſcruple of telling
+them who they were; neither aſhamed of their
+maſters nor of their work, nor afraid of any ill
+conſequences following hereon.
+ꝟ. 5. <i>But the eye of their God was upon the elders</i>
+<i>of the Jews.</i> &c ] He in his providence looked
+favourably at them, ſmiled upon them, encouraged
+them in the work by his good ſpirit, and by the
+prophets, and gave them ſucceſs, and protected
+and defended them, ſee 2 <i>Chron.</i> xvi. 9. <i>Zech.</i> iii.
+9. and iv. 10. <i>that they could not cauſe them to ceaſe</i>,
+<i>till the matter came to Darius</i>; they were not inti-
+midated by what the governour and thoſe with him
+ſaid to them, but went on in their work; nor
+did the governor attempt to interrupt them, they
+having referred him and their cauſe to <i>Darius</i> for
+the truth of what they had ſaid, and for farther in-
+formation from him: <i>and then they returned anſwer</i>
+<i>by letter concerning this</i> matter; that is, <i>Tatnai</i> and
+thoſe with him ſent a letter to <i>Darius</i> about this
+affair, to which they had an anſwer, which are
+both related in this and the following chapters.
+ꝟ. 6. <i>The copy of the letter that Tatnai, governor</i>
+<i>on this ſide the river, and Shethar-boznai, and his</i>
+<i>companions the Apharſachites, which</i> were <i>on this</i>
+<i>ſide the river</i>, &c.] Which is thought by ſome to
+be one of the nations mentioned, ch. iv. 9. the
+name being pretty near alike to two of them; but
+perhaps might be a diſtinct colony in thoſe parts
+<i>Tatnai</i> was governor of: theſe <i>ſent unto Darius the</i>
+<i>king</i>; and is as follows.
+ꝟ. 7. <i>They ſent a letter unto him, wherein was</i>
+<i>written thus</i>, &c.] Or this was the inſcription of
+it: <i>Unto Darius the king, all peace</i>; wiſhing him
+all kind of happineſs and proſperity.
+ꝟ. 8. <i>Be it known unto the king</i>, &c.] This
+ſeems to have been the uſual form of beginning a
+letter to a king in thoſe days, ch. iv. 12. <i>that we</i>
+<i>went into the province of Judea</i>; which from a
+kingdom was reduced to a province, and was be-
+come a part of the <i>Babylonian</i>, now <i>Perſian</i>, mo-
+narchy, ſee ch. ii. 1. <i>to the houſe of the great God</i>;
+as the <i>Jews</i> called the Lord their God; and even
+the heathens had a notion that there was one ſu-
+preme God, though they worſhipped inferior ones;
+and ſome had a notion that <i>Jehovah</i> the God of the
+<i>Jews</i> was he: <i>which is builded with great ſtones</i>;
+marble ſtones, as <i>Jarchi</i>{q}, ſtones of rolling, as it
+may be rendered; which, according to <i>Aben Ezra</i>,
+were ſo large and heavy, that they could not be
+carried, but were obliged to roll them: <i>and timber</i>
+<i>is laid in the walls</i>; cedar wood, as <i>Aben Ezra</i> in-
+terprets it, for beams, for flooring and raftering; or
+rather, is put upon the walls, for the lining and
+wainſcotting of them, which was done with cedar-
+wood: <i>and this work goeth faſt on, and proſpereth</i>
+<i>in their hands</i>; and unleſs timely prevented, will
+ſoon be finiſhed.
+ꝟ. 9. <i>Then aſked we thoſe elders</i>, &c.] The el-
+ders of the province of <i>Judea</i>; the chief men of it:
+<i>Who commanded you to build this houſe, and to make</i>
+<i>up theſe walls?</i> ſee ꝟ. 3.
+ꝟ. 10. <i>We aſked their names alſo</i>, &c.] The
+#catch names
+#notes
+q | So David de Pomis, Tzemach David, fol. 15. 3.
+
+#page 107 f113
+#head Ch. v. ꝟ. 11—17. <i>E Z R A.</i> 107
+#block a
+names of the elders, thoſe that ſet men about this
+work: <i>to certify that we might write the names of</i>
+<i>the men that</i> were <i>the chief of them</i>; take the names
+of them in writing, that they might with certainty
+acquaint the king who they were, and that if it
+was neceſſary they might be called to an account
+for what they were doing.
+ꝟ. 11. <i>And thus they returned us anſwer</i>, &c.]
+To the purpoſe and in the manner following: <i>ſay-</i>
+<i>ing</i>, <i>We are the ſervants of the God of heaven and</i>
+<i>earth</i>; ſignifying that they were doing his work,
+in obedience to his will, and to whom they were
+accountable: <i>and build the houſe that was builded</i>
+<i>theſe many years ago</i>; even 500 years ago, or there-
+about; ſo that they were not erecting a building
+where there was none before, but were rebuilding
+what was in ruins: <i>which a great king of Iſrael</i>
+<i>builded and ſet up</i>; king <i>Solomon</i>, who was a great
+king for wiſdom, honour, riches, peace, proſpe-
+rity, and extent of his kingdom.
+ꝟ. 12. <i>But after that our fathers had provoked</i>
+<i>the God of heaven unto wrath</i>, &c.] By their ido-
+latries; which accounts for it, how it was that they
+who were the ſervants of the great God of heaven
+and earth, and this temple built for the honour of
+his name, were not preſerved by him; but they
+were carried captive, and this houſe left deſolate:
+it was for their ſins for which <i>he</i> (God) <i>gave them</i>
+<i>into the hand of Nebuchadnezzar the king of Babylon</i>
+<i>the Chaldean, who deſtroyed this houſe, and carried</i>
+<i>the people away into Babylon</i>; ſee 2 <i>Chron.</i> xxxvi.
+19, 20.
+ꝟ. 13. <i>But in the firſt year of Cyrus the king of</i>
+<i>Babylon</i>, &c.] That is, the firſt year he was king
+of <i>Babylon</i>, having taken it, otherwiſe he was king
+of <i>Perſia</i> many years before: the ſame <i>king Cyrus</i>
+<i>made a decree to build this houſe of God</i>; ſee ch. i. 1,
+2, 3, 4.
+ꝟ. 14, 15. <i>And the veſſels alſo of gold and ſilver of</i>
+#block b
+<i>the houſe of God</i>, &c.] Of which, and of what is
+ſaid concerning them, and particularly of the deli-
+very of them to <i>Sheſhbazzar</i>, whom <i>Cyrus</i> made
+governor of <i>Judah</i>, and ordered him to carry them
+to <i>Jeruſalem</i>, and build the temple there, and put
+them in it, ſee ch. i. 7—11.
+ꝟ. 16. <i>Then came the ſame Sheſhbazzar</i>, and <i>laid</i>
+<i>the foundation of the houſe of God which</i> is <i>in Jeru-</i>
+<i>ſalem</i>, &c.] Which makes it clear, that by <i>Sheſh-</i>
+<i>bazzar</i> is meant <i>Zerubbabel</i>; for he it was that laid
+the foundation of the temple, or at leaſt by whoſe
+order it was laid, ſee <i>Zech.</i> iv. 9. <i>and ſince that</i>
+<i>time even until now</i>; from the 1ſt of <i>Cyrus</i> to the
+2d of <i>Darius</i>, a ſpace of about 18 years, and juſt
+70 from the deſtruction of the temple: <i>hath it</i>
+<i>been in building, and</i> yet <i>it is not finiſhed</i>; the work
+going on ſlowly, not without interruption and in-
+termiſſion, through the enmity of the <i>Samaritans</i>
+unto them, who had made falſe repreſentations of
+them; but theſe men, <i>Tatnai</i> and thoſe with him,
+as the <i>Jews</i> gave them a very particular account of
+things, as above, ſo they fairly and fully related
+them in this their letter to the king.
+ꝟ. 17. <i>Now therefore, if</i> it ſeem <i>good to the king</i>,
+<i>let there be ſearch made in the king’s treaſure-houſe</i>,
+<i>which</i> is <i>there at Babylon</i>, &c.] Where were the
+archives of the kingdom, where the laws, decrees,
+edicts, and proclamations, and other things relating
+to the ſtate were laid up, that recourſe might be
+had to them upon occaſion: <i>whether it be</i> ſo, <i>that</i>
+<i>a decree was made of Cyrus the king, to build this</i>
+<i>houſe of God at Jeruſalem</i>; which the <i>Jews</i> affirmed
+was made by him, and upon which they proceed-
+ed: <i>and let the king ſend his pleaſure to us concerning</i>
+<i>this matter</i>; whether the <i>Jews</i> ſhould be allowed to
+go on with the building of their temple, and finiſh
+it, or whether they ſhould be reſtrained from it;
+ſignifying they were ready to do his will and plea-
+ſure either way, as he thought fit.
+#block h
+C H A P. VI.
+#block a
+#dropcap D
+<i>DARIUS</i>, on receiving the letter from his offi-
+cers in <i>Samaria</i>, ſearched for the decree of
+<i>Cyrus</i>, and found it, and which he confirmed, ꝟ.
+1—7. and made a freſh decree, and ordered ex-
+pences to be given out of his tribute for the build-
+ing of the temple, and for the ſacrifices of it; and
+that whoſoever altered it ſhould be hanged on the
+timber of his own houſe, and imprecated a curſe on
+thoſe that ſhould deſtroy the houſe of God, ꝟ.
+8—12. upon which the building went on, and was
+finiſhed, ꝟ. 13, 14, 15. and the temple was dedicated
+to God in a ſolemn manner, ꝟ. 16, 17, 18. and the
+paſſover was kept by all the people, ꝟ. 19—22.
+ꝟ. 1. <i>Then Darius the king made a decree</i>, &c.]
+To make enquiry after the edict of <i>Cyrus</i>, to ſearch
+the public records for it: <i>and ſearch was made in</i>
+<i>the houſe of the rolls</i>; or <i>books</i>{r}, in a public library
+or muſeum: <i>where the treaſures were laid up in Ba-</i>
+<i>bylon</i>; where things of worth and value were repo-
+ſited; not only gold, ſilver, jewels, and precious ſtones,
+and things rare and curious, but all ſorts of writings
+relating to the monarchy and the dominions belong-
+ing to it; but it ſeems it could not be found here, and
+therefore the king ordered ſearch to be made elſewhere.
+#block b
+ꝟ. 2. <i>And there was found at Achmetha</i>, &c.]
+Which <i>Jarchi</i> and <i>Aben Ezra</i> take to be the name
+of a veſſel in which letters and writings were put
+for ſafety; but it was no doubt the name of a
+place; the <i>Vulgate Latin</i> verſion has it <i>Ecbatana</i>;
+and ſo <i>Joſephus</i>{s}; which was the name of a city in
+<i>Media</i>, where the kings of that country had their
+reſidence in the ſummer-time{t}; for it has its name
+from heat{u}; the <i>Perſian</i> kings dwelt at <i>Shuſhan</i> in
+the winter, and at <i>Ecbatana</i> in the ſummer{w};
+hence they are compared by <i>Ælian</i>{x} to cranes, birds
+of paſſage, becauſe of their going to and from the
+above places: <i>in the palace that</i> is <i>in the province of</i>
+<i>the Medes</i>, here was found <i>a roll</i>; which was the
+decree of <i>Cyrus</i>, which perhaps he took with him
+when he went thither: <i>and therein</i> was <i>a record thus</i>
+<i>written</i>; as follows.
+ꝟ. 3. <i>In the firſt year of Cyrus the king</i>, the ſame
+<i>Cyrus the king made a decree</i> concerning <i>the houſe of</i>
+<i>God at Jeruſalem, Let the houſe be builded</i>, &c.]
+See ch. i. 1—4. <i>Iſ.</i> xliv. 28. <i>the place where they</i>
+<i>offered ſacrifices</i>; to God in times paſt, ever ſince it
+was built by <i>Solomon: and let the foundations thereof</i>
+<i>be ſtrongly laid</i>; ſo as to bear and ſupport the build-
+ing erected on them, as the word ſignifies: <i>the</i>
+#catch <i>height</i>
+#sig 7
+#notes
+r | {he:בבית ספריא}, {grc:εν ταις βιβλιοθηκαις}, Sept. in bibliotheca, V. L. in bibliotheca librorum, Tigurine verſion; in domo librorum, Pagninus, Montanus.
+s | Antiqu. l. 11. c. 4. §. 6.
+t | Curtius, l. 5. c. 8. Vid. Alex. ab Alex. Genial. Dier. l. 3. c. 6.
+u | Hiller. Onomaſtic. Sacr. p. 618.
+w | Athen. Deipnoſophiſt. l. 12. c. 1.
+x | De Animal. l. 3. c. 13.
+
+#page 108 f114
+#head 108 <i>E Z R A.</i> Ch. vi. ꝟ. 4—11.
+#block a
+<i>height thereof</i> 60 <i>cubits</i>; which were 30 more than
+the height of <i>Solomon</i>’s temple, 1 <i>Kings</i> vi. 2. tho’
+60 leſs than the height of the porch, which was
+120, 2 <i>Chron.</i> iii. 4. and which ſome take to
+be the heighth of the whole houſe; and hence it
+may be obſerved what <i>Herod ſaid</i>{y}, that the tem-
+ple then in being wanted 60 cubits in height of that
+of <i>Solomon</i>’s: <i>and the breadth thereof</i> 60 <i>cubits</i>;
+whereas the breadth of <i>Solomon</i>’s temple was but 20,
+1 <i>Kings</i> vi. 2. but ſince it cannot reaſonably be
+thought that the breadth ſhould be equal to the
+height, and ſo very diſproportionate to <i>Solomon</i>’s
+temple; many learned men underſtand this of the
+extenſion of it as to length, which exactly agrees
+with the length of the former temple, 1 <i>Kings</i> vi.
+2.
+ꝟ. 4. With <i>three rows of great ſtones</i>, &c.]
+Which <i>Jarchi</i> interprets of the walls of it, and
+theſe ſtones of marble; and ſo <i>Ben Melech</i>: <i>and a</i>
+<i>row of new timber</i>; of cedar wood upon the rows
+of ſtone, ſee 1 <i>Kings</i> vi. 36. or for the lining and
+wainſcotting the walls: <i>and let the expences be given</i>
+<i>out of the king’s houſe</i>; treaſury, or exchequer; but
+it does not appear that this part of the decree was
+obſerved, at leaſt hitherto; but the <i>Jews</i> built at
+their own expence, and perhaps did not exactly ob-
+ſerve the directions given as to the dimenſions of
+the houſe.
+ꝟ. 5. <i>And alſo let the golden and ſilver veſſels</i>,
+&c.] See ch. i. 7—11. and which confirms what
+the <i>Jews</i> ſaid to <i>Tatnai</i>, ch. v. 14, 15.
+ꝟ. 6. <i>Now</i> therefore <i>Tatnai, governor beyond the</i>
+<i>river</i>, &c.] The river <i>Euphrates</i>, that ſide of it
+towards the land of <i>Iſrael</i>; <i>Joſephus</i>{z} calls this
+man, maſter of the horſe: <i>Shethar-boznai, and your</i>
+<i>companions the Apharſachites, which</i> are <i>beyond the</i>
+<i>river, be ye far from thence</i>; keep at a diſtance from
+the <i>Jews</i>, and give them no diſturbance, nor in-
+terrupt them in their work of building of the tem-
+ple, but mind your own buſineſs and government.
+ꝟ. 7. <i>Let the work of this houſe of God alone</i>,
+&c.] Suffer them to go on with it, and don’t
+hinder them; it looks, by theſe expreſſions, as if
+he had ſome ſuſpicion or hint given him, that they
+were inclined to moleſt them, or that there were
+ſome that ſtirred them up to it, and were deſirous
+of it: <i>let the governor of the Jews, and the elders of</i>
+<i>the Jews, build this houſe of God in his place</i>; where
+it formerly ſtood; that is, go on with the building
+of it.
+ꝟ. 8. <i>Moreover, I make a decree, what ye ſhall</i>
+<i>do to the elders of theſe Jews, for the building of this</i>
+<i>houſe of God</i>, &c.] This muſt be conſidered as
+an additional decree of <i>Darius</i>, which was pecu-
+liarly made by him, in which more was granted in
+favour of the <i>Jews</i>, and as an encouragement to
+them to go on with the building of the temple;
+though <i>Joſephus</i>{a} ſays, this is no other than a con-
+firmation of the decree of <i>Cyrus</i>; for, according to
+him, all that is here granted to them, or threaten-
+ed to others, from hence to the end of ꝟ. 12. was
+contained in the decree: <i>that of the king’s goods</i>,
+even <i>of the tribute beyond the river</i>; what was col-
+lected out of his dominions on that ſide the river
+<i>Euphrates</i>, towards the land of <i>Iſrael</i>: according
+to <i>Herodotus</i>{b}, this <i>Darius</i> was the firſt of the
+kings of <i>Perſia</i> that exacted tribute; under <i>Cyrus</i>
+and <i>Cambyſes</i> only preſents were brought; but he
+impoſed a tribute, and was therefore called {grc:καπηλος},
+#block b
+an huckſter, as <i>Cambyſes</i> had the name of Lord,
+and <i>Cyrus</i> that of father; the ſame writer gives an
+account of the ſeveral nations he received it from,
+and the particular ſums, which in all amounted to
+14,560 <i>Euboic</i> talents of gold; among whom are
+mentioned all <i>Phœnicia</i> and <i>Syria</i>, called <i>Paleſtine</i>,
+the tribute of which parts is the tribute beyond the
+river here referred to: and this king was well diſ-
+poſed to the <i>Jewiſh</i> nation, temple, and worſhip
+before he was king, if what <i>Joſephus</i>{c} ſays is
+true, that while a private man, he vowed to God,
+that if he ſhould be king, he would ſend all the
+ſacred veſſels that were in <i>Babylon</i> to the temple at
+<i>Jeruſalem</i>: and out of the above tribute, it is or-
+dered, that <i>forthwith expences be given unto theſe</i>
+<i>men, that they be not hindered</i>; from going on with
+the building, for want of money to buy materials,
+and pay the workmen.
+ꝟ. 9. <i>And that which they have need of, both young</i>
+<i>bullocks, and rams, and lambs, for the burnt-offerings</i>
+<i>of the God of heaven</i>, &c.] All which were uſed
+for burnt-offerings, ſee <i>Lev.</i> i. <i>wheat, ſalt, wine</i>,
+<i>and oil</i>; <i>wheat</i>, or fine flour, for the <i>Minchah</i> or
+meat-offering; <i>ſalt</i>, for every offering; <i>wine</i>, for
+the drink-offerings; and <i>oil</i>, to be put upon the
+meat-offerings, ſee <i>Lev.</i> 2. <i>according to the appoint-</i>
+<i>ment of the prieſts which</i> are <i>at Jeruſalem, let it be</i>
+<i>given them day by day without fail</i>; for the daily
+ſacrifice, and the meat and drink-offerings which at-
+tended it, <i>Exod.</i> xxix. 38—41.
+ꝟ. 10. <i>That they may offer ſacrifices of ſweet ſa-</i>
+<i>vours unto the God of heaven</i>, &c.] Such as will
+be acceptable to him, <i>Gen.</i> viii. 21. <i>and pray for</i>
+<i>the life of the king, and of his ſons</i>; prayer being
+wont to be made at the time of the morning and
+evening-incenſe; and the <i>Jews</i> uſed to pray for
+other people beſides themſelves, and eſpecially
+when deſired, and particularly for kings and civil
+magiſtrates, to whom they were ſubject, ſee <i>Jer.</i>
+xxix. 7. 1 <i>Tim.</i> ii 1, 2. the ſons of <i>Darius Hyſtaſ-</i>
+<i>pis</i>, for whoſe life, as well as his own, he would
+have prayer made, were, according to <i>Herodotus</i>{d},
+three by his firſt wife, the daughter of <i>Gobryas</i>,
+before he began to reign, the eldeſt of which was
+<i>Artobazanes</i>; which ſons muſt be here meant,
+ſince this was towards the beginning of his reign;
+he had afterwards four more by <i>Atoſſa</i> the daughter
+of <i>Cyrus</i>, the eldeſt of which was <i>Xerxes</i>, who ſuc-
+ceeded him: many of the heathens had an high
+opinion of the God of the <i>Jews</i>, and of their
+prayers to him for them; even the emperor <i>Julian</i>{e}
+ſtiles him the beſt of all the Gods, and deſired the
+<i>Jews</i> to pray to him for the welfare of his king-
+dom; nor need it ſeem ſtrange that <i>Darius</i> ſhould
+deſire the ſame, ſince he was a devout prince; his
+father <i>Hyſtaſpes</i> is ſuppoſed by ſome to be the ſame
+that was one of the moſt famous among the <i>Per-</i>
+<i>ſian Magi</i>, or miniſters in ſacred things; and <i>Darius</i>
+himſelf had ſo great a veneration for the men of that
+ſacred order, that he commanded that it ſhould be
+put upon his ſepulchral monument, that he was
+maſter of the <i>Magi</i>{f}; and by his familiarity with the
+prieſts of <i>Egypt</i>, and learning their divinity, had
+the honour, whilſt alive, to have deity aſcribed to
+him{g}.
+ꝟ. 11. <i>Alſo I have made a decree, that whoſoever</i>
+<i>ſhall alter this word</i>, &c.] Act contrary to this
+command, will not obey it, but as much as in him
+lies changes and revokes it: <i>let timber be pulled</i>
+#catch <i>down</i>
+#sig 7
+#notes
+y | Apud Joſeph. Antiqu. l. 15. c. 11. §. 1.
+z | Ibid. l. 11. c. 4. §. 7.
+a | Ibid. §. 6.
+b | Thalia, ſive, l. 3. c. 89—95.
+c | Antiqu. l. 11. c. 3. §. 1.
+d | Polymnia, ſive, l. 7. c. 2.
+e | Opera, par. 2. ep. 25. p. 153.
+f | Porphyr. de abſtinentia, l. 4. c. 16.
+g | Diodor. Sic. l. 1. p. 85.
+
+#page 109 f115
+#head Ch. vi. ꝟ. 12—20. <i>E Z R A.</i> 109
+#block a
+<i>down from his houſe, and being ſet up, let him be</i>
+<i>hanged thereon</i>; that is, let a beam be taken from
+it, and a gallows or gibbet made of it, and hang
+him on it: <i>and let his houſe be made a dunghil for</i>
+<i>this</i>; be pulled down, and never rebuilt more, ſee
+the note on <i>Dan.</i> iii. 2. 9.
+ꝟ. 12. <i>And the God that hath cauſed his name to</i>
+<i>dwell there</i>, &c.] Whoſe name is not only called
+upon there, and that called by his name; but who
+grants his preſence, and cauſes his <i>Shekinah</i>, or di-
+vine majeſty, to dwell there, as in <i>Solomon</i>’s tem-
+ple, which <i>Darius</i> had ſome knowledge of: <i>deſtroy</i>
+<i>all kings and people</i>; let them be who they will,
+high or low: <i>that ſhall put to their hand to alter</i> and
+<i>to deſtroy this houſe of God, which</i> is <i>at Jeruſalem</i>;
+this he ſaid to deter from hindering the building of
+it now, and from attempting to deſtroy it hereafter:
+<i>I Darius have made a decree, let it be done with</i>
+<i>ſpeed</i>; be carried immediately into execution, eſpe-
+cially with reſpect to the diſburſement for the build-
+ing of the temple, and for the ſacrifices of it.
+ꝟ. 13. <i>Then Tatnai, governor on this ſide the</i>
+<i>river, Shethar-boznai, and their companions</i>, &c.]
+Having received and read the above letter: <i>accord-</i>
+<i>ing to that which Darius the king had ſent, ſo they</i>
+<i>did ſpeedily</i>; acquainted the <i>Jews</i> with what the king
+had written; were ſo far from hindering the work
+going forward, that they encouraged it; and made
+diſburſements to them out of the king’s tribute,
+and furniſhed them with every thing neceſſary for
+ſacrifice; and this they did immediately, without
+delay.
+ꝟ. 14. <i>And the elders of the Jews builded</i>, &c.]
+Went on with the building of the temple: <i>and they</i>
+<i>proſpered through the propheſying of Haggai the pro-</i>
+<i>phet, and Zechariah the ſon of Iddo</i>; or grandſon,
+as before; being animated and encouraged by them;
+and as they foretold and promiſed it would be, ſo
+it was; they had ſucceſs in their work, the Lord
+over-ruling the heart of <i>Darius</i> the king and his
+council in their favour: <i>and they builded, and finiſh-</i>
+<i>ed</i> it; that is, the temple: <i>according to the com-</i>
+<i>mandment of the God of Iſrael</i>; by the above pro-
+phets, who ſpoke to them, and propheſied in his
+name: <i>and according to the commandment of Cyrus</i>,
+<i>and Darius, and Artaxerxes king of Perſia</i>; the
+commandment of <i>Cyrus</i> is in ch. i. 1. that of <i>Da-</i>
+<i>rius</i> in this, ꝟ. 8. but who <i>Artaxerxes</i> is, and his
+commandment, is not eaſy to ſay; he cannot be
+the <i>Artaxerxes</i> between <i>Cyrus</i> and <i>Darius</i>, but one
+that followed the latter; beſides, he was a hin-
+derer of the building, ch. iv. 21—24. ſome think
+this was <i>Xerxes</i> the ſon and ſucceſſor of <i>Darius</i>,
+and who might be partner with his father in the
+empire at this time, and ſo is joined with him in
+this commandment; which is more probable, than
+that he ſhould be his grandſon <i>Artaxerxes Longi-</i>
+<i>manus</i>, in whoſe reign the temple, it is ſuppoſed,
+was beautified and ornamented, though the exterior
+building of it was before finiſhed; and ſo he is
+ſpoken of by anticipation; and ſtill more plauſible,
+than that he ſhould be, with others, <i>Artaxerxes</i>
+<i>Mnemon</i>, the ſon of <i>Darius Nothus</i>; but after all,
+I am moſt inclined to think with <i>Aben Ezra</i>, that
+he is <i>Darius</i> himſelf; and the words to be read,
+<i>Darius</i>, that is, <i>Artaxerxes</i> king of <i>Perſia</i>; <i>Arta-</i>
+<i>xerxes</i> being, as he obſerves, a common name of
+the kings of <i>Perſia</i>, as <i>Pharaoh</i> was of the kings of
+#block b
+<i>Egypt</i>; though this is by ſome rejected{h}; and who
+goes by this name in the continuance of this hiſ-
+tory, in whoſe ſeventh year, the year after this,
+<i>Ezra</i> went up to <i>Jeruſalem</i>, and in the 20th of his
+reign, <i>Nehemiah</i>, ch. vii. 1—7. <i>Neh.</i> ii. 1. and I
+find Dr. <i>Lightfoot</i>{i} was of the ſame mind; and
+according to <i>Diodorus Siculus</i>{k}, the kings of <i>Perſia</i>
+were called by the name of <i>Artaxerxes</i> after <i>Mne-</i>
+<i>mon</i>; and ſo they might before; <i>Cambyſes</i> is ſo
+called in ch. iv. 7. <i>Herodotus</i>{l} ſays the name ſigni-
+fies a <i>mighty warrior.</i>
+ꝟ. 15. <i>And this houſe was finiſhed on the third day</i>
+<i>of the month Adar</i>, &c.] The 12th month of the
+year with the <i>Jews</i>, and anſwers to part of our <i>Fe-</i>
+<i>bruary</i> and part of <i>March: which was in the ſixth</i>
+<i>year of the reign of Darius the king</i>; four years after
+the decree came forth.
+ꝟ. 16. <i>And the children of Iſrael</i>, &c.] Thoſe
+of the ten tribes that remained after the body of the
+people were carried captive, or came with the
+<i>Jews</i> at their return: <i>the prieſts and the Levites, and</i>
+<i>the reſt of the children of the captivity</i>; thoſe of the
+tribes of <i>Judah</i> and <i>Benjamin: kept the dedication of</i>
+<i>this houſe of God with joy</i>; they ſet it apart for ſa-
+cred uſe and ſervice, with feaſting and other ex-
+preſſions of joy and gladneſs, as follows.
+ꝟ. 17. <i>And offered at the dedication of this houſe</i>
+<i>of God</i>, 100 <i>bullocks</i>, 200 <i>rams</i>, 400 <i>lambs</i>, &c.]
+Hecatombs of various ſorts, which were always
+reckoned grand ſacrifices, even among heathens,
+of which <i>Homer</i> ſometimes ſpeaks; ſome of theſe
+were for burnt-offerings, and others peace-offerings,
+by way of thankfulneſs to God for the finiſhing of
+the temple; part of which, belonging to the of-
+ferers, they feaſted upon it with great gladneſs of
+heart: <i>and for a ſin-offering for all Iſrael</i>, 12 <i>he-</i>
+<i>goats, according to the number of the tribes of Iſrael</i>;
+for though the ten tribes were carried captive by
+<i>Salmaneſer</i>, yet, as before obſerved, there were ſome
+of them that remained in the land, and others that
+went and returned with the two tribes; and there-
+fore a ſin-offering was made for them all, for the
+typical expiation of guilt contracted ſince they had
+been in an heathen land, and temple-ſervice had
+ceaſed.
+ꝟ. 18. <i>And they ſet the prieſts in their diviſions</i>,
+<i>and the Levites in their courſes, for the ſervice of</i>
+<i>God, which</i> is <i>at Jeruſalem</i>, &c ] All in their
+proper claſſes and courſes, to do the work of the
+temple at <i>Jeruſalem</i> in their turns: <i>as it is written</i>
+<i>in the book of Moſes</i>; ſee <i>Numb.</i> iii. 6. and viii. 11,
+14, 15. from hence it is plain the <i>Pentateuch</i> was
+not written by <i>Ezra</i>, as ſuſpected by <i>Spinoſa</i>{m}, but
+by <i>Moſes</i>; ſee the argument of the book of <i>Geneſis</i>.
+ꝟ. 19. <i>And the children of the captivity kept the</i>
+<i>paſſover upon the</i> 14<i>th</i> day <i>of the firſt month.</i>] The
+month <i>Niſan</i> or <i>Abib</i>, which was the month fol-
+lowing that in which the temple was finiſhed, ꝟ.
+15. this paſſover was kept at the exact time the law
+commanded, <i>Exod.</i> xii. 2. 6.
+ꝟ. 20. <i>For the prieſts and the Levites were puri-</i>
+<i>fied together, all of them</i> were <i>pure</i>, &c.] They
+were all to a man pure, and all purified as one man;
+all were of one mind to purify themſelves, and took
+care to do it, and did it with as much diſpatch as
+if only one man was purified; ſo that they were
+more generally prepared for ſervice now than in the
+times of <i>Hezekiah</i>, 2 <i>Chron.</i> xxix. 34. and xxx. 3.
+#catch <i>and</i>
+#sig Vol. III. N°. 4. F f
+#notes
+h | Vid Rainold de lib. Apocryph. prælect. 31. p. 271.
+i | Works, vol. 1. p. 139.
+k | Bibliothec. l. 15. p. 400.
+l | Erato, ſive, l, 6. c. 98.
+m | Tract. Theolog. polit. c. 8. p. 163.
+
+#page 110 f116
+#head 110 <i>E Z R A.</i> Ch.vii. ꝟ 1—9.
+#block a
+<i>and killed the paſſover for all the children of the cap-</i>
+<i>tivity, and for their brethren the prieſts, and for</i>
+<i>themſelves</i>; which ſeems to have been done by the
+<i>Levites</i>, for themſelves and for the prieſts, and for
+all the people, who were not ſo pure as the prieſts
+and <i>Levites</i>; or otherwiſe they might have killed it
+themſelves, <i>Exod.</i> xii. 6. as <i>Bochart</i>{n} thinks.
+ꝟ. 21. <i>And the children of Iſrael, which were</i>
+<i>come again out of captivity</i>, &c.] The tribes of
+<i>Judah</i> and <i>Benjamin</i>, with ſome of the ten tribes
+mixed with them: <i>and all ſuch as had ſeparated</i>
+<i>themſelves unto them, from the filthineſs of the hea-</i>
+<i>then of the land, to ſeek the Lord God of Iſrael, did</i>
+<i>eat</i>; ſuch of the <i>Gentiles</i> in the dominions of <i>Baby-</i>
+<i>lon</i>, and came with the <i>Jews</i> from thence, who
+were enlightened into the knowledge and worſhip of
+the true God, and not only renounced their ido-
+latry, here called filthineſs, but were circumciſed,
+and embraced the religion of the <i>Jews</i>, and ſo were
+proſelytes of righteouſneſs, as they call them; or
+otherwiſe they would not have been allowed to eat
+of the paſſover, as they did, <i>Exod.</i> xii. 48.
+#block b
+ꝟ. 22. <i>And kept the feaſt of unleavened bread ſeven</i>
+<i>days with joy</i>, &c.] Which immediately followed
+upon the paſſover, <i>Exod.</i> xii. 18, 19. <i>for the Lord</i>
+<i>had made them joyful</i>; the building of the temple
+being finiſhed, and the ſervice of it reſtored to its
+original purity: <i>and turned the heart of the king of</i>
+<i>Aſſyria unto them, to ſtrengthen their hands in the</i>
+<i>work of the houſe of God, the God of Iſrael</i>; by
+giving them leave to go on in building the temple,
+and by encouraging and aſſiſting them in it till
+they had finiſhed it; this was <i>Darius Artaxerxes</i>,
+who, though called king of <i>Perſia</i>, was alſo king
+of <i>Aſſyria</i>, being poſſeſſed of the <i>Aſſyrian</i> monar-
+chy, as his predeceſſors were upon the taking of <i>Baby-</i>
+<i>lon</i>, and the ſame is therefore called alſo the king of
+<i>Babylon</i>, <i>Neh.</i> xiii. 6. God, the God of <i>Iſrael</i>, who
+has the hearts of all men in his hands, and ſo the
+hearts of kings, and can turn them at his pleaſure,
+inclined his heart to do them good, which was
+matter of joy unto them, ſee ch. vii. 27.
+#block h
+C H A P. VII.
+#block a
+#dropcap I
+IN this chapter we have the lineage and character
+of <i>Ezra</i> deſcribed, ꝟ. 1—6. his expedition to
+<i>Jeruſalem</i>, and of many others with him, ꝟ. 7—10.
+a copy of the commiſſion king <i>Artaxerxes</i> gave him
+to execute, ꝟ. 11—26. and his thankfulneſs, 27, 28.
+ꝟ. 1. <i>Now after theſe things</i>, &c.] The finiſh-
+ing of the temple, and the dedication of it, and
+keeping the paſſover: <i>in the reign of Artaxerxes king</i>
+<i>of Perſia</i>; in the 7th year of his reign, ꝟ. 7, 8.
+who is the ſame with <i>Darius</i> in the preceding chap-
+ter; ſo <i>Jarchi</i> and <i>Aben Ezra</i>; ſee the note on ch.
+vi. 14. <i>Ezra the ſon of Seraiah</i>; the high-prieſt,
+ſlain by <i>Nebuchadnezzar</i>, <i>Jer.</i> lii. 24. 27. this
+<i>Ezra</i> was a younger ſon of his, brother to <i>Joſedech</i>,
+and uncle to <i>Joſhua</i>, who were high-prieſts in ſuc-
+ceſſion; his pedigree is carried in the aſcending line
+up to <i>Aaron</i>, in this and the four following verſes;
+only ſix generations, for brevity-ſake, are omitted,
+between <i>Azariah</i> and <i>Meraioth</i>, which may be ſup-
+plied from 1 <i>Chron.</i> vi. 7—10. ſee the notes there.
+ꝟ. 6. <i>This Ezra went up from Babylon</i>, &c.] A
+ſecond time; for that he went up with <i>Zerubbabel</i>
+is clear from <i>Neh.</i> xii. 1. and is plainly intimated,
+ch. v. 4. <i>and he</i> was <i>a ready ſcribe in the law of Mo-</i>
+<i>ſes, which the Lord God of Iſrael had given</i>; the
+meaning is, not that he had a quick hand in writ-
+ing out copies of it, but was well verſed in the
+knowledge of it; had ſtudied it thoroughly, well
+inſtructed in it, and was abundantly qualified to
+teach it others; he was an eminent doctor of the
+law; ſo ſcribes, in the New Teſtament, who are
+the ſame with the lawyers, were ſuch as were
+teachers of the law; the word here uſed in the
+<i>Arabic</i> language ſignifies to be expert, as <i>Jarchi</i>{o}
+learned from one of their doctors: <i>and the king</i>
+<i>granted him all his requeſt, according to the hand of</i>
+<i>the Lord his God upon him</i>; either upon <i>Ezra</i>, giv-
+ing him favour with the king, and ſo ſucceſs and
+proſperity; or it may denote the divine influence
+of the God of <i>Ezra</i> upon the heart of the king,
+moving him to grant what he aſked of him, even
+every thing he deſired: he ſeems to have been ſent
+#block b
+upon an embaſſy to the king from the chief men at
+<i>Jeruſalem</i>; perhaps the governors of <i>Syria</i> had not
+ſo fully made the diſburſements the king in his de-
+cree had required them to make, ſince the following
+commiſſion chiefly reſpects ſuch things; and he was
+ſent on that errand to acquaint the king with it, as
+well as to perſuade thoſe that remained to return,
+and to obtain leave for it.
+ꝟ. 7. <i>And there went up</i> ſome <i>of the children of</i>
+<i>Iſrael</i>, &c.] Perhaps ſome of the ten tribes, as
+well as others of the tribes of <i>Judah</i> and <i>Benjamin</i>;
+who, notwithſtanding the edict of <i>Cyrus</i>, choſe to
+remain in <i>Babylon</i>, and in the countries of it, until
+they ſaw how things would go in <i>Judea</i>; and hear-
+ing that the temple was finiſhed, and that thoſe that
+had returned had built them houſes in their ſeveral
+cities, and proſpered, thought fit to return alſo:
+<i>and of the prieſts, and the Levites, and the ſingers</i>,
+<i>and the porters, and the Nethinims, unto Jeruſalem</i>;
+to take their places, and execute their offices in the
+temple now built; for of the <i>Levites</i> eſpecially,
+ſome of which were ſingers, and others porters,
+and of the <i>Nethinim</i>, there were but few that went
+up with <i>Zerubbabel</i>: now this journey of theirs was
+taken <i>in the 7th year of Artaxerxes the king</i>; that is,
+of <i>Darius Artaxerxes</i>, and this was the year after
+the temple was finiſhed; though it is thought by
+many learned men, and not without ſome ſhew of
+reaſon, that <i>Artaxerxes Longimanus</i> is meant.
+ꝟ. 8. <i>And he came to Jeruſalem in the fifth month</i>,
+&c.] With the above company; this was the
+month <i>Abib</i>, anſwering to part of <i>July</i> and part of
+<i>Auguſt: which</i> was <i>in the ſeventh year of the king</i>;
+as in the preceding verſe.
+ꝟ. 9. <i>For upon the firſt</i> day <i>of the firſt month be-</i>
+<i>gan he to go up from Babylon</i>, &c.] The month
+<i>Niſan</i>, anſwering to part of <i>March</i> and part of
+<i>April</i>; this was new year’s day: <i>and on the firſt</i>
+<i>day of the fifth month came he to Jeruſalem</i>; the 1ſt
+of the month <i>Ab</i>, as in the preceding verſe; ſo
+that he was juſt four months on his journey: <i>ac-</i>
+<i>cording to the good hand of his God upon him</i>; his
+power and providence, which gave him and his
+#catch company
+#notes
+n | Hierozoic. par. 1. l. 2. c. 50. col. 576.
+o | Comment. in Pſ. xlv. 1. {ar:مهر} acutus ingenio & ſolers fuit, Golius. col. 2272. in re exercitatus fuit & excultus, Caſtel. col. 2008. Ethiop. docuit, erudivit, ib. col. 2007.
+
+#page 111 f117
+#head Ch. vii. ꝟ. 10—19. <i>E Z R A.</i> 111
+#block a
+company health and ſtrength, ſupplied them with
+every thing neceſſary, directed, protected, and de-
+fended them, and brought them in ſafety to their
+journey’s end.
+ꝟ. 10. <i>For Ezra had prepared his heart to ſeek the</i>
+<i>law of the Lord</i>, &c.] To attain to the knowledge
+of it, that he might be maſter of it, and expert in
+it, and know what was not to be done, and what
+to be done; he had ſet his heart upon this, bent
+his ſtudies this way, and taken a great deal of pains
+in ſearching into it, in reading of it, and meditating
+on it: <i>and to do</i> it; he was not only concerned to
+get the theory of it, but to put it in practice, to
+exerciſe himſelf in it, that it might be habitual to
+him; <i>and</i> the rather, as his view and intentions
+were not merely for the ſake of himſelf, but <i>to</i>
+<i>teach in Iſrael ſtatutes and judgments</i>; and therefore
+it was not only neceſſary that he ſhould have a large
+and competent knowledge of the laws, moral, ce-
+remonial, and civil, but that he ſhould act accord-
+ing to them himſelf, that ſo by his example, as
+well as by his inſtructions, he might teach the
+people.
+ꝟ. 11. <i>Now this</i> is <i>the copy of the letter that the</i>
+<i>king Artaxerxes gave unto Ezra the prieſt</i>, &c.]
+This title relating to his office is juſtly given him,
+ſince he was the ſon of an high-prieſt, and lineally
+deſcended from <i>Aaron</i>, as the above account of his
+pedigree ſhews: <i>the ſcribe</i>, even <i>a ſcribe of the</i>
+<i>words of the commandments of the Lord, and of his</i>
+<i>ſtatutes to Iſrael</i>; the doubling of the word <i>ſcribe</i>
+ſhews that he was very wiſe and learned in the law,
+in the commandments and ſtatutes of it the Lord
+gave to <i>Iſrael</i>; not only in the language of it in
+which it was written, but in the matter and ſub-
+ſtance of it, in the things contained in it; for <i>dibre</i>
+ſignifies <i>things</i> as well as words.
+ꝟ. 12. <i>Artaxerxes king of kings</i>, &c.] Having
+ſeveral kings and kingdoms ſubject and tributary
+to him; for this was not merely a proud haughty
+title which the eaſtern kings{p} aſſumed, particularly
+the <i>Perſians</i>; for after <i>Cyrus</i> they were ſo in fact,
+who took this title alſo, and had it put on his ſe-
+pulchral monument, “Here I lie, <i>Cyrus</i>, king of
+kings{q};” this title was given to <i>Grecian</i> kings, par-
+ticularly <i>Agamemnon</i> is called king of kings{r}, he
+being general at the ſiege of <i>Troy</i>, under whom the
+reſt of the kings fought; if this was <i>Darius Hy-</i>
+<i>ſtaſpis</i>, of him <i>Cyrus</i> dreamt that he had wings on
+his ſhoulders, with one he covered <i>Aſia</i>, and with
+the other <i>Europe</i>{s}: <i>Unto Ezra the prieſt, a ſcribe</i>,
+<i>of the law of the God of heaven</i>; of which titles ſee
+in the preceding verſe: <i>perfect</i> peace, <i>and at ſuch a</i>
+<i>time</i>; the word <i>perfect</i> belongs to <i>Ezra</i>’s title as a
+ſcribe, ſignifying that he was a moſt learned and
+compleat ſcribe or teacher of the law of God;
+<i>peace</i> is not in the text, and the phraſe <i>at ſuch a</i>
+<i>time</i> reſpects the date of the letter, though not ex-
+preſſed, or is only an <i>et cætera</i>, ſee the note on ch.
+iv. 10.
+ꝟ. 13. <i>I make a decree</i>, &c.] Which, accord-
+ing to the laws of the <i>Medes</i> and <i>Perſians</i>, when
+ſigned, might not be changed, <i>Dan.</i> vi. 8. <i>that all</i>
+<i>they of the people of Iſrael, and</i> of <i>his prieſts, and</i>
+<i>Levites in my realm</i>; who remained there, and took
+not the benefit of the edict of <i>Cyrus</i>, which gave
+them leave to go; but neglecting the opportunity,
+it ſeems as if they could not now go out of the
+realm without a freſh grant, which is hereby given:
+#block b
+<i>which are minded of their own free will to go up to</i>
+<i>Jeruſalem, go with thee</i>; this decree did not oblige
+them to go whether they would or no; for they
+might, notwithſtanding this, continue if they
+pleaſed; it only gave them leave to make uſe of the
+preſent opportunity of going along with <i>Ezra</i>, if
+they choſe it.
+ꝟ. 14. <i>Foraſmuch as thou art ſent of the king, and</i>
+<i>of his ſeven counſellors</i>, &c.] Such a number the
+kings of <i>Perſia</i> uſed to have from the times of <i>Da-</i>
+<i>rius Hyſtaſpis</i>, who was choſen out of ſeven nobles
+to be king, and ever after the <i>Perſian</i> kings had
+ſeven counſellors privileged, as thoſe nobles were,
+<i>Eſther</i> i. 14. and <i>Ezra</i> had the honour to be ſent
+with a commiſſion from this king and his ſeven
+counſellors, <i>to enquire concerning Judah and Jeru-</i>
+<i>ſalem</i>; the inhabitants thereof, whether they had
+knowledge of, and behaved <i>according to the law of</i>
+<i>thy God which</i> is <i>in thine hand</i>; a copy of which he
+had with him, and was very expert in and conver-
+ſant with, and could readily and at once paſs judg-
+ment, whether they acted according to it or not.
+ꝟ. 15. <i>And to carry the ſilver and gold, which the</i>
+<i>king and his counſellors have freely offered unto the</i>
+<i>God of Iſrael, whoſe habitation</i> is <i>in Jeruſalem.</i>]
+In the temple built there; for the ſervice of which,
+either for purchaſing and procuring veſſels that
+were wanting in it, or for ſacrifices to be offered in
+it, the king and his nobles had made a voluntary
+contribution, and entruſted and ſent <i>Ezra</i> with it.
+ꝟ. 16. <i>And all the ſilver and gold that thou canſt</i>
+<i>find in all the province of Babylon</i>, &c.] Not that
+he might take it wherever he found it, whether
+the owners of it were willing he ſhould have it or
+not; but whatever was freely offered by them, as
+<i>Jarchi</i>, that he was allowed to take, whatever he
+could get in that way: <i>with the free-will-offering of</i>
+<i>the people</i>; of the people of the <i>Jews</i>, who thought
+fit to continue in the province: <i>and of the prieſts</i>,
+<i>offering willingly for the houſe of their God, which</i> is
+<i>in Jeruſalem</i>; thoſe free-will-offerings, whether of
+the natives of <i>Babylon</i>, or of any of the <i>Jewiſh</i> na-
+tion, for the ſervice of the temple at <i>Jeruſalem</i>, he
+had leave and a commiſſion to carry with him.
+ꝟ. 17. <i>That thou mayeſt buy ſpeedily with this mo-</i>
+<i>ney</i>, &c.] Thus freely contributed by one and ano-
+ther: <i>bullocks, rams, lambs</i>; which were for burnt-
+offerings: <i>with their meat-offerings, and their drink-</i>
+<i>offerings</i>; which always went along with the burnt-
+offerings, according to the law of <i>Moſes</i>; and which
+the king ſeemed to have a right knowledge of,
+being, no doubt, inſtructed by <i>Ezra</i>, or ſome
+other <i>Jew</i> in his court: <i>and offer them upon the</i>
+<i>altar of the houſe of your God which</i> is <i>in Jeruſalem</i>;
+the altar of burnt-offering in the temple there.
+ꝟ. 18. <i>And whatſoever ſhall ſeem good to thee, and</i>
+<i>to thy brethren</i>, &c.] The prieſts, that he ſhould
+think fit to take in to his aſſiſtance in this work: <i>to</i>
+<i>do with the reſt of the ſilver and gold</i>; which ſhould
+be left after the ſacrifices were offered up: <i>that do</i>
+<i>after the will of your God</i>; as they ſhould be di-
+rected by him, or was preſcribed by him in the
+law.
+ꝟ. 19. <i>The veſſels alſo that were given thee for the</i>
+<i>ſervice of the houſe of thy God</i>, &c.] Theſe were
+veſſels of ſilver, baſons of gold, and veſſels of fine
+copper; not what formerly belonged to the temple,
+they were delivered by <i>Cyrus</i> to <i>Sheſhbazzar</i>; but
+what the preſent king and his counſellors freely of-
+#catch fered
+#sig 7
+#notes
+p | See the Univerſal Hiſtory, vol 5. p. 16. 137. & vol. 11. p. 7, 8. Margin, &. p. 66.
+q | Strabo. Geograph. l. 15. p. 502.
+r | Vell. Patercul. Hiſt. Roman. l. 1. in initio.
+s | Herodot. Clio, ſive, l. 1. c. 209.
+
+#page 112 f118
+#head 112 E Z R A. Ch. vii. ꝟ. 20—28.
+#block a
+fered at this time, ſee ch. viii. 25, 26. thoſe <i>deliver</i>
+<i>thou before the God of Jeruſalem</i>; perfect and com-
+pleat, the full number of them, as the word ſigni-
+fies{t}; meaning not to be delivered before him, or
+in his preſence, as a witneſs thereof, but that they
+ſhould be dedicated and devoted to his ſervice, who
+was worſhipped in the temple at <i>Jeruſalem</i>, and by
+the inhabitants of it; he ſeems as if he thought him
+a topical deity, the God of that particular place,
+which was the notion of the heathens, ſee 1 <i>Kings</i>
+xx. 23. though he alſo ſpeaks of him as the God
+of heaven.
+ꝟ. 20. <i>And whatſoever more ſhall be needful for</i>
+<i>the houſe of thy God, which thou ſhalt have occaſion</i>
+<i>to beſtow</i>, &c.] For the beautifying and orna-
+menting the temple, ꝟ. 27. <i>beſtow</i> it <i>out of the</i>
+<i>king’s treaſure-houſe</i>; where the money collected by
+tribute, tax, and cuſtom was depoſited; his exche-
+quer, as it may be called, ſee ch. vi. 8.
+ꝟ. 21. <i>And I</i>, even <i>I Artaxerxes the king, do</i>
+<i>make a decree to all the treaſurers which</i> are <i>beyond</i>
+<i>the river</i>, &c.] The receivers of his tribute, tax,
+and cuſtom beyond the river <i>Euphrates</i>, on that ſide
+towards the land of <i>Iſrael: that whatſoever Ezra</i>
+<i>the prieſt, the ſcribe of the law of the God of heaven</i>;
+ſee ꝟ. 12. <i>ſhall require of you, it be done ſpeedily</i>;
+which ſeems at firſt a grant at large for whatſoever
+he ſhould want or demand, but is limited and re-
+ſtrained by what follows.
+ꝟ. 22. <i>Unto</i> 100 <i>talents of ſilver</i>, &c.] Which
+amounted to 35,300 pounds ſterling; theſe, ac-
+cording to <i>Jarchi</i>, were to buy the offerings or ſa-
+crifices with: <i>and</i> 100 <i>meaſures of wheat</i>; or <i>cors</i>,
+the ſame meaſure with the <i>Homer</i>, each of which
+held 10 ephahs, or 75 wine-gallons, 5 pints, and
+upwards; theſe, according to the ſame writer,
+were for meat-offerings, made of fine flour, or ra-
+ther bread-offerings, as they may be called: <i>and to</i>
+100 <i>baths of wine</i>; which was the ſame meaſure in
+liquids as the <i>Ephah</i> in things dry, a tenth part of
+the <i>Cor</i> or <i>Homer</i>, and held ſeven wine-gallons five
+pints, and upwards{u}; theſe were for the drink-
+offerings: <i>and to</i> 100 <i>baths of oil</i>; the ſame mea-
+ſure as before; theſe were to mix in the meat-offer-
+ings: <i>and ſalt without preſcribing</i> how much; be-
+cauſe it was uſed in all offerings, and was cheap,
+and therefore no meaſure is fixed, but as much
+as was wanting was to be given, ſee <i>Lev.</i> ii.
+1—13.
+ꝟ. 23. <i>Whatſoever is commanded by the God of</i>
+<i>heaven</i>, &c.] In the law given by <i>Moſes</i> to the
+people of <i>Iſrael: let it be diligently done, for the</i>
+<i>houſe of the God of heaven</i>; for the ſervice of it,
+particularly ſacrifices: <i>for why ſhould there be wrath</i>
+<i>againſt the realm of the king and his ſons?</i> through
+the neglect of the ſervice of God in the temple, and
+by reaſon of the default of the king’s treaſurers.
+ꝟ. 24. <i>Alſo we certify you, that touching any of</i>
+<i>the prieſts and Levites, ſingers, porters, Nethinims</i>,
+<i>or miniſters of this houſe of God</i>, &c.] The king
+had a right and perfect knowledge of the diſtinct
+offices and ſervices of thoſe perſons, ſee ꝟ. 7. <i>it</i>
+<i>ſhall not be lawful to impoſe toll, tribute, or cuſtom</i>
+<i>upon them</i>; that they might be the leſs incumbered
+with the affairs of life, and be more at leiſure to
+attend divine ſervice, and do it the more readily
+and freely; it was uſual with the heathens to except
+eccleſiaſtics from taxes, tributes, and impoſts; ſo
+#block b
+the prieſts in <i>Egypt</i>{w}, and the <i>Druids</i> here in <i>Bri-</i>
+<i>tain</i>{x}.
+ꝟ. 25. <i>And thou, Ezra, after the wiſdom of thy</i>
+<i>God, that</i> is <i>in thine hand</i>, &c.] Which he had a
+large ſhare of from the Lord, and could readily
+make uſe of to good purpoſe; and this may be
+meant of the law of God made with the higheſt
+wiſdom, and to know and obſerve which is an in-
+ſtance of wiſdom in men, <i>Deut.</i> iv. 6. <i>ſet magiſtrates</i>
+<i>and judges, which may judge all the people that</i> are
+<i>beyond the river, all ſuch as know the laws of thy</i>
+<i>God</i>; ſuch as God, in his great wiſdom, directed
+to in his wiſe law to be appointed over the people,
+to judge righteous judgment; to inform them in
+all matters of controverſy that might ariſe among
+them, and decide them according to it, and lead
+them into a greater and better knowledge of it,
+<i>Deut.</i> xvi. 18. and xvii. 9. <i>Jarchi</i> takes the word
+for <i>ſet</i> to be a comparative, and the ſenſe to be,
+that the wiſdom of <i>Ezra</i> was greater than the
+judges that judged the people, than them that knew
+the law: <i>and teach ye them that know</i> them <i>not</i>;
+ſuch people that were ignorant thereof; though
+the above writer interprets this of ignorant judges,
+“the judge that knows not to judge, make him
+know judgment to do it.”
+ꝟ. 26. <i>And whoſoever will not do the law of thy</i>
+<i>God, and the law of the king</i>, &c.] Either the
+judge who delays judgment, or does not execute it
+according to the law of God, and of the king; or
+the people, that don’t obey the law of God in mat-
+ters of religion, and the law of the king in civil
+things, <i>Judea</i> being now a province of the <i>Perſian</i>
+empire; though ſome think the law of the king
+only refers to this law or decree of the king, which
+gave the <i>Jews</i> power to execute their own laws:
+<i>let judgment be executed ſpeedily upon him</i>; imme-
+diately, without delay, according to the nature of
+his crime: <i>whether</i> it be <i>unto death</i>; if guilty of a
+capital crime, deſerving death, let him be put to
+death: <i>or to baniſhment</i>; from his native country
+to a foreign diſtant land; or <i>to rooting out</i>{y}, as the
+word ſignifies; an utter extirpation of him and his
+family, a deſtroying him root and branch; or, as
+<i>Jarchi</i> expreſſes it, a rooting him out of the world,
+his ſeed and family: <i>or to confiſcation of goods</i>; to
+payment of mulcts and fines: <i>or to impriſonment</i>;
+for ſuch a term of time; all according to the breach
+of what law he may be guilty of; thus far the
+king’s decree.
+ꝟ. 27. <i>Bleſſed</i> be <i>the Lord God of our fathers</i>,
+&c.] This is <i>Ezra</i>’s thankſgiving to God for the
+above decree: <i>which hath put</i> ſuch a thing <i>as this</i>
+<i>in the king’s heart</i>; which he rightly took to be of
+God, who wrought in him to will and to do: <i>to</i>
+<i>beautify the houſe of the Lord which</i> is <i>in Jeruſalem</i>;
+to provide for the ornamenting of it, for veſſels in
+it, as well as for ſacrifices; for as for the building
+of it, that was finiſhed.
+ꝟ. 28. <i>And hath extended mercy unto me, before</i>
+<i>the king and his counſellors, and before all the king’s</i>
+<i>mighty princes</i>, &c.] Before <i>Artaxerxes</i>, his ſeven
+counſellors, ꝟ. 14. and the nobles of his realm, in
+being appointed by them to carry their free-will-
+offerings to <i>Jeruſalem</i>, and the king’s commands to
+his treaſurers, with leave to take as many of the
+<i>Jews</i> with him as were willing to go: <i>and I was</i>
+<i>ſtrengthened as the hand of the Lord my God</i> was
+#catch upon
+#sig 7
+#notes
+t | {he:השלם} integra & pleno numero redde, Michaelis.
+u | See Cumberland’s Scripture-weights and meaſures, ch. 4. p. 137.
+w | Diodor. Sicul. l. 1. p. 66.
+x | Cæſar. Comment. de bello Gall. l. 6. c. 13.
+y | {he:לשרשו} ad eradicationem ejus, Pagninus, Montanus; ad eradicationem, Tigurine verſion, Vatablus, De Dieu, Michaelis.
+
+#page 113 f119
+#head Ch. viii. ꝟ. 1—20. E Z R A. 113
+#block a
+<i>upon me</i>; animated to undertake this work, and
+execute this commiſſion, being under the influence
+of divine favour and protection: <i>and I gathered to-</i>
+<i>gether out of Iſrael, chief men to go up with me</i>; he
+went about in the ſeveral parts where <i>Iſraelites</i>
+#block b
+dwelt, and perſuaded ſome of the principal men
+among them to go along with him to <i>Jeruſalem</i>,
+ſhewing them the king’s decree, which gave them
+leave; and their names and numbers are deſcribed
+in the next chapter.
+#block h
+C H A P. VIII.
+#block a
+#dropcap I
+IN this chapter we are told who and how many
+went up with <i>Ezra</i> to <i>Jeruſalem</i>, ꝟ. 1—14. the
+gathering of them together at a river, from whence
+he ſent to <i>Babylon</i> for <i>Levites</i> to come to him, who
+did, ꝟ. 15—20. the proclaiming a faſt for a ſafe
+and proſperous journey, ꝟ. 21, 22, 23. the deli-
+very of the veſſels and money given him into the
+hands of prieſts, to take the care and charge there-
+of, ꝟ. 24—30. their ſafe arrival at <i>Jeruſalem</i>,
+where they depoſited the gifts in the temple, offered
+ſacrifices to God, and delivered the king’s commiſ-
+ſions to his lieutenants and governors, ꝟ. 31—36.
+ꝟ. 1. <i>Theſe</i> are <i>now the chief of their fathers, and</i>
+this is <i>the genealogy of them</i>, &c.] Which follows
+from hence to the end of ꝟ. 14. <i>that went up with</i>
+<i>me from Babylon</i>; with <i>Ezra</i> the prieſt and ſcribe,
+the writer of this book: <i>in the reign of Artaxerxes</i>
+<i>the king</i>; that is <i>Darius Hyſtaſpis</i>, in the 7th year
+of his reign, ſee ch. vii. 1. 7. though many think
+<i>Artaxerxes Longimanus</i> is meant.
+ꝟ. 2. <i>Of the ſons of Phinehas; Gerſhom: of the</i>
+<i>ſons of Ithamar; Daniel</i>, &c.] Not <i>Daniel</i> the
+prophet, he was of the blood royal, and of the
+tribe of <i>Judah</i>; this was a prieſt, a deſcendant of
+<i>Ithamar</i>, as <i>Gerſhom</i> was of <i>Eleazar</i> in the line of
+<i>Phinehas: of the ſons of David; Hattuſh</i>; perhaps
+the ſame with him in 1 <i>Chron.</i> iii. 22. who was a
+deſcendant of <i>David</i> the king; theſe three men
+ſeem to have come alone without any of their fa-
+milies, at leaſt they are not mentioned, nor their
+numbers given, as the reſt that follow be.
+ꝟ. 3. <i>Of the ſons of Shechaniah, of the ſons of</i>
+<i>Pharoſh</i>, &c.] Who is ſo deſcribed, to diſtinguiſh
+him from another <i>Shechaniah</i>, ꝟ. 5. <i>Zechariah</i>:
+<i>and with him were reckoned by genealogy of the males</i>,
+150; males only were reckoned, not women and
+children; though that there were ſuch that went
+up is clear from ꝟ. 21. from hence to the end of
+ꝟ. 14. an account is given of the number of the
+males that went up with <i>Ezra</i>, who were chiefly,
+if not altogether, ſons of thoſe that went up with
+<i>Zerubbabel</i>; ſuch of them as were left there behind,
+and now returned, at leaſt a great number of them,
+ſee ch. ii. it is particularly remarked of the ſons of
+<i>Adonikam</i>, ꝟ. 13. that they were the laſt of them;
+not that they were the laſt that came in to go with
+<i>Ezra</i>, or were backward and dilatory, but the laſt
+with reſpect to the firſt of his ſons that were gone
+before, and ſeem with them to be the whole of his
+family; the number of all that went up under their
+reſpective heads amounts to 1496.
+ꝟ. 15. <i>And I gathered them together to the river</i>
+<i>that runneth to Ahava</i>, &c.] From whence alſo the
+river bore the ſame name; or that from the river,
+ſee ꝟ. 21. and may be the ſame with <i>Adiabene</i>, a
+country in <i>Aſſyria</i>, which had its name from the
+river <i>Adiava: and there abode we in tents three days</i>;
+or pitched their camp; this was the place of their
+rendezvous: <i>and I viewed the people, and the prieſts</i>;
+muſtered them, took the number of them, and
+what tribe and families they were of: <i>and found</i>
+<i>there none of the ſons of Levi</i>; excepting the prieſts.
+ꝟ. 16. <i>Then ſent I for Eliezer, for Ariel, for</i>
+#block b
+<i>Shemaiah, and for Elnathan, and for Jarib, and for</i>
+<i>Elnathan, and for Nathan, and for Zechariah, and for</i>
+<i>Meſhullam, chief men; alſo for Joiarib, and for Elna-</i>
+<i>than, men of underſtanding.</i>] Theſe were all in the camp,
+in ſome part of it, to whom <i>Ezra</i> ſent meſſengers to
+come unto him; three of them are of the ſame name;
+the firſt nine were men of chief note, rank, and dig-
+nity in their family, and the other two were noted for
+men of good ſenſe, and that could ſpeak to a caſe well,
+and ſo fit to be ſent on ſuch an affair as they were.
+ꝟ. 17. <i>And I ſent them with commandment unto</i>
+<i>Iddo the chief, at the place Caſiphia</i>, &c.] Not a
+place by the <i>Caſpian</i> ſea, and near the <i>Caſpian</i> moun-
+tains, as <i>Munſter</i>, which was too far off to go and
+return in the time they muſt, ſee ch. vii. 9. and
+viii. 15. 31. but as <i>Jarchi</i>, a place in <i>Babylon</i> ſo
+called, a village near it, or a pariſh or ſtreet in it;
+where <i>Ezra</i> knew lived many of the <i>Levites</i> and
+<i>Nethinim</i>, and where <i>Iddo</i> was the chief of the <i>Le-</i>
+<i>vites</i>, and over them both: <i>and I told them what</i>
+<i>they ſhould ſay unto Iddo</i>, and <i>to his brethren the Ne-</i>
+<i>thinims, at the place Caſiphia</i>; but <i>Iddo</i> was not
+one of the <i>Nethinim</i>; for he was chief of the <i>Le-</i>
+<i>vites</i>, and by his authority many of them were
+ſent as well as of the <i>Nethinim</i>; but none of the
+latter were over the <i>Levites</i>, for they were ſervants
+to them, ꝟ. 20. but, according to <i>Jarchi</i>, the <i>Ne-</i>
+<i>thinim</i> are not at all intended in this clauſe, who
+reads the words, <i>to Iddo and Achio</i>, (the name of a
+man with him; perhaps it may be better rendered,
+<i>to Iddo and his brother) who were appointed</i>, or <i>ſet-</i>
+<i>tled, in the place Caſiphia</i>; and with him <i>De Dieu</i>
+agrees, and ſo the <i>Syriac</i> verſion, <i>who dwelt in Ca-</i>
+<i>ſiphia: that they ſhould bring unto us miniſters for the</i>
+<i>houſe of our God</i>; both <i>Levites</i> to be ſingers and
+porters there, and the <i>Nethinim</i> to wait on them.
+ꝟ. 18. <i>And by the good hand of our God upon us</i>,
+&c.] Favouring their deſigns and orders, protect-
+ing thoſe that were ſent, and inclining thoſe they
+were ſent to, to uſe their intereſt and authority with
+thoſe that were under them, and making them willing
+alſo to agree to what was propoſed to them: <i>they</i>
+<i>brought us a man of underſtanding of the ſons of Mah-</i>
+<i>li, the ſon of Levi, the ſon of Iſrael</i>; an <i>Iſraelite</i>,
+of the tribe of <i>Levi</i>, in the line of <i>Mahli</i> a ſon of
+<i>Merari</i>, the third ſon of <i>Levi: and Sherebiah</i>; or ra-
+ther <i>even Sherebiah</i>; ſo <i>Aben Ezra</i>; for he is the
+underſtanding man that is meant, and deſcribed
+by his pedigree: <i>with his ſons and his brethren</i>, 18;
+all together made this number.
+ꝟ. 19. <i>And Haſhabiah, and with him Jeſhaiah</i>
+<i>of the ſons of Merari</i>, &c.] Theſe were of the
+ſame diviſion of <i>Levites</i> as <i>Sherebiah: his brethren</i>
+<i>and their ſons</i>, 20; theſe 38, with thoſe they came
+with, were all <i>Levites</i>; the <i>Nethinim</i> follow.
+ꝟ. 20. <i>Alſo of the Nethinims, whom David and</i>
+<i>the princes had appointed for the ſervice of the Le-</i>
+<i>vites</i>, &c.] To wait upon them, and miniſter to
+them, as they did to the prieſts; ſome think theſe
+were the ſame with the <i>Gibeonites</i>, whom <i>Joſhua</i>
+gave to the ſervice of the ſanctuary, and <i>David</i>
+confirmed; but others are of opinion theſe were dif-
+ferent from them, and an addition to them: 220
+<i>Nethinims: all of them were expreſſed by name</i>; in
+#catch the
+#sig Vol. III. N°. 4. G g
+#notes
+
+#page 114 f120
+#head 114 E Z R A. Ch. viii. ꝟ. 21—29.
+#block a
+the hiſtory that <i>Iddo</i> ſent of them to <i>Ezra</i>; and ſo
+the names of the <i>Levites</i>, though not here expreſ-
+ſed, only the names of thoſe they came with.
+ꝟ. 21. <i>Then I proclaimed a faſt there, at the river</i>
+<i>Ahava</i>, &c.] After the meſſengers to <i>Iddo</i> were re-
+turned with thoſe they brought with them: <i>that we</i>
+<i>might afflict ourſelves before our God</i>; humble them-
+ſelves before him for their ſins, confeſs them, and
+declare their repentance of them, and aſk forgive-
+neſs for them: <i>to ſeek of him a right way for us</i>;
+to take from thence towards <i>Jeruſalem</i>, to be di-
+rected by him in it; either by a prophet, or by a
+viſion in a dream, as <i>Aben Ezra</i>; or rather by the
+guidance of his providence; this they ſought in
+prayer by the river-ſide, where it had been uſual
+with them, and ſince has been, to perform religious
+exerciſes, ſee <i>Ezek.</i> i. 1. and iii. 15. <i>Acts</i> xvi. 13.
+hence <i>Tertullian</i>{z} calls the prayers of the <i>Jews ora-</i>
+<i>tiones littorales</i>: they ſought not ſo much which was
+the ſhorteſt and eaſieſt way for them to travel in,
+as which was the ſafeſt: <i>and for our little ones, and</i>
+<i>for all our ſubſtance</i>; for the ſafe conveyance of
+them; this ſhews, that though males only are
+numbred, as before, yet they had their wives and
+children with them; for little ones cannot be ſup-
+poſed without women to take care of them.
+ꝟ. 22. <i>For I was aſhamed to require of the king a</i>
+<i>band of ſoldiers and horſemen</i>, &c.] Which he
+might have had, only aſking for them; ſo great
+was the intereſt he had in the king’s favour: <i>to</i>
+<i>help us againſt the enemy in the way</i>; the <i>Arabs</i>, <i>Sa-</i>
+<i>maritans</i>, and others, that might lie in wait for
+them, to rob them of their ſubſtance: <i>becauſe we</i>
+<i>had ſpoken unto the king</i>; of the ſpecial favour of
+God to them, his ſingular providence in the pro-
+tection of them: <i>ſaying, The hand of our God</i> is
+<i>upon all them for good, that ſeek him</i>; that pray
+unto him, ſerve and worſhip him; his hand is
+open to them to beſtow all needful good upon
+them, temporal and ſpiritual, and his power and
+providence are over them, to protect and defend
+them from all evil: <i>but his power and his wrath</i> is
+<i>againſt all them that forſake him</i>; his word, his
+ways and worſhip; his powerful wrath, or the
+ſtrength and force of it, is exerted againſt them,
+and they are ſure to feel the weight and dreadful
+effects of it: and now all this being ſaid to the
+king, after this, to deſire a guard to protect them,
+it would look as if they had not that favour in the
+ſight of God, and did not believe what they had
+ſaid, but diſtruſted his power and providence to-
+wards them; therefore, rather than reflect any diſ-
+honour on God, they choſe to expoſe themſelves to
+danger, ſeeking his face and favour, and relying
+on his goodneſs and power.
+ꝟ. 23. <i>So we faſted, and beſought our God for</i>
+<i>this</i>, &c.] Sought the Lord by faſting and prayer
+for a good journey, and preſervation in it: <i>and he</i>
+<i>was entreated of us</i>; accepted their prayer, as <i>Jar-</i>
+<i>chi</i>, ſo that they came ſafe to <i>Jeruſalem.</i>
+ꝟ. 24. <i>Then I ſeparated twelve of the chief of the</i>
+<i>prieſts</i>, &c.] That were in company with him;
+ſo that it ſeems there were more than the two men-
+tioned, ꝟ. 2. very probably their families, or
+ſome of their brethren were with them: <i>Shere-</i>
+<i>biah, Haſhabiah, and ten of their brethren with</i>
+<i>them</i>; theſe men named were <i>Levites</i>, and not
+prieſts, ꝟ. 18, 19. and therefore the copulative
+#block b
+<i>and</i> muſt be ſupplied; <i>and Sherebiah</i>, <i>&c.</i> or with
+the 12 prieſts, <i>Sherebiah</i>, <i>&c.</i> and ten <i>Levites</i> more
+with them; ſo that the number of prieſts and <i>Le-</i>
+<i>vites</i> were equal, and in all 24.
+ꝟ. 25. <i>And I weighed unto them the ſilver, and the</i>
+<i>gold, and the veſſels</i>, &c.] When he delivered
+them to them; this he did as a proof of his own
+integrity and faithfulneſs, and as a ſecurity againſt
+any charge or accuſation of embezzling any part
+of them, and to ſet them an example; and alſo
+that they might be under no temptation of acting
+ſuch a part, and might be vindicated ſhould they
+be charged with it: even <i>the offering of the houſe of</i>
+<i>our God</i>; what was freely offered for the ſervice of
+it: <i>which the king and his counſellors, and his lords</i>,
+<i>and all Iſrael</i> there <i>preſent had offered</i>; as free-will-
+offerings, ſee ch. vii. 15, 16.
+ꝟ. 26. <i>I even weighed unto their hand</i> 650 <i>talents</i>
+<i>of ſilver</i>, &c.] Which, according to <i>Scheuchzer</i>{a},
+amount to 975,000 imperials, and of our money
+2,229,450 pounds ſterling: <i>and ſilver veſſels</i> 100
+<i>talents</i>; which came to 35,300 pounds, or 50,000
+imperials; according to <i>Jarchi</i>, there were 100
+veſſels, and every veſſel weighed a talent, and ſo
+<i>Aben Ezra</i>, which, with <i>Brerewood</i>{b}, was 375
+pounds: and <i>of gold</i> 100 <i>talents</i>; which, accord-
+ing to <i>Scheuchzer</i>{c}, were equal to 1,222,000 ducats
+of gold; the value of gold now is above 14 and a
+3d to the value of ſilver, by which may be judged
+the difference between 100 talents of gold and 100
+talents of ſilver; according to <i>David de Pomis</i>{d},
+there were two ſorts of talents; common talents,
+which weighed 60 pounds, and the talent of the
+ſanctuary, which weighed double to that.
+ꝟ. 27. <i>Alſo</i> 20 <i>baſons of gold, of</i> 1000 <i>drams</i>,
+&c.] Which were upwards of 1000 pounds of
+our money; for biſhop <i>Cumberland</i> ſays{e}, the <i>Per-</i>
+<i>ſian Daric Drachma</i>, or <i>dram</i>, weighed twenty
+ſhillings and four-pence; and, according to Dr.
+<i>Bernard</i>, it exceeded one of our guineas by two
+grains, ſee the note on 1 <i>Chron.</i> xxix. 7. <i>and two</i>
+<i>veſſels of fine copper, precious as gold</i>; which per-
+haps is the ſame with the <i>Indian</i> or <i>Perſian</i> braſs
+<i>Ariſtotle</i>{f} ſpeaks of, which is ſo bright and pure,
+and free from ruſt, that it cannot be known by its
+colour from gold; and that there are among the
+cups of <i>Darius</i> ſuch as cannot be diſcerned whether
+they are braſs or gold but by the ſmell: the <i>Syriac</i>
+verſion interprets it by <i>Corinthian</i> braſs, which was
+a mixture of gold, ſilver, and copper, made when
+<i>Corinth</i> was burnt, and which is exceeding valua-
+ble; of which <i>Pliny</i>{g} makes three ſorts, very pre-
+cious, and of which he ſays, it is in value next to,
+and even before ſilver, and almoſt before gold;
+but this ſort of braſs was not as yet in being:
+<i>Kimchi</i>{h} interprets the word here of its colour,
+being next to the colour of gold.
+ꝟ. 28. <i>And I ſaid unto them, Ye</i> are <i>holy unto the</i>
+<i>Lord, the veſſels</i> are <i>holy alſo</i>, &c.] As they were
+dedicated and ſet apart to holy ſervice, ſo the veſ-
+ſels were ſacred to holy uſes, and therefore not to
+be converted to any other: <i>and the ſilver, and the</i>
+<i>gold</i> are <i>a free-will-offering unto the Lord God of</i>
+<i>your fathers</i>; and therefore not to be made uſe of
+but in his ſervice.
+ꝟ. 29. <i>Watch ye, and keep</i> them, <i>&c.</i>] The
+veſſels, the gold, and the ſilver, that they be not
+hurt and diminiſhed: <i>until ye weigh</i> them <i>before the</i>
+#catch <i>chief</i>
+#notes
+z | Ad nationes, l. 1. c. 13. Vid. lib. de jejuniis, c. 16.
+a | Phyſica Sacra, vol. 4. p. 651.
+b | De pond. & pret. vet. num. c. 4.
+c | Ut ſupra.
+d | Tzemach David, fol. 57. 3.
+e | Scripture-weights and meaſures, ch. 4. p. 115.
+f | De mirabilibus, p. 704, vol. 1.
+g | Nat. Hiſt. l. 34. c. 1, 2.
+h | Sepher Shoraſh. rad. {he:צהב}.
+
+#page 115 f121
+#head Ch. viii. ꝟ. 30—36. E Z R A. 115
+#block a
+<i>chief of the prieſts and the Levites, and chief of the</i>
+<i>fathers of Iſrael at Jeruſalem, in the chambers of the</i>
+<i>houſe of the Lord</i>; that is, until they had delivered
+them in full weight, as they had received them,
+in the preſence of thoſe perſons as witneſſes, and
+into their hands, in order to be laid up in the
+chambers and treaſuries of the temple.
+ꝟ. 30. <i>So took the prieſts and the Levites</i>, &c.]
+The 12 prieſts and 12 <i>Levites</i>, mentioned in ꝟ.
+24. <i>the weight of the ſilver and the gold, and the</i>
+<i>veſſels, to bring</i> them <i>to Jeruſalem unto the houſe of</i>
+<i>our God</i>; this they undertook to do, and did.
+ꝟ. 31. <i>Then we departed from the river of Ahava</i>,
+<i>on the</i> 12<i>th</i> day <i>of the firſt month, to go unto Jeru-</i>
+<i>ſalem</i>, &c.] The month <i>Niſan</i>, anſwering to part
+of <i>March</i> and part of <i>April</i>; this was two days
+before the paſſover began: <i>and the hand of our God</i>
+<i>was upon us</i>; guiding, directing, and protecting
+them by his providence: <i>and he delivered us from</i>
+<i>the hand of the enemy, and of ſuch as lay in wait by</i>
+<i>the way</i>; either by intimidating them, that they
+dared not attack them, or by directing them to
+take a different road, whereby they eſcaped them,
+ſee ꝟ. 22.
+ꝟ. 32. <i>And we came to Jeruſalem, and abode</i>
+<i>there three days.</i>] Before they went about any bu-
+ſineſs, delivered what was committed to them for
+the uſe of the temple, and the commiſſions to the
+king’s officers; as it was but proper they ſhould
+have ſome reſt after ſuch a fatiguing journey.
+ꝟ. 33. <i>Now on the</i> 4<i>th day</i>, &c.] After their
+arrival at <i>Jeruſalem: was the ſilver and the gold</i>,
+<i>and the veſſels weighed in the houſe of our God</i>; the
+temple, that it might be ſeen and known, that the
+exact weight which had been depoſited with them
+was now faithfully delivered: this was done <i>by the</i>
+<i>hand of Meremoth the ſon of Uriah the prieſt, and</i>
+<i>with him</i> was <i>Eleazar the ſon of Phinehas</i>; theſe
+were prieſts: <i>and with them</i> was <i>Jozabad the ſon of</i>
+<i>Jeſhua, aud Noadiah the ſon of Binnui, Levites</i>;
+two prieſts and two <i>Levites</i>; for ſince there were
+of both that were charged with the above things,
+#block b
+it was proper there ſhould be ſome of both, when
+weighed, that they might be witneſſes of their
+fidelity.
+ꝟ. 34. <i>By number</i>, and <i>by weight of every one</i>;
+&c.] They were delivered in by tale and weight,
+which exactly agreed to the number and weight in
+which they received them: <i>and all the weight was</i>
+<i>written at that time</i>; an account was taken in
+writing, and laid up, that it might not only be
+known hereafter what free-will-offerings had been
+made in <i>Babylon</i>, but that it might be a voucher
+for the fidelity and integrity of thoſe that brought
+them, ſhould it ever be called in queſtion.
+ꝟ. 35. Alſo <i>the children of thoſe that had been</i>
+<i>carried away which were come out of the captivity</i>,
+&c.] Namely, thoſe that now came along with
+<i>Ezra: offered burnt-offerings unto the God of Iſrael</i>;
+by way of thankfulneſs for their deliverance from
+captivity, and for their ſafe journey: <i>twelve bul-</i>
+<i>locks for all Iſrael</i>; according to the number of the
+tribes; and there might be ſome of every tribe
+that now came up: 96 <i>rams</i>, 77 <i>lambs</i>; theſe and
+the bullocks were burnt-offerings: <i>twelwe he-goats</i>
+for <i>a ſin-offering</i>; according to the number of the
+twelve tribes, alſo to make atonement for ſins they
+had been guilty of: <i>all</i> this was <i>a burnt-offering</i>
+<i>unto the Lord</i>; excepting the twelve he-goats,
+which were a ſin-offering.
+ꝟ. 36. <i>And they delivered the king’s commiſſions</i>
+<i>unto the king’s lieutenants, and to the governors on</i>
+<i>this ſide the river</i>, &c.] The governors of the
+provinces of <i>Syria</i>, <i>Paleſtine</i> and <i>Judea</i>, which were
+on that ſide of <i>Euphrates</i> the land of <i>Iſrael</i> was:
+<i>and they furthered the people, and the houſe of God</i>;
+or <i>lifted</i> them <i>up</i>{h}, eaſed them of all burdens, and
+freed them from all impediments, and aſſiſted them
+and furniſhed them with every thing, as the decree
+of <i>Artaxerxes</i> enjoined them; and provided every
+thing as they required for ornamenting the temple,
+and for the ſacrifices of it; all which is to be un-
+derſtood of the king’s lieutenants and governors,
+who obeyed his commands.
+#block h
+C H A P. IX.
+#block a
+#dropcap E
+<i>EZRA</i> being informed by ſome of the princes,
+who complained unto him, of the marriages
+of many of the <i>Iſraelites</i> with the people of the
+land, the <i>Canaanites</i> and others, was greatly grieved
+and diſtreſſed, ꝟ. 1—5. upon which he made a
+confeſſion of their ſins to God, with great ſhame,
+ſorrow and contrition, and deprecated the evils
+which they deſerved, ꝟ. 6—15.
+ꝟ. 1. <i>Now when theſe things were done</i>, &c.]
+When the captives with <i>Ezra</i> had refreſhed them-
+ſelves, and weighed the money and veſſels they
+brought, and put them into the hands of proper
+perſons, and offered ſacrifices, and delivered the
+king’s commiſſions to his lieutenants and gover-
+nors, and ſhewn his own: <i>the princes came to me</i>;
+ſome of the nobles of <i>Iſrael</i>, the moſt religious of
+them, who were concerned at the corruptions that
+were among them, though not a ſufficient num-
+ber to reform them: <i>ſaying, the people of Iſrael</i>,
+<i>and the prieſts, and the Levites have not ſeparated</i>
+<i>themſelves from the people of the land</i>; but joined
+with them, though not in idolatrous practices, yet
+by marrying with them, which might lead them
+#block b
+into them: doing <i>according to their abominations</i>;
+not ſerving idols as they did, but imitating them
+in their marriages: even <i>of the Canaanites, the</i>
+<i>Perizzites, the Jebuſites, the Ammonites, the Moa-</i>
+<i>bites, the Egyptians, and the Amorites</i>; affinity with
+many of theſe was forbidden by an expreſs law,
+<i>Deut.</i> vii. 1, 3. all but the <i>Moabites</i>, <i>Ammonites</i>,
+and <i>Egyptians</i>, and from theſe for the ſame reaſon
+they were to abſtain; namely, leſt they ſhould be
+drawn into idolatry; that the prieſts and <i>Levites</i>
+ſhould do this, who ought to have known the law,
+and inſtructed the people better, was very ſad and
+ſhocking.
+ꝟ. 2. <i>For they have taken of their daughters for</i>
+<i>themſelves, and for their ſons</i>, &c.] Some that were
+widowers not only took wives to themſelves of the
+above nations, either when they were at <i>Babylon</i>,
+where many of theſe nations alſo were, or rather
+ſince their return; but they took for their ſons
+alſo, yea ſome that had wives took heatheniſh ones
+to them, ſee <i>Mal.</i> ii. 13, 14, 15. <i>ſo that the holy</i>
+<i>ſeed</i>; ſuch as the Lord had ſeparated from other
+nations, choſen them to be an holy people above
+all others, and devoted them to his ſervice and
+#catch worſhip:
+#sig 5
+#notes
+h | {he:ונשאו} elevaverunt, V. L. Piſcator; exaltaverunt, Pagninus, Montanus, Vatablus; ſublevarunt, Junius & Tremellius.
+
+#page 116 f122
+#head 116 E Z R A. Ch. ix ꝟ. 3—9.
+#block a
+worſhip: <i>have mingled themſelves with the people of</i>
+thoſe <i>lands</i>; before mentioned, by marrying with
+them: <i>yea, the hand of the princes and rulers hath</i>
+<i>been chief in this treſpaſs</i>; they were the firſt that
+went into it, were ringleaders of it, who ſhould
+by their authority and example have reſtrained
+others; or they were <i>in this firſt treſpaſs</i>{i}; which
+was the firſt groſs and capital one the people fell
+into after their return from the captivity.
+ꝟ. 3. <i>And when I heard this thing, I rent my gar-</i>
+<i>ment and my mantle</i>, &c ] Both inward and out-
+ward garments, that which was cloſe to his body, and
+that which was thrown looſe over it; and this he
+did in token of ſorrow and mourning, as if ſome-
+thing very dreadful and diſtreſſing, ſee <i>Job</i> i. 20.
+<i>and pluckt off the hair of my head, and of my beard</i>;
+did not ſhave them, and ſo tranſgreſſed not the
+law in <i>Lev.</i> xix. 27. but plucked off the hair of
+them, to ſhew his extreme ſorrow for what was
+told him; which has frequently been done by
+mourners on ſorrowful occaſions in various nations,
+ſee <i>Iſ.</i> xv. 2. So in the <i>additions</i> to <i>Eſther</i>, ch.
+xiv. 2. ſhe is ſaid to fill every place of joy with
+the tearings of her hair; and <i>Lavinia</i> in <i>Virgil</i>{k};
+ſeveral paſſages from <i>Homer</i>{l}, and other writers,
+both <i>Greek</i> and <i>Latin</i>, are mentioned by <i>Bochart</i>{m},
+as inſtances of it: <i>and ſat down aſtoniſhed</i>; quite
+amazed at the ingratitude of the people, that after
+ſuch favours ſhown them, in returning them from
+captivity unto their own land, and ſettling them
+there, they ſhould give into practices ſo contrary
+to the will of God.
+ꝟ. 4. <i>There were aſſembled unto me every one that</i>
+<i>trembled at the words of the God of Iſrael</i>, &c.]
+That had a reverence for the word of God, and
+the things contained in it; feared to break the laws
+of God, and trembled at his judgments, which
+they might apprehend would come upon tranſ-
+greſſors, ſee <i>Iſ.</i> lxvi. 2. <i>becauſe of the tranſgreſſion</i>
+<i>of thoſe that had been carried away</i>; into <i>Babylon</i>, and
+were now returned, and which was an aggravation
+of their tranſgreſſion: <i>and I ſat aſtoniſhed until the</i>
+<i>evening-ſacrifice</i>; or until the ninth hour, as the
+<i>Syriac</i> verſion, which was about our three o’clock
+in the afternoon, at which time the evening-ſacri-
+fice was offered; perhaps it was in the morning
+when <i>Ezra</i> firſt received his information from the
+princes.
+ꝟ. 5. <i>And at the evening-ſacrifice I roſe up from</i>
+<i>my heavineſs</i>, &c.] The ſigns and tokens of it,
+particularly ſitting on the ground; or <i>from my faſt-</i>
+<i>ing</i>{n}, having eaten nothing that day, it being early
+in the morning when he was told the above caſe:
+<i>and having rent my garment and my mantle</i>; which
+he had done before, and ſtill kept them on him
+in the ſame caſe: <i>fell upon my knees, and ſpread</i>
+<i>out my hands unto the Lord my God</i>; in the poſture,
+and with the geſture of an humble ſupplicant.
+ꝟ. 6. <i>And ſaid, O my God</i>, &c.] Here begins the
+the prayer of <i>Ezra</i>, and that with faith in God as
+his Covenant God, even when he was about to
+make confeſſion of ſin, and repentance for it; that
+prayer is right which is put up in faith, and that
+repentance genuine which is accompanied with faith,
+and flows from it: <i>I am aſhamed, and bluſh to lift</i>
+<i>up my face to thee, my God</i>; a true ſight and ſenſe
+of ſin cauſes ſhame and bluſhing, and never more
+than when a man is ſenſible of his covenant-inte-
+reſt in God, and of his grace and favour to him,
+#block b
+particularly in the forgiveneſs of his ſin, ſee <i>Ezek.</i>
+xvi. 61, 63. <i>for our iniquities are increaſed over our</i>
+<i>head</i>; ariſen and ſwelled like mighty waters, which
+ſeemed to threaten an overwhelming of them: <i>and</i>
+<i>our treſpaſs is grown up unto the heavens</i>; being
+done in an open, public and inſolent manner, and
+in ſuch numbers, that they were, as it were, piled
+up in heaps, reaching to heaven, and calling down
+vengeance from thence. <i>Ezra</i> includes himſelf as
+being one of the ſame nation; and theſe ſins be-
+ing ſo common, were become national ones, which
+involved all the individuals, and expoſed them to
+the divine reſentment.
+ꝟ. 7. <i>Since the days of our fathers</i> have <i>we</i> been
+<i>in a great treſpaſs unto this day</i>, &c.] The ſins
+they were guilty of had been long continued in,
+which was an aggravation of them: <i>and for our</i>
+<i>iniquities have we, our kings, and our prieſts, been</i>
+<i>delivered into the hand of the kings of the lands</i>; the
+ten tribes and their king into the hand of the king
+of <i>Aſſyria</i>, the kings of <i>Judah</i>, <i>Jehoiakim</i>, <i>Jeco-</i>
+<i>niah</i> and <i>Zedekiah</i>, into the hands of the king of
+<i>Babylon</i>, with the prieſts and people: <i>to the ſword</i>,
+<i>to captivity, and to a ſpoil</i>; ſome were ſlain with
+the ſword, others carried captive, and the houſes of
+them all plundered and ſpoiled: <i>and to confuſion of</i>
+<i>face, as</i> it is <i>this day</i>; being filled with ſhame when
+they reflected on their ſins, the cauſe of thoſe evils;
+and beſides, the captivity of the ten tribes continu-
+ed, and of many others, which expoſed them to
+ſhame among their neighbours.
+ꝟ. 8. <i>And now for a little ſpace, grace hath been</i>
+ſhewed <i>from the Lord our God</i>, &c.] It was but a
+ſmall time ſince the Lord firſt began to ſhew favour
+to them, ſo that they ſoon after began to revolt
+from him; which argued the ſtrange propenſity of
+their minds to that which is evil, and from which
+they could not be reſtrained by the recent good-
+neſs of God unto them: <i>to leave us a remnant to</i>
+<i>eſcape</i>; out of captivity, from whence a ſmall
+number were graciouſly and ſafely returned to their
+own land: <i>and to give us a nail in his holy place</i>;
+a fixed ſettlement in the land of <i>Judea</i>, the holy
+land the Lord had choſen, and in the temple, the
+holy place ſacred to his worſhip; or a prince of
+their own, <i>Zerubbabel</i>, to be the governor of them,
+under whom they might enjoy ſettled happineſs and
+proſperity, ſee <i>Iſ.</i> xxii. 23. <i>Zech.</i> x. 4. <i>that our God</i>
+<i>may lighten our eyes</i>; refreſh our ſpirits, chear our
+ſouls, and give us light and gladneſs, ſee 1 <i>Sam.</i>
+xiv. 27. <i>and give us a little reviving in our bondage</i>;
+for they were ſtill in ſome degree of bondage, be-
+ing in ſubjection, and tributaries to the kings of
+<i>Perſia</i>; but yet being returned to their own land,
+it was as life from the dead unto them, at leaſt
+it was giving them a little life, liberty and joy.
+ꝟ. 9. <i>For we</i> were <i>bondmen</i>, &c.] To the <i>Chal-</i>
+<i>deans</i> when in <i>Babylon</i>, which was more than the
+<i>Jews</i> in the times of Chriſt would own, <i>John</i> viii.
+33. <i>yet our God hath not forſaken us in our bondage</i>;
+had not left them to continue in it always: <i>but</i>
+<i>hath extended mercy unto us in the ſight of the kings</i>
+<i>of Perſia</i>; moved them to have pity and compaſ-
+ſion on them, and releaſe them: <i>to give us a re-</i>
+<i>viving</i>; whilſt in captivity, they were as in their
+graves, and like the dry bones in <i>Ezekiel</i>’s viſion,
+but revived upon the proclamation of <i>Cyrus</i>, and
+the encouragement he gave them to return to their
+own land: <i>to ſet up the houſe of our God, and re-</i>
+#catch <i>pair</i>
+#sig 7
+#notes
+i | {he:במעל הזה רשונה} in prævaricatione iſta prima, Pagninus, Montanus:
+k | Æneid. 12. prope finem. Vid. Ciceron. Tuſc. Quæſt. l. 3.
+l | Vid. Iliad. 10. ꝟ. 15. & Iliad. 22. ꝟ. 77, 78, 406. & Iliad. 24. ꝟ. 711.
+m | Hierozoic. par. 1. l. 2. c. 45. col. 481.
+n | {he:מתעניתי} jejunio meo, Michaelis; ſo Jarchi.
+
+#page 117 f123
+#head Ch. ix. ꝟ. 10—15. E Z R A. 117
+#block a
+<i>pair the deſolations thereof</i>; both to rebuild the
+temple, and to reſtore the worſhip of it: <i>and to</i>
+<i>give us a wall in Judah and in Jeruſalem</i>; not to
+ſet up the walls of <i>Jeruſalem</i>, and of other cities,
+which as yet was not done; but rather the walls
+of their houſes, which they had rebuilt; they had
+walled houſes given them in <i>Judah</i> and <i>Jeruſalem</i>;
+though the word ſignifies an hedge or fence, ſuch
+as is about gardens and vineyards, and may denote
+the protection of the kings of <i>Perſia</i>, which was a
+fence to them againſt the <i>Samaritans</i>, and others;
+and eſpecially the hedge of divine providence about
+them, which guarded and defended them, ſee <i>Job</i>,
+i. 10.
+ꝟ. 10. <i>And now, O our God, what ſhall we ſay</i>
+<i>after this?</i> &c.] What apology or excuſe can be
+made for ſuch ingratitude? what can be ſaid in
+favour of ſuch a people? what kindneſs can be
+expected to be ſhewn to a people who had behaved
+in ſo baſe a manner? <i>for we have forſaken thy com-</i>
+<i>mandments</i>; particularly thoſe which related to
+marriages with people of other nations.
+ꝟ. 11. <i>Which thou haſt commanded by thy ſervants</i>
+<i>the prophets</i>, &c.] <i>Moſes</i>, and <i>Joſhua</i>, and others,
+ſee <i>Deut.</i> vii. 3. <i>Joſh.</i> xxiii. 12. <i>Judg.</i> ii. 2. <i>ſaying</i>,
+<i>the land unto which ye go to poſſeſs it</i>; meaning the
+land of <i>Canaan</i>: <i>is an unclean land, with the filthi-</i>
+<i>neſs of the people of the lands, with their abomina-</i>
+<i>tions, which have filled it from one end to another</i>
+<i>with their uncleanneſs</i>; which is to be underſtood
+not of their idolatries only, but of their inceſtuous
+marriages, and impure copulations, on which account
+the Lord ſpewed out the old inhabitants of it; for
+which reaſon the <i>Jews</i> ought to have been careful
+not to have defiled it again by ſimilar practices; ſee
+<i>Lev.</i> xviii.
+ꝟ. 12. <i>Now therefore give not your daughters unto</i>
+<i>their ſons, nor take their daughters unto your ſons</i>,
+&c.] That is, in marriage, ſee <i>Deut.</i> vii. 3. where
+the prohibition is expreſſed in the ſame language:
+<i>nor ſeek their peace, and their wealth for ever</i>; that
+is, as long as they continue in their idolatries and
+impurities, ſee <i>Deut.</i> xxiii. 6. <i>that ye may be ſtrong</i>,
+<i>and eat the good of the land, and leave</i> it <i>for an in-</i>
+<i>heritance to your children for ever</i>; that they might
+be ſtrengthened and eſtabliſhed in the land into
+which they were brought, and enjoy all the good
+things it produced, and leave their children in the
+#block b
+poſſeſſion of it, to hold at leaſt until the Meſſiah
+came, ſee <i>Iſ.</i> i. 19.
+ꝟ. 13. <i>And after all that is come upon us for our</i>
+<i>evil deeds, and for our great treſpaſs</i>, &c.] As fa-
+mine, ſword, peſtilence and captivity, for their
+idolatries and other heinous ſins: <i>ſeeing that thou</i>
+<i>our God haſt puniſhed us leſs than our iniquities de-</i>
+<i>ſerve</i>; for they deſerved eternal puniſhment, where-
+as it was temporal puniſhment that was inflicted,
+and this moderate, and now ſtopped; the ſenſe is,
+according to <i>Aben. Ezra</i>, “thou haſt refrained
+from writing ſome of our ſins in the book of re-
+membrance, and thou haſt let them down below
+in the earth, according to the ſenſe of, <i>thou wilt</i>
+<i>caſt all their ſins into the depths of the ſea</i>;” but
+<i>Jarchi</i> better, “thou haſt refrained thyſelf from
+exacting of us all our ſins, and haſt exacted of us
+beneath our ſins (or leſs than they deſerve) and haſt
+not taken vengeance on us according to all our
+ſins:” <i>and haſt given us</i> ſuch <i>deliverance as this</i>;
+from captivity, which they now enjoyed.
+ꝟ. 14. <i>Should we again break thy commandments</i>,
+<i>and join in affinity with the people of theſe abomina-</i>
+<i>tions?</i> &c.] That are guilty of abominable idola-
+tries, and of all uncleanneſs: <i>would’ſt thou not be</i>
+<i>angry with us till thou hadſt conſumed</i> us; it might
+be juſtly expected: <i>ſo that</i> there ſhould be <i>no rem-</i>
+<i>nant nor eſcaping?</i> any left or ſuffered to eſcape
+the wrath of God, but all conſumed by it.
+ꝟ. 15. <i>O Lord God of Iſrael, thou</i> art <i>righteous</i>,
+&c.] And would appear to be ſo, ſhould <i>Iſrael</i> be en-
+tirely cut off, and utterly conſumed for their ini-
+quities: <i>for we remain yet eſcaped, as</i> it is <i>this day</i>;
+that they remained yet eſcaped out of captivity,
+and eſcaped the wrath and vengeance of God, was
+not owing to any deſerts of theirs, but to the
+grace and mercy of God, who had not ſtirred up
+all his wrath as their ſins deſerved: <i>behold, we</i> are
+<i>before thee in our treſpaſſes</i>; to do with us as ſeems
+good in thy ſight; we have nothing to plead on
+our behalf, but caſt ourſelves at thy feet, if ſo be
+unmerited favour may be ſhown us: <i>for we cannot</i>
+<i>ſtand before thee becauſe of this</i>; this evil of con-
+tracting affinity with the nations; we can’t defend
+ourſelves; we can’t plead ignorance of the divine
+commands; we have nothing to ſay for ourſelves,
+why judgment ſhould not be paſſed upon; we leave
+ourſelves in thine hands, and at thy mercy.
+#block h
+C H A P. X.
+#block a
+#dropcap U
+UPON <i>Ezra’s</i> prayer and confeſſion, it was
+propoſed by <i>Shechaniah</i>, that thoſe who had
+married ſtrange wives, ſhould put them away with
+their children, which they ſwore to do, ꝟ. 1—5.
+and proclamation was made throughout the land
+for all to meet at <i>Jeruſalem</i> in three days time, and
+accordingly they did, ꝟ. 6—9. when, at the ex-
+hortation of <i>Ezra</i>, all agreed to it, and perſons were
+appointed to ſee it done, and the work was finiſhed
+in the ſpace of three months, ꝟ. 10—17. and a liſt
+of the names of thoſe is given, who had married
+ſuch wives, and now put them away; of the prieſts,
+ꝟ. 18—22. of the <i>Levites</i>, ꝟ. 23, 24. of the other
+<i>Iſraelites</i>, ꝟ. 24—44.
+ꝟ. 1. <i>Now when Ezra had prayed, and when he</i>
+<i>had confeſſed, weeping</i>, &c. ] Had confeſſed the
+ſins of the people in prayer and ſupplication, with
+#block b
+many tears: <i>and caſting himſelf down before the</i>
+<i>houſe of God</i>; in the outward court before the
+temple, his face turned towards it, where he lay
+proſtrate: <i>there aſſembled to him out of Iſrael a very</i>
+<i>great congregation of men, and women, and children</i>;
+it was quickly ſpread abroad both in <i>Jeruſalem</i>, and
+places adjacent, that ſuch a great man, a com-
+miſſioner from the king of <i>Perſia</i>, and a prieſt of
+the <i>Jews</i>, was in the utmoſt diſtreſs, rending his
+garments, and plucking off his hair, and was
+crying and praying in a vehement manner; which
+brought a great concourſe of people, who con-
+cluded ſome great ſins were committed, and ſore
+judgments were coming upon them: <i>for the peo-</i>
+<i>ple wept very ſore</i>; being affected with his con-
+feſſions, cries, and tears, and fearing wrath would
+come upon them for their ſins.
+#catch ꝟ. 2.
+#sig Vol. III. Nº. 4. H h
+#notes
+
+#page 118 f124
+#head 118 E Z R A. Ch. x. ꝟ. 2—9.
+#block a
+ꝟ. 2. <i>And Shechaniah the ſon of Jehiel</i>, one <i>of the</i>
+<i>ſons of Elam, anſwered and ſaid unto Ezra</i>, &c.]
+This man ſeems to be one of thoſe that now came
+with <i>Ezra</i> from <i>Babylon</i>, ſee ch. viii. 3, 5. <i>we have</i>
+<i>treſpaſſed againſt our God, and have taken ſtrange</i>
+<i>wives of the people of the land</i>; not that he had
+taken any himſelf, being but juſt come into the
+land, nor is his name in the liſt of thoſe that had;
+but inaſmuch as many of the nation, of which he
+was a part, and his own father, and ſeveral of his
+uncles had, ꝟ. 26. he expreſſes himſelf in this
+manner: <i>yet now there is hope in Iſrael concerning</i>
+<i>this thing</i>; of a reformation of this evil, and of
+pardon for it.
+ꝟ. 3. <i>Now therefore let us make a covenant with</i>
+<i>our God</i>, &c.] Renew our covenant with him,
+and lay ourſelves under freſh obligation by pro-
+miſe and oath, and unanimouſly agree <i>to put away</i>
+<i>all the wives, and ſuch as are born of them</i>; he
+means all the ſtrange wives, ſuch marriages be-
+ing unlawful; and ſuch wives might the more
+eaſily be put away, ſince bills of divorce were in
+frequent uſe with the <i>Jews</i>, and the children of
+ſuch alſo being illegitimate; and the rather they
+were to be put away, leſt they ſhould corrupt other
+children, or get into the affections of their fathers,
+which might lead on to receive their mothers again,
+and eſpecially this was to be done as a puniſhment
+of their ſin: though no doubt but a proviſion
+was to be made, and was made, for the main-
+tenance both of wives and children: <i>according to</i>
+<i>the counſel of my Lord</i>; either of <i>Ezra</i>, whom he
+honours with this title, being a ruler under the
+king of <i>Perſia</i>; or of the Lord God, according to
+his will declared in his words which is his coun-
+ſel: <i>and of thoſe that tremble at the commandment</i>
+<i>of our God</i>; feared to break it, and dreaded the
+effect of ſuch a breach; and who no doubt would
+follow the counſel of the Lord, and join in their
+advice to act according to the propoſal made: <i>and</i>
+<i>let it be done according to the law</i>; as that directs
+in ſuch caſes.
+ꝟ. 4. <i>Ariſe</i>, &c.] From the ground, where he lay
+proſtrate: <i>for this matter</i> belongeth <i>unto thee</i>; as
+a prieſt and ſcribe of the law, well verſed in it,
+and therefore could direct what was to be done ac-
+cording to it; and as a ruler under the king of
+<i>Perſia</i>, and a commiſſioner of his, to enquire whe-
+ther the law of God was obſerved by the <i>Jews</i>, ch.
+vii. 14. and ſo had authority to put the law in ex-
+ecution: <i>we alſo</i> will be <i>with thee</i>; to help and
+aſſiſt in the reformation of this evil: <i>be of good</i>
+<i>courage, and do it</i>; don’t deſpair of going thro’
+it, though there may be ſome oppoſition to it;
+begin and doubt not of ſucceeding.
+ꝟ. 5. <i>Then aroſe Ezra</i>, &c.] From the ground
+where he lay: <i>and made the chief prieſts, and the</i>
+<i>Levites, and all Iſrael to ſwear, that they ſhould do</i>
+<i>according to this word</i>; he took an oath of all that
+were preſent, to do what was propoſed, namely,
+to put away ſtrange wives and their children: <i>and</i>
+<i>they ſware</i>; by means of which they were kept to
+their word of promiſe, an oath being a ſolemn,
+ſacred thing.
+ꝟ. 6. <i>Then Ezra roſe up from before the houſe of</i>
+<i>God</i>, &c.] Departed from thence: <i>and went into</i>
+<i>the chamber of Johanan the ſon of Eliaſhib</i>; who
+was of the family of the high-prieſt. <i>Eliaſhib</i> was
+grandſon of <i>Joſhua</i> the high-prieſt, and ſucceeded
+#block b
+his father <i>Joiakim</i> as ſuch; but though <i>Johanan</i>
+was never high-prieſt, being a younger ſon, how-
+ever he was a perſon of note, and had a chamber
+in the temple, whither <i>Ezra</i> went, either to ad-
+viſe with the princes and elders in it, ꝟ. 8. or to
+refreſh himſelf with food: <i>and</i> when <i>he came thi-</i>
+<i>ther, he did eat no bread, nor drink water</i>; or ra-
+ther <i>not yet had he eat bread</i>{o}, as ſome render it;
+that is, not till he came thither, from the time he
+firſt heard of the evil the people had committed;
+which very probably was early in the morning,
+and it was now evening: <i>for he mourned for the</i>
+<i>tranſgreſſion of them that had been carried away</i>;
+into captivity, but were now returned from it, and
+it grieved him the more, that after ſuch kindneſs
+ſhown them, they ſhould be guilty of ſuch an
+evil.
+ꝟ. 7. <i>And they made proclamation</i>, &c.] By the
+voice of an herald: <i>throughout Judah and Jeruſa-</i>
+<i>lem, unto all the children of the captivity</i>; who
+were returned from it: <i>that they ſhould gather them-</i>
+<i>ſelves together unto Jeruſalem</i>; within a time after
+mentioned.
+ꝟ. 8. <i>And that whoſoever would come within three</i>
+<i>days</i>, &c.] Or at the end of three days, as <i>Jarchi</i>;
+this was the ſpace of time allowed, and which was
+pitched upon for the quick diſpatch of this affair,
+to prevent any ſchemes that might be formed to
+obſtruct it, and leſt thoſe who had agreed to it,
+and promiſed to aſſiſt in it, ſhould repent and go
+from their word: <i>according to the counſel of the</i>
+<i>princes, and of the elders</i>; for though <i>Ezra</i> had a
+commiſſion at large from the king of <i>Perſia</i>, to
+enquire into and reform all abuſes, he choſe not to
+act of himſelf, but to have the opinion and con-
+ſent of the ſenate of the nation; this he prudently
+did to avoid their envy, and that he might have
+leſs oppoſition, and better ſucceſs: <i>his ſubſtance</i>
+<i>ſhould be forfeited</i>; or <i>devoted</i>{p} to ſacred uſes, to be
+put into the treaſury of the temple, and uſed in
+the ſervice of it, and therefore never to be return-
+ed: <i>and himſelf ſeparated from the congregation of</i>
+<i>thoſe that had been carried away.</i>; into captivity,
+but now returned from it; that is, ſhould be ex-
+communicated from them as a church, and be no
+more reckoned of the body politic, or a freeman
+of <i>Iſrael</i>, and ſo deprived of all privileges both in
+church and ſtate.
+ꝟ. 9. <i>Then all the men of Judah and Benjamin</i>,
+&c.] And ſuch of the 10 tribes that returned and
+dwelt among them: <i>gathered themſelves together</i>
+<i>unto Jeruſalem within three days</i>; the time fix-
+ed; which they were the more careful to obſerve,
+ſince it was enjoined by the authority of princes
+and elders, and the puniſhment in caſe of diſobe-
+dience very ſevere: <i>it</i> was <i>the ninth month, on the</i>
+20<i>th</i> day <i>of the month</i>; the month <i>Ciſleu</i>, which
+anſwers to part of <i>November</i> and part of <i>December</i>,
+ſo that the 20th day muſt be in the beginning of
+<i>December</i>; this was almoſt five months after <i>Ezra</i>
+came to <i>Jeruſalem</i>: <i>and all the people ſat in the</i>
+<i>ſtreet of the houſe of God</i>; the ſtreet which led to
+the temple, the eaſt-ſtreet, 2 <i>Chron.</i> xxix. 4. tho’
+ſome think this was the court of the people, called
+a ſtreet, becauſe it lay open, not yet walled in;
+and, according to <i>Joſephus</i>{q}, it was in an upper
+room of the temple, in which <i>Ezra</i> was, perhaps
+the ſame with the chamber of <i>Johanan</i>, ꝟ. 6.
+<i>trembling becauſe of</i> this <i>matter</i>; they were met
+#catch about;
+#notes
+o | {he:לא אכל} nondum comederat, Junius & Tremellius, Piſcator.
+p | {he:יחרם} anathema erit <i>vel</i> fore, Montanus, Junius & Tremellius, Piſcator; devoveretur, Michaelis.
+q | Antiq. l. 11. c. 5. §. 4.
+
+#page 119 f125
+#head Ch. x. ꝟ. 10—19. E Z R A. 119
+#block a
+about; ſome that were guilty, not knowing what
+puniſhment would be inflicted on them, and others
+that were not, yet dreaded the wrath of God, leſt
+that ſhould break out upon the whole congrega-
+tion for it: <i>and for the great rain</i>; which now fell,
+and which they interpreted as a token of the divine
+diſpleaſure; for though it was in winter-time, yet
+not with them a time of rain, for the former rain
+had fallen a month before; ſo that this being un-
+uſual and unexpected, they underſtood it as be-
+tokening evil to them.
+ꝟ. 10. <i>And Ezra the prieſt ſtood up</i>, &c.] In
+the midſt of the aſſembly to make his ſpeech, ac-
+quainting them with the reaſon of their meeting
+together: <i>and ſaid unto them, ye have tranſgreſſed</i>;
+the law of God in the following inſtance: <i>and</i>
+<i>have taken ſtrange wives</i>; of the people of the land
+and others, idolatrous perſons: <i>to increaſe the treſ-</i>
+<i>paſs of Iſrael</i>; to add to former iniquities, which
+had been the cauſe of the captivity.
+ꝟ. 11. <i>Now therefore make confeſſion to the Lord</i>
+<i>God of your fathers</i>, &c.] Of their ſin, and ex-
+preſs their deteſtation of it, and repentance for
+it: <i>and do his pleaſure</i>; obey his will, and par-
+ticularly in this caſe: <i>and ſeparate yourſelves from</i>
+<i>the people of the land</i>; the <i>Canaanites</i>, &c. have
+no fellowſhip with them, make no covenants, con-
+tracts and alliances with them for the future: <i>and</i>
+<i>from the ſtrange wives</i>; they had taken, put them
+away.
+ꝟ. 12. <i>Then all the congregation anſwered and ſaid</i>
+<i>with a loud voice</i>, &c.] That they might be heard,
+and to ſhew that they were willing and ready to
+comply with what was propoſed: <i>as thou haſt ſaid</i>,
+<i>ſo muſt we do</i>; being convinced of their ſin, they
+ſaw it was a duty incumbent on them to put
+away their ſtrange wives, and that there was a
+neceſſity of it, to avert the wrath of God from
+them.
+ꝟ. 13. <i>But the people are many</i>, &c.] Who have
+been guilty of this evil: <i>and it</i> is <i>a time of much</i>
+<i>rain, and we are not able to ſtand without</i>; in the
+ſtreet, becauſe of the rain: <i>neither</i> is <i>this a work</i>
+<i>of one day or two</i>; to enqure into this affair, who
+they are that have taken ſtrange wives, and to per-
+ſuade or oblige them to put them away: <i>for we</i>
+<i>are many that have tranſgreſſed in this thing</i>; in mar-
+rying ſtrange wives.
+ꝟ. 14. <i>Let now our rulers of all the congrega-</i>
+<i>tions ſtand</i>, &c.] Let the great <i>Sanhedrim</i>, or court,
+of judicature at <i>Jeruſalem</i>, be fixed and continued,
+and others: <i>and let all them which have taken ſtrange</i>
+<i>wives in our cities, come at appointed times</i>; to the
+court at <i>Jeruſalem</i>, at certain and fixed known
+times of their ſittings there for this purpoſe: <i>and</i>
+<i>with the elders of every city, and the judges thereof</i>;
+the principal magiſtrates of it, who were to teſtify
+that upon ſearch and enquiry thoſe were the men,
+and all the men in their city, that had taken ſtrange
+wives, and that they had put them away according
+to the order of the princes and elders; and this they
+propoſed to be done in every city, and the account
+to be brought to the <i>Sanhedrim</i> at <i>Jeruſalem</i>, who
+were to ſit at certain times till this affair was finiſh-
+ed: <i>until the fierce wrath of our God for this mat-</i>
+<i>ter be turned from us</i>; which it ſeems had broke
+out in ſome inſtances, and they feared would do
+yet more, unleſs this ſtep was taken, whereby they
+hoped it would be averted.
+ꝟ. 15. <i>Only Jonathan the ſon of Aſahel, and Ja-</i>
+#block b
+<i>haziah the ſon of Tikvah, were employed about the</i>
+<i>matter</i>, &c.] To ſee that this affair was conduct-
+ed in the manner propoſed; that the magiſtrates of
+every city brought the perſons that had been de-
+linquents, in their turns, of which they gave them
+notice, and took the account of them as they came:
+<i>and Meſhullam, and Shabbethai the Levite helped</i>
+<i>them</i>; aſſiſted them in this work; the other two
+perhaps were prieſts, and both theſe <i>Levites</i>; and
+theſe four were the only perſons appointed over
+this matter, as the phraſe in the preceding clauſe may
+ſignify; though <i>Jarchi</i> interprets it to a quite con-
+trary ſenſe, that they were the only perſons that
+oppoſed and objected to it; and ſo Dr. <i>Lightfoot</i>{r}
+underſtands it, and renders it, <i>ſtood againſt this mat-</i>
+<i>ter</i>; in which they were ſeconded by the two <i>Le-</i>
+<i>vites</i>, and the ſenſe is very probable.
+ꝟ. 16. <i>And the children of the captivity did ſo</i>,
+&c.] Put away their ſtrange wives: <i>and Ezra</i>
+<i>the prieſt</i>, with <i>certain chief of the fathers, after</i>
+<i>the houſe of their fathers, and all of them by</i> their
+<i>names were ſeparated</i>; from all their other buſineſs,
+and gave themſelves up to attend to this wholly:
+<i>and ſat down in the firſt day of the</i> 10<i>th month</i>;
+the month <i>Tebeth</i>, which anſwers to part of <i>Decem-</i>
+<i>ber</i> and <i>January</i>; this was 10 days after the aſ-
+ſembly of all the people met and broke up: theſe
+took their places in the great court, and there
+ſat <i>to examine the matter</i>; the accounts brought in
+from the ſeveral cities by the magiſtrates thereof,
+and recorded them.
+ꝟ. 17. <i>And they made an end with all the men</i>
+<i>that had taken ſtrange wives</i>, &c.] Finiſhed their
+enquiry and examination of them: <i>by the firſt day</i>
+<i>of the firſt month</i>; the month <i>Niſan</i>, anſwering to
+part of <i>March</i> and <i>April</i>; ſo that they were three
+months about this work.
+ꝟ. 18. <i>And among the ſons of the prieſts there</i>
+<i>were found that had taken ſtrange wives</i>, &c.] So
+that it need not be wondered at, that this evil
+ſhould ſpread among the people, when thoſe who
+underſtood the law, and ſhould have inſtructed
+the people in it, ſet ſuch an example: namely, <i>of</i>
+<i>the ſons of Jeſhua the ſon of Jozadak</i>; who was
+the high-prieſt; and perhaps for this fault of his
+in not reſtraining his ſons from ſuch unlawful mar-
+riages, is he repreſented in filthy garments, <i>Zech.</i>
+iii. 3. <i>and his brethren, Maaſiah, and Eliezer, and</i>
+<i>Jarib, and Gedaliah</i>; theſe were the brethren of
+<i>Jeſhua.</i>
+ꝟ. 19. <i>And they gave their hands that they would</i>
+<i>put away their wives</i>, &c.] They propoſed to do
+it, and actually did it: <i>and</i> being <i>guilty</i>; of which
+they were fully convinced: they offered <i>a ram of</i>
+<i>the flock for their treſpaſs</i>; to make atonement for
+it, and thereby ſet an example to others to do the
+like. <i>Aben Ezra</i> obſerves, that we don’t find that
+the treſpaſs-offering was a mulct to ſuch who mar-
+ried ſtrange wives, and conjectures, that it was the
+advice of the chief men to do it. From hence,
+to the end of ꝟ. 43. is a liſt of the men that had
+married ſtrange wives, and put them away; thoſe
+in ꝟ. 20, 21, 22. were prieſts; in ꝟ. 23, 24. <i>Le-</i>
+<i>vites</i>, and thoſe of them who were ſingers or por-
+ters; the reſt were <i>Iſraelites</i>: and it is a very com-
+mon diſtinction in <i>Rabbinical</i> writers, to diſtinguiſh
+the <i>Jews</i> into prieſts, <i>Levites</i>, and <i>Iſraelites</i>; of
+theſe we know no more than their names; ſome
+of the heads of the families may be obſerved in
+ch. 2.
+#catch ꝟ. 44.
+#sig 5
+#notes
+r | Works, vol. 1. p. 144.
+
+#page 120 f126
+#head 120 E Z R A. Ch. x. ꝟ. 44.
+#block a
+ꝟ. 44. <i>All theſe had taken ſtrange wives</i>, &c.] In
+all about 113: <i>and ſome of them</i> had <i>wives by whom</i>
+<i>they had children</i>; and yet they put them away,
+which made it the more difficult for them to do; and
+thoſe that had none, it is thought to be a mark of
+God’s diſpleaſure at ſuch marriages. No mention
+#block b
+being made of the children being put away, as
+<i>Shechaniah</i> propoſed, ꝟ. 3. it may be concluded
+they were not, but were taken care of to be edu-
+cated in the true religion, and entered proſelytes at
+a proper time; and the rather, as <i>Ezra</i> gave no
+orders about their putting away, ꝟ. 11.
+#catch The
+#notes

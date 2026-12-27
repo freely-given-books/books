@@ -1200,10 +1200,80 @@ date = 2026-12-22
 by = "editor"
 scope = "samuel-rutherford/letters"
 edition = "modern"
-rule = "The Modern English edition numbers the letters in plain figures (134, not CXXXIV): headings, file titles, contents, running heads, the ‡ notes' Part and letter numbers, and the back cover's source line. Volume I and II stay on the covers and title pages. The printed number of the 1664 book in brackets after the heading ("(94)") is left out: the ‡ note gives it. The Classic keeps Bonar's Roman numerals and the bracketed numbers."
+rule = "The Modern English edition numbers the letters in plain figures (134, not CXXXIV): headings, file titles, contents, running heads, the ‡ notes' Part and letter numbers, and the back cover's source line. Volume I and II stay on the covers and title pages. The printed number of the 1664 book in brackets after the heading ('(94)') is left out: the ‡ note gives it. The Classic keeps Bonar's Roman numerals and the bracketed numbers."
 source = "Chat, the editor 2026-12-22: 'for the modern Letters, I think we should change the Roman numerals for regular numbers. Most people can't do Roman numerals passed 10'; and 'Yes please' to dropping the bracketed old numbers"
 doc = ""
 check = ""
 back_apply = "none"
 pending = []
 note = "Same numbers in both editions, so letter 134 is CXXXIV. The site's volume descriptions, shared by both editions, use figures too."
+
+[[decision]]
+id = "D-129"
+date = 2026-12-21
+by = "editor"
+scope = "global"
+edition = "both"
+rule = "Church fathers and other ancient writers: three texts. The original from a public-domain critical edition (site); the Classic = the best old English translation in the translator's own words, not rebased; the Modern = our new translation from the original. The Didache trial is the pattern for level of English and for notes."
+source = "The editor 2026-12-21: 'Okay that sounds good' to the three-text plan (Vikunja FATHERS-1, FATHERS-2); on the Didache trial: 'Yes it's a good level', 'Footnotes are good'"
+doc = "EDITION-RULES.md#8-translated-books"
+check = ""
+back_apply = "none"
+pending = []
+note = "Differs from D-056, where the original itself is the Classic. No book started; the editor asked on 12-21 to prepare only."
+
+[[decision]]
+id = "D-131"
+date = 2026-12-25
+by = "editor"
+scope = "global"
+edition = "modern"
+rule = "Our own translations from Latin follow the pattern of Jerome on Malachi (second draft): natural English at the level of the Berean Standard Bible, not the more literal NASB; the author's own wording of Scripture is translated, not replaced by the BSB; the words he builds an argument on are kept; a variant reading is never followed without a note."
+source = "Chat, the editor 2026-12-25: 'like the Berean Standard Bible in terms of translation vs the NASB which would be more literal'; on the second draft: 'I think this should be the base for how we translate upcoming works from Latin. Let's solidify this'"
+doc = "EDITION-RULES.md#8-translated-books"
+check = ".claude/skills/latin-translation/scripts/align_check.py (phrase matches only)"
+back_apply = "none"
+pending = []
+note = "Changes section 8 point 2 for new books: there the quotations were BSB, with the author's reading kept only where his argument needs it. Wyclif and Hus On Simony were signed under the earlier rule and stay as they are."
+
+[[decision]]
+id = "D-132"
+date = 2026-12-26
+by = "editor"
+scope = "john-gill/exposition"
+edition = "classic"
+rule = "Gill's Exposition in print: 22 paperbacks, 6x9, two columns (New Testament I-VIII, Old Testament I-XIV, each numbered by itself), inside margin 1.125in for all, covers navy (New) and soft brown (Old). Print only, no ebooks."
+source = "Chat, the editor 2026-12-25 (no ebooks; colours; 22 volumes; margin) and 2026-12-26: 'The insides look good'"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "The text is read on the commentary site."
+
+[[decision]]
+id = "D-133"
+date = 2026-12-26
+by = "editor"
+scope = "john-gill/exposition"
+edition = "classic"
+rule = "On the book site Gill's Exposition is two sets, the New Testament and the Old Testament, each one page with its volumes, not 22 books."
+source = "Chat, the editor 2026-12-26: 'I think 2 sets'"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "Each set is one release unit, signed off together: john-gill/exposition-of-the-new-testament and john-gill/exposition-of-the-old-testament (volume.toml texts)."
+
+[[decision]]
+id = "D-134"
+date = 2026-12-26
+by = "editor"
+scope = "john-gill/commentary"
+edition = "classic"
+rule = "The older 'Gill's Commentary: 1 & 2 Timothy' is taken off the book site; the new sets replace it."
+source = "Chat, the editor 2026-12-26: 'Remove the older Gill book'"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "It was never released, so no address or download goes away; its files stay in books/john-gill/commentary/."

@@ -206,7 +206,8 @@ them too; for what the uneducated can understand is no less appealing to the edu
 
 ## 5. Scripture
 
-1. **Quotations are from the BSB.**
+1. **Quotations are from the BSB.** (Not in our own translations from Latin or Greek: there the
+   author's own wording of the verse is translated, `EDITION-RULES.md` section 8.)
 2. **The BSB is adjusted lightly where the author's argument rests on the King James wording**
    (the editor, 2026-11-14), changed just there and no more:
    - Jas 4:5: Owen reads it as sin's spirit in us, so the BSB's "the Spirit He caused to dwell in us
