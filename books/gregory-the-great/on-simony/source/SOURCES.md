@@ -20,6 +20,7 @@ Scans: archive.org `selectlibraryofn12scha` and `selectlibraryofn12schauoft` (XI
 - Begun from CCEL's text of the two volumes, then compared with the machine readings of both scans of each. The
   places where both scans agreed against CCEL were looked at on the page: about twenty words and stops of CCEL's were
   wrong and are corrected ("Creator" for its "Creditor", "vigour" for "rigour", "world" for "word").
+- One slip of the print is put right in the reading text, in a note of Barmby's: "the bishop Autun" is now "the bishop of Autun".
 - Not compared: which words are italic. Small capitals are not kept.
 - Letter 6.8 is printed as Barmby prints it, with a pointer to 5.53 where Gregory repeats himself.
 

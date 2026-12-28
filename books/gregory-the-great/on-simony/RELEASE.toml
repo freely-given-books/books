@@ -9,7 +9,7 @@ summary = "What Gregory the Great preached and wrote against simony, 590-603: hi
 file = "source/barmby-boyle.thml.xml"
 description = "Our text of James Barmby's translation of thirty-seven letters in A Select Library of Nicene and Post-Nicene Fathers, second series, vols. XII and XIII (New York: The Christian Literature Company, 1895 and 1898), begun from CCEL's text and corrected to scans of the prints, and of Patrick Boyle's A Homily of Saint Gregory the Great on the Pastoral Office (Dublin: M. H. Gill and Son, 1908), from a scan (CC0). Method: source/SOURCES.md"
 url = "https://archive.org/details/selectlibraryofn12scha"
-sha256 = "db001429d40f00042402ffcb19352a5a39711bccc08b75da5d0f767a0733b541"
+sha256 = "e7f310ed658e18d507d2475b161d08fb55fb58ba2010e0c0962f4eac4aebda6e"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]

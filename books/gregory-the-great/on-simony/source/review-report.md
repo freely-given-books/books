@@ -3,7 +3,7 @@
 | kind | count |
 | --- | --- |
 | spelling | 192 |
-| emendation | 87 |
+| emendation | 88 |
 | spacing | 66 |
 | punctuation | 22 |
 
@@ -53,6 +53,7 @@
 - [letters-2.typ] Matth . x . → Matt 10:
 - [letters-2.typ] . xxi . → 21:
 - [letters-2.typ] Matth . x . → Matt 10:
+- [letters-3.typ note] bishop → bishop of
 - [letters-3.typ note] note → n.
 - [letters-3.typ note] See → See the first
 - [letters-3.typ note] 1 → on this Epistle
