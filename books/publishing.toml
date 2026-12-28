@@ -413,6 +413,7 @@ volume_descriptions = [
 lulu = ["", ""]   # volumes 1-2
 
 ["apostolic-fathers/the-apostolic-fathers"]
+ready = { date = "2026-12-28", commit = "1655ebb9" }
 # a book of the church fathers (EDITION-RULES.md section 8, D-129): this is the old translation, Lightfoot's of
 # 1891, on the site, as an ebook and as a PDF, not printed; year of that printing
 year = 1891
@@ -420,10 +421,12 @@ description = "The Apostolic Fathers in the English of J. B. Lightfoot, with his
 paperback = false
 
 ["apostolic-fathers/the-apostolic-fathers/modern"]
+ready = { date = "2026-12-28", commit = "1655ebb9" }
 # our own new translation from the Greek
 description = "The earliest Christian writings after the New Testament, newly translated from the Greek into plain modern English: two letters under the name of Clement, the seven letters Ignatius wrote on his way to die at Rome, Polycarp's letter and the account of his martyrdom, the Didache, the Letter of Barnabas and the letter to Diognetus. With notes, and with J. B. Lightfoot's introductions of 1891."
 
 ["gregory-the-great/on-simony"]
+ready = { date = "2026-12-28", commit = "1655ebb9" }
 # a book of the church fathers (EDITION-RULES.md section 8, D-129): the old translations, on the site, as an ebook
 # and as a PDF, not printed; year of the latest of their printings
 year = 1908
@@ -431,10 +434,12 @@ description = "What Gregory the Great preached and wrote, between 590 and 603, a
 paperback = false
 
 ["gregory-the-great/on-simony/modern"]
+ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's letters in modern English, corrected from the Latin; the homilies and the decree new from the Latin
 description = "Those who sold doves in the temple, said Gregory the Great, have their heirs in the church: all who take a price for the laying on of hands. Here is what he preached and wrote against simony between 590 and 603, in plain modern English: two homilies, the decree of his council at Rome, and thirty-seven letters to bishops, kings and queens. The letters are James Barmby's translation, modernized and corrected from the Latin; the homilies and the decree are newly translated."
 
 ["gregory-the-great/the-pastoral-rule"]
+ready = { date = "2026-12-28", commit = "1655ebb9" }
 # a book of the church fathers (EDITION-RULES.md section 8, D-129): this is the old translation, Barmby's of 1895,
 # on the site, as an ebook and as a PDF, not printed; year of that printing
 year = 1895
@@ -442,5 +447,6 @@ description = "Gregory the Great's book on the care of souls, written about 591,
 paperback = false
 
 ["gregory-the-great/the-pastoral-rule/modern"]
+ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
