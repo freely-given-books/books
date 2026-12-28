@@ -20,5 +20,8 @@ Homily 4 and the decree are in the Modern only: no old English of them in the pu
 | `source/SOURCES.md` | the prints used and how each text was made and checked |
 | `style.typ` | contents with the letters, running heads, where each note falls |
 
+The Modern ends with a list, "Elsewhere in Gregory": where he touches on simony in his other works. References only (the
+editor, 2026-12-28): his homilies and the *Morals on Job* are for books of their own.
+
 No introduction of our own (the editor, 2026-12-27). The repository is the source since 2026-12-28; the drafts are
 in `work/church-fathers/gregory-simony/`.

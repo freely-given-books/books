@@ -106,6 +106,10 @@ is not changed.
 | 13.41 | 13.44 | 1909 (1526) | July 603 |
 | the decree | 5.57a | after 1365 (988) | July 5, 595 |
 
+"Elsewhere in Gregory" was drawn from a search of the Latin of all the letters, the homilies, the *Dialogues* and Books 17-35
+of the *Morals* (Migne 76, 77), and of the Oxford translation of the *Morals* (1844-50) by subject. Book, chapter and paragraph
+numbers are Migne's; the MGH numbers were read on its pages.
+
 ## Our English (`chapters/modern`)
 
 Made by Claude, December 2026. The letters are Barmby's translation put into modern English and corrected from the

@@ -163,3 +163,21 @@ Gregory to Eulogius, bishop of Alexandria.
 One day, when talk arose between me and my friends about the custom of the churches, a man who had been a student of medicine in the great city of Alexandria told us that he had had a fellow student at the same lectures, a boy of the worst depravity, who, he said, was suddenly ordained a deacon. And he added that the boy had been ordained through bribes and gifts, for he admitted that this custom had grown up in the holy church of Alexandria. When I heard this, I was astonished and greatly amazed that the tongue of the most holy and most blessed man, my lord Eulogius, which calls so many heretics back to the catholic faith, has not cut off the heresy of simony from the holy church of Alexandria. And who will there be whose urging or correction will be able to amend this, if his great and wonderful teaching leaves it without amendment?
 
 So for the absolving of your soul, for the increase of your reward, and so that your works may be perfect in everything before the eyes of the Judge who is to be feared, you ought to hurry to pull up and root out completely the heresy of simony, which was the first to arise in the church, from your most holy see, which is ours too.#footnote[‡ Gregory counted Rome, Alexandria, and Antioch together as the one see of Peter.] For this is why it comes about that the holiness of the church’s orders has fallen away from very many: because people are brought to those orders not for their life and works, but for bribes. But if a man’s merits are sought and not his bribes, unworthy people do not come to ordination. And your reward will begin to grow all the greater, the more the good men who come to sacred orders give their care to winning souls.
+
+== Elsewhere in Gregory
+
+#emph[Homilies on the Gospels], Homily 39: Christ drives the sellers of doves out of the temple.
+
+#emph[Morals on Job], Book 4, paragraph 2: Peter’s curse on Simon.
+
+#emph[Morals on Job], Book 28, paragraph 38: Peter receives Cornelius and turns Simon away.
+
+#emph[Morals on Job], Book 32, paragraph 38: the man who bought his office, afraid to keep it and afraid to leave his flock.
+
+#emph[Dialogues], Book 1, chapter 9: the priest who saved money to become a bishop.
+
+#emph[Dialogues], Book 4, chapter 52: the bishop who was paid for a burial in his church.
+
+#emph[Letters], Book 4, Letter 13 (MGH 4.13): a priest is to lose his office if he paid for it.
+
+#emph[Letters], Book 9, Letter 10 (MGH 9.155): Maximus of Salona to be examined for simony.
