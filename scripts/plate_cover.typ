@@ -104,6 +104,8 @@
   subtitle: none,
   author: [Author],
   spine-title: none,
+  // spine-author: none takes `author`; false (opt-in) leaves the name off a wide spine, the title alone
+  // and larger (The Apostolic Fathers)
   spine-author: none,
   // the clear space between anything on a thin spine and each fold: Lulu's
   // 1/8in, the most its trim can move the spine toward either cover
@@ -242,7 +244,7 @@
     // running down it from that same point. The title runs down the rest.
     // Everything inside what survives the trim.
     let safe = spine - 2 * SPINE_TRIM
-    let spine-name = if spine-author != none { spine-author } else { author }
+    let spine-name = if spine-author == false { [] } else if spine-author != none { spine-author } else { author }
     let spine-title = if spine-title != none { spine-title } else { title }
     if safe > 0.2in {
       place(top + left, dx: spine-x, dy: BLEED, box(width: spine, height: trim-height, {
@@ -259,6 +261,11 @@
         let name-y = 0.66in
         let foot = trim-height - 0.62in - s - 0.16in
         let title-size = calc.min(14pt, safe / 1in * 72pt * 0.42)
+        if spine-author == false {
+          place(top + center, dy: name-y, rotate(90deg, reflow: true,
+            box(width: foot - name-y, height: safe, align(center + horizon,
+              text(font: DISPLAY, weight: "bold", size: calc.min(20pt, safe / 1in * 72pt * 0.62), fill: ink, spine-title)))))
+        } else {
         let name-text(size) = text(font: SERIF, weight: "medium", size: size, tracking: 0.1em,
           fill: accent, upper(spine-name))
         context {
@@ -287,6 +294,7 @@
                 if edition != none { h(0.1in); diamond(6pt, accent, drawn: drawn-diamonds); h(0.1in); if edition-art != none { box(baseline: 0pt, edition-art(title-size * 0.6 * 0.66)) } else { text(font: SERIF, weight: "medium", size: title-size * 0.6, tracking: 0.1em, fill: accent, upper(edition)) } }
               }))))
           }
+        }
         }
       }))
     } else if spine > 2 * spine-clearance {

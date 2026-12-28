@@ -35,7 +35,7 @@
   title: [], author: [], title-y: -6in,
   art: front(label),
   spine-title: [The Apostolic Fathers],
-  spine-author: [Clement, Ignatius, Polycarp],
+  spine-author: false, // the title alone (the editor, 2026-12-27)
   pages: 258,
   ink: ink, accent: brown, label: ink, paper: rgb("#F3EDE0"),
   press-name: (front: image("art/press-name-front.svg", height: 4.225pt),
