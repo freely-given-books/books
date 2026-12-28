@@ -110,7 +110,7 @@ git). `./fgb` sets up colophon's Python environment itself the first time:
 
 ### The Typst templates
 
-`@local/fgbooks` and `@local/fgbooksLBCF` come from
+`@local/fgbooks`, `@local/fgbooks-commentary` (Gill's and Jerome's commentaries) and `@local/fgbooksLBCF` come from
 [fgbooks-typst](https://github.com/freely-given-books/fgbooks-typst), checked
 out at `typst/fgbooks-typst`. Each release is a tag there (`0.5.2`;
 `fgbooksLBCF-0.1.0` for any other package), and a book pins its version in
