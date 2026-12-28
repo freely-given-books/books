@@ -1,0 +1,19 @@
+name: A new book
+description: Propose a book for the library
+labels: [new book]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Author and title
+    validations: {required: true}
+  - type: textarea
+    id: source
+    attributes:
+      label: The source you have in mind
+      description: An EEBO-TCP number (A#####), a CCEL page, a scan
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes:
+      label: Why this one

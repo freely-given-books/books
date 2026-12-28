@@ -36,6 +36,7 @@ concurrency: r2-files
 
 jobs:
   upload:
+    if: github.repository == 'freely-given-books/books'   # not in a fork
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
