@@ -42,7 +42,7 @@
 #counter(footnote).update(0)
 // page fit: a chapter ended short, or a note or heading fell badly; its spacing set so it falls well (page-fit skill)
 #[
-  #set text(spacing: 106%, tracking: 0em)
+  #set text(spacing: 100%, tracking: 0.01em)
   #include "chapters/typ/part-3.typ"
 ]
 #counter(footnote).update(0)
