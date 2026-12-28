@@ -1,11 +1,11 @@
-// The new translation's cover: cover.typ's, labelled, with our words on the back (EDITION-RULES.md
-// section 8). PLACEHOLDER, as cover.typ.
+// The new translation's cover, the paperback's: cover.typ's, with its own label and our words on the back
+// (chapters/modern/ignatius-romans.typ, 4:1).
 #import "cover.typ": cover
 #cover(
-  edition: [Translated from the Greek],
+  label: [Translated from the Greek],
   epigraph: [
-    As this broken bread was scattered over the mountains and was gathered together and became one,
-    so may your church be gathered together from the ends of the earth into your kingdom.
+    I am God’s wheat, and I am being ground by the teeth of wild animals, so that I may be found to be the
+    pure bread of Christ.
   ],
-  epigraph-source: [The Didache, chapter 9],
+  epigraph-source: [Ignatius to the Romans, chapter 4],
 )
