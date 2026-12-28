@@ -24,10 +24,22 @@
 #counter(footnote).update(0)
 #include "chapters/typ/homilies.typ"
 #counter(footnote).update(0)
-#include "chapters/typ/letters-1.typ"
+// page fit: a chapter ended short, or a note or heading fell badly; its spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 100%, tracking: 0.005em)
+  #include "chapters/typ/letters-1.typ"
+]
 #counter(footnote).update(0)
-#include "chapters/typ/letters-2.typ"
+// page fit: a chapter ended short, or a note or heading fell badly; its spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 100%, tracking: 0.015em)
+  #include "chapters/typ/letters-2.typ"
+]
 #counter(footnote).update(0)
-#include "chapters/typ/letters-3.typ"
+// page fit: a chapter ended short, or a note or heading fell badly; its spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 100%, tracking: 0.005em)
+  #include "chapters/typ/letters-3.typ"
+]
 #counter(footnote).update(0)
 #include "chapters/typ/letters-4.typ"

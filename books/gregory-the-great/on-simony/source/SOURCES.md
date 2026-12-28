@@ -25,7 +25,7 @@ Scans: archive.org `selectlibraryofn12scha` and `selectlibraryofn12schauoft` (XI
 
 **Homily 17:** Patrick Boyle's translation, *A Homily of Saint Gregory the Great on the Pastoral Office*, second
 thousand (Dublin: M. H. Gill and Son; New York: Benziger Brothers, 1908), pp. 1-24. Public domain. Read by machine
-from the scan, then proofread against the page pictures.
+from the scan (archive.org `homilystgregory00greguoft`), then proofread against the page pictures.
 
 Reading text (`chapters/typ`): American spelling; Bible references in the edition's style, corrected to the verse in
 English Bibles where the print gives the Latin number without a note (`review-report.md` lists every change). Barmby's

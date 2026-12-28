@@ -1,0 +1,41 @@
+# Release record of On Simony: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, gregory-the-great/on-simony/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "What Gregory the Great preached and wrote against simony, 590-603: his homily to the bishops in the English of Patrick Boyle (1908) and thirty-seven letters in the English of James Barmby (1895, 1898)."
+
+[[source]]
+file = "source/barmby-boyle.thml.xml"
+description = "Our text of James Barmby's translation of thirty-seven letters in A Select Library of Nicene and Post-Nicene Fathers, second series, vols. XII and XIII (New York: The Christian Literature Company, 1895 and 1898), begun from CCEL's text and corrected to scans of the prints, and of Patrick Boyle's A Homily of Saint Gregory the Great on the Pastoral Office (Dublin: M. H. Gill and Son, 1908), from a scan (CC0). Method: source/SOURCES.md"
+url = "https://archive.org/details/selectlibraryofn12scha"
+sha256 = "db001429d40f00042402ffcb19352a5a39711bccc08b75da5d0f767a0733b541"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "Boyle's homily, 1908, the scan our text of it was made from"
+url = "https://archive.org/details/homilystgregory00greguoft"
+
+[[witness]]
+description = "Vol. XII, a second scan"
+url = "https://archive.org/details/selectlibraryofn12schauoft"
+
+[[witness]]
+description = "Vol. XIII"
+url = "https://archive.org/details/selectlibraryofn13schaff"
+
+[[witness]]
+description = "Vol. XIII, the printing of 1905"
+url = "https://archive.org/details/selectlibraryofn0013phil"
+
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (gregory-the-great/on-simony/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+summary = "Two homilies, the decree of the council at Rome in 595 and thirty-seven letters of Gregory the Great against simony, in modern English: the letters are James Barmby's translation, modernized and corrected from the Latin of Migne's Patrologia Latina; the homilies and the decree are newly translated from it, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []
