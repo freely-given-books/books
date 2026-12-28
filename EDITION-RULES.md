@@ -311,9 +311,10 @@ editor, 2026-12-13, card #273, Wyclif *On Simony*; Hus *On Simony* follows the s
    - A word, tense or image the author builds on is kept, in the verse and in his comment alike.
    - A variant reading or a correction of the printed Latin is never followed without a note; plain
      misprints are corrected and listed.
-   - **Which Latin (the editor, 2026-12-28, D-137):** where the *Monumenta Germaniae Historica* (MGH) has
-     edited the work, its text comes before Migne's *Patrologia Latina* (PL). Migne is the text where the
-     MGH has none, and a witness beside it where it has one.
+   - **Which Latin (the editor, 2026-12-28, D-137, D-138):** where the *Monumenta Germaniae Historica*
+     (MGH) has edited the work, or the Vienna edition of the Latin fathers (CSEL) has it in a volume in
+     the public domain, that text comes before Migne's *Patrologia Latina* (PL). Migne is the text where
+     neither has the work, and a witness beside them where one does.
 
    Method and examples: the `latin-translation` skill.
 3. **The editors' notes of the base edition are kept** (the 1898 Wyclif side-notes, Novotný's notes

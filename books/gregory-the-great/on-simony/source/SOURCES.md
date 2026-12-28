@@ -44,16 +44,20 @@ Migne, *Patrologia Latina* 77, which reprints the Maurists' text of 1705 and whi
 **The homilies:** Migne, *Patrologia Latina* 76 (the MGH has only the letters). The Latin is not yet in this folder.
 
 Where the two editions of the letters differ in sense, the Modern follows the text of the MGH (December 2026: 37 letters and
-the decree compared from first word to last, some 100 places settled). It keeps Migne's reading, or the plain sense, where the
-MGH's own text is doubtful:
+the decree compared from first word to last, some 100 places settled). In six places a note (‡) tells the reader of a doubt.
 
-- 3.48, "the unity of souls in love can do more than bodily presence" (MGH *plus in caritate animos unitas, quam corporalis
-  potest venerari praesentia*, hard Latin).
-- 5.53, "has not yet wept" (*necdum* in the register's manuscripts; MGH *nec*).
-- 9.49, Caelestius (MGH *Caelestinus*, a slip of the copies for the companion of Pelagius).
-- 9.106, "What then?" (MGH *Quod si licet*, from a corrector's hand).
-- 9.110, the abbot is named, Cyriacus (MGH only "the abbot"; its note says he is meant).
-- 11.61, "to ask" (*petere*, the printed editions; the manuscripts' *praeterea* gives no smooth sense).
+The MGH's text is followed, and the Latin or the name is explained:
+
+- 3.48, *plus in caritate animos unitas, quam corporalis potest venerari praesentia*: hard Latin, but the manuscripts'
+  (Migne: *animorum unitas ... unire*).
+- 9.110, "the abbot" without his name, Cyriacus (Migne has it; the MGH's note says he is meant).
+- 11.61, *praeterea*, the manuscripts' word; the sentence is rough (*petere*, "to ask", is only in the printed editions).
+
+The MGH's text is not followed:
+
+- 5.53, "has not yet wept": *necdum* in the register's manuscripts and Migne; MGH *nec*.
+- 9.49, Caelestius: MGH *Caelestinus*, a slip of the copies for the companion of Pelagius.
+- 9.106, "What then?": MGH *Quod si licet*, only a correction in the manuscripts.
 
 The MGH prints letter 9.106 from the copy sent to one bishop, so "you" and "brother" are singular there. The dates under the
 titles are the MGH's. Dating lines that the MGH leaves out, or gives to another letter, are left out (2.48, 5.58, 9.11, 11.56,
