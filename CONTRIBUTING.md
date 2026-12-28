@@ -43,6 +43,7 @@ You need git, [uv](https://docs.astral.sh/uv/) and [Typst](https://typst.app)
    ```sh
    git fetch upstream && git merge upstream/main
    git submodule update --init
+   git -C typst/fgbooks-typst fetch --tags
    ```
 
 ## How a book is made
