@@ -28,10 +28,22 @@
 #counter(footnote).update(0)
 #include "chapters/typ/to-john.typ"
 #counter(footnote).update(0)
-#include "chapters/typ/part-1.typ"
+// page fit: a chapter ended short, or a note or heading fell badly; its spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 103%, tracking: 0em)
+  #include "chapters/typ/part-1.typ"
+]
 #counter(footnote).update(0)
-#include "chapters/typ/part-2.typ"
+// page fit: a chapter ended short, or a note or heading fell badly; its spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 100%, tracking: 0.005em)
+  #include "chapters/typ/part-2.typ"
+]
 #counter(footnote).update(0)
-#include "chapters/typ/part-3.typ"
+// page fit: a chapter ended short, or a note or heading fell badly; its spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 100%, tracking: 0.01em)
+  #include "chapters/typ/part-3.typ"
+]
 #counter(footnote).update(0)
 #include "chapters/typ/part-4.typ"

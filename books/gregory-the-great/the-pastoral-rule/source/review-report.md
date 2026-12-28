@@ -2,9 +2,9 @@
 
 | kind | count |
 | --- | --- |
-| spacing | 710 |
-| emendation | 490 |
-| spelling | 369 |
+| spacing | 715 |
+| emendation | 491 |
+| spelling | 371 |
 | punctuation | 99 |
 | grammar | 1 |
 
@@ -34,7 +34,7 @@
 - [part-1.typ] xv → 15
 - [part-1.typ] Kings → Sam
 - [part-1.typ] xi → 11
-- [part-1.typ] Ecclus . xi . → Eccl 11:
+- [part-1.typ] . xi . → 11:
 - [part-1.typ] xx → 20
 - [part-1.typ] Isai . xxxix . → Isa 39:
 - [part-1.typ] . iv . 16 → 4:30
@@ -290,10 +290,10 @@
 - [part-3.typ] . xv . → 15:
 - [part-3.typ] xvi → 16
 - [part-3.typ] Isai . lxvi . → Isa 66:
-- [part-3.typ] Ecclus . x . → Eccl 10:
+- [part-3.typ] . x . → 10:
 - [part-3.typ] Psal . cxxxvii . → Ps 137:
 - [part-3.typ] Matth . xx . → Matt 20:
-- [part-3.typ] Ecclus . x . → Eccl 10:
+- [part-3.typ] . x . → 10:
 - [part-3.typ] Philip . ii . → Phil 2:
 - [part-3.typ] xli → 41
 - [part-3.typ] 25 → 34
@@ -335,7 +335,7 @@
 - [part-3.typ] . ix . → 9:
 - [part-3.typ] viii → 8
 - [part-3.typ] vi → 6
-- [part-3.typ] Ecclus . xii . → Eccl 12:
+- [part-3.typ] . xii . → 12:
 - [part-3.typ] iv → 4
 - [part-3.typ] Matth . vi . → Matt 6:
 - [part-3.typ] xii → 12
@@ -445,7 +445,7 @@
 - [part-3.typ] . xxxiv . → 34:
 - [part-3.typ] . xxxi . → 32:
 - [part-3.typ] . ii . → 2:
-- [part-3.typ] Ecclus . vii . → Eccl 7:
+- [part-3.typ] . vii . → 7:
 - [part-3.typ] Isai . i . → Isa 1:
 - [part-3.typ] . xxxiv . → 34:
 - [part-3.typ] iv → 4
@@ -484,6 +484,7 @@
 - [part-3.typ] . viii . → 8:
 - [part-3.typ] ii → 11
 - [part-3.typ] . xix . → 19:
+- [part-3.typ] addressed → addressed to
 - [part-3.typ] . xiii . → 13:
 - [part-3.typ] xii → 12
 - [part-3.typ] . iii . → 3:
@@ -670,6 +671,7 @@
 - behoves → behooves
 - calmess → calmness
 - clangour → clangor
+- died → dyed
 - disfavour → disfavor
 - dishonourable → dishonorable
 - favourably → favorably
@@ -695,6 +697,7 @@
 - salvavation → salvation
 - seige → siege
 - sepulchres → sepulchers
+- sever → severs
 - shall → shalt
 - spue → spew
 - strengthed → strengthened
