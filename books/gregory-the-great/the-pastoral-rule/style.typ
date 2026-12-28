@@ -87,7 +87,7 @@
     let loc = it.element.location()
     let top = it.level == 2
     set text(hyphenate: false, size: if top { 1em } else { 0.88em }, weight: if top { "bold" } else { "regular" })
-    block(sticky: top, above: if top { 1em } else { 0.52em }, below: 0.52em,
+    block(sticky: top, above: if top { 0.9em } else { 0.46em }, below: 0.46em,
       inset: (left: if top { 0em } else { 1em }), width: 100%, link(loc, grid(
         columns: (1fr, 1.8em), align: (left, right + bottom),
         par(first-line-indent: 0pt, justify: false, leading: 0.55em, hanging-indent: if top { 0em } else { 1.3em },

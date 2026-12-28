@@ -185,7 +185,8 @@
       // --- spine and back: the plate's ground --------------------------------
       // `ground` is gradient stops (head to foot) or any fill
       let ground-fill = if type(ground) == array { gradient.linear(dir: ttb, ..ground) } else { ground }
-      place(top + left, rect(width: front-x, height: page-height, fill: ground-fill))
+      // (with a band the ground is one colour: it runs under the front too, so no hairline shows at the fold)
+      place(top + left, rect(width: if band != none { page-width } else { front-x }, height: page-height, fill: ground-fill))
 
       // --- front: the plate, cut at the fold and the bleed --------------------
       place(top + left, dx: front-x, box(width: trim-width + BLEED, height: page-height, clip: true, {

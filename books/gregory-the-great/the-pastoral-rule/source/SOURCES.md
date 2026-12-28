@@ -44,3 +44,11 @@ Bible, not of the NASB). Made by Claude, December 2026.
 - The preface is Barmby's own, copied from the Classic by `preface_to_modern.py`.
 - The chapter headings are modern forms of the old ones. The notes marked ‡ are ours.
 - Nothing in copyright was consulted for wording.
+
+## Cover
+
+Caspar Luyken, *David plays the harp before Saul*, etching, 1712 (from Jan Luyken's *Schriftuurlyke geschiedenissen*).
+Rijksmuseum, Amsterdam, RP-P-OB-45.855, given by the museum as CC0 (`art/luyken-david-harp-1712.jpg`). `art/fade.py`
+crops the border, sets it in one ink and fades its edges; nothing else is changed. The design and the green band are
+the church fathers' own (`scripts/fathers_cover.typ`, D-135). The back's words are from the prologue of Part Three, each
+edition's own.
