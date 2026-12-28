@@ -7,6 +7,7 @@
 | Word slips: Qwen 4 (`./fgb proof`) | 714 passages, none unanswered; 22 flags: 7 corrected, 15 are Barmby's own words | 712 passages, none unanswered; 20 flags: 6 reworded, 14 right as they stand |
 | Gap marker: Qwen 4 (`./fgb gapmark`); the top 15% of sentences by words, read (seed 1228) | 157 sentences: the wrong name of a book in a reference, five places | 289 sentences: nothing to correct |
 | Random 5% of the rest (seed 1228), read | 128 sentences: nothing to correct | 142 sentences: nothing to correct |
+| A second random 5% (seed 4242), read | nothing to correct | nothing to correct |
 | Bible references with a quotation (`refs.py --quotes`): 429 in both | none weak; 12 "missing" are right: the Apocrypha, and Psalms by the Latin numbers | |
 
 Every flag of the Classic was settled on two scans of the 1895 printing, by their machine reading.
