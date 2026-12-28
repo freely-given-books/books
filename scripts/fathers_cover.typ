@@ -24,7 +24,8 @@
   title-size: 31pt,
   label: [],          // what edition it is, under the title
   plate: none,        // read("art/plate.png", encoding: none)
-  plate-height: 4.5in, // of a plate 5.75in wide
+  plate-width: 5.75in, // a tall picture is set narrower, centred, to stand clear of the press's seal
+  plate-height: 4.5in,
   plate-dy: 2.36in,
   spine-title: none,
   spine-author: none, // none: `by`; false: the title alone
@@ -43,7 +44,7 @@
   ))))
   plate-cover(
     plate: plate,
-    plate-at: (dx: 0in, dy: plate-dy, width: 5.75in, height: plate-height),
+    plate-at: (dx: if plate-width == 5.75in { 0in } else { (5.5in - plate-width) / 2 }, dy: plate-dy, width: plate-width, height: plate-height),
     ground: GROUND,
     band: (height: BAND-HEIGHT, fill: band, text: ON-BAND, accent: RULE),
     title: [], author: [], title-y: -6in,

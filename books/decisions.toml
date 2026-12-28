@@ -1279,6 +1279,34 @@ pending = []
 note = "It was never released, so no address or download goes away; its files stay in books/john-gill/commentary/."
 
 [[decision]]
+id = "D-137"
+date = 2026-12-28
+by = "editor"
+scope = "every work translated or corrected from the Latin"
+edition = "modern"
+rule = "Where the Monumenta Germaniae Historica (MGH) has edited a work, its text is preferred to Migne's Patrologia Latina (PL). PL stays the text where the MGH has none, and a witness beside it where it has one."
+source = "Chat, the editor 2026-12-28: 'Where possible I think we should prefer the MGH over the PL'"
+doc = "EDITION-RULES.md section 8"
+check = ""
+back_apply = "gregory-the-great/on-simony"
+pending = []
+note = "First used in On Simony: Gregory's letters and the decree of 595 (source/SOURCES.md, Latin). His homilies and the Pastoral Rule are not in the MGH. The old English of a Classic is not changed by it. D-136 is Jerome's print (its own branch)."
+
+[[decision]]
+id = "D-138"
+date = 2026-12-28
+by = "editor"
+scope = "every work translated or corrected from the Latin"
+edition = "modern"
+rule = "Where the Vienna edition of the Latin fathers (CSEL, Corpus Scriptorum Ecclesiasticorum Latinorum) has a work in a volume in the public domain, its text is preferred to Migne's Patrologia Latina (PL), as the MGH's is (D-137)."
+source = "Chat, the editor 2026-12-28: 'good call on the CSEL. Let's do that'"
+doc = "EDITION-RULES.md section 8"
+check = ""
+back_apply = "none"
+pending = []
+note = "Books finished before it are not reopened by it. A volume still in copyright is not used."
+
+[[decision]]
 id = "D-135"
 date = 2026-12-28
 by = "editor"
