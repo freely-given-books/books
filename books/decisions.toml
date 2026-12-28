@@ -1279,20 +1279,6 @@ pending = []
 note = "It was never released, so no address or download goes away; its files stay in books/john-gill/commentary/."
 
 [[decision]]
-id = "D-135"
-date = 2026-12-28
-by = "editor"
-scope = "books of the early church fathers"
-edition = "both"
-rule = "Every cover of the church fathers has one design: cream paper, dark ink, an old engraving, and the title on a deep band that runs round the spine and back. The band's colour tells the group: brown the fathers before Nicaea, blue the later Greek fathers, green the later Latin fathers, wine red Augustine. Only the band and the picture change."
-source = "Chat, the editor 2026-12-28: 'I like your plan for the middle row. Let's do it'"
-doc = "scripts/fathers_cover.typ"
-check = ""
-back_apply = "apostolic-fathers/the-apostolic-fathers"
-pending = []
-note = "The deep blue is near the navy of Gill's New Testament; look at the two together when the first blue book is made."
-
-[[decision]]
 id = "D-137"
 date = 2026-12-28
 by = "editor"
@@ -1305,3 +1291,17 @@ check = ""
 back_apply = "gregory-the-great/on-simony"
 pending = []
 note = "First used in On Simony: Gregory's letters and the decree of 595 (source/SOURCES.md, Latin). His homilies and the Pastoral Rule are not in the MGH. The old English of a Classic is not changed by it. D-136 is Jerome's print (its own branch)."
+
+[[decision]]
+id = "D-135"
+date = 2026-12-28
+by = "editor"
+scope = "books of the early church fathers"
+edition = "both"
+rule = "Every cover of the church fathers has one design: cream paper, dark ink, an old engraving, and the title on a deep band that runs round the spine and back. The band's colour tells the group: brown the fathers before Nicaea, blue the later Greek fathers, green the later Latin fathers, wine red Augustine. Only the band and the picture change."
+source = "Chat, the editor 2026-12-28: 'I like your plan for the middle row. Let's do it'"
+doc = "scripts/fathers_cover.typ"
+check = ""
+back_apply = "apostolic-fathers/the-apostolic-fathers"
+pending = []
+note = "The deep blue is near the navy of Gill's New Testament; look at the two together when the first blue book is made."

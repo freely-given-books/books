@@ -43,6 +43,8 @@ EPUB = {"title": "On Simony", "author": "Gregory the Great",
         "modern": {"chapters": "chapters/modern", "file": "on-simony-modern.epub",
                    "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
 PRINT = ["on-simony.typ", "on-simony-modern.typ"]
+# the inside margin chosen: 0.875in, the same as the outside; wider than Lulu's least for the pages
+INSIDE = 0.875
 
 # what the TEI header calls the source, in place of "the CCEL text"
 SOURCE_LABEL = "our text of Barmby's and Boyle's translations as printed in 1895, 1898 and 1908"
