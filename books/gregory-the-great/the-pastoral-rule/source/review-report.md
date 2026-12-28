@@ -4,7 +4,7 @@
 | --- | --- |
 | spacing | 710 |
 | emendation | 490 |
-| spelling | 369 |
+| spelling | 371 |
 | punctuation | 99 |
 | grammar | 1 |
 
@@ -670,6 +670,7 @@
 - behoves → behooves
 - calmess → calmness
 - clangour → clangor
+- died → dyed
 - disfavour → disfavor
 - dishonourable → dishonorable
 - favourably → favorably
@@ -695,6 +696,7 @@
 - salvavation → salvation
 - seige → siege
 - sepulchres → sepulchers
+- sever → severs
 - shall → shalt
 - spue → spew
 - strengthed → strengthened
