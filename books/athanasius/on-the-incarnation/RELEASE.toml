@@ -1,0 +1,33 @@
+# Release record of Against the Heathen and On the Incarnation: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, athanasius/on-the-incarnation/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Athanasius's Against the Heathen and On the Incarnation in the English of Archibald Robertson, with his introductions and notes, corrected to the printing of 1892."
+
+[[source]]
+file = "source/robertson-1892.thml.xml"
+description = "Our text of Archibald Robertson's translation in A Select Library of Nicene and Post-Nicene Fathers, second series, vol. IV (New York: The Christian Literature Company, 1892) (CC0): begun from CCEL's text and corrected to scans of the print. Method: source/SOURCES.md"
+url = "https://archive.org/details/selectlibraryofn0004henr"
+sha256 = "31b39dce79dbd6916313e7499da81baa5a48a84a0e4019d2cea7d81967ef5b9a"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "A second scan of the same volume"
+url = "https://archive.org/details/selectlibraryofn04schauoft"
+
+[[witness]]
+description = "A third scan of the same volume"
+url = "https://archive.org/details/niceneandpostnic04unknuoft"
+
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (athanasius/on-the-incarnation/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+summary = "Athanasius's Against the Heathen and On the Incarnation in modern English: Archibald Robertson's translation of 1892, modernized, and corrected from the Greek of Migne and of Robertson's edition of 1893, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []
