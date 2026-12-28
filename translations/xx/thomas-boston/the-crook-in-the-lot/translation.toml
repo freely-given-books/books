@@ -1,0 +1,30 @@
+# A translation: ./fgb translation (TRANSLATING.md). The English it follows is
+# books/thomas-boston/the-crook-in-the-lot, its modern edition.
+lang = "xx"
+title = "Placeholder"          # The Crook in the Lot
+author = "Thomas Boston"
+translator = ""
+book = "thomas-boston/the-crook-in-the-lot"
+edition = "modern"
+# the Bible its quotations are taken from, and that Bible's licence
+scripture = ""
+# the English commit it was made from (written by ./fgb translation)
+commit = "dcc2e4830ec344095d7602d7c3cc3020ea98f064"
+
+# The ebook's own words in this language: take out the # and translate the right-hand side.
+[labels]
+# contents = "Contents"
+# cover = "Cover"
+# title_page = "Title Page"
+# start = "Start of Content"
+
+# Words the English edition's layout sets, which are in no chapter file (part pages, lines
+# over a chapter's title, short titles in the contents): the English = this language's.
+[layout]
+# (this book has none)
+
+[follows]
+"part-1.typ" = "e6d13118a3edb6aed77e2cc96fd10afc8b49c75e2c543b84c84134bb443e4dd8"
+"part-2.typ" = "c5e6273c003da317dbe96d4521754d9a790ff7da7e0290b90d8c9bc385e4a0f8"
+"part-3.typ" = "9a106aa552d1ccf444179567397cac514345cce2fb08c6207d46f73c84aaa0f9"
+"to-the-reader.typ" = "13571228175243930d9308e097f499c073b2d2e0897ef3093089fa37114fd69f"
