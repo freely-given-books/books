@@ -1,0 +1,12 @@
+# Pending edits of 1689-baptist-confession/1689-baptist-confession: see README.md.
+
+# Found 1 on 2026-12-19 (colophon page check end-of-volume/title-start fix (PR #154)); the editor 12-19: page fittings of released books are rolled into one future release.
+
+[[edit]]
+edition = "classic"
+where = "p. 129 of the printed book (v2)"
+current = "The Preface to An Orthodox Catechism (\"Unto the Church of Christ ... Old-Gravil-Lane\") ends with 3 lines alone on p. 129 (\"Spirit may be with you ... unworthy Pastor, / H. C.\"); p. 130 is blank"
+change = "page fit: loosen the chapter (page-fit skill) so the ending has at least 5 lines or none"
+why = "a short ending before a piece opened by a larger title, which the old page check did not count as a start"
+found = 2026-12-19
+source = "colophon page check end-of-volume/title-start fix (PR #154)"

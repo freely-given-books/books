@@ -1,0 +1,12 @@
+# Pending edits of thomas-watson/a-divine-cordial: see README.md.
+
+# Found 1 on 2026-12-19 (colophon page check end-of-volume/title-start fix (PR #154)); the editor 12-19: page fittings of released books are rolled into one future release.
+
+[[edit]]
+edition = "classic"
+where = "p. 152 of the printed book (A Divine Cordial v3, its last page)"
+current = "Chapter XVI, the book's last, ends with 4 lines alone on p. 152 (\"foundation standeth sure ... able to overturn them.\")"
+change = "page fit: loosen the chapter (page-fit skill) so the ending has at least 5 lines or none"
+why = "a book's last page with 4 lines; the old page check never checked the last chapter"
+found = 2026-12-19
+source = "colophon page check end-of-volume/title-start fix (PR #154)"

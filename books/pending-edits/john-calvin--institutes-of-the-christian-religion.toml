@@ -1,0 +1,33 @@
+# Pending edits of john-calvin/institutes-of-the-christian-religion: see README.md.
+
+# Found 3 on 2026-12-19 (colophon page check end-of-volume/title-start fix (PR #154)); the editor 12-19: page fittings of released books are rolled into one future release.
+
+[[edit]]
+edition = "modern"
+volume = 4
+where = "p. 307 of the printed Volume 4 (Modern v1, its last page)"
+current = "Book III Chapter 25 (The Final Resurrection), the volume's last, ends with 2 lines and \"END OF BOOK THREE.\" alone on p. 307"
+change = "page fit: loosen the chapter (page-fit skill) so the ending has at least 5 lines or none"
+why = "a volume's last page with 3 lines; the old page check never checked the last chapter"
+found = 2026-12-19
+source = "colophon page check end-of-volume/title-start fix (PR #154)"
+
+[[edit]]
+edition = "classic"
+volume = 5
+where = "p. 284 of the printed Volume 5 (v1, its last page)"
+current = "Book IV Chapter 13 (Of Vows), the volume's last, ends with 2 lines alone on p. 284 (\"the Lord has thereby furnished ... to despise it?\")"
+change = "page fit: loosen the chapter (page-fit skill) so the ending has at least 5 lines or none"
+why = "a volume's last page with 2 lines; the old page check never checked the last chapter"
+found = 2026-12-19
+source = "colophon page check end-of-volume/title-start fix (PR #154)"
+
+[[edit]]
+edition = "classic"
+volume = 6
+where = "p. 244 of the printed Volume 6 (v1, its last page)"
+current = "Book IV Chapter 20 (Of Civil Government), the book's last, leaves only \"END OF THE INSTITUTES.\" alone on p. 244"
+change = "page fit: loosen the chapter (page-fit skill) so the ending has at least 5 lines or none"
+why = "a volume's last page with 1 line; the old page check never checked the last chapter"
+found = 2026-12-19
+source = "colophon page check end-of-volume/title-start fix (PR #154)"

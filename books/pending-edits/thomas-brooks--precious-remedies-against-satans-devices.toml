@@ -1,0 +1,21 @@
+# Pending edits of thomas-brooks/precious-remedies-against-satans-devices: see README.md.
+
+# Found 2 on 2026-12-19 (colophon page check end-of-volume/title-start fix (PR #154)); the editor 12-19: page fittings of released books are rolled into one future release.
+
+[[edit]]
+edition = "classic"
+where = "p. 348 of the printed book (v3, its last page)"
+current = "\"5. God's Secret Decrees\", the book's last chapter, ends with 3 lines alone on p. 348 (\"feet, to wait on him ... between thee and me.\")"
+change = "page fit: loosen the chapter (page-fit skill) so the ending has at least 5 lines or none"
+why = "a book's last page with 3 lines; the old page check never checked the last chapter"
+found = 2026-12-19
+source = "colophon page check end-of-volume/title-start fix (PR #154)"
+
+[[edit]]
+edition = "modern"
+where = "p. 348 of the printed book (Modern v1, its last page)"
+current = "\"5. God's Secret Decrees\", the book's last chapter, ends with 3 lines alone on p. 348 (\"to wait on him ... will separate you and me.\")"
+change = "page fit: loosen the chapter (page-fit skill) so the ending has at least 5 lines or none"
+why = "a book's last page with 3 lines; the old page check never checked the last chapter"
+found = 2026-12-19
+source = "colophon page check end-of-volume/title-start fix (PR #154)"
