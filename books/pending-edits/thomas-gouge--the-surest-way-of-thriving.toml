@@ -81,3 +81,66 @@ why = "old spelling the spelling pass missed: the dictionary accepts \"lye\""
 found = 2026-12-12
 source = "a scan for the colophon faults found on The Young Man's Guide"
 
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch03-the-main-point.typ, paragraph 9 (printed p. 17)"
+current = "Luke 16:9: “Make friends for yourselves#super[+] by means of the mammon of unrighteousness, so that when you#super[+] fail, they will receive you#super[+] into eternal dwellings.”"
+change = "Luke 16:9: “Use worldly wealth to make friends for yourselves#super[+], so that when it is gone, they will welcome you#super[+] into eternal dwellings.”"
+why = "the Modern quotes Scripture from the BSB (MODERN-ENGLISH-RULES, “Quotations are from the BSB”); this quotation kept the KJV wording, and nothing in the paragraph rests on it. (The same verse in ch10-exhortation, paragraph 20, keeps “mammon of unrighteousness” on purpose: Gouge explains both words right after it, so the BSB is adjusted there, as the rules allow where the argument rests on the King James wording.)"
+found = 2026-12-20
+source = "the editor"
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch03-the-main-point.typ, the paragraph on temporal blessings (printed p. 18)"
+current = "will be returned here into their bosoms again with increase?"
+change = "will be returned to them here again with increase?"
+why = "“bosom” is dated and reads oddly to a modern reader; the plain wording keeps the meaning (given back to the giver, with increase)"
+found = 2026-12-20
+source = "the editor"
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch04-proofs-from-scripture.typ"
+current = "it will not be lost, but will certainly be returned into your bosom with increase."
+change = "it will not be lost, but will certainly be returned to you with increase."
+why = "“bosom” for what comes back to the giver needs familiarity with older writing; modern readers miss it (editor, 12-20: change every such “bosom” in the Modern)"
+found = 2026-12-20
+source = "the editor"
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch08-the-reasons.typ, reason 1"
+current = "he will speedily return into his bosom with advantage."
+change = "he will speedily return to him with advantage."
+why = "“bosom” for what comes back to the giver needs familiarity with older writing; modern readers miss it (editor, 12-20: change every such “bosom” in the Modern)"
+found = 2026-12-20
+source = "the editor"
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch08-the-reasons.typ"
+current = "by returning the good they have done into their own bosoms."
+change = "by returning the good they have done to them again."
+why = "“bosom” for what comes back to the giver needs familiarity with older writing; modern readers miss it (editor, 12-20: change every such “bosom” in the Modern)"
+found = 2026-12-20
+source = "the editor"
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch10-exhortation.typ"
+current = "you#super[+] will have the same in kind returned here sevenfold into your#super[+] bosoms."
+change = "you#super[+] will have the same in kind returned to you#super[+] here sevenfold."
+why = "“bosom” for what comes back to the giver needs familiarity with older writing; modern readers miss it (editor, 12-20: change every such “bosom” in the Modern)"
+found = 2026-12-20
+source = "the editor"
+
+[[edit]]
+edition = "modern"
+where = "chapters/modern/ch12-means.typ"
+current = "and it will certainly be returned into my bosom with increase?"
+change = "and it will certainly be returned to me with increase?"
+why = "“bosom” for what comes back to the giver needs familiarity with older writing; modern readers miss it (editor, 12-20: change every such “bosom” in the Modern)"
+found = 2026-12-20
+source = "the editor"
