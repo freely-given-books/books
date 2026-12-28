@@ -128,6 +128,11 @@
   epigraph: none,
   epigraph-source: none,
   isbn: none,
+  // band: a deep band round the whole wrap behind the title block (opt-in; the church fathers,
+  // scripts/fathers_cover.typ): (height: from the trim's head, fill, text, accent). On the spine the
+  // author stands in it (nothing with spine-author: false, but a diamond) and the title below it; the
+  // back's words begin under it. It crosses the folds level, so a spine that drifts shows nothing.
+  band: none,
   pages: 200,
   trim-width: 5.5in,
   trim-height: 8.5in,
@@ -195,6 +200,9 @@
     }
     // the ground pass ends here; the rest is the type over it
     if layer != "ground" {
+    if band != none {
+      place(top + left, rect(width: page-width, height: BLEED + band.height, fill: band.fill))
+    }
     if wrap-art != none {
       place(top + left, wrap-art(spine-x, spine, page-height))
     }
@@ -246,7 +254,36 @@
     let safe = spine - 2 * SPINE_TRIM
     let spine-name = if spine-author == false { [] } else if spine-author != none { spine-author } else { author }
     let spine-title = if spine-title != none { spine-title } else { title }
-    if safe > 0.2in {
+    if band != none {
+      assert(safe > 0.2in, message: "a banded cover needs a spine of about 180 pages or more")
+      place(top + left, dx: spine-x, dy: BLEED, box(width: spine, height: trim-height, {
+        set align(center)
+        for (y, w, c) in ((0.42in, 1.2pt, band.accent), (0.48in, 0.5pt, band.accent)) {
+          place(top + center, dy: y, rect(width: safe, height: w, fill: c))
+        }
+        for (y, w) in ((0.42in, 1.2pt), (0.48in, 0.5pt)) {
+          place(bottom + center, dy: -y, rect(width: safe, height: w, fill: accent))
+        }
+        let s = calc.min(safe, 0.5in)
+        if seal != none { place(bottom + center, dy: -0.62in, seal(width: s, roundel: label, fountain: paper)) }
+        let foot = trim-height - 0.62in - s - 0.16in
+        // a line of type running down the spine between two heights, as large as fits
+        let down(from, to, body, most) = context {
+          let w = measure(body(10pt)).width
+          let size = calc.min(most, 10pt * ((to - from) / w))
+          place(top + center, dy: from, rotate(90deg, reflow: true,
+            box(width: to - from, height: safe, align(center + horizon, body(size)))))
+        }
+        if spine-author == false {
+          place(top + center, dy: (0.48in + band.height) / 2 - 5pt, diamond(12pt, band.accent, drawn: true))
+        } else {
+          down(0.62in, band.height - 0.14in, size => text(font: SERIF, weight: "medium", size: size,
+            tracking: 0.1em, fill: band.text, upper(spine-name)), calc.min(12pt, safe / 1in * 72pt * 0.5))
+        }
+        down(band.height + 0.2in, foot, size => text(font: DISPLAY, weight: "bold", size: size, fill: ink,
+          spine-title), calc.min(20pt, safe / 1in * 72pt * 0.62))
+      }))
+    } else if safe > 0.2in {
       place(top + left, dx: spine-x, dy: BLEED, box(width: spine, height: trim-height, {
         set align(center)
         for (edge, sign) in ((top, 1.0), (bottom, -1.0)) {
@@ -335,7 +372,7 @@
     place(top + left, dx: back-x + SAFETY, dy: BLEED + SAFETY,
       box(width: trim-width - 2 * SAFETY, height: trim-height - 2 * SAFETY, {
         set align(center)
-        v(0.55in)
+        v(if band != none { band.height - SAFETY + 0.55in } else { 0.55in })
         if epigraph != none {
           diamond-rule(accent, width: 1.2in, drawn: drawn-diamonds)
           v(0.3in)
