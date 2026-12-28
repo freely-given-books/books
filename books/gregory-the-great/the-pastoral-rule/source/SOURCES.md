@@ -10,8 +10,9 @@ domain. Scans: archive.org `selectlibraryofn12scha` (A) and `selectlibraryofn12s
   capital with the machine readings of both scans. Every place where the two scans agreed against CCEL (247) was
   looked at on the page: about 70 words, capitals and stops of CCEL's were wrong and are corrected ("hear" for its
   "bear", "Son" for "San", "groves" for "graves", "draught" for "drought").
-- A second pass listed every place where neither scan has our words (242) and found five more slips of CCEL's
-  ("published" for "punished", "law Christ" for "law of Christ").
+- A second pass listed every place where neither scan has our words (242) and found four more slips of CCEL's
+  ("published" for "punished", "comes on from" for "comes out from"); the proofread found two ("law Christ" for "law
+  of Christ").
 - Not compared: which words are italic.
 - The print's own slips stand in this file (seige, calmess, witholding, strengthed, salvavation, "thou shall", "twice died
   scarlet", "he unwisely sever") and
