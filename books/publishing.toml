@@ -400,6 +400,18 @@ volume_descriptions = [
 ]
 lulu = ["", "", "", "", "", "", "", "", "", "", "", "", "", ""]   # volumes 1-14
 
+["jerome/commentary-on-the-minor-prophets"]
+paperback = true
+# a print set, 2 paperbacks, English only, no ebook (the editor, 2026-12-28); the text with the Latin is on the
+# commentary site. year: the last of the twelve commentaries was finished in 406
+year = 406
+description = "Jerome's commentaries on the twelve Minor Prophets, written at Bethlehem between about 392 and 406, in a new English translation from the Latin, in two paperback volumes, with notes and an index of Scripture."
+volume_descriptions = [
+  "Volume I of Jerome's Commentary on the Minor Prophets: Hosea, Joel, Amos, Obadiah, Jonah, and Micah, in a new English translation from the Latin.",
+  "Volume II of Jerome's Commentary on the Minor Prophets: Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, and Malachi, in a new English translation from the Latin.",
+]
+lulu = ["", ""]   # volumes 1-2
+
 ["apostolic-fathers/the-apostolic-fathers"]
 # a book of the church fathers (EDITION-RULES.md section 8, D-129): this is the old translation, Lightfoot's of
 # 1891, on the site, as an ebook and as a PDF, not printed; year of that printing

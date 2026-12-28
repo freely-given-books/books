@@ -1319,3 +1319,17 @@ check = ""
 back_apply = "apostolic-fathers/the-apostolic-fathers"
 pending = []
 note = "The deep blue is near the navy of Gill's New Testament; look at the two together when the first blue book is made."
+
+[[decision]]
+id = "D-136"
+date = 2026-12-28
+by = "editor"
+scope = "jerome/commentary-on-the-minor-prophets"
+edition = "classic"
+rule = "Jerome's Commentary on the Minor Prophets in print: English only, one column, 2 volumes (Hosea to Micah, Nahum to Malachi). Covers like Gill's, in olive."
+source = "Chat, the editor 2026-12-28: '2 volumes and 1 column is fine … Let's print English only yes'; 'Probably in a similar style to Gill's covers'"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "The Latin beside the English is read on the commentary site."
