@@ -3,7 +3,7 @@
 
 - **Book, and edition or language:**
 - **What I changed, and how I know** (the page, the source, the verse):
-- **For a translation:** who has read it against the English, and how it was made (a machine or AI included):
+- **For a translation:** how well you know the language, who has read it against the English, and how it was made (a machine or AI included):
 - [ ] This is my own work or in the public domain, and I give it under CC0 1.0.
 - [ ] `./fgb check BOOK` passes (a translation: `./fgb translation check NAME`).
 

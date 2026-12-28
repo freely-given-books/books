@@ -5,6 +5,10 @@ paperback PDF and an ebook like the English one. Read "The licence" and "Set up"
 [CONTRIBUTING.md](CONTRIBUTING.md) first. You translate text files; the layout,
 contents, footnotes and page numbers are made for you.
 
+**You need to know the language well**, well enough to judge every sentence yourself,
+and to read the English with ease. The press cannot check a language it does not read:
+it relies on you for that. A machine may help you, but it cannot stand in for you.
+
 **Before you start, [open a translation issue](https://github.com/freely-given-books/books/issues/new/choose)**
 with the language and the book, so that two people do not do the same one, and so
 that we can agree on the Bible you will quote from.
@@ -53,8 +57,10 @@ an English edition that is already signed and printed.
   longer shows it. If your language has a plural "you", use it and drop the mark, and
   drop the sentence about it on the front page.
 - **Scripture.** Take quotations from one Bible in your language whose text is in the
-  public domain or CC0, and name it in `translation.toml` (`scripture`). If there is
-  none, ask in the issue before you start. Where the author's argument rests on a wording that
+  public domain or CC0, and name it in `translation.toml` (`scripture`). There are no
+  exceptions: not a Bible free only for some uses, nor one under CC BY or CC BY-SA. If there is
+  none you can use, translate the verses yourself from the English of the book, and say
+  so there. Where the author's argument rests on a wording that
   Bible does not have, translate his wording. Write the names of the books and the
   references as Bibles in your language do.
 - **Greek, Hebrew and Latin** stay as they are, with the English rendering beside them
@@ -98,9 +104,9 @@ record it:
 
 ## Before it is published
 
-Someone else who reads the language well should read it against the English. Say
-in the pull request who has, and how the translation was made, the use of a machine
-or AI included. The editor decides when it is ready. A translation is built and checked here, but
+Read the whole of it once more against the English. A second reader who knows the
+language is a great help, if you can find one. Say in the pull request who has read it,
+and how the translation was made, the use of a machine or AI included. The editor decides when it is ready. A translation is built and checked here, but
 publishing one (sign-off, the website, the paperback) is not set up yet; we will do
 that with the first one that is finished.
 

@@ -17,13 +17,13 @@ body:
     id: bible
     attributes:
       label: The Bible you will quote from
-      description: Its name, year and licence. It has to be in the public domain or CC0; if there is none, say so and we will work it out
+      description: Its name, year and licence. It has to be in the public domain or CC0, without exception; if there is none, you translate the verses yourself
     validations: {required: true}
   - type: textarea
     id: people
     attributes:
-      label: Who will translate, and who will read it over
-      description: And how you will work, the use of a machine or AI included
+      label: Who will translate, and how well they know the language
+      description: The translator has to know it well. Say also how you will work (the use of a machine or AI included), and who else will read it, if anyone
     validations: {required: true}
   - type: checkboxes
     id: licence

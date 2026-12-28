@@ -16,8 +16,8 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE), and 
 you contribute is too: by opening a pull request you say that the work is yours to
 give and that you give it under CC0. Please do not bring in text that is under
 copyright, or under a licence with conditions (CC BY, CC BY-SA): a modern editor's
-notes, a published translation, most modern Bibles. If you are not sure about a
-source, ask in an issue first.
+notes, a published translation, most modern Bibles. There are no
+exceptions. If you are not sure about a source, ask in an issue first.
 
 ## Set up
 
