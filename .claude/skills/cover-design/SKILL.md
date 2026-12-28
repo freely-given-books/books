@@ -208,6 +208,7 @@ each fold; under 0.25in (Sinners, 40 pages) nothing.
   normal spines.
 - Type 0.5in inside the trim; the plate's busy parts out of the title's band.
 - Never give the spine a colour of its own; it shares the back's ground.
+- No nudity in the art, the cherubs of old engravings included (the editor, 2026-12-27).
 - Images 300 dpi at printed size; vector stays vector in the PDF.
 - Fonts: Cinzel (titles) over EB Garamond, in `fonts/` (OFL); `./fgb` sets
   `TYPST_FONT_PATHS`, so compile covers through `./fgb`, or set it yourself.
