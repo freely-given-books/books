@@ -410,3 +410,14 @@ paperback = false
 ["apostolic-fathers/the-apostolic-fathers/modern"]
 # our own new translation from the Greek
 description = "The earliest Christian writings after the New Testament, newly translated from the Greek into plain modern English: two letters under the name of Clement, the seven letters Ignatius wrote on his way to die at Rome, Polycarp's letter and the account of his martyrdom, the Didache, the Letter of Barnabas and the letter to Diognetus. With notes, and with J. B. Lightfoot's introductions of 1891."
+
+["gregory-the-great/the-pastoral-rule"]
+# a book of the church fathers (EDITION-RULES.md section 8, D-129): this is the old translation, Barmby's of 1895,
+# on the site, as an ebook and as a PDF, not printed; year of that printing
+year = 1895
+description = "Gregory the Great's book on the care of souls, written about 591, in the English of James Barmby as printed in 1895, with his preface: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, and how he should keep humble."
+paperback = false
+
+["gregory-the-great/the-pastoral-rule/modern"]
+# Barmby's translation in modern English, corrected from the Latin
+description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
