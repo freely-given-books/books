@@ -19,8 +19,9 @@ approved the same day: "a good level", "footnotes are good". **The Didache is th
 
 - `SURVEY.md`: what exists for which father, and §8 where the sources are stored (S3; restore with `work/s3-log/fetch.sh`).
 - `apostolic/MAP.tsv`: the seven books in order, with their pages in both prints and what to settle first.
-- `apostolic/<book>/greek.draft.tsv`, `classic.draft.tsv`: made by `tools/prep.py`. **Drafts, not texts**: see steps 1 and 2.
+- `apostolic/<book>/classic.draft.tsv`: made by `tools/prep.py`. **A draft, not a text**: see step 2. (`greek.draft.tsv` beside it is under a share-alike licence: do not open it.)
 - `tools/build.py <folder>`: the three texts + `book.json` give the three-column page and the book page; it lists any section missing from one of the three.
+- `tools/to_books.py`, `tools/fit.py`: how the finished volume went into this repository (`books/apostolic-fathers/the-apostolic-fathers`, the pattern), and its page fit.
 - `references/check-brief.md` (in this skill): the independent checker's brief.
 
 Format: one section a line, `chapter:section<TAB>text`; `0` = title or greeting. In `modern.tsv`, `#n<TAB>heading` starts a chapter, `{…}` is a note,
@@ -28,9 +29,8 @@ Format: one section a line, `chapter:section<TAB>text`; `0` = title or greeting.
 
 ## Steps, one book at a time, shortest first
 
-1. **Original.** Render the print's pages (Bihlmeyer 1924 for the Apostolic Fathers), read every line on the image, and correct the draft to it: letters, accents,
-   breathings, stops, the editor's brackets `[ ]` and `⟨ ⟩`. Write the corrections as a script (as `didache/greek.py`), each one found exactly once. The draft is a typing of
-   *another* edition (Lake), so real differences of wording are expected, not only slips: about 60 corrections (words, accents, stops) in the Didache's 2,200 words. Keep what the print has, even odd accents, seen enlarged.
+1. **Original.** Render the print's pages (Bihlmeyer 1924 for the Apostolic Fathers) and type every line afresh from the image: letters, accents, breathings, stops,
+   the editor's brackets `[ ]` and `⟨ ⟩`, his section numbers. Keep what the print has, even odd accents, seen enlarged. No typed text as a start (licence, below).
 2. **Classic.** Correct the draft to the print (Lightfoot 1891). CCEL's text has American spelling, no italics and some slips; the print's spelling, capitals, stops and italics come back
    (`*…*`). A pencil mark on one copy is not print: check a second copy.
 3. **Modern.** Translate from the original, section by section, with the apparatus open. Rules below.
@@ -40,6 +40,9 @@ Format: one section a line, `chapter:section<TAB>text`; `0` = title or greeting.
 7. **Before release** (not before the editor reads): the sourced fact check of every `‡` note (OK / FIX / TRIM / CUT), as for all our notes.
 
 Cost measured: about 330,000 tokens for 2,200 words of Greek, half of it the independent check. Agree a ceiling with the editor before a run; stop at it.
+
+**No introductions or other prose of our own** (the editor, 2026-12-27: "For historical works I'd rather not write beyond what is written"): the translation, short chapter
+headings and footnotes only. A good public-domain introduction may be offered to the editor and is printed under its author's name (Lightfoot's, 1891, in the Apostolic Fathers).
 
 ## The new translation
 
@@ -65,5 +68,5 @@ with the rules below. The level is the same for both: natural English like the B
 
 ## Before publishing (open, for the editor)
 
-- **Licence of the Greek.** The first typing is First1KGreek's (CC BY-SA). Ours is corrected to a public-domain print letter by letter, but it began there. Decide per book: credit and share alike, or type it afresh from the print.
+- **Licence of the original** (decided by the editor, 2026-12-27): our texts are CC0, so the Greek or Latin is typed afresh from the page images of a public-domain print. Never start from, open or correct a typed text under a share-alike or CC BY licence (First1KGreek). If only such a text exists, the book is put aside.
 - Where the three texts stand on the site: the view Calvin's *Institutes* has (English with the original columns).

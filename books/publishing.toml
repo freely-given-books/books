@@ -399,3 +399,14 @@ volume_descriptions = [
   "Volume XIV of John Gill's Exposition of the Old Testament: his comments on every verse of Hosea to Malachi, from the first edition of 1757–66.",
 ]
 lulu = ["", "", "", "", "", "", "", "", "", "", "", "", "", ""]   # volumes 1-14
+
+["apostolic-fathers/the-apostolic-fathers"]
+# a book of the church fathers (EDITION-RULES.md section 8, D-129): this is the old translation, Lightfoot's of
+# 1891, on the site, as an ebook and as a PDF, not printed; year of that printing
+year = 1891
+description = "The Apostolic Fathers in the English of J. B. Lightfoot, with his introductions, as printed in 1891: the letters of Clement, the seven letters of Ignatius, the letter of Polycarp and the account of his martyrdom, the Teaching of the Apostles, the Epistle of Barnabas and the Epistle to Diognetus."
+paperback = false
+
+["apostolic-fathers/the-apostolic-fathers/modern"]
+# our own new translation from the Greek
+description = "The earliest Christian writings after the New Testament, newly translated from the Greek into plain modern English: two letters under the name of Clement, the seven letters Ignatius wrote on his way to die at Rome, Polycarp's letter and the account of his martyrdom, the Didache, the Letter of Barnabas and the letter to Diognetus. With notes, and with J. B. Lightfoot's introductions of 1891."
