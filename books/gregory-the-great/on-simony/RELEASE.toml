@@ -34,7 +34,7 @@ url = "https://archive.org/details/selectlibraryofn0013phil"
 # its own Lulu revisions. A change to this table holds back only it.
 [modern]
 # The catalog uses the book's summary above; give the Modern its own only if needed:
-summary = "Two homilies, the decree of the council at Rome in 595 and thirty-seven letters of Gregory the Great against simony, in modern English: the letters are James Barmby's translation, modernized and corrected from the Latin of Migne's Patrologia Latina; the homilies and the decree are newly translated from it, with notes."
+summary = "Two homilies, the decree of the council at Rome in 595 and thirty-seven letters of Gregory the Great against simony, in modern English: the letters are James Barmby's translation, modernized and corrected from the Latin of the Monumenta Germaniae Historica (Ewald and Hartmann) and of Migne; the homilies and the decree are newly translated, with notes."
 # The Classic version whose text it follows.
 based_on = "v1"
 # Stray footnotes in its print PDF the editor accepts, each by its message:

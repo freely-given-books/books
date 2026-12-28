@@ -8,7 +8,7 @@
   subtitle: [Homilies and Letters, in Modern English],
   author: "Gregory the Great",
   publishing-info: publisher-page(note: [
-    The letters are James Barmby’s translation, from _A Select Library of Nicene and Post-Nicene Fathers_, second series, volumes 12 and 13 (New York, 1895 and 1898), put into modern English and corrected from the Latin. The homilies and the decree are newly translated. The Latin is that of Migne, _Patrologia Latina_, volumes 76 and 77.
+    The letters are James Barmby’s translation, from _A Select Library of Nicene and Post-Nicene Fathers_, second series, volumes 12 and 13 (New York, 1895 and 1898), put into modern English and corrected from the Latin. The homilies and the decree are newly translated. The Latin of the letters and the decree is that of the _Monumenta Germaniae Historica_ (MGH), _Epistolae_ 1 and 2, edited by Paul Ewald and Ludo Hartmann (Berlin, 1887–1899), compared with that of Migne, _Patrologia Latina_, volume 77; of the homilies, Migne, volume 76. The letters stand under Barmby’s and Migne’s numbers, with the MGH’s numbers and dates.
   ]),
   preface: [
     #align(center + horizon)[
