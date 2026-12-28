@@ -255,8 +255,27 @@
     let safe = spine - 2 * SPINE_TRIM
     let spine-name = if spine-author == false { [] } else if spine-author != none { spine-author } else { author }
     let spine-title = if spine-title != none { spine-title } else { title }
-    if band != none {
-      assert(safe > 0.2in, message: "a banded cover needs a spine of about 180 pages or more")
+    if band != none and safe <= 0.2in {
+      // a banded cover with a thin spine (about 100 to 180 pages): the name in the band and the title under it,
+      // each on one line down the strip that is `spine-clearance` from both folds; no seal
+      let w = spine - 2 * spine-clearance
+      assert(w > 0.06in, message: "a banded cover needs a spine of about 110 pages or more")
+      let size = calc.min(12pt, w / 0.7 * FIT)
+      let down(from, to, body) = place(top + center, dy: from, rotate(90deg, reflow: true,
+        box(width: to - from, height: spine, align(center + horizon, {
+          set text(top-edge: "bounds", bottom-edge: "bounds")
+          body
+        }))))
+      place(top + left, dx: spine-x, dy: BLEED, box(width: spine, height: trim-height, {
+        set align(center)
+        if spine-author != false {
+          down(0.5in, band.height - 0.14in, text(font: SERIF, weight: "medium", size: size * 0.95, tracking: 0.1em,
+            fill: band.text, upper(spine-name)))
+        }
+        down(band.height + 0.2in, trim-height - 0.5in, text(font: DISPLAY, weight: "bold", size: size, fill: ink,
+          upper(spine-title)))
+      }))
+    } else if band != none {
       place(top + left, dx: spine-x, dy: BLEED, box(width: spine, height: trim-height, {
         set align(center)
         for (y, w, c) in ((0.42in, 1.2pt, band.accent), (0.48in, 0.5pt, band.accent)) {
