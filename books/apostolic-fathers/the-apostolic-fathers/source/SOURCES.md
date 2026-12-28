@@ -40,3 +40,4 @@ only with Lightfoot. Nothing in copyright was consulted for wording.
 Jan Luyken, *Ignatius of Antioch set before the lions in the arena*, etching, 1685. Rijksmuseum, Amsterdam,
 RP-P-OB-44.230, given by the museum as CC0; from Wikimedia Commons, 4800 x 3874 (`art/luyken-ignatius-1685.jpg`).
 `art/fade.py` crops the border and signature, sets it in one ink and fades its edges; nothing else is changed.
+The design and the brown band are the church fathers' own (`scripts/fathers_cover.typ`, D-135).

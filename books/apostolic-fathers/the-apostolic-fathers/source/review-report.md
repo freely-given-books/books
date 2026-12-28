@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 211 |
+| spelling | 212 |
 | case | 12 |
 | spacing | 10 |
 | emendation | 8 |
@@ -112,6 +112,7 @@
 - recognises → recognizes
 - saviour → savior
 - sceptre → scepter
+- shall → shalt
 - shewn → shown
 - splendour → splendor
 - traveller → traveler

@@ -272,6 +272,8 @@ second witness) is not under the ceiling: spend what a quality text needs and re
   `plate:` (the two-pass opaque ground), `art:` takes only opaque images, colours mix with
   `color.mix`, never alpha; the built cover PDF has no `/SMask`, no `/ca` below 1, no transparency
   group (the editor, 2026-12-01). Simon Magus's released cover is left as it is (2026-11-15);
+- the early church fathers share one design, `scripts/fathers_cover.typ`: the band's colour tells the group
+  (D-135, 2026-12-28);
 - a Modern English cover is the Classic's with the "MODERN ENGLISH" label and spine mark, and its
   back quotes the Modern wording of the same passage (the editor, 2026-11-29, Keach).
 
