@@ -16,6 +16,8 @@ series, vol. IV (New York: The Christian Literature Company, 1892). Public domai
 - Not fully compared: the footnotes (the machine readings of the small Greek and Latin are poor), and which words
   are italic.
 - "boldy" (Against the Heathen, §45), a slip of the print, is "boldly", as in CCEL.
+- "their light and movement and light" (On the Incarnation, §42, 4), a slip of the print (and of Robertson's separate
+  printing of 1891), is "light and movement and life": the Greek has φωτίζεσθαι, καὶ κινεῖσθαι, καὶ ζῆν.
 - The page numbers in the two tables of contents at the end of the introductions are left out, and small capitals
   are not kept.
 
