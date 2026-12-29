@@ -9,7 +9,7 @@ summary = "Athanasius's Against the Heathen and On the Incarnation in the Englis
 file = "source/robertson-1892.thml.xml"
 description = "Our text of Archibald Robertson's translation in A Select Library of Nicene and Post-Nicene Fathers, second series, vol. IV (New York: The Christian Literature Company, 1892) (CC0): begun from CCEL's text and corrected to scans of the print. Method: source/SOURCES.md"
 url = "https://archive.org/details/selectlibraryofn0004henr"
-sha256 = "f985b21c3cec7fce785e8b693cdc942ee08d5745960bd89c5f76ac4a87772dc6"
+sha256 = "2293033470d228027faf03e57337d3b719f953ffaf17ca7f52ab0ebc49bc1c52"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
