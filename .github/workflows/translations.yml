@@ -1,0 +1,46 @@
+# A pull request that touches a translation: nothing lost against the English
+# (./fgb translation check), and its PDF and ebook built, to download from the run's page.
+# It needs no secret, so it runs for a fork's pull request as for our own.
+name: translations
+
+on:
+  pull_request:
+    paths: ["translations/**", ".github/workflows/translations.yml"]
+  push:
+    branches: [main]
+    paths: ["translations/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: |
+          git submodule update --init colophon typst/fgbooks-typst
+          git -C typst/fgbooks-typst fetch --tags --quiet
+      - uses: astral-sh/setup-uv@v6
+      - uses: typst-community/setup-typst@v4
+        with:
+          typst-version: "0.15.1"
+      - run: sudo apt-get update -q && sudo apt-get install -qy epubcheck poppler-utils imagemagick
+      - name: ./fgb translation check
+        run: ./fgb translation check
+      - name: build the translations this change touches
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          git diff --name-only "$BASE" HEAD -- translations | cut -d/ -f2-4 | sort -u |
+          while read -r t; do
+            if [ -f "translations/$t/translation.toml" ]; then ./fgb translation build "$t"; fi
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: translations
+          path: dist/translations/**/*.*
+          if-no-files-found: ignore
