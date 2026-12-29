@@ -99,7 +99,7 @@
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[Thus then is he #emph[beautiful] and glorious, his #emph[head is of gold, his eyes are doves eyes, washed in milk and fitly set.]]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#metadata("39")<secmark>The next thing insisted on, is his #emph[cheeks,] v. 15. #emph[His cheeks are as a bed of spices;] as sweet flowers, or towers of perfumes: or well grown flowers. There are #emph[three] things evidently pointed at in these words.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#metadata("39")<secmark>The next thing insisted on, is his #emph[cheeks,] v. 13. #emph[His cheeks are as a bed of spices;] as sweet flowers, or towers of perfumes: or well grown flowers. There are #emph[three] things evidently pointed at in these words.]]
 
 - 1\. A #emph[sweet] savor as from #emph[spices,] and flowers and #emph[towers] of perfume.
 - 2\. #emph[Beauty,] and #emph[order,] as spices set in #emph[rows] or beds, as the words import.

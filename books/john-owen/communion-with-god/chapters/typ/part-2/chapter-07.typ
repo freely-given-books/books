@@ -11,7 +11,7 @@
 - 2\. Grace of #emph[sanctification] from God.
 - 3\. Grace of #emph[Privileges] with, and before God.
 
-#metadata("2")<secmark>1. Of #emph[acceptation] with God; out of Christ, we are in a state of #emph[Alienation] from God: accepted neither in #emph[our persons,] nor our Services. Sin makes a #emph[separation] between God and us: that #footnote[John 3:36. Eph 3:2.] #emph[state,] with all its #emph[consequences,] and attendancies, is not my business to unfold. The first issue of #emph[purchased] grace, is to restore us into a state of #emph[acceptation;] and this is done two ways.
+#metadata("2")<secmark>1. Of #emph[acceptation] with God; out of Christ, we are in a state of #emph[Alienation] from God: accepted neither in #emph[our persons,] nor our Services. Sin makes a #emph[separation] between God and us: that #footnote[John 3:36. Eph 2:3.] #emph[state,] with all its #emph[consequences,] and attendancies, is not my business to unfold. The first issue of #emph[purchased] grace, is to restore us into a state of #emph[acceptation;] and this is done two ways.
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. By a Removal of that for which we are #emph[refused,] the cause of the enmity. 2. By a #emph[bestowing] of that for which we are #emph[accepted.] Not only all causes of quarrel were to be taken away, that so we should not be under #emph[displeasure;] but also that was to be given unto us, that makes us the #emph[objects] of God's #emph[delight] and #emph[pleasure:] on the account of the want whereof we are #emph[distanced] from God.]]
 
