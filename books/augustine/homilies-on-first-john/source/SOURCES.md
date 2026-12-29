@@ -37,7 +37,7 @@ Spelling follows the print of 1845 (*charitas*, *tanquam*; 1680 *caritas*, *tamq
 
 ## Our English (`chapters/modern`)
 
-Translated from this Latin by Claude (the editor approved the level on Homily 1, 2026-12-29). Each homily was
+An AI translation from this Latin (the editor approved the level on Homily 1, 2026-12-29). Each homily was
 checked whole against the Latin, read once more as English alone, and every reworded sentence checked against the
 Latin again. Augustine's Scripture is translated as his Latin has it, close to the Berean Standard Bible where the
 Latin allows. Notes beginning with ‡ are ours, each checked against a source; the other references are the
