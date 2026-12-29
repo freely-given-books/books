@@ -91,6 +91,8 @@
          evidence="p. 283 (img 287): the page has 'That it be part'"/>
     <fix pb="301" before=" how " tcp="wo" print="we" after=" hold particular"
          evidence="p. 301 (img 305): the page has 'how we hold'"/>
+    <fix pb="105" before=" accesseris " tcp="or as," print="oras," after=""
+         evidence="p. 105 (img 109) margin: 'quascunq; accesseris oras,' one word"/>
   </corrections>
   <sections xml:id="section-numbers">
     <desc>The numbers of the sections in the margin of the 1657 printing, set at the head of their paragraphs; numbers misprinted, or keyed wrongly or not at all, corrected from the page images.</desc>
