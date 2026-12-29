@@ -31,3 +31,9 @@ url = "https://ccel.org/ccel/owen/communion"
 summary = "Owen's Communion with God in Modern English, the whole book: To the Reader, Part I (communion with the Father, in love), Part II (with the Son, in grace, personal and purchased, with the two digressions on Christ's excellence and on all wisdom laid up in him) and Part III (with the Holy Spirit, in consolation). Scripture from the Berean Standard Bible, kept closer to Owen's own Bible where his argument rests on its wording; his Latin and Greek translated in brackets."
 # The Classic version whose text it follows (its first sign-off).
 based_on = "v1"
+# Looked at on the page (2026-12-29): each of these notes starts and ends on its own page; the check takes a line inside a long note
+# for the end of the note before.
+accepted_print = [
+  'communion-with-god-modern.pdf: a footnote is broken over to page 156: “shores you reach, you will always be under Jupiter”',
+  'communion-with-god-modern.pdf: a footnote is broken over to page 186: “Hierosolomis? quid Academiae &amp; Ecclesiae? quid”',
+]

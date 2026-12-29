@@ -61,7 +61,11 @@
 #metadata[Communion with the Father in Love] <short>
 #include "chapters/modern/part-1/chapter-03.typ"
 #metadata[Holding Communion with the Father] <short>
-#include "chapters/modern/part-1/chapter-04.typ"
+// page fit: a note parted from its marker or a chapter ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 115%, tracking: 0.005em)
+  #include "chapters/modern/part-1/chapter-04.typ"
+]
 
 = Part II: Communion with the Son
 
@@ -74,7 +78,11 @@
 #metadata[The Excellencies of Christ] <short>
 #include "chapters/modern/part-2/chapter-03-digression-1.typ"
 #metadata[All Wisdom Laid Up in Christ] <short>
-#include "chapters/modern/part-2/chapter-03-digression-2.typ"
+// page fit: a note parted from its marker or a chapter ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 115%, tracking: 0em)
+  #include "chapters/modern/part-2/chapter-03-digression-2.typ"
+]
 #metadata[Christ’s Delight in His Saints] <short>
 #include "chapters/modern/part-2/chapter-04.typ"
 #metadata[Christ Values His Saints] <short>
@@ -99,7 +107,11 @@
 #metadata[The Effects of the Comforter] <short>
 #include "chapters/modern/part-3/chapter-03.typ"
 #metadata[Consolation, Peace, and Joy] <short>
-#include "chapters/modern/part-3/chapter-04.typ"
+// page fit: a note parted from its marker or a chapter ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 115%, tracking: 0em)
+  #include "chapters/modern/part-3/chapter-04.typ"
+]
 #metadata[The False Spirit Exposed] <short>
 #include "chapters/modern/part-3/chapter-05.typ"
 #metadata[Preparation for Communion] <short>
