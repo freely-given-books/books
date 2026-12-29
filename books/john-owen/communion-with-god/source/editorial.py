@@ -54,8 +54,8 @@ def SKIP_BLOCKS(root):
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
 # The printed heads of the Parts are bare ("PART. II."); their subjects are Owen's own words in his heads
 # and arguments
-PARTS = {1: "Part I: Of Communion with the Father", 2: "Part II: Of Communion with the Son, Jesus Christ",
-         3: "Part III: Of Communion with the Holy Ghost"}
+PARTS = {1: "Part I: Communion with the Father", 2: "Part II: Communion with the Son",
+         3: "Part III: Communion with the Holy Ghost"}
 
 
 def _file(div, name, title, short=None):
