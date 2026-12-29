@@ -1,0 +1,256 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| spelling | 331 |
+| spacing | 239 |
+| emendation | 149 |
+| punctuation | 24 |
+| italic | 1 |
+
+## emendation
+
+- [introduction-heathen.typ] II → 2
+- [against-the-heathen.typ note] . x . → 10:
+- [against-the-heathen.typ note] . iii . → 3:
+- [against-the-heathen.typ note] . iii . → 3:
+- [against-the-heathen.typ note] . i . → 1:
+- [against-the-heathen.typ note] xii → 12
+- [against-the-heathen.typ note] . xi . → 11:
+- [against-the-heathen.typ note] . vii . → 7:
+- [against-the-heathen.typ note] . i . → 1:
+- [against-the-heathen.typ note] . xviii . → 18:
+- [against-the-heathen.typ note] Wisd . xiv . → Wis 14:
+- [against-the-heathen.typ note] 1 → there
+- [against-the-heathen.typ note] Wisd . xiv . → Wis 14:
+- [against-the-heathen.typ note] Wisd . xiv . → Wis 14:
+- [against-the-heathen.typ note] 1 → there
+- [against-the-heathen.typ note] . cxv . → 115:
+- [against-the-heathen.typ note] . xliv . → 44:
+- [against-the-heathen.typ note] Wisd . xiv . → Wis 14:
+- [against-the-heathen.typ note] . xlii . → 42:
+- [against-the-heathen.typ note] xlviii → 48
+- [against-the-heathen.typ note] . i . → 1:
+- [against-the-heathen.typ note] . xix . → 19:
+- [against-the-heathen.typ note] . xxx . → 30:
+- [against-the-heathen.typ note] Luc . xvii . → Luke 17:
+- [against-the-heathen.typ note] . i . → 1:
+- [against-the-heathen.typ note] . i . → 1:
+- [against-the-heathen.typ note] xiv → 14
+- [against-the-heathen.typ note] Joh . i . → John 1:
+- [against-the-heathen.typ note] Joh . i . → John 1:
+- [against-the-heathen.typ note] . i . → 1:
+- [against-the-heathen.typ note] Joh . i . → John 1:
+- [against-the-heathen.typ note] Wisd . xiii . → Wis 13:
+- [against-the-heathen.typ note] Joh . xiv . → John 14:
+- [against-the-heathen.typ note] Ex . xx . → Exod 20:
+- [against-the-heathen.typ note] . cxv . → 115:
+- [against-the-heathen.typ note] . iv . → 4:
+- [against-the-heathen.typ note] Ex . xx . → Exod 20:
+- [against-the-heathen.typ note] . vi . → 6:
+- [against-the-heathen.typ note] . cxix . → 119:
+- [against-the-heathen.typ note] . cxlvii . → 147:
+- [against-the-heathen.typ note] . xxxiii . → 33:
+- [against-the-heathen.typ note] . cxlviii . → 148:
+- [against-the-heathen.typ note] . i . → 1:
+- [against-the-heathen.typ note] . i . → 1:
+- [against-the-heathen.typ note] . viii . → 8:
+- [against-the-heathen.typ note] Joh . v . → John 5:
+- [against-the-heathen.typ note] . i . → 1:
+- [against-the-heathen.typ note] Joh . xiv . → John 14:
+- [against-the-heathen.typ note] . i . → 1:
+- [introduction-incarnation.typ] Cor . xv . → Corinthians 15
+- [introduction-incarnation.typ] III → 3
+- [on-the-incarnation.typ note] . iii . → 3:
+- [on-the-incarnation.typ note] . xix . → 19:
+- [on-the-incarnation.typ note] i → 1
+- [on-the-incarnation.typ note] . i . → 1:
+- [on-the-incarnation.typ note] . xi . → 11:
+- [on-the-incarnation.typ note] . ii . → 2:
+- [on-the-incarnation.typ note] Eccles . vii . → Eccl 7:
+- [on-the-incarnation.typ note] . i . → 1:
+- [on-the-incarnation.typ note] . v . → 5:
+- [on-the-incarnation.typ note] Wisd . vi . → Wis 6:
+- [on-the-incarnation.typ note] . lxxxii . → 82:
+- [on-the-incarnation.typ note] Wisd . ii . → Wis 2:
+- [on-the-incarnation.typ note] . i . → 1:
+- [on-the-incarnation.typ note] . ii . → 2:
+- [on-the-incarnation.typ note] . iii . → 3:
+- [on-the-incarnation.typ note] . iii . → 3:
+- [on-the-incarnation.typ note] xvii → 17
+- [on-the-incarnation.typ note] . v . → 5:
+- [on-the-incarnation.typ note] . ii . → 2:
+- [on-the-incarnation.typ note] . ii . → 2:
+- [on-the-incarnation.typ note] . vi . → 6:
+- [on-the-incarnation.typ note] . xv . → 15:
+- [on-the-incarnation.typ note] . vi . → 6:
+- [on-the-incarnation.typ note] . i . → 1:
+- [on-the-incarnation.typ note] Luc . xix . → Luke 19:
+- [on-the-incarnation.typ note] iii → 3
+- [on-the-incarnation.typ note] . i . → 1:
+- [on-the-incarnation.typ note] . iii . → 3:
+- [on-the-incarnation.typ note] . ii . → 2:
+- [on-the-incarnation.typ note] x → 10
+- [on-the-incarnation.typ note] . xv . → 15:
+- [on-the-incarnation.typ note] Joh . x . → John 10:
+- [on-the-incarnation.typ note] . xxvii . → 27:
+- [on-the-incarnation.typ note] xxvi → 26
+- [on-the-incarnation.typ note] xxiv → 24
+- [on-the-incarnation.typ note] . iii . → 3:
+- [on-the-incarnation.typ note] . xxi . → 21:
+- [on-the-incarnation.typ note] . ii . → 2:
+- [on-the-incarnation.typ note] xii → 12
+- [on-the-incarnation.typ note] . ii . → 2:
+- [on-the-incarnation.typ note] . x . → 10:
+- [on-the-incarnation.typ note] Coloss . ii . → Col 2:
+- [on-the-incarnation.typ note] Luc . x . → Luke 10:
+- [on-the-incarnation.typ note] . xxiv . → 24:
+- [on-the-incarnation.typ note] . lv . → 55:
+- [on-the-incarnation.typ note] lxxxix → 89
+- [on-the-incarnation.typ note] . xviii . → 18:
+- [on-the-incarnation.typ note] ii → 2
+- [on-the-incarnation.typ note] . iv . → 4:
+- [on-the-incarnation.typ note] Luc . iv . → Luke 4:
+- [on-the-incarnation.typ note] Marc . v . → Mark 5:
+- [on-the-incarnation.typ note] . i . → 1:
+- [on-the-incarnation.typ note] . vii . → 7:
+- [on-the-incarnation.typ note] . xxiv . → 24:
+- [on-the-incarnation.typ note] . viii . → 8:
+- [on-the-incarnation.typ note] . xix . → 19:
+- [on-the-incarnation.typ note] . xi . → 11:
+- [on-the-incarnation.typ note] . liii . → 53:
+- [on-the-incarnation.typ note] . xxviii . → 28:
+- [on-the-incarnation.typ note] . xi . → 11:
+- [on-the-incarnation.typ note] . xxii . → 22:
+- [on-the-incarnation.typ note] . xi . → 11:
+- [on-the-incarnation.typ note] . viii . → 8:
+- [on-the-incarnation.typ note] . lxv . → 65:
+- [on-the-incarnation.typ note] . x . → 10:
+- [on-the-incarnation.typ note] . xxxv . → 35:
+- [on-the-incarnation.typ note] ix → 9
+- [on-the-incarnation.typ note] . ix . → 9:
+- [on-the-incarnation.typ note] . xlix . → 49:
+- [on-the-incarnation.typ note] . xi . → 11:
+- [on-the-incarnation.typ note] Luc . xvi . → Luke 16:
+- [on-the-incarnation.typ note] . cxviii . → 118:
+- [on-the-incarnation.typ note] . vi . → 6:
+- [on-the-incarnation.typ note] . cvii . → 107:
+- [on-the-incarnation.typ note] . lxiii . → 63:
+- [on-the-incarnation.typ note] xvii → 17
+- [on-the-incarnation.typ note] 3 → there
+- [on-the-incarnation.typ note] 3 → there
+- [on-the-incarnation.typ note] . xi . → 11:
+- [on-the-incarnation.typ note] . ii . → 2:
+- [on-the-incarnation.typ note] vi . → 6
+- [on-the-incarnation.typ note] 1 → 
+- [on-the-incarnation.typ note] . liv . → 54:
+- [on-the-incarnation.typ note] . xxxi . → 31:
+- [on-the-incarnation.typ note] . ii . → 2:
+- [on-the-incarnation.typ note] . ii . → 2:
+- [on-the-incarnation.typ note] . i . → 1:
+- [on-the-incarnation.typ note] . ii . → 2:
+- [on-the-incarnation.typ note] . lxxxii . → 82:
+- [on-the-incarnation.typ note] . viii . → 8:
+- [on-the-incarnation.typ note] . xxvi . → 26:
+- [on-the-incarnation.typ note] . xxiv . → 24:
+- [on-the-incarnation.typ note] Marc . xiii . → Mark 13:
+- [on-the-incarnation.typ note] . v . → 5:
+- [on-the-incarnation.typ note] . xiv . → 14:
+- [on-the-incarnation.typ note] . ii . → 2:
+- [on-the-incarnation.typ] Psalm → Ps
+- [on-the-incarnation.typ] xxii → 22
+
+## punctuation
+
+- [against-the-heathen.typ note] . → :
+- [against-the-heathen.typ note] , → , and
+- [against-the-heathen.typ note] , → , and
+- [against-the-heathen.typ note] , → 
+- [against-the-heathen.typ note] . → :
+- [against-the-heathen.typ note] . → :
+- [against-the-heathen.typ note] . → 
+- [on-the-incarnation.typ note] . → :
+- [on-the-incarnation.typ note] . → :
+- [on-the-incarnation.typ note] . → :
+- [on-the-incarnation.typ note] . → :
+- [on-the-incarnation.typ note] . → :
+- [on-the-incarnation.typ note] . → :
+- [on-the-incarnation.typ note] . → :
+- [on-the-incarnation.typ note] , → ;
+- [on-the-incarnation.typ note] . → :
+- [on-the-incarnation.typ note] . → :
+- [on-the-incarnation.typ note] . → :
+- [on-the-incarnation.typ note] . → 
+- [on-the-incarnation.typ note] . → :
+- [on-the-incarnation.typ note] , → , 41. 5, and
+- [on-the-incarnation.typ note] , → , and
+- [on-the-incarnation.typ note] . → 
+- [on-the-incarnation.typ] . → :
+
+## spelling
+
+- Saviour → Savior (×74)
+- honour → honor (×26)
+- shew → show (×22)
+- worshipped → worshiped (×20)
+- shewn → shown (×19)
+- recognise → recognize (×18)
+- shews → shows (×13)
+- worshipping → worshiping (×12)
+- Saviour’s → Savior’s (×9)
+- shewed → showed (×9)
+- defence → defense (×7)
+- marvellous → marvelous (×7)
+- neighbours → neighbors (×7)
+- shewing → showing (×6)
+- favour → favor (×5)
+- honourable → honorable (×4)
+- honoured → honored (×4)
+- practise → practice (×4)
+- practised → practiced (×4)
+- dishonoured → dishonored (×3)
+- honouring → honoring (×3)
+- organised → organized (×3)
+- recognised → recognized (×3)
+- worshippers → worshipers (×3)
+- centre → center (×2)
+- endeavouring → endeavoring (×2)
+- neighbourhood → neighborhood (×2)
+- neighbouring → neighboring (×2)
+- organising → organizing (×2)
+- travelling → traveling (×2)
+- apologise → apologize
+- chap → ch
+- colours → colors
+- colour’ → color’
+- connexion → connection
+- counselled → counseled
+- counselling → counseling
+- dishonour → dishonor
+- dishonouring → dishonoring
+- enquirer → inquirer
+- fervour → fervor
+- grovelling → groveling
+- honours → honors
+- humour → humor
+- intreated → entreated
+- labour → labor
+- labours → labors
+- levelled → leveled
+- licence → license
+- materialised → materialized
+- misdemeanour → misdemeanor
+- modelling → modeling
+- neighbour → neighbor
+- neighbour’s → neighbor’s
+- odour → odor
+- odours → odors
+- organisation → organization
+- plentitude → plenitude
+- ploughshares → plowshares
+- reflexion → reflection
+- skilful → skillful
+- succour → succor
+- succoured → succored
+- utilised → utilized
+

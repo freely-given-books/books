@@ -1,3 +1,14 @@
+<!-- FROM OUTSIDE THE PRESS (a correction, a translation)? Fill in this part only, and delete
+     everything from "What changed" down. CONTRIBUTING.md and TRANSLATING.md say how. -->
+
+- **Book, and edition or language:**
+- **What I changed, and how I know** (the page, the source, the verse):
+- **For a translation:** how well you know the language, who has read it against the English, and how it was made (a machine or AI included):
+- [ ] This is my own work or in the public domain, and I give it under CC0 1.0.
+- [ ] `./fgb check BOOK` passes (a translation: `./fgb translation check NAME`).
+
+<!-- THE PRESS'S OWN PULL REQUESTS: delete the part above and fill in from here. -->
+
 ## What changed
 
 <!-- Book(s) and edition (Classic / Modern English), what was done and why. Plain words, a few examples. -->

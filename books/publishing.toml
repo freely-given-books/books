@@ -417,6 +417,17 @@ volume_descriptions = [
 ]
 lulu = ["", ""]   # volumes 1-2
 
+["athanasius/on-the-incarnation"]
+# a book of the church fathers (EDITION-RULES.md section 8, D-129): this is the old translation, Robertson's of
+# 1892, on the site, as an ebook and as a PDF, not printed; year of that printing
+year = 1892
+description = "Athanasius's two early books in the English of Archibald Robertson as printed in 1892, with his introductions and notes: Against the Heathen, on idols, the soul and the God whom creation shows, and On the Incarnation of the Word, on why God the Word became man, died on the cross and rose."
+paperback = false
+
+["athanasius/on-the-incarnation/modern"]
+# Robertson's translation in modern English, corrected from the Greek
+description = "Why did the Word of God become man? Athanasius's two early books answer the Greeks and their idols, in plain modern English: Against the Heathen, on where evil and idols came from and how the soul and the creation show the one God, and On the Incarnation, on why the Word took a body, died on the cross and rose. Archibald Robertson's translation of 1892, modernized and corrected from the Greek."
+
 ["apostolic-fathers/the-apostolic-fathers"]
 ready = { date = "2026-12-28", commit = "1655ebb9" }
 # a book of the church fathers (EDITION-RULES.md section 8, D-129): this is the old translation, Lightfoot's of
