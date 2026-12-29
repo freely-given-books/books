@@ -14,6 +14,9 @@ and Hebrew passage the TCP lacked read from the page, with Goold's *Works* vol. 
 | `communion-with-god.typ` | print edition, 5.5 × 8.5in (imports the `@local/fgbooks` template) |
 | `cover.typ`, `art/` | the Lulu cover wrap: the apple tree among the trees of the wood (Song 2:3) |
 | `ebook-front.html` | ebook front matter |
+| `chapters/modern/` | the Modern English edition (`MODERN-ENGLISH-RULES.md`), paragraph for paragraph with `chapters/typ` |
+| `communion-with-god-modern.typ`, `cover-modern.typ`, `ebook-front-modern.html` | its print edition, cover and ebook front matter |
+| `source/modern-glossary.md` | the words it settled on, with the reasons |
 | `source/A53713.tcp.xml` | EEBO-TCP [A53713](https://github.com/textcreationpartnership/A53713), untouched |
 | `source/A53713.supplied.xml` | the TCP's misreadings corrected to the printed page, and the section numbers of the margin |
 | `source/gaps.py` | the 241 gaps (211 Greek or Hebrew), read on the page images |

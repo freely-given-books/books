@@ -153,3 +153,13 @@ righteousness").
 - **Ps 45:2**: "You are **fairer than the sons of men; grace is poured into your lips**."
 - **Heb 10:20**: "a new and living way … through the veil, that is, His flesh". **Eph 1:6** "accepted in the Beloved".
 - **Heb 2:14**, **Gal 4:4-6**, **1 John 4:8**, **Isa 9:6**, **Isa 53**: BSB; Isa 53:11 "the travail of His soul"; Gal 3:13 "having been made a curse for us".
+
+## Settled at the join and the checks (2026-12-29)
+
+- **common person** (Christ, Adam) → "public person" / "representative person". **actings** → "workings"; Part III's "Holy Ghost" → "Holy Spirit" (running heads and the ebook's part title too; the book's own title keeps "Holy Ghost").
+- **comely, comeliness** → lovely, beauty, loveliness, fitting (by the sentence). **excellency** → excellence.
+- **immediate, immediately** (without means between) → "direct, directly"; "immediate" kept for "immediate communion", "immediate end", "immediate efficacy", where nobody reads it as "at once".
+- **evidently** → "plainly". **digest** (his convictions) → "stomach". **fabric** (a structure) → "structure"; "the whole fabric of heaven and earth" stays. **affections** of evil men → "passions". A bare **frame** → "frame of heart", "frame of spirit".
+- **Chaldee paraphrast** → "Aramaic paraphraser". *Vicariam navare operam* → "to do the work in another's place".
+- **Song 3:11**: he expounds "O daughters of Jerusalem", so the quotation keeps it there. **Rom 5:18** (Part II, ch. 6): "Through the righteousness of one, justification and life came to all men", since he argues from the whole obedience, not one act. **John 16:15**: "give it to you" where he argues from the giving (ch. 9), else "show".
+- Christ's or the bride's words that Owen carries on in his own are in quotation marks of their own, never left as a bare "I".

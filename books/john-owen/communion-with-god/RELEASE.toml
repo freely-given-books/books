@@ -25,3 +25,9 @@ url = "https://archive.org/details/bim_early-english-books-1641-1700_of-communio
 [[witness]]
 description = "The Works of John Owen, ed. William H. Goold, vol. 2 (Edinburgh, 1851), as the Christian Classics Ethereal Library has it: a cross-check for the Greek and Hebrew, the Scripture references and the outline"
 url = "https://ccel.org/ccel/owen/communion"
+
+# The Modern English edition, released on its own (john-owen/communion-with-god/modern/vN).
+[modern]
+summary = "Owen's Communion with God in Modern English, the whole book: To the Reader, Part I (communion with the Father, in love), Part II (with the Son, in grace, personal and purchased, with the two digressions on Christ's excellence and on all wisdom laid up in him) and Part III (with the Holy Spirit, in consolation). Scripture from the Berean Standard Bible, kept closer to Owen's own Bible where his argument rests on its wording; his Latin and Greek translated in brackets."
+# The Classic version whose text it follows (its first sign-off).
+based_on = "v1"
