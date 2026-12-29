@@ -1,0 +1,27 @@
+# Release record of Communion with God: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, john-owen/communion-with-god/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "John Owen's Of Communion with God the Father, Son, and Holy Ghost, each person distinctly, in love, grace, and consolation (1657), in modern spelling from the EEBO-TCP transcription of the Oxford first printing, checked against its page images, with every Greek and Hebrew passage the transcription lacked read from the page."
+
+[[source]]
+file = "source/A53713.tcp.xml"
+description = "EEBO-TCP A53713: Of Communion with God the Father, Sonne, and Holy Ghost (Oxford, A. Lichfield for Tho. Robinson, 1657; Wing O778)"
+url = "https://github.com/textcreationpartnership/A53713"
+sha256 = "31cd5b1c03644e81739fc78f19b8c427b67d9fe300133e576852d06b73da1f20"
+
+[[source]]
+file = "source/A53713.supplied.xml"
+description = "The transcription's misreadings corrected to the 1657 page, and the section numbers of its margin, each read on the page images (the TCP file untouched)"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_of-communion-with-god_owen-john_1657"
+sha256 = "eab6cc8c66690924e3ff23ade0c4b29ffb573fc593aa83d3e8a5cbcb84e22d83"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The 1657 first printing (EEBO film): three local OCR readings of all 324 images (Kraken, PaddleOCR, PaddleOCR-VL) collated with the TCP, every candidate and all 241 gaps (211 of them Greek or Hebrew) read on the page images"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_of-communion-with-god_owen-john_1657"
+
+[[witness]]
+description = "The Works of John Owen, ed. William H. Goold, vol. 2 (Edinburgh, 1851), as the Christian Classics Ethereal Library has it: a cross-check for the Greek and Hebrew, the Scripture references and the outline"
+url = "https://ccel.org/ccel/owen/communion"
