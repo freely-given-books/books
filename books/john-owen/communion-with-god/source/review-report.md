@@ -7,8 +7,8 @@
 | inset | 20 |
 | punctuation | 13 |
 | spelling | 4 |
-| italic | 2 |
-| spacing | 2 |
+| italic | 3 |
+| spacing | 3 |
 | skipped | 1 |
 
 ## skipped
@@ -36,7 +36,7 @@
 - [part-2/chapter-03-digression-2.typ] Joh → 
 - [part-2/chapter-03-digression-2.typ] 26 → 16
 - [part-2/chapter-04.typ note] 24 → 23
-- [part-2/chapter-04.typ] 1 → 
+- [part-2/chapter-04.typ] 1 → ,
 - [part-2/chapter-05.typ note] 51 → 31
 - [part-2/chapter-05.typ note] 84 → 54
 - [part-2/chapter-05.typ note] 2 → 1
