@@ -1333,3 +1333,17 @@ check = ""
 back_apply = "none"
 pending = []
 note = "The Latin beside the English is read on the commentary site."
+
+[[decision]]
+id = "D-139"
+date = 2026-12-28
+by = "editor"
+scope = "editions in other languages"
+edition = "both"
+rule = "The person who translates a book into another language must know that language. Everything in the translation, its Bible quotations included, is public domain or CC0, without exception."
+source = "Chat, the editor 2026-12-28: 'The person translating should know the language'; 'Yes things must remain CC0 no matter what'"
+doc = "TRANSLATING.md"
+check = ""
+back_apply = "none"
+pending = []
+note = "A language with no free Bible: the translator translates the verses from the book's English (Claude's reading of the rule, in TRANSLATING.md)."

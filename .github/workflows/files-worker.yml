@@ -15,6 +15,7 @@ permissions:
 
 jobs:
   deploy:
+    if: github.repository == 'freely-given-books/books'   # not in a fork
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
