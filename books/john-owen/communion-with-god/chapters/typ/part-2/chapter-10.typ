@@ -67,7 +67,7 @@ Now all these things and circumstances do concur, and are found in the #emph[ado
 
 #pad(left: 7.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. An #emph[Economical] institution of a new law of ordinances, keeping in bondage those to whom it was given, Col 2:14.]]
 
-#pad(left: 7.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. A Natural (if I may so call it) pressing off those #emph[persons] with its power and efficacy against sin, whereof there are these parts.]]
+#pad(left: 7.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. A Natural (if I may so call it) pressing of those #emph[persons] with its power and efficacy against sin, whereof there are these parts.]]
 
 #pad(left: 8.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. Its #emph[rigor,] and terror in commanding.]]
 

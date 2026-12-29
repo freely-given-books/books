@@ -2,10 +2,10 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 2814 |
+| punctuation | 2815 |
 | spacing | 2013 |
-| emendation | 1582 |
-| spelling | 889 |
+| emendation | 1584 |
+| spelling | 896 |
 | level | 710 |
 | italic | 126 |
 | grammar | 63 |
@@ -1086,6 +1086,7 @@
 - [part-2/chapter-05.typ] it self → itself
 - [part-2/chapter-05.typ] hate , → hates
 - [part-2/chapter-05.typ] Ephes . → Eph
+- [part-2/chapter-05.typ] a : → as
 - [part-2/chapter-05.typ] . v → vv
 - [part-2/chapter-05.typ] 13 → 18
 - [part-2/chapter-05.typ] our selves → ourselves
@@ -1619,6 +1620,7 @@
 - [part-3/chapter-07.typ] vers → v
 - [part-3/chapter-07.typ] the → 
 - [part-3/chapter-07.typ] Act . → Acts
+- [part-3/chapter-07.typ] vers → v
 - [part-3/chapter-07.typ] Luk . 20 . 16 → Luke 21:15
 - [part-3/chapter-07.typ] Act . → Acts
 - [part-3/chapter-08.typ] it self → itself
@@ -4474,6 +4476,7 @@
 - [part-3/chapter-07.typ] . → 
 - [part-3/chapter-07.typ] . → :
 - [part-3/chapter-07.typ] . → :
+- [part-3/chapter-07.typ] , → .
 - [part-3/chapter-07.typ] . → :
 - [part-3/chapter-08.typ] . → 
 - [part-3/chapter-08.typ] . → :
@@ -4494,7 +4497,7 @@
 ## spelling
 
 - then → than (×147)
-- borne → born (×26)
+- borne → born (×27)
 - dye → die (×23)
 - chap → ch (×19)
 - lye → lie (×16)
@@ -4502,7 +4505,7 @@
 - desireableness → desirableness (×13)
 - dyed → died (×12)
 - loose → lose (×11)
-- least → lest (×9)
+- least → lest (×10)
 - Joh → John (×8)
 - burthen → burden (×8)
 - council → counsel (×8)
@@ -4580,6 +4583,7 @@
 - obedientiall → obediential (×2)
 - or → for (×2)
 - paine → pain (×2)
+- powers → pours (×2)
 - starr → star (×2)
 - tenor → tenure (×2)
 - thankfullness → thankfulness (×2)
@@ -4665,6 +4669,7 @@
 - Math → Matt
 - Micha → Micah
 - Naturallness → Naturalness
+- Noe → No
 - Onarrat → Enarrat
 - Parging → Purging
 - Pefected → Perfected
@@ -4702,6 +4707,7 @@
 - adjoynes → adjoins
 - adjuged → adjudged
 - aererna → aeterna
+- affects → effects
 - alilium → alium
 - alotments → allotments
 - alow → allow
@@ -4744,6 +4750,7 @@
 - deer → dear
 - deloris → doloris
 - demónstrated → demonstrated
+- descendent → descendant
 - desidetat → desiderat
 - desilement → defilement
 - desirerable → desirable
@@ -4827,6 +4834,7 @@
 - obediénce → obedience
 - ocasions → occasions
 - oeterna → aeterna
+- off → of
 - offendors → offenders
 - oftendit → ostendit
 - oppearing → appearing
@@ -4843,7 +4851,6 @@
 - poole → pool
 - possible → possibly
 - power → pour
-- powers → pours
 - ppossible → possible
 - praies → prays
 - president → precedent
