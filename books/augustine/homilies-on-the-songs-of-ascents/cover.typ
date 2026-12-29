@@ -9,7 +9,7 @@
 // This file is the Latin original's (ebook and PDF; it has no paperback); cover-modern.typ is the paperback's.
 #let cover(label: [Latin original], epigraph: [
     Omnis amor aut ascendit, aut descendit.
-  ], epigraph-source: [In Psalmum CXXII, 1], pages: 251) = fathers-cover(
+  ], epigraph-source: [In Psalmum CXXII, 1], pages: 253) = fathers-cover(
   group: "augustine",
   by: [Augustine],
   title: ([Homilies on the], [Songs of Ascents]),
