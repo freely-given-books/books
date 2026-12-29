@@ -1,0 +1,28 @@
+# Release record of Homilies on First John: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, augustine/homilies-on-first-john/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Augustine's ten homilies on the First Epistle of John, with our own English translation: the Latin of the Benedictines of Saint-Maur (1680, reprinted 1845), typed from the printed page, and a new translation into modern English checked against it, with explanatory notes."
+
+[[source]]
+file = "source/tractatus-in-epistolam-joannis-1845.thml.xml"
+description = "Our transcription (CC0) of In Epistolam Joannis ad Parthos Tractatus X, Migne, Patrologia Latina 35 (Paris, 1845), cols. 1977-2062, the Benedictine text. Method: source/SOURCES.md"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_35"
+sha256 = "6da255a8356c58428c7b48b7245dc0f4e96d013f422a843feb6ccebff8a21722"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The Benedictines' own edition, Sancti Aurelii Augustini Opera, vol. III (Paris, 1680), cols. 825 ff.: decides where the 1845 reprint slipped"
+url = "https://archive.org/details/A2110952"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (augustine/homilies-on-first-john/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+summary = "Our English translation of Augustine's ten homilies on the First Epistle of John, made from the Benedictines' Latin (1680, reprinted 1845) and checked against it section by section, with explanatory notes."
+# The Classic version whose text it follows.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []

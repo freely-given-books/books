@@ -10,6 +10,8 @@ reprinted in Migne, *Patrologia Latina* 35 (Paris, 1845), cols. 1977-2062. Publi
 exists and was not used, as it is in copyright: J. W. Mountain, *Homélies sur la première épître de saint Jean*
 (Bibliothèque Augustinienne 76, Paris, 2008).
 
+Scans: 1845 https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_35 ; 1680 https://archive.org/details/A2110952 .
+
 ## Our Latin (`tractatus-in-epistolam-joannis-1845.thml.xml`)
 
 Typed from the page images of the 1845 print, then compared with machine readings of that print and of the 1680
