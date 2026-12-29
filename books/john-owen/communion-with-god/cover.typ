@@ -4,9 +4,9 @@
 // Full-wrap cover in the plate design. The editor's choice (card #293, 2026-12-28): the apple tree among
 // the trees of the wood, Owen on Song of Songs 2:3 (Part II, Chapter I), the one living tree in a
 // leafless wood. The picture was made with ChatGPT for this edition from our sketch (art/apple-tree.png);
-// art/ground.py lays it on the cover's cream (art/plate.jpg), unframed. No small text (Lulu's checker):
+// art/ground.py lays it on the cover's sky blue (the editor, 2026-12-29: we have a lot of cream; art/plate.jpg), unframed. No small text (Lulu's checker):
 // the press's name as outline drawings, the diamonds drawn, the smallest type 9pt.
-#let ground = rgb("#EFE8D2")
+#let ground = rgb("#B4CDD9")
 
 #plate-cover(
   plate: read("art/plate.jpg", encoding: none),
@@ -19,10 +19,11 @@
   spine-title: [Communion with God],
   spine-author: [Owen],
   pages: 428,
-  ink: rgb("#3A2A1C"), accent: rgb("#8C2F27"), label: rgb("#3F5631"), paper: ground,
+  ink: rgb("#1B303D"), accent: rgb("#7E2A22"), label: rgb("#274638"), paper: ground,
   press-name: (front: image("art/press-name-front.svg", height: 4.225pt),
     back: image("art/press-name-back.svg", height: 4.55pt)),
   drawn-diamonds: true,
-  epigraph: [So she him to the #emph[Apple-tree] among the trees of the wood: And she adds this reason of it, even because he hath the two eminent things of trees, which the residue of them have not: 1. #emph[Fruit] for food. 2. #emph[Shade] for refreshment: of the one she eateth, under the other she resteth, both with great delight.],
+  // the back: the verse as Owen prints it, then his own words on the shade, from the same section
+  epigraph: [As the apple-tree among the trees of the wood, so is my beloved among the sons, I sat down under his shadow with great delight and his fruit was sweet to my taste.#v(0.2in)#text(style: "normal")[Who can express the joy of a soul safe shadowed from wrath, under the covert of the righteousness of the Lord Jesus?]],
   epigraph-source: text(size: 9pt)[Part II, Chapter I],
 )
