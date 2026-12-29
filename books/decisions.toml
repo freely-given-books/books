@@ -1347,3 +1347,17 @@ check = ""
 back_apply = "none"
 pending = []
 note = "The printed number of each corrected mark is kept in the as-printed layer; the list, with the page of each, is in source/A53713.supplied.xml (sections)."
+
+[[decision]]
+id = "D-141"
+date = 2026-12-29
+by = "editor"
+scope = "augustine/homilies-on-first-john, augustine/songs-of-ascents"
+edition = "both"
+rule = "Augustine's Homilies on First John and then his Expositions of the Songs of Ascents (Psalms 120-134) are new translations of ours from the Latin, not modernizations of the old English, and have no edition of the old English. The Latin goes on the site. The old English (Browne; the Oxford Library of the Fathers) is only compared afterward, for sense; each place where the meaning differs is settled from the Latin."
+source = "Chat, the editor 2026-12-29: 'is it worth just doing a new translation?'; to the proposal 'both Augustine books new translations from the Latin, without a Classic edition': 'Yes let's go ahead with that'"
+doc = "EDITION-RULES.md#8-translated-books"
+check = ""
+back_apply = "none"
+pending = []
+note = "Differs from D-129 (three texts) in leaving out the old English. Level and method are D-131's. Gregory and Athanasius are not redone. The book says plainly how it was translated."
