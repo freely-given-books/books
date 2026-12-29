@@ -1333,3 +1333,17 @@ check = ""
 back_apply = "none"
 pending = []
 note = "The Latin beside the English is read on the commentary site."
+
+[[decision]]
+id = "D-140"
+date = 2026-12-28
+by = "editor"
+scope = "john-owen/communion-with-god"
+edition = "both"
+rule = "The section numbers in the margin of the 1657 print are kept, and their numbering is corrected. In print they stand small in the outer margin; in the ebook and on the website small at the head of their paragraph. A number is changed only where the print repeats one or goes back; one the print skips is not made up."
+source = "Chat, the editor 2026-12-28: 'I think keeping them could be a good reference no?'; 'Yeah let's keep them and fix the numbering'"
+doc = "scripts/section_marks.typ"
+check = ""
+back_apply = "none"
+pending = []
+note = "The printed number of each corrected mark is kept in the as-printed layer; the list, with the page of each, is in source/A53713.supplied.xml (sections)."

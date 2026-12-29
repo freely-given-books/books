@@ -23,4 +23,60 @@
     <fix pb="272" before="he bestows " tcp="npo" print="upo" after=""
          evidence="p. 272 (img 276): 'upon us', the u turned in the print"/>
   </corrections>
+  <sections xml:id="section-numbers">
+    <desc>The numbers of the sections in the margin of the 1657 printing, set at the head of their paragraphs; numbers misprinted, or keyed wrongly or not at all, corrected from the page images.</desc>
+    <!-- D-140 (the editor 2026-12-28): kept, and the numbering corrected. A number is changed only where the print
+         repeats one or goes back; where it merely skips one (19 numbers, in 18 places) nothing is made up. -->
+    <mark pb="158" n="13" at="2. On our" evidence="p. 158 (img 162): § 13 is printed; the transcription lacks it"/>
+    <mark pb="187" n="24" at="Obj." evidence="p. 187 (img 191): § 24 is printed; the transcription lacks it"/>
+    <mark pb="tcp:60108:18" tcp="3" in="note" evidence="keyed as part of the note under it"/>
+    <mark pb="128" tcp="45" in="note" evidence="keyed as part of the note under it"/>
+    <mark pb="154" tcp="9" in="note" evidence="keyed as part of the note under it"/>
+    <mark pb="179" tcp="10" in="note" evidence="keyed as part of the note under it"/>
+    <mark pb="4" tcp="6" in="note" keyed="6." evidence="keyed as part of the note under it"/>
+    <mark pb="205" tcp="19" in="note" keyed="9. 19." evidence="keyed as part of the note under it"/>
+    <mark pb="8" tcp="6" n="7" evidence="p. 8 (img 12): printed 6 twice (pp. 7, 8)"/>
+    <mark pb="8" tcp="7" n="8" evidence="p. 8 (img 12): p. 8 prints 6 a second time; the rest of the chapter counted on"/>
+    <mark pb="9" tcp="8" n="9" evidence="p. 9 (img 13): p. 8 prints 6 a second time; the rest of the chapter counted on"/>
+    <mark pb="9" tcp="9" n="10" evidence="p. 9 (img 13): p. 8 prints 6 a second time; the rest of the chapter counted on"/>
+    <mark pb="10" tcp="10" n="11" evidence="p. 10 (img 14): p. 8 prints 6 a second time; the rest of the chapter counted on"/>
+    <mark pb="11" tcp="11" n="12" evidence="p. 11 (img 15): p. 8 prints 6 a second time; the rest of the chapter counted on"/>
+    <mark pb="11" tcp="12" n="13" evidence="p. 11 (img 15): p. 8 prints 6 a second time; the rest of the chapter counted on"/>
+    <mark pb="12" tcp="13" n="14" evidence="p. 12 (img 16): p. 8 prints 6 a second time; the rest of the chapter counted on"/>
+    <mark pb="12" tcp="14" n="15" evidence="p. 12 (img 16): p. 8 prints 6 a second time; the rest of the chapter counted on"/>
+    <mark pb="12" tcp="15" n="16" evidence="p. 12 (img 16): p. 8 prints 6 a second time; the rest of the chapter counted on"/>
+    <mark pb="14" tcp="16" n="17" evidence="p. 14 (img 18): p. 8 prints 6 a second time; the rest of the chapter counted on"/>
+    <mark pb="25" tcp="18" n="17" evidence="p. 25 (img 29): the print skips 17 (p. 25) and has 20 twice (pp. 26, 27)"/>
+    <mark pb="26" tcp="19" n="18" evidence="p. 26 (img 30): the print skips 17 (p. 25) and has 20 twice (pp. 26, 27)"/>
+    <mark pb="26" tcp="20" n="19" evidence="p. 26 (img 30): the print skips 17 (p. 25) and has 20 twice (pp. 26, 27)"/>
+    <mark pb="30" tcp="27" n="28" evidence="p. 30 (img 34): 27 twice (pp. 29, 30)"/>
+    <mark pb="30" tcp="28" n="29" in="note" evidence="p. 30 (img 34): 27 twice (pp. 29, 30)"/>
+    <mark pb="33" tcp="2" n="9" evidence="p. 33 (img 37): 2 for 9, between 8 and 10"/>
+    <mark pb="37" tcp="14" n="16" evidence="p. 37 (img 41): 14 for 16, between 15 and 17"/>
+    <mark pb="40" tcp="20" n="21" evidence="p. 40 (img 44): 20 twice (pp. 39, 40)"/>
+    <mark pb="43" tcp="8" n="4" evidence="p. 43 (img 47): 8 for 4, between 3 and 5"/>
+    <mark pb="57" tcp="18" n="19" evidence="p. 57 (img 61): 18 twice (pp. 56, 57)"/>
+    <mark pb="60" tcp="5" n="6" evidence="p. 60 (img 64): 5 twice (pp. 59, 60); the rest of the chapter counted on"/>
+    <mark pb="60" tcp="6" n="7" evidence="p. 60 (img 64): 5 twice (pp. 59, 60); the rest of the chapter counted on"/>
+    <mark pb="60" tcp="7" n="8" evidence="p. 60 (img 64): 5 twice (pp. 59, 60); the rest of the chapter counted on"/>
+    <mark pb="61" tcp="8" n="9" evidence="p. 61 (img 65): 5 twice (pp. 59, 60); the rest of the chapter counted on"/>
+    <mark pb="62" tcp="9" n="10" evidence="p. 62 (img 66): 5 twice (pp. 59, 60); the rest of the chapter counted on"/>
+    <mark pb="62" tcp="10" n="11" evidence="p. 62 (img 66): 5 twice (pp. 59, 60); the rest of the chapter counted on"/>
+    <mark pb="63" tcp="11" n="12" evidence="p. 63 (img 67): 5 twice (pp. 59, 60); the rest of the chapter counted on"/>
+    <mark pb="69" tcp="13" n="14" k="2" evidence="p. 69 (img 73): 13 twice on the page, then 15"/>
+    <mark pb="85" tcp="35" n="45" evidence="p. 85 (img 89): 35 for 45, after 44"/>
+    <mark pb="125" tcp="22" n="42" evidence="p. 125 (img 129): 22 for 42, between 41 and 43"/>
+    <mark pb="153" tcp="17" n="7" evidence="p. 153 (img 157): 17 for 7, between 6 and 8"/>
+    <mark pb="165" tcp="02" n="20" evidence="p. 165 (img 169): 02 for 20, between 19 and 21"/>
+    <mark pb="178" tcp="4" n="7" evidence="p. 178 (img 182): 4 for 7, between 6 and 8"/>
+    <mark pb="200" tcp="9" n="6" evidence="p. 200 (img 204): 9 for 6, between 5 and 7"/>
+    <mark pb="249" tcp="29" n="28" evidence="p. 249 (img 253): the print skips 28 (p. 249) and has 35 twice (pp. 251, 252)"/>
+    <mark pb="249" tcp="30" n="29" evidence="p. 249 (img 253): the print skips 28 (p. 249) and has 35 twice (pp. 251, 252)"/>
+    <mark pb="250" tcp="31" n="30" evidence="p. 250 (img 254): the print skips 28 (p. 249) and has 35 twice (pp. 251, 252)"/>
+    <mark pb="250" tcp="32" n="31" evidence="p. 250 (img 254): the print skips 28 (p. 249) and has 35 twice (pp. 251, 252)"/>
+    <mark pb="250" tcp="33" n="32" evidence="p. 250 (img 254): the print skips 28 (p. 249) and has 35 twice (pp. 251, 252)"/>
+    <mark pb="251" tcp="34" n="33" evidence="p. 251 (img 255): the print skips 28 (p. 249) and has 35 twice (pp. 251, 252)"/>
+    <mark pb="251" tcp="35" n="34" evidence="p. 251 (img 255): the print skips 28 (p. 249) and has 35 twice (pp. 251, 252)"/>
+    <mark pb="6" tcp="2" at="1 John ch. 5." evidence="p. 6 (img 10): beside the third line of the paragraph"/>
+  </sections>
 </supplement>
