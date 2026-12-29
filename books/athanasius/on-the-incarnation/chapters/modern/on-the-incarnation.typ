@@ -678,7 +678,7 @@ But let these things be. What do they say to the other wonders of his Godhead? A
 
 Or, to pass over what he did through his body, and to mention what he has done after his resurrection: what man that ever was has had a teaching that prevailed, one and the same, through all places from one end of the earth to the other, so that reverence for him flew through every land?
 
-Or why, if Christ is a man and not God the Word, as they say, do the gods they have not keep reverence for him from crossing into the very country where they are? Why, instead, does the Word himself, coming to stay, put an end to their worship by his own teaching, and put their illusion to shame?
+Or why, if Christ is a man and not God the Word, as they say, do their own gods not keep reverence for him from crossing into the very country where they are? Why, instead, does the Word himself, coming to stay, put an end to their worship by his own teaching, and put their illusion to shame?
 
 === 50. What the philosophers could not do
 
