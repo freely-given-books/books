@@ -15,7 +15,7 @@ sha256 = "31cd5b1c03644e81739fc78f19b8c427b67d9fe300133e576852d06b73da1f20"
 file = "source/A53713.supplied.xml"
 description = "The transcription's misreadings corrected to the 1657 page, and the section numbers of its margin, each read on the page images (the TCP file untouched)"
 url = "https://archive.org/details/bim_early-english-books-1641-1700_of-communion-with-god_owen-john_1657"
-sha256 = "914e8c77e740f5afbf5f2383daabc80ee0a81f5fae01038afa7d5f036232d561"
+sha256 = "fa0476a8f28a60f1d48d6303b549660f9e9342983ea5b49b342fa2fd81732959"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]

@@ -86,6 +86,11 @@
          evidence="p. 287 (img 291): the page has brings"/>
     <fix pb="108" before=", my God, why " tcp="host" print="hast" after=" thou fo"
          evidence="p. 108 (img 112): the page has hast"/>
+    <!-- Found by the proofread (2026-12-29). -->
+    <fix pb="283" before="1. That " tcp="is" print="it" after=" be part of the whole"
+         evidence="p. 283 (img 287): the page has 'That it be part'"/>
+    <fix pb="301" before=" how " tcp="wo" print="we" after=" hold particular"
+         evidence="p. 301 (img 305): the page has 'how we hold'"/>
   </corrections>
   <sections xml:id="section-numbers">
     <desc>The numbers of the sections in the margin of the 1657 printing, set at the head of their paragraphs; numbers misprinted, or keyed wrongly or not at all, corrected from the page images.</desc>

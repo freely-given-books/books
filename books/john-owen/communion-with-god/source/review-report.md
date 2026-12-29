@@ -2,15 +2,15 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 2815 |
-| spacing | 2013 |
-| emendation | 1584 |
-| spelling | 896 |
+| punctuation | 2824 |
+| spacing | 2018 |
+| emendation | 1594 |
+| spelling | 900 |
 | level | 710 |
 | italic | 126 |
 | grammar | 63 |
 | heading | 39 |
-| case | 33 |
+| case | 38 |
 | gap | 22 |
 | inset | 20 |
 | note | 6 |
@@ -336,7 +336,9 @@
 - [part-1/chapter-03.typ] Rom → Rom 5
 - [part-1/chapter-03.typ] 5 v . → 
 - [part-1/chapter-03.typ] its self → itself
+- [part-1/chapter-03.typ] Isa . His → his
 - [part-1/chapter-03.typ] it self → itself
+- [part-1/chapter-03.typ] at → as
 - [part-1/chapter-03.typ] for sake → forsake
 - [part-1/chapter-03.typ] When ever → Whenever
 - [part-1/chapter-04.typ note] Psal . → Ps
@@ -384,6 +386,7 @@
 - [part-1/chapter-04.typ] Tim → Tim 3
 - [part-1/chapter-04.typ] . 3 . → 
 - [part-1/chapter-04.typ] thy self → thyself
+- [part-1/chapter-04.typ] be → he
 - [part-1/chapter-04.typ] my self → myself
 - [part-1/chapter-04.typ] Joh . ch . → John
 - [part-1/chapter-04.typ] . v . → :
@@ -898,8 +901,8 @@
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
 - [part-2/chapter-03-digression-2.typ] Act . → Acts
 - [part-2/chapter-03-digression-2.typ] Joh . → John
-- [part-2/chapter-03-digression-2.typ] Joh . → John
-- [part-2/chapter-03-digression-2.typ] Luk . → Luke
+- [part-2/chapter-03-digression-2.typ] Joh → John 1:9
+- [part-2/chapter-03-digression-2.typ] 15 . Luk . → Luke
 - [part-2/chapter-03-digression-2.typ] Joh . → :
 - [part-2/chapter-03-digression-2.typ] 26 → 16
 - [part-2/chapter-03-digression-2.typ] Joh . → John
@@ -1061,6 +1064,7 @@
 - [part-2/chapter-05.typ note] Cor → 1 Cor
 - [part-2/chapter-05.typ note] 2 → 1
 - [part-2/chapter-05.typ note] Revel . → Rev
+- [part-2/chapter-05.typ] a → 
 - [part-2/chapter-05.typ] Psal . → Ps
 - [part-2/chapter-05.typ] Joh . → John
 - [part-2/chapter-05.typ] 3 → 5
@@ -1183,6 +1187,7 @@
 - [part-2/chapter-06.typ] Math . → Matt
 - [part-2/chapter-06.typ] Joh . → John
 - [part-2/chapter-06.typ] Tit . → Titus
+- [part-2/chapter-06.typ] F → 
 - [part-2/chapter-06.typ] Tit . → Titus
 - [part-2/chapter-06.typ] Math . → Matt
 - [part-2/chapter-06.typ] Math . → Matt
@@ -1493,6 +1498,7 @@
 - [part-3/chapter-01.typ] Joh . → John
 - [part-3/chapter-01.typ] Joh . → John
 - [part-3/chapter-01.typ] of → 
+- [part-3/chapter-01.typ] is → in
 - [part-3/chapter-01.typ] hereinalso → herein also
 - [part-3/chapter-01.typ] Joh . → John
 - [part-3/chapter-01.typ] freegift → free gift
@@ -1557,6 +1563,8 @@
 - [part-3/chapter-03.typ] Joh . → John
 - [part-3/chapter-03.typ] three fold → threefold
 - [part-3/chapter-03.typ] Isai . → Isa
+- [part-3/chapter-03.typ] so → so 1
+- [part-3/chapter-03.typ] 22 → 20
 - [part-3/chapter-03.typ] Joh . → John
 - [part-3/chapter-03.typ] Chap . → Chapter
 - [part-3/chapter-03.typ] Joh . → John
@@ -1626,6 +1634,8 @@
 - [part-3/chapter-08.typ] it self → itself
 - [part-3/chapter-08.typ] Joh . → John
 - [part-3/chapter-08.typ] it self → itself
+- [part-3/chapter-08.typ] worships → worships him
+- [part-3/chapter-08.typ] him → 
 - [part-3/chapter-08.typ] its self → itself
 - [part-3/chapter-08.typ] 2 → 3
 - [part-3/chapter-08.typ] ly's → lies
@@ -1841,6 +1851,7 @@
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → 
+- [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → 
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → :
@@ -2297,6 +2308,8 @@
 - [part-2/chapter-02.typ] . → :
 - [part-2/chapter-02.typ] . → 
 - [part-2/chapter-02.typ] . → :
+- [part-2/chapter-02.typ] , → ;
+- [part-2/chapter-02.typ] , → :
 - [part-2/chapter-02.typ] . → :
 - [part-2/chapter-02.typ] . → 
 - [part-2/chapter-02.typ] . → :
@@ -3040,6 +3053,7 @@
 - [part-2/chapter-03-digression-2.typ] . → :
 - [part-2/chapter-03-digression-2.typ] . → 
 - [part-2/chapter-03-digression-2.typ] . → :
+- [part-2/chapter-03-digression-2.typ] , → 
 - [part-2/chapter-03-digression-2.typ] . → 
 - [part-2/chapter-03-digression-2.typ] . → :
 - [part-2/chapter-03-digression-2.typ] . → :
@@ -4137,6 +4151,7 @@
 - [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → 
 - [part-2/chapter-10.typ] . → :
+- [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → 
 - [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → 
@@ -4247,6 +4262,7 @@
 - [part-2/chapter-10.typ] . → 
 - [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → 
+- [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → 
 - [part-3/chapter-01.typ note] . → :
@@ -4363,6 +4379,7 @@
 - [part-3/chapter-03.typ] . → 
 - [part-3/chapter-03.typ] . → :
 - [part-3/chapter-03.typ] . → :
+- [part-3/chapter-03.typ] , → 
 - [part-3/chapter-03.typ] . → 
 - [part-3/chapter-03.typ] . → :
 - [part-3/chapter-03.typ] . → 
@@ -4402,6 +4419,7 @@
 - [part-3/chapter-03.typ] . → 
 - [part-3/chapter-03.typ] . → :
 - [part-3/chapter-03.typ] . → ,
+- [part-3/chapter-04.typ] , → :
 - [part-3/chapter-04.typ] , → , 2 Cor
 - [part-3/chapter-04.typ] . → 
 - [part-3/chapter-04.typ] . → :
@@ -4466,6 +4484,7 @@
 - [part-3/chapter-06.typ] . → :
 - [part-3/chapter-06.typ] . → 
 - [part-3/chapter-06.typ] . → :
+- [part-3/chapter-06.typ] , → 
 - [part-3/chapter-06.typ] . → :
 - [part-3/chapter-06.typ] . → :
 - [part-3/chapter-06.typ] . → :
@@ -4489,9 +4508,10 @@
 ## case
 
 - holy → Holy (×27)
-- acts → Acts (×3)
+- acts → Acts (×7)
 - From → from
 - King → king
+- latin → Latin
 - surety → Surety
 
 ## spelling
@@ -4513,11 +4533,11 @@
 - Sion → Zion (×7)
 - usefullness → usefulness (×7)
 - angell → angel (×6)
+- lead → led (×6)
 - 2 → 2. (×5)
 - 3 → 3: (×5)
 - Lilly → Lily (×5)
 - ballance → balance (×5)
-- lead → led (×5)
 - tels → tells (×5)
 - 1 → 1: (×4)
 - Faithfullness → Faithfulness (×4)
@@ -4591,6 +4611,7 @@
 - viols → vials (×2)
 - way's → ways (×2)
 - whither → whether (×2)
+- 'types → types
 - 1 → 1.
 - 10 → 10,
 - 13 → 13:
@@ -4913,6 +4934,7 @@
 - thansgiving → thanksgiving
 - thay → they
 - them → then
+- thing → thing,
 - this → his
 - thoughs → thoughts
 - to → too
@@ -4924,6 +4946,7 @@
 - unill → until
 - unthankefull → unthankful
 - untô → unto
+- us → us,
 - vieta → vireta
 - volutationionibus → volutationibus
 - wantoness → wantonness
