@@ -2,15 +2,15 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 2809 |
-| spacing | 2007 |
-| emendation | 1571 |
-| spelling | 897 |
+| punctuation | 2814 |
+| spacing | 2013 |
+| emendation | 1582 |
+| spelling | 889 |
 | level | 710 |
-| italic | 123 |
+| italic | 126 |
 | grammar | 63 |
 | heading | 39 |
-| case | 27 |
+| case | 33 |
 | gap | 22 |
 | inset | 20 |
 | note | 6 |
@@ -298,6 +298,7 @@
 - [part-1/chapter-03.typ] Luk . chap . → Luke
 - [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] Ephes . → Eph
+- [part-1/chapter-03.typ] as → as he
 - [part-1/chapter-03.typ] . chap . → 
 - [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] . chap . → 
@@ -402,6 +403,7 @@
 - [part-1/chapter-04.typ] Psal . → Ps
 - [part-1/chapter-04.typ] . v . → :
 - [part-1/chapter-04.typ] Joh . → John
+- [part-1/chapter-04.typ] with → with the
 - [part-2/chapter-01.typ note] Revel . → Rev
 - [part-2/chapter-01.typ note] Revel . → Rev
 - [part-2/chapter-01.typ note] . 1 . Lnk → 
@@ -563,6 +565,8 @@
 - [part-2/chapter-03.typ] Psal . → Ps
 - [part-2/chapter-03.typ] . v . → :
 - [part-2/chapter-03.typ] Cant . → Song
+- [part-2/chapter-03.typ] Ephes . chap . → Eph
+- [part-2/chapter-03.typ] . Unto → unto
 - [part-2/chapter-03.typ] it self → itself
 - [part-2/chapter-03.typ] my self → myself
 - [part-2/chapter-03.typ] Cat . → Song
@@ -805,6 +809,7 @@
 - [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] it self → itself
 - [part-2/chapter-03-digression-2.typ] it self → itself
+- [part-2/chapter-03-digression-2.typ] Act . → Acts
 - [part-2/chapter-03-digression-2.typ] Psal . → Ps
 - [part-2/chapter-03-digression-2.typ] Psal . → Ps
 - [part-2/chapter-03-digression-2.typ] Joh . → John
@@ -850,6 +855,7 @@
 - [part-2/chapter-03-digression-2.typ] Joh → John 16
 - [part-2/chapter-03-digression-2.typ] 16 → 
 - [part-2/chapter-03-digression-2.typ] Joh . → John
+- [part-2/chapter-03-digression-2.typ] i → 
 - [part-2/chapter-03-digression-2.typ] what ever → whatever
 - [part-2/chapter-03-digression-2.typ] Chap . → Chapter
 - [part-2/chapter-03-digression-2.typ] Act . → Acts
@@ -946,6 +952,7 @@
 - [part-2/chapter-04.typ] it self → itself
 - [part-2/chapter-04.typ] Joh . → John
 - [part-2/chapter-04.typ] . v . → :
+- [part-2/chapter-04.typ] Is . → Isa
 - [part-2/chapter-04.typ] can . → Song
 - [part-2/chapter-04.typ] Joh . → John
 - [part-2/chapter-04.typ] signify ; → signifies
@@ -1102,6 +1109,7 @@
 - [part-2/chapter-05.typ] When ever → Whenever
 - [part-2/chapter-05.typ] Joh . → John
 - [part-2/chapter-05.typ] Tit . → Titus
+- [part-2/chapter-05.typ] not → not to
 - [part-2/chapter-05.typ] 0 → 30
 - [part-2/chapter-05.typ] our selves → ourselves
 - [part-2/chapter-05.typ] . v . → :
@@ -1325,6 +1333,7 @@
 - [part-2/chapter-08.typ] it self → itself
 - [part-2/chapter-08.typ] what ever → whatever
 - [part-2/chapter-08.typ] our → 
+- [part-2/chapter-08.typ] by → 
 - [part-2/chapter-08.typ] its self → itself
 - [part-2/chapter-08.typ] what ever → whatever
 - [part-2/chapter-08.typ] Chap . → Chapter
@@ -1451,7 +1460,7 @@
 - [part-2/chapter-10.typ] Is . → Isa
 - [part-2/chapter-10.typ] Ch . → Chapter
 - [part-2/chapter-10.typ] Revel . → Rev
-- [part-2/chapter-10.typ] Gal → Gal 3
+- [part-2/chapter-10.typ] Gal → Galatians 3
 - [part-2/chapter-10.typ] 3 . → 
 - [part-2/chapter-10.typ] invest ture → investiture
 - [part-2/chapter-10.typ] what ever → whatever
@@ -1539,6 +1548,7 @@
 - [part-3/chapter-03.typ] Joh . → John
 - [part-3/chapter-03.typ] it self → itself
 - [part-3/chapter-03.typ] 6 . → 
+- [part-3/chapter-03.typ] according → according to
 - [part-3/chapter-03.typ] our selves → ourselves
 - [part-3/chapter-03.typ] Joh . → John
 - [part-3/chapter-03.typ] else - where → elsewhere
@@ -1615,6 +1625,7 @@
 - [part-3/chapter-08.typ] it self → itself
 - [part-3/chapter-08.typ] its self → itself
 - [part-3/chapter-08.typ] 2 → 3
+- [part-3/chapter-08.typ] ly's → lies
 - [part-3/chapter-08.typ] it self → itself
 - [part-3/chapter-08.typ] our selves → ourselves
 - [part-3/chapter-08.typ] our selves → ourselves
@@ -2328,6 +2339,7 @@
 - [part-2/chapter-03.typ] . → ,
 - [part-2/chapter-03.typ] . → 
 - [part-2/chapter-03.typ] . → :
+- [part-2/chapter-03.typ] . → ,
 - [part-2/chapter-03.typ] . → 
 - [part-2/chapter-03.typ] . → :
 - [part-2/chapter-03.typ] . → :
@@ -2564,6 +2576,7 @@
 - [part-2/chapter-03-digression-1.typ] . → 
 - [part-2/chapter-03-digression-1.typ] . → :
 - [part-2/chapter-03-digression-1.typ] . → 
+- [part-2/chapter-03-digression-1.typ] . → :
 - [part-2/chapter-03-digression-1.typ] . → :
 - [part-2/chapter-03-digression-1.typ] . → :
 - [part-2/chapter-03-digression-1.typ] . → :
@@ -2931,6 +2944,7 @@
 - [part-2/chapter-03-digression-2.typ] . → :
 - [part-2/chapter-03-digression-2.typ] . → 
 - [part-2/chapter-03-digression-2.typ] . → :
+- [part-2/chapter-03-digression-2.typ] . → 
 - [part-2/chapter-03-digression-2.typ] . → 
 - [part-2/chapter-03-digression-2.typ] . → :
 - [part-2/chapter-03-digression-2.typ] . → 
@@ -4018,6 +4032,7 @@
 - [part-2/chapter-09.typ] . → :
 - [part-2/chapter-09.typ] . → :
 - [part-2/chapter-09.typ] . → :
+- [part-2/chapter-09.typ] . → :
 - [part-2/chapter-09.typ] . → 
 - [part-2/chapter-09.typ] . → :
 - [part-2/chapter-09.typ] . → 
@@ -4219,6 +4234,7 @@
 - [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → 
+- [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → 
 - [part-2/chapter-10.typ] . → :
@@ -4469,13 +4485,17 @@
 ## case
 
 - holy → Holy (×27)
+- acts → Acts (×3)
+- From → from
+- King → king
+- surety → Surety
 
 ## spelling
 
 - then → than (×147)
 - borne → born (×26)
 - dye → die (×23)
-- chap → ch (×20)
+- chap → ch (×19)
 - lye → lie (×16)
 - humane → human (×15)
 - desireableness → desirableness (×13)
@@ -4502,6 +4522,7 @@
 - wrapt → wrapped (×4)
 - 10 → 10: (×3)
 - 12 → 12: (×3)
+- 14 → 14: (×3)
 - 2 → 2: (×3)
 - 2ly → 2ly. (×3)
 - 4 → 4: (×3)
@@ -4523,7 +4544,6 @@
 - sours → source (×3)
 - whether → whither (×3)
 - 11 → 11: (×2)
-- 14 → 14: (×2)
 - 4 → 4. (×2)
 - 8 → 8: (×2)
 - Hypostaticall → Hypostatical (×2)
@@ -4562,9 +4582,9 @@
 - starr → star (×2)
 - tenor → tenure (×2)
 - thankfullness → thankfulness (×2)
-- this → his (×2)
 - try'd → tried (×2)
 - viols → vials (×2)
+- way's → ways (×2)
 - whither → whether (×2)
 - 1 → 1.
 - 10 → 10,
@@ -4586,6 +4606,7 @@
 - 49 → 49:
 - 53 → 53:
 - 6 → 6:
+- 62 → 62:
 - 64 → 64:
 - 88 → 88:
 - 9 → 9:
@@ -4629,7 +4650,6 @@
 - Futher → Further
 - Generaliy → Generality
 - Haggai → Hag
-- Hazel → Hazael
 - Hezechiah → Hezekiah
 - Hoy → Holy
 - Is → Isa
@@ -4641,7 +4661,6 @@
 - Kings → Kgs
 - Letany → Litany
 - Lyon → Lion
-- Master → Maker
 - Math → Matt
 - Micha → Micah
 - Naturallness → Naturalness
@@ -4665,7 +4684,6 @@
 - Soc → So
 - Sornes → Sons
 - Sprituall → Spiritual
-- Surely → Surety
 - Swines → Swine's
 - Tels → Tells
 - Thankfullness → Thankfulness
@@ -4694,7 +4712,7 @@
 - austeer → austere
 - ba → Abba
 - babling → babbling
-- beings → brings
+- beloved's → beloveds
 - betwen → between
 - breath → breathe
 - bruit → brute
@@ -4737,7 +4755,6 @@
 - dulness → dullness
 - dyes → dies
 - els → else
-- end → and
 - endearements → endearments
 - energeticall → energetical
 - enterfere → interfere
@@ -4766,14 +4783,11 @@
 - greeks → Greek
 - guity → guilty
 - hahuit → habuit
-- he → the
 - here → hear
 - himsefe → himself
 - honitas → bonitas
-- host → hast
 - hoth → both
 - hower → hour
-- immixed → unmixed
 - immprovement → improvement
 - impefection → imperfection
 - inconceiveably → inconceivably
@@ -4800,7 +4814,6 @@
 - man → men
 - manyfold → manifold
 - marvell → marvel
-- misery → mercy
 - multipyed → multiplied
 - natrue → nature
 - naturallness → naturalness
@@ -4808,7 +4821,6 @@
 - nereness → nearness
 - nise → nisi
 - no → not
-- nor → not
 - obediemce → obedience
 - obedince → obedience
 - obediénce → obedience
@@ -4817,6 +4829,7 @@
 - offendors → offenders
 - oftendit → ostendit
 - oppearing → appearing
+- opportunity's → opportunities
 - ovethrow → overthrow
 - papticular → particular
 - parallelled → paralleled
@@ -4843,7 +4856,7 @@
 - pusuite → pursuit
 - querching → quenching
 - quidom → quidem
-- rebellions → rebellious
+- ray's → rays
 - receiv's → receives
 - regenerete → regenerate
 - rejoysing → rejoicing
@@ -4853,11 +4866,9 @@
 - renderd → rendered
 - reonciled → reconciled
 - returnall → returnal
-- ring → king
 - rre → are
 - satifaction → satisfaction
 - satifyed → satisfied
-- say → lay
 - scars → scarce
 - secit → fecit
 - selves → ourselves
@@ -4868,13 +4879,13 @@
 - significationibns → significationibus
 - sinfullness → sinfulness
 - slultitiam → stultitiam
+- snow → show
 - solicirous → solicitous
 - sollicitousness → solicitousness
 - solly → folly
 - sonctis → sanctis
 - sont → sent
 - sop → soap
-- sound → found
 - sove → save
 - soveraginty → sovereignty
 - spiry → spirit
@@ -4894,6 +4905,7 @@
 - thansgiving → thanksgiving
 - thay → they
 - them → then
+- this → his
 - thoughs → thoughts
 - to → too
 - try → cry

@@ -61,6 +61,31 @@
          evidence="p. 131 (img 135): the page has hid"/>
     <fix pb="222" before="" tcp="heare" print="beare" after=""
          evidence="p. 222 (img 226): the page has beare"/>
+    <!-- Found by the comparison of every word with Goold, each looked at on the page (2026-12-29). -->
+    <fix pb="76" before=" sets him his " tcp="Ring" print="King" after=" on his "
+         evidence="p. 76 (img 80): the page has King"/>
+    <fix pb="93" before="the inferiour " tcp="rebellions" print="rebellious" after=" "
+         evidence="p. 93 (img 97): the page has rebellious"/>
+    <fix pb="151" before="of a man, and " tcp="sound" print="found" after=" in form"
+         evidence="p. 151 (img 155): the page has found"/>
+    <fix pb="163" before="" tcp="Hazel" print="Hazael" after=""
+         evidence="p. 163 (img 167): the page has Hazael"/>
+    <fix pb="173" before=" " tcp="end" print="and" after=" makes t"
+         evidence="p. 173 (img 177): the page has and"/>
+    <fix pb="199" before="st that there " tcp="he added" print="be added" after=" to what"
+         evidence="p. 199 (img 203): the page has be added"/>
+    <fix pb="203" before="" tcp="Surely" print="Surety" after=","
+         evidence="p. 203 (img 207): the page has Surety"/>
+    <fix pb="88" before=" He is " tcp="nor" print="not" after=" "
+         evidence="p. 88 (img 92): the page has not"/>
+    <fix pb="269" before=" " tcp="he soule" print="the soule" after="; in tru"
+         evidence="p. 269 (img 273): the page has the soule"/>
+    <fix pb="315" before="Let us then " tcp="say" print="lay" after=" weight "
+         evidence="p. 315 (img 319): the page has lay"/>
+    <fix pb="287" before=" That which " tcp="beings" print="brings" after=" "
+         evidence="p. 287 (img 291): the page has brings"/>
+    <fix pb="108" before=", my God, why " tcp="host" print="hast" after=" thou fo"
+         evidence="p. 108 (img 112): the page has hast"/>
   </corrections>
   <sections xml:id="section-numbers">
     <desc>The numbers of the sections in the margin of the 1657 printing, set at the head of their paragraphs; numbers misprinted, or keyed wrongly or not at all, corrected from the page images.</desc>
