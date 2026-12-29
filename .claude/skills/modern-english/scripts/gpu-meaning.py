@@ -76,7 +76,7 @@ def main():
         for l in open(out):
             r = json.loads(l); done.add((r["file"], r["para"], r["win"]))
     n = 0
-    for f in sorted(p.name for p in mdir.glob("*.typ")):
+    for f in sorted(p.relative_to(mdir).as_posix() for p in mdir.rglob("*.typ")):
         if files and f not in files:
             continue
         cb = cdir.joinpath(f).read_text().strip().split("\n\n")

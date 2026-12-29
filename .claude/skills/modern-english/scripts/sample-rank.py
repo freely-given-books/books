@@ -7,21 +7,22 @@ from pathlib import Path
 cdir, mdir, mj, sp, out = map(Path, sys.argv[1:6]); seed = int(sys.argv[6]) if len(sys.argv) > 6 else random.randrange(10**6)
 qflags = {}
 for l in open(mj):
-    r = json.loads(l); qflags[(r["file"][:-4], r["para"])] = qflags.get((r["file"][:-4], r["para"]), 0) + len(r["flags"])
+    r = json.loads(l); k = (r["file"][:-4].replace("/", "_"), r["para"]); qflags[k] = qflags.get(k, 0) + len(r["flags"])
 splits = {(r["file"], int(r["n"])): r for r in csv.DictReader(open(sp), delimiter="\t")}
 rows = []
-for f in sorted(mdir.glob("*.typ")):
-    cb, mb = (d.joinpath(f.name).read_text().strip().split("\n\n") for d in (cdir, mdir))
+for f in sorted(mdir.rglob("*.typ")):
+    cb, mb = (d.joinpath(f.relative_to(mdir)).read_text().strip().split("\n\n") for d in (cdir, mdir))
+    stem = f.relative_to(mdir).as_posix()[:-4].replace("/", "_")   # as audit-pairs.py names it
     for i, (c, m) in enumerate(zip(cb, mb), 1):
         cw, mw = len(c.split()), len(m.split())
         if cw < 8 or c.lstrip().startswith("="): continue
         ratio = abs(mw / cw - 1.0)
         refs = len(re.findall(r"\b\d+:\d+", m))
-        s = splits.get((f.stem, i), {})
+        s = splits.get((stem, i), {})
         sdiff = abs(int(s.get("modern_sentences") or 0) - int(s.get("classic_sentences") or 0))
         score = 3 * ratio + 0.4 * min(refs, 8) + 0.3 * min(sdiff, 10) + (1.5 if s.get("fragment_suspects") else 0) \
-            + 0.5 * min(qflags.get((f.stem, i), 0), 4) + min(cw / 400, 2)
-        rows.append(dict(file=f.stem, n=i, words=cw, score=round(score, 2), c=c, m=m))
+            + 0.5 * min(qflags.get((stem, i), 0), 4) + min(cw / 400, 2)
+        rows.append(dict(file=stem, n=i, words=cw, score=round(score, 2), c=c, m=m))
 total = sum(r["words"] for r in rows)
 rows.sort(key=lambda r: -r["score"]); top, acc = [], 0
 for r in rows:

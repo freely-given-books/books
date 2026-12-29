@@ -307,6 +307,11 @@ description = "Owen on Romans 7:21, “I find then a law, that, when I would do 
 year = 1671
 description = "Owen's treatise on the Sabbath, written for his commentary on Hebrews and published first on its own. In six exercitations he traces the names of a day of sacred rest, its origin at the creation of the world, the law of nature and of the fourth commandment that requires it, the Jewish Sabbath and its end, and the Lord's day, the first day of the week, founded on Christ's resurrection and rest from his works; the last gives practical directions for keeping it, steering between Pharisaic rigor and careless liberty.\n\nThe 1671 London first edition."
 
+["john-owen/communion-with-god"]
+# year: the first printing (Oxford, 1657); the preface is dated July 10, 1657
+year = 1657
+description = "Owen on 1 John 1:3, “Truly our fellowship is with the Father, and with his Son Jesus Christ”: how believers hold communion with each person of the Trinity distinctly, with the Father in love, with the Son in grace, and with the Holy Spirit in consolation. Much of it opens the Song of Songs as the love between Christ and his church.\n\nThe 1657 Oxford first printing."
+
 ["thomas-shepard/theses-sabbaticae"]
 # year: first printed in 1649 (London, quarto); this edition's text is the 1650 octavo, a new
 # setting of the same text (Shepard died in August 1649, so neither is his revision), with the
@@ -411,6 +416,17 @@ volume_descriptions = [
   "Volume II of Jerome's Commentary on the Minor Prophets: Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, and Malachi, in a new English translation from the Latin.",
 ]
 lulu = ["", ""]   # volumes 1-2
+
+["athanasius/on-the-incarnation"]
+# a book of the church fathers (EDITION-RULES.md section 8, D-129): this is the old translation, Robertson's of
+# 1892, on the site, as an ebook and as a PDF, not printed; year of that printing
+year = 1892
+description = "Athanasius's two early books in the English of Archibald Robertson as printed in 1892, with his introductions and notes: Against the Heathen, on idols, the soul and the God whom creation shows, and On the Incarnation of the Word, on why God the Word became man, died on the cross and rose."
+paperback = false
+
+["athanasius/on-the-incarnation/modern"]
+# Robertson's translation in modern English, corrected from the Greek
+description = "Why did the Word of God become man? Athanasius's two early books answer the Greeks and their idols, in plain modern English: Against the Heathen, on where evil and idols came from and how the soul and the creation show the one God, and On the Incarnation, on why the Word took a body, died on the cross and rose. Archibald Robertson's translation of 1892, modernized and corrected from the Greek."
 
 ["apostolic-fathers/the-apostolic-fathers"]
 ready = { date = "2026-12-28", commit = "1655ebb9" }

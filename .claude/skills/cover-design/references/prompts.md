@@ -507,3 +507,32 @@ Colouring (whole image selected; then art/transfer.py, shift 0,0):
 ```
 Hand-colour this engraving as a Victorian colourist would, with soft transparent watercolour washes laid under the black lines; keep every line exactly as it is and change nothing in the drawing. The balance warm old brass, a little dulled, with darker shadows in the turned stand; the cords natural hemp. The coins pale silver with a slight grey cool. The dove pure soft white with the faintest grey in the wing feathers, its eye dark, its beak and feet a muted pink. The table plain warm brown oak. The background left as plain warm cream paper, with no sky or wall. Colours clear but gentle, the white of the paper still showing through; no new lines, no texture, no border, no text.
 ```
+
+
+## Owen, Communion with God (2026-12-28)
+
+A flat sketch of the composition, attached as the reference, gave the right layout the first time.
+
+### Step 1. The drawing
+
+Attach our flat sketch of the composition and paste:
+
+> Redraw the attached sketch as a finished, richly detailed engraving. Keep its composition: one broad apple tree in the centre, its crown a wide, low dome that arches over and comes down on both sides like a shelter, with the trunk and spreading boughs visible beneath it, and a wood of bare trees standing behind it on both sides.
+>
+> The apple tree: old and strong, with a thick, gnarled trunk, ridged bark, and roots gripping the ground. The crown is full of separate, clearly drawn leaves in natural clusters, with darker hollows between them, and heavy with about twenty-five ripe apples of natural size, some half hidden by leaves. It casts a broad pool of shade on the grass beneath it. Three or four fallen apples lie in the grass.
+>
+> The wood behind: tall, slender winter trees with no leaves and no fruit, their fine branches and twigs drawn in thin, pale lines, fainter the further back they stand. They rise a little higher than the apple tree. Nothing in them is as dark or as strong as the apple tree, so the one living tree stands out at once.
+>
+> The ground: a gentle rise of short grass, with a few tufts drawn in detail near the trunk.
+>
+> Composition: landscape, 3:2, at the largest size. The whole apple tree is inside the picture, with clear space on every side. The bare trees and the grass thin out and fade into plain white paper at the left, right and bottom edges, with no hard edge and no frame. The sky is empty white paper. No people, no animals, no birds, no buildings, no fence, no path, no sun.
+>
+> Style: 19th-century steel engraving in the manner of Victorian book illustration: fine, crisp black ink lines with cross-hatching and stippling where needed to show form, on plain white paper. No colour, no grey wash, no glow, no light rays, no paper texture, no border, no text, no signature.
+
+Look for: every apple on the apple tree and none on the bare trees; no leaves on the bare trees; boughs that join the trunk naturally; nothing cut off at the sides.
+
+### Step 2. The colour
+
+When the drawing is right, in the same conversation:
+
+> Hand-colour this engraving in soft, natural watercolour. Keep every line exactly as it is: do not redraw, move, add or remove anything. Leaves in several rich greens, lighter where the light falls and deeper in the hollows; apples a warm, ripe red; trunk and boughs dark brown. The bare trees behind stay a pale grey-green, with only the lightest tint. Grass a soft, muted green, deeper in the shade under the tree. The sky and the faded edges stay plain white. No glow, no light rays, no paper texture, no border, no text.
