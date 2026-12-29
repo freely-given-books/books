@@ -1,0 +1,32 @@
+# Release record of Homilies on the Songs of Ascents: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, augustine/homilies-on-the-songs-of-ascents/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Augustine's sermons on the fifteen Songs of Ascents (Psalms 120-134), with our own English translation: the Latin of the Benedictines of Saint-Maur (1681, reprinted 1845), typed from the printed page, and a new translation into modern English checked against it, with explanatory notes."
+
+[[source]]
+file = "source/enarrationes-in-psalmos-119-133-1845.thml.xml"
+description = "Our transcription (CC0) of Enarrationes in Psalmos 119-133, Migne, Patrologia Latina 37 (Paris, 1845), cols. 1596-1738, the Benedictine text. Method: source/SOURCES.md"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_37"
+sha256 = "c836c0ff32d1f32aaacfe775de80d790d3027d25af6e997cedaead072b3ac2e9"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The Benedictines' own edition, Sancti Aurelii Augustini Opera, vol. IV (Paris, 1681): decides where the 1845 reprint slipped"
+url = "https://archive.org/details/A211096"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (augustine/homilies-on-the-songs-of-ascents/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+summary = "Our English translation of Augustine's sermons on the fifteen Songs of Ascents (Psalms 120-134), made from the Benedictines' Latin (1681, reprinted 1845) and checked against it section by section, with explanatory notes."
+# The Classic version whose text it follows.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []
+# The licence text on the publisher's page, no footnote (looked at 2026-12-29).
+accepted_print = [
+  'homilies-on-the-songs-of-ascents-modern.pdf: a footnote is broken over to page 2: “Domain Dedication. You are free to copy, distribut”',
+]

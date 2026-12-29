@@ -459,3 +459,12 @@ paperback = false
 
 ["augustine/homilies-on-first-john/modern"]
 description = "Ten homilies on the First Epistle of John, preached at Hippo in and after Easter week and newly translated from Augustine's Latin: what it is to love God and one's brother, how love is tested, and why he could say, \"Love, and do what you will.\""
+
+["augustine/homilies-on-the-songs-of-ascents"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 407
+description = "Augustine's sermons on the fifteen Songs of Ascents, Psalms 120 to 134, in his own Latin: the Benedictines' text, typed from the printed page."
+paperback = false
+
+["augustine/homilies-on-the-songs-of-ascents/modern"]
+description = "Fifteen sermons on Psalms 120 to 134, the songs that pilgrims sang, preached to ordinary people in North Africa and newly translated from Augustine's Latin. For him they are the songs of everyone on the way home to God: we go up, he says, not with our feet but by loving."
