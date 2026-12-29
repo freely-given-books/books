@@ -17,6 +17,10 @@ rule changes and colophon changes. Every worker brief follows `.claude/skills/BR
 every PR body follows `.github/pull_request_template.md` (questions for the editor go on Vikunja
 cards, never only in a PR).
 
+**Working in a fork, for someone outside the press?** `CONTRIBUTING.md` and `TRANSLATING.md` are
+your guide. The steps here and in `PROCESS.md` that merge, sign, release, or use Vikunja, Nextcloud,
+R2 or Lulu are the press's own: leave them out, and end with a pull request.
+
 **Who merges what:** Claude merges its own colophon PRs once checked, tags and publishes the
 colophon release, and merges the books "Pin colophon X.Y.Z" PR, without asking (the editor,
 2026-11-14 and 2026-11-18). Books PRs are the editor's to merge (2026-11-14), except the release
@@ -113,6 +117,17 @@ A change to the tools:
    with notes.
 4. Pin it here, in a commit of its own: `git -C colophon checkout X.Y.Z`,
    `./fgb check --all`, `git add colophon`.
+
+## Editions in other languages
+
+`translations/<lang>/<author>/<book>/` holds a book in another language, any language, outside
+`books/` so that it never holds back a signed English edition (`TRANSLATING.md`; colophon's
+`translation.py`). `./fgb translation new|check|build|follow`; the `translations` workflow checks a
+pull request and builds its files. A translation follows one English edition (Modern by default)
+paragraph for paragraph; `translation.toml` records the SHA-256 of each English chapter it was made
+from, so `check` names the ones that have changed. Not set up yet: sign-off, release, the site; the
+`stable` branch leaves the tree out. Name no one language in the docs, tools or tests: the
+placeholder is `xx`.
 
 ## Releases: done books
 
