@@ -28,7 +28,7 @@
   subtitle: [#text(size: 0.85em, tracking: 0.12em)[TRANSLATED FROM THE LATIN]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
-    Newly translated from the Latin of the Benedictines of Saint-Maur (Paris, 1680), as reprinted in Migne’s _Patrologia Latina_, volume 35 (Paris, 1845). J. W. Mountain’s critical edition (Paris, 2008) was not used. This is an AI translation, checked against the Latin.
+    Newly translated from the Latin of the Benedictines of Saint-Maur (Paris, 1680), as reprinted in Migne’s _Patrologia Latina_, volume 35 (Paris, 1845). J. W. Mountain’s critical edition (Paris, 2008) was not used.
   ]),
   preface: [
     #align(center + horizon)[
