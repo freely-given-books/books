@@ -8,3 +8,6 @@ p {
 p.inset.summary {
   margin-bottom: 1.6em;
 }
+
+/* the section numbers of the 1657 margin, at the head of their paragraphs (D-140) */
+span.secmark { color: #595959; font-size: 0.75em; font-style: normal; }

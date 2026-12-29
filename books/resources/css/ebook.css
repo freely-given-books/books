@@ -167,8 +167,6 @@ ol.indent, ol.level2, ol.level3, ol.level4, ol.level5 { margin-left: 0; padding-
    full width, a numbered point opened by its level's mark (1. (1.) [1.]) and a little
    space before it, as the print sets them (scripts/outline_marks.typ) */
 span.omark { color: #595959; }
-/* a section number of the print's margin, before its paragraph (D-140) */
-span.secmark { color: #595959; font-size: 0.75em; font-style: normal; }
 p.point0 { margin-top: 0.5em; }
 p.point1 { margin-top: 0.3em; }
 p.point2, p.point3, p.point4 { margin-top: 0.2em; }

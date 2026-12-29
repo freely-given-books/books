@@ -28,6 +28,7 @@ EXPAND_ETC = True
 TYPST_ENUM = None
 LATIN_RUNS = True
 OUTLINE_MARKS = True
+EDITION_HEADINGS = True   # headings over the main parts of the deep chapters, in the words of Owen's own arguments
 # the book's own spellings, and the mid-sentence capitals set lowercase
 SPELLING = _runpy.run_path(str(_here / "spelling_book.py"))["SPELLING"]
 LOWERCASE_COMMON_NOUNS = _runpy.run_path(str(_here / "nouns.py"))["LOWERCASE_COMMON_NOUNS"]
