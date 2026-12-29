@@ -16,6 +16,7 @@
 | note | 6 |
 | note moved | 2 |
 | skipped | 1 |
+| list | 1 |
 
 ## skipped
 

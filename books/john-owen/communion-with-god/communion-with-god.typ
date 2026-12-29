@@ -26,6 +26,9 @@
 // the 1657 print's section numbers, small in the outer margin (D-140)
 #show: section-marks.with(outside: 0.75in)
 
+// lists set as the print sets them: indented lines with their printed numbers, no bullet
+#set list(marker: [], indent: 1em)
+
 // contents and running-head labels, one per chapter in order (the edition's, not Owen's)
 #metadata[To the Reader] <short>
 #include "chapters/typ/to-the-reader.typ"
