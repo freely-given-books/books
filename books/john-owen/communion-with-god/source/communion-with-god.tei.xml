@@ -1392,7 +1392,7 @@ this is obscure and relates most<g ref="char:EOLhyphen"/>ly to <hi>greater <choi
                                     <g ref="char:abque"/>
                                  </am>
                                  <ex>que</ex>
-                              </expan></abbr><expan>quascunque</expan></choice> accesseris or as,</hi>
+                              </expan></abbr><expan>quascunque</expan></choice> accesseris <seg type="transcription" change="#tcp-corrections">oras,<!-- the transcription has 'or as,'; p. 105 (img 109) margin: 'quascunq; accesseris oras,' one word --></seg></hi>
                         </l>
                         <l>
                            <hi>Sub Jove semper eris, <choice><orig>&amp;</orig><reg resp="#auto" type="abbreviation">etc</reg></choice><choice><orig>c</orig><reg resp="#auto" type="abbreviation"></reg></choice>.</hi>
