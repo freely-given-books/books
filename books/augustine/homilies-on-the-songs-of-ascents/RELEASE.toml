@@ -9,7 +9,7 @@ summary = "Augustine's sermons on the fifteen Songs of Ascents (Psalms 120-134),
 file = "source/enarrationes-in-psalmos-119-133-1845.thml.xml"
 description = "Our transcription (CC0) of Enarrationes in Psalmos 119-133, Migne, Patrologia Latina 37 (Paris, 1845), cols. 1596-1738, the Benedictine text. Method: source/SOURCES.md"
 url = "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_37"
-sha256 = "c836c0ff32d1f32aaacfe775de80d790d3027d25af6e997cedaead072b3ac2e9"
+sha256 = "0b04dbd6adc0f33e56291aa1add7c72a06bb1ec1caddf600c2e5d7b7029cf72f"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]

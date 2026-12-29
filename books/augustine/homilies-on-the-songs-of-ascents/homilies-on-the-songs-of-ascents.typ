@@ -17,15 +17,31 @@
 #include "chapters/typ/psalm-120.typ"
 #include "chapters/typ/psalm-121.typ"
 #include "chapters/typ/psalm-122.typ"
-#include "chapters/typ/psalm-123.typ"
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 103%, tracking: 0em)
+  #include "chapters/typ/psalm-123.typ"
+]
 #include "chapters/typ/psalm-124.typ"
 #include "chapters/typ/psalm-125.typ"
 #include "chapters/typ/psalm-126.typ"
 #include "chapters/typ/psalm-127.typ"
 #include "chapters/typ/psalm-128.typ"
-#include "chapters/typ/psalm-129.typ"
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 108%, tracking: 0em)
+  #include "chapters/typ/psalm-129.typ"
+]
 #include "chapters/typ/psalm-130.typ"
-#include "chapters/typ/psalm-131.typ"
-#include "chapters/typ/psalm-132.typ"
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 111%, tracking: 0em)
+  #include "chapters/typ/psalm-131.typ"
+]
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 108%, tracking: 0.004em)
+  #include "chapters/typ/psalm-132.typ"
+]
 #include "chapters/typ/psalm-133.typ"
 #include "chapters/typ/psalm-134.typ"

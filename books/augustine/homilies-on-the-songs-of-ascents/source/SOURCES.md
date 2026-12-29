@@ -24,6 +24,8 @@ edition. Where the two prints differ by a slip of the reprint, 1681 decides, eac
 | 125 | *Non sum custos, Et quis* | *Non sum custos. Et quis* |
 | 126, 2 | *dixerat. non* | *dixerat, non* |
 | 127 | *et cum semper* | *et tecum semper* |
+| 124, 1 | *nitore bonorum* | *nitore honorum* |
+| 132, 6 | *Cum mola fuerit aqua* | *Cum mota fuerit aqua* |
 | 132, 11 | *Non enim hebræum est* | *Nomen enim hebræum est* |
 
 Plain misprints of single letters corrected, by column of 1845: 1599 parvnlos, 1603 Ccdar, 1604 hæriticis and

@@ -31,7 +31,11 @@
 
 #include "chapters/modern/psalm-120.typ"
 #include "chapters/modern/psalm-121.typ"
-#include "chapters/modern/psalm-122.typ"
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 103%, tracking: 0em)
+  #include "chapters/modern/psalm-122.typ"
+]
 #include "chapters/modern/psalm-123.typ"
 #include "chapters/modern/psalm-124.typ"
 #include "chapters/modern/psalm-125.typ"
