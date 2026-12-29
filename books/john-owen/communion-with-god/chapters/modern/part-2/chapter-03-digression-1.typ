@@ -99,7 +99,7 @@
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[Thus, then, he is beautiful and glorious: his head is of gold; his eyes are doves’ eyes, washed with milk and fitly set.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#metadata("39")<secmark>The next thing she dwells on is his #emph[cheeks] (v. 13): “His cheeks are like a bed of spices, like sweet flowers,” or towers of perfume, or well-grown flowers. Three things are evidently pointed at in these words:]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[#metadata("39")<secmark>The next thing she dwells on is his #emph[cheeks] (v. 13): “His cheeks are like a bed of spices, like sweet flowers,” or towers of perfume, or well-grown flowers. Three things are plainly pointed at in these words:]]
 
 - 1\. A sweet #emph[fragrance,] as from spices and flowers and towers of perfume.
 - 2\. #emph[Beauty] and #emph[order,] as of spices set in rows or beds, as the words mean.

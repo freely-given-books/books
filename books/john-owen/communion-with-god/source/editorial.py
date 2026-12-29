@@ -81,6 +81,7 @@ def LAYOUT(root):
             f = _file(div, f"part-{p}/chapter-{n:02d}.typ", f"Chapter {ROMAN[n - 1]}")
             if n == 1:
                 f["part"] = PARTS[p]
+                f["part_modern"] = PARTS[p].replace("Holy Ghost", "Holy Spirit")   # the Modern's ebook
             files.append(f)
             for d in div.iter(T + "div"):
                 if d.get("type") == "digression":
@@ -92,5 +93,7 @@ def LAYOUT(root):
 
 EPUB = {"title": "Communion with God", "author": "John Owen",
         "file": "communion-with-god.epub", "front": "ebook-front.html", "cover": "cover.typ", "toc_depth": 3,
-        "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["communion-with-god.typ"]
+        "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "communion-with-god-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["communion-with-god.typ", "communion-with-god-modern.typ"]
