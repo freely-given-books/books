@@ -2,11 +2,12 @@
 
 | kind | count |
 | --- | --- |
-| emendation | 43 |
+| spelling | 342 |
+| emendation | 91 |
+| grammar | 42 |
 | case | 27 |
 | inset | 20 |
 | punctuation | 13 |
-| spelling | 4 |
 | italic | 3 |
 | spacing | 3 |
 | skipped | 1 |
@@ -17,34 +18,67 @@
 
 ## emendation
 
+- [part-1/chapter-01.typ note] hominismiseria → hominis miseria
+- [part-1/chapter-01.typ note] Quemadmo dum → Quemadmodum
 - [part-1/chapter-01.typ] 32 → 23
+- [part-1/chapter-02.typ note] puramente → pura mente
+- [part-1/chapter-02.typ] in cumbent → incumbent
 - [part-1/chapter-02.typ] itby → it by
+- [part-1/chapter-02.typ] werenot → were not
 - [part-1/chapter-02.typ] andlive → and live
+- [part-1/chapter-03.typ note] at tinet → attinet
+- [part-1/chapter-03.typ note] Cart wright → Cartwright
+- [part-1/chapter-03.typ note] supernedescendens → superne descendens
+- [part-1/chapter-03.typ note] animilaetitiam → animi laetitiam
+- [part-1/chapter-03.typ note] volutation ionibus → volutationibus
+- [part-1/chapter-03.typ note] animilaetitiam → animi laetitiam
+- [part-1/chapter-03.typ note] Fecistinos → Fecisti nos
+- [part-1/chapter-03.typ note] sibivitam → sibi vitam
 - [part-1/chapter-03.typ note] 70 → 10
 - [part-1/chapter-03.typ note] 37 → 31
 - [part-1/chapter-03.typ note] 1 → 3
+- [part-1/chapter-03.typ] particularthing → particular thing
 - [part-1/chapter-03.typ] 8 → 4
+- [part-1/chapter-04.typ] knowesnot → knows not
+- [part-2/chapter-01.typ] Mirrbe → Myrrh
+- [part-2/chapter-03.typ] besto weth → bestoweth
+- [part-2/chapter-03.typ] andmind → and mind
 - [part-2/chapter-03-digression-1.typ note] 14 → 18
+- [part-2/chapter-03-digression-1.typ note] inunitatem → in unitatem
+- [part-2/chapter-03-digression-1.typ] withthes → with the
+- [part-2/chapter-03-digression-1.typ] Oye → O ye
 - [part-2/chapter-03-digression-2.typ note] 3 → 2
 - [part-2/chapter-03-digression-2.typ note] 17 → 13
 - [part-2/chapter-03-digression-2.typ note] 12 → 32
 - [part-2/chapter-03-digression-2.typ note] Ephes → Eccles
 - [part-2/chapter-03-digression-2.typ note] Gal → Gen
 - [part-2/chapter-03-digression-2.typ note] 10 → 11
+- [part-2/chapter-03-digression-2.typ note] Plat onicus fue rat → Platonicus fuerat
+- [part-2/chapter-03-digression-2.typ] deathfor → death for
+- [part-2/chapter-03-digression-2.typ] towit → to wit
+- [part-2/chapter-03-digression-2.typ] towit → to wit
+- [part-2/chapter-03-digression-2.typ] Attonen ent → Atonement
 - [part-2/chapter-03-digression-2.typ] 24 → 14
 - [part-2/chapter-03-digression-2.typ] 14 → 15
 - [part-2/chapter-03-digression-2.typ] Joh → 
 - [part-2/chapter-03-digression-2.typ] 26 → 16
+- [part-2/chapter-04.typ note] in pudentiam → impudentiam
 - [part-2/chapter-04.typ note] 24 → 23
+- [part-2/chapter-04.typ note] starlepetitio → Ista repetitio
 - [part-2/chapter-04.typ] 1 → ,
 - [part-2/chapter-05.typ note] 51 → 31
 - [part-2/chapter-05.typ note] 84 → 54
+- [part-2/chapter-05.typ note] in sitam → insitam
 - [part-2/chapter-05.typ note] 2 → 1
 - [part-2/chapter-05.typ] 0 → 30
+- [part-2/chapter-05.typ] ourhearts → our hearts
 - [part-2/chapter-06.typ note] 35 → 25
+- [part-2/chapter-06.typ] condiwherein → condition wherein
 - [part-2/chapter-06.typ] Deut → Levit
 - [part-2/chapter-06.typ] 5 → 8
 - [part-2/chapter-06.typ] Ephes → Ezek
+- [part-2/chapter-07.typ] shouldnot → should not
+- [part-2/chapter-07.typ] untous → unto us
 - [part-2/chapter-07.typ] 2 → 1
 - [part-2/chapter-07.typ] 31 → 30
 - [part-2/chapter-07.typ] 2 → 1
@@ -52,14 +86,51 @@
 - [part-2/chapter-08.typ note] 31 → 13
 - [part-2/chapter-08.typ] Psal → Act
 - [part-2/chapter-08.typ] 15 → 13
+- [part-2/chapter-08.typ] works manship → workmanship
 - [part-2/chapter-08.typ] 53 → 33
 - [part-2/chapter-08.typ] 15 → 14
 - [part-2/chapter-08.typ] 7 → 6
+- [part-2/chapter-08.typ] Godby → God by
 - [part-2/chapter-09.typ note] 56 → 5, 6
 - [part-2/chapter-09.typ] 37 → 27
+- [part-2/chapter-10.typ] wise . Dome → wisdom
+- [part-2/chapter-10.typ] inchrist → in christ
 - [part-2/chapter-10.typ] 61 → 21
+- [part-2/chapter-10.typ] invest ture → investiture
+- [part-3/chapter-01.typ] hereinalso → herein also
+- [part-3/chapter-01.typ] freegift → free gift
+- [part-3/chapter-02.typ] Sati - faction → satisfaction
+- [part-3/chapter-02.typ] theexpressions → the expressions
 - [part-3/chapter-03.typ] 1 → 2
+- [part-3/chapter-03.typ] theiruse → their use
 - [part-3/chapter-03.typ] Math . → Mark
+- [part-3/chapter-03.typ] in to → into
+- [part-3/chapter-03.typ] fullinheritance → full inheritance
+- [part-3/chapter-05.typ] tran formed → transformed
+- [part-3/chapter-05.typ] into mateth → intimateth
+- [part-3/chapter-06.typ] man stayer → manslayer
+
+## grammar
+
+- whilest → whilst (×11)
+- rejoyceth → rejoiceth (×6)
+- choysest → choicest (×5)
+- forrest → forest (×4)
+- Whilest → Whilst (×2)
+- Holyest → Holiest
+- Quickneth → Quickeneth
+- annoyntest → anointest
+- bloteth → blotteth
+- brest → breast
+- carryeth → carrieth
+- chastizeth → chastiseth
+- cheifest → chiefest
+- comprizeth → compriseth
+- holyest → holiest
+- ingageth → engageth
+- prayseth → praiseth
+- quickneth → quickeneth
+- stricktest → strictest
 
 ## punctuation
 
@@ -83,7 +154,281 @@
 
 ## spelling
 
+- desireableness → desirableness (×13)
+- usefullness → usefulness (×7)
+- angell → angel (×6)
+- Faithfullness → Faithfulness (×4)
+- faithfullness → faithfulness (×4)
+- Aple → Apple (×3)
+- Comliness → Comeliness (×3)
+- Hierusalem → Jerusalem (×3)
+- Obi → Obj (×3)
+- comliness → comeliness (×3)
+- fullfilling → fulfilling (×3)
+- Confesst → Confess (×2)
+- Ecles → Eccles (×2)
+- Hypostaticall → Hypostatical (×2)
+- Low → law (×2)
+- Removeall → Removal (×2)
 - Spinrit → Spirit (×2)
+- Usefullness → Usefulness (×2)
+- attendencies → attendancies (×2)
+- atton'd → atoned (×2)
+- belive → believe (×2)
+- bottomeless → bottomless (×2)
+- concernements → concernments (×2)
+- discription → description (×2)
+- enimies → enemies (×2)
+- farr → far (×2)
+- fatt → fat (×2)
+- fier → fire (×2)
+- fiesh → flesh (×2)
+- honitas → bonitas (×2)
+- obedientiall → obediential (×2)
+- oeterna → aeterna (×2)
+- significationibns → significationibus (×2)
+- starr → star (×2)
+- thankfullness → thankfulness (×2)
+- Affectitious → Affections
+- Annoynting → Anointing
+- Aplication → Application
+- Apostollicall → Apostolical
+- Appoinment → Appointment
+- Aquitment → Acquitment
+- Attendencies → Attendancies
+- Authorative → Authoritative
+- Bottomeless → Bottomless
+- Cammandements → Commandments
+- Cante → Cant
+- Catit → Catil
 - Chist → Christ
+- Chritus → Christus
+- Chruch → Church
+- Combe → Comb
+- Commited → Committed
+- Commuinon → Communion
+- Conmunion → Communion
+- Corenation → Coronation
+- Coumunion → Communion
+- Councells → Counsels
+- Desciples → Disciples
+- Diety → Deity
+- Eearth → Earth
+- Egipt → Egypt
+- Ehpes → Ephes
+- Elapses → illapses
+- Eminencys → Eminencies
+- Emphaticall → Emphatical
+- Enimys → Enemies
+- Fruitfullness → Fruitfulness
+- Futher → Further
+- Generaliy → Generality
+- Hoy → Holy
 - Joh → Josh
+- Kevel → Revel
+- Kindesse → Kindness
+- Letany → Litany
+- Lnk → Luk
+- Namb → Numb
+- Naturallness → Naturalness
+- Onarrat → Enarrat
+- Parging → Purging
+- Pefected → Perfected
+- Philipians → Philippians
+- Philopher → Philosopher
+- Preclus → Proclus
+- Propitiaton → Propitiation
+- Purcased → Purchased
+- Rebelliou → Rebellious
+- Returnall → Returnal
+- Rightiousness → Righteousness
+- Sharou → Sharon
+- Sheaphard → Shepherd
+- Soc → So
+- Sornes → Sons
+- Sprituall → Spiritual
+- Thankfullness → Thankfulness
+- Trespassours → Trespassers
+- Valution → Valuation
+- Wce → Woe
+- abhomination → abomination
+- abhored → abhorred
+- abhorrs → abhors
+- accompained → accompanied
+- acquiesse → acquiesce
+- adaption → adoption
+- adjoynes → adjoins
+- adjuged → adjudged
+- aererna → aeterna
+- alilium → alium
+- alotments → allotments
+- alow → allow
+- annoynting → anointing
+- anticus → amicus
+- aromaticall → aromatical
+- arrayd → arrayed
+- attendences → attendances
+- austeer → austere
+- ba → Abba
+- babling → babbling
+- betwen → between
+- carkasse → carcass
+- cary → carry
+- chang → change
+- cherefullness → cheerfulness
+- cleaness → cleanness
+- cleasing → cleansing
+- clefis → clefts
+- cloath → cloth
+- cod → God
+- collaion → collation
+- com → cum
+- compleately → completely
+- compleatness → completeness
+- concurence → concurrence
+- condesension → condescension
+- conquared → conquered
+- coulour → color
+- councells → counsels
+- cryinb → crying
+- decororis → decoris
+- deloris → doloris
+- demónstrated → demonstrated
+- desidetat → desiderat
+- desilement → defilement
+- desirerable → desirable
+- destroyd → destroyed
+- disabilility → disability
+- disperited → dispirited
+- distributs → distributes
+- els → else
+- energeticall → energetical
+- enterfere → interfere
+- enterfering → interfering
+- esser → esset
+- excedingly → exceedingly
+- exprressing → expressing
+- exspect → expect
+- eyer → eyes
+- fellowfeeling → fellow-feeling
+- fesh → flesh
+- followship → fellowship
+- forensicall → forensical
+- forgetfullness → forgetfulness
+- foth → forth
+- frreedome → freedom
+- givts → gives
+- glorted → gloried
+- glrry → glory
+- gon → gone
+- guity → guilty
+- hahuit → habuit
+- hid → bid
+- himsefe → himself
+- hoth → both
+- hower → hour
+- immprovement → improvement
+- impefection → imperfection
+- inconceiveably → inconceivably
+- inferrs → infers
+- inffirmities → infirmities
+- infirmites → infirmities
+- ingag'd → engaged
+- inimaginable → unimaginable
+- inlight → insight
+- intersted → interested
+- jota → iota
+- joyn'd → joined
+- kindnesy → kindness
+- laied → laid
+- leafeless → leafless
+- lepetitio → repetitio
+- leven → leaven
+- likness → likeness
+- litterall → literal
+- loosers → losers
+- maks → makes
+- manyfold → manifold
+- multipyed → multiplied
+- natrue → nature
+- naturallness → naturalness
+- nereness → nearness
+- nise → nisi
+- obediemce → obedience
+- obedince → obedience
+- obediénce → obedience
+- ocasions → occasions
+- offendors → offenders
+- oftendit → ostendit
+- oppearing → appearing
+- ovethrow → overthrow
+- papticular → particular
+- parallelled → paralleled
+- pashbili → passibili
+- pefect → perfect
+- pepare → prepare
+- pleasurs → pleasures
+- ppossible → possible
+- praies → prays
+- pretiousness → preciousness
+- prophanness → profaneness
+- puchra → pulchra
+- puleritudinem → pulcritudinem
+- pulicke → public
+- purpurposes → purposes
+- pusuite → pursuit
+- querching → quenching
+- quidom → quidem
+- receiv's → receives
+- regenerete → regenerate
+- rejoysing → rejoicing
+- relieses → reliefs
+- relifes → reliefs
+- renderd → rendered
+- reonciled → reconciled
+- returnall → returnal
+- rre → are
+- satifaction → satisfaction
+- satifyed → satisfied
+- secit → fecit
+- semetimes → sometimes
+- sett → set
+- severalls → severals
+- sinfullness → sinfulness
+- slultitiam → stultitiam
+- solicirous → solicitous
+- sollicitousness → solicitousness
+- solly → folly
+- sonctis → sanctis
+- sove → save
+- soveraginty → sovereignty
+- spiry → spirit
+- spoyles → spoils
+- star → Ista
+- strangness → strangeness
+- streitness → straitness
+- stubborness → stubbornness
+- studdys → studies
+- swetness → sweetness
+- temporalls → temporals
+- tenn → ten
+- thansgiving → thanksgiving
+- thay → they
+- thoughs → thoughts
+- ttempted → tempted
+- uirtutis → virtutis
+- undestanding → understanding
+- unill → until
+- unthankefull → unthankful
+- untô → unto
+- vieta → vireta
+- volutationionibus → volutationibus
+- wantoness → wantonness
+- wehther → whether
+- wereof → whereof
+- wesedome → wisdom
+- wherereas → whereas
+- wherunto → whereunto
+- whrein → wherein
+- wtih → with
 

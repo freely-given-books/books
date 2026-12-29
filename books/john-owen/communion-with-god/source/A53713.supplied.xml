@@ -22,6 +22,45 @@
          evidence="p. 188 (img 192) margin, Beza: 'hoc tamen additum magnam emphasin habet', one word, the m a stroke"/>
     <fix pb="272" before="he bestows " tcp="npo" print="upo" after=""
          evidence="p. 272 (img 276): 'upon us', the u turned in the print"/>
+    <!-- Found by the comparison with three OCR readings of all 324 pages, each looked at on the page (2026-12-29). -->
+    <fix pb="86" before=" " tcp="Ascenion" print="Ascension" after=", being "
+         evidence="p. 86 (img 90): the page has Ascension"/>
+    <fix pb="102" before="ccount of our " tcp="iniquiry" print="iniquity" after="? Doubtl"
+         evidence="p. 102 (img 106): the page has iniquity"/>
+    <fix pb="128" before="nima interire " tcp="dicarur" print="dicatur" after=", ab epi"
+         evidence="p. 128 (img 132): the page has dicatur"/>
+    <fix pb="190" before="nvito deo eam " tcp="offcrri" print="offerri" after=" putaban"
+         evidence="p. 190 (img 194): the page has offerri"/>
+    <fix pb="217" before="But " tcp="ofter" print="after" after=" that th"
+         evidence="p. 217 (img 221): the page has after"/>
+    <fix pb="12" before="stinguuntur " tcp="ramen" print="tamen" after=" persona"
+         evidence="p. 12 (img 16): the page has tamen"/>
+    <fix pb="281" before="" tcp="fealing" print="sealing" after=";"
+         evidence="p. 281 (img 285): the page has sealing"/>
+    <fix pb="182" before=" to " tcp="doc" print="doe" after=" and suf"
+         evidence="p. 182 (img 186): the page has doe"/>
+    <fix pb="251" before="" tcp="hetres" print="heires" after=" of the "
+         evidence="p. 251 (img 255): the page has heires"/>
+    <fix pb="96" before=" in their own " tcp="wates" print="waies" after=","
+         evidence="p. 96 (img 100): the page has waies"/>
+    <fix pb="73" before=" humilitas, a " tcp="virture" print="virtute" after=" infirmi"
+         evidence="p. 73 (img 77): the page has virtute"/>
+    <fix pb="251" before="pearle in the " tcp="snour" print="snout" after=" of a sw"
+         evidence="p. 251 (img 255): the page has snout"/>
+    <fix pb="254" before="em all things " tcp="rithly" print="richly" after=" to enjo"
+         evidence="p. 254 (img 258): the page has richly"/>
+    <fix pb="276" before="" tcp="destresse" print="distresse" after=""
+         evidence="p. 276 (img 280): the page has distresse"/>
+    <fix pb="184" before="" tcp="obsolutely" print="absolutely" after=""
+         evidence="p. 184 (img 188): the page has absolutely"/>
+    <fix pb="209" before="m us from all " tcp="inquity" print="iniquity" after=", and pu"
+         evidence="p. 209 (img 213): the page has iniquity"/>
+    <fix pb="142" before=" juxta sensum " tcp="mystieum" print="mysticum" after=" in se i"
+         evidence="p. 142 (img 146): the page has mysticum"/>
+    <fix pb="131" before=" be not " tcp="bid" print="hid" after=" in this"
+         evidence="p. 131 (img 135): the page has hid"/>
+    <fix pb="222" before="" tcp="heare" print="beare" after=""
+         evidence="p. 222 (img 226): the page has beare"/>
   </corrections>
   <sections xml:id="section-numbers">
     <desc>The numbers of the sections in the margin of the 1657 printing, set at the head of their paragraphs; numbers misprinted, or keyed wrongly or not at all, corrected from the page images.</desc>
