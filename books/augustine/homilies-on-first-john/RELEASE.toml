@@ -9,7 +9,7 @@ summary = "Augustine's ten homilies on the First Epistle of John, with our own E
 file = "source/tractatus-in-epistolam-joannis-1845.thml.xml"
 description = "Our transcription (CC0) of In Epistolam Joannis ad Parthos Tractatus X, Migne, Patrologia Latina 35 (Paris, 1845), cols. 1977-2062, the Benedictine text. Method: source/SOURCES.md"
 url = "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_35"
-sha256 = "6da255a8356c58428c7b48b7245dc0f4e96d013f422a843feb6ccebff8a21722"
+sha256 = "18ab3c94ffdcba7966ed77ff36f622f59d245db6d6cfcf9796849545bd4101c2"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
@@ -26,3 +26,7 @@ summary = "Our English translation of Augustine's ten homilies on the First Epis
 based_on = "v1"
 # Stray footnotes in its print PDF the editor accepts, each by its message:
 # accepted_print = []
+# The licence text on the publisher's page, no footnote (looked at 2026-12-29).
+accepted_print = [
+  'homilies-on-first-john-modern.pdf: a footnote is broken over to page 2: “Domain Dedication. You are free to copy, distribut”',
+]

@@ -15,8 +15,25 @@ Scans: 1845 https://archive.org/details/bim_early-english-books-1641-1700_patrol
 ## Our Latin (`tractatus-in-epistolam-joannis-1845.thml.xml`)
 
 Typed from the page images of the 1845 print, then compared with machine readings of that print and of the 1680
-edition. Where the two prints differ by a slip of the reprint, 1680 decides: Homily 4, section 2, *liberabit vos*
-(1845 *liberavit*); Homily 9, section 11, *Non audistis* (1845 *Non audisti*).
+edition. Where the two prints differ by a
+slip of the reprint, 1680 decides, each place seen on its page:
+
+| Homily, section | 1845 | 1680, printed here |
+|---|---|---|
+| 1, 6 | *ut dimittat* | *qui dimittat* |
+| 2, 9 | *effocet* | *offocet* |
+| 4, 2 | *liberavit vos* | *liberabit vos* |
+| 4, 5 | *sicut est* | *sicuti est* |
+| 5, 12 and 13 | *effocetur* | *offocetur* |
+| 6, 7 | *est exauditus* | *exauditus est* |
+| 7, 4, twice | *Qui norit Deum* | *Qui novit Deum* |
+| 8, 9 | *jactatur a te homines* | *jactatur ante homines* |
+| 9, 10 | *qui diligit dilectionem* | *quia diligit dilectionem* |
+| 9, 11 | *Non audisti* | *Non audistis* |
+| 10, 3 | *omnes quæ ex illa pendent* | *omnes qui ex illa pendent* |
+
+Homily 2, section 5: 1680 has *de ipso die*; the editor of 1845 left out *die* on purpose (note 7), and it is left as he has it.
+Spelling follows the print of 1845 (*charitas*, *tanquam*; 1680 *caritas*, *tamquam*).
 
 ## Our English (`chapters/modern`)
 

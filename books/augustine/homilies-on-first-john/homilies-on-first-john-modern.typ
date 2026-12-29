@@ -45,11 +45,19 @@
 
 #include "chapters/modern/homily-0.typ"
 #include "chapters/modern/homily-1.typ"
-#include "chapters/modern/homily-2.typ"
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 105%, tracking: 0em)
+  #include "chapters/modern/homily-2.typ"
+]
 #include "chapters/modern/homily-3.typ"
 #include "chapters/modern/homily-4.typ"
 #include "chapters/modern/homily-5.typ"
-#include "chapters/modern/homily-6.typ"
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 105%, tracking: 0em)
+  #include "chapters/modern/homily-6.typ"
+]
 #include "chapters/modern/homily-7.typ"
 #include "chapters/modern/homily-8.typ"
 #include "chapters/modern/homily-9.typ"
