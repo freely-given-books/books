@@ -2,17 +2,18 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 2715 |
-| spacing | 1871 |
-| emendation | 1327 |
-| spelling | 721 |
-| level | 709 |
-| italic | 121 |
-| grammar | 60 |
+| punctuation | 2808 |
+| spacing | 1998 |
+| emendation | 1480 |
+| level | 710 |
+| spelling | 698 |
+| italic | 122 |
+| grammar | 61 |
 | case | 27 |
 | gap | 22 |
 | inset | 20 |
 | note | 6 |
+| note moved | 1 |
 | skipped | 1 |
 
 ## skipped
@@ -38,8 +39,8 @@
 - [part-2/chapter-06.typ note] מים → מום
 - [part-2/chapter-06.typ note] מים τὸ טמום → מום τὸ תמים
 - [part-2/chapter-06.typ note] טמים → תמים
-- [part-2/chapter-08.typ note] 19 → 19:
-- [part-2/chapter-08.typ note] 58. 11. Math. 5. 12. chap. 10. 41. Rom. 4. 4. Col. 2. 18. chap. 3. 24. Heb. 10. 35. chap. 11. 26 → 58. 11. Matt 5:12 ch. 10:41. Rom 4:4. Col 2:18 ch. 3:24. Heb 10:35 ch. 11:26
+- [part-2/chapter-08.typ note] 19 → 19:11; 58:
+- [part-2/chapter-08.typ note] 58. 11. Math. 5. 12. chap. 10. 41. Rom. 4. 4. Col. 2. 18. chap. 3. 24. Heb. 10. 35. chap. 11. 26 → Matt 5:12 ch. 10:41. Rom 4:4. Col 2:18 ch. 3:24. Heb 10:35 ch. 11:26
 - [part-2/chapter-08.typ] Κρηστότης → Χρηστότης
 - [part-2/chapter-10.typ] 2. 5 → 2:5
 - [part-3/chapter-06.typ note] Revel → Rev 1:5
@@ -48,6 +49,8 @@
 
 - [to-the-reader.typ] it self → itself
 - [to-the-reader.typ] it self → itself
+- [part-1/chapter-01.typ note] c . → 
+- [part-1/chapter-01.typ note] . v . → :
 - [part-1/chapter-01.typ note] Act . → Acts
 - [part-1/chapter-01.typ note] Joh . → John
 - [part-1/chapter-01.typ note] Ephes . → Eph
@@ -73,12 +76,14 @@
 - [part-1/chapter-01.typ] first fruits → firstfruits
 - [part-1/chapter-02.typ note] puramente → pura mente
 - [part-1/chapter-02.typ note] Mat . → Matt
+- [part-1/chapter-02.typ note] 68 . → 6, 8;
 - [part-1/chapter-02.typ note] Luk . → Luke
 - [part-1/chapter-02.typ note] Joh . → John
 - [part-1/chapter-02.typ note] Ephes . → Eph
 - [part-1/chapter-02.typ note] Thes . → Thess 1:
 - [part-1/chapter-02.typ note] . Jam . 1 . → :
-- [part-1/chapter-02.typ note] Jo . → John
+- [part-1/chapter-02.typ note] Pet → Pet 1:17
+- [part-1/chapter-02.typ note] . 17 - 1 Jo . → John
 - [part-1/chapter-02.typ note] Jerem . → Jer
 - [part-1/chapter-02.typ note] Psal . → Ps
 - [part-1/chapter-02.typ note] Math . → Matt
@@ -98,37 +103,85 @@
 - [part-1/chapter-02.typ] Joh . → John
 - [part-1/chapter-02.typ] Joh . → John
 - [part-1/chapter-02.typ] the → 
+- [part-1/chapter-02.typ] ch . → 
+- [part-1/chapter-02.typ] . v . → :
 - [part-1/chapter-02.typ] in cumbent → incumbent
-- [part-1/chapter-02.typ] . v → vv
+- [part-1/chapter-02.typ] Cor → Cor 12
+- [part-1/chapter-02.typ] ch . 12 . v . → 
 - [part-1/chapter-02.typ] Ephes . → Eph
+- [part-1/chapter-02.typ] Ephes . chap . → Eph
+- [part-1/chapter-02.typ] . v . → :
+- [part-1/chapter-02.typ] Joh → John 1
+- [part-1/chapter-02.typ] ch . 1 . v . → 
+- [part-1/chapter-02.typ] Joh → John 14
+- [part-1/chapter-02.typ] chap . 14 . v . → 
+- [part-1/chapter-02.typ] Cor → Cor 1
+- [part-1/chapter-02.typ] ch : 1 . v . → 
+- [part-1/chapter-02.typ] Revel . ch . → Rev
+- [part-1/chapter-02.typ] . v . → :
+- [part-1/chapter-02.typ] chap . → 
+- [part-1/chapter-02.typ] . v . → :
 - [part-1/chapter-02.typ] itby → it by
 - [part-1/chapter-02.typ] it → 
+- [part-1/chapter-02.typ] Joh . chap . → John
 - [part-1/chapter-02.typ] werenot → were not
+- [part-1/chapter-02.typ] chap . → 
+- [part-1/chapter-02.typ] . v . → :
+- [part-1/chapter-02.typ] . ch . → 
+- [part-1/chapter-02.typ] . v . → :
 - [part-1/chapter-02.typ] divine → 
 - [part-1/chapter-02.typ] with out → without
+- [part-1/chapter-02.typ] Joh : chap : → John
+- [part-1/chapter-02.typ] . v → 
+- [part-1/chapter-02.typ] chap . → 
+- [part-1/chapter-02.typ] . v . → :
+- [part-1/chapter-02.typ] chap . → 
+- [part-1/chapter-02.typ] . v . → :
 - [part-1/chapter-02.typ] Joh . → John
 - [part-1/chapter-02.typ] Joh . → John
 - [part-1/chapter-02.typ] Joh . → John
-- [part-1/chapter-02.typ] . v → vv
+- [part-1/chapter-02.typ] Ephes . chap . → Eph
+- [part-1/chapter-02.typ] . v . → :
+- [part-1/chapter-02.typ] Revel . chap . → Rev
+- [part-1/chapter-02.typ] . v . → :
 - [part-1/chapter-02.typ] to → 
+- [part-1/chapter-02.typ] . chap . → 
+- [part-1/chapter-02.typ] . v . → :
+- [part-1/chapter-02.typ] . chap . → 
+- [part-1/chapter-02.typ] . v . 13 → :30
 - [part-1/chapter-02.typ] Math . → Matt
 - [part-1/chapter-02.typ] 18 → 19
-- [part-1/chapter-02.typ] . v → vv
+- [part-1/chapter-02.typ] Revel → Rev 1
+- [part-1/chapter-02.typ] chap . 1 . v . → 
 - [part-1/chapter-02.typ] it self → itself
+- [part-1/chapter-02.typ] chap . → 
+- [part-1/chapter-02.typ] . v . → :
 - [part-1/chapter-02.typ] Joh . → John
 - [part-1/chapter-02.typ] andlive → and live
 - [part-1/chapter-02.typ] Math . → Matt
 - [part-1/chapter-02.typ] . v . → :
+- [part-1/chapter-02.typ] chap . → 
+- [part-1/chapter-02.typ] . v . → :
+- [part-1/chapter-02.typ] chap . → 
+- [part-1/chapter-02.typ] . v . → :
 - [part-1/chapter-02.typ] it self → itself
 - [part-1/chapter-02.typ] 15 → 12
 - [part-1/chapter-02.typ] it self → itself
+- [part-1/chapter-02.typ] chap . → 
 - [part-1/chapter-02.typ] Jam . → Jas
+- [part-1/chapter-02.typ] chap . → 
+- [part-1/chapter-02.typ] . v . → :
 - [part-1/chapter-02.typ] . v . → :
 - [part-1/chapter-02.typ] Joh . → John
+- [part-1/chapter-02.typ] Joh . ch . → John
+- [part-1/chapter-02.typ] . v . → :
 - [part-1/chapter-02.typ] Phil → Phil 2
 - [part-1/chapter-02.typ] 2 . → 
-- [part-1/chapter-02.typ] . v → vv
+- [part-1/chapter-02.typ] . chap . → 
+- [part-1/chapter-02.typ] . v . → :
 - [part-1/chapter-02.typ] Math . → Matt
+- [part-1/chapter-02.typ] . chap . → 
+- [part-1/chapter-02.typ] . v . → :
 - [part-1/chapter-03.typ note] Jerem . → Jer
 - [part-1/chapter-03.typ note] Ephes . → Eph
 - [part-1/chapter-03.typ note] at tinet → attinet
@@ -137,8 +190,11 @@
 - [part-1/chapter-03.typ note] Joh . → John
 - [part-1/chapter-03.typ note] Ephes . → Eph
 - [part-1/chapter-03.typ note] supernedescendens → superne descendens
-- [part-1/chapter-03.typ note] Nehem . → Neh
-- [part-1/chapter-03.typ note] Psal → Ps 50
+- [part-1/chapter-03.typ note] Josh → Josh 22:5; 23:11
+- [part-1/chapter-03.typ note] 22 → Neh 1:
+- [part-1/chapter-03.typ note] 23 . 11 . Nehem . 1 . 5 . → 
+- [part-1/chapter-03.typ note] Psal → Ps 18
+- [part-1/chapter-03.typ note] 18 . → 
 - [part-1/chapter-03.typ note] Cor → Cor 2
 - [part-1/chapter-03.typ note] 2 . → 
 - [part-1/chapter-03.typ note] Jam → Jas 1
@@ -170,10 +226,18 @@
 - [part-1/chapter-03.typ note] Joh . → John
 - [part-1/chapter-03.typ note] Psal . 6 . → Ps
 - [part-1/chapter-03.typ note] Psal . → 6: Ps
-- [part-1/chapter-03.typ note] Revel . → Rev
+- [part-1/chapter-03.typ note] g → 
 - [part-1/chapter-03.typ note] Ephes . → Eph
 - [part-1/chapter-03.typ] 13 → 14
 - [part-1/chapter-03.typ] our selves → ourselves
+- [part-1/chapter-03.typ] . chap . → 
+- [part-1/chapter-03.typ] . v . → :
+- [part-1/chapter-03.typ] Math . chap . → Matt
+- [part-1/chapter-03.typ] . v . → :
+- [part-1/chapter-03.typ] : chap : → 
+- [part-1/chapter-03.typ] . v → 
+- [part-1/chapter-03.typ] Ephes → Eph 1
+- [part-1/chapter-03.typ] chap . 1 . v . → 
 - [part-1/chapter-03.typ] Luk . → Luke
 - [part-1/chapter-03.typ] Ephes → Eph 1
 - [part-1/chapter-03.typ] 1 . → 
@@ -184,12 +248,26 @@
 - [part-1/chapter-03.typ] Psal . → Ps
 - [part-1/chapter-03.typ] Ephes . → Eph
 - [part-1/chapter-03.typ] Tit . → Titus
-- [part-1/chapter-03.typ] . v → vv
+- [part-1/chapter-03.typ] chap . → 
+- [part-1/chapter-03.typ] . v . → :
+- [part-1/chapter-03.typ] . chap . → 
+- [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] Ephes . → Eph
-- [part-1/chapter-03.typ] . v → vv
+- [part-1/chapter-03.typ] . chap . → 
+- [part-1/chapter-03.typ] . v . 13 → :14
+- [part-1/chapter-03.typ] , chap . → 
+- [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] it self → itself
+- [part-1/chapter-03.typ] . chap . → 
+- [part-1/chapter-03.typ] 1 → 
+- [part-1/chapter-03.typ] chap . → 
 - [part-1/chapter-03.typ] Ephes , → Eph
+- [part-1/chapter-03.typ] . chap . → 
+- [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] often times → oftentimes
+- [part-1/chapter-03.typ] a way → away
+- [part-1/chapter-03.typ] chap . → 
+- [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] our selves → ourselves
 - [part-1/chapter-03.typ] Psal . → Ps
 - [part-1/chapter-03.typ] Math → Matt 6
@@ -199,11 +277,24 @@
 - [part-1/chapter-03.typ] Psal → Ps 50
 - [part-1/chapter-03.typ] Math → Matt 23
 - [part-1/chapter-03.typ] 23 . → 
+- [part-1/chapter-03.typ] chap . → 
 - [part-1/chapter-03.typ] 8 → 4
+- [part-1/chapter-03.typ] chap . → 
+- [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] it self → itself
 - [part-1/chapter-03.typ] Ephes . → Eph
 - [part-1/chapter-03.typ] it self → itself
+- [part-1/chapter-03.typ] . chap . → 
+- [part-1/chapter-03.typ] . v . → :
+- [part-1/chapter-03.typ] Luk . chap . → Luke
+- [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] Ephes . → Eph
+- [part-1/chapter-03.typ] . chap . → 
+- [part-1/chapter-03.typ] . v . → :
+- [part-1/chapter-03.typ] . chap . → 
+- [part-1/chapter-03.typ] . v . → :
+- [part-1/chapter-03.typ] . chap . → 
+- [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] Jerem . → Jer
 - [part-1/chapter-03.typ] 8 . Mark . → Mal
 - [part-1/chapter-03.typ] Isa → Isa 27:2
@@ -215,8 +306,14 @@
 - [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] it self → itself
 - [part-1/chapter-03.typ] Psal . → Ps
+- [part-1/chapter-03.typ] Hosea chap . → Hos
+- [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] Mat . → Matt
 - [part-1/chapter-03.typ] 33 → 35
+- [part-1/chapter-03.typ] Ephes . chap . → Eph
+- [part-1/chapter-03.typ] v . → 
+- [part-1/chapter-03.typ] chap . → 
+- [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] Psal . → Ps
 - [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] . v . → :
@@ -251,6 +348,7 @@
 - [part-1/chapter-04.typ note] 19 . 12 . → 
 - [part-1/chapter-04.typ note] Gen → Gen 3:5
 - [part-1/chapter-04.typ note] 3 . 21 . → 
+- [part-1/chapter-04.typ note] . 3 , → 2:
 - [part-1/chapter-04.typ note] Isa → Isa 49
 - [part-1/chapter-04.typ note] 49 . → 
 - [part-1/chapter-04.typ note] Joh . → 
@@ -259,14 +357,22 @@
 - [part-1/chapter-04.typ] Rom → Rom 9:11
 - [part-1/chapter-04.typ] 9 . 12 . Ephes . → Eph
 - [part-1/chapter-04.typ] Jam . → Jas
+- [part-1/chapter-04.typ] a way → away
 - [part-1/chapter-04.typ] Syon → Zion
+- [part-1/chapter-04.typ] g → 
 - [part-1/chapter-04.typ] Syon → Zion
 - [part-1/chapter-04.typ] Rom → Rom 5
 - [part-1/chapter-04.typ] 5 . → 
+- [part-1/chapter-04.typ] Joh . ch . → 1 John
+- [part-1/chapter-04.typ] . v . → :
+- [part-1/chapter-04.typ] . ch → 1
+- [part-1/chapter-04.typ] 1 . v . → 
 - [part-1/chapter-04.typ] Tim → Tim 3
 - [part-1/chapter-04.typ] . 3 . → 
 - [part-1/chapter-04.typ] thy self → thyself
 - [part-1/chapter-04.typ] my self → myself
+- [part-1/chapter-04.typ] Joh . ch . → John
+- [part-1/chapter-04.typ] . v . → :
 - [part-1/chapter-04.typ] Joh . → John
 - [part-1/chapter-04.typ] my self → myself
 - [part-1/chapter-04.typ] Joh . → John
@@ -277,7 +383,8 @@
 - [part-1/chapter-04.typ] my self → myself
 - [part-1/chapter-04.typ] it self → itself
 - [part-1/chapter-04.typ] it self → itself
-- [part-1/chapter-04.typ] . v → vv
+- [part-1/chapter-04.typ] . chap . → 
+- [part-1/chapter-04.typ] . v . → :
 - [part-1/chapter-04.typ] Psal . → Ps
 - [part-1/chapter-04.typ] . v . → :
 - [part-1/chapter-04.typ] Joh . → John
@@ -302,9 +409,15 @@
 - [part-2/chapter-01.typ note] Joh . → John
 - [part-2/chapter-01.typ] Revel . → Rev
 - [part-2/chapter-01.typ] Cant . → Song
+- [part-2/chapter-01.typ] . chap . → 
+- [part-2/chapter-01.typ] . v . → :
+- [part-2/chapter-01.typ] Revel . chap → Rev
+- [part-2/chapter-01.typ] v . → :
 - [part-2/chapter-01.typ] Cant . → Song
 - [part-2/chapter-01.typ] Cant . → Song
 - [part-2/chapter-01.typ] Mirrbe → Myrrh
+- [part-2/chapter-01.typ] b → 
+- [part-2/chapter-01.typ] ch → 
 - [part-2/chapter-01.typ] Cantic → Song
 - [part-2/chapter-01.typ] . v . → :
 - [part-2/chapter-01.typ] Cant . → Song
@@ -321,9 +434,13 @@
 - [part-2/chapter-01.typ] Psal → Ps 20
 - [part-2/chapter-01.typ] 20 . 6 → 5
 - [part-2/chapter-01.typ] What ever → Whatever
+- [part-2/chapter-01.typ] Ephes . ch . → Eph
+- [part-2/chapter-01.typ] . v . → :
 - [part-2/chapter-01.typ] 13 → 9
 - [part-2/chapter-01.typ] Isa → Isa 62
 - [part-2/chapter-01.typ] 62 , → 
+- [part-2/chapter-01.typ] . ch → 9
+- [part-2/chapter-01.typ] 9 . v . → 
 - [part-2/chapter-02.typ note] Ephes . → Eph
 - [part-2/chapter-02.typ note] Cant . → Song
 - [part-2/chapter-02.typ note] Cant . → Song
@@ -352,6 +469,7 @@
 - [part-2/chapter-02.typ] Psal . → Ps
 - [part-2/chapter-02.typ] . v . → :
 - [part-2/chapter-02.typ] Cantic . → Song
+- [part-2/chapter-02.typ] . v → :
 - [part-2/chapter-02.typ] . v . → :
 - [part-2/chapter-02.typ] Math . → Matt
 - [part-2/chapter-02.typ] . v . → :
@@ -365,6 +483,8 @@
 - [part-2/chapter-02.typ] . v . 24 → :44
 - [part-2/chapter-02.typ] Joh → John 19
 - [part-2/chapter-02.typ] 19 . → 
+- [part-2/chapter-02.typ] . ch . → 
+- [part-2/chapter-02.typ] . v . → :
 - [part-2/chapter-02.typ] Revel . → Rev
 - [part-2/chapter-02.typ] Zach . → Zech
 - [part-2/chapter-02.typ] Joh . → John
@@ -380,6 +500,7 @@
 - [part-2/chapter-02.typ] your selves → yourselves
 - [part-2/chapter-02.typ] your selves → yourselves
 - [part-2/chapter-03.typ note] Is . → Isa
+- [part-2/chapter-03.typ note] 20 . → ; 10:
 - [part-2/chapter-03.typ] Cant . → Song
 - [part-2/chapter-03.typ] Cant . → Song
 - [part-2/chapter-03.typ] Hos → Hos 3
@@ -389,11 +510,21 @@
 - [part-2/chapter-03.typ] 2 . v . → 
 - [part-2/chapter-03.typ] Isa → Isa 54
 - [part-2/chapter-03.typ] 54 . v . → 
+- [part-2/chapter-03.typ] . ch → 61
+- [part-2/chapter-03.typ] 61 . → 
 - [part-2/chapter-03.typ] her self → herself
-- [part-2/chapter-03.typ] . v → vv
+- [part-2/chapter-03.typ] . ch . → 
+- [part-2/chapter-03.typ] . v . → :
 - [part-2/chapter-03.typ] Cant . → Song
 - [part-2/chapter-03.typ] Syon → Zion
+- [part-2/chapter-03.typ] Isaiah , ch . 18 . v . → Isa 28:
 - [part-2/chapter-03.typ] Syon → Zion
+- [part-2/chapter-03.typ] . ch . → 
+- [part-2/chapter-03.typ] . v . → :
+- [part-2/chapter-03.typ] Joh → John 3
+- [part-2/chapter-03.typ] ch . 3 . v . → 
+- [part-2/chapter-03.typ] . ch . → 
+- [part-2/chapter-03.typ] . v . → :
 - [part-2/chapter-03.typ] Psal . → Ps
 - [part-2/chapter-03.typ] Luk . → Luke
 - [part-2/chapter-03.typ] 5 → 50
@@ -401,7 +532,10 @@
 - [part-2/chapter-03.typ] 26 → 25
 - [part-2/chapter-03.typ] Math → Matt 12
 - [part-2/chapter-03.typ] 12 . → 
-- [part-2/chapter-03.typ] . v → vv
+- [part-2/chapter-03.typ] Revel . chap . → Rev
+- [part-2/chapter-03.typ] . v . → :
+- [part-2/chapter-03.typ] Math . ch . → Matt
+- [part-2/chapter-03.typ] . v . → :
 - [part-2/chapter-03.typ] Psal . → Ps
 - [part-2/chapter-03.typ] . v . → :
 - [part-2/chapter-03.typ] Cant . → Song
@@ -415,17 +549,21 @@
 - [part-2/chapter-03.typ] Math . → Matt
 - [part-2/chapter-03.typ] 27 → 28
 - [part-2/chapter-03.typ] besto weth → bestoweth
+- [part-2/chapter-03.typ] . ch . → 
+- [part-2/chapter-03.typ] . v . → :
 - [part-2/chapter-03.typ] . v . → :
 - [part-2/chapter-03.typ] andmind → and mind
 - [part-2/chapter-03.typ] can . → Song
-- [part-2/chapter-03.typ] . v → vv
+- [part-2/chapter-03.typ] Joh . chap . → John
 - [part-2/chapter-03.typ] . v . → :
-- [part-2/chapter-03.typ] . v → vv
+- [part-2/chapter-03.typ] . v . → :
+- [part-2/chapter-03.typ] . ch . → 
+- [part-2/chapter-03.typ] . v . → :
+- [part-2/chapter-03.typ] Joh . ch . → John
+- [part-2/chapter-03.typ] . v . → :
 - [part-2/chapter-03.typ] my self → myself
-- [part-2/chapter-03-digression-1.typ note] Psal . → Ps
-- [part-2/chapter-03-digression-1.typ note] 19 → 18
-- [part-2/chapter-03-digression-1.typ note] . v . → :
-- [part-2/chapter-03-digression-1.typ note] Psal . → Ps
+- [part-2/chapter-03-digression-1.typ note] Cor → Cor 10:9
+- [part-2/chapter-03-digression-1.typ note] 9 . Psal . 68 . 19 . Eph . 4 . v . 8 . 10 . Psal . → Ps
 - [part-2/chapter-03-digression-1.typ note] Psal . → Ps
 - [part-2/chapter-03-digression-1.typ note] Luk . → Luke
 - [part-2/chapter-03-digression-1.typ note] 30 → 5
@@ -443,13 +581,9 @@
 - [part-2/chapter-03-digression-1.typ note] Joh . → John
 - [part-2/chapter-03-digression-1.typ note] Joh . → John
 - [part-2/chapter-03-digression-1.typ note] Mich . → Mic
-- [part-2/chapter-03-digression-1.typ note] Prov → Prov 8
-- [part-2/chapter-03-digression-1.typ note] 8 . → 
-- [part-2/chapter-03-digression-1.typ note] Joh . → John
-- [part-2/chapter-03-digression-1.typ note] Jerem . → Jer
-- [part-2/chapter-03-digression-1.typ note] Joh . → John
-- [part-2/chapter-03-digression-1.typ note] Revel . → Rev
-- [part-2/chapter-03-digression-1.typ note] Act . → Acts
+- [part-2/chapter-03-digression-1.typ note] Prov → Prov 8:23. John 17:5. Jer 23:6. 1 John 5:20. Rev 1:18; 4
+- [part-2/chapter-03-digression-1.typ note] 23 . Joh . 17 . 5 . Jerem . 23 . 6 . 1 Joh . 5 . → Acts
+- [part-2/chapter-03-digression-1.typ note] . Revel . 1 . 18 . 4 . 8 . Act . 20 . → :
 - [part-2/chapter-03-digression-1.typ note] Joh . → John
 - [part-2/chapter-03-digression-1.typ note] Joh . → John
 - [part-2/chapter-03-digression-1.typ note] Joh . → John
@@ -476,6 +610,8 @@
 - [part-2/chapter-03-digression-1.typ note] . 15 . → :18
 - [part-2/chapter-03-digression-1.typ note] Joh . → John
 - [part-2/chapter-03-digression-1.typ note] inunitatem → in unitatem
+- [part-2/chapter-03-digression-1.typ note] . chap . → 
+- [part-2/chapter-03-digression-1.typ note] . v . → :
 - [part-2/chapter-03-digression-1.typ note] Psal . → Ps
 - [part-2/chapter-03-digression-1.typ note] . v . → :
 - [part-2/chapter-03-digression-1.typ note] Joh . → John
@@ -503,14 +639,22 @@
 - [part-2/chapter-03-digression-1.typ] Jerem . → Jer
 - [part-2/chapter-03-digression-1.typ] . v . → :
 - [part-2/chapter-03-digression-1.typ] Joh . → John
+- [part-2/chapter-03-digression-1.typ] Zech → Zech 13
+- [part-2/chapter-03-digression-1.typ] ch . 13 . v . → 
 - [part-2/chapter-03-digression-1.typ] of → 
+- [part-2/chapter-03-digression-1.typ] Phil → Phil 2:6
+- [part-2/chapter-03-digression-1.typ] ch . 2 . v . 8 , → 
 - [part-2/chapter-03-digression-1.typ] . v . → :
-- [part-2/chapter-03-digression-1.typ] . v → vv
+- [part-2/chapter-03-digression-1.typ] . chap . → 
+- [part-2/chapter-03-digression-1.typ] . v . → :
 - [part-2/chapter-03-digression-1.typ] Syon → Zion
 - [part-2/chapter-03-digression-1.typ] Syon → Zion
+- [part-2/chapter-03-digression-1.typ] Joh . chap . → John
+- [part-2/chapter-03-digression-1.typ] . v . → :
 - [part-2/chapter-03-digression-1.typ] Cant . → Song
 - [part-2/chapter-03-digression-1.typ] Joh . → John
 - [part-2/chapter-03-digression-1.typ] it self → itself
+- [part-2/chapter-03-digression-1.typ] . ch . → 
 - [part-2/chapter-03-digression-1.typ] to day → today
 - [part-2/chapter-03-digression-1.typ] Revel . → Rev
 - [part-2/chapter-03-digression-1.typ] the → 
@@ -573,7 +717,9 @@
 - [part-2/chapter-03-digression-2.typ note] Joh . → John
 - [part-2/chapter-03-digression-2.typ note] Th . → Thess
 - [part-2/chapter-03-digression-2.typ note] Psal . → Ps
-- [part-2/chapter-03-digression-2.typ note] Jud . → Judg
+- [part-2/chapter-03-digression-2.typ note] . c . → ;
+- [part-2/chapter-03-digression-2.typ note] . c . → ;
+- [part-2/chapter-03-digression-2.typ note] Jud . → Jude
 - [part-2/chapter-03-digression-2.typ note] Cor → Cor 1:30
 - [part-2/chapter-03-digression-2.typ note] 1 . 20 . → 
 - [part-2/chapter-03-digression-2.typ note] Mat . → Matt
@@ -592,9 +738,11 @@
 - [part-2/chapter-03-digression-2.typ note] Is . → Isa
 - [part-2/chapter-03-digression-2.typ note] Levit . → Lev
 - [part-2/chapter-03-digression-2.typ note] Jerem . → Jer
+- [part-2/chapter-03-digression-2.typ note] c → 
 - [part-2/chapter-03-digression-2.typ note] Rom → Rom 1:32
 - [part-2/chapter-03-digression-2.typ note] 1 . 12 . → 
 - [part-2/chapter-03-digression-2.typ note] Zach . → Zech
+- [part-2/chapter-03-digression-2.typ note] l → 
 - [part-2/chapter-03-digression-2.typ note] Lam → Lam 3:33
 - [part-2/chapter-03-digression-2.typ note] 3 35 . → 
 - [part-2/chapter-03-digression-2.typ note] Revel . → Rev 5:
@@ -726,6 +874,7 @@
 - [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] Heb . → Hebrews
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
+- [part-2/chapter-03-digression-2.typ] a way → away
 - [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] it self → itself
@@ -774,6 +923,7 @@
 - [part-2/chapter-04.typ] Joh . → John
 - [part-2/chapter-04.typ] my self → myself
 - [part-2/chapter-04.typ] my self → myself
+- [part-2/chapter-04.typ] d → 
 - [part-2/chapter-04.typ] 14 → 18
 - [part-2/chapter-04.typ] Joh . → John
 - [part-2/chapter-04.typ] Revel . → Rev
@@ -784,6 +934,8 @@
 - [part-2/chapter-04.typ] Ephes . → Eph
 - [part-2/chapter-04.typ] . v . → :
 - [part-2/chapter-04.typ] v . → :
+- [part-2/chapter-04.typ] d → .
+- [part-2/chapter-04.typ] d → .
 - [part-2/chapter-04.typ] Cor → Cor 7
 - [part-2/chapter-04.typ] 7 . → 
 - [part-2/chapter-04.typ] our selves → ourselves
@@ -836,6 +988,7 @@
 - [part-2/chapter-05.typ note] Mat . → Matt
 - [part-2/chapter-05.typ note] Cant . → Song
 - [part-2/chapter-05.typ note] in sitam → insitam
+- [part-2/chapter-05.typ note] b → 
 - [part-2/chapter-05.typ note] Math . → Matt
 - [part-2/chapter-05.typ note] Act . → Acts
 - [part-2/chapter-05.typ note] Deu . → Deut
@@ -861,6 +1014,7 @@
 - [part-2/chapter-05.typ] Joh . → John
 - [part-2/chapter-05.typ] my self → myself
 - [part-2/chapter-05.typ] my self → myself
+- [part-2/chapter-05.typ] l → 
 - [part-2/chapter-05.typ] Joh . → John
 - [part-2/chapter-05.typ] Ephes . → Eph
 - [part-2/chapter-05.typ] . v . → :
@@ -1398,6 +1552,7 @@
 - holyest → holiest
 - ingageth → engageth
 - inlightneth → enlighteneth
+- looseth → loseth
 - lyeth → lieth
 - prayseth → praiseth
 - quickneth → quickeneth
@@ -1466,46 +1621,75 @@
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ;
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ;
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ;
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ;
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ;
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ;
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ;
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → . Jas
-- [part-1/chapter-02.typ note] . → 
-- [part-1/chapter-02.typ note] . → :
-- [part-1/chapter-02.typ note] - → –
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] , → :
 - [part-1/chapter-02.typ note] . → 
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → :
-- [part-1/chapter-02.typ note] . → 
-- [part-1/chapter-02.typ note] . → :
-- [part-1/chapter-02.typ note] . → :
-- [part-1/chapter-02.typ note] . → 
-- [part-1/chapter-02.typ note] . → :
-- [part-1/chapter-02.typ note] . → :
-- [part-1/chapter-02.typ note] . → :
-- [part-1/chapter-02.typ note] . → 
+- [part-1/chapter-02.typ note] . → ;
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → 
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → :
-- [part-1/chapter-02.typ note] . → 
-- [part-1/chapter-02.typ note] . → :
-- [part-1/chapter-02.typ note] . → 
-- [part-1/chapter-02.typ note] . → :
-- [part-1/chapter-02.typ note] . → :
-- [part-1/chapter-02.typ note] . → 
-- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ,
 - [part-1/chapter-02.typ note] . → 
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ;
 - [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ;
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ;
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ;
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → 
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → 
 - [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ;
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ,
+- [part-1/chapter-02.typ note] . → ;
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → 
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → 
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → 
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → 
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → 
+- [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → 
+- [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → :
@@ -1517,6 +1701,7 @@
 - [part-1/chapter-02.typ note] . → 
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → :
+- [part-1/chapter-02.typ note] . → ,
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] . → 
 - [part-1/chapter-02.typ note] . → :
@@ -1530,30 +1715,17 @@
 - [part-1/chapter-02.typ] . → 
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → :
-- [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] : → .
 - [part-1/chapter-02.typ] . → :
-- [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] : → .
-- [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] : → .
-- [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] . → 
 - [part-1/chapter-02.typ] . → 
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] , → 
 - [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] . → 
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → 
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] . → 
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → :
-- [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] . → 
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → 
@@ -1561,43 +1733,45 @@
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → 
 - [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] . → :
-- [part-1/chapter-02.typ] . → :
-- [part-1/chapter-02.typ] : → .
-- [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] . → :
-- [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] . → 
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → 
 - [part-1/chapter-02.typ] . → :
-- [part-1/chapter-02.typ] . → 
-- [part-1/chapter-02.typ] . → 
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → :
 - [part-1/chapter-02.typ] . → 
+- [part-1/chapter-02.typ] . → :
+- [part-1/chapter-02.typ] . → :
+- [part-1/chapter-02.typ] . → :
+- [part-1/chapter-03.typ note] . → 
+- [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → ;
+- [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → ;
+- [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → 
+- [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → ;
+- [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → ;
+- [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → 
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → 
 - [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → ;
 - [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → ;
 - [part-1/chapter-03.typ note] . → :
-- [part-1/chapter-03.typ note] . → 
-- [part-1/chapter-03.typ note] . → :
-- [part-1/chapter-03.typ note] . → :
-- [part-1/chapter-03.typ note] . → :
-- [part-1/chapter-03.typ note] . → 
-- [part-1/chapter-03.typ note] . → :
-- [part-1/chapter-03.typ note] . → 
+- [part-1/chapter-03.typ note] . → ;
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → 
@@ -1635,7 +1809,16 @@
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → 
 - [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → ;
 - [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → ;
+- [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → ;
+- [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → ;
+- [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → ;
 - [part-1/chapter-03.typ note] . → 
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → 
@@ -1648,6 +1831,7 @@
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → :
+- [part-1/chapter-03.typ note] . → 
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ] . → :
@@ -1659,11 +1843,8 @@
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → 
-- [part-1/chapter-03.typ] . → 
-- [part-1/chapter-03.typ] : → .
-- [part-1/chapter-03.typ] . → 
 - [part-1/chapter-03.typ] . → :
+- [part-1/chapter-03.typ] . → ,
 - [part-1/chapter-03.typ] . → 
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
@@ -1672,9 +1853,7 @@
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → 
 - [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → 
 - [part-1/chapter-03.typ] . → 
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → 
@@ -1687,17 +1866,14 @@
 - [part-1/chapter-03.typ] . → 
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → 
-- [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → 
-- [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → 
-- [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → 
-- [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → 
+- [part-1/chapter-03.typ] . → :
+- [part-1/chapter-03.typ] . → 
+- [part-1/chapter-03.typ] . → :
+- [part-1/chapter-03.typ] . → :
+- [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → 
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
@@ -1707,33 +1883,33 @@
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → 
-- [part-1/chapter-03.typ] . → 
-- [part-1/chapter-03.typ] . → 
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → 
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → 
 - [part-1/chapter-03.typ] . → :
+- [part-1/chapter-03.typ] . → ;
 - [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → 
-- [part-1/chapter-03.typ] . → 
-- [part-1/chapter-03.typ] . → 
+- [part-1/chapter-03.typ] . → ,
+- [part-1/chapter-03.typ] . → ;
+- [part-1/chapter-03.typ] . → :
+- [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → 8:
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → 
-- [part-1/chapter-03.typ] . → 
-- [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → :
-- [part-1/chapter-03.typ] . → :
+- [part-1/chapter-03.typ] . → ;
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → 
+- [part-1/chapter-03.typ] . → :
+- [part-1/chapter-03.typ] . → :
+- [part-1/chapter-03.typ] . → :
+- [part-1/chapter-03.typ] . → :
+- [part-1/chapter-03.typ] . → :
+- [part-1/chapter-03.typ] . → :
+- [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → 
 - [part-1/chapter-03.typ] . → :
 - [part-1/chapter-03.typ] . → 
@@ -1777,7 +1953,6 @@
 - [part-1/chapter-04.typ note] . → 
 - [part-1/chapter-04.typ note] . → :
 - [part-1/chapter-04.typ note] . → 
-- [part-1/chapter-04.typ note] . → 
 - [part-1/chapter-04.typ note] . → :
 - [part-1/chapter-04.typ note] . → 
 - [part-1/chapter-04.typ note] . → :
@@ -1786,6 +1961,9 @@
 - [part-1/chapter-04.typ note] . → 
 - [part-1/chapter-04.typ note] . → :
 - [part-1/chapter-04.typ note] . → John 1:
+- [part-1/chapter-04.typ note] . → ;
+- [part-1/chapter-04.typ note] . → :
+- [part-1/chapter-04.typ] * → 
 - [part-1/chapter-04.typ] . → 
 - [part-1/chapter-04.typ] . → :
 - [part-1/chapter-04.typ] . → 
@@ -1795,8 +1973,6 @@
 - [part-1/chapter-04.typ] . → :
 - [part-1/chapter-04.typ] . → 
 - [part-1/chapter-04.typ] . → :
-- [part-1/chapter-04.typ] . → 
-- [part-1/chapter-04.typ] . → 
 - [part-1/chapter-04.typ] . → 
 - [part-1/chapter-04.typ] . → :
 - [part-1/chapter-04.typ] . → :
@@ -1845,7 +2021,7 @@
 - [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → 
 - [part-2/chapter-01.typ] . → :
-- [part-2/chapter-01.typ] . → 
+- [part-2/chapter-01.typ] - → 
 - [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → 
 - [part-2/chapter-01.typ] . → :
@@ -1853,29 +2029,14 @@
 - [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → :
+- [part-2/chapter-01.typ] . → ,
 - [part-2/chapter-01.typ] . → 
 - [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → 
 - [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → :
-- [part-2/chapter-01.typ] . → :
-- [part-2/chapter-01.typ] . → :
-- [part-2/chapter-01.typ] . → 
-- [part-2/chapter-01.typ] . → :
-- [part-2/chapter-01.typ] . → 
-- [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → 
 - [part-2/chapter-01.typ] . → 
-- [part-2/chapter-01.typ] . → 
-- [part-2/chapter-01.typ] . → :
-- [part-2/chapter-01.typ] . → :
-- [part-2/chapter-01.typ] . → :
-- [part-2/chapter-01.typ] . → 
-- [part-2/chapter-01.typ] . → :
-- [part-2/chapter-01.typ] . → :
-- [part-2/chapter-01.typ] . → 
-- [part-2/chapter-01.typ] . → :
-- [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → 
@@ -1883,6 +2044,26 @@
 - [part-2/chapter-01.typ] . → 
 - [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → 
+- [part-2/chapter-01.typ] . → 
+- [part-2/chapter-01.typ] . → 
+- [part-2/chapter-01.typ] . → :
+- [part-2/chapter-01.typ] . → :
+- [part-2/chapter-01.typ] . → :
+- [part-2/chapter-01.typ] . → 
+- [part-2/chapter-01.typ] . → :
+- [part-2/chapter-01.typ] . → :
+- [part-2/chapter-01.typ] . → 
+- [part-2/chapter-01.typ] . → :
+- [part-2/chapter-01.typ] . → ;
+- [part-2/chapter-01.typ] . → :
+- [part-2/chapter-01.typ] . → :
+- [part-2/chapter-01.typ] . → :
+- [part-2/chapter-01.typ] . → :
+- [part-2/chapter-01.typ] . → ,
+- [part-2/chapter-01.typ] . → 
+- [part-2/chapter-01.typ] . → :
+- [part-2/chapter-01.typ] . → 
+- [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → 
 - [part-2/chapter-01.typ] . → :
 - [part-2/chapter-02.typ note] . → :
@@ -1896,6 +2077,7 @@
 - [part-2/chapter-02.typ note] . → :
 - [part-2/chapter-02.typ note] . → 
 - [part-2/chapter-02.typ note] . → :
+- [part-2/chapter-02.typ note] . → ;
 - [part-2/chapter-02.typ note] . → :
 - [part-2/chapter-02.typ note] . → :
 - [part-2/chapter-02.typ note] . → :
@@ -1903,9 +2085,18 @@
 - [part-2/chapter-02.typ note] . → :
 - [part-2/chapter-02.typ note] . → :
 - [part-2/chapter-02.typ note] . → :
+- [part-2/chapter-02.typ note] . → :
+- [part-2/chapter-02.typ note] . → :
+- [part-2/chapter-02.typ note] . → ;
 - [part-2/chapter-02.typ note] . → :
 - [part-2/chapter-02.typ note] . → 
 - [part-2/chapter-02.typ note] . → :
+- [part-2/chapter-02.typ note] . → ;
+- [part-2/chapter-02.typ note] . → :
+- [part-2/chapter-02.typ note] . → ,
+- [part-2/chapter-02.typ note] . → ;
+- [part-2/chapter-02.typ note] . → :
+- [part-2/chapter-02.typ note] . → ;
 - [part-2/chapter-02.typ note] . → 
 - [part-2/chapter-02.typ note] . → :
 - [part-2/chapter-02.typ note] . → :
@@ -1915,8 +2106,18 @@
 - [part-2/chapter-02.typ note] . → 
 - [part-2/chapter-02.typ note] . → :
 - [part-2/chapter-02.typ note] . → :
+- [part-2/chapter-02.typ note] . → ;
+- [part-2/chapter-02.typ note] . → :
 - [part-2/chapter-02.typ note] . → 
 - [part-2/chapter-02.typ note] . → :
+- [part-2/chapter-02.typ note] . → ;
+- [part-2/chapter-02.typ note] . → :
+- [part-2/chapter-02.typ note] . → :
+- [part-2/chapter-02.typ note] . → ;
+- [part-2/chapter-02.typ note] . → :
+- [part-2/chapter-02.typ note] . → ;
+- [part-2/chapter-02.typ note] . → :
+- [part-2/chapter-02.typ note] . → ;
 - [part-2/chapter-02.typ note] . → :
 - [part-2/chapter-02.typ note] . → :
 - [part-2/chapter-02.typ note] . → 
@@ -1950,6 +2151,7 @@
 - [part-2/chapter-02.typ] , → :
 - [part-2/chapter-02.typ] . → 
 - [part-2/chapter-02.typ] . → :
+- [part-2/chapter-02.typ] . → ,
 - [part-2/chapter-02.typ] . → 
 - [part-2/chapter-02.typ] . → :
 - [part-2/chapter-02.typ] . → 
@@ -1964,7 +2166,6 @@
 - [part-2/chapter-02.typ] . → 
 - [part-2/chapter-02.typ] . → :
 - [part-2/chapter-02.typ] . → 
-- [part-2/chapter-02.typ] . → 
 - [part-2/chapter-02.typ] . → :
 - [part-2/chapter-02.typ] . → 
 - [part-2/chapter-02.typ] . → 
@@ -1978,7 +2179,6 @@
 - [part-2/chapter-02.typ] . → :
 - [part-2/chapter-02.typ] . → 
 - [part-2/chapter-02.typ] . → :
-- [part-2/chapter-02.typ] . → 
 - [part-2/chapter-02.typ] . → :
 - [part-2/chapter-02.typ] . → :
 - [part-2/chapter-02.typ] . → 
@@ -2007,6 +2207,7 @@
 - [part-2/chapter-03.typ note] . → :
 - [part-2/chapter-03.typ note] . → 
 - [part-2/chapter-03.typ note] . → :
+- [part-2/chapter-03.typ note] . → ,
 - [part-2/chapter-03.typ note] . → 
 - [part-2/chapter-03.typ note] . → :
 - [part-2/chapter-03.typ] . → :
@@ -2020,11 +2221,6 @@
 - [part-2/chapter-03.typ] . → 
 - [part-2/chapter-03.typ] . → :
 - [part-2/chapter-03.typ] . → 
-- [part-2/chapter-03.typ] . → 
-- [part-2/chapter-03.typ] : → .
-- [part-2/chapter-03.typ] . → 
-- [part-2/chapter-03.typ] . → 
-- [part-2/chapter-03.typ] . → 
 - [part-2/chapter-03.typ] . → :
 - [part-2/chapter-03.typ] . → :
 - [part-2/chapter-03.typ] . → 
@@ -2035,10 +2231,10 @@
 - [part-2/chapter-03.typ] . → :
 - [part-2/chapter-03.typ] . → 
 - [part-2/chapter-03.typ] . → :
+- [part-2/chapter-03.typ] . → ,
 - [part-2/chapter-03.typ] . → 
 - [part-2/chapter-03.typ] . → :
 - [part-2/chapter-03.typ] . → 
-- [part-2/chapter-03.typ] . → 
 - [part-2/chapter-03.typ] . → :
 - [part-2/chapter-03.typ] . → :
 - [part-2/chapter-03.typ] . → :
@@ -2046,18 +2242,13 @@
 - [part-2/chapter-03.typ] . → :
 - [part-2/chapter-03.typ] . → :
 - [part-2/chapter-03.typ] . → 
-- [part-2/chapter-03.typ] . → 
 - [part-2/chapter-03.typ] . → :
-- [part-2/chapter-03.typ] . → 
 - [part-2/chapter-03.typ] . → 
 - [part-2/chapter-03.typ] . → 
 - [part-2/chapter-03.typ] . → 
 - [part-2/chapter-03-digression-1.typ note] . → 
 - [part-2/chapter-03-digression-1.typ note] . → :
-- [part-2/chapter-03-digression-1.typ note] . → 
-- [part-2/chapter-03-digression-1.typ note] . → :
-- [part-2/chapter-03-digression-1.typ note] . → :
-- [part-2/chapter-03-digression-1.typ note] . → 
+- [part-2/chapter-03-digression-1.typ note] . → . Ps 68:18. Eph 4:8,
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → 
 - [part-2/chapter-03-digression-1.typ note] . → :
@@ -2086,6 +2277,7 @@
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → 
 - [part-2/chapter-03-digression-1.typ note] . → :
+- [part-2/chapter-03-digression-1.typ note] . → ,
 - [part-2/chapter-03-digression-1.typ note] . → 
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → 
@@ -2094,16 +2286,14 @@
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → :
+- [part-2/chapter-03-digression-1.typ note] . → ,
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → 
 - [part-2/chapter-03-digression-1.typ note] . → :
+- [part-2/chapter-03-digression-1.typ note] . → ,
 - [part-2/chapter-03-digression-1.typ note] . → :
-- [part-2/chapter-03-digression-1.typ note] . → :
-- [part-2/chapter-03-digression-1.typ note] . → :
-- [part-2/chapter-03-digression-1.typ note] . → :
-- [part-2/chapter-03-digression-1.typ note] . → :
-- [part-2/chapter-03-digression-1.typ note] . → :
+- [part-2/chapter-03-digression-1.typ note] . → ,
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → :
@@ -2176,7 +2366,6 @@
 - [part-2/chapter-03-digression-1.typ note] . → 
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → :
-- [part-2/chapter-03-digression-1.typ note] . → 
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → :
@@ -2233,10 +2422,6 @@
 - [part-2/chapter-03-digression-1.typ] . → 
 - [part-2/chapter-03-digression-1.typ] . → :
 - [part-2/chapter-03-digression-1.typ] . → :
-- [part-2/chapter-03-digression-1.typ] : → .
-- [part-2/chapter-03-digression-1.typ] . → 
-- [part-2/chapter-03-digression-1.typ] . → 
-- [part-2/chapter-03-digression-1.typ] . → 
 - [part-2/chapter-03-digression-1.typ] . → 
 - [part-2/chapter-03-digression-1.typ] . → 
 - [part-2/chapter-03-digression-1.typ] . → :
@@ -2362,12 +2547,14 @@
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → 
 - [part-2/chapter-03-digression-2.typ note] . → :
-- [part-2/chapter-03-digression-2.typ note] . → 
+- [part-2/chapter-03-digression-2.typ note] . → ,
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → 
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → 
 - [part-2/chapter-03-digression-2.typ note] . → :
+- [part-2/chapter-03-digression-2.typ note] . → :
+- [part-2/chapter-03-digression-2.typ note] . → ,
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → 
@@ -2385,6 +2572,7 @@
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → 
 - [part-2/chapter-03-digression-2.typ note] . → :
+- [part-2/chapter-03-digression-2.typ note] . → ,
 - [part-2/chapter-03-digression-2.typ note] . → 
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → 
@@ -2404,6 +2592,7 @@
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → 
 - [part-2/chapter-03-digression-2.typ note] . → :
+- [part-2/chapter-03-digression-2.typ note] . → ,
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → 
 - [part-2/chapter-03-digression-2.typ note] . → :
@@ -2477,6 +2666,8 @@
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → 
 - [part-2/chapter-03-digression-2.typ note] . → 
+- [part-2/chapter-03-digression-2.typ note] . → :
+- [part-2/chapter-03-digression-2.typ note] . → ;
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → 
@@ -2606,6 +2797,7 @@
 - [part-2/chapter-03-digression-2.typ] . → :
 - [part-2/chapter-03-digression-2.typ] . → 
 - [part-2/chapter-03-digression-2.typ] . → :
+- [part-2/chapter-03-digression-2.typ] . → ,
 - [part-2/chapter-03-digression-2.typ] . → 
 - [part-2/chapter-03-digression-2.typ] . → :
 - [part-2/chapter-03-digression-2.typ] . → 
@@ -2766,17 +2958,20 @@
 - [part-2/chapter-04.typ note] . → :
 - [part-2/chapter-04.typ note] . → 
 - [part-2/chapter-04.typ note] . → :
-- [part-2/chapter-04.typ note] . → 
-- [part-2/chapter-04.typ note] . → :
-- [part-2/chapter-04.typ note] . → :
-- [part-2/chapter-04.typ note] . → 
-- [part-2/chapter-04.typ note] . → :
-- [part-2/chapter-04.typ note] . → 
+- [part-2/chapter-04.typ note] . → ;
 - [part-2/chapter-04.typ note] . → :
 - [part-2/chapter-04.typ note] . → 
 - [part-2/chapter-04.typ note] . → :
 - [part-2/chapter-04.typ note] . → :
+- [part-2/chapter-04.typ note] . → 
 - [part-2/chapter-04.typ note] . → :
+- [part-2/chapter-04.typ note] . → 
+- [part-2/chapter-04.typ note] . → :
+- [part-2/chapter-04.typ note] . → 
+- [part-2/chapter-04.typ note] . → :
+- [part-2/chapter-04.typ note] . → :
+- [part-2/chapter-04.typ note] . → :
+- [part-2/chapter-04.typ note] . → ,
 - [part-2/chapter-04.typ note] . → 
 - [part-2/chapter-04.typ note] . → :
 - [part-2/chapter-04.typ note] . → 
@@ -2862,6 +3057,7 @@
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → ,
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → 
 - [part-2/chapter-05.typ note] . → :
@@ -2876,6 +3072,8 @@
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → 
 - [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → ;
+- [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → 
 - [part-2/chapter-05.typ note] . → :
@@ -2883,6 +3081,7 @@
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → ,
 - [part-2/chapter-05.typ note] . → 
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → :
@@ -3234,6 +3433,7 @@
 - [part-2/chapter-06.typ] . → :
 - [part-2/chapter-06.typ] . → 
 - [part-2/chapter-06.typ] . → :
+- [part-2/chapter-06.typ] . → ,
 - [part-2/chapter-06.typ] . → :
 - [part-2/chapter-06.typ] . → 
 - [part-2/chapter-06.typ] . → :
@@ -3290,7 +3490,8 @@
 - [part-2/chapter-06.typ] . → 
 - [part-2/chapter-06.typ] . → :
 - [part-2/chapter-06.typ] . → :
-- [part-2/chapter-06.typ] , → .
+- [part-2/chapter-06.typ] . → ;
+- [part-2/chapter-06.typ] , → :
 - [part-2/chapter-06.typ] . → :
 - [part-2/chapter-06.typ] . → :
 - [part-2/chapter-06.typ] . → 
@@ -3347,6 +3548,7 @@
 - [part-2/chapter-08.typ note] . → :
 - [part-2/chapter-08.typ note] . → 
 - [part-2/chapter-08.typ note] . → :
+- [part-2/chapter-08.typ note] . → ,
 - [part-2/chapter-08.typ note] . → 
 - [part-2/chapter-08.typ note] . → :
 - [part-2/chapter-08.typ note] . → 
@@ -3360,6 +3562,8 @@
 - [part-2/chapter-08.typ note] . → 
 - [part-2/chapter-08.typ note] . → :
 - [part-2/chapter-08.typ note] . → 
+- [part-2/chapter-08.typ note] . → :
+- [part-2/chapter-08.typ note] . → ;
 - [part-2/chapter-08.typ note] . → :
 - [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → 
@@ -3395,6 +3599,7 @@
 - [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → 
 - [part-2/chapter-08.typ] . → :
+- [part-2/chapter-08.typ] . → ,
 - [part-2/chapter-08.typ] . → 
 - [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → 
@@ -3442,6 +3647,7 @@
 - [part-2/chapter-08.typ] . → 
 - [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → :
+- [part-2/chapter-08.typ] . → ,
 - [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → 
 - [part-2/chapter-08.typ] . → :
@@ -3539,6 +3745,7 @@
 - [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → 
 - [part-2/chapter-08.typ] . → :
+- [part-2/chapter-08.typ] . → ,
 - [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → 
 - [part-2/chapter-08.typ] . → :
@@ -3564,6 +3771,7 @@
 - [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → 
 - [part-2/chapter-08.typ] . → :
+- [part-2/chapter-08.typ] . → ,
 - [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → :
@@ -3597,6 +3805,7 @@
 - [part-2/chapter-09.typ note] . → :
 - [part-2/chapter-09.typ note] . → 
 - [part-2/chapter-09.typ note] . → :
+- [part-2/chapter-09.typ note] . → ;
 - [part-2/chapter-09.typ note] . → 
 - [part-2/chapter-09.typ note] . → :
 - [part-2/chapter-09.typ note] . → :
@@ -3610,8 +3819,14 @@
 - [part-2/chapter-09.typ note] . → :
 - [part-2/chapter-09.typ note] . → 
 - [part-2/chapter-09.typ note] . → :
+- [part-2/chapter-09.typ note] . → ;
+- [part-2/chapter-09.typ note] . → :
+- [part-2/chapter-09.typ note] . → ;
+- [part-2/chapter-09.typ note] . → :
 - [part-2/chapter-09.typ note] . → 
 - [part-2/chapter-09.typ note] . → :
+- [part-2/chapter-09.typ note] . → :
+- [part-2/chapter-09.typ note] . → ;
 - [part-2/chapter-09.typ note] . → :
 - [part-2/chapter-09.typ note] . → 
 - [part-2/chapter-09.typ note] . → :
@@ -3663,6 +3878,11 @@
 - [part-2/chapter-09.typ note] . → :
 - [part-2/chapter-09.typ note] . → :
 - [part-2/chapter-09.typ note] . → :
+- [part-2/chapter-09.typ note] . → ;
+- [part-2/chapter-09.typ note] . → :
+- [part-2/chapter-09.typ note] . → ;
+- [part-2/chapter-09.typ note] . → :
+- [part-2/chapter-09.typ note] . → ,
 - [part-2/chapter-09.typ note] . → 
 - [part-2/chapter-09.typ note] . → :
 - [part-2/chapter-09.typ note] . → 
@@ -3733,6 +3953,7 @@
 - [part-2/chapter-09.typ] . → :
 - [part-2/chapter-09.typ] . → 
 - [part-2/chapter-09.typ] . → :
+- [part-2/chapter-09.typ] . → ,
 - [part-2/chapter-09.typ] . → 
 - [part-2/chapter-09.typ] . → :
 - [part-2/chapter-09.typ] . → :
@@ -3764,6 +3985,8 @@
 - [part-2/chapter-10.typ note] . → :
 - [part-2/chapter-10.typ note] . → 
 - [part-2/chapter-10.typ note] . → :
+- [part-2/chapter-10.typ note] . → ;
+- [part-2/chapter-10.typ note] . → :
 - [part-2/chapter-10.typ note] . → 
 - [part-2/chapter-10.typ note] . → :
 - [part-2/chapter-10.typ note] . → :
@@ -3826,6 +4049,7 @@
 - [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → 
 - [part-2/chapter-10.typ] . → :
+- [part-2/chapter-10.typ] . → ,
 - [part-2/chapter-10.typ] . → 
 - [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → 
@@ -3833,6 +4057,8 @@
 - [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → 
+- [part-2/chapter-10.typ] . → :
+- [part-2/chapter-10.typ] . → ;
 - [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → :
 - [part-2/chapter-10.typ] . → :
@@ -3913,10 +4139,26 @@
 - [part-3/chapter-01.typ note] . → :
 - [part-3/chapter-01.typ note] . → :
 - [part-3/chapter-01.typ note] . → :
+- [part-3/chapter-01.typ note] . → ;
+- [part-3/chapter-01.typ note] . → :
+- [part-3/chapter-01.typ note] . → :
+- [part-3/chapter-01.typ note] . → ;
+- [part-3/chapter-01.typ note] . → :
+- [part-3/chapter-01.typ note] . → ;
+- [part-3/chapter-01.typ note] . → :
+- [part-3/chapter-01.typ note] . → ;
+- [part-3/chapter-01.typ note] . → :
+- [part-3/chapter-01.typ note] . → ;
+- [part-3/chapter-01.typ note] . → :
+- [part-3/chapter-01.typ note] . → ;
 - [part-3/chapter-01.typ note] . → :
 - [part-3/chapter-01.typ note] . → 
 - [part-3/chapter-01.typ note] . → :
 - [part-3/chapter-01.typ note] . → 
+- [part-3/chapter-01.typ note] . → :
+- [part-3/chapter-01.typ note] . → ;
+- [part-3/chapter-01.typ note] . → :
+- [part-3/chapter-01.typ note] . → ;
 - [part-3/chapter-01.typ note] . → :
 - [part-3/chapter-01.typ note] . → :
 - [part-3/chapter-01.typ note] . → :
@@ -3967,6 +4209,8 @@
 - [part-3/chapter-02.typ] . → 
 - [part-3/chapter-02.typ] . → :
 - [part-3/chapter-02.typ] . → :
+- [part-3/chapter-02.typ] . → ;
+- [part-3/chapter-02.typ] . → :
 - [part-3/chapter-03.typ note] . → 
 - [part-3/chapter-03.typ note] . → :
 - [part-3/chapter-03.typ note] . → :
@@ -4016,6 +4260,7 @@
 - [part-3/chapter-03.typ] . → 
 - [part-3/chapter-03.typ] . → 
 - [part-3/chapter-03.typ] . → :
+- [part-3/chapter-03.typ] . → ,
 - [part-3/chapter-03.typ] ▪ → .
 - [part-3/chapter-03.typ] . → 6:
 - [part-3/chapter-03.typ] . → 
@@ -4042,6 +4287,7 @@
 - [part-3/chapter-03.typ] . → :
 - [part-3/chapter-03.typ] . → 
 - [part-3/chapter-03.typ] . → :
+- [part-3/chapter-03.typ] . → ,
 - [part-3/chapter-04.typ] , → , 2 Cor
 - [part-3/chapter-04.typ] . → 
 - [part-3/chapter-04.typ] . → :
@@ -4077,7 +4323,9 @@
 - [part-3/chapter-05.typ] . → :
 - [part-3/chapter-05.typ] . → :
 - [part-3/chapter-05.typ] . → :
+- [part-3/chapter-05.typ] . → ,
 - [part-3/chapter-05.typ] . → :
+- [part-3/chapter-05.typ] . → ,
 - [part-3/chapter-05.typ] . → :
 - [part-3/chapter-05.typ] . → :
 - [part-3/chapter-05.typ] . → 
@@ -4129,26 +4377,28 @@
 ## spelling
 
 - then → than (×147)
-- chap → ch (×67)
 - dye → die (×23)
+- chap → ch (×20)
 - humane → human (×15)
 - desireableness → desirableness (×13)
-- v → vv (×11)
 - Joh → John (×8)
 - burthen → burden (×8)
+- v → vv (×8)
 - usefullness → usefulness (×7)
 - angell → angel (×6)
+- 2 → 2. (×5)
+- 3 → 3: (×5)
 - Lilly → Lily (×5)
 - ballance → balance (×5)
 - tels → tells (×5)
 - 1 → 1: (×4)
-- 3 → 3: (×4)
 - Faithfullness → Faithfulness (×4)
 - faithfullness → faithfulness (×4)
 - sate → sat (×4)
 - 10 → 10: (×3)
 - 12 → 12: (×3)
 - 2 → 2: (×3)
+- 2ly → 2ly. (×3)
 - 4 → 4: (×3)
 - 5 → 5: (×3)
 - Aple → Apple (×3)
@@ -4158,8 +4408,9 @@
 - comliness → comeliness (×3)
 - fullfilling → fulfilling (×3)
 - long → long- (×3)
+- 11 → 11: (×2)
 - 14 → 14: (×2)
-- 22 → 22: (×2)
+- 4 → 4. (×2)
 - 8 → 8: (×2)
 - Hypostaticall → Hypostatical (×2)
 - James → Jas (×2)
@@ -4190,16 +4441,28 @@
 - paine → pain (×2)
 - starr → star (×2)
 - thankfullness → thankfulness (×2)
-- 11 → 11:
+- 1 → 1.
+- 10 → 10,
 - 13 → 13:
+- 2 → 2d
+- 21 → 21,
 - 21 → 21:
+- 22 → 22,
+- 22 → 22:
 - 23 → 23:
+- 23 → 23;
 - 24 → 24:
 - 28 → 28:
+- 2d → 2d.
+- 3 → 3d
 - 31 → 31:
 - 38 → 38:
+- 3ly → 3ly.
+- 49 → 49:
 - 53 → 53:
+- 6 → 6:
 - 64 → 64:
+- 88 → 88:
 - 9 → 9:
 - Affectitious → Affections
 - Annoynting → Anointing
@@ -4257,6 +4520,7 @@
 - Purcased → Purchased
 - Rebelliou → Rebellious
 - Returnall → Returnal
+- Revel → Rev
 - Rightiousness → Righteousness
 - Scars → Scarce
 - Sharou → Sharon
@@ -4394,6 +4658,7 @@
 - offendors → offenders
 - oftendit → ostendit
 - oppearing → appearing
+- or → for
 - ovethrow → overthrow
 - papticular → particular
 - parallelled → paralleled
@@ -4454,6 +4719,7 @@
 - tenn → ten
 - thansgiving → thanksgiving
 - thay → they
+- them → then
 - thoughs → thoughts
 - ttempted → tempted
 - uirtutis → virtutis
@@ -4470,5 +4736,6 @@
 - wherereas → whereas
 - wherunto → whereunto
 - whrein → wherein
+- word → world
 - wtih → with
 
