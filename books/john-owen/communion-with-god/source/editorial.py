@@ -34,6 +34,10 @@ OUTLINE_MARKS = True
 if (_here / "gaps.py").exists():
     GAP_FIXES = _runpy.run_path(str(_here / "gaps.py"))["GAP_FIXES"]
 
+# Macrons that stand for m (read on the page, 2026-12-28); the others are n. Nos. 19 and 21 (pp. 297, 298)
+# are strokes over the i of "Spirit" and no letter: the reading text has "Spirit".
+MACRON_M = {0, 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 14, 15, 16, 18, 22, 24, 27}
+
 # The title page is the print's, not the edition's.
 SKIP_DIVISIONS = {"title_page"}
 

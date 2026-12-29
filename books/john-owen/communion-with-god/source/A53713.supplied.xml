@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected as the source is read (colophon/sources.py); the TCP file
+  itself is untouched. The 1657 page decides (archive.org's film of the copy; printed page n = image n + 4).
+  fix/@pb: the printed page. print: what is printed in place of tcp. evidence: kept in a comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread or left out, read on the page images of the 1657 printing.</desc>
+    <!-- Seen while the gaps were read (stage 1, 2026-12-28). -->
+    <fix pb="6" before="there are three that " tcp="hear" print="bear" after=" witnesse in"
+         evidence="p. 6 (img 10), 1 John 5:7: an italic b taken for h"/>
+    <fix pb="6" before="" tcp="hear" print="bear" after=" witnesse"
+         evidence="p. 6 (img 10): 'they bear witnesse hereunto?', an italic b taken for h"/>
+    <fix pb="6" before=" distinct " tcp="witnesse." print="witnesses." after=" When God"
+         evidence="p. 6 (img 10): 'as three distinct witnesses. When God'"/>
+    <fix pb="17" before="" tcp="profest" print="profert" after=""
+         evidence="p. 17 (img 21) margin, Beza: 'cujus latissimum τεκμήριον profert'"/>
+    <fix pb="93" before="Homer. Il. " tcp="τ." print="θ." after=""
+         evidence="p. 93 (img 97) margin: Il. θ (8.13-16), the lines quoted"/>
+    <fix pb="188" before="tamen " tcp="addit u" print="additu" after=""
+         evidence="p. 188 (img 192) margin, Beza: 'hoc tamen additum magnam emphasin habet', one word, the m a stroke"/>
+    <fix pb="272" before="he bestows " tcp="npo" print="upo" after=""
+         evidence="p. 272 (img 276): 'upon us', the u turned in the print"/>
+  </corrections>
+</supplement>
