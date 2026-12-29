@@ -5,7 +5,7 @@
   #text(size: 0.9em)[#emph[The nature of purchased grace: referred to three heads.] 1. #emph[Of our acceptation with God. Two parts of it. Of the grace of sanctification. The several parts of it.]]
 ]
 
-#metadata("1")<secmark>The fountain of that purchased grace, wherein the saints have #emph[communion] with Christ being #emph[discovered,] in the next place the #emph[nature] of this grace it self may be considered. As was said, it may be referred unto three heads:
+#metadata("1")<secmark>The fountain of that purchased grace, wherein the saints have #emph[communion] with Christ being #emph[discovered,] in the next place the #emph[nature] of this grace itself may be considered. As was said, it may be referred unto three heads:
 
 - 1\. Grace of #emph[acceptation] with God.
 - 2\. Grace of #emph[sanctification] from God.
@@ -47,7 +47,7 @@
 
 These are the things wherein we have #emph[communion] with Christ, as to #emph[purchased grace] in this life. Drive them up to #emph[perfection,] and you have that which we call #emph[everlasting] glory; perfect #emph[acceptance,] perfect holiness, perfect #emph[adoption,] or inheritance of #emph[sons,] that's glory.
 
-#metadata("14")<secmark>Our process now in the #emph[next] place is to what I mainly in tend, even the manner how we hold #emph[communion] with Christ in these things: and that in the order laid down, as
+#metadata("14")<secmark>Our process now in the #emph[next] place is to what I mainly intend, even the manner how we hold #emph[communion] with Christ in these things: and that in the order laid down, as
 
 1\. How we hold communion with him in the #emph[obedience] of his #emph[life] and #emph[merit] of his death, as to acceptance with God the Father.
 

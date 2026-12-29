@@ -29,7 +29,7 @@ Now because the whole #emph[general duty] of believers in their communion with t
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[First, from the #emph[Phrase,] or manner of expression, with a double article τὸ πνεῦμα τὸ ἅγιον; #emph[that holy spirit:] And also,]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. From the #emph[work] assigned to him in the following words, of #emph[sealing to the day of redemption.] Which (as hath been manifested,) is the work of the Holy Ghost. Now whereas this may be understood of the spirit in #emph[others,] or in #emph[ourselves;] it is evident that the Apostle intends it in the #emph[latter sense,] by his addition of that #emph[signal,] and eminent privilege which we our selves enjoy by him, he #emph[seals] us to the day of redemption.]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. From the #emph[work] assigned to him in the following words, of #emph[sealing to the day of redemption.] Which (as hath been manifested,) is the work of the Holy Ghost. Now whereas this may be understood of the spirit in #emph[others,] or in #emph[ourselves;] it is evident that the Apostle intends it in the #emph[latter sense,] by his addition of that #emph[signal,] and eminent privilege which we ourselves enjoy by him, he #emph[seals] us to the day of redemption.]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[Let us see then the tendency of this expression, as comprising the first #emph[general] rule of our communion with the Holy Ghost. #emph[Grieve not the spirit.]]]
 

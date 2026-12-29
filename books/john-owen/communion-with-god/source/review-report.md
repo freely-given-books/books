@@ -2,10 +2,10 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 2702 |
-| spacing | 1850 |
-| emendation | 1104 |
-| spelling | 710 |
+| punctuation | 2715 |
+| spacing | 1871 |
+| emendation | 1327 |
+| spelling | 721 |
 | level | 709 |
 | italic | 121 |
 | grammar | 60 |
@@ -46,6 +46,8 @@
 
 ## emendation
 
+- [to-the-reader.typ] it self → itself
+- [to-the-reader.typ] it self → itself
 - [part-1/chapter-01.typ note] Act . → Acts
 - [part-1/chapter-01.typ note] Joh . → John
 - [part-1/chapter-01.typ note] Ephes . → Eph
@@ -60,10 +62,15 @@
 - [part-1/chapter-01.typ] Joh . → John
 - [part-1/chapter-01.typ] Ephes . → Eph
 - [part-1/chapter-01.typ] Chap . → Chapter
+- [part-1/chapter-01.typ] our selves → ourselves
+- [part-1/chapter-01.typ] our selves → ourselves
+- [part-1/chapter-01.typ] it self → itself
 - [part-1/chapter-01.typ] Ephes . → Eph
 - [part-1/chapter-01.typ] Ephes . → Eph
 - [part-1/chapter-01.typ] 32 → 23
 - [part-1/chapter-01.typ] Psal . → Ps
+- [part-1/chapter-01.typ] our selves → ourselves
+- [part-1/chapter-01.typ] first fruits → firstfruits
 - [part-1/chapter-02.typ note] puramente → pura mente
 - [part-1/chapter-02.typ note] Mat . → Matt
 - [part-1/chapter-02.typ note] Luk . → Luke
@@ -71,6 +78,7 @@
 - [part-1/chapter-02.typ note] Ephes . → Eph
 - [part-1/chapter-02.typ note] Thes . → Thess 1:
 - [part-1/chapter-02.typ note] . Jam . 1 . → :
+- [part-1/chapter-02.typ note] Jo . → John
 - [part-1/chapter-02.typ note] Jerem . → Jer
 - [part-1/chapter-02.typ note] Psal . → Ps
 - [part-1/chapter-02.typ note] Math . → Matt
@@ -97,6 +105,7 @@
 - [part-1/chapter-02.typ] it → 
 - [part-1/chapter-02.typ] werenot → were not
 - [part-1/chapter-02.typ] divine → 
+- [part-1/chapter-02.typ] with out → without
 - [part-1/chapter-02.typ] Joh . → John
 - [part-1/chapter-02.typ] Joh . → John
 - [part-1/chapter-02.typ] Joh . → John
@@ -105,11 +114,14 @@
 - [part-1/chapter-02.typ] Math . → Matt
 - [part-1/chapter-02.typ] 18 → 19
 - [part-1/chapter-02.typ] . v → vv
+- [part-1/chapter-02.typ] it self → itself
 - [part-1/chapter-02.typ] Joh . → John
 - [part-1/chapter-02.typ] andlive → and live
 - [part-1/chapter-02.typ] Math . → Matt
 - [part-1/chapter-02.typ] . v . → :
+- [part-1/chapter-02.typ] it self → itself
 - [part-1/chapter-02.typ] 15 → 12
+- [part-1/chapter-02.typ] it self → itself
 - [part-1/chapter-02.typ] Jam . → Jas
 - [part-1/chapter-02.typ] . v . → :
 - [part-1/chapter-02.typ] Joh . → John
@@ -120,6 +132,7 @@
 - [part-1/chapter-03.typ note] Jerem . → Jer
 - [part-1/chapter-03.typ note] Ephes . → Eph
 - [part-1/chapter-03.typ note] at tinet → attinet
+- [part-1/chapter-03.typ note] mo do → modo
 - [part-1/chapter-03.typ note] Cart wright → Cartwright
 - [part-1/chapter-03.typ note] Joh . → John
 - [part-1/chapter-03.typ note] Ephes . → Eph
@@ -160,6 +173,7 @@
 - [part-1/chapter-03.typ note] Revel . → Rev
 - [part-1/chapter-03.typ note] Ephes . → Eph
 - [part-1/chapter-03.typ] 13 → 14
+- [part-1/chapter-03.typ] our selves → ourselves
 - [part-1/chapter-03.typ] Luk . → Luke
 - [part-1/chapter-03.typ] Ephes → Eph 1
 - [part-1/chapter-03.typ] 1 . → 
@@ -173,7 +187,10 @@
 - [part-1/chapter-03.typ] . v → vv
 - [part-1/chapter-03.typ] Ephes . → Eph
 - [part-1/chapter-03.typ] . v → vv
+- [part-1/chapter-03.typ] it self → itself
 - [part-1/chapter-03.typ] Ephes , → Eph
+- [part-1/chapter-03.typ] often times → oftentimes
+- [part-1/chapter-03.typ] our selves → ourselves
 - [part-1/chapter-03.typ] Psal . → Ps
 - [part-1/chapter-03.typ] Math → Matt 6
 - [part-1/chapter-03.typ] 6 . → 
@@ -183,7 +200,9 @@
 - [part-1/chapter-03.typ] Math → Matt 23
 - [part-1/chapter-03.typ] 23 . → 
 - [part-1/chapter-03.typ] 8 → 4
+- [part-1/chapter-03.typ] it self → itself
 - [part-1/chapter-03.typ] Ephes . → Eph
+- [part-1/chapter-03.typ] it self → itself
 - [part-1/chapter-03.typ] Ephes . → Eph
 - [part-1/chapter-03.typ] Jerem . → Jer
 - [part-1/chapter-03.typ] 8 . Mark . → Mal
@@ -194,6 +213,7 @@
 - [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] Psal . → Ps
 - [part-1/chapter-03.typ] . v . → :
+- [part-1/chapter-03.typ] it self → itself
 - [part-1/chapter-03.typ] Psal . → Ps
 - [part-1/chapter-03.typ] Mat . → Matt
 - [part-1/chapter-03.typ] 33 → 35
@@ -202,8 +222,13 @@
 - [part-1/chapter-03.typ] . v . → :
 - [part-1/chapter-03.typ] Psal . → Ps
 - [part-1/chapter-03.typ] 19 → 1
+- [part-1/chapter-03.typ] our selves → ourselves
+- [part-1/chapter-03.typ] it self → itself
+- [part-1/chapter-03.typ] two fold → twofold
 - [part-1/chapter-03.typ] Rom → Rom 5
 - [part-1/chapter-03.typ] 5 v . → 
+- [part-1/chapter-03.typ] it self → itself
+- [part-1/chapter-03.typ] for sake → forsake
 - [part-1/chapter-04.typ note] Psal . → Ps
 - [part-1/chapter-04.typ note] Jerem . → Jer
 - [part-1/chapter-04.typ note] Mat . → Matt
@@ -240,11 +265,18 @@
 - [part-1/chapter-04.typ] 5 . → 
 - [part-1/chapter-04.typ] Tim → Tim 3
 - [part-1/chapter-04.typ] . 3 . → 
+- [part-1/chapter-04.typ] thy self → thyself
+- [part-1/chapter-04.typ] my self → myself
 - [part-1/chapter-04.typ] Joh . → John
+- [part-1/chapter-04.typ] my self → myself
 - [part-1/chapter-04.typ] Joh . → John
+- [part-1/chapter-04.typ] our selves → ourselves
 - [part-1/chapter-04.typ] knowesnot → knows not
 - [part-1/chapter-04.typ] Isa → Isa 66
 - [part-1/chapter-04.typ] 66 . v . → 
+- [part-1/chapter-04.typ] my self → myself
+- [part-1/chapter-04.typ] it self → itself
+- [part-1/chapter-04.typ] it self → itself
 - [part-1/chapter-04.typ] . v → vv
 - [part-1/chapter-04.typ] Psal . → Ps
 - [part-1/chapter-04.typ] . v . → :
@@ -254,13 +286,17 @@
 - [part-2/chapter-01.typ note] . 1 . Lnk → 
 - [part-2/chapter-01.typ note] . ἀνατομὴ ἐξ ὕψους → ἀνατολὴ ἐξ ὕψους
 - [part-2/chapter-01.typ note] Kevel . → Rev
-- [part-2/chapter-01.typ note] Revel . → Rev
+- [part-2/chapter-01.typ note] Mich → Mic 5:8
+- [part-2/chapter-01.typ note] 8 . Revel . 5 , 5 . → 
 - [part-2/chapter-01.typ note] Cante . → Song
 - [part-2/chapter-01.typ note] Math . → Matt
 - [part-2/chapter-01.typ note] Joh → John 4:14
 - [part-2/chapter-01.typ note] 7 . 38 . → 
 - [part-2/chapter-01.typ note] Prov → Prov 9:2
 - [part-2/chapter-01.typ note] 9 . 1 . → 
+- [part-2/chapter-01.typ note] Jonah → Jonah 4:6, Isa 25
+- [part-2/chapter-01.typ note] 6 , → 
+- [part-2/chapter-01.typ note] . 25 . 4 . Isa . → 
 - [part-2/chapter-01.typ note] Cor → Cor 5
 - [part-2/chapter-01.typ note] 5 . → 
 - [part-2/chapter-01.typ note] Joh . → John
@@ -276,6 +312,7 @@
 - [part-2/chapter-01.typ] Gen → Gen 8
 - [part-2/chapter-01.typ] 8 . → 
 - [part-2/chapter-01.typ] Mat . → Matt
+- [part-2/chapter-01.typ] Mich . → Mic
 - [part-2/chapter-01.typ] his → 
 - [part-2/chapter-01.typ] Joh . → John
 - [part-2/chapter-01.typ] Math . → Matt
@@ -283,6 +320,7 @@
 - [part-2/chapter-01.typ] . v . 1 → :2
 - [part-2/chapter-01.typ] Psal → Ps 20
 - [part-2/chapter-01.typ] 20 . 6 → 5
+- [part-2/chapter-01.typ] What ever → Whatever
 - [part-2/chapter-01.typ] 13 → 9
 - [part-2/chapter-01.typ] Isa → Isa 62
 - [part-2/chapter-01.typ] 62 , → 
@@ -309,6 +347,7 @@
 - [part-2/chapter-02.typ] . v . → :
 - [part-2/chapter-02.typ] Jam . → Jas
 - [part-2/chapter-02.typ] . chap → ch
+- [part-2/chapter-02.typ] it self → itself
 - [part-2/chapter-02.typ] 19 → 16
 - [part-2/chapter-02.typ] Psal . → Ps
 - [part-2/chapter-02.typ] . v . → :
@@ -331,11 +370,15 @@
 - [part-2/chapter-02.typ] Joh . → John
 - [part-2/chapter-02.typ] Act . → Acts
 - [part-2/chapter-02.typ] Act . → Acts
+- [part-2/chapter-02.typ] it self → itself
 - [part-2/chapter-02.typ] 26 → 25
 - [part-2/chapter-02.typ] Joh . → John
 - [part-2/chapter-02.typ] Cant . → Song
 - [part-2/chapter-02.typ] . 4 , → :
 - [part-2/chapter-02.typ] 24 → 22
+- [part-2/chapter-02.typ] it self → itself
+- [part-2/chapter-02.typ] your selves → yourselves
+- [part-2/chapter-02.typ] your selves → yourselves
 - [part-2/chapter-03.typ note] Is . → Isa
 - [part-2/chapter-03.typ] Cant . → Song
 - [part-2/chapter-03.typ] Cant . → Song
@@ -346,6 +389,7 @@
 - [part-2/chapter-03.typ] 2 . v . → 
 - [part-2/chapter-03.typ] Isa → Isa 54
 - [part-2/chapter-03.typ] 54 . v . → 
+- [part-2/chapter-03.typ] her self → herself
 - [part-2/chapter-03.typ] . v → vv
 - [part-2/chapter-03.typ] Cant . → Song
 - [part-2/chapter-03.typ] Syon → Zion
@@ -361,17 +405,23 @@
 - [part-2/chapter-03.typ] Psal . → Ps
 - [part-2/chapter-03.typ] . v . → :
 - [part-2/chapter-03.typ] Cant . → Song
+- [part-2/chapter-03.typ] it self → itself
+- [part-2/chapter-03.typ] my self → myself
 - [part-2/chapter-03.typ] Cat . → Song
 - [part-2/chapter-03.typ] . 15 . v . → 16:
+- [part-2/chapter-03.typ] thy self → thyself
+- [part-2/chapter-03.typ] her self → herself
 - [part-2/chapter-03.typ] the → 
 - [part-2/chapter-03.typ] Math . → Matt
 - [part-2/chapter-03.typ] 27 → 28
 - [part-2/chapter-03.typ] besto weth → bestoweth
 - [part-2/chapter-03.typ] . v . → :
 - [part-2/chapter-03.typ] andmind → and mind
+- [part-2/chapter-03.typ] can . → Song
 - [part-2/chapter-03.typ] . v → vv
 - [part-2/chapter-03.typ] . v . → :
 - [part-2/chapter-03.typ] . v → vv
+- [part-2/chapter-03.typ] my self → myself
 - [part-2/chapter-03-digression-1.typ note] Psal . → Ps
 - [part-2/chapter-03-digression-1.typ note] 19 → 18
 - [part-2/chapter-03-digression-1.typ note] . v . → :
@@ -392,7 +442,9 @@
 - [part-2/chapter-03-digression-1.typ note] 1 . → 
 - [part-2/chapter-03-digression-1.typ note] Joh . → John
 - [part-2/chapter-03-digression-1.typ note] Joh . → John
-- [part-2/chapter-03-digression-1.typ note] Prov → Prov 5
+- [part-2/chapter-03-digression-1.typ note] Mich . → Mic
+- [part-2/chapter-03-digression-1.typ note] Prov → Prov 8
+- [part-2/chapter-03-digression-1.typ note] 8 . → 
 - [part-2/chapter-03-digression-1.typ note] Joh . → John
 - [part-2/chapter-03-digression-1.typ note] Jerem . → Jer
 - [part-2/chapter-03-digression-1.typ note] Joh . → John
@@ -409,6 +461,8 @@
 - [part-2/chapter-03-digression-1.typ note] Revel . → Rev
 - [part-2/chapter-03-digression-1.typ note] Joh . → John
 - [part-2/chapter-03-digression-1.typ note] Gen . → Gal
+- [part-2/chapter-03-digression-1.typ note] Pet → 1 Pet 1:19
+- [part-2/chapter-03-digression-1.typ note] 2 . 24 . → 
 - [part-2/chapter-03-digression-1.typ note] Cant . → Song
 - [part-2/chapter-03-digression-1.typ note] Cant . → Song
 - [part-2/chapter-03-digression-1.typ note] Chap . → Chapter
@@ -456,6 +510,8 @@
 - [part-2/chapter-03-digression-1.typ] Syon → Zion
 - [part-2/chapter-03-digression-1.typ] Cant . → Song
 - [part-2/chapter-03-digression-1.typ] Joh . → John
+- [part-2/chapter-03-digression-1.typ] it self → itself
+- [part-2/chapter-03-digression-1.typ] to day → today
 - [part-2/chapter-03-digression-1.typ] Revel . → Rev
 - [part-2/chapter-03-digression-1.typ] the → 
 - [part-2/chapter-03-digression-1.typ] Heb → Heb 7
@@ -469,6 +525,7 @@
 - [part-2/chapter-03-digression-1.typ] Mat . → Matt
 - [part-2/chapter-03-digression-1.typ] Luk . → Luke
 - [part-2/chapter-03-digression-1.typ] Joh . → John
+- [part-2/chapter-03-digression-1.typ] Cor . → Col
 - [part-2/chapter-03-digression-1.typ] to → 
 - [part-2/chapter-03-digression-1.typ] Joh . → John
 - [part-2/chapter-03-digression-1.typ] Luk . → Luke
@@ -480,6 +537,8 @@
 - [part-2/chapter-03-digression-1.typ] Act . → Acts
 - [part-2/chapter-03-digression-1.typ] I Joh . → 1 John
 - [part-2/chapter-03-digression-1.typ] Zach . → Zech
+- [part-2/chapter-03-digression-1.typ] it self → itself
+- [part-2/chapter-03-digression-1.typ] t → 
 - [part-2/chapter-03-digression-1.typ] Joh . → John
 - [part-2/chapter-03-digression-1.typ] Joh . → John
 - [part-2/chapter-03-digression-1.typ] Syon → Zion
@@ -525,6 +584,7 @@
 - [part-2/chapter-03-digression-2.typ note] Mat . → Matt
 - [part-2/chapter-03-digression-2.typ note] Act . → Acts
 - [part-2/chapter-03-digression-2.typ note] . 24 → 2:4
+- [part-2/chapter-03-digression-2.typ note] Cor → 1 Cor
 - [part-2/chapter-03-digression-2.typ note] . v . → :
 - [part-2/chapter-03-digression-2.typ note] Ro . → Rom
 - [part-2/chapter-03-digression-2.typ note] Joh . → John
@@ -557,7 +617,12 @@
 - [part-2/chapter-03-digression-2.typ note] Plat onicus fue rat → Platonicus fuerat
 - [part-2/chapter-03-digression-2.typ note] u na → una
 - [part-2/chapter-03-digression-2.typ note] Jerem . → Jer
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] Joh . → John
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
+- [part-2/chapter-03-digression-2.typ] it self → itself
+- [part-2/chapter-03-digression-2.typ] it self → itself
 - [part-2/chapter-03-digression-2.typ] Psal . → Ps
 - [part-2/chapter-03-digression-2.typ] Psal . → Ps
 - [part-2/chapter-03-digression-2.typ] Joh . → John
@@ -570,6 +635,7 @@
 - [part-2/chapter-03-digression-2.typ] Psal → Ps 73
 - [part-2/chapter-03-digression-2.typ] 73 . → 
 - [part-2/chapter-03-digression-2.typ] Jerem . → Jer
+- [part-2/chapter-03-digression-2.typ] What ever → Whatever
 - [part-2/chapter-03-digression-2.typ] tempor all → temporal
 - [part-2/chapter-03-digression-2.typ] Rom → Rom 9
 - [part-2/chapter-03-digression-2.typ] 9 . → 
@@ -580,7 +646,9 @@
 - [part-2/chapter-03-digression-2.typ] Psal . → Ps
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
 - [part-2/chapter-03-digression-2.typ] 13 → 12
+- [part-2/chapter-03-digression-2.typ] it self → itself
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
+- [part-2/chapter-03-digression-2.typ] how ever → however
 - [part-2/chapter-03-digression-2.typ] 3 → 4
 - [part-2/chapter-03-digression-2.typ] 4 → 5
 - [part-2/chapter-03-digression-2.typ] Is . → Isa
@@ -588,33 +656,55 @@
 - [part-2/chapter-03-digression-2.typ] Eccles . → Eccl
 - [part-2/chapter-03-digression-2.typ] Joh . → Josh
 - [part-2/chapter-03-digression-2.typ] Psal . → Ps
+- [part-2/chapter-03-digression-2.typ] Scape goat → Scapegoat
 - [part-2/chapter-03-digression-2.typ] . v . → :
 - [part-2/chapter-03-digression-2.typ] deathfor → death for
 - [part-2/chapter-03-digression-2.typ] Joh . → John
 - [part-2/chapter-03-digression-2.typ] towit → to wit
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] Joh . 6 . → John 16:
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] Joh → John 16
 - [part-2/chapter-03-digression-2.typ] 16 → 
 - [part-2/chapter-03-digression-2.typ] Joh . → John
+- [part-2/chapter-03-digression-2.typ] what ever → whatever
 - [part-2/chapter-03-digression-2.typ] Chap . → Chapter
 - [part-2/chapter-03-digression-2.typ] Act . → Acts
 - [part-2/chapter-03-digression-2.typ] 34 → :39
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] . 6 . → 5:
 - [part-2/chapter-03-digression-2.typ] Isa . → Isaiah
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
+- [part-2/chapter-03-digression-2.typ] two fold → twofold
+- [part-2/chapter-03-digression-2.typ] it self → itself
+- [part-2/chapter-03-digression-2.typ] it self → itself
 - [part-2/chapter-03-digression-2.typ] towit → to wit
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] 35 → 25
 - [part-2/chapter-03-digression-2.typ] Psal . → Ps
+- [part-2/chapter-03-digression-2.typ] it self → itself
+- [part-2/chapter-03-digression-2.typ] a miss → amiss
+- [part-2/chapter-03-digression-2.typ] it self → itself
+- [part-2/chapter-03-digression-2.typ] it self → itself
+- [part-2/chapter-03-digression-2.typ] it self → itself
 - [part-2/chapter-03-digression-2.typ] Chap . → Chapter
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
 - [part-2/chapter-03-digression-2.typ] 31 → 33
 - [part-2/chapter-03-digression-2.typ] Act . → Acts
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] of → 
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
+- [part-2/chapter-03-digression-2.typ] it self → itself
+- [part-2/chapter-03-digression-2.typ] what ever → whatever
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
 - [part-2/chapter-03-digression-2.typ] Attonen ent → Atonement
 - [part-2/chapter-03-digression-2.typ] 24 → 14
 - [part-2/chapter-03-digression-2.typ] 14 → 15
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
 - [part-2/chapter-03-digression-2.typ] Act . → Acts
 - [part-2/chapter-03-digression-2.typ] Joh . → John
@@ -625,19 +715,34 @@
 - [part-2/chapter-03-digression-2.typ] Joh . → John
 - [part-2/chapter-03-digression-2.typ] Joh . → John
 - [part-2/chapter-03-digression-2.typ] 5 → 6
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] Joh . → John
 - [part-2/chapter-03-digression-2.typ] 12 → 13
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] Joh . → John
 - [part-2/chapter-03-digression-2.typ] Heb . → Hab
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
 - [part-2/chapter-03-digression-2.typ] Heb . → Hebrews
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
+- [part-2/chapter-03-digression-2.typ] our selves → ourselves
+- [part-2/chapter-03-digression-2.typ] it self → itself
+- [part-2/chapter-03-digression-2.typ] it self → itself
+- [part-2/chapter-03-digression-2.typ] What ever → Whatever
+- [part-2/chapter-03-digression-2.typ] it self → itself
 - [part-2/chapter-03-digression-2.typ] Joh . → John
+- [part-2/chapter-03-digression-2.typ] it self → itself
+- [part-2/chapter-03-digression-2.typ] it self → itself
+- [part-2/chapter-03-digression-2.typ] my self → myself
 - [part-2/chapter-03-digression-2.typ] Is . → Isa
 - [part-2/chapter-03-digression-2.typ] Psal . → Ps
 - [part-2/chapter-03-digression-2.typ] Psal . → Ps
 - [part-2/chapter-03-digression-2.typ] Ecles . → Eccl
 - [part-2/chapter-04.typ note] in pudentiam → impudentiam
 - [part-2/chapter-04.typ note] Revel . → Rev
+- [part-2/chapter-04.typ note] Mich . → Mic
 - [part-2/chapter-04.typ note] Is . → Isa
 - [part-2/chapter-04.typ note] Is . → Isa
 - [part-2/chapter-04.typ note] Psal . → Ps
@@ -652,9 +757,12 @@
 - [part-2/chapter-04.typ] Joh . → John
 - [part-2/chapter-04.typ] 1 → ,
 - [part-2/chapter-04.typ] Cant . → Song
+- [part-2/chapter-04.typ] it self → itself
 - [part-2/chapter-04.typ] Joh . → John
 - [part-2/chapter-04.typ] . v . → :
+- [part-2/chapter-04.typ] can . → Song
 - [part-2/chapter-04.typ] Joh . → John
+- [part-2/chapter-04.typ] our selves → ourselves
 - [part-2/chapter-04.typ] Psal . 15 . v . → Ps 25:
 - [part-2/chapter-04.typ] Joh . → John
 - [part-2/chapter-04.typ] Act . → Acts
@@ -664,9 +772,13 @@
 - [part-2/chapter-04.typ] Joh . → John
 - [part-2/chapter-04.typ] 24 → 20
 - [part-2/chapter-04.typ] Joh . → John
+- [part-2/chapter-04.typ] my self → myself
+- [part-2/chapter-04.typ] my self → myself
 - [part-2/chapter-04.typ] 14 → 18
 - [part-2/chapter-04.typ] Joh . → John
 - [part-2/chapter-04.typ] Revel . → Rev
+- [part-2/chapter-04.typ] our selves → ourselves
+- [part-2/chapter-04.typ] it self → itself
 - [part-2/chapter-04.typ] Chap . → Chapter
 - [part-2/chapter-04.typ] Joh . → John
 - [part-2/chapter-04.typ] Ephes . → Eph
@@ -674,11 +786,26 @@
 - [part-2/chapter-04.typ] v . → :
 - [part-2/chapter-04.typ] Cor → Cor 7
 - [part-2/chapter-04.typ] 7 . → 
+- [part-2/chapter-04.typ] our selves → ourselves
 - [part-2/chapter-04.typ] Gen → Gen 4
 - [part-2/chapter-04.typ] 4 . → 
 - [part-2/chapter-04.typ] Joh . → John
+- [part-2/chapter-04.typ] Si meon → Simeon
 - [part-2/chapter-04.typ] Luk . → Luke
+- [part-2/chapter-04.typ] what ever → whatever
+- [part-2/chapter-04.typ] it self → itself
 - [part-2/chapter-04.typ] Isai . → Isa
+- [part-2/chapter-04.typ] my self → myself
+- [part-2/chapter-04.typ] it self → itself
+- [part-2/chapter-04.typ] it self → itself
+- [part-2/chapter-04.typ] my self → myself
+- [part-2/chapter-04.typ] it self → itself
+- [part-2/chapter-04.typ] her self → herself
+- [part-2/chapter-04.typ] it self → itself
+- [part-2/chapter-04.typ] what ever → whatever
+- [part-2/chapter-04.typ] her self → herself
+- [part-2/chapter-04.typ] it self → itself
+- [part-2/chapter-04.typ] consider ration → consideration
 - [part-2/chapter-04.typ] Psal . → Ps
 - [part-2/chapter-05.typ note] Gel . → Gal
 - [part-2/chapter-05.typ note] Joh . → John
@@ -724,6 +851,7 @@
 - [part-2/chapter-05.typ note] King . → Kgs
 - [part-2/chapter-05.typ note] . v . → :
 - [part-2/chapter-05.typ note] Revel . → Rev
+- [part-2/chapter-05.typ note] Cor → 1 Cor
 - [part-2/chapter-05.typ note] 2 → 1
 - [part-2/chapter-05.typ note] Revel . → Rev
 - [part-2/chapter-05.typ] Psal . → Ps
@@ -731,6 +859,8 @@
 - [part-2/chapter-05.typ] 3 → 5
 - [part-2/chapter-05.typ] Heb . → Hebrews
 - [part-2/chapter-05.typ] Joh . → John
+- [part-2/chapter-05.typ] my self → myself
+- [part-2/chapter-05.typ] my self → myself
 - [part-2/chapter-05.typ] Joh . → John
 - [part-2/chapter-05.typ] Ephes . → Eph
 - [part-2/chapter-05.typ] . v . → :
@@ -743,12 +873,19 @@
 - [part-2/chapter-05.typ] Joh . → John
 - [part-2/chapter-05.typ] Joh . → John
 - [part-2/chapter-05.typ] Joh . → John
+- [part-2/chapter-05.typ] it self → itself
 - [part-2/chapter-05.typ] Ephes . → Eph
 - [part-2/chapter-05.typ] . v → vv
 - [part-2/chapter-05.typ] 13 → 18
+- [part-2/chapter-05.typ] our selves → ourselves
 - [part-2/chapter-05.typ] Joh . → John
+- [part-2/chapter-05.typ] it self → itself
+- [part-2/chapter-05.typ] Ja . → Jas
+- [part-2/chapter-05.typ] our selves → ourselves
+- [part-2/chapter-05.typ] it self → itself
 - [part-2/chapter-05.typ] Joh . → John
 - [part-2/chapter-05.typ] Is . → Isa
+- [part-2/chapter-05.typ] often times → oftentimes
 - [part-2/chapter-05.typ] 4 → 8
 - [part-2/chapter-05.typ] Zach . → Zech
 - [part-2/chapter-05.typ] Is . → Isa
@@ -760,15 +897,20 @@
 - [part-2/chapter-05.typ] Joh . → John
 - [part-2/chapter-05.typ] Tit . → Titus
 - [part-2/chapter-05.typ] 0 → 30
+- [part-2/chapter-05.typ] our selves → ourselves
 - [part-2/chapter-05.typ] . v . → :
 - [part-2/chapter-05.typ] Ephes . → Eph
 - [part-2/chapter-05.typ] Math . → Matt
+- [part-2/chapter-05.typ] What ever → Whatever
+- [part-2/chapter-05.typ] What ever → Whatever
 - [part-2/chapter-05.typ] Joh . → John
 - [part-2/chapter-05.typ] Is . → Isa
 - [part-2/chapter-05.typ] Tit . → Titus
 - [part-2/chapter-05.typ] Joh . → John
 - [part-2/chapter-05.typ] Ephes . → Eph
 - [part-2/chapter-05.typ] 18 → 8
+- [part-2/chapter-05.typ] can . → Song
+- [part-2/chapter-05.typ] our selves → ourselves
 - [part-2/chapter-05.typ] Mat . → Matt
 - [part-2/chapter-05.typ] Joh . → John
 - [part-2/chapter-05.typ] ourhearts → our hearts
@@ -797,12 +939,16 @@
 - [part-2/chapter-06.typ] Luk . → Luke
 - [part-2/chapter-06.typ] Math . → Matt
 - [part-2/chapter-06.typ] Joh . → John
+- [part-2/chapter-06.typ] it self → itself
 - [part-2/chapter-06.typ] Math . → Matt
 - [part-2/chapter-06.typ] Joh . → John
 - [part-2/chapter-06.typ] Luk . → Luke
 - [part-2/chapter-06.typ] 24 → 34
 - [part-2/chapter-06.typ] Joh . → John
 - [part-2/chapter-06.typ] Joh . → John
+- [part-2/chapter-06.typ] what ever → whatever
+- [part-2/chapter-06.typ] what ever → whatever
+- [part-2/chapter-06.typ] what ever → whatever
 - [part-2/chapter-06.typ] Gal → Galatians 4
 - [part-2/chapter-06.typ] 4 . → 
 - [part-2/chapter-06.typ] Math . → Matt
@@ -825,6 +971,7 @@
 - [part-2/chapter-06.typ] Math . → Matt
 - [part-2/chapter-06.typ] Ephes . → Eph
 - [part-2/chapter-06.typ] Ephes . → Eph
+- [part-2/chapter-06.typ] him self → himself
 - [part-2/chapter-06.typ] Psal . → Ps
 - [part-2/chapter-06.typ] . v . 9 → :8
 - [part-2/chapter-06.typ] Joh . → John
@@ -838,6 +985,7 @@
 - [part-2/chapter-06.typ] Joh . → John
 - [part-2/chapter-07.typ note] Joh . → John
 - [part-2/chapter-07.typ note] Ephes . → Eph
+- [part-2/chapter-07.typ] it self → itself
 - [part-2/chapter-07.typ] shouldnot → should not
 - [part-2/chapter-07.typ] untous → unto us
 - [part-2/chapter-07.typ] 2 → 1
@@ -853,6 +1001,7 @@
 - [part-2/chapter-07.typ] 31 → 30
 - [part-2/chapter-07.typ] Tit . → Titus
 - [part-2/chapter-07.typ] Joh . → John
+- [part-2/chapter-07.typ] in tend → intend
 - [part-2/chapter-08.typ note] Joh . → John
 - [part-2/chapter-08.typ note] Psal . → Ps
 - [part-2/chapter-08.typ note] Pet → Pet 2:13
@@ -861,6 +1010,9 @@
 - [part-2/chapter-08.typ note] 13 . 12 . → 
 - [part-2/chapter-08.typ] Ephes . → Eph
 - [part-2/chapter-08.typ] Joh . → John
+- [part-2/chapter-08.typ] my self → myself
+- [part-2/chapter-08.typ] my self → myself
+- [part-2/chapter-08.typ] my self → myself
 - [part-2/chapter-08.typ] and → 
 - [part-2/chapter-08.typ] Math . → Matt
 - [part-2/chapter-08.typ] 21 → 26
@@ -875,9 +1027,12 @@
 - [part-2/chapter-08.typ] Math . → Matt
 - [part-2/chapter-08.typ] Joh . → John
 - [part-2/chapter-08.typ] Joh . → John
+- [part-2/chapter-08.typ] what ever → whatever
 - [part-2/chapter-08.typ] Gal → Gal 3
 - [part-2/chapter-08.typ] 3 . → 
 - [part-2/chapter-08.typ] . 5 . → 53:
+- [part-2/chapter-08.typ] it self → itself
+- [part-2/chapter-08.typ] our selves → ourselves
 - [part-2/chapter-08.typ] Psal . → Ps
 - [part-2/chapter-08.typ] Heb → Heb 10
 - [part-2/chapter-08.typ] 10 . → 
@@ -886,6 +1041,7 @@
 - [part-2/chapter-08.typ] 5 . Psal . 22 . 1 . Psal . → Ps
 - [part-2/chapter-08.typ] Psal . → Ps
 - [part-2/chapter-08.typ] Revel . → Rev
+- [part-2/chapter-08.typ] Mich . → Mic
 - [part-2/chapter-08.typ] 6 → 61
 - [part-2/chapter-08.typ] Joh . → John
 - [part-2/chapter-08.typ] Joh . → John
@@ -898,8 +1054,12 @@
 - [part-2/chapter-08.typ] Joh . → John
 - [part-2/chapter-08.typ] Ehpes . → Eph
 - [part-2/chapter-08.typ] Ephes . → Eph
+- [part-2/chapter-08.typ] it self → itself
 - [part-2/chapter-08.typ] Ephes . → Eph
+- [part-2/chapter-08.typ] our selves → ourselves
+- [part-2/chapter-08.typ] our selves → ourselves
 - [part-2/chapter-08.typ] works manship → workmanship
+- [part-2/chapter-08.typ] what ever → whatever
 - [part-2/chapter-08.typ] Ephes . → Eph
 - [part-2/chapter-08.typ] Joh . → John
 - [part-2/chapter-08.typ] Act . → Acts
@@ -909,24 +1069,36 @@
 - [part-2/chapter-08.typ] Tit . → Titus
 - [part-2/chapter-08.typ] Ephes . → Eph
 - [part-2/chapter-08.typ] Tit . → Titus
+- [part-2/chapter-08.typ] our selves → ourselves
 - [part-2/chapter-08.typ] Mat . → Matt
 - [part-2/chapter-08.typ] Joh . → John
 - [part-2/chapter-08.typ] Joh . → John
 - [part-2/chapter-08.typ] Joh . → John
 - [part-2/chapter-08.typ] Ephes . → Eph
+- [part-2/chapter-08.typ] our selves → ourselves
+- [part-2/chapter-08.typ] our selves → ourselves
 - [part-2/chapter-08.typ] Math . → Matt
 - [part-2/chapter-08.typ] Ephes . → Eph
 - [part-2/chapter-08.typ] . 48 . → 57:20,
+- [part-2/chapter-08.typ] it self → itself
+- [part-2/chapter-08.typ] evil doers → evildoers
 - [part-2/chapter-08.typ] Joh . → John
 - [part-2/chapter-08.typ] Math . → Matt
+- [part-2/chapter-08.typ] evil doers → evildoers
 - [part-2/chapter-08.typ] Math . → Matt
 - [part-2/chapter-08.typ] 17 → 16
-- [part-2/chapter-08.typ] . 53 . 15 → 33:14
-- [part-2/chapter-08.typ] 7 → 6
+- [part-2/chapter-08.typ] it self → itself
+- [part-2/chapter-08.typ] Isa → Isa 33:14
+- [part-2/chapter-08.typ] 53 . 15 . Mich . 7 . → Mic 6:
+- [part-2/chapter-08.typ] it self → itself
 - [part-2/chapter-08.typ] Chap . → Chapter
+- [part-2/chapter-08.typ] my self → myself
 - [part-2/chapter-08.typ] Math . → Matt
+- [part-2/chapter-08.typ] it self → itself
 - [part-2/chapter-08.typ] Ephes . → Eph
 - [part-2/chapter-08.typ] Tit . → Titus
+- [part-2/chapter-08.typ] it self → itself
+- [part-2/chapter-08.typ] it self → itself
 - [part-2/chapter-08.typ] Psal . → Ps
 - [part-2/chapter-08.typ] Is . → Isa
 - [part-2/chapter-08.typ] Act . → Acts
@@ -936,7 +1108,12 @@
 - [part-2/chapter-08.typ] Chap . → Chapter
 - [part-2/chapter-08.typ] Godby → God by
 - [part-2/chapter-08.typ] Cant . → Song
+- [part-2/chapter-08.typ] it self → itself
+- [part-2/chapter-08.typ] what ever → whatever
+- [part-2/chapter-08.typ] what ever → whatever
 - [part-2/chapter-08.typ] Chap . → Chapter
+- [part-2/chapter-08.typ] our selves → ourselves
+- [part-2/chapter-08.typ] it self → itself
 - [part-2/chapter-09.typ note] Psal . → Ps
 - [part-2/chapter-09.typ note] Psal . → Ps
 - [part-2/chapter-09.typ note] Joh . → John
@@ -966,6 +1143,7 @@
 - [part-2/chapter-09.typ note] Joh . → John
 - [part-2/chapter-09.typ note] Revel . → Rev
 - [part-2/chapter-09.typ note] Joh . → John
+- [part-2/chapter-09.typ] it self → itself
 - [part-2/chapter-09.typ] Chap . → Chapter
 - [part-2/chapter-09.typ] Jerem . → Jer
 - [part-2/chapter-09.typ] Chap . → Chapter
@@ -975,8 +1153,10 @@
 - [part-2/chapter-09.typ] Joh . → John
 - [part-2/chapter-09.typ] Chap . → Chapter
 - [part-2/chapter-09.typ] Joh . → John
+- [part-2/chapter-09.typ] it self → itself
 - [part-2/chapter-09.typ] Joh . → John
 - [part-2/chapter-09.typ] Joh . → John
+- [part-2/chapter-09.typ] through out → throughout
 - [part-2/chapter-09.typ] Joh . → John
 - [part-2/chapter-09.typ] 17 → 19
 - [part-2/chapter-09.typ] Math . → Matt
@@ -985,10 +1165,12 @@
 - [part-2/chapter-09.typ] Ephes . → Eph
 - [part-2/chapter-09.typ] Joh . → John
 - [part-2/chapter-09.typ] Ephes . → Eph
+- [part-2/chapter-09.typ] it self → itself
 - [part-2/chapter-09.typ] Jerem . → Jer
 - [part-2/chapter-09.typ] Joh . → John
 - [part-2/chapter-09.typ] Levit . → Lev
 - [part-2/chapter-09.typ] Numb . → Num
+- [part-2/chapter-09.typ] our selves → ourselves
 - [part-2/chapter-09.typ] Joh . → 
 - [part-2/chapter-09.typ] 18 → 8
 - [part-2/chapter-10.typ note] 16 → 6
@@ -997,17 +1179,21 @@
 - [part-2/chapter-10.typ] Joh . → John
 - [part-2/chapter-10.typ] Rom → Rom 8
 - [part-2/chapter-10.typ] 8 . → 
+- [part-2/chapter-10.typ] What ever → Whatever
 - [part-2/chapter-10.typ] . v . → :
 - [part-2/chapter-10.typ] . v . → :
 - [part-2/chapter-10.typ] Joh → John 1
 - [part-2/chapter-10.typ] 1 , → 
 - [part-2/chapter-10.typ] . v . → :
+- [part-2/chapter-10.typ] un to → unto
 - [part-2/chapter-10.typ] wise . Dome → wisdom
 - [part-2/chapter-10.typ] . v . → :
+- [part-2/chapter-10.typ] it self → itself
 - [part-2/chapter-10.typ] Luk . → Luke
 - [part-2/chapter-10.typ] . v . → :
 - [part-2/chapter-10.typ] Revel . 2 . → Rev 3:
 - [part-2/chapter-10.typ] Revel . 1 . → Rev 2:
+- [part-2/chapter-10.typ] What ever → Whatever
 - [part-2/chapter-10.typ] Col → Col 2
 - [part-2/chapter-10.typ] 2 . → 
 - [part-2/chapter-10.typ] Gal → Gal 3
@@ -1037,10 +1223,12 @@
 - [part-2/chapter-10.typ] Gal → Gal 3
 - [part-2/chapter-10.typ] 3 . → 
 - [part-2/chapter-10.typ] invest ture → investiture
+- [part-2/chapter-10.typ] what ever → whatever
 - [part-2/chapter-10.typ] 9 → 7
 - [part-2/chapter-10.typ] Jam . → Jas
 - [part-2/chapter-10.typ] 6 → 5
 - [part-2/chapter-10.typ] 3 → 2
+- [part-2/chapter-10.typ] your selves → yourselves
 - [part-3/chapter-01.typ note] Nehem . → Neh
 - [part-3/chapter-01.typ note] Ioh . → John
 - [part-3/chapter-01.typ note] Ioh . → John
@@ -1049,7 +1237,11 @@
 - [part-3/chapter-01.typ note] Ioh . → John
 - [part-3/chapter-01.typ] Joh . → John
 - [part-3/chapter-01.typ] Joh . → John
+- [part-3/chapter-01.typ] it self → itself
+- [part-3/chapter-01.typ] it self → itself
+- [part-3/chapter-01.typ] it self → itself
 - [part-3/chapter-01.typ] Mat . → Matt
+- [part-3/chapter-01.typ] it self → itself
 - [part-3/chapter-01.typ] Chap . → Chapter
 - [part-3/chapter-01.typ] Ch . → Chapter
 - [part-3/chapter-01.typ] Chap . → Chapter
@@ -1065,7 +1257,11 @@
 - [part-3/chapter-01.typ] Zech . → Zechariah
 - [part-3/chapter-01.typ] Joh . → John
 - [part-3/chapter-01.typ] Joh . → John
+- [part-3/chapter-01.typ] Eph → Eph 1
+- [part-3/chapter-01.typ] 2 . → 
+- [part-3/chapter-01.typ] it self → itself
 - [part-3/chapter-01.typ] Luk . → Luke
+- [part-3/chapter-01.typ] it self → itself
 - [part-3/chapter-01.typ] Joh . → John
 - [part-3/chapter-01.typ] Psalm . → Ps
 - [part-3/chapter-01.typ] 17 → 18
@@ -1075,26 +1271,41 @@
 - [part-3/chapter-02.typ] Sati - faction → satisfaction
 - [part-3/chapter-02.typ] theexpressions → the expressions
 - [part-3/chapter-02.typ] Joh . → John
+- [part-3/chapter-03.typ note] Mich . → Mic
 - [part-3/chapter-03.typ] Joh . → John
 - [part-3/chapter-03.typ] Joh . → John
 - [part-3/chapter-03.typ] Is . → Isa
 - [part-3/chapter-03.typ] Joh . → John
 - [part-3/chapter-03.typ] 1 → 2
+- [part-3/chapter-03.typ] it self → itself
+- [part-3/chapter-03.typ] what ever → whatever
+- [part-3/chapter-03.typ] out ward → outward
+- [part-3/chapter-03.typ] it self → itself
 - [part-3/chapter-03.typ] Joh . → John
+- [part-3/chapter-03.typ] our selves → ourselves
+- [part-3/chapter-03.typ] what ever → whatever
 - [part-3/chapter-03.typ] theiruse → their use
 - [part-3/chapter-03.typ] 2 → 3
+- [part-3/chapter-03.typ] it self → itself
+- [part-3/chapter-03.typ] it self → itself
 - [part-3/chapter-03.typ] Math . → Mark
 - [part-3/chapter-03.typ] Joh . → John
 - [part-3/chapter-03.typ] Revel . → Rev
 - [part-3/chapter-03.typ] Ephes . → Eph
+- [part-3/chapter-03.typ] it self → itself
 - [part-3/chapter-03.typ] in to → into
 - [part-3/chapter-03.typ] Gal . → Galatians
 - [part-3/chapter-03.typ] Ephes . → Ephesians
+- [part-3/chapter-03.typ] it self → itself
 - [part-3/chapter-03.typ] fullinheritance → full inheritance
+- [part-3/chapter-03.typ] first fruits → firstfruits
 - [part-3/chapter-03.typ] Joh . → John
+- [part-3/chapter-03.typ] it self → itself
 - [part-3/chapter-03.typ] 6 . → 
+- [part-3/chapter-03.typ] our selves → ourselves
 - [part-3/chapter-03.typ] Joh . → John
 - [part-3/chapter-03.typ] Joh . → John
+- [part-3/chapter-03.typ] three fold → threefold
 - [part-3/chapter-03.typ] Isai . → Isa
 - [part-3/chapter-03.typ] Joh . → John
 - [part-3/chapter-03.typ] Chap . → Chapter
@@ -1103,6 +1314,7 @@
 - [part-3/chapter-03.typ] Cant . → Song
 - [part-3/chapter-03.typ] 2 → 3
 - [part-3/chapter-03.typ] Psal . → Ps
+- [part-3/chapter-03.typ] it self → itself
 - [part-3/chapter-03.typ] Joh . → John
 - [part-3/chapter-03.typ] Zach . → Zech
 - [part-3/chapter-03.typ] Gal → Gal 4
@@ -1112,6 +1324,7 @@
 - [part-3/chapter-04.typ] Joh . → John
 - [part-3/chapter-04.typ] 10 → 9
 - [part-3/chapter-04.typ] Thes . → Thess
+- [part-3/chapter-04.typ] it self → itself
 - [part-3/chapter-04.typ] Psal . → Ps
 - [part-3/chapter-04.typ] Isai . → Isa
 - [part-3/chapter-05.typ] Ephes . → Eph
@@ -1125,15 +1338,18 @@
 - [part-3/chapter-05.typ] Joh . → John
 - [part-3/chapter-05.typ] Joh . → John
 - [part-3/chapter-05.typ] 30 → 31
+- [part-3/chapter-05.typ] it self → itself
 - [part-3/chapter-06.typ note] Joh . → John
 - [part-3/chapter-06.typ note] 6 → 9
 - [part-3/chapter-06.typ note] 1 . 7 . → 
 - [part-3/chapter-06.typ] the → 
 - [part-3/chapter-06.typ] vers → v
+- [part-3/chapter-06.typ] our selves → ourselves
 - [part-3/chapter-06.typ] vers → v
 - [part-3/chapter-06.typ] vers → v
 - [part-3/chapter-06.typ] Thes . → Thess
 - [part-3/chapter-06.typ] man stayer → manslayer
+- [part-3/chapter-06.typ] him self → himself
 - [part-3/chapter-06.typ] of → 
 - [part-3/chapter-06.typ] Joh . → John
 - [part-3/chapter-06.typ] Psal . → Ps
@@ -1142,14 +1358,21 @@
 - [part-3/chapter-07.typ note] Cor → Cor 12:7
 - [part-3/chapter-07.typ note] 12 . 6 . → 
 - [part-3/chapter-07.typ] Isai . → Isa
+- [part-3/chapter-07.typ] our selves → ourselves
 - [part-3/chapter-07.typ] vers → vv
 - [part-3/chapter-07.typ] vers → v
 - [part-3/chapter-07.typ] the → 
 - [part-3/chapter-07.typ] Act . → Acts
 - [part-3/chapter-07.typ] Luk . 20 . 16 → Luke 21:15
 - [part-3/chapter-07.typ] Act . → Acts
+- [part-3/chapter-08.typ] it self → itself
 - [part-3/chapter-08.typ] Joh . → John
+- [part-3/chapter-08.typ] it self → itself
 - [part-3/chapter-08.typ] 2 → 3
+- [part-3/chapter-08.typ] it self → itself
+- [part-3/chapter-08.typ] our selves → ourselves
+- [part-3/chapter-08.typ] our selves → ourselves
+- [part-3/chapter-08.typ] out ward → outward
 
 ## grammar
 
@@ -1250,6 +1473,7 @@
 - [part-1/chapter-02.typ note] . → 
 - [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] - → –
+- [part-1/chapter-02.typ note] . → :
 - [part-1/chapter-02.typ note] , → :
 - [part-1/chapter-02.typ note] . → 
 - [part-1/chapter-02.typ note] . → :
@@ -1383,6 +1607,7 @@
 - [part-1/chapter-03.typ note] . → 
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → 
+- [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → :
 - [part-1/chapter-03.typ note] . → 
@@ -1591,7 +1816,7 @@
 - [part-2/chapter-01.typ note] . → :
 - [part-2/chapter-01.typ note] . → 
 - [part-2/chapter-01.typ note] . → :
-- [part-2/chapter-01.typ note] , → :
+- [part-2/chapter-01.typ note] . → . Rev 5:
 - [part-2/chapter-01.typ note] . → 
 - [part-2/chapter-01.typ note] . → :
 - [part-2/chapter-01.typ note] . → 
@@ -1602,9 +1827,6 @@
 - [part-2/chapter-01.typ note] . → :
 - [part-2/chapter-01.typ note] . → 
 - [part-2/chapter-01.typ note] . → :
-- [part-2/chapter-01.typ note] . → 
-- [part-2/chapter-01.typ note] . → :
-- [part-2/chapter-01.typ note] . → 
 - [part-2/chapter-01.typ note] . → :
 - [part-2/chapter-01.typ note] . → 
 - [part-2/chapter-01.typ note] . → :
@@ -1649,6 +1871,7 @@
 - [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → 
+- [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → :
 - [part-2/chapter-01.typ] . → 
 - [part-2/chapter-01.typ] . → :
@@ -1847,6 +2070,7 @@
 - [part-2/chapter-03-digression-1.typ note] . → 
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → :
+- [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → 
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → 
@@ -1873,6 +2097,7 @@
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → 
+- [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → :
 - [part-2/chapter-03-digression-1.typ note] . → :
@@ -2050,6 +2275,7 @@
 - [part-2/chapter-03-digression-1.typ] . → :
 - [part-2/chapter-03-digression-1.typ] . → :
 - [part-2/chapter-03-digression-1.typ] . → :
+- [part-2/chapter-03-digression-1.typ] . → :
 - [part-2/chapter-03-digression-1.typ] . → 
 - [part-2/chapter-03-digression-1.typ] . → :
 - [part-2/chapter-03-digression-1.typ] . → 
@@ -2156,6 +2382,8 @@
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → ;
+- [part-2/chapter-03-digression-2.typ note] . → :
+- [part-2/chapter-03-digression-2.typ note] . → 
 - [part-2/chapter-03-digression-2.typ note] . → :
 - [part-2/chapter-03-digression-2.typ note] . → 
 - [part-2/chapter-03-digression-2.typ note] . → :
@@ -2388,6 +2616,7 @@
 - [part-2/chapter-03-digression-2.typ] . → :
 - [part-2/chapter-03-digression-2.typ] . → 
 - [part-2/chapter-03-digression-2.typ] . → :
+- [part-2/chapter-03-digression-2.typ] . → :
 - [part-2/chapter-03-digression-2.typ] . → 
 - [part-2/chapter-03-digression-2.typ] . → :
 - [part-2/chapter-03-digression-2.typ] . → 
@@ -2539,6 +2768,7 @@
 - [part-2/chapter-04.typ note] . → :
 - [part-2/chapter-04.typ note] . → 
 - [part-2/chapter-04.typ note] . → :
+- [part-2/chapter-04.typ note] . → :
 - [part-2/chapter-04.typ note] . → 
 - [part-2/chapter-04.typ note] . → :
 - [part-2/chapter-04.typ note] . → 
@@ -2643,34 +2873,11 @@
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → 
 - [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → 
-- [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → 
-- [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → 
-- [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → 
-- [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → 
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → 
-- [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → 
-- [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → 
-- [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → 
-- [part-2/chapter-05.typ note] . → :
-- [part-2/chapter-05.typ note] . → 
-- [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → 
 - [part-2/chapter-05.typ note] . → :
@@ -2681,6 +2888,7 @@
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → 
+- [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → 
 - [part-2/chapter-05.typ note] . → :
@@ -2694,8 +2902,33 @@
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → 
 - [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → 
 - [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → 
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → 
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → 
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → 
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → 
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → 
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → 
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → 
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → :
+- [part-2/chapter-05.typ note] . → 
 - [part-2/chapter-05.typ note] . → :
 - [part-2/chapter-05.typ note] . → 
 - [part-2/chapter-05.typ note] . → :
@@ -2779,6 +3012,7 @@
 - [part-2/chapter-05.typ] . → 
 - [part-2/chapter-05.typ] . → :
 - [part-2/chapter-05.typ] . → 
+- [part-2/chapter-05.typ] . → :
 - [part-2/chapter-05.typ] . → :
 - [part-2/chapter-05.typ] . → 
 - [part-2/chapter-05.typ] . → :
@@ -3180,6 +3414,7 @@
 - [part-2/chapter-08.typ] . → 
 - [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → 
+- [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → :
 - [part-2/chapter-08.typ] . → :
@@ -3734,6 +3969,7 @@
 - [part-3/chapter-02.typ] . → :
 - [part-3/chapter-03.typ note] . → 
 - [part-3/chapter-03.typ note] . → :
+- [part-3/chapter-03.typ note] . → :
 - [part-3/chapter-03.typ note] . → 
 - [part-3/chapter-03.typ note] . → :
 - [part-3/chapter-03.typ] . → :
@@ -3906,20 +4142,22 @@
 - ballance → balance (×5)
 - tels → tells (×5)
 - 1 → 1: (×4)
+- 3 → 3: (×4)
 - Faithfullness → Faithfulness (×4)
 - faithfullness → faithfulness (×4)
 - sate → sat (×4)
 - 10 → 10: (×3)
 - 12 → 12: (×3)
 - 2 → 2: (×3)
-- 3 → 3: (×3)
 - 4 → 4: (×3)
+- 5 → 5: (×3)
 - Aple → Apple (×3)
 - Comliness → Comeliness (×3)
 - Hierusalem → Jerusalem (×3)
 - Obi → Obj (×3)
 - comliness → comeliness (×3)
 - fullfilling → fulfilling (×3)
+- long → long- (×3)
 - 14 → 14: (×2)
 - 22 → 22: (×2)
 - 8 → 8: (×2)
@@ -3927,6 +4165,7 @@
 - James → Jas (×2)
 - Jerem → Jer (×2)
 - Low → law (×2)
+- Mich → Mic (×2)
 - Psal → Ps (×2)
 - Removeall → Removal (×2)
 - Romans → Rom (×2)
@@ -3959,7 +4198,6 @@
 - 28 → 28:
 - 31 → 31:
 - 38 → 38:
-- 5 → 5:
 - 53 → 53:
 - 64 → 64:
 - 9 → 9:
@@ -3995,11 +4233,13 @@
 - Emphaticall → Emphatical
 - Enimys → Enemies
 - Ephes → Eph
+- Ex → Exod
 - Fruitfullness → Fruitfulness
 - Futher → Further
 - Generaliy → Generality
 - Haggai → Hag
 - Hoy → Holy
+- Is → Isa
 - Isaiah → Isa
 - Kindesse → Kindness
 - Kings → Kgs
@@ -4085,6 +4325,7 @@
 - disabilility → disability
 - disperited → dispirited
 - distributs → distributes
+- don → done
 - dulness → dullness
 - els → else
 - energeticall → energetical
