@@ -2,10 +2,11 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 2701 |
-| spacing | 1849 |
-| emendation | 1099 |
+| punctuation | 2702 |
+| spacing | 1850 |
+| emendation | 1104 |
 | spelling | 710 |
+| level | 709 |
 | italic | 121 |
 | grammar | 60 |
 | case | 27 |
@@ -580,6 +581,8 @@
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
 - [part-2/chapter-03-digression-2.typ] 13 → 12
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
+- [part-2/chapter-03-digression-2.typ] 3 → 4
+- [part-2/chapter-03-digression-2.typ] 4 → 5
 - [part-2/chapter-03-digression-2.typ] Is . → Isa
 - [part-2/chapter-03-digression-2.typ] . chap → ch
 - [part-2/chapter-03-digression-2.typ] Eccles . → Eccl
@@ -599,9 +602,11 @@
 - [part-2/chapter-03-digression-2.typ] . 6 . → 5:
 - [part-2/chapter-03-digression-2.typ] Isa . → Isaiah
 - [part-2/chapter-03-digression-2.typ] towit → to wit
+- [part-2/chapter-03-digression-2.typ] 35 → 25
 - [part-2/chapter-03-digression-2.typ] Psal . → Ps
 - [part-2/chapter-03-digression-2.typ] Chap . → Chapter
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
+- [part-2/chapter-03-digression-2.typ] 31 → 33
 - [part-2/chapter-03-digression-2.typ] Act . → Acts
 - [part-2/chapter-03-digression-2.typ] of → 
 - [part-2/chapter-03-digression-2.typ] Ephes . → Eph
@@ -881,6 +886,7 @@
 - [part-2/chapter-08.typ] 5 . Psal . 22 . 1 . Psal . → Ps
 - [part-2/chapter-08.typ] Psal . → Ps
 - [part-2/chapter-08.typ] Revel . → Rev
+- [part-2/chapter-08.typ] 6 → 61
 - [part-2/chapter-08.typ] Joh . → John
 - [part-2/chapter-08.typ] Joh . → John
 - [part-2/chapter-08.typ] Joh . → John
@@ -2396,7 +2402,8 @@
 - [part-2/chapter-03-digression-2.typ] . → 
 - [part-2/chapter-03-digression-2.typ] . → :
 - [part-2/chapter-03-digression-2.typ] . → 
-- [part-2/chapter-03-digression-2.typ] , → .
+- [part-2/chapter-03-digression-2.typ] , → 
+- [part-2/chapter-03-digression-2.typ] . → :
 - [part-2/chapter-03-digression-2.typ] . → 
 - [part-2/chapter-03-digression-2.typ] . → :
 - [part-2/chapter-03-digression-2.typ] . → 
