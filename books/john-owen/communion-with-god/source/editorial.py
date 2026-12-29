@@ -28,6 +28,9 @@ EXPAND_ETC = True
 TYPST_ENUM = None
 LATIN_RUNS = True
 OUTLINE_MARKS = True
+# the book's own spellings, and the mid-sentence capitals set lowercase
+SPELLING = _runpy.run_path(str(_here / "spelling_book.py"))["SPELLING"]
+LOWERCASE_COMMON_NOUNS = _runpy.run_path(str(_here / "nouns.py"))["LOWERCASE_COMMON_NOUNS"]
 
 # Illegible print and the Greek and Hebrew the TCP could not key, read on the page images; keyed as
 # build_tei.py --list numbers them.
