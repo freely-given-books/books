@@ -2,19 +2,43 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 342 |
-| emendation | 91 |
+| spelling | 336 |
+| emendation | 90 |
 | grammar | 42 |
 | case | 27 |
 | inset | 20 |
+| gap | 19 |
 | punctuation | 13 |
+| note | 6 |
+| spacing | 4 |
 | italic | 3 |
-| spacing | 3 |
 | skipped | 1 |
 
 ## skipped
 
 - [to-the-reader.typ] new ¶ before 'Christian' → not a paragraph (e.g. a list heading); kept as is
+
+## gap
+
+- [part-1/chapter-01.typ note] Φίλων μὲν ὄντων οὐδὲν δεῖ δικαιοσύνης; δίκαιοι δὲ ὄντες προσδέονται φιλίας → Φίλων μὲν ὄντων οὐδὲν δεῖ δικαιοσύνης· δίκαιοι δὲ ὄντες προσδέονται φιλίας
+- [part-1/chapter-01.typ note] Ἀκριβὴς μὲν οὖν ἐν τοιούτοις οὐκ ἔστιν ὁρισμός, ἕως τίνος οἱ φίλοι; πολλῶν γὰρ ἀφαιρουμένων, ἔτι μένει; πολὺ δὲ χωρισθέντος οἷον τοῦ θεοῦ οὐκ ἔτι → Ἀκριβὴς μὲν οὖν ἐν τοιούτοις οὐκ ἔστιν ὁρισμός, ἕως τίνος οἱ φίλοι· πολλῶν γὰρ ἀφαιρουμένων, ἔτι μένει; πολὺ δὲ χωρισθέντος οἷον τοῦ θεοῦ οὐκ ἔτι
+- [part-1/chapter-01.typ note] τὰ τῶν φίλων κοινά. Καὶ ἡ παροιμία, κοινὰ τὰ φίλων, ὀρθῶς; ἐν κοινωνίᾳ γὰρ ἡ φιλία → τὰ τῶν φίλων κοινά. Καὶ ἡ παροιμία, κοινὰ τὰ φίλων, ὀρθῶς· ἐν κοινωνίᾳ γὰρ ἡ φιλία
+- [part-1/chapter-02.typ note] Οὐ φθάνω τὸ ἓν νοῆσαι, καὶ τοῖς τρισὶ περιλάμπομαι; οὐ φθάνω τὰ τρία διελεῖν, καὶ εἰς τὸ ἓν ἀναφέρομαι → Οὐ φθάνω τὸ ἓν νοῆσαι, καὶ τοῖς τρισὶ περιλάμπομαι· οὐ φθάνω τὰ τρία διελεῖν, καὶ εἰς τὸ ἓν ἀναφέρομαι
+- [part-1/chapter-03.typ note] Πατὴρ σὺν υἱῷ καὶ πανάγνῳ πνεύματι Τριὰς προσώποις εὐκρινής, μονὰς φύσει. Μήτ᾽ οὖν ἀριθμῷ συγχέῃς ὑποστάσεις; Μήτ᾽ ἂν θεὸν σὺ προσκυνῶν τίμῃς φύσιν Μία τριὰς γὰρ, εἷς θεὸς παντοκράτωρ → Πατὴρ σὺν υἱῷ καὶ πανάγνῳ πνεύματι Τριὰς προσώποις εὐκρινής, μονὰς φύσει. Μήτ᾽ οὖν ἀριθμῷ συγχέῃς ὑποστάσεις· Μήτ᾽ ἂν θεὸν σὺ προσκυνῶν τίμῃς φύσιν Μία τριὰς γὰρ, εἷς θεὸς παντοκράτωρ
+- [part-1/chapter-03.typ note] τηκμήριον → τεκμήριον
+- [part-1/chapter-03.typ note] Ἀνάλογον δ᾽ ἐν ἁπάσαις ταῖς καθ᾽ ὑπεροχὴν οὔσαις φιλίαις; καὶ τὴν φίλησιν δεῖ γίνεσθαι → Ἀνάλογον δ᾽ ἐν ἁπάσαις ταῖς καθ᾽ ὑπεροχὴν οὔσαις φιλίαις καὶ τὴν φίλησιν δεῖ γίνεσθαι
+- [part-2/chapter-01.typ note] ἀνατομὴ ἐξ ὕψους → ἀνατολὴ ἐξ ὕψους
+- [part-2/chapter-02.typ note] מדוע אדים ללבושיך → מדוע אדם ללבושך
+- [part-2/chapter-02.typ] שופרך מלכא משיחא עדיפ מבני נשא → שופרך מלכא משיחא עדיף מבני נשא
+- [part-2/chapter-03-digression-2.typ note] Ἐπεὶ οὖν τὸ γενόμενον ὁ κόσμος ἐστὶν ὁ ξύμπας, ὁ τοῦτον θεωρῶν τάχα ἂν ἀκοῦσαι παρ᾽ αὐτοῦ, ὡς ἐμὲ πεποίηκενα ὁ θεός → Ἐπεὶ οὖν τὸ γενόμενον ὁ κόσμος ἐστὶν ὁ ξύμπας, ὁ τοῦτον θεωρῶν τάχα ἂν ἀκούσαι παρ᾽ αὐτοῦ, ὡς ἐμὲ πεποίηκεν ὁ θεός
+- [part-2/chapter-03-digression-2.typ note] Ἔνθα σιήρειαί τε πύλαι καὶ χάλκεος οὐδός Τόσσον ἔνερθ᾽ ἀΐδεω ὅσον οὐρανός ἐστ᾽ ἀπὸ γαίης → Ἔνθα σιδήρειαί τε πύλαι καὶ χάλκεος οὐδός Τόσσον ἔνερθ᾽ ἀΐδεω ὅσον οὐρανός ἐστ᾽ ἀπὸ γαίης
+- [part-2/chapter-03-digression-2.typ note] Μοῦνον ἐμοὶ φίλον ἔσκε λόγων κλέος; οἷς συνάγειραν Ἀντολίη τε, δύσις τε, καὶ Ἑλλάδος εὖχος Ἀθῆναι, Τοῖς ἔπι πόλλ᾽ ἐμόγησα πολὺν χρόνον. ἀλλὰ καὶ αὐτοὺς Πρηνέας ἐν δαπείδῳ Χριστοῦ προπάροιθεν ἔθηκα Εἴξαντας μεγάλοιο θεοῦ λόγῳ ὅς ῥα καλύπτει Πάντα φρενὸς βροτέης στρεπτὸν πολυειδέα μῦθον → Μοῦνον ἐμοὶ φίλον ἔσκε λόγων κλέος· οὓς συνάγειραν Ἀντολίη τε, δύσις τε, καὶ Ἑλλάδος εὖχος Ἀθῆναι, Τοῖς ἔπι πόλλ᾽ ἐμόγησα πολὺν χρόνον. ἀλλὰ καὶ αὐτοὺς Πρηνέας ἐν δαπέδῳ Χριστοῦ προπάροιθεν ἔθηκα Εἴξαντας μεγάλοιο θεοῦ λόγῳ ὅς ῥα καλύπτει Πάντα φρενὸς βροτέης στρεπτὸν πολυειδέα μῦθον
+- [part-2/chapter-05.typ note] Νῦν ἄρχομαι μαθητὴς εἶναι, οὐδὲν τούτων τῶν ὁρωμένων ἐπιθυμῶ, ἵνα τὸν Ἰησοῦν Χριστὸν εὕρω. Πῦρ, σταυρός, θηρία, σύγκλασις ὀστέων καὶ τῶν κελῶν διασπασμοί, καὶ παντὸς τοῦ σώματος συντριβὴ καὶ βάσανοι τοῦ διαβόλου εἰς ἐμὲ ἔλθωσιν ἵνα Ἰησοῦν Χριστὸν ἀπολαύσω → Νῦν ἄρχομαι μαθητὴς εἶναι, οὐδὲν τούτων τῶν ὁρωμένων ἐπιθυμῶ, ἵνα τὸν Ἰησοῦν Χριστὸν εὕρω. Πῦρ, σταυρός, θηρία, σύγκλασις ὀστέων καὶ τῶν μελῶν διασπασμοί, καὶ παντὸς τοῦ σώματος συντριβὴ καὶ βάσανοι τοῦ διαβόλου εἰς ἐμὲ ἔλθωσιν ἵνα Ἰησοῦν Χριστὸν ἀπολαύσω
+- [part-2/chapter-06.typ note] Ἐβαπτίσθη δὲ καὶ ἐνήστευσεν, οὐκ αὐτὸς ἀπορυπώσεως ἢ νηστείας χρείαν ἔχων, ἢ καθάρσεως, ὁ τῇ φύσει καθαρὸς καὶ ἅγιος → Ἐβαπτίσθη δὲ καὶ ἐνήστευσεν, οὐκ αὐτὸς ἀπορρυπώσεως ἢ νηστείας χρείαν ἔχων, ἢ καθάρσεως, ὁ τῇ φύσει καθαρὸς καὶ ἅγιος
+- [part-2/chapter-06.typ note] מים → מום
+- [part-2/chapter-06.typ note] מים τὸ טמום → מום τὸ תמים
+- [part-2/chapter-06.typ note] טמים → תמים
+- [part-2/chapter-08.typ] Κρηστότης → Χρηστότης
 
 ## emendation
 
@@ -29,8 +53,6 @@
 - [part-1/chapter-03.typ note] at tinet → attinet
 - [part-1/chapter-03.typ note] Cart wright → Cartwright
 - [part-1/chapter-03.typ note] supernedescendens → superne descendens
-- [part-1/chapter-03.typ note] animilaetitiam → animi laetitiam
-- [part-1/chapter-03.typ note] volutation ionibus → volutationibus
 - [part-1/chapter-03.typ note] animilaetitiam → animi laetitiam
 - [part-1/chapter-03.typ note] Fecistinos → Fecisti nos
 - [part-1/chapter-03.typ note] sibivitam → sibi vitam
@@ -47,6 +69,7 @@
 - [part-2/chapter-03-digression-1.typ note] inunitatem → in unitatem
 - [part-2/chapter-03-digression-1.typ] withthes → with the
 - [part-2/chapter-03-digression-1.typ] Oye → O ye
+- [part-2/chapter-03-digression-2.typ note] Quam vis → Quamvis
 - [part-2/chapter-03-digression-2.typ note] 3 → 2
 - [part-2/chapter-03-digression-2.typ note] 17 → 13
 - [part-2/chapter-03-digression-2.typ note] 12 → 32
@@ -165,7 +188,6 @@
 - Obi → Obj (×3)
 - comliness → comeliness (×3)
 - fullfilling → fulfilling (×3)
-- Confesst → Confess (×2)
 - Ecles → Eccles (×2)
 - Hypostaticall → Hypostatical (×2)
 - Low → law (×2)
@@ -183,10 +205,7 @@
 - fatt → fat (×2)
 - fier → fire (×2)
 - fiesh → flesh (×2)
-- honitas → bonitas (×2)
 - obedientiall → obediential (×2)
-- oeterna → aeterna (×2)
-- significationibns → significationibus (×2)
 - starr → star (×2)
 - thankfullness → thankfulness (×2)
 - Affectitious → Affections
@@ -207,6 +226,7 @@
 - Combe → Comb
 - Commited → Committed
 - Commuinon → Communion
+- Confesst → Confess
 - Conmunion → Communion
 - Corenation → Coronation
 - Coumunion → Communion
@@ -325,6 +345,7 @@
 - hahuit → habuit
 - hid → bid
 - himsefe → himself
+- honitas → bonitas
 - hoth → both
 - hower → hour
 - immprovement → improvement
@@ -342,7 +363,6 @@
 - kindnesy → kindness
 - laied → laid
 - leafeless → leafless
-- lepetitio → repetitio
 - leven → leaven
 - likness → likeness
 - litterall → literal
@@ -358,6 +378,7 @@
 - obedince → obedience
 - obediénce → obedience
 - ocasions → occasions
+- oeterna → aeterna
 - offendors → offenders
 - oftendit → ostendit
 - oppearing → appearing
@@ -394,6 +415,7 @@
 - semetimes → sometimes
 - sett → set
 - severalls → severals
+- significationibns → significationibus
 - sinfullness → sinfulness
 - slultitiam → stultitiam
 - solicirous → solicitous
@@ -404,7 +426,6 @@
 - soveraginty → sovereignty
 - spiry → spirit
 - spoyles → spoils
-- star → Ista
 - strangness → strangeness
 - streitness → straitness
 - stubborness → stubbornness
