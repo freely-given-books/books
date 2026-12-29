@@ -31,7 +31,11 @@
 
 // contents and running-head labels, one per chapter in order (the edition's, not Owen's)
 #metadata[To the Reader] <short>
-#include "chapters/typ/to-the-reader.typ"
+// page fit: a hair smaller, so the preface stands whole on one page (page-fit skill)
+#[
+  #set text(size: 10pt)
+  #include "chapters/typ/to-the-reader.typ"
+]
 
 = Part I: Communion with the Father
 
@@ -42,7 +46,11 @@
 #metadata[Communion with the Father in Love] <short>
 #include "chapters/typ/part-1/chapter-03.typ"
 #metadata[Holding Communion with the Father] <short>
-#include "chapters/typ/part-1/chapter-04.typ"
+// page fit: its spacing set so the chapter falls well on its pages (page-fit skill)
+#[
+  #set text(spacing: 115%, tracking: 0em)
+  #include "chapters/typ/part-1/chapter-04.typ"
+]
 
 = Part II: Communion with the Son
 
@@ -55,26 +63,42 @@
 #metadata[The Excellencies of Christ] <short>
 #include "chapters/typ/part-2/chapter-03-digression-1.typ"
 #metadata[All Wisdom Laid Up in Christ] <short>
-#include "chapters/typ/part-2/chapter-03-digression-2.typ"
+// page fit: its spacing set so the chapter falls well on its pages (page-fit skill)
+#[
+  #set text(spacing: 115%, tracking: 0.01em)
+  #include "chapters/typ/part-2/chapter-03-digression-2.typ"
+]
 #metadata[Christ’s Delight in His Saints] <short>
 #include "chapters/typ/part-2/chapter-04.typ"
 #metadata[Christ Values His Saints] <short>
 #include "chapters/typ/part-2/chapter-05.typ"
 #metadata[Purchased Grace] <short>
-#include "chapters/typ/part-2/chapter-06.typ"
+// page fit: its spacing set so the chapter falls well on its pages (page-fit skill)
+#[
+  #set text(spacing: 110%, tracking: 0em)
+  #include "chapters/typ/part-2/chapter-06.typ"
+]
 #metadata[The Nature of Purchased Grace] <short>
 #include "chapters/typ/part-2/chapter-07.typ"
 #metadata[Acceptation with God] <short>
 #include "chapters/typ/part-2/chapter-08.typ"
 #metadata[Communion with Christ in Holiness] <short>
-#include "chapters/typ/part-2/chapter-09.typ"
+// page fit: its spacing set so the chapter falls well on its pages (page-fit skill)
+#[
+  #set text(spacing: 115%, tracking: 0em)
+  #include "chapters/typ/part-2/chapter-09.typ"
+]
 #metadata[Adoption] <short>
 #include "chapters/typ/part-2/chapter-10.typ"
 
 = Part III: Communion with the Holy Ghost
 
 #metadata[The Comforter Sent] <short>
-#include "chapters/typ/part-3/chapter-01.typ"
+// page fit: its spacing set so the chapter falls well on its pages (page-fit skill)
+#[
+  #set text(spacing: 110%, tracking: 0em)
+  #include "chapters/typ/part-3/chapter-01.typ"
+]
 #metadata[The Actings of the Holy Ghost] <short>
 #include "chapters/typ/part-3/chapter-02.typ"
 #metadata[The Effects of the Comforter] <short>
