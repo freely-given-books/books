@@ -8,7 +8,7 @@ summary = "Augustine's two books on marriage and desire and his four against two
 file = "source/writings-on-original-sin-2-1913.thml.xml"
 description = "Our transcription (CC0) of De nuptiis et concupiscentia and Contra duas epistulas Pelagianorum, ed. Urba and Zycha, CSEL 42 and 60 (Vienna, 1902 and 1913). Method and list: source/SOURCES.md"
 url = "https://archive.org/details/CorpusScriptorumEcclesiasticorumLatinorum42"
-sha256 = "e9deac06c23455c2b41c98863cebccdd0234239e561774049290e6d55f849d53"
+sha256 = "b968bb91c2a1b9404f5ef71e5dd44710275a8984a043ff7be03bddc0aeb4171c"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
