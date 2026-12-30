@@ -1,0 +1,24 @@
+# Release record of The Enchiridion on Faith, Hope, and Love: what this edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, augustine/the-enchiridion/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Augustine's Enchiridion, his handbook on faith, hope, and love, with our own English translation: the Latin of Krabinger's critical edition (1861), typed from the printed page, and a new translation into modern English checked against it, with notes."
+
+[[source]]
+file = "source/enchiridion-1861.thml.xml"
+description = "Our transcription (CC0) of the Enchiridion, ed. J. G. Krabinger (Tuebingen, 1861). Method and list: source/SOURCES.md"
+url = "https://archive.org/details/saureliiaugusti01augugoog"
+sha256 = "a812f8f74408a27714d245ce637b158c64e60b812a6006a091f9d1cbaf069f8d"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The Benedictines' text in Migne, Patrologia Latina 40 (Paris, 1845), compared word by word, and the source of the chapter and section numbers"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_40"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (augustine/the-enchiridion/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+summary = "Our English translation of Augustine's Enchiridion, his handbook on faith, hope, and love, made from the Latin of Krabinger's critical edition (1861) and checked against it section by section, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"

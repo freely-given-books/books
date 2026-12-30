@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/the-enchiridion"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 421
+description = "Augustine's handbook of the Christian faith in his own Latin: Krabinger's critical text of 1861, typed from the printed page."
+paperback = false
+
+["augustine/the-enchiridion/modern"]
+description = "A friend asked Augustine for a small book he could always keep in his hand, holding the whole of the Christian faith. This is it: the Creed explained line by line under faith, the Lord's Prayer under hope, and love, which fulfills them both. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
