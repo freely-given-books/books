@@ -1,0 +1,22 @@
+# Pending edits of augustine/homilies-on-the-songs-of-ascents: see README.md. Found 2 on 2026-12-30 (making the column marks of Augustine's homilies for the commentary site).
+# All one fault: where a word runs over a page or column break, the source has it whole ("cha<pb/>ritatem"), but the build's automatic spacing put a
+# space after the <pb/> (in the TEI: <choice><orig/><reg resp="#auto" type="spacing"> </reg></choice>), and the chapters have it too. When these are
+# applied, take that <choice> out of the TEI as well, and mend the rule in colophon first, or the space comes back.
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/psalm-132.typ"
+current = "te cre dere tali"
+change = "te credere tali"
+why = "one word, printed across the break at the head of col. 1720 of Migne, PL 37; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/psalm-133.typ"
+current = "mundo ver santur"
+change = "mundo versantur"
+why = "one word, printed across the break at the head of col. 1731 of Migne, PL 37; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"

@@ -1,0 +1,301 @@
+# Pending edits of jan-hus/hus-on-simony: see README.md. Found 33 on 2026-12-30 (making the column marks of Augustine's homilies for the commentary site).
+# All one fault: where a word runs over a page or column break, the source has it whole ("cha<pb/>ritatem"), but the build's automatic spacing put a
+# space after the <pb/> (in the TEI: <choice><orig/><reg resp="#auto" type="spacing"> </reg></choice>), and the chapters have it too. When these are
+# applied, take that <choice> out of the TEI as well, and mend the rule in colophon first, or the space comes back.
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-1.typ"
+current = "zapírají. Pro tož horší"
+change = "zapírají. Protož horší"
+why = "one word, printed across the break at the head of p. 6 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-2.typ"
+current = "by Kri stus nebyl"
+change = "by Kristus nebyl"
+why = "one word, printed across the break at the head of p. 9 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-2.typ"
+current = "pochlebenstvím Anti kristovi poslové"
+change = "pochlebenstvím Antikristovi poslové"
+why = "one word, printed across the break at the head of p. 10 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-2.typ"
+current = "mu dá vali"
+change = "mu dávali"
+why = "one word, printed across the break at the head of p. 11 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-2.typ"
+current = "služby ne hodné i"
+change = "služby nehodné i"
+why = "one word, printed across the break at the head of p. 15 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-3.typ"
+current = "synové je ho a"
+change = "synové jeho a"
+why = "one word, printed across the break at the head of p. 27 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-3.typ"
+current = "a Ge lasius papež,"
+change = "a Gelasius papež,"
+why = "one word, printed across the break at the head of p. 28 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-4.typ"
+current = "i oče kává"
+change = "i očekává"
+why = "one word, printed across the break at the head of p. 35 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-4.typ"
+current = "nebylo potupe no"
+change = "nebylo potupeno"
+why = "one word, printed across the break at the head of p. 39 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-5.typ"
+current = "za ne hodného"
+change = "za nehodného"
+why = "one word, printed across the break at the head of p. 47 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-5.typ"
+current = "laikóm, ry tieřóm neb"
+change = "laikóm, rytieřóm neb"
+why = "one word, printed across the break at the head of p. 49 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-5.typ"
+current = "vuóli, svě titi nechtí;"
+change = "vuóli, světiti nechtí;"
+why = "one word, printed across the break at the head of p. 51 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-5.typ"
+current = "jakož po hříchu tak"
+change = "jakož pohříchu tak"
+why = "one word, printed across the break at the head of p. 54 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-5.typ"
+current = "do ro ka drahně"
+change = "do roka drahně"
+why = "one word, printed across the break at the head of p. 57 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-5.typ"
+current = "prosby ne pošla jest.”"
+change = "prosby nepošla jest.”"
+why = "one word, printed across the break at the head of p. 58 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-5.typ"
+current = "třetí odpo věď"
+change = "třetí odpověď"
+why = "one word, printed across the break at the head of p. 59 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-5.typ"
+current = "rozdávali, skrov něji jsúce"
+change = "rozdávali, skrovněji jsúce"
+why = "one word, printed across the break at the head of p. 63 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-5.typ"
+current = "jest pří buzným jeho"
+change = "jest příbuzným jeho"
+why = "one word, printed across the break at the head of p. 64 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-6.typ"
+current = "jako biskup ských"
+change = "jako biskupských"
+why = "one word, printed across the break at the head of p. 69 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-6.typ"
+current = "někaký koblú ček"
+change = "někaký koblúček"
+why = "one word, printed across the break at the head of p. 70 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-6.typ"
+current = "Držme po slušenstvie otce"
+change = "Držme poslušenstvie otce"
+why = "one word, printed across the break at the head of p. 76 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-7.typ"
+current = "i bi řic"
+change = "i biřic"
+why = "one word, printed across the break at the head of p. 87 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-7.typ"
+current = "jiné tě lestné utěšení;"
+change = "jiné tělestné utěšení;"
+why = "one word, printed across the break at the head of p. 92 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-7.typ"
+current = "ktožkolivěk obyče jem hřiech"
+change = "ktožkolivěk obyčejem hřiech"
+why = "one word, printed across the break at the head of p. 93 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-8.typ"
+current = "aneb ne míní"
+change = "aneb nemíní"
+why = "one word, printed across the break at the head of p. 112 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-9.typ"
+current = "lidu bo žiemu"
+change = "lidu božiemu"
+why = "one word, printed across the break at the head of p. 131 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-10.typ"
+current = "tak vo leného"
+change = "tak voleného"
+why = "one word, printed across the break at the head of p. 136 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-10.typ"
+current = "a hřie chové tělestní;"
+change = "a hřiechové tělestní;"
+why = "one word, printed across the break at the head of p. 137 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-10.typ"
+current = "a Barnabá šovi jiné,"
+change = "a Barnabášovi jiné,"
+why = "one word, printed across the break at the head of p. 138 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-10.typ"
+current = "hříchy, kte réž by"
+change = "hříchy, kteréž by"
+why = "one word, printed across the break at the head of p. 143 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-10.typ"
+current = "biskupem najvyš ším všeho"
+change = "biskupem najvyšším všeho"
+why = "one word, printed across the break at the head of p. 144 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-10.typ"
+current = "stálé bu de"
+change = "stálé bude"
+why = "one word, printed across the break at the head of p. 145 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/chapter-10.typ"
+current = "súdce, kte rýž chce"
+change = "súdce, kterýž chce"
+why = "one word, printed across the break at the head of p. 152 of the print; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
