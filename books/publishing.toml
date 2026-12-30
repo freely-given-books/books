@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/writings-on-original-sin-2"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 419
+description = "Augustine's books On Marriage and Desire and Against Two Letters of the Pelagians in his own Latin, the critical text typed from the printed page."
+paperback = false
+
+["augustine/writings-on-original-sin-2/modern"]
+description = "Two works of Augustine on original sin, written about 420. If every child is born needing a Savior, is marriage evil? In On Marriage and Desire he answers that marriage is good and a gift of God, and that the evil in us came from sin. Bishop Julian attacked the first book, and Augustine took up his arguments one after another in a second. Then the bishop of Rome sent him two letters from Julian and his friends, and Augustine answered them in Against Two Letters of the Pelagians, on free choice, the law, baptism and grace. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
