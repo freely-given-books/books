@@ -1,0 +1,26 @@
+name: A mistake in a book
+description: A typo, a dropped word, a wrong Scripture reference, a fault in the layout
+labels: [correction]
+body:
+  - type: input
+    id: book
+    attributes:
+      label: Book and edition
+      description: The title, and which edition (Classic, Modern English, or the language)
+    validations: {required: true}
+  - type: input
+    id: place
+    attributes:
+      label: Where
+      description: Chapter and page, or a few words around it to search for
+    validations: {required: true}
+  - type: textarea
+    id: fault
+    attributes:
+      label: What it says, and what it should say
+    validations: {required: true}
+  - type: input
+    id: evidence
+    attributes:
+      label: How you know
+      description: The early printing, the Bible verse, or simply the sense
