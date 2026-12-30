@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/the-city-of-god-1"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 413
+description = "Books 1 to 5 of Augustine's City of God in his own Latin, the critical text of Dombart typed from the printed page."
+paperback = false
+
+["augustine/the-city-of-god-1/modern"]
+description = "In 410 the Goths took Rome, and many said that it had fallen because its old gods were forsaken for Christ. Augustine answers them in the first five of his twenty-two books. The church's holy places sheltered even the pagans in the sack. Rome had suffered worse disasters while it still worshiped its gods, and those gods never taught it to live well. It was the one true God, not fate and not the gods, who gave Rome its empire. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
