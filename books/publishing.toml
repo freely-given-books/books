@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/on-the-spirit-and-the-letter"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 412
+description = "Augustine's book to Marcellinus on the letter that kills and the Spirit who gives life, in his own Latin: the critical text of 1913, typed from the printed page."
+paperback = false
+
+["augustine/on-the-spirit-and-the-letter/modern"]
+description = "A friend asks Augustine how anyone could live without sin. His answer opens Paul's words, “The letter kills, but the Spirit gives life”: the law tells us what to do, and only the love God pours into our hearts makes us able to do it gladly. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
