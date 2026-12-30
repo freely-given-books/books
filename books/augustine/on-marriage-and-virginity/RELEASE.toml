@@ -8,12 +8,12 @@ summary = "Augustine's works on marriage, virginity, widowhood and continence, w
 file = "source/de-coniugio-et-uirginitate-1900.thml.xml"
 description = "Our transcription (CC0) of De bono coniugali, De sancta uirginitate, De bono uiduitatis and De continentia, ed. Zycha, CSEL 41 (Vienna, 1900). Method and list: source/SOURCES.md"
 url = "https://archive.org/details/sanctiavreliavg01zychgoog"
-sha256 = "b9c7537bc474e2c30d5c2c598a3ba04fa1df2c01cde5069ed1aeb7a3a7da1278"
+sha256 = "328d76470e4d1b3f3d00e40b991ac029eb86352bf62a5ab861315ae2a7e68581"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
-description = "The Benedictines' text in Migne, Patrologia Latina 44 (Paris, 1845), compared by machine word by word"
-url = "https://archive.org/details/patrologiaecursu0044mign"
+description = "The Benedictines' text in Migne, Patrologia Latina 40 (Paris, 1845), compared by machine word by word"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_40"
 
 # The Modern English edition: a paperback and ebook of its own, signed off
 # on its own (augustine/on-marriage-and-virginity/modern/vN: ./fgb release sign BOOK --modern), with
