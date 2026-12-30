@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/the-city-of-god-5"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 426
+description = "Books 19 to 22 of Augustine's City of God in his own Latin, the critical text of Dombart typed from the printed page."
+paperback = false
+
+["augustine/the-city-of-god-5/modern"]
+description = "Where do the two cities end? In the last four books of The City of God Augustine first asks what people live for, and answers that all of them want peace, and that only God can give it for ever. Then he goes through what Scripture says of the last judgment. He writes of the punishment of the lost, and answers those who hope that it will pass. The last book is about the resurrection of the body and the life of the world to come, where God himself will be the reward of his people. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
