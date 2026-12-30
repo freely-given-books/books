@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/the-city-of-god-3"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 418
+description = "Books 11 to 14 of Augustine's City of God in his own Latin, the critical text of Dombart typed from the printed page."
+paperback = false
+
+["augustine/the-city-of-god-3/modern"]
+description = "Where did the two cities come from? In books 11 to 14 of The City of God Augustine goes back to the beginning. God made the world out of nothing and made it good, and time began with it. Some of the angels turned away from him, and nothing caused their evil will but itself. The first man, made upright, turned away too, and death came to us all. Augustine asks what death is, what the body was meant to be, and why our desires no longer obey us. At the end stand the two loves that made two cities. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
