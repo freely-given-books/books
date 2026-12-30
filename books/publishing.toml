@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/on-the-predestination-of-the-saints"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 429
+description = "Augustine's last two books on grace, written to Prosper and Hilary, in his own Latin: the Benedictines' text, typed from the printed page."
+paperback = false
+
+["augustine/on-the-predestination-of-the-saints/modern"]
+description = "Near the end of his life two friends write to Augustine: some Christians in Gaul say that faith begins with us, and that holding on to the end is ours too. He answers with two short books: to begin to believe is a gift of God, and so is persevering to the end. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407

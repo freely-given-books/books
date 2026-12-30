@@ -1,0 +1,24 @@
+# Release record of On the Predestination of the Saints and the Gift of Perseverance: what this edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, augustine/on-the-predestination-of-the-saints/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Augustine's last two books on grace, On the Predestination of the Saints and On the Gift of Perseverance, with our own English translation: the Benedictines' Latin, typed from the printed page, and a new translation into modern English checked against it, with notes."
+
+[[source]]
+file = "source/de-praedestinatione-sanctorum-1845.thml.xml"
+description = "Our transcription (CC0) of De praedestinatione sanctorum and De dono perseverantiae, Patrologia Latina 44-45 (Paris, 1845). Method and list: source/SOURCES.md"
+url = "https://archive.org/details/patrologiaecursu0044mign"
+sha256 = "93be6946d773b5a8daa9ad5a8f164f16997bb3e3a77eaee8b30696fc41f75529"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "Other machine readings of the same volumes, compared word by word"
+url = "https://archive.org/details/patrologiaecursu0045mign"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (augustine/on-the-predestination-of-the-saints/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+summary = "Our English translation of Augustine's On the Predestination of the Saints and On the Gift of Perseverance, made from the Benedictines' Latin and checked against it section by section, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"
