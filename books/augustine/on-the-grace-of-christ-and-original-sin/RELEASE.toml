@@ -1,0 +1,23 @@
+# Release record of On the Grace of Christ and On Original Sin: what this edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, augustine/on-the-grace-of-christ-and-original-sin/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Augustine's two books of 418, On the Grace of Christ and On Original Sin, with our own English translation: the Latin of the Vienna critical edition (1902), typed from the printed page, and a new translation into modern English checked against it, with notes."
+
+[[source]]
+file = "source/de-gratia-christi-1902.thml.xml"
+description = "Our transcription (CC0) of De gratia Christi et de peccato originali, ed. Urba and Zycha, CSEL 42 (Vienna, 1902). Method and list: source/SOURCES.md"
+url = "https://archive.org/details/CorpusScriptorumEcclesiasticorumLatinorum42"
+sha256 = "d37760d2af6dca6b3404d61cef52f0b1f9d7564edd952742d0452d963602f75d"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "Migne, Patrologia Latina 44 (Paris, 1845), and another machine reading of the same print, compared word by word"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (augustine/on-the-grace-of-christ-and-original-sin/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+summary = "Our English translation of Augustine's On the Grace of Christ and On Original Sin, made from the Latin of the Vienna critical edition (1902) and checked against it section by section, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"

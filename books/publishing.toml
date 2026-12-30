@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/on-the-grace-of-christ-and-original-sin"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 418
+description = "Augustine's two books of 418 against Pelagius and Caelestius, on the grace of Christ and on original sin, in his own Latin: the text of the Vienna critical edition, typed from the printed page."
+paperback = false
+
+["augustine/on-the-grace-of-christ-and-original-sin/modern"]
+description = "Pelagius said he believed in grace. But what did he mean by the word? In 418, just after he was condemned, three friends who had met him asked Augustine, and he answered with two short books. In the first he takes Pelagius's own sentences apart: is grace only free will, the law and good teaching, or does God himself work within us, so that we will and do what is good? In the second he asks why Christ came for infants too. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
