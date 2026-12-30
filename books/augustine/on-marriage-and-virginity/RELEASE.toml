@@ -1,0 +1,24 @@
+# Release record of On Marriage and Virginity: what this edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, augustine/on-marriage-and-virginity/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Augustine's works on marriage, virginity, widowhood and continence, with our own English translation: the Latin of the Vienna critical edition (1900), typed from the printed page, and a new translation into modern English checked against it, with notes."
+
+[[source]]
+file = "source/de-coniugio-et-uirginitate-1900.thml.xml"
+description = "Our transcription (CC0) of De bono coniugali, De sancta uirginitate, De bono uiduitatis and De continentia, ed. Zycha, CSEL 41 (Vienna, 1900). Method and list: source/SOURCES.md"
+url = "https://archive.org/details/sanctiavreliavg01zychgoog"
+sha256 = "b9c7537bc474e2c30d5c2c598a3ba04fa1df2c01cde5069ed1aeb7a3a7da1278"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The Benedictines' text in Migne, Patrologia Latina 44 (Paris, 1845), compared by machine word by word"
+url = "https://archive.org/details/patrologiaecursu0044mign"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (augustine/on-marriage-and-virginity/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+summary = "Our English translation of Augustine's works on marriage, virginity, widowhood and continence, made from the Latin of the Vienna critical edition (1900) and checked against it section by section, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"

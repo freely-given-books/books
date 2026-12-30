@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/on-marriage-and-virginity"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 401
+description = "Augustine's books on the good of marriage, holy virginity, the good of widowhood and continence in his own Latin, the critical text typed from the printed page."
+paperback = false
+
+["augustine/on-marriage-and-virginity/modern"]
+description = "Is marriage good, or only less evil than the alternative? Around the year 400 some teachers said that marriage and virginity were equal, and others defended virginity by running marriage down. Augustine does neither. In The Good of Marriage he shows what is good in it: children, faithfulness and the sacred bond. In Holy Virginity he praises the greater gift, and warns that without humility it is worth nothing. The Good of Widowhood is a letter to a Christian widow, and On Continence asks where the strength to master our desires comes from. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
