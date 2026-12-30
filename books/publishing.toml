@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["tertullian/the-apology"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 197
+description = "Tertullian's defense of the Christians, written at Carthage in 197 to the governors of the Roman empire, in his own Latin: Waltzing's critical text of 1919, typed from the printed page."
+paperback = false
+
+["tertullian/the-apology/modern"]
+description = "In 197 Christians could be put to death for the name alone. Tertullian of Carthage, trained in the law and gifted with the sharpest pen of the early church, wrote to the governors who judged them: What is our crime? He takes up the rumors one by one, turns them against the accusers, laughs at the gods, and shows what Christians believe, how they meet, pray and share, and why killing them only makes them more. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
