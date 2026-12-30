@@ -1,0 +1,23 @@
+# Release record of Writings on Grace, Volume Two: what this edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, augustine/writings-on-grace-2/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Three of Augustine's books on Pelagius and grace, with our own English translation: the Latin of the Vienna critical edition (1902), typed from the printed page, and a new translation into modern English checked against it, with notes."
+
+[[source]]
+file = "source/writings-on-grace-2-1902.thml.xml"
+description = "Our transcription (CC0) of De gestis Pelagii and De gratia Christi et de peccato originali, ed. Urba and Zycha, CSEL 42 (Vienna, 1902). Method and list: source/SOURCES.md"
+url = "https://archive.org/details/CorpusScriptorumEcclesiasticorumLatinorum42"
+sha256 = "6868f65030fc042279cde0482791a51a6c13858ef42d80111c63e020c6c63e31"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "Migne, Patrologia Latina 44 (Paris, 1845), and another machine reading of the same print, compared word by word"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (augustine/writings-on-grace-2/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+summary = "Our English translation of three of Augustine's books on Pelagius and grace, made from the Latin of the Vienna critical edition (1902) and checked against it section by section, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"
