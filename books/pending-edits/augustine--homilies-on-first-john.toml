@@ -1,0 +1,220 @@
+# Pending edits of augustine/homilies-on-first-john: see README.md. Found 24 on 2026-12-30 (making the column marks of Augustine's homilies for the commentary site).
+# All one fault: where a word runs over a page or column break, the source has it whole ("cha<pb/>ritatem"), but the build's automatic spacing put a
+# space after the <pb/> (in the TEI: <choice><orig/><reg resp="#auto" type="spacing"> </reg></choice>), and the chapters have it too. When these are
+# applied, take that <choice> out of the TEI as well, and mend the rule in colophon first, or the space comes back.
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-1.typ"
+current = "nondum esse tis perfecti:"
+change = "nondum essetis perfecti:"
+why = "one word, printed across the break at the head of col. 1986 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-1.typ"
+current = "et dæmo niorum"
+change = "et dæmoniorum"
+why = "one word, printed across the break at the head of col. 1988 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-2.typ"
+current = "sunt pagi næ"
+change = "sunt paginæ"
+why = "one word, printed across the break at the head of col. 1990 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-2.typ"
+current = "ejus; ta bernaculum ejus,"
+change = "ejus; tabernaculum ejus,"
+why = "one word, printed across the break at the head of col. 1992 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-2.typ"
+current = "non op pressor"
+change = "non oppressor"
+why = "one word, printed across the break at the head of col. 1995 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-3.typ"
+current = "quia ne gatio non"
+change = "quia negatio non"
+why = "one word, printed across the break at the head of col. 2002 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-3.typ"
+current = "sis, fo ris sis,"
+change = "sis, foris sis,"
+why = "one word, printed across the break at the head of col. 2003 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-3.typ"
+current = "vos se ducat ad"
+change = "vos seducat ad"
+why = "one word, printed across the break at the head of col. 2004 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-4.typ"
+current = "Deum: aman do quod"
+change = "Deum: amando quod"
+why = "one word, printed across the break at the head of col. 2008 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-4.typ"
+current = "capax effice ris"
+change = "capax efficeris"
+why = "one word, printed across the break at the head of col. 2009 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-5.typ"
+current = "contra cha ritatem et"
+change = "contra charitatem et"
+why = "one word, printed across the break at the head of col. 2014 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-6.typ"
+current = "ad testi monium conscientiæ."
+change = "ad testimonium conscientiæ."
+why = "one word, printed across the break at the head of col. 2020 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-6.typ"
+current = "ut vi deamini ab"
+change = "ut videamini ab"
+why = "one word, printed across the break at the head of col. 2021 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-6.typ"
+current = "ire permitte rentur in"
+change = "ire permitterentur in"
+why = "one word, printed across the break at the head of col. 2024 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-6.typ"
+current = "ille con gregavit"
+change = "ille congregavit"
+why = "one word, printed across the break at the head of col. 2029 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-7.typ"
+current = "Sed quemad modum si"
+change = "Sed quemadmodum si"
+why = "one word, printed across the break at the head of col. 2034 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-8.typ"
+current = "Opera mise ricordiæ"
+change = "Opera misericordiæ"
+why = "one word, printed across the break at the head of col. 2036 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-9.typ"
+current = "quo cognosca mus eum,"
+change = "quo cognoscamus eum,"
+why = "one word, printed across the break at the head of col. 2046 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-9.typ"
+current = "duas lin guas"
+change = "duas linguas"
+why = "one word, printed across the break at the head of col. 2049 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-9.typ"
+current = "illam incommu tabilem substantiam;"
+change = "illam incommutabilem substantiam;"
+why = "one word, printed across the break at the head of col. 2053 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-10.typ"
+current = "ex or dine videamus."
+change = "ex ordine videamus."
+why = "one word, printed across the break at the head of col. 2054 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-10.typ"
+current = "non dili gis"
+change = "non diligis"
+why = "one word, printed across the break at the head of col. 2056 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-10.typ"
+current = "debilitatur, fri vola"
+change = "debilitatur, frivola"
+why = "one word, printed across the break at the head of col. 2058 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/homily-10.typ"
+current = "quia dele ctationes sunt?"
+change = "quia delectationes sunt?"
+why = "one word, printed across the break at the head of col. 2059 of Migne, PL 35; the space was put in by our build"
+found = 2026-12-30
+source = "the page marks made for the commentary site"
