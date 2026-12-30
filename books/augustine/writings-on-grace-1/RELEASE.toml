@@ -1,0 +1,24 @@
+# Release record of Writings on Grace, Volume One: what this edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, augustine/writings-on-grace-1/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Three of Augustine's books on grace, with our own English translation: the Latin of the Vienna critical edition (1902 and 1913), typed from the printed page, and a new translation into modern English checked against it, with notes."
+
+[[source]]
+file = "source/writings-on-grace-1-1913.thml.xml"
+description = "Our transcription (CC0) of three books of Augustine on grace, ed. Urba and Zycha, CSEL 60 and 42 (Vienna, 1913 and 1902). Method and list: source/SOURCES.md"
+url = "https://archive.org/details/corpusscriptorum60auguuoft"
+sha256 = "86a734409f4b584c9323adbba33601caa4bb3830109e159f7192a3255812495a"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The Benedictines' text in Migne, Patrologia Latina 44 (Paris, 1845), compared by machine word by word"
+url = "https://archive.org/details/patrologiaecursu0044mign"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (augustine/writings-on-grace-1/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+summary = "Our English translation of three of Augustine's books on grace, made from the Latin of the Vienna critical edition and checked against it section by section, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"
