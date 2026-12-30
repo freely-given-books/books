@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/writings-on-original-sin-1"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 412
+description = "Augustine's books On the Merits and Forgiveness of Sins and On the Soul and Its Origin in his own Latin, the critical text typed from the printed page."
+paperback = false
+
+["augustine/writings-on-original-sin-1/modern"]
+description = "Two works of Augustine on original sin. On the Merits and Forgiveness of Sins (412) was his first answer to the followers of Pelagius. Why are little children baptized, if they have done no wrong? Can anyone in this life be without sin? What passed from Adam to us all? In On the Soul and Its Origin a clever young man has written against him, and Augustine patiently answers him. Does the soul come from our parents, or does God make each one new? Augustine confesses that he does not know, and shows why it is safer to say so. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
