@@ -1,0 +1,23 @@
+# Release record of The Commonitory: what this edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, vincent-of-lerins/the-commonitory/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Vincent of Lérins's Commonitory, on how to tell the catholic faith from heresy, with our own English translation: the Latin of Moxon's critical edition (1915), typed from the printed page, and a new translation into modern English checked against it, with notes."
+
+[[source]]
+file = "source/commonitorium-1915.thml.xml"
+description = "Our transcription (CC0) of the Commonitorium, ed. R. S. Moxon (Cambridge, 1915). Method and list: source/SOURCES.md"
+url = "https://archive.org/details/commonitoriumofv00vinc"
+sha256 = "b280815c752ef85f6ae994619d3829bcd073294a210235c8bf5123454456892f"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "Other machine readings of the same print, compared word by word"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (vincent-of-lerins/the-commonitory/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+summary = "Our English translation of Vincent of Lérins's Commonitory, made from the Latin of Moxon's critical edition (1915) and checked against it paragraph by paragraph, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"
