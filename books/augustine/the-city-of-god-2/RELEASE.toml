@@ -8,7 +8,7 @@ summary = "Books 6 to 10 of Augustine's City of God, with our own English transl
 file = "source/de-civitate-dei-2-teubner.thml.xml"
 description = "Our transcription (CC0) of De civitate Dei, books 6 to 10, ed. B. Dombart, 3rd ed. (Leipzig, 1905-1908). Method and list: source/SOURCES.md"
 url = "https://archive.org/details/decivitatedeilib01augu"
-sha256 = "a955ee314869dfdadbbeaf278a5a7840ae5c1ee387cd91b2922dbe8cffb16cb1"
+sha256 = "2cfaa56f5d1b20e96e2d73d36a3e41dbfcd0d480cb54f40e039d5bdfecf7297a"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]

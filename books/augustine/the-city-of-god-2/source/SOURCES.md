@@ -5,7 +5,7 @@ PDF, not printed for sale); our English translation is the Modern.
 
 ## Base
 
-Bernhard Dombart's critical edition, third edition, two volumes (Leipzig: Teubner, 1908 and 1905), vol. I, pp. 242-459. Public domain. The fourth edition (Dombart and
+Bernhard Dombart's critical edition, third edition, two volumes (Leipzig: Teubner, 1908 and 1905), vol. I, pp. 242-460. Public domain. The fourth edition (Dombart and
 Kalb, 1928-1929) and its reprint in Corpus Christianorum 47-48 (1955) were not used.
 Scans: https://archive.org/details/decivitatedeilib01augu ; https://archive.org/details/sanctiaureliiau11augugoog .
 
