@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/confessions"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 400
+description = "Augustine's Confessions in his own Latin, all thirteen books: Knöll's critical text of 1896, typed from the printed page and corrected from the manuscripts."
+paperback = false
+
+["augustine/confessions/modern"]
+description = "Augustine tells God, and lets us hear, how God found him: the stolen pears, the years among the Manichaeans, his mother's tears, the garden at Milan. All thirteen books, newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
