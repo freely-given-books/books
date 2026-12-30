@@ -8,7 +8,7 @@ summary = "Augustine's last two books on grace, On the Predestination of the Sai
 file = "source/de-praedestinatione-sanctorum-1845.thml.xml"
 description = "Our transcription (CC0) of De praedestinatione sanctorum and De dono perseverantiae, Patrologia Latina 44-45 (Paris, 1845). Method and list: source/SOURCES.md"
 url = "https://archive.org/details/patrologiaecursu0044mign"
-sha256 = "93be6946d773b5a8daa9ad5a8f164f16997bb3e3a77eaee8b30696fc41f75529"
+sha256 = "168557df4a8ab372ca5393e1b105020aa86a0b06abc571dce3a00b4ec802646c"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
