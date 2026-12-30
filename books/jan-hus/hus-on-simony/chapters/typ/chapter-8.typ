@@ -20,7 +20,7 @@ Prozřiž, ktož chceš žádati kněžství neb biskupství, viziž, aby najprv
 
 === \[D\]
 
-Z těch řečí muóžem znamenati, že nejisté a strašlivé jest člověku světskému, kniežeti, pánu neb jinému, také i duchovniemu míti podací k biskupství, faře neb k oltáři, aneb k jiné almužně: proto že nedá-li hodnějšímu, a moha ho míti, aneb ne míní-li, aby dal hodnějšímu v domnění úmyslem pravým, tehdy těžce bude hřiechem poražen, a nebude před bohem hoden, aby to podání držel, jedné ač by se snažně pokál; a dá-li méně zpósobnému vědomě pro penieze, pro dary, pro službu tělestnú, pro přízeň světskú, pro krev neb pro příbuznost, pro pochlebenstvie neb pro prosbu lidskú, běda jemu s tím podacím! Aj pro ty příčiny jest velmi strašlivé míti které podacie.
+Z těch řečí muóžem znamenati, že nejisté a strašlivé jest člověku světskému, kniežeti, pánu neb jinému, také i duchovniemu míti podací k biskupství, faře neb k oltáři, aneb k jiné almužně: proto že nedá-li hodnějšímu, a moha ho míti, aneb nemíní-li, aby dal hodnějšímu v domnění úmyslem pravým, tehdy těžce bude hřiechem poražen, a nebude před bohem hoden, aby to podání držel, jedné ač by se snažně pokál; a dá-li méně zpósobnému vědomě pro penieze, pro dary, pro službu tělestnú, pro přízeň světskú, pro krev neb pro příbuznost, pro pochlebenstvie neb pro prosbu lidskú, běda jemu s tím podacím! Aj pro ty příčiny jest velmi strašlivé míti které podacie.
 
 A věz, že podacie není kostel, ani oltář, ani která věc tělestná, ale jest moc duchovní, kterúžto moc maje pán, muóž a má opatřiti, aby prvé daná almužna k chvále božie dobře stála. Protož podací latině slove patronus, t. otec neb obrance; neb jako věrný otec má býti pilen, aby v duchovenství kostel, oltář, kapla neb daná almužna dobře stála.
 
