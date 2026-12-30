@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/enchiridion-and-other-books-on-the-faith"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 421
+description = "Four books in which Augustine teaches the faith simply, in his own Latin, typed from the printed page: the Enchiridion, On Catechizing Beginners, On Faith and the Creed, and On Faith in Things Unseen."
+paperback = false
+
+["augustine/enchiridion-and-other-books-on-the-faith/modern"]
+description = "Four books in which Augustine teaches the faith simply. The Enchiridion is the handbook a friend asked him for, the whole of the faith under faith, hope, and love. On Catechizing Beginners helps a tired deacon who thinks he teaches badly, and gives him two addresses to use. On Faith and the Creed explains the Creed line by line. On Faith in Things Unseen answers people who will believe only what they see. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
