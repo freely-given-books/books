@@ -7,5 +7,5 @@
     If wisdom is God, through whom all things were made, as divine authority and truth have shown, then the true philosopher is a lover of God.
   ],
   epigraph-source: [Book Eight, chapter 1],
-  pages: 200,
+  pages: 276,
 )
