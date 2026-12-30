@@ -8,7 +8,9 @@
 // the press's name as outline drawings, the diamonds drawn, the smallest type 9pt.
 #let ground = rgb("#B4CDD9")
 
-#plate-cover(
+// edition: the Modern English edition's label; its back quotes the Modern's own words (cover-modern.typ)
+#let cover(edition: none, back: none) = plate-cover(
+  edition: edition,
   plate: read("art/plate.jpg", encoding: none),
   plate-at: (dx: 0.2in, dy: 2.82in, width: 5.1in, height: 3.4in),
   ground: ground, front-ground: ground,
@@ -24,6 +26,8 @@
     back: image("art/press-name-back.svg", height: 4.55pt)),
   drawn-diamonds: true,
   // the back: the verse as Owen prints it, then his own words on the shade, from the same section
-  epigraph: [As the apple-tree among the trees of the wood, so is my beloved among the sons, I sat down under his shadow with great delight and his fruit was sweet to my taste.#v(0.2in)#text(style: "normal")[Who can express the joy of a soul safe shadowed from wrath, under the covert of the righteousness of the Lord Jesus?]],
+  epigraph: if back != none { back } else { [As the apple-tree among the trees of the wood, so is my beloved among the sons, I sat down under his shadow with great delight and his fruit was sweet to my taste.#v(0.2in)#text(style: "normal")[Who can express the joy of a soul safe shadowed from wrath, under the covert of the righteousness of the Lord Jesus?]] },
   epigraph-source: text(size: 9pt)[Part II, Chapter I],
 )
+
+#cover()
