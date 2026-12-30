@@ -91,6 +91,7 @@ books/thomas-watson/a-divine-cordial/*.epub
 
 # a plate cover's ground pass (colophon fgb.cover_ground), rebuilt with every cover
 books/*/*/.cover*-ground.png
+translations/*/*/*/.cover*-ground.png
 books/richard-sibbes/the-bruised-reed/*.pdf
 books/richard-sibbes/the-bruised-reed/*.epub
 books/jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god/*.pdf
@@ -106,3 +107,14 @@ books/john-wyclif/wyclif-on-simony/*.pdf
 books/john-wyclif/wyclif-on-simony/*.epub
 books/jan-hus/hus-on-simony/*.pdf
 books/jan-hus/hus-on-simony/*.epub
+
+books/apostolic-fathers/the-apostolic-fathers/*.pdf
+books/apostolic-fathers/the-apostolic-fathers/*.epub
+
+books/gregory-the-great/the-pastoral-rule/*.pdf
+books/gregory-the-great/the-pastoral-rule/*.epub
+
+books/gregory-the-great/on-simony/*.pdf
+books/gregory-the-great/on-simony/*.epub
+books/augustine/homilies-on-first-john/*.pdf
+books/augustine/homilies-on-first-john/*.epub

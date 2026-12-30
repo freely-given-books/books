@@ -272,6 +272,8 @@ second witness) is not under the ceiling: spend what a quality text needs and re
   `plate:` (the two-pass opaque ground), `art:` takes only opaque images, colours mix with
   `color.mix`, never alpha; the built cover PDF has no `/SMask`, no `/ca` below 1, no transparency
   group (the editor, 2026-12-01). Simon Magus's released cover is left as it is (2026-11-15);
+- the early church fathers share one design, `scripts/fathers_cover.typ`: the band's colour tells the group
+  (D-135, 2026-12-28);
 - a Modern English cover is the Classic's with the "MODERN ENGLISH" label and spine mark, and its
   back quotes the Modern wording of the same passage (the editor, 2026-11-29, Keach).
 
@@ -309,6 +311,10 @@ editor, 2026-12-13, card #273, Wyclif *On Simony*; Hus *On Simony* follows the s
    - A word, tense or image the author builds on is kept, in the verse and in his comment alike.
    - A variant reading or a correction of the printed Latin is never followed without a note; plain
      misprints are corrected and listed.
+   - **Which Latin (the editor, 2026-12-28, D-137, D-138):** where the *Monumenta Germaniae Historica*
+     (MGH) has edited the work, or the Vienna edition of the Latin fathers (CSEL) has it in a volume in
+     the public domain, that text comes before Migne's *Patrologia Latina* (PL). Migne is the text where
+     neither has the work, and a witness beside them where one does.
 
    Method and examples: the `latin-translation` skill.
 3. **The editors' notes of the base edition are kept** (the 1898 Wyclif side-notes, Novotný's notes

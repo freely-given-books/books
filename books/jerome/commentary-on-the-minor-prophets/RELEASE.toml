@@ -1,0 +1,83 @@
+# Release record of Commentary on the Minor Prophets: a print set made from its masters
+# (volume.toml texts). ./fgb release checks it; the editor signs a version
+# off with a signed tag, jerome/commentary-on-the-minor-prophets/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the set, its source.
+summary = "Jerome's commentaries on the twelve Minor Prophets, in two paperback volumes: a new English translation from the Latin of Migne's Patrologia Latina, volume 25 (1865), with notes and an index of Scripture."
+
+# Notes set a page from their marker or broken over a page that the editor
+# accepts, each by its message:
+accepted_print = [
+  "commentary-on-the-minor-prophets-vol-1.pdf: a footnote is set on page 177, its marker on page 178",
+  "commentary-on-the-minor-prophets-vol-1.pdf: a footnote is set on page 284, its marker on page 285",
+  "commentary-on-the-minor-prophets-vol-1.pdf: a footnote is set on page 319, its marker on page 320",
+  "commentary-on-the-minor-prophets-vol-1.pdf: a footnote is set on page 446, its marker on page 447",
+  "commentary-on-the-minor-prophets-vol-2.pdf: a footnote is broken over from page 91 to page 92",
+  "commentary-on-the-minor-prophets-vol-2.pdf: a footnote is set on page 143, its marker on page 144",
+  "commentary-on-the-minor-prophets-vol-2.pdf: a footnote is set on page 154, its marker on page 155",
+  "commentary-on-the-minor-prophets-vol-2.pdf: a footnote is set on page 306, its marker on page 307",
+  "commentary-on-the-minor-prophets-vol-2.pdf: a footnote is set on page 365, its marker on page 366",
+]
+
+# The transcriptions this set is made from, written by
+# ./fgb release record jerome/commentary-on-the-minor-prophets from the masters' folders.
+
+[[source]]
+file = "../commentaries/hosea/source/hosea.tei.xml"
+description = "Commentary on Hosea; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 815-946, with a new English translation, for Common Weal Press"
+sha256 = "a96e9fd1b63f2cfbe954da198709573ffced3b49f39c759bec71d2991c40d8ed"
+
+[[source]]
+file = "../commentaries/joel/source/joel.tei.xml"
+description = "Commentary on Joel; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 947-988, with a new English translation, for Common Weal Press"
+sha256 = "8e01e2c2d6ee3895129ee66075c54890172d16411de17f816cf0b14e7db06ac7"
+
+[[source]]
+file = "../commentaries/amos/source/amos.tei.xml"
+description = "Commentary on Amos; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 989-1096, with a new English translation, for Common Weal Press"
+sha256 = "09dba2d9496998a441738ee889f2cc3264121021d9bdac61d1c632159adea120"
+
+[[source]]
+file = "../commentaries/obadiah/source/obadiah.tei.xml"
+description = "Commentary on Obadiah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1097-1118, with a new English translation, for Common Weal Press"
+sha256 = "4aede880edf455875fa92fb0c56e7db511e16cab8797db242f928f8f3d4cee62"
+
+[[source]]
+file = "../commentaries/jonah/source/jonah.tei.xml"
+description = "Commentary on Jonah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1117-1152, with a new English translation, for Common Weal Press"
+sha256 = "bf0bec5688e2821c619290e692b1ded76c1ffb88b77a62594bd13a91b5180e61"
+
+[[source]]
+file = "../commentaries/micah/source/micah.tei.xml"
+description = "Commentary on Micah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1151-1230, with a new English translation, for Common Weal Press"
+sha256 = "eef5646c2852994468840d63a119b28ab3aabc49b16e8ce4a27efc871bf07c20"
+
+[[source]]
+file = "../commentaries/nahum/source/nahum.tei.xml"
+description = "Commentary on Nahum; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1231-1272, with a new English translation, for Common Weal Press"
+sha256 = "a06b8e03153eb8d78d0a2d063021cda1ae63fa44bd4dfb7568e0f34354c18b95"
+
+[[source]]
+file = "../commentaries/habakkuk/source/habakkuk.tei.xml"
+description = "Commentary on Habakkuk; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1273-1338, with a new English translation, for Common Weal Press"
+sha256 = "1b7081cd5f6481464af41c44b15eaff59112d9aa7ed41309111a809567444381"
+
+[[source]]
+file = "../commentaries/zephaniah/source/zephaniah.tei.xml"
+description = "Commentary on Zephaniah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1337-1388, with a new English translation, for Common Weal Press"
+sha256 = "719e02fd7472002fb8ae596a2e6473602da1174ddea4bd8d3456c519fdc05c9a"
+
+[[source]]
+file = "../commentaries/haggai/source/haggai.tei.xml"
+description = "Commentary on Haggai; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1387-1416, with a new English translation, for Common Weal Press"
+sha256 = "e66618c3e973873392db11af5652eafb7fa07d45c74c4af6ce33d81be47a122d"
+
+[[source]]
+file = "../commentaries/zechariah/source/zechariah.tei.xml"
+description = "Commentary on Zechariah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1415-1542, with a new English translation, for Common Weal Press"
+sha256 = "f338a21a4a04a56a34ca2b4e339033d98f24661608269eef776306357520dca6"
+
+[[source]]
+file = "../commentaries/malachi/source/malachi.tei.xml"
+description = "Commentary on Malachi; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1541-1578, with a new English translation, for Common Weal Press"
+sha256 = "b6c638015f6e96805da9d7e85475d65c9d23487b24c57116d2c13b6443737125"

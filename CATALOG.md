@@ -1,4 +1,4 @@
-# Freely Given Books: release 2026.12.26
+# Freely Given Books: release 2026.12.29
 
 Get it: `git clone --recursive -b stable https://github.com/freely-given-books/books.git`, then `./fgb build`.
 
@@ -22,20 +22,33 @@ git diff --stat <author>/<book>/vN stable -- books/<author>/<book>   # that edit
 sha256sum -c SHA256SUMS                                         # the downloads
 ```
 
-Built with colophon 0.89.0.
+Built with colophon 0.95.0.
 
 | Book | Author | Edition | Version | Signed off |
 | --- | --- | --- | --- | --- |
 | [The 1689 Baptist Confession of Faith: With Catechisms](#the-1689-baptist-confession-of-faith-with-catechisms) | Particular Baptist Churches | Classic | v2 | 2026-11-18 |
-| [The Anatomy of Simon Magus](#the-anatomy-of-simon-magus) | Anonymous | Classic | v7 | 2026-11-03 |
+| [The Anatomy of Simon Magus](#the-anatomy-of-simon-magus) | Anonymous | Classic | v7.1 (between Lulu revisions) | 2026-12-29 |
+| [The Apostolic Fathers](#the-apostolic-fathers) | Clement, Ignatius, Polycarp, and Others | Classic | v1 | 2026-12-29 |
+| [The Apostolic Fathers (Modern English)](#the-apostolic-fathers-modern-english) | Clement, Ignatius, Polycarp, and Others | Modern English | v1 | 2026-12-29 |
+| [Against the Heathen and On the Incarnation](#against-the-heathen-and-on-the-incarnation) | Athanasius | Classic | v1 | 2026-12-29 |
+| [Against the Heathen and On the Incarnation (Modern English)](#against-the-heathen-and-on-the-incarnation-modern-english) | Athanasius | Modern English | v1 | 2026-12-29 |
+| [Homilies on First John](#homilies-on-first-john) | Augustine | Classic | v1 | 2026-12-29 |
+| [Homilies on First John (Modern English)](#homilies-on-first-john-modern-english) | Augustine | Modern English | v1 | 2026-12-29 |
+| [Homilies on the Songs of Ascents](#homilies-on-the-songs-of-ascents) | Augustine | Classic | v1 | 2026-12-29 |
+| [Homilies on the Songs of Ascents (Modern English)](#homilies-on-the-songs-of-ascents-modern-english) | Augustine | Modern English | v1 | 2026-12-29 |
 | [The Gospel Minister’s Maintenance Vindicated](#the-gospel-ministers-maintenance-vindicated) | Benjamin Keach | Classic | v1 | 2026-12-05 |
 | [The Gospel Minister’s Maintenance Vindicated (Modern English)](#the-gospel-ministers-maintenance-vindicated-modern-english) | Benjamin Keach | Modern English | v1 | 2026-12-05 |
 | [All of Grace](#all-of-grace) | Charles Spurgeon | Classic | v17 | 2026-11-18 |
 | [All of Grace (Modern English)](#all-of-grace-modern-english) | Charles Spurgeon | Modern English | v2 | 2026-11-22 |
 | [Morning and Evening](#morning-and-evening) | Charles Spurgeon | Classic | v1 | 2026-12-07 |
 | [Morning and Evening](#morning-and-evening) | Charles Spurgeon | Modern English | v1.1 (between Lulu revisions) | 2026-12-12 |
+| [On Simony](#on-simony) | Gregory the Great | Classic | v1 | 2026-12-29 |
+| [On Simony (Modern English)](#on-simony-modern-english) | Gregory the Great | Modern English | v1 | 2026-12-29 |
+| [The Pastoral Rule](#the-pastoral-rule) | Gregory the Great | Classic | v1 | 2026-12-29 |
+| [The Pastoral Rule (Modern English)](#the-pastoral-rule-modern-english) | Gregory the Great | Modern English | v1 | 2026-12-29 |
 | [On Simony](#on-simony) | Jan Hus | Classic | v1 | 2026-12-18 |
 | [On Simony (Modern English)](#on-simony-modern-english) | Jan Hus | Modern English | v1 | 2026-12-18 |
+| [Commentary on the Minor Prophets](#commentary-on-the-minor-prophets) | Jerome | Classic | v1 | 2026-12-29 |
 | [Grace Abounding to the Chief of Sinners](#grace-abounding-to-the-chief-of-sinners) | John Bunyan | Classic | v3.1 (between Lulu revisions) | 2026-12-11 |
 | [Grace Abounding to the Chief of Sinners (Modern English)](#grace-abounding-to-the-chief-of-sinners-modern-english) | John Bunyan | Modern English | v2 | 2026-11-22 |
 | [The Pilgrim's Progress](#the-pilgrims-progress) | John Bunyan | Classic | v17 | 2026-11-27 |
@@ -44,12 +57,14 @@ Built with colophon 0.89.0.
 | [The Resurrection of the Dead and Eternal Judgment (Modern English)](#the-resurrection-of-the-dead-and-eternal-judgment-modern-english) | John Bunyan | Modern English | v1 | 2026-12-05 |
 | [Questions about the Nature and Perpetuity of the Seventh-Day Sabbath](#questions-about-the-nature-and-perpetuity-of-the-seventh-day-sabbath) | John Bunyan | Classic | v1 | 2026-12-11 |
 | [Questions about the Nature and Perpetuity of the Seventh-Day Sabbath (Modern English)](#questions-about-the-nature-and-perpetuity-of-the-seventh-day-sabbath-modern-english) | John Bunyan | Modern English | v1 | 2026-12-11 |
-| [Institutes of the Christian Religion](#institutes-of-the-christian-religion) | John Calvin | Classic | v1.2 (between Lulu revisions) | 2026-12-05 |
-| [Institutes of the Christian Religion (Modern English)](#institutes-of-the-christian-religion-modern-english) | John Calvin | Modern English | v1 | 2026-12-05 |
+| [Institutes of the Christian Religion](#institutes-of-the-christian-religion) | John Calvin | Classic | v2 | 2026-12-29 |
+| [Institutes of the Christian Religion (Modern English)](#institutes-of-the-christian-religion-modern-english) | John Calvin | Modern English | v2 | 2026-12-29 |
 | [Exposition of the New Testament](#exposition-of-the-new-testament) | John Gill | Classic | v1 | 2026-12-26 |
 | [Exposition of the Old Testament](#exposition-of-the-old-testament) | John Gill | Classic | v1 | 2026-12-26 |
 | [A Day of Sacred Rest](#a-day-of-sacred-rest) | John Owen | Classic | v1 | 2026-12-11 |
 | [A Day of Sacred Rest (Modern English)](#a-day-of-sacred-rest-modern-english) | John Owen | Modern English | v1 | 2026-12-11 |
+| [Communion with God](#communion-with-god) | John Owen | Classic | v1 | 2026-12-29 |
+| [Communion with God (Modern English)](#communion-with-god-modern-english) | John Owen | Modern English | v1 | 2026-12-29 |
 | [Indwelling Sin](#indwelling-sin) | John Owen | Classic | v3.1 (between Lulu revisions) | 2026-12-11 |
 | [Indwelling Sin (Modern English)](#indwelling-sin-modern-english) | John Owen | Modern English | v1 | 2026-11-22 |
 | [Of Temptation](#of-temptation) | John Owen | Classic | v3.1 (between Lulu revisions) | 2026-12-11 |
@@ -122,12 +137,13 @@ Fidelity to the source (counted from the TEI's record of every decision; ./fgb c
 The 1700 printing in modern spelling and grammar, with translations of the Latin, a foreword and an abbreviations guide; two slips of the author's corrected (Jehu the Seer, Apollos).
 
 - folder: `books/anonymous/the-anatomy-of-simon-magus`
-- version v7: tag `anonymous/the-anatomy-of-simon-magus/v7`, signed off 2026-11-03 by Courtney
+- version v7.1: tag `anonymous/the-anatomy-of-simon-magus/v7.1`, signed off 2026-12-29 by Courtney
 - template: fgbooks 0.14.0
 - print: Lulu revision 7 of this paperback
-- changed since this sign-off and not signed off again: this release carries the signed version, built from its tag
+- a point version: an improved ebook after Lulu revision 7; the print PDFs are that revision's (v7, built from its tag)
+- sign-off note: Print: changed since v7 (cover.pdf: 1 page(s) differ: 1); not a Lulu revision.
 - source: EEBO-TCP A25330: The Anatomy of Simon Magus, or, The Sin of Simony Laid Open (London, Charles Brome, 1700) <https://github.com/textcreationpartnership/A25330>, `source/A25330.tcp.xml` (sha256 `3a437401c8512841…`)
-- files: `the-anatomy-of-simon-magus-v7.pdf`, `the-anatomy-of-simon-magus-v7-cover.pdf`, `the-anatomy-of-simon-magus-v7-cover-front.png`, `the-anatomy-of-simon-magus-v7.epub`, `the-anatomy-of-simon-magus-v7-reader.html`, `the-anatomy-of-simon-magus-v7-compare.html`, `the-anatomy-of-simon-magus-v7-cover-back.webp`, `the-anatomy-of-simon-magus-v7-cover-spine.webp`, `the-anatomy-of-simon-magus-v7-cover-front.webp`
+- files: `the-anatomy-of-simon-magus-v7-cover-front.png`, `the-anatomy-of-simon-magus-v7.1.epub`, `the-anatomy-of-simon-magus-v7.pdf`, `the-anatomy-of-simon-magus-v7-cover.pdf`, `the-anatomy-of-simon-magus-v7.1-reader.html`, `the-anatomy-of-simon-magus-v7.1-compare.html`, `the-anatomy-of-simon-magus-v7-cover-back.webp`, `the-anatomy-of-simon-magus-v7-cover-spine.webp`, `the-anatomy-of-simon-magus-v7-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
@@ -137,6 +153,136 @@ Fidelity to the source (counted from the TEI's record of every decision; ./fgb c
 - changed in wording (emendations): 383 words (1.3%); 43 words added, 89 removed
 - gaps in the transcription: 11, 11 restored, 0 left open
 - notes: 4 added by the editor, 1 printed notes left out
+
+## The Apostolic Fathers
+
+The Apostolic Fathers in J. B. Lightfoot's English with his introductions, transcribed from the 1891 printing: 1 and 2 Clement, the seven letters of Ignatius, Polycarp, the Martyrdom of Polycarp, the Didache, Barnabas and To Diognetus.
+
+- folder: `books/apostolic-fathers/the-apostolic-fathers`
+- version v1: tag `apostolic-fathers/the-apostolic-fathers/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription of the English translations and introductions in The Apostolic Fathers, ed. J. B. Lightfoot and J. R. Harmer (London: Macmillan, 1891) (CC0): the translations begun from CCEL's text and corrected to the 1891 pages, the introductions typed from them. Method: source/SOURCES.md <https://archive.org/details/apostolicfathers00lighuoft>, `source/lightfoot-1891.thml.xml` (sha256 `f850b909e88afa57…`)
+- witness: The 1907 reprint of the same book: pp. 98-99, missing in the 1891 scan, and a check of the introductions <https://archive.org/details/cu31924024254744>
+- files: `the-apostolic-fathers-v1-cover-front.png`, `the-apostolic-fathers-v1-cover.pdf`, `the-apostolic-fathers-v1.epub`, `the-apostolic-fathers-v1.pdf`, `the-apostolic-fathers-v1-reader.html`, `the-apostolic-fathers-v1-compare.html`, `the-apostolic-fathers-v1-cover-back.webp`, `the-apostolic-fathers-v1-cover-spine.webp`, `the-apostolic-fathers-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 60,779 printed words; 99.6% as printed
+- changed in form only (spelling, case, punctuation): 230 words (0.4%)
+- grammar modernized (hath -> has, thou -> you): 3 words (0.0%)
+- changed in wording (emendations): 4 words (0.0%); 0 words added, 2 removed
+- gaps in the transcription: none
+- notes: 2 added by the editor, 0 printed notes left out
+
+## The Apostolic Fathers (Modern English)
+
+A new translation of the Apostolic Fathers from the Greek of Karl Bihlmeyer's edition (Tübingen, 1924), in modern English: 1 and 2 Clement, the seven letters of Ignatius, Polycarp, the Martyrdom of Polycarp, the Didache, Barnabas and To Diognetus, with notes, and with J. B. Lightfoot's introductions of 1891.
+
+- folder: `books/apostolic-fathers/the-apostolic-fathers`
+- version v1: tag `apostolic-fathers/the-apostolic-fathers/modern/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (apostolic-fathers/the-apostolic-fathers/v1).
+- files: `the-apostolic-fathers-v1-cover-modern-front.png`, `the-apostolic-fathers-v1-cover-modern.pdf`, `the-apostolic-fathers-v1-modern.epub`, `the-apostolic-fathers-v1-modern.pdf`, `the-apostolic-fathers-v1-modern-reader.html`, `the-apostolic-fathers-v1-cover-modern-back.webp`, `the-apostolic-fathers-v1-cover-modern-spine.webp`, `the-apostolic-fathers-v1-cover-modern-front.webp`
+
+## Against the Heathen and On the Incarnation
+
+Athanasius's Against the Heathen and On the Incarnation in the English of Archibald Robertson, with his introductions and notes, corrected to the printing of 1892.
+
+- folder: `books/athanasius/on-the-incarnation`
+- version v1: tag `athanasius/on-the-incarnation/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- source: Our text of Archibald Robertson's translation in A Select Library of Nicene and Post-Nicene Fathers, second series, vol. IV (New York: The Christian Literature Company, 1892) (CC0): begun from CCEL's text and corrected to scans of the print. Method: source/SOURCES.md <https://archive.org/details/selectlibraryofn0004henr>, `source/robertson-1892.thml.xml` (sha256 `2293033470d22802…`)
+- witness: A second scan of the same volume <https://archive.org/details/selectlibraryofn04schauoft>
+- witness: A third scan of the same volume <https://archive.org/details/niceneandpostnic04unknuoft>
+- files: `on-the-incarnation-v1-cover-front.png`, `on-the-incarnation-v1-cover.pdf`, `on-the-incarnation-v1.epub`, `on-the-incarnation-v1.pdf`, `on-the-incarnation-v1-reader.html`, `on-the-incarnation-v1-compare.html`, `on-the-incarnation-v1-cover-back.webp`, `on-the-incarnation-v1-cover-spine.webp`, `on-the-incarnation-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 60,466 printed words; 99.2% as printed
+- changed in form only (spelling, case, punctuation): 477 words (0.8%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 29 words (0.0%); 0 words added, 1 removed
+- gaps in the transcription: none
+
+## Against the Heathen and On the Incarnation (Modern English)
+
+Athanasius's Against the Heathen and On the Incarnation in modern English: Archibald Robertson's translation of 1892, modernized, and corrected from the Greek of Migne and of Robertson's edition of 1893, with notes.
+
+- folder: `books/athanasius/on-the-incarnation`
+- version v1: tag `athanasius/on-the-incarnation/modern/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (athanasius/on-the-incarnation/v1).
+- files: `on-the-incarnation-v1-cover-modern-front.png`, `on-the-incarnation-v1-cover-modern.pdf`, `on-the-incarnation-v1-modern.epub`, `on-the-incarnation-v1-modern.pdf`, `on-the-incarnation-v1-modern-reader.html`, `on-the-incarnation-v1-cover-modern-back.webp`, `on-the-incarnation-v1-cover-modern-spine.webp`, `on-the-incarnation-v1-cover-modern-front.webp`
+
+## Homilies on First John
+
+Augustine's ten homilies on the First Epistle of John, with our own English translation: the Latin of the Benedictines of Saint-Maur (1680, reprinted 1845), typed from the printed page, and a new translation into modern English checked against it, with explanatory notes.
+
+- folder: `books/augustine/homilies-on-first-john`
+- version v1: tag `augustine/homilies-on-first-john/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of In Epistolam Joannis ad Parthos Tractatus X, Migne, Patrologia Latina 35 (Paris, 1845), cols. 1977-2062, the Benedictine text. Method: source/SOURCES.md <https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_35>, `source/tractatus-in-epistolam-joannis-1845.thml.xml` (sha256 `18ab3c94ffdcba79…`)
+- witness: The Benedictines' own edition, Sancti Aurelii Augustini Opera, vol. III (Paris, 1680), cols. 825 ff.: decides where the 1845 reprint slipped <https://archive.org/details/A2110952>
+- files: `homilies-on-first-john-v1-cover-front.png`, `homilies-on-first-john-v1-cover.pdf`, `homilies-on-first-john-v1.epub`, `homilies-on-first-john-v1.pdf`, `homilies-on-first-john-v1-reader.html`, `homilies-on-first-john-v1-compare.html`, `homilies-on-first-john-v1-parallel.html`, `homilies-on-first-john-v1-cover-back.webp`, `homilies-on-first-john-v1-cover-spine.webp`, `homilies-on-first-john-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 39,535 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## Homilies on First John (Modern English)
+
+Our English translation of Augustine's ten homilies on the First Epistle of John, made from the Benedictines' Latin (1680, reprinted 1845) and checked against it section by section, with explanatory notes.
+
+- folder: `books/augustine/homilies-on-first-john`
+- version v1: tag `augustine/homilies-on-first-john/modern/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (augustine/homilies-on-first-john/v1).
+- files: `homilies-on-first-john-v1-cover-modern-front.png`, `homilies-on-first-john-v1-cover-modern.pdf`, `homilies-on-first-john-v1-modern.epub`, `homilies-on-first-john-v1-modern.pdf`, `homilies-on-first-john-v1-modern-reader.html`, `homilies-on-first-john-v1-cover-modern-back.webp`, `homilies-on-first-john-v1-cover-modern-spine.webp`, `homilies-on-first-john-v1-cover-modern-front.webp`
+
+## Homilies on the Songs of Ascents
+
+Augustine's sermons on the fifteen Songs of Ascents (Psalms 120-134), with our own English translation: the Latin of the Benedictines of Saint-Maur (1681, reprinted 1845), typed from the printed page, and a new translation into modern English checked against it, with explanatory notes.
+
+- folder: `books/augustine/homilies-on-the-songs-of-ascents`
+- version v1: tag `augustine/homilies-on-the-songs-of-ascents/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of Enarrationes in Psalmos 119-133, Migne, Patrologia Latina 37 (Paris, 1845), cols. 1596-1738, the Benedictine text. Method: source/SOURCES.md <https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_37>, `source/enarrationes-in-psalmos-119-133-1845.thml.xml` (sha256 `0b04dbd6adc0f33e…`)
+- witness: The Benedictines' own edition, Sancti Aurelii Augustini Opera, vol. IV (Paris, 1681): decides where the 1845 reprint slipped <https://archive.org/details/A211096>
+- files: `homilies-on-the-songs-of-ascents-v1-cover-front.png`, `homilies-on-the-songs-of-ascents-v1-cover.pdf`, `homilies-on-the-songs-of-ascents-v1.epub`, `homilies-on-the-songs-of-ascents-v1.pdf`, `homilies-on-the-songs-of-ascents-v1-reader.html`, `homilies-on-the-songs-of-ascents-v1-compare.html`, `homilies-on-the-songs-of-ascents-v1-parallel.html`, `homilies-on-the-songs-of-ascents-v1-cover-back.webp`, `homilies-on-the-songs-of-ascents-v1-cover-spine.webp`, `homilies-on-the-songs-of-ascents-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 65,761 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## Homilies on the Songs of Ascents (Modern English)
+
+Our English translation of Augustine's sermons on the fifteen Songs of Ascents (Psalms 120-134), made from the Benedictines' Latin (1681, reprinted 1845) and checked against it section by section, with explanatory notes.
+
+- folder: `books/augustine/homilies-on-the-songs-of-ascents`
+- version v1: tag `augustine/homilies-on-the-songs-of-ascents/modern/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (augustine/homilies-on-the-songs-of-ascents/v1).
+- files: `homilies-on-the-songs-of-ascents-v1-cover-modern-front.png`, `homilies-on-the-songs-of-ascents-v1-cover-modern.pdf`, `homilies-on-the-songs-of-ascents-v1-modern.epub`, `homilies-on-the-songs-of-ascents-v1-modern.pdf`, `homilies-on-the-songs-of-ascents-v1-modern-reader.html`, `homilies-on-the-songs-of-ascents-v1-cover-modern-back.webp`, `homilies-on-the-songs-of-ascents-v1-cover-modern-spine.webp`, `homilies-on-the-songs-of-ascents-v1-cover-modern-front.webp`
 
 ## The Gospel Minister’s Maintenance Vindicated
 
@@ -248,6 +394,73 @@ Print: the same as v1, page for page (Lulu revision 1).
 
 ## On Simony
 
+What Gregory the Great preached and wrote against simony, 590-603: his homily to the bishops in the English of Patrick Boyle (1908) and thirty-seven letters in the English of James Barmby (1895, 1898).
+
+- folder: `books/gregory-the-great/on-simony`
+- version v1: tag `gregory-the-great/on-simony/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- source: Our text of James Barmby's translation of thirty-seven letters in A Select Library of Nicene and Post-Nicene Fathers, second series, vols. XII and XIII (New York: The Christian Literature Company, 1895 and 1898), begun from CCEL's text and corrected to scans of the prints, and of Patrick Boyle's A Homily of Saint Gregory the Great on the Pastoral Office (Dublin: M. H. Gill and Son, 1908), from a scan (CC0). Method: source/SOURCES.md <https://archive.org/details/selectlibraryofn12scha>, `source/barmby-boyle.thml.xml` (sha256 `e7f310ed658e18d5…`)
+- witness: Boyle's homily, 1908, the scan our text of it was made from <https://archive.org/details/homilystgregory00greguoft>
+- witness: Vol. XII, a second scan <https://archive.org/details/selectlibraryofn12schauoft>
+- witness: Vol. XIII <https://archive.org/details/selectlibraryofn13schaff>
+- witness: Vol. XIII, the printing of 1905 <https://archive.org/details/selectlibraryofn0013phil>
+- files: `on-simony-v1-cover-front.png`, `on-simony-v1-cover.pdf`, `on-simony-v1.epub`, `on-simony-v1.pdf`, `on-simony-v1-reader.html`, `on-simony-v1-compare.html`, `on-simony-v1-cover-back.webp`, `on-simony-v1-cover-spine.webp`, `on-simony-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 33,514 printed words; 99.1% as printed
+- changed in form only (spelling, case, punctuation): 261 words (0.8%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 50 words (0.1%); 8 words added, 9 removed
+- gaps in the transcription: none
+
+## On Simony (Modern English)
+
+Two homilies, the decree of the council at Rome in 595 and thirty-seven letters of Gregory the Great against simony, in modern English: the letters are James Barmby's translation, modernized and corrected from the Latin of the Monumenta Germaniae Historica (Ewald and Hartmann) and of Migne; the homilies and the decree are newly translated, with notes.
+
+- folder: `books/gregory-the-great/on-simony`
+- version v1: tag `gregory-the-great/on-simony/modern/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (gregory-the-great/on-simony/v1).
+- files: `on-simony-v1-cover-modern-front.png`, `on-simony-v1-cover-modern.pdf`, `on-simony-v1-modern.epub`, `on-simony-v1-modern.pdf`, `on-simony-v1-modern-reader.html`, `on-simony-v1-cover-modern-back.webp`, `on-simony-v1-cover-modern-spine.webp`, `on-simony-v1-cover-modern-front.webp`
+
+## The Pastoral Rule
+
+Gregory the Great's Pastoral Rule in the English of James Barmby, with his preface, corrected to the printing of 1895.
+
+- folder: `books/gregory-the-great/the-pastoral-rule`
+- version v1: tag `gregory-the-great/the-pastoral-rule/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- source: Our text of James Barmby's translation in A Select Library of Nicene and Post-Nicene Fathers, second series, vol. XII (New York: The Christian Literature Company, 1895) (CC0): begun from CCEL's text and corrected to scans of the print. Method: source/SOURCES.md <https://archive.org/details/selectlibraryofn12scha>, `source/barmby-1895.thml.xml` (sha256 `fd48fde95aa417f8…`)
+- witness: A second scan of the same volume <https://archive.org/details/selectlibraryofn12schauoft>
+- files: `the-pastoral-rule-v1-cover-front.png`, `the-pastoral-rule-v1-cover.pdf`, `the-pastoral-rule-v1.epub`, `the-pastoral-rule-v1.pdf`, `the-pastoral-rule-v1-reader.html`, `the-pastoral-rule-v1-compare.html`, `the-pastoral-rule-v1-cover-back.webp`, `the-pastoral-rule-v1-cover-spine.webp`, `the-pastoral-rule-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 68,480 printed words; 98.6% as printed
+- changed in form only (spelling, case, punctuation): 894 words (1.3%)
+- grammar modernized (hath -> has, thou -> you): 1 words (0.0%)
+- changed in wording (emendations): 96 words (0.1%); 6 words added, 6 removed
+- gaps in the transcription: none
+
+## The Pastoral Rule (Modern English)
+
+Gregory the Great's Pastoral Rule in modern English: James Barmby's translation of 1895, modernized, and corrected from the Latin of the Benedictine edition as H. R. Bramley (Oxford, 1874) and Migne print it, with notes.
+
+- folder: `books/gregory-the-great/the-pastoral-rule`
+- version v1: tag `gregory-the-great/the-pastoral-rule/modern/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (gregory-the-great/the-pastoral-rule/v1).
+- files: `the-pastoral-rule-v1-cover-modern-front.png`, `the-pastoral-rule-v1-cover-modern.pdf`, `the-pastoral-rule-v1-modern.epub`, `the-pastoral-rule-v1-modern.pdf`, `the-pastoral-rule-v1-modern-reader.html`, `the-pastoral-rule-v1-cover-modern-back.webp`, `the-pastoral-rule-v1-cover-modern-spine.webp`, `the-pastoral-rule-v1-cover-modern-front.webp`
+
+## On Simony
+
 Jan Hus's Czech treatise On Simony (1413), with our own English translation: the Czech of Václav Novotný's edition (1907), transcribed and checked word by word against the printed page, and a new translation into modern English with Novotný's notes and our own, every note checked against a source.
 
 - folder: `books/jan-hus/hus-on-simony`
@@ -278,6 +491,29 @@ Our English translation of Jan Hus's On Simony (1413) from the Old Czech of Vác
 - its text follows the Classic v1
 - sign-off note: Based on: the Classic v1 (jan-hus/hus-on-simony/v1).
 - files: `hus-on-simony-v1-cover-modern-front.png`, `hus-on-simony-v1-cover-modern.pdf`, `hus-on-simony-v1-on-simony-modern.epub`, `hus-on-simony-v1-on-simony-modern.pdf`, `hus-on-simony-v1-on-simony-modern-reader.html`, `hus-on-simony-v1-cover-modern-back.webp`, `hus-on-simony-v1-cover-modern-spine.webp`, `hus-on-simony-v1-cover-modern-front.webp`
+
+## Commentary on the Minor Prophets
+
+Jerome's commentaries on the twelve Minor Prophets, in two paperback volumes: a new English translation from the Latin of Migne's Patrologia Latina, volume 25 (1865), with notes and an index of Scripture.
+
+- folder: `books/jerome/commentary-on-the-minor-prophets`
+- version v1: tag `jerome/commentary-on-the-minor-prophets/v1`, signed off 2026-12-29 by Courtney
+- template: -
+- print: Lulu revision 1 of this paperback
+- a print set: paperbacks only, no ebook
+- source: Commentary on Hosea; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 815-946, with a new English translation, for Common Weal Press, `../commentaries/hosea/source/hosea.tei.xml` (sha256 `a96e9fd1b63f2cfb…`)
+- source: Commentary on Joel; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 947-988, with a new English translation, for Common Weal Press, `../commentaries/joel/source/joel.tei.xml` (sha256 `8e01e2c2d6ee3895…`)
+- source: Commentary on Amos; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 989-1096, with a new English translation, for Common Weal Press, `../commentaries/amos/source/amos.tei.xml` (sha256 `09dba2d9496998a4…`)
+- source: Commentary on Obadiah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1097-1118, with a new English translation, for Common Weal Press, `../commentaries/obadiah/source/obadiah.tei.xml` (sha256 `4aede880edf45587…`)
+- source: Commentary on Jonah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1117-1152, with a new English translation, for Common Weal Press, `../commentaries/jonah/source/jonah.tei.xml` (sha256 `bf0bec5688e2821c…`)
+- source: Commentary on Micah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1151-1230, with a new English translation, for Common Weal Press, `../commentaries/micah/source/micah.tei.xml` (sha256 `eef5646c28529944…`)
+- source: Commentary on Nahum; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1231-1272, with a new English translation, for Common Weal Press, `../commentaries/nahum/source/nahum.tei.xml` (sha256 `a06b8e03153eb8d7…`)
+- source: Commentary on Habakkuk; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1273-1338, with a new English translation, for Common Weal Press, `../commentaries/habakkuk/source/habakkuk.tei.xml` (sha256 `1b7081cd5f648146…`)
+- source: Commentary on Zephaniah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1337-1388, with a new English translation, for Common Weal Press, `../commentaries/zephaniah/source/zephaniah.tei.xml` (sha256 `719e02fd7472002f…`)
+- source: Commentary on Haggai; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1387-1416, with a new English translation, for Common Weal Press, `../commentaries/haggai/source/haggai.tei.xml` (sha256 `e66618c3e9738733…`)
+- source: Commentary on Zechariah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1415-1542, with a new English translation, for Common Weal Press, `../commentaries/zechariah/source/zechariah.tei.xml` (sha256 `f338a21a4a04a56a…`)
+- source: Commentary on Malachi; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1541-1578, with a new English translation, for Common Weal Press, `../commentaries/malachi/source/malachi.tei.xml` (sha256 `b6c638015f6e9680…`)
+- files: `commentary-on-the-minor-prophets-v1-vol-1.pdf`, `commentary-on-the-minor-prophets-v1-vol-2.pdf`, `commentary-on-the-minor-prophets-v1-cover-vol-1-front.png`, `commentary-on-the-minor-prophets-v1-cover-vol-1.pdf`, `commentary-on-the-minor-prophets-v1-cover-vol-2-front.png`, `commentary-on-the-minor-prophets-v1-cover-vol-2.pdf`, `commentary-on-the-minor-prophets-v1-cover-vol-1-back.webp`, `commentary-on-the-minor-prophets-v1-cover-vol-1-spine.webp`, `commentary-on-the-minor-prophets-v1-cover-vol-1-front.webp`, `commentary-on-the-minor-prophets-v1-cover-vol-2-back.webp`, `commentary-on-the-minor-prophets-v1-cover-vol-2-spine.webp`, `commentary-on-the-minor-prophets-v1-cover-vol-2-front.webp`
 
 ## Grace Abounding to the Chief of Sinners
 
@@ -431,17 +667,14 @@ Bunyan's Questions about the Nature and Perpetuity of the Seventh-Day Sabbath in
 Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (Calvin Translation Society, Edinburgh, 1845), in six volumes: the CCEL text checked word for word against the 1845 printing and restored to it where CCEL departs.
 
 - folder: `books/john-calvin/institutes-of-the-christian-religion`
-- version v1.2: tag `john-calvin/institutes-of-the-christian-religion/v1.2`, signed off 2026-12-05 by Courtney
+- version v2: tag `john-calvin/institutes-of-the-christian-religion/v2`, signed off 2026-12-29 by Courtney
 - template: fgbooks 0.14.0
-- print: Lulu revision 1 of this paperback
-- changed since this sign-off and not signed off again: this release carries the signed version, built from its tag
-- a point version: an improved ebook after Lulu revision 1; the print PDFs are that revision's (v1, built from its tag)
-- sign-off note: Print: changed since v1.1 (institutes-vol-2.pdf: 26 page(s) differ: 23, 24, 30, 32, 33, 34, 48, 53, 54, 89, 105, 108 ...; institutes-vol-4.pdf: 19 page(s) differ: 134, 172, 173, 178, 180, 237, 247, 253, 258, 260, 261, 262 ...; institutes-vol-5.pdf: 19 page(s) differ: 27, 36, 41, 44, 48, 73, 108, 123, 156, 169, 172, 180 ...; institutes-vol-6.pdf: 12 page(s) differ: 24, 51, 57, 91, 121, 157, 167, 173, 192, 197, 208, 223); not a Lulu revision.
+- print: Lulu revision 2 of this paperback
 - source: CCEL ThML: John Calvin, Institutes of the Christian Religion, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845): the text <https://www.ccel.org/ccel/c/calvin/institutes.xml>, `source/institutes.thml.xml` (sha256 `d7995178c1fe1723…`)
 - witness: The 1845 printing, vol. 1 (archive.org scan, University of Toronto copy), read with Kraken and Tesseract and collated with the CCEL text: every difference checked on the page image <https://archive.org/details/instituteschrist01calvuoft>
 - witness: The 1845 printing, vol. 2 (archive.org scan, University of Toronto copy), collated as vol. 1 <https://archive.org/details/institutesofreli02calvuoft>
 - witness: The 1845 printing, vol. 3 (archive.org scan, University of Toronto copy), collated as vol. 1 <https://archive.org/details/institutesofthec03calvuoft>
-- files: `institutes-of-the-christian-religion-v1-cover-vol-1-front.png`, `institutes-of-the-christian-religion-v1.2-institutes-vol-1.epub`, `institutes-of-the-christian-religion-v1-cover-vol-2-front.png`, `institutes-of-the-christian-religion-v1.2-institutes-vol-2.epub`, `institutes-of-the-christian-religion-v1-cover-vol-3-front.png`, `institutes-of-the-christian-religion-v1.2-institutes-vol-3.epub`, `institutes-of-the-christian-religion-v1-cover-vol-4-front.png`, `institutes-of-the-christian-religion-v1.2-institutes-vol-4.epub`, `institutes-of-the-christian-religion-v1-cover-vol-5-front.png`, `institutes-of-the-christian-religion-v1.2-institutes-vol-5.epub`, `institutes-of-the-christian-religion-v1-cover-vol-6-front.png`, `institutes-of-the-christian-religion-v1.2-institutes-vol-6.epub`, `institutes-of-the-christian-religion-v1-institutes-vol-1.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-2.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-3.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-4.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-5.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-6.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-1.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-2.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-3.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-4.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-5.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-6.pdf`, `institutes-of-the-christian-religion-v1.2-institutes-vol-1-reader.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-1-compare.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-1-parallel.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-2-reader.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-2-compare.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-2-parallel.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-3-reader.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-3-compare.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-3-parallel.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-4-reader.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-4-compare.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-4-parallel.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-5-reader.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-5-compare.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-5-parallel.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-6-reader.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-6-compare.html`, `institutes-of-the-christian-religion-v1.2-institutes-vol-6-parallel.html`, `institutes-of-the-christian-religion-v1-cover-vol-1-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-front.webp`
+- files: `institutes-of-the-christian-religion-v2-cover-vol-1-front.png`, `institutes-of-the-christian-religion-v2-cover-vol-1.pdf`, `institutes-of-the-christian-religion-v2-cover-vol-2-front.png`, `institutes-of-the-christian-religion-v2-cover-vol-2.pdf`, `institutes-of-the-christian-religion-v2-cover-vol-3-front.png`, `institutes-of-the-christian-religion-v2-cover-vol-3.pdf`, `institutes-of-the-christian-religion-v2-cover-vol-4-front.png`, `institutes-of-the-christian-religion-v2-cover-vol-4.pdf`, `institutes-of-the-christian-religion-v2-cover-vol-5-front.png`, `institutes-of-the-christian-religion-v2-cover-vol-5.pdf`, `institutes-of-the-christian-religion-v2-cover-vol-6-front.png`, `institutes-of-the-christian-religion-v2-cover-vol-6.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-1.epub`, `institutes-of-the-christian-religion-v2-institutes-vol-1.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-2.epub`, `institutes-of-the-christian-religion-v2-institutes-vol-2.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-3.epub`, `institutes-of-the-christian-religion-v2-institutes-vol-3.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-4.epub`, `institutes-of-the-christian-religion-v2-institutes-vol-4.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-5.epub`, `institutes-of-the-christian-religion-v2-institutes-vol-5.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-6.epub`, `institutes-of-the-christian-religion-v2-institutes-vol-6.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-1-reader.html`, `institutes-of-the-christian-religion-v2-institutes-vol-1-compare.html`, `institutes-of-the-christian-religion-v2-institutes-vol-1-parallel.html`, `institutes-of-the-christian-religion-v2-institutes-vol-2-reader.html`, `institutes-of-the-christian-religion-v2-institutes-vol-2-compare.html`, `institutes-of-the-christian-religion-v2-institutes-vol-2-parallel.html`, `institutes-of-the-christian-religion-v2-institutes-vol-3-reader.html`, `institutes-of-the-christian-religion-v2-institutes-vol-3-compare.html`, `institutes-of-the-christian-religion-v2-institutes-vol-3-parallel.html`, `institutes-of-the-christian-religion-v2-institutes-vol-4-reader.html`, `institutes-of-the-christian-religion-v2-institutes-vol-4-compare.html`, `institutes-of-the-christian-religion-v2-institutes-vol-4-parallel.html`, `institutes-of-the-christian-religion-v2-institutes-vol-5-reader.html`, `institutes-of-the-christian-religion-v2-institutes-vol-5-compare.html`, `institutes-of-the-christian-religion-v2-institutes-vol-5-parallel.html`, `institutes-of-the-christian-religion-v2-institutes-vol-6-reader.html`, `institutes-of-the-christian-religion-v2-institutes-vol-6-compare.html`, `institutes-of-the-christian-religion-v2-institutes-vol-6-parallel.html`, `institutes-of-the-christian-religion-v2-cover-vol-1-back.webp`, `institutes-of-the-christian-religion-v2-cover-vol-1-spine.webp`, `institutes-of-the-christian-religion-v2-cover-vol-1-front.webp`, `institutes-of-the-christian-religion-v2-cover-vol-2-back.webp`, `institutes-of-the-christian-religion-v2-cover-vol-2-spine.webp`, `institutes-of-the-christian-religion-v2-cover-vol-2-front.webp`, `institutes-of-the-christian-religion-v2-cover-vol-3-back.webp`, `institutes-of-the-christian-religion-v2-cover-vol-3-spine.webp`, `institutes-of-the-christian-religion-v2-cover-vol-3-front.webp`, `institutes-of-the-christian-religion-v2-cover-vol-4-back.webp`, `institutes-of-the-christian-religion-v2-cover-vol-4-spine.webp`, `institutes-of-the-christian-religion-v2-cover-vol-4-front.webp`, `institutes-of-the-christian-religion-v2-cover-vol-5-back.webp`, `institutes-of-the-christian-religion-v2-cover-vol-5-spine.webp`, `institutes-of-the-christian-religion-v2-cover-vol-5-front.webp`, `institutes-of-the-christian-religion-v2-cover-vol-6-back.webp`, `institutes-of-the-christian-religion-v2-cover-vol-6-spine.webp`, `institutes-of-the-christian-religion-v2-cover-vol-6-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
@@ -457,13 +690,12 @@ Fidelity to the source (counted from the TEI's record of every decision; ./fgb c
 Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (Calvin Translation Society, Edinburgh, 1845), in six volumes: the CCEL text checked word for word against the 1845 printing and restored to it where CCEL departs.
 
 - folder: `books/john-calvin/institutes-of-the-christian-religion`
-- version v1: tag `john-calvin/institutes-of-the-christian-religion/modern/v1`, signed off 2026-12-05 by Courtney
+- version v2: tag `john-calvin/institutes-of-the-christian-religion/modern/v2`, signed off 2026-12-29 by Courtney
 - template: fgbooks 0.14.0
-- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- print: Lulu revision 2 of the Modern English paperback, a Lulu book of its own
 - its text follows the Classic v1.2
-- changed since this sign-off and not signed off again: this release carries the signed version, built from its tag
 - sign-off note: Based on: the Classic v1.2 (john-calvin/institutes-of-the-christian-religion/v1.2).
-- files: `institutes-of-the-christian-religion-v1-institutes-vol-1-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-2-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-3-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-4-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-5-modern.pdf`, `institutes-of-the-christian-religion-v1-institutes-vol-6-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern.pdf`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-1-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-2-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-3-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-4-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-5-modern.epub`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-front.png`, `institutes-of-the-christian-religion-v1-institutes-vol-6-modern.epub`, `institutes-of-the-christian-religion-v1-institutes-vol-1-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-2-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-3-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-4-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-5-modern-reader.html`, `institutes-of-the-christian-religion-v1-institutes-vol-6-modern-reader.html`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-1-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-2-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-3-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-4-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-5-modern-front.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-back.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-spine.webp`, `institutes-of-the-christian-religion-v1-cover-vol-6-modern-front.webp`
+- files: `institutes-of-the-christian-religion-v2-cover-vol-1-modern-front.png`, `institutes-of-the-christian-religion-v2-cover-vol-1-modern.pdf`, `institutes-of-the-christian-religion-v2-cover-vol-2-modern-front.png`, `institutes-of-the-christian-religion-v2-cover-vol-2-modern.pdf`, `institutes-of-the-christian-religion-v2-cover-vol-3-modern-front.png`, `institutes-of-the-christian-religion-v2-cover-vol-3-modern.pdf`, `institutes-of-the-christian-religion-v2-cover-vol-4-modern-front.png`, `institutes-of-the-christian-religion-v2-cover-vol-4-modern.pdf`, `institutes-of-the-christian-religion-v2-cover-vol-5-modern-front.png`, `institutes-of-the-christian-religion-v2-cover-vol-5-modern.pdf`, `institutes-of-the-christian-religion-v2-cover-vol-6-modern-front.png`, `institutes-of-the-christian-religion-v2-cover-vol-6-modern.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-1-modern.epub`, `institutes-of-the-christian-religion-v2-institutes-vol-1-modern.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-2-modern.epub`, `institutes-of-the-christian-religion-v2-institutes-vol-2-modern.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-3-modern.epub`, `institutes-of-the-christian-religion-v2-institutes-vol-3-modern.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-4-modern.epub`, `institutes-of-the-christian-religion-v2-institutes-vol-4-modern.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-5-modern.epub`, `institutes-of-the-christian-religion-v2-institutes-vol-5-modern.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-6-modern.epub`, `institutes-of-the-christian-religion-v2-institutes-vol-6-modern.pdf`, `institutes-of-the-christian-religion-v2-institutes-vol-1-modern-reader.html`, `institutes-of-the-christian-religion-v2-institutes-vol-2-modern-reader.html`, `institutes-of-the-christian-religion-v2-institutes-vol-3-modern-reader.html`, `institutes-of-the-christian-religion-v2-institutes-vol-4-modern-reader.html`, `institutes-of-the-christian-religion-v2-institutes-vol-5-modern-reader.html`, `institutes-of-the-christian-religion-v2-institutes-vol-6-modern-reader.html`, `institutes-of-the-christian-religion-v2-cover-vol-1-modern-back.webp`, `institutes-of-the-christian-religion-v2-cover-vol-1-modern-spine.webp`, `institutes-of-the-christian-religion-v2-cover-vol-1-modern-front.webp`, `institutes-of-the-christian-religion-v2-cover-vol-2-modern-back.webp`, `institutes-of-the-christian-religion-v2-cover-vol-2-modern-spine.webp`, `institutes-of-the-christian-religion-v2-cover-vol-2-modern-front.webp`, `institutes-of-the-christian-religion-v2-cover-vol-3-modern-back.webp`, `institutes-of-the-christian-religion-v2-cover-vol-3-modern-spine.webp`, `institutes-of-the-christian-religion-v2-cover-vol-3-modern-front.webp`, `institutes-of-the-christian-religion-v2-cover-vol-4-modern-back.webp`, `institutes-of-the-christian-religion-v2-cover-vol-4-modern-spine.webp`, `institutes-of-the-christian-religion-v2-cover-vol-4-modern-front.webp`, `institutes-of-the-christian-religion-v2-cover-vol-5-modern-back.webp`, `institutes-of-the-christian-religion-v2-cover-vol-5-modern-spine.webp`, `institutes-of-the-christian-religion-v2-cover-vol-5-modern-front.webp`, `institutes-of-the-christian-religion-v2-cover-vol-6-modern-back.webp`, `institutes-of-the-christian-religion-v2-cover-vol-6-modern-spine.webp`, `institutes-of-the-christian-religion-v2-cover-vol-6-modern-front.webp`
 
 ## Exposition of the New Testament
 
@@ -473,6 +705,7 @@ John Gill's Exposition of the New Testament, a comment on every verse, in eight 
 - version v1: tag `john-gill/exposition-of-the-new-testament/v1`, signed off 2026-12-26 by Courtney
 - template: -
 - print: Lulu revision 1 of this paperback
+- changed since this sign-off and not signed off again: this release carries the signed version, built from its tag
 - a print set: paperbacks only, no ebook
 - source: An Exposition of the Old and New Testaments: the three prefaces; The first editions: New Testament vol. 1 (1746), pp. iii-xviii; Prophets vol. 1 (1757), pp. iii-xiv; Old Testament vol. 1 (1763), pp. iii-viii, transcribed for Freely Given Books, `../exposition/prefaces/source/prefaces.tcp.xml` (sha256 `832a687794e457a9…`)
 - source: An Exposition of the New Testament: the Gospel according to St. Matthew; The first edition, 1746-48 (London: Aaron Ward and others), vol. 1, pp. 1-338, transcribed for Freely Given Books, `../exposition/matthew/source/matthew-1746.tcp.xml` (sha256 `758fb205374f4d34…`)
@@ -512,6 +745,7 @@ John Gill's Exposition of the Old Testament, a comment on every verse, in fourte
 - version v1: tag `john-gill/exposition-of-the-old-testament/v1`, signed off 2026-12-26 by Courtney
 - template: -
 - print: Lulu revision 1 of this paperback
+- changed since this sign-off and not signed off again: this release carries the signed version, built from its tag
 - a print set: paperbacks only, no ebook
 - source: An Exposition of the Old and New Testaments: the three prefaces; The first editions: New Testament vol. 1 (1746), pp. iii-xviii; Prophets vol. 1 (1757), pp. iii-xiv; Old Testament vol. 1 (1763), pp. iii-viii, transcribed for Freely Given Books, `../exposition/prefaces/source/prefaces.tcp.xml` (sha256 `832a687794e457a9…`)
 - source: An Exposition of the Old Testament: Genesis; The first edition, 1763-66, vol. 1 (the 1763 volume), pp. 1-290, transcribed for Freely Given Books, `../exposition/genesis/source/genesis-1763.tcp.xml` (sha256 `570a734f45bf080b…`)
@@ -589,6 +823,41 @@ John Owen's Exercitations concerning the name, original, nature, use and continu
 - its text follows the Classic v1
 - sign-off note: Based on: the Classic v1 (john-owen/a-day-of-sacred-rest/v1).
 - files: `a-day-of-sacred-rest-v1-modern.epub`, `a-day-of-sacred-rest-v1-modern.pdf`, `a-day-of-sacred-rest-v1-cover-modern-front.png`, `a-day-of-sacred-rest-v1-cover-modern.pdf`, `a-day-of-sacred-rest-v1-modern-reader.html`, `a-day-of-sacred-rest-v1-cover-modern-back.webp`, `a-day-of-sacred-rest-v1-cover-modern-spine.webp`, `a-day-of-sacred-rest-v1-cover-modern-front.webp`
+
+## Communion with God
+
+John Owen's Of Communion with God the Father, Son, and Holy Ghost, each person distinctly, in love, grace, and consolation (1657), in modern spelling from the EEBO-TCP transcription of the Oxford first printing, checked against its page images, with every Greek and Hebrew passage the transcription lacked read from the page.
+
+- folder: `books/john-owen/communion-with-god`
+- version v1: tag `john-owen/communion-with-god/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of this paperback
+- source: EEBO-TCP A53713: Of Communion with God the Father, Sonne, and Holy Ghost (Oxford, A. Lichfield for Tho. Robinson, 1657; Wing O778) <https://github.com/textcreationpartnership/A53713>, `source/A53713.tcp.xml` (sha256 `31cd5b1c03644e81…`)
+- source: The transcription's misreadings corrected to the 1657 page, and the section numbers of its margin, each read on the page images (the TCP file untouched) <https://archive.org/details/bim_early-english-books-1641-1700_of-communion-with-god_owen-john_1657>, `source/A53713.supplied.xml` (sha256 `eb68b1541bbfcf73…`)
+- witness: The 1657 first printing (EEBO film): three local OCR readings of all 324 images (Kraken, PaddleOCR, PaddleOCR-VL) collated with the TCP, every candidate and all 241 gaps (211 of them Greek or Hebrew) read on the page images <https://archive.org/details/bim_early-english-books-1641-1700_of-communion-with-god_owen-john_1657>
+- witness: The Works of John Owen, ed. William H. Goold, vol. 2 (Edinburgh, 1851), as the Christian Classics Ethereal Library has it: a cross-check for the Greek and Hebrew, the Scripture references and the outline <https://ccel.org/ccel/owen/communion>
+- files: `communion-with-god-v1.epub`, `communion-with-god-v1.pdf`, `communion-with-god-v1-cover-front.png`, `communion-with-god-v1-cover.pdf`, `communion-with-god-v1-reader.html`, `communion-with-god-v1-compare.html`, `communion-with-god-v1-cover-back.webp`, `communion-with-god-v1-cover-spine.webp`, `communion-with-god-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 144,101 printed words; 87.4% as printed
+- changed in form only (spelling, case, punctuation): 16,722 words (11.6%)
+- grammar modernized (hath -> has, thou -> you): 64 words (0.0%)
+- changed in wording (emendations): 1,325 words (0.9%); 231 words added, 618 removed
+- gaps in the transcription: 239, 239 restored, 0 left open
+- notes: 0 added by the editor, 6 printed notes left out
+
+## Communion with God (Modern English)
+
+Owen's Communion with God in Modern English, the whole book: To the Reader, Part I (communion with the Father, in love), Part II (with the Son, in grace, personal and purchased, with the two digressions on Christ's excellence and on all wisdom laid up in him) and Part III (with the Holy Spirit, in consolation). Scripture from the Berean Standard Bible, kept closer to Owen's own Bible where his argument rests on its wording; his Latin and Greek translated in brackets.
+
+- folder: `books/john-owen/communion-with-god`
+- version v1: tag `john-owen/communion-with-god/modern/v1`, signed off 2026-12-29 by Courtney
+- template: fgbooks 0.15.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (john-owen/communion-with-god/v1).
+- files: `communion-with-god-v1-modern.epub`, `communion-with-god-v1-modern.pdf`, `communion-with-god-v1-cover-modern-front.png`, `communion-with-god-v1-cover-modern.pdf`, `communion-with-god-v1-modern-reader.html`, `communion-with-god-v1-cover-modern-back.webp`, `communion-with-god-v1-cover-modern-spine.webp`, `communion-with-god-v1-cover-modern-front.webp`
 
 ## Indwelling Sin
 

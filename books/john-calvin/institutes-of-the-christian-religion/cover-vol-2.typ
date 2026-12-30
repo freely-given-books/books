@@ -30,7 +30,7 @@
       v(0.1in)
       text(font: DISPLAY, size: 13pt, tracking: 0.28em, fill: ink)[OF THE CHRISTIAN RELIGION]
     }))
-    place(center + top, dy: 3.2in, image("art/vignette.png", width: 2.5in))
+    place(center + top, dy: 3.2in, image("art/vignette-vol-2.png", width: 2.5in))
     place(center + top, dy: 5.05in, box(width: 4.5in, {
       caps([Volume II · Book Two], 8.5pt, gold, tracking: 0.3em)
       v(0.1in)

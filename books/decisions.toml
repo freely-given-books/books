@@ -1277,3 +1277,101 @@ check = ""
 back_apply = "none"
 pending = []
 note = "It was never released, so no address or download goes away; its files stay in books/john-gill/commentary/."
+
+[[decision]]
+id = "D-137"
+date = 2026-12-28
+by = "editor"
+scope = "every work translated or corrected from the Latin"
+edition = "modern"
+rule = "Where the Monumenta Germaniae Historica (MGH) has edited a work, its text is preferred to Migne's Patrologia Latina (PL). PL stays the text where the MGH has none, and a witness beside it where it has one."
+source = "Chat, the editor 2026-12-28: 'Where possible I think we should prefer the MGH over the PL'"
+doc = "EDITION-RULES.md section 8"
+check = ""
+back_apply = "gregory-the-great/on-simony"
+pending = []
+note = "First used in On Simony: Gregory's letters and the decree of 595 (source/SOURCES.md, Latin). His homilies and the Pastoral Rule are not in the MGH. The old English of a Classic is not changed by it. D-136 is Jerome's print (its own branch)."
+
+[[decision]]
+id = "D-138"
+date = 2026-12-28
+by = "editor"
+scope = "every work translated or corrected from the Latin"
+edition = "modern"
+rule = "Where the Vienna edition of the Latin fathers (CSEL, Corpus Scriptorum Ecclesiasticorum Latinorum) has a work in a volume in the public domain, its text is preferred to Migne's Patrologia Latina (PL), as the MGH's is (D-137)."
+source = "Chat, the editor 2026-12-28: 'good call on the CSEL. Let's do that'"
+doc = "EDITION-RULES.md section 8"
+check = ""
+back_apply = "none"
+pending = []
+note = "Books finished before it are not reopened by it. A volume still in copyright is not used."
+
+[[decision]]
+id = "D-135"
+date = 2026-12-28
+by = "editor"
+scope = "books of the early church fathers"
+edition = "both"
+rule = "Every cover of the church fathers has one design: cream paper, dark ink, an old engraving, and the title on a deep band that runs round the spine and back. The band's colour tells the group: brown the fathers before Nicaea, blue the later Greek fathers, green the later Latin fathers, wine red Augustine. Only the band and the picture change."
+source = "Chat, the editor 2026-12-28: 'I like your plan for the middle row. Let's do it'"
+doc = "scripts/fathers_cover.typ"
+check = ""
+back_apply = "apostolic-fathers/the-apostolic-fathers"
+pending = []
+note = "The deep blue is near the navy of Gill's New Testament; look at the two together when the first blue book is made."
+
+[[decision]]
+id = "D-136"
+date = 2026-12-28
+by = "editor"
+scope = "jerome/commentary-on-the-minor-prophets"
+edition = "classic"
+rule = "Jerome's Commentary on the Minor Prophets in print: English only, one column, 2 volumes (Hosea to Micah, Nahum to Malachi). Covers like Gill's, in olive."
+source = "Chat, the editor 2026-12-28: '2 volumes and 1 column is fine … Let's print English only yes'; 'Probably in a similar style to Gill's covers'"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "The Latin beside the English is read on the commentary site."
+
+[[decision]]
+id = "D-139"
+date = 2026-12-28
+by = "editor"
+scope = "editions in other languages"
+edition = "both"
+rule = "The person who translates a book into another language must know that language. Everything in the translation, its Bible quotations included, is public domain or CC0, without exception."
+source = "Chat, the editor 2026-12-28: 'The person translating should know the language'; 'Yes things must remain CC0 no matter what'"
+doc = "TRANSLATING.md"
+check = ""
+back_apply = "none"
+pending = []
+note = "A language with no free Bible: the translator translates the verses from the book's English (Claude's reading of the rule, in TRANSLATING.md)."
+
+[[decision]]
+id = "D-140"
+date = 2026-12-28
+by = "editor"
+scope = "john-owen/communion-with-god"
+edition = "both"
+rule = "The section numbers in the margin of the 1657 print are kept, and their numbering is corrected. In print they stand small in the outer margin; in the ebook and on the website small at the head of their paragraph. A number is changed only where the print repeats one or goes back; one the print skips is not made up."
+source = "Chat, the editor 2026-12-28: 'I think keeping them could be a good reference no?'; 'Yeah let's keep them and fix the numbering'"
+doc = "scripts/section_marks.typ"
+check = ""
+back_apply = "none"
+pending = []
+note = "The printed number of each corrected mark is kept in the as-printed layer; the list, with the page of each, is in source/A53713.supplied.xml (sections)."
+
+[[decision]]
+id = "D-141"
+date = 2026-12-29
+by = "editor"
+scope = "augustine/homilies-on-first-john, augustine/songs-of-ascents"
+edition = "both"
+rule = "Augustine's Homilies on First John and then his Expositions of the Songs of Ascents (Psalms 120-134) are new translations of ours from the Latin, not modernizations of the old English, and have no edition of the old English. The Latin goes on the site. The old English (Browne; the Oxford Library of the Fathers) is only compared afterward, for sense; each place where the meaning differs is settled from the Latin."
+source = "Chat, the editor 2026-12-29: 'is it worth just doing a new translation?'; to the proposal 'both Augustine books new translations from the Latin, without a Classic edition': 'Yes let's go ahead with that'"
+doc = "EDITION-RULES.md#8-translated-books"
+check = ""
+back_apply = "none"
+pending = []
+note = "Differs from D-129 (three texts) in leaving out the old English. Level and method are D-131's. Gregory and Athanasius are not redone. The book says plainly how it was translated."

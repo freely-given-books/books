@@ -198,6 +198,17 @@ def print_book(n, files, modern=False):
 # clearly), this volume's line, the seal. The grounds step from sea-green to
 # indigo through the six volumes, so the set shelves as one band of colour.
 GROUNDS = ["#3E6E5C", "#336A6E", "#2D5B77", "#2E4C79", "#353F75", "#3A3363"]
+
+
+def flat_vignettes():
+    """art/vignette.png laid on each volume's ground as an opaque picture
+    (art/vignette-vol-N.png): a cut-out PNG keeps its alpha in the cover PDF,
+    and Lulu prints a soft mask as tiles with a box round them."""
+    import subprocess
+    for n, g in enumerate(GROUNDS, 1):
+        subprocess.run(["magick", str(BOOK / "art/vignette.png"), "-background", g,
+                        "-flatten", "-alpha", "off", "-type", "TrueColor",
+                        str(BOOK / f"art/vignette-vol-{n}.png")], check=True)
 # the seal's fountain and the name plate's lettering: each ground, darker
 PAPERS = ["#22392F", "#1B3739", "#172F3D", "#18283F", "#1C213D", "#1E1A33"]
 FRONTS = [
@@ -271,7 +282,7 @@ def cover(n, modern=False):
       v(0.1in)
       text(font: DISPLAY, size: 13pt, tracking: 0.28em, fill: ink)[OF THE CHRISTIAN RELIGION]
     }}))
-    place(center + top, dy: 3.2in, image("art/vignette.png", width: 2.5in))
+    place(center + top, dy: 3.2in, image("art/vignette-vol-{n}.png", width: 2.5in))
     place(center + top, dy: 5.05in, box(width: 4.5in, {{
       caps([Volume {ROMAN[n - 1]} · Book {book}], 8.5pt, gold, tracking: 0.3em)
       v(0.1in)
@@ -336,6 +347,7 @@ def front(n, modern=False):
 
 
 if __name__ == "__main__":
+    flat_vignettes()
     for n, files in enumerate(volumes(), start=1):
         print_book(n, files)
         cover(n)

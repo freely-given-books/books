@@ -1,6 +1,6 @@
 {
-  "release": "2026.12.26",
-  "colophon": "0.89.0",
+  "release": "2026.12.29",
+  "colophon": "0.95.0",
   "books": [
     {
       "book": "1689-baptist-confession/1689-baptist-confession",
@@ -112,55 +112,69 @@
       ]
     },
     {
-      "author": "Anonymous",
       "book": "anonymous/the-anatomy-of-simon-magus",
-      "built_with": "adopted from R2",
-      "carried": true,
-      "coverage": {
-        "added": 43,
-        "by_editor": 6401,
-        "by_machine": 2733,
-        "form": 8763,
-        "form_pct": 28.7,
-        "gaps": 11,
-        "grammar": 404,
-        "grammar_pct": 1.3,
-        "notes_added": 4,
-        "notes_dropped": 1,
-        "open": 0,
-        "removed": 89,
-        "restored": 11,
-        "unchanged": 68.7,
-        "wording": 383,
-        "wording_pct": 1.3,
-        "words": 30558
-      },
+      "unit": "anonymous/the-anatomy-of-simon-magus",
       "edition": "classic",
       "folder": "the-anatomy-of-simon-magus",
+      "title": "The Anatomy of Simon Magus",
+      "author": "Anonymous",
+      "version": "v7.1",
       "lulu_revision": 7,
+      "summary": "The 1700 printing in modern spelling and grammar, with translations of the Latin, a foreword and an abbreviations guide; two slips of the author's corrected (Jehu the Seer, Apollos).",
       "signed_off": {
-        "commit": "69b5ce857d4ca05644e8694c539e54561ca3bb92",
-        "date": "2026-11-03",
-        "note": "",
-        "signature_verified": true,
+        "tag": "anonymous/the-anatomy-of-simon-magus/v7.1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
         "signer": "Courtney",
-        "tag": "anonymous/the-anatomy-of-simon-magus/v7"
+        "note": "Print: changed since v7 (cover.pdf: 1 page(s) differ: 1); not a Lulu revision.",
+        "signature_verified": true
       },
+      "carried": false,
+      "template": "fgbooks 0.14.0",
       "sources": [
         {
-          "description": "EEBO-TCP A25330: The Anatomy of Simon Magus, or, The Sin of Simony Laid Open (London, Charles Brome, 1700)",
           "file": "source/A25330.tcp.xml",
-          "sha256": "3a437401c8512841d57ac1a02b2b76d781c833e5604bcf4417c770fa1ef8d0f8",
-          "url": "https://github.com/textcreationpartnership/A25330"
+          "description": "EEBO-TCP A25330: The Anatomy of Simon Magus, or, The Sin of Simony Laid Open (London, Charles Brome, 1700)",
+          "url": "https://github.com/textcreationpartnership/A25330",
+          "sha256": "3a437401c8512841d57ac1a02b2b76d781c833e5604bcf4417c770fa1ef8d0f8"
         }
       ],
-      "summary": "The 1700 printing in modern spelling and grammar, with translations of the Latin, a foreword and an abbreviations guide; two slips of the author's corrected (Jehu the Seer, Apollos).",
-      "template": "fgbooks 0.14.0",
-      "title": "The Anatomy of Simon Magus",
-      "unit": "anonymous/the-anatomy-of-simon-magus",
-      "version": "v7",
       "witnesses": [],
+      "coverage": {
+        "words": 30558,
+        "form": 8763,
+        "grammar": 404,
+        "wording": 383,
+        "added": 43,
+        "removed": 89,
+        "by_editor": 6401,
+        "by_machine": 2733,
+        "gaps": 11,
+        "restored": 11,
+        "open": 0,
+        "notes_added": 4,
+        "notes_dropped": 1,
+        "unchanged": 68.7,
+        "form_pct": 28.7,
+        "grammar_pct": 1.3,
+        "wording_pct": 1.3
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)",
+        "print": "adopted from R2"
+      },
       "files": [
+        {
+          "name": "the-anatomy-of-simon-magus-v7-cover-front.png",
+          "bytes": 2440660,
+          "sha256": "44e32dcfa01101066bb24bdf0b16acf4fa65a9e2f1979574b00f4d281f0a36e5"
+        },
+        {
+          "name": "the-anatomy-of-simon-magus-v7.1.epub",
+          "bytes": 2831350,
+          "sha256": "8922c0cc98e36d6ac31d5b37d03bda18ef4ed89f31bbf1648faf285ad0f872c3"
+        },
         {
           "name": "the-anatomy-of-simon-magus-v7.pdf",
           "bytes": 1065677,
@@ -184,24 +198,14 @@
           }
         },
         {
-          "name": "the-anatomy-of-simon-magus-v7-cover-front.png",
-          "bytes": 2440660,
-          "sha256": "44e32dcfa01101066bb24bdf0b16acf4fa65a9e2f1979574b00f4d281f0a36e5"
+          "name": "the-anatomy-of-simon-magus-v7.1-reader.html",
+          "bytes": 3898278,
+          "sha256": "4952cd02d874681ac5c8fbfa2a15b3b8e004927e31bf5988608ffa14b2968bb5"
         },
         {
-          "name": "the-anatomy-of-simon-magus-v7.epub",
-          "bytes": 2730084,
-          "sha256": "e6b768806ab21f2dad6d0ffdd3a3818bfada33c018f03eaaee59375102541c0b"
-        },
-        {
-          "name": "the-anatomy-of-simon-magus-v7-reader.html",
-          "bytes": 3763161,
-          "sha256": "59e2891e8f88b5d2006cb77ae683f851e55945f71f603a2d0a99124c8910051f"
-        },
-        {
-          "name": "the-anatomy-of-simon-magus-v7-compare.html",
-          "bytes": 2547261,
-          "sha256": "c317e8747f775a7fd4d657803f9db0dba71feae71163cba2fcedc3aa007b5c5d"
+          "name": "the-anatomy-of-simon-magus-v7.1-compare.html",
+          "bytes": 2547263,
+          "sha256": "4692a8f88ad36349a3676f82d4e63806696f90df5315714e467576b67cd4d2ef"
         },
         {
           "name": "the-anatomy-of-simon-magus-v7-cover-back.webp",
@@ -217,6 +221,820 @@
           "name": "the-anatomy-of-simon-magus-v7-cover-front.webp",
           "bytes": 371720,
           "sha256": "c49de3cd0e0a902bc37bce36f89b88c786e4a86b1074715a9b9092e5cd162893"
+        }
+      ]
+    },
+    {
+      "book": "apostolic-fathers/the-apostolic-fathers",
+      "unit": "apostolic-fathers/the-apostolic-fathers",
+      "edition": "classic",
+      "folder": "the-apostolic-fathers",
+      "title": "The Apostolic Fathers",
+      "author": "Clement, Ignatius, Polycarp, and Others",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "The Apostolic Fathers in J. B. Lightfoot's English with his introductions, transcribed from the 1891 printing: 1 and 2 Clement, the seven letters of Ignatius, Polycarp, the Martyrdom of Polycarp, the Didache, Barnabas and To Diognetus.",
+      "signed_off": {
+        "tag": "apostolic-fathers/the-apostolic-fathers/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [
+        {
+          "file": "source/lightfoot-1891.thml.xml",
+          "description": "Our transcription of the English translations and introductions in The Apostolic Fathers, ed. J. B. Lightfoot and J. R. Harmer (London: Macmillan, 1891) (CC0): the translations begun from CCEL's text and corrected to the 1891 pages, the introductions typed from them. Method: source/SOURCES.md",
+          "url": "https://archive.org/details/apostolicfathers00lighuoft",
+          "sha256": "f850b909e88afa57cb7538d91f948c8beddd78010959f19c51dd0cba418a3dd6"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The 1907 reprint of the same book: pp. 98-99, missing in the 1891 scan, and a check of the introductions",
+          "url": "https://archive.org/details/cu31924024254744"
+        }
+      ],
+      "coverage": {
+        "words": 60779,
+        "form": 230,
+        "grammar": 3,
+        "wording": 4,
+        "added": 0,
+        "removed": 2,
+        "by_editor": 244,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 2,
+        "notes_dropped": 0,
+        "unchanged": 99.6,
+        "form_pct": 0.4,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-apostolic-fathers-v1-cover-front.png",
+          "bytes": 922890,
+          "sha256": "9e4dd974189f72243e47e1f7ec7f562d2a8da7bb3cd0deeb118b91757082a9f5"
+        },
+        {
+          "name": "the-apostolic-fathers-v1-cover.pdf",
+          "bytes": 12900026,
+          "sha256": "0da0bf9357c8deb8f30ee5ed989ad8ba04e5308cf3407fb23e5f3b7a89cb0d21",
+          "wrap": {
+            "spine": 0.535,
+            "color": "#c2b3a0",
+            "back": "the-apostolic-fathers-v1-cover-back.webp",
+            "spine_image": "the-apostolic-fathers-v1-cover-spine.webp",
+            "front": "the-apostolic-fathers-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "the-apostolic-fathers-v1.epub",
+          "bytes": 1262356,
+          "sha256": "c0f7ac488e57058a673b57d000ac9429585068205fe6e50dfe3abb37dd938333"
+        },
+        {
+          "name": "the-apostolic-fathers-v1.pdf",
+          "bytes": 1252412,
+          "sha256": "497d019602a1a0a2da1ec55095c6ba479aa2ba30c79b79d1155217c6d0fe696a",
+          "print": {
+            "pages": 211,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "the-apostolic-fathers-v1-reader.html",
+          "bytes": 1851639,
+          "sha256": "df5dc3103e0d4fe0fa9021c111707e50ce72a8a6fbd06f787e1465e289ad949b"
+        },
+        {
+          "name": "the-apostolic-fathers-v1-compare.html",
+          "bytes": 766671,
+          "sha256": "ed34ce16b563de52300834f6c25911a16847c9d521fcd023cb44087f062d2a24"
+        },
+        {
+          "name": "the-apostolic-fathers-v1-cover-back.webp",
+          "bytes": 15100,
+          "sha256": "f8454dc6ab86c6ed9d380c382310e976f5ba7c536f39e82d343c1fed891ea01e"
+        },
+        {
+          "name": "the-apostolic-fathers-v1-cover-spine.webp",
+          "bytes": 4382,
+          "sha256": "b23457502f59210c487b4fc50addfe164f7967409f8df6f5d58ca3403f5be125"
+        },
+        {
+          "name": "the-apostolic-fathers-v1-cover-front.webp",
+          "bytes": 183542,
+          "sha256": "223316a315ae064621951a00aedf85b12e3d9b8b485aff7ecb01dd1e9d07f1e5"
+        }
+      ]
+    },
+    {
+      "book": "apostolic-fathers/the-apostolic-fathers",
+      "unit": "apostolic-fathers/the-apostolic-fathers/modern",
+      "edition": "modern",
+      "folder": "the-apostolic-fathers",
+      "title": "The Apostolic Fathers (Modern English)",
+      "author": "Clement, Ignatius, Polycarp, and Others",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "A new translation of the Apostolic Fathers from the Greek of Karl Bihlmeyer's edition (Tübingen, 1924), in modern English: 1 and 2 Clement, the seven letters of Ignatius, Polycarp, the Martyrdom of Polycarp, the Didache, Barnabas and To Diognetus, with notes, and with J. B. Lightfoot's introductions of 1891.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "apostolic-fathers/the-apostolic-fathers/modern/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (apostolic-fathers/the-apostolic-fathers/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-apostolic-fathers-v1-cover-modern-front.png",
+          "bytes": 922967,
+          "sha256": "4e62bea34ce7ce873478ff47af2399f3570ed3434f52e0f33d96446dc7b37974"
+        },
+        {
+          "name": "the-apostolic-fathers-v1-cover-modern.pdf",
+          "bytes": 12899755,
+          "sha256": "b9ca47fd37d63c4856ba76dc6ae64ad4def0428f2b851d01ff624afa02624269",
+          "wrap": {
+            "spine": 0.641,
+            "color": "#bfb09d",
+            "back": "the-apostolic-fathers-v1-cover-modern-back.webp",
+            "spine_image": "the-apostolic-fathers-v1-cover-modern-spine.webp",
+            "front": "the-apostolic-fathers-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "the-apostolic-fathers-v1-modern.epub",
+          "bytes": 1312626,
+          "sha256": "804cf0f8b4dd111a4d00df8b4ec720d1ac3f9158f71cbcdd06395283f872229d"
+        },
+        {
+          "name": "the-apostolic-fathers-v1-modern.pdf",
+          "bytes": 3253811,
+          "sha256": "ae1cbdb247104181b44ac2a6b9d80ef14bcf9fe6a027b7c0e84bf17b12c4f000",
+          "print": {
+            "pages": 258,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "the-apostolic-fathers-v1-modern-reader.html",
+          "bytes": 2145193,
+          "sha256": "8de97ab84a8ab5e6178380129d791968ac8cd8fce00e9e6185957267cb423099"
+        },
+        {
+          "name": "the-apostolic-fathers-v1-cover-modern-back.webp",
+          "bytes": 16792,
+          "sha256": "a6dcf427ca14a60307cd073d0b432ebc42115d9f14ff66500e4ec2de3034f628"
+        },
+        {
+          "name": "the-apostolic-fathers-v1-cover-modern-spine.webp",
+          "bytes": 6082,
+          "sha256": "29199550195c8d87ffbcd7de0391b595b3d852aed957e2342db38e6383642d76"
+        },
+        {
+          "name": "the-apostolic-fathers-v1-cover-modern-front.webp",
+          "bytes": 184124,
+          "sha256": "8a21531986458f9350b308d27c6703ba574d82014a2d1a816d90d227f0068d3f"
+        }
+      ]
+    },
+    {
+      "book": "athanasius/on-the-incarnation",
+      "unit": "athanasius/on-the-incarnation",
+      "edition": "classic",
+      "folder": "on-the-incarnation",
+      "title": "Against the Heathen and On the Incarnation",
+      "author": "Athanasius",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Athanasius's Against the Heathen and On the Incarnation in the English of Archibald Robertson, with his introductions and notes, corrected to the printing of 1892.",
+      "signed_off": {
+        "tag": "athanasius/on-the-incarnation/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [
+        {
+          "file": "source/robertson-1892.thml.xml",
+          "description": "Our text of Archibald Robertson's translation in A Select Library of Nicene and Post-Nicene Fathers, second series, vol. IV (New York: The Christian Literature Company, 1892) (CC0): begun from CCEL's text and corrected to scans of the print. Method: source/SOURCES.md",
+          "url": "https://archive.org/details/selectlibraryofn0004henr",
+          "sha256": "2293033470d228027faf03e57337d3b719f953ffaf17ca7f52ab0ebc49bc1c52"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "A second scan of the same volume",
+          "url": "https://archive.org/details/selectlibraryofn04schauoft"
+        },
+        {
+          "description": "A third scan of the same volume",
+          "url": "https://archive.org/details/niceneandpostnic04unknuoft"
+        }
+      ],
+      "coverage": {
+        "words": 60466,
+        "form": 477,
+        "grammar": 0,
+        "wording": 29,
+        "added": 0,
+        "removed": 1,
+        "by_editor": 644,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 99.2,
+        "form_pct": 0.8,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-the-incarnation-v1-cover-front.png",
+          "bytes": 949416,
+          "sha256": "36e1a0d8a20470379fc1017fc44d339a84ac9e03fd034e70e0f0a18155d35ded"
+        },
+        {
+          "name": "on-the-incarnation-v1-cover.pdf",
+          "bytes": 11178830,
+          "sha256": "e6858dcfa3d8bb4655478dd8fe78a03f3f2a75f057f576cad4a188eb49ffa6a0",
+          "wrap": {
+            "spine": 0.492,
+            "color": "#b2b4af",
+            "back": "on-the-incarnation-v1-cover-back.webp",
+            "spine_image": "on-the-incarnation-v1-cover-spine.webp",
+            "front": "on-the-incarnation-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "on-the-incarnation-v1.epub",
+          "bytes": 1286539,
+          "sha256": "7c0dbd45c93dc9796b06eef03c33016adcdf83980788e7c88c31f0bc6e92683a"
+        },
+        {
+          "name": "on-the-incarnation-v1.pdf",
+          "bytes": 1568719,
+          "sha256": "8bc1b0ed6bb68bd4e649b1e0bcf9afe8a669224afda01add986b1547443aa36b",
+          "print": {
+            "pages": 192,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-the-incarnation-v1-reader.html",
+          "bytes": 1946543,
+          "sha256": "26299aac3aa5ebc29babaff15ed8cb3620d71c76892d5e6ebc052fcb893a3214"
+        },
+        {
+          "name": "on-the-incarnation-v1-compare.html",
+          "bytes": 933341,
+          "sha256": "c35a9851ffe3635a21547cb2a6b52f926cf7d3b45a5dbe18d4a4454838204ac2"
+        },
+        {
+          "name": "on-the-incarnation-v1-cover-back.webp",
+          "bytes": 17244,
+          "sha256": "25ca588868c6e64856982f7100a4ba646b5f178c0c6d2e2fbe3d9ed01f0acf6c"
+        },
+        {
+          "name": "on-the-incarnation-v1-cover-spine.webp",
+          "bytes": 6710,
+          "sha256": "e469dff80f0fe6936e61117e77cee9dfa4d0784a88ce568d50b556daad2b220a"
+        },
+        {
+          "name": "on-the-incarnation-v1-cover-front.webp",
+          "bytes": 215792,
+          "sha256": "5302514faea410f4c8211000385db120f12402493b50e8e17f191890ca67bfa1"
+        }
+      ]
+    },
+    {
+      "book": "athanasius/on-the-incarnation",
+      "unit": "athanasius/on-the-incarnation/modern",
+      "edition": "modern",
+      "folder": "on-the-incarnation",
+      "title": "Against the Heathen and On the Incarnation (Modern English)",
+      "author": "Athanasius",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Athanasius's Against the Heathen and On the Incarnation in modern English: Archibald Robertson's translation of 1892, modernized, and corrected from the Greek of Migne and of Robertson's edition of 1893, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "athanasius/on-the-incarnation/modern/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (athanasius/on-the-incarnation/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-the-incarnation-v1-cover-modern-front.png",
+          "bytes": 945997,
+          "sha256": "f8ffa469dca7926fed009b5d328594990fb8f1a0fdfc8cff56fb1a04bd79d889"
+        },
+        {
+          "name": "on-the-incarnation-v1-cover-modern.pdf",
+          "bytes": 11178170,
+          "sha256": "11a25e3cd17ea86dee0975dacadb76db91741ffa5ed3b5a4a469a0841e266098",
+          "wrap": {
+            "spine": 0.483,
+            "color": "#b2b5af",
+            "back": "on-the-incarnation-v1-cover-modern-back.webp",
+            "spine_image": "on-the-incarnation-v1-cover-modern-spine.webp",
+            "front": "on-the-incarnation-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "on-the-incarnation-v1-modern.epub",
+          "bytes": 1260579,
+          "sha256": "1ba54ed994ab2970a8133ef6a0b9ce4c75c918263f84f2ee5bcc0d7c83530973"
+        },
+        {
+          "name": "on-the-incarnation-v1-modern.pdf",
+          "bytes": 1480110,
+          "sha256": "a0fe34acc07d2152bb60770bbd403c8f651e9e8fbbc67ab4611c4201410d7ee6",
+          "print": {
+            "pages": 188,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-the-incarnation-v1-modern-reader.html",
+          "bytes": 1898332,
+          "sha256": "788b0402cb69b26ae31e0a0f1633c3a23c6705c6d3d7997cd2eec0bf4ea59c7b"
+        },
+        {
+          "name": "on-the-incarnation-v1-cover-modern-back.webp",
+          "bytes": 16502,
+          "sha256": "17aa31ebe5de6557ea632e89a04ae7758c11bd2eb90fe1468378139cf0726d0a"
+        },
+        {
+          "name": "on-the-incarnation-v1-cover-modern-spine.webp",
+          "bytes": 6386,
+          "sha256": "251414f4ce7ada0ab29a93c54e0b5b2d1c054493f477a4eb04460841f45f842f"
+        },
+        {
+          "name": "on-the-incarnation-v1-cover-modern-front.webp",
+          "bytes": 213394,
+          "sha256": "a178805075e8fcc649c34f2f07aee792a8bcc28785d01410cd5641263bd52076"
+        }
+      ]
+    },
+    {
+      "book": "augustine/homilies-on-first-john",
+      "unit": "augustine/homilies-on-first-john",
+      "edition": "classic",
+      "folder": "homilies-on-first-john",
+      "title": "Homilies on First John",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Augustine's ten homilies on the First Epistle of John, with our own English translation: the Latin of the Benedictines of Saint-Maur (1680, reprinted 1845), typed from the printed page, and a new translation into modern English checked against it, with explanatory notes.",
+      "signed_off": {
+        "tag": "augustine/homilies-on-first-john/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/tractatus-in-epistolam-joannis-1845.thml.xml",
+          "description": "Our transcription (CC0) of In Epistolam Joannis ad Parthos Tractatus X, Migne, Patrologia Latina 35 (Paris, 1845), cols. 1977-2062, the Benedictine text. Method: source/SOURCES.md",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_35",
+          "sha256": "18ab3c94ffdcba7966ed77ff36f622f59d245db6d6cfcf9796849545bd4101c2"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The Benedictines' own edition, Sancti Aurelii Augustini Opera, vol. III (Paris, 1680), cols. 825 ff.: decides where the 1845 reprint slipped",
+          "url": "https://archive.org/details/A2110952"
+        }
+      ],
+      "coverage": {
+        "words": 39535,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 24,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "homilies-on-first-john-v1-cover-front.png",
+          "bytes": 914233,
+          "sha256": "5d503da37a6ab81ad28bc79660b4ce90ce836b5999750de8e21a9947649d631d"
+        },
+        {
+          "name": "homilies-on-first-john-v1-cover.pdf",
+          "bytes": 9924533,
+          "sha256": "5d6cbeec351604d977efc6776dbf7fe7e981b0322b622dcc1027363da850d179",
+          "wrap": {
+            "spine": 0.409,
+            "color": "#c8b0a3",
+            "back": "homilies-on-first-john-v1-cover-back.webp",
+            "spine_image": "homilies-on-first-john-v1-cover-spine.webp",
+            "front": "homilies-on-first-john-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "homilies-on-first-john-v1.epub",
+          "bytes": 1228084,
+          "sha256": "8f72c0517cb8f5b69c5085745801eb8520dbea323efe55aaf05bd9e104731584"
+        },
+        {
+          "name": "homilies-on-first-john-v1.pdf",
+          "bytes": 1188543,
+          "sha256": "aa9282b8cb30d6177d2971154f22aac752eb80eaecf572836c988d1093f8196c",
+          "print": {
+            "pages": 155,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "homilies-on-first-john-v1-reader.html",
+          "bytes": 1796907,
+          "sha256": "6bc571f896e7d00b32da8fde9c4b79ff511e2e0be011c1ff1fe5c96f56989e66"
+        },
+        {
+          "name": "homilies-on-first-john-v1-compare.html",
+          "bytes": 592909,
+          "sha256": "8d8c9cafcfd0320a7e19d1e7332763108d493402f9c1ca0e43fbbfbd3a51bbd9"
+        },
+        {
+          "name": "homilies-on-first-john-v1-parallel.html",
+          "bytes": 615755,
+          "sha256": "2ecd4bf5af13c49f4af309f24acca6214ffdd960ac20a2f2de85dc0349095872"
+        },
+        {
+          "name": "homilies-on-first-john-v1-cover-back.webp",
+          "bytes": 8822,
+          "sha256": "78b11eefadcf46bf722accd401f01dde7443e144d8ead5b980216d53f99d1d94"
+        },
+        {
+          "name": "homilies-on-first-john-v1-cover-spine.webp",
+          "bytes": 4738,
+          "sha256": "d7c687e32fd6a72ca0d33eefe0dbdd59c04d0c13437c4dc0be9184485e4d32e3"
+        },
+        {
+          "name": "homilies-on-first-john-v1-cover-front.webp",
+          "bytes": 198918,
+          "sha256": "109537ab391ac60bce2637fa5868381de8c8f67116582228e929eb0a6f9258f4"
+        }
+      ]
+    },
+    {
+      "book": "augustine/homilies-on-first-john",
+      "unit": "augustine/homilies-on-first-john/modern",
+      "edition": "modern",
+      "folder": "homilies-on-first-john",
+      "title": "Homilies on First John (Modern English)",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Augustine's ten homilies on the First Epistle of John, made from the Benedictines' Latin (1680, reprinted 1845) and checked against it section by section, with explanatory notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "augustine/homilies-on-first-john/modern/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (augustine/homilies-on-first-john/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "homilies-on-first-john-v1-cover-modern-front.png",
+          "bytes": 916686,
+          "sha256": "d46ccf7de71e621380a8f0e6fc321986e22fc7a67c6273e6c5a0dc96a1b89cc3"
+        },
+        {
+          "name": "homilies-on-first-john-v1-cover-modern.pdf",
+          "bytes": 9954659,
+          "sha256": "ef16659413c8ba521854b206c2911e0392d606f4f6850961315b92345c2fb8e3",
+          "wrap": {
+            "spine": 0.483,
+            "color": "#c9b0a4",
+            "back": "homilies-on-first-john-v1-cover-modern-back.webp",
+            "spine_image": "homilies-on-first-john-v1-cover-modern-spine.webp",
+            "front": "homilies-on-first-john-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "homilies-on-first-john-v1-modern.epub",
+          "bytes": 1243409,
+          "sha256": "3ce26fb083d53d2596d4ab7f10c8777df56266133a35e2fd521063079af10bbd"
+        },
+        {
+          "name": "homilies-on-first-john-v1-modern.pdf",
+          "bytes": 1752276,
+          "sha256": "c8feffe482b40d57cd31b4d1db5e063e4d642be92587ddc8b429d30a49e1baa3",
+          "print": {
+            "pages": 188,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "homilies-on-first-john-v1-modern-reader.html",
+          "bytes": 1908336,
+          "sha256": "3d172548cd786ae3b4f18883400914c2da68cf4cb9b10259a3e37771b241d240"
+        },
+        {
+          "name": "homilies-on-first-john-v1-cover-modern-back.webp",
+          "bytes": 22462,
+          "sha256": "8c187c30063f658d55213e1524624d49d3b3979da9d92744e17fddd966ce51af"
+        },
+        {
+          "name": "homilies-on-first-john-v1-cover-modern-spine.webp",
+          "bytes": 4430,
+          "sha256": "35996828a80dec619aaf14063047f041d3411b5d3fa94cc2dd7fa6b388a091c5"
+        },
+        {
+          "name": "homilies-on-first-john-v1-cover-modern-front.webp",
+          "bytes": 199958,
+          "sha256": "bb0dee01f6a762de2a2ea26624fd9381a70533c9fadeac98d7b6702333631d62"
+        }
+      ]
+    },
+    {
+      "book": "augustine/homilies-on-the-songs-of-ascents",
+      "unit": "augustine/homilies-on-the-songs-of-ascents",
+      "edition": "classic",
+      "folder": "homilies-on-the-songs-of-ascents",
+      "title": "Homilies on the Songs of Ascents",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Augustine's sermons on the fifteen Songs of Ascents (Psalms 120-134), with our own English translation: the Latin of the Benedictines of Saint-Maur (1681, reprinted 1845), typed from the printed page, and a new translation into modern English checked against it, with explanatory notes.",
+      "signed_off": {
+        "tag": "augustine/homilies-on-the-songs-of-ascents/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/enarrationes-in-psalmos-119-133-1845.thml.xml",
+          "description": "Our transcription (CC0) of Enarrationes in Psalmos 119-133, Migne, Patrologia Latina 37 (Paris, 1845), cols. 1596-1738, the Benedictine text. Method: source/SOURCES.md",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_37",
+          "sha256": "0b04dbd6adc0f33e56291aa1add7c72a06bb1ec1caddf600c2e5d7b7029cf72f"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The Benedictines' own edition, Sancti Aurelii Augustini Opera, vol. IV (Paris, 1681): decides where the 1845 reprint slipped",
+          "url": "https://archive.org/details/A211096"
+        }
+      ],
+      "coverage": {
+        "words": 65761,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 2,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-cover-front.png",
+          "bytes": 1018438,
+          "sha256": "758dea7f3b196561e683eec7735920ab24a5c655cf0159d4aad93a6230997271"
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-cover.pdf",
+          "bytes": 12456449,
+          "sha256": "15544c909f28658126ece0818d1864a9f457f7b3dc5c09b6245236b0fbaf15e8",
+          "wrap": {
+            "spine": 0.63,
+            "color": "#c3aa9e",
+            "back": "homilies-on-the-songs-of-ascents-v1-cover-back.webp",
+            "spine_image": "homilies-on-the-songs-of-ascents-v1-cover-spine.webp",
+            "front": "homilies-on-the-songs-of-ascents-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1.epub",
+          "bytes": 1405809,
+          "sha256": "91c5e1c4b3ae8310046b941cbe7c1aa31b64146c62e535004781b95c67010b2d"
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1.pdf",
+          "bytes": 2024235,
+          "sha256": "346e0ce2eac041589d83ba6d9eab2c4687787216cb07dedbfbf83707ab96c521",
+          "print": {
+            "pages": 253,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-reader.html",
+          "bytes": 2153333,
+          "sha256": "cc3145c656eb43c2ae08f289ab7322a83dd384a415a3ce5411217c339089a012"
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-compare.html",
+          "bytes": 1004348,
+          "sha256": "859dd81ae97c5f2c7f97e98ee16c8e4bcf9db13cb889578e346d1bb52f017871"
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-parallel.html",
+          "bytes": 1019687,
+          "sha256": "e50cf420d83d659ca7f920b45ae4c8bf37755e1eda7814f2cacc36fdd9bdf22e"
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-cover-back.webp",
+          "bytes": 10160,
+          "sha256": "57bee83a48d4d902e11929f3cb50bc66ea28d33b913af4a71a08e7d48eaf33af"
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-cover-spine.webp",
+          "bytes": 9640,
+          "sha256": "e76606f24e59765981ea94597c59b5184e9ad02f07f583a6a1004682d5124709"
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-cover-front.webp",
+          "bytes": 245326,
+          "sha256": "38c63f0febebe76083f333ffec70fcd50b15273e1ead73c85d036122836875e9"
+        }
+      ]
+    },
+    {
+      "book": "augustine/homilies-on-the-songs-of-ascents",
+      "unit": "augustine/homilies-on-the-songs-of-ascents/modern",
+      "edition": "modern",
+      "folder": "homilies-on-the-songs-of-ascents",
+      "title": "Homilies on the Songs of Ascents (Modern English)",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Augustine's sermons on the fifteen Songs of Ascents (Psalms 120-134), made from the Benedictines' Latin (1681, reprinted 1845) and checked against it section by section, with explanatory notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "augustine/homilies-on-the-songs-of-ascents/modern/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (augustine/homilies-on-the-songs-of-ascents/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-cover-modern-front.png",
+          "bytes": 1020576,
+          "sha256": "2da105a84fb327ed37ef82423ae81e285998aee7e81e76724d9b85b10dbcd8b5"
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-cover-modern.pdf",
+          "bytes": 12459553,
+          "sha256": "a0701ae333d2d70ddcca96a5b5241d4bf38a6310d3c6f6074e4e3500d055f909",
+          "wrap": {
+            "spine": 0.727,
+            "color": "#c2a99d",
+            "back": "homilies-on-the-songs-of-ascents-v1-cover-modern-back.webp",
+            "spine_image": "homilies-on-the-songs-of-ascents-v1-cover-modern-spine.webp",
+            "front": "homilies-on-the-songs-of-ascents-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-modern.epub",
+          "bytes": 1422066,
+          "sha256": "c4c7ae54b130ef2da8644dfe7e6eb890923685eb3df2a3e617edad411b2e2df4"
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-modern.pdf",
+          "bytes": 2599153,
+          "sha256": "513c46105c5f31a0cb9e351d10f150b2fc87a3991ba131e21623b2aed33749bf",
+          "print": {
+            "pages": 296,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-modern-reader.html",
+          "bytes": 2298071,
+          "sha256": "a92b10a8dd4be2b3cf8080a3a4a6e7ba7c35dd5bd291e7ee821147d475ac506b"
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-cover-modern-back.webp",
+          "bytes": 15736,
+          "sha256": "eebaed05f89315b83831e6adfa247ed1f73fa99ea492cc5744a4dc821d7b6c5f"
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-cover-modern-spine.webp",
+          "bytes": 10616,
+          "sha256": "b8f1372007b82d5372ce4549a20fb670d88aa177d22b0e98dadbddb847ca873d"
+        },
+        {
+          "name": "homilies-on-the-songs-of-ascents-v1-cover-modern-front.webp",
+          "bytes": 246222,
+          "sha256": "2175c79bec304ccfaff2275f715fab7b7dd57206480dbb9e4583ec0d96486ffd"
         }
       ]
     },
@@ -942,6 +1760,418 @@
       ]
     },
     {
+      "book": "gregory-the-great/on-simony",
+      "unit": "gregory-the-great/on-simony",
+      "edition": "classic",
+      "folder": "on-simony",
+      "title": "On Simony",
+      "author": "Gregory the Great",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "What Gregory the Great preached and wrote against simony, 590-603: his homily to the bishops in the English of Patrick Boyle (1908) and thirty-seven letters in the English of James Barmby (1895, 1898).",
+      "signed_off": {
+        "tag": "gregory-the-great/on-simony/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [
+        {
+          "file": "source/barmby-boyle.thml.xml",
+          "description": "Our text of James Barmby's translation of thirty-seven letters in A Select Library of Nicene and Post-Nicene Fathers, second series, vols. XII and XIII (New York: The Christian Literature Company, 1895 and 1898), begun from CCEL's text and corrected to scans of the prints, and of Patrick Boyle's A Homily of Saint Gregory the Great on the Pastoral Office (Dublin: M. H. Gill and Son, 1908), from a scan (CC0). Method: source/SOURCES.md",
+          "url": "https://archive.org/details/selectlibraryofn12scha",
+          "sha256": "e7f310ed658e18d507d2475b161d08fb55fb58ba2010e0c0962f4eac4aebda6e"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "Boyle's homily, 1908, the scan our text of it was made from",
+          "url": "https://archive.org/details/homilystgregory00greguoft"
+        },
+        {
+          "description": "Vol. XII, a second scan",
+          "url": "https://archive.org/details/selectlibraryofn12schauoft"
+        },
+        {
+          "description": "Vol. XIII",
+          "url": "https://archive.org/details/selectlibraryofn13schaff"
+        },
+        {
+          "description": "Vol. XIII, the printing of 1905",
+          "url": "https://archive.org/details/selectlibraryofn0013phil"
+        }
+      ],
+      "coverage": {
+        "words": 33514,
+        "form": 261,
+        "grammar": 0,
+        "wording": 50,
+        "added": 8,
+        "removed": 9,
+        "by_editor": 349,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 99.1,
+        "form_pct": 0.8,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.1
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-simony-v1-cover-front.png",
+          "bytes": 787381,
+          "sha256": "f0c8f9c06178a3acc90b1fa3e1eb6ee336353c246beb4887a40f51b4a03fff8a"
+        },
+        {
+          "name": "on-simony-v1-cover.pdf",
+          "bytes": 14089929,
+          "sha256": "450d7f4873e7b632787f088db5d1b03002d0470b03e3cae76200057900da1d5b",
+          "wrap": {
+            "spine": 0.317,
+            "color": "#babcaa",
+            "back": "on-simony-v1-cover-back.webp",
+            "spine_image": "on-simony-v1-cover-spine.webp",
+            "front": "on-simony-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "on-simony-v1.epub",
+          "bytes": 1067392,
+          "sha256": "2e1d02512689076ba67fc49b15d92320e89e8213c1f36919a0e40bf4298d5d4d"
+        },
+        {
+          "name": "on-simony-v1.pdf",
+          "bytes": 927413,
+          "sha256": "f925f68d8c31d688cee8ef782ecbc682cb48b026443927c5153ae50f5e3967af",
+          "print": {
+            "pages": 114,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-simony-v1-reader.html",
+          "bytes": 1545502,
+          "sha256": "04fd3210edfe86d26ecffa26db0cafab504f67b76b70dc71c066ed73a2655223"
+        },
+        {
+          "name": "on-simony-v1-compare.html",
+          "bytes": 513705,
+          "sha256": "d6a0f58a5e496f581578435b8ed9d58ba9baf78a2b856ceceb7c654c383e64f7"
+        },
+        {
+          "name": "on-simony-v1-cover-back.webp",
+          "bytes": 12212,
+          "sha256": "75f941434fea6e0fb31c067b71ec7ec1e804701a7e3606d081396933e7d0b6f2"
+        },
+        {
+          "name": "on-simony-v1-cover-spine.webp",
+          "bytes": 1342,
+          "sha256": "1d5de659feef7691fb4b53806bb22988d6acd41fb788d7c8e7475dddb89c1a5a"
+        },
+        {
+          "name": "on-simony-v1-cover-front.webp",
+          "bytes": 152828,
+          "sha256": "58be0a33ebbb7d542893dd20057b8ad47f90674bcd7aa2d696079c4588c79d0d"
+        }
+      ]
+    },
+    {
+      "book": "gregory-the-great/on-simony",
+      "unit": "gregory-the-great/on-simony/modern",
+      "edition": "modern",
+      "folder": "on-simony",
+      "title": "On Simony (Modern English)",
+      "author": "Gregory the Great",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Two homilies, the decree of the council at Rome in 595 and thirty-seven letters of Gregory the Great against simony, in modern English: the letters are James Barmby's translation, modernized and corrected from the Latin of the Monumenta Germaniae Historica (Ewald and Hartmann) and of Migne; the homilies and the decree are newly translated, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "gregory-the-great/on-simony/modern/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (gregory-the-great/on-simony/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-simony-v1-cover-modern-front.png",
+          "bytes": 784418,
+          "sha256": "01f297e98d37bb5ec782c7b2d134b0b850457e666a1dc86cf3642ce39a3041b7"
+        },
+        {
+          "name": "on-simony-v1-cover-modern.pdf",
+          "bytes": 14090450,
+          "sha256": "49f7713381c99768162125f7294014c299af6b0eac2dcb758d0299945994fb34",
+          "wrap": {
+            "spine": 0.333,
+            "color": "#babcaa",
+            "back": "on-simony-v1-cover-modern-back.webp",
+            "spine_image": "on-simony-v1-cover-modern-spine.webp",
+            "front": "on-simony-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "on-simony-v1-modern.epub",
+          "bytes": 1063308,
+          "sha256": "1404ba0c4d3062104905db9a9d0f793ab64dee8a4c72a05e9b3f904f0c47fc14"
+        },
+        {
+          "name": "on-simony-v1-modern.pdf",
+          "bytes": 1058061,
+          "sha256": "4337a9adec65bc51371cc0ffc1a20585e579ee6e8c3ea891dbe0fbe9acf82b4b",
+          "print": {
+            "pages": 121,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-simony-v1-modern-reader.html",
+          "bytes": 1558241,
+          "sha256": "ff22c2debf9546dd956150f82b2224158c9658400909259b730eaa16e2e33c0f"
+        },
+        {
+          "name": "on-simony-v1-cover-modern-back.webp",
+          "bytes": 16290,
+          "sha256": "a70843a572552512f6c9fae969bcf95ccff654b0315c8e680232627143a65865"
+        },
+        {
+          "name": "on-simony-v1-cover-modern-spine.webp",
+          "bytes": 1734,
+          "sha256": "63ca40c335c54a6d2e53276deb801b127fe3b1d8c30df4616d3c0fc6b0a97888"
+        },
+        {
+          "name": "on-simony-v1-cover-modern-front.webp",
+          "bytes": 151630,
+          "sha256": "1242d153987a4540143b953c8cff54a90b97f8d77672a256442c9e434e28cff5"
+        }
+      ]
+    },
+    {
+      "book": "gregory-the-great/the-pastoral-rule",
+      "unit": "gregory-the-great/the-pastoral-rule",
+      "edition": "classic",
+      "folder": "the-pastoral-rule",
+      "title": "The Pastoral Rule",
+      "author": "Gregory the Great",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Gregory the Great's Pastoral Rule in the English of James Barmby, with his preface, corrected to the printing of 1895.",
+      "signed_off": {
+        "tag": "gregory-the-great/the-pastoral-rule/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [
+        {
+          "file": "source/barmby-1895.thml.xml",
+          "description": "Our text of James Barmby's translation in A Select Library of Nicene and Post-Nicene Fathers, second series, vol. XII (New York: The Christian Literature Company, 1895) (CC0): begun from CCEL's text and corrected to scans of the print. Method: source/SOURCES.md",
+          "url": "https://archive.org/details/selectlibraryofn12scha",
+          "sha256": "fd48fde95aa417f8709a718deced6846601e35ec87aec6f0c7717d9394f1bc5f"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "A second scan of the same volume",
+          "url": "https://archive.org/details/selectlibraryofn12schauoft"
+        }
+      ],
+      "coverage": {
+        "words": 68480,
+        "form": 894,
+        "grammar": 1,
+        "wording": 96,
+        "added": 6,
+        "removed": 6,
+        "by_editor": 1413,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 98.6,
+        "form_pct": 1.3,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.1
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-pastoral-rule-v1-cover-front.png",
+          "bytes": 943165,
+          "sha256": "5177a98a83577b8482e48d3349b98271c38f1d38edd026d9338e7872ccc76fd0"
+        },
+        {
+          "name": "the-pastoral-rule-v1-cover.pdf",
+          "bytes": 11557643,
+          "sha256": "86677c317dfc8da156b9038414f5d2ea682167fee658ef544e6e999dbf84e086",
+          "wrap": {
+            "spine": 0.551,
+            "color": "#b6b8a7",
+            "back": "the-pastoral-rule-v1-cover-back.webp",
+            "spine_image": "the-pastoral-rule-v1-cover-spine.webp",
+            "front": "the-pastoral-rule-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "the-pastoral-rule-v1.epub",
+          "bytes": 1287730,
+          "sha256": "37ebef9ad1fb848ada8d74acb2bb682857076d0c0ae2edbfddf3e19f23e200b0"
+        },
+        {
+          "name": "the-pastoral-rule-v1.pdf",
+          "bytes": 1526727,
+          "sha256": "387ff5bf384f3c7216b95c527cf1967fbe89bd872e0b80c9f5b485c4980969e0",
+          "print": {
+            "pages": 218,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "the-pastoral-rule-v1-reader.html",
+          "bytes": 1944225,
+          "sha256": "706c583ea380707861ad57a272187a1f300dfc470a054483481c09976826e30f"
+        },
+        {
+          "name": "the-pastoral-rule-v1-compare.html",
+          "bytes": 1143998,
+          "sha256": "c872efecc978d90d98255055752ae2cb3137868f0123dba75962af59b7294156"
+        },
+        {
+          "name": "the-pastoral-rule-v1-cover-back.webp",
+          "bytes": 20902,
+          "sha256": "439eb430e9dd0c4a276eb3855d4b020a271607a3c34c050315819e30b8474304"
+        },
+        {
+          "name": "the-pastoral-rule-v1-cover-spine.webp",
+          "bytes": 5114,
+          "sha256": "c6b2f394657f3cca76ca0636fd023e354db52ce025097e46c06292273d118800"
+        },
+        {
+          "name": "the-pastoral-rule-v1-cover-front.webp",
+          "bytes": 206586,
+          "sha256": "9e56c29598815ed0562e8c4283ed918c1ce3070bb9dfce99eaed553e8396105b"
+        }
+      ]
+    },
+    {
+      "book": "gregory-the-great/the-pastoral-rule",
+      "unit": "gregory-the-great/the-pastoral-rule/modern",
+      "edition": "modern",
+      "folder": "the-pastoral-rule",
+      "title": "The Pastoral Rule (Modern English)",
+      "author": "Gregory the Great",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Gregory the Great's Pastoral Rule in modern English: James Barmby's translation of 1895, modernized, and corrected from the Latin of the Benedictine edition as H. R. Bramley (Oxford, 1874) and Migne print it, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "gregory-the-great/the-pastoral-rule/modern/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (gregory-the-great/the-pastoral-rule/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-pastoral-rule-v1-cover-modern-front.png",
+          "bytes": 940808,
+          "sha256": "c4939e20f18bafb84c68988212a294c7b4155ee4ec7fb5152859c1ff3f8b549c"
+        },
+        {
+          "name": "the-pastoral-rule-v1-cover-modern.pdf",
+          "bytes": 11558023,
+          "sha256": "a90307987f3c4047c11e8b2e74fc42c5b50d5d426a1bcb4fb69752f65b63eac6",
+          "wrap": {
+            "spine": 0.58,
+            "color": "#b6b8a6",
+            "back": "the-pastoral-rule-v1-cover-modern-back.webp",
+            "spine_image": "the-pastoral-rule-v1-cover-modern-spine.webp",
+            "front": "the-pastoral-rule-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "the-pastoral-rule-v1-modern.epub",
+          "bytes": 1289347,
+          "sha256": "c866ef2ff3bd86b270dccb20990ddb7123fe6fbc21fccef9bdb08b74fcf9d952"
+        },
+        {
+          "name": "the-pastoral-rule-v1-modern.pdf",
+          "bytes": 2066212,
+          "sha256": "f435e7de4144348743ed8fe365cbb1f09e21da8af0ad2a535648fd9963eb10b2",
+          "print": {
+            "pages": 231,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "the-pastoral-rule-v1-modern-reader.html",
+          "bytes": 2022646,
+          "sha256": "59b1c74722fe410a8ebd2085c52e99f847ca0014a1a6b43606f0b577c71844a2"
+        },
+        {
+          "name": "the-pastoral-rule-v1-cover-modern-back.webp",
+          "bytes": 21130,
+          "sha256": "8cd6742c3cfe409c73118f6f923941b299abbb0655ddf766d9c445ce546a5d9b"
+        },
+        {
+          "name": "the-pastoral-rule-v1-cover-modern-spine.webp",
+          "bytes": 5736,
+          "sha256": "16a64b99df62425873446c2e2aecfc5fd12cd20a3402b2be5ad0dea8188a9ebb"
+        },
+        {
+          "name": "the-pastoral-rule-v1-cover-modern-front.webp",
+          "bytes": 205130,
+          "sha256": "7bdc37e6c4953af919c32e1d8f12ec9047b035dd0cad4182cc96884669edbc95"
+        }
+      ]
+    },
+    {
       "book": "jan-hus/hus-on-simony",
       "unit": "jan-hus/hus-on-simony",
       "edition": "classic",
@@ -1125,6 +2355,182 @@
           "name": "hus-on-simony-v1-cover-modern-front.webp",
           "bytes": 66102,
           "sha256": "5a34112fbc8f997666d398656c637ea39362becc202b5ad2679f8d93a4f32ded"
+        }
+      ]
+    },
+    {
+      "book": "jerome/commentary-on-the-minor-prophets",
+      "unit": "jerome/commentary-on-the-minor-prophets",
+      "edition": "classic",
+      "folder": "commentary-on-the-minor-prophets",
+      "title": "Commentary on the Minor Prophets",
+      "author": "Jerome",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Jerome's commentaries on the twelve Minor Prophets, in two paperback volumes: a new English translation from the Latin of Migne's Patrologia Latina, volume 25 (1865), with notes and an index of Scripture.",
+      "signed_off": {
+        "tag": "jerome/commentary-on-the-minor-prophets/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "",
+      "sources": [
+        {
+          "file": "../commentaries/hosea/source/hosea.tei.xml",
+          "description": "Commentary on Hosea; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 815-946, with a new English translation, for Common Weal Press",
+          "sha256": "a96e9fd1b63f2cfbe954da198709573ffced3b49f39c759bec71d2991c40d8ed"
+        },
+        {
+          "file": "../commentaries/joel/source/joel.tei.xml",
+          "description": "Commentary on Joel; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 947-988, with a new English translation, for Common Weal Press",
+          "sha256": "8e01e2c2d6ee3895129ee66075c54890172d16411de17f816cf0b14e7db06ac7"
+        },
+        {
+          "file": "../commentaries/amos/source/amos.tei.xml",
+          "description": "Commentary on Amos; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 989-1096, with a new English translation, for Common Weal Press",
+          "sha256": "09dba2d9496998a441738ee889f2cc3264121021d9bdac61d1c632159adea120"
+        },
+        {
+          "file": "../commentaries/obadiah/source/obadiah.tei.xml",
+          "description": "Commentary on Obadiah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1097-1118, with a new English translation, for Common Weal Press",
+          "sha256": "4aede880edf455875fa92fb0c56e7db511e16cab8797db242f928f8f3d4cee62"
+        },
+        {
+          "file": "../commentaries/jonah/source/jonah.tei.xml",
+          "description": "Commentary on Jonah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1117-1152, with a new English translation, for Common Weal Press",
+          "sha256": "bf0bec5688e2821c619290e692b1ded76c1ffb88b77a62594bd13a91b5180e61"
+        },
+        {
+          "file": "../commentaries/micah/source/micah.tei.xml",
+          "description": "Commentary on Micah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1151-1230, with a new English translation, for Common Weal Press",
+          "sha256": "eef5646c2852994468840d63a119b28ab3aabc49b16e8ce4a27efc871bf07c20"
+        },
+        {
+          "file": "../commentaries/nahum/source/nahum.tei.xml",
+          "description": "Commentary on Nahum; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1231-1272, with a new English translation, for Common Weal Press",
+          "sha256": "a06b8e03153eb8d78d0a2d063021cda1ae63fa44bd4dfb7568e0f34354c18b95"
+        },
+        {
+          "file": "../commentaries/habakkuk/source/habakkuk.tei.xml",
+          "description": "Commentary on Habakkuk; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1273-1338, with a new English translation, for Common Weal Press",
+          "sha256": "1b7081cd5f6481464af41c44b15eaff59112d9aa7ed41309111a809567444381"
+        },
+        {
+          "file": "../commentaries/zephaniah/source/zephaniah.tei.xml",
+          "description": "Commentary on Zephaniah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1337-1388, with a new English translation, for Common Weal Press",
+          "sha256": "719e02fd7472002fb8ae596a2e6473602da1174ddea4bd8d3456c519fdc05c9a"
+        },
+        {
+          "file": "../commentaries/haggai/source/haggai.tei.xml",
+          "description": "Commentary on Haggai; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1387-1416, with a new English translation, for Common Weal Press",
+          "sha256": "e66618c3e973873392db11af5652eafb7fa07d45c74c4af6ce33d81be47a122d"
+        },
+        {
+          "file": "../commentaries/zechariah/source/zechariah.tei.xml",
+          "description": "Commentary on Zechariah; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1415-1542, with a new English translation, for Common Weal Press",
+          "sha256": "f338a21a4a04a56a34ca2b4e339033d98f24661608269eef776306357520dca6"
+        },
+        {
+          "file": "../commentaries/malachi/source/malachi.tei.xml",
+          "description": "Commentary on Malachi; Latin of Migne, Patrologia Latina 25 (the 1865 printing), columns 1541-1578, with a new English translation, for Common Weal Press",
+          "sha256": "b6c638015f6e96805da9d7e85475d65c9d23487b24c57116d2c13b6443737125"
+        }
+      ],
+      "witnesses": [],
+      "set": true,
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "commentary-on-the-minor-prophets-v1-vol-1.pdf",
+          "bytes": 5691136,
+          "sha256": "26913659940fb8c1eeb535a46bb867a9258b2ad34fbc27c23884993bad6e21a4",
+          "print": {
+            "pages": 509,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "commentary-on-the-minor-prophets-v1-vol-2.pdf",
+          "bytes": 4815045,
+          "sha256": "66223d15eeb0f925efe629de4899a09a1f077ff519da75c2a6b4a6a87657ef6d",
+          "print": {
+            "pages": 428,
+            "width": 6.0,
+            "height": 9.0
+          }
+        },
+        {
+          "name": "commentary-on-the-minor-prophets-v1-cover-vol-1-front.png",
+          "bytes": 227889,
+          "sha256": "6fc5a091b4a2bf13c788a95663120316ab67d1757eaaa83afc633c74c953712b"
+        },
+        {
+          "name": "commentary-on-the-minor-prophets-v1-cover-vol-1.pdf",
+          "bytes": 1328588,
+          "sha256": "e892e2ad171c72e78ca27cecf1cda103ce96507fc1bf32730c59d49bdcc1f74b",
+          "wrap": {
+            "spine": 1.206,
+            "color": "#3d4032",
+            "back": "commentary-on-the-minor-prophets-v1-cover-vol-1-back.webp",
+            "spine_image": "commentary-on-the-minor-prophets-v1-cover-vol-1-spine.webp",
+            "front": "commentary-on-the-minor-prophets-v1-cover-vol-1-front.webp"
+          }
+        },
+        {
+          "name": "commentary-on-the-minor-prophets-v1-cover-vol-2-front.png",
+          "bytes": 230983,
+          "sha256": "2ee51f7985f68a5bac51f42ebe12876123419e49fcfaf445b972c3d2cc2c6907"
+        },
+        {
+          "name": "commentary-on-the-minor-prophets-v1-cover-vol-2.pdf",
+          "bytes": 1331515,
+          "sha256": "4c13e045ba688b2b17e9f8dc1acdcff7e0c4716401c53f260615cde2ab819833",
+          "wrap": {
+            "spine": 1.024,
+            "color": "#494c3d",
+            "back": "commentary-on-the-minor-prophets-v1-cover-vol-2-back.webp",
+            "spine_image": "commentary-on-the-minor-prophets-v1-cover-vol-2-spine.webp",
+            "front": "commentary-on-the-minor-prophets-v1-cover-vol-2-front.webp"
+          }
+        },
+        {
+          "name": "commentary-on-the-minor-prophets-v1-cover-vol-1-back.webp",
+          "bytes": 26118,
+          "sha256": "95a58450534c093ba002d96d969fd67978fd175b349adb2d03be87e785f259d8"
+        },
+        {
+          "name": "commentary-on-the-minor-prophets-v1-cover-vol-1-spine.webp",
+          "bytes": 6020,
+          "sha256": "cf945e6187d4925de439d7ff39230eee0a56c19235b244a33bd77174c5c0a6f6"
+        },
+        {
+          "name": "commentary-on-the-minor-prophets-v1-cover-vol-1-front.webp",
+          "bytes": 45750,
+          "sha256": "ac3d3adea3acbfd5ecaea9998dfe48e2e596ab1c642e59cb7d62f35042723b0e"
+        },
+        {
+          "name": "commentary-on-the-minor-prophets-v1-cover-vol-2-back.webp",
+          "bytes": 24576,
+          "sha256": "60d53f04b789d431b39e1c3f492f95adddd6448bd2ca7d2aa67ae99ec87ab53a"
+        },
+        {
+          "name": "commentary-on-the-minor-prophets-v1-cover-vol-2-spine.webp",
+          "bytes": 6184,
+          "sha256": "4b334d6bce0e0808ecefe17f84e458023f7efdcb70895da1f7afc50ce198c511"
+        },
+        {
+          "name": "commentary-on-the-minor-prophets-v1-cover-vol-2-front.webp",
+          "bytes": 46122,
+          "sha256": "5b04921c79e01ec3b88d2d3be1823e75d80c3573f714f9e6aa2fb79c1dee8d7f"
         }
       ]
     },
@@ -1978,56 +3384,33 @@
       ]
     },
     {
-      "author": "John Calvin",
       "book": "john-calvin/institutes-of-the-christian-religion",
-      "built_with": {
-        "downloads": "adopted from R2",
-        "print": "adopted from R2"
-      },
-      "carried": true,
-      "coverage": {
-        "added": 158,
-        "by_editor": 6811,
-        "by_machine": 10,
-        "form": 3548,
-        "form_pct": 0.5,
-        "gaps": 0,
-        "grammar": 11,
-        "grammar_pct": 0.0,
-        "notes_added": 4,
-        "notes_dropped": 35,
-        "open": 0,
-        "removed": 191,
-        "restored": 0,
-        "unchanged": 99.4,
-        "wording": 838,
-        "wording_pct": 0.1,
-        "words": 691660
-      },
+      "unit": "john-calvin/institutes-of-the-christian-religion",
       "edition": "classic",
       "folder": "institutes-of-the-christian-religion",
-      "lulu_revision": 1,
+      "title": "Institutes of the Christian Religion",
+      "author": "John Calvin",
+      "version": "v2",
+      "lulu_revision": 2,
+      "summary": "Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (Calvin Translation Society, Edinburgh, 1845), in six volumes: the CCEL text checked word for word against the 1845 printing and restored to it where CCEL departs.",
       "signed_off": {
-        "commit": "be202f99f1d8f5bd7ba40b212dbb565f6f3ef772",
-        "date": "2026-12-05",
-        "note": "Print: changed since v1.1 (institutes-vol-2.pdf: 26 page(s) differ: 23, 24, 30, 32, 33, 34, 48, 53, 54, 89, 105, 108 ...; institutes-vol-4.pdf: 19 page(s) differ: 134, 172, 173, 178, 180, 237, 247, 253, 258, 260, 261, 262 ...; institutes-vol-5.pdf: 19 page(s) differ: 27, 36, 41, 44, 48, 73, 108, 123, 156, 169, 172, 180 ...; institutes-vol-6.pdf: 12 page(s) differ: 24, 51, 57, 91, 121, 157, 167, 173, 192, 197, 208, 223); not a Lulu revision.",
-        "signature_verified": true,
+        "tag": "john-calvin/institutes-of-the-christian-religion/v2",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
         "signer": "Courtney",
-        "tag": "john-calvin/institutes-of-the-christian-religion/v1.2"
+        "note": "",
+        "signature_verified": true
       },
+      "carried": false,
+      "template": "fgbooks 0.14.0",
       "sources": [
         {
-          "description": "CCEL ThML: John Calvin, Institutes of the Christian Religion, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845): the text",
           "file": "source/institutes.thml.xml",
-          "sha256": "d7995178c1fe1723d1124126010e430f12d0444239ad7f9a7c8c818aa9766717",
-          "url": "https://www.ccel.org/ccel/c/calvin/institutes.xml"
+          "description": "CCEL ThML: John Calvin, Institutes of the Christian Religion, trans. Henry Beveridge (Edinburgh: Calvin Translation Society, 1845): the text",
+          "url": "https://www.ccel.org/ccel/c/calvin/institutes.xml",
+          "sha256": "d7995178c1fe1723d1124126010e430f12d0444239ad7f9a7c8c818aa9766717"
         }
       ],
-      "summary": "Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (Calvin Translation Society, Edinburgh, 1845), in six volumes: the CCEL text checked word for word against the 1845 printing and restored to it where CCEL departs.",
-      "template": "fgbooks 0.14.0",
-      "title": "Institutes of the Christian Religion",
-      "unit": "john-calvin/institutes-of-the-christian-religion",
-      "version": "v1.2",
       "witnesses": [
         {
           "description": "The 1845 printing, vol. 1 (archive.org scan, University of Toronto copy), read with Kraken and Tesseract and collated with the CCEL text: every difference checked on the page image",
@@ -2042,71 +3425,141 @@
           "url": "https://archive.org/details/institutesofthec03calvuoft"
         }
       ],
+      "coverage": {
+        "words": 691660,
+        "form": 3548,
+        "grammar": 11,
+        "wording": 838,
+        "added": 158,
+        "removed": 191,
+        "by_editor": 6811,
+        "by_machine": 10,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 4,
+        "notes_dropped": 35,
+        "unchanged": 99.4,
+        "form_pct": 0.5,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.1
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
       "files": [
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-1-front.png",
-          "bytes": 146651,
-          "sha256": "f6915f60a7150143f967ae3b819ab23b5eaafd9b48d5bc6bfbf9e811562086e5"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-1-front.png",
+          "bytes": 147803,
+          "sha256": "798856b4f74c8193d6ef7a3745410cf86cbabe5b8e0fbdfda8276b3fe1f21d09"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-1.epub",
-          "bytes": 593667,
-          "sha256": "8724cb9515dc1d2bd690dd96e5c97d569ff618f73c831dc696d7592b3367d9f5"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-1.pdf",
+          "bytes": 662744,
+          "sha256": "a7385edc856303f4b3437e31b637115e93fd1fd6b36b66138186f937e7566875",
+          "wrap": {
+            "spine": 0.641,
+            "color": "#43715e",
+            "back": "institutes-of-the-christian-religion-v2-cover-vol-1-back.webp",
+            "spine_image": "institutes-of-the-christian-religion-v2-cover-vol-1-spine.webp",
+            "front": "institutes-of-the-christian-religion-v2-cover-vol-1-front.webp"
+          }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-2-front.png",
-          "bytes": 149660,
-          "sha256": "d57394028e406425921b9e8c7103261a8e38c840fb4082adaec14f69ae84a7e9"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-2-front.png",
+          "bytes": 150998,
+          "sha256": "95392090eb999fef92769c3bd0b3a8ecd422c7c1e75c5aa067b50693f101c6b9"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-2.epub",
-          "bytes": 655806,
-          "sha256": "e3e546bfcb9597e90b38b6e19c8304d16f8dba3cd07cbc354d999f6099168a16"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-2.pdf",
+          "bytes": 662128,
+          "sha256": "81200c813ea4180863c875b51f02396fc0e3d86885e190ecdfd15799dabe2e5c",
+          "wrap": {
+            "spine": 0.794,
+            "color": "#386d6f",
+            "back": "institutes-of-the-christian-religion-v2-cover-vol-2-back.webp",
+            "spine_image": "institutes-of-the-christian-religion-v2-cover-vol-2-spine.webp",
+            "front": "institutes-of-the-christian-religion-v2-cover-vol-2-front.webp"
+          }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-3-front.png",
-          "bytes": 151302,
-          "sha256": "eaa82d8e31234e6690e833a8eabb8aa7a1a3411802889c6da209d8ae74ef8b38"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-3-front.png",
+          "bytes": 152790,
+          "sha256": "891643d5fcff574dc3a003bf930cc1acd129f750841fae884ef27a29820aca7b"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-3.epub",
-          "bytes": 550163,
-          "sha256": "95ece226ccf9b1ad8ebd5a9dc0e1f385a53e2418ee653e0cb25d09b9af973eb6"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-3.pdf",
+          "bytes": 663099,
+          "sha256": "456caaf5a2e42d613aa3a56c3e7d4fcee23b3f33f378d884675f052be81b0d40",
+          "wrap": {
+            "spine": 0.537,
+            "color": "#325e78",
+            "back": "institutes-of-the-christian-religion-v2-cover-vol-3-back.webp",
+            "spine_image": "institutes-of-the-christian-religion-v2-cover-vol-3-spine.webp",
+            "front": "institutes-of-the-christian-religion-v2-cover-vol-3-front.webp"
+          }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-4-front.png",
-          "bytes": 150201,
-          "sha256": "cb2118c724ab1f5cfa83b695a7ae621d921154b1baa8f0eb1ea073e3193e54f7"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-4-front.png",
+          "bytes": 151743,
+          "sha256": "ca6fd0ca6a56ce20bb87013602741a7cd8130e36d56ad3d01940abaf4159f6b8"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-4.epub",
-          "bytes": 646557,
-          "sha256": "7847ac2819bfced8a2eb5ef695a0c3dc01c097f80509e4041c3fb6396111f74e"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-4.pdf",
+          "bytes": 662982,
+          "sha256": "77f443282a2131ed82102ee0bf23e90e981ee9c023cce987f6e33f622c5d7d69",
+          "wrap": {
+            "spine": 0.774,
+            "color": "#33507a",
+            "back": "institutes-of-the-christian-religion-v2-cover-vol-4-back.webp",
+            "spine_image": "institutes-of-the-christian-religion-v2-cover-vol-4-spine.webp",
+            "front": "institutes-of-the-christian-religion-v2-cover-vol-4-front.webp"
+          }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-5-front.png",
-          "bytes": 148182,
-          "sha256": "4b30609672b66eb0329fa3079fda40eac10060165dd9a5f577c3cdca0fd2c505"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-5-front.png",
+          "bytes": 149504,
+          "sha256": "298d545aaa517c020fb3c65e3ea52c2144e7f3d1b07c81d116bb03b24152fd4e"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-5.epub",
-          "bytes": 609247,
-          "sha256": "79dfd8fab12dfc0b0e7cdc20ec568ef7fa82643268cfbfff40c4c64d03da5018"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-5.pdf",
+          "bytes": 663536,
+          "sha256": "c2e9a760cc19551458438171fd28c9bc149a35062cc746e2cd16b4e34e4eb2fe",
+          "wrap": {
+            "spine": 0.7,
+            "color": "#3a4376",
+            "back": "institutes-of-the-christian-religion-v2-cover-vol-5-back.webp",
+            "spine_image": "institutes-of-the-christian-religion-v2-cover-vol-5-spine.webp",
+            "front": "institutes-of-the-christian-religion-v2-cover-vol-5-front.webp"
+          }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-6-front.png",
-          "bytes": 150191,
-          "sha256": "c2fde1c558aa452659d52f9e0eb55e87807cda3786937e0bc8928de443f90972"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-6-front.png",
+          "bytes": 151368,
+          "sha256": "eacdd1a5cda19a0cb7c62be41f57c68e408f73fcf5b9e6866f079584f9879eb3"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-6.epub",
-          "bytes": 568761,
-          "sha256": "cd85c5bfe4fd503e712758e0b5f79f1c1f1402a42fae1704f1e1a269c4a4a438"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-6.pdf",
+          "bytes": 663355,
+          "sha256": "8f7acf6cc9b12531ffe7086c2f95b6db4a0cdc9edab6e56d9ecf7ae7fd3f8c6b",
+          "wrap": {
+            "spine": 0.61,
+            "color": "#3f3865",
+            "back": "institutes-of-the-christian-religion-v2-cover-vol-6-back.webp",
+            "spine_image": "institutes-of-the-christian-religion-v2-cover-vol-6-spine.webp",
+            "front": "institutes-of-the-christian-religion-v2-cover-vol-6-front.webp"
+          }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-1.pdf",
-          "bytes": 1814592,
-          "sha256": "29ca67e3ff3441b4b685508bc1c65ba2b6b93a542e1a18685b9d1a6752ecee9c",
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-1.epub",
+          "bytes": 594735,
+          "sha256": "7f29b88a113388fb7fcc535b7c44eda0d83e13ba15c59436f639a33036b273b1"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-1.pdf",
+          "bytes": 1814582,
+          "sha256": "ae22c830c728e520c41ec3b280ebc046f3bdc7b4bed7e6ab22c6de0a00afcb30",
           "print": {
             "pages": 258,
             "width": 6.0,
@@ -2114,9 +3567,14 @@
           }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-2.pdf",
-          "bytes": 2259624,
-          "sha256": "db8264f8a2b74ddc61efdb03fe10deddc034cb0d59a911c3b4272b009cd803a0",
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-2.epub",
+          "bytes": 656972,
+          "sha256": "d90d52a4efc7d5dc1c480c90036212d2c950b155ddef09be2ed60267700ce470"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-2.pdf",
+          "bytes": 2259669,
+          "sha256": "05bfd50561ecfaacb992dea57d87ad9883df95928054bebbd907509c0730d7a5",
           "print": {
             "pages": 326,
             "width": 6.0,
@@ -2124,9 +3582,14 @@
           }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-3.pdf",
-          "bytes": 1573775,
-          "sha256": "62ee7c21b306cdc77a536a34f739ad61cd0cec05176021612eb1cac3e6234685",
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-3.epub",
+          "bytes": 551400,
+          "sha256": "fbae70ab8662550a99b94e7ad267e1baa41db6562f0f06e5ae26f2330878bb98"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-3.pdf",
+          "bytes": 1573765,
+          "sha256": "0a73912a4c0f01a701ce5c2be69d97dc92da80eb1aacd7be9553e113decf54bf",
           "print": {
             "pages": 212,
             "width": 6.0,
@@ -2134,9 +3597,14 @@
           }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-4.pdf",
-          "bytes": 2186421,
-          "sha256": "82202a570c5dae49c85ee3f1315050ae24f6cc2a5c887a4df012c4c11ec5c3c3",
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-4.epub",
+          "bytes": 648052,
+          "sha256": "6433b76821b4c602393696907d699fdc677c8dfcf7e8208cbf517aec330f4e5a"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-4.pdf",
+          "bytes": 2186400,
+          "sha256": "2eebe362b99826f1a57f80242cf9bbb1aa0937a636b12169a655879fe1cd0b05",
           "print": {
             "pages": 317,
             "width": 6.0,
@@ -2144,9 +3612,14 @@
           }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-5.pdf",
-          "bytes": 1885886,
-          "sha256": "64773f9ec3e6848a317ed602d257f878acd71d9fdf77c32bc36f486e143f4042",
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-5.epub",
+          "bytes": 610578,
+          "sha256": "33a8c0b402b41f795eb52b5e5f598a4815e7acf4c34fc17d8787e4d90cd94a9b"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-5.pdf",
+          "bytes": 1885881,
+          "sha256": "816bd6a182ef3f42c8c7851c25d5d5b975f7a43ec55cc6719c52b8054166e3c1",
           "print": {
             "pages": 284,
             "width": 6.0,
@@ -2154,9 +3627,14 @@
           }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-6.pdf",
-          "bytes": 1679851,
-          "sha256": "80e442fa48635816686870353d30ad1ea0b3bde18b29ad099eec8196cd319744",
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-6.epub",
+          "bytes": 569784,
+          "sha256": "5e9eac8af304ab6dd448747d5b87f01ac8f280f695bd14710c2ce1c524210d64"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-6.pdf",
+          "bytes": 1679831,
+          "sha256": "1ae6aedaa7c30af3083a866faa33ecf5ce113c012fe2fde6efb13e6f9b7c2e21",
           "print": {
             "pages": 244,
             "width": 6.0,
@@ -2164,289 +3642,327 @@
           }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-1.pdf",
-          "bytes": 707899,
-          "sha256": "f9377ca5ea2bf5c9fc5536bec008e343054690c0532ed1bb1e11cc1bf3f61d39",
-          "wrap": {
-            "spine": 0.641,
-            "color": "#43715e",
-            "back": "institutes-of-the-christian-religion-v1-cover-vol-1-back.webp",
-            "spine_image": "institutes-of-the-christian-religion-v1-cover-vol-1-spine.webp",
-            "front": "institutes-of-the-christian-religion-v1-cover-vol-1-front.webp"
-          }
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-1-reader.html",
+          "bytes": 1102356,
+          "sha256": "b7e97d5c54ee7d7fe01257eedf8c690f8738946844db12c8eb7bf0005e3e9703"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-2.pdf",
-          "bytes": 707273,
-          "sha256": "07251cdec571e53b6437e417074f844d020898427443b41b99d92a311c66569b",
-          "wrap": {
-            "spine": 0.794,
-            "color": "#386d6f",
-            "back": "institutes-of-the-christian-religion-v1-cover-vol-2-back.webp",
-            "spine_image": "institutes-of-the-christian-religion-v1-cover-vol-2-spine.webp",
-            "front": "institutes-of-the-christian-religion-v1-cover-vol-2-front.webp"
-          }
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-1-compare.html",
+          "bytes": 1509945,
+          "sha256": "f0bcbc64ea91c3681e23ca7c0be8b5c8dc79998302e6e05153ae37a6a9c62ba9"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-3.pdf",
-          "bytes": 707728,
-          "sha256": "eba206f1c32ea701f0f0d642b68a88f7c8803c71258e511039beb2032e70873a",
-          "wrap": {
-            "spine": 0.537,
-            "color": "#325e78",
-            "back": "institutes-of-the-christian-religion-v1-cover-vol-3-back.webp",
-            "spine_image": "institutes-of-the-christian-religion-v1-cover-vol-3-spine.webp",
-            "front": "institutes-of-the-christian-religion-v1-cover-vol-3-front.webp"
-          }
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-1-parallel.html",
+          "bytes": 1622106,
+          "sha256": "10540f85f26179e0a4c6753a9ff8c5f1b72a2238f1f1b3c933859e836a86da7e"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-4.pdf",
-          "bytes": 708116,
-          "sha256": "37025b1f568f97a00b2d015dbc3c9c019dc78bcffa7d2c515d07d8a2ac36aa20",
-          "wrap": {
-            "spine": 0.774,
-            "color": "#33507a",
-            "back": "institutes-of-the-christian-religion-v1-cover-vol-4-back.webp",
-            "spine_image": "institutes-of-the-christian-religion-v1-cover-vol-4-spine.webp",
-            "front": "institutes-of-the-christian-religion-v1-cover-vol-4-front.webp"
-          }
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-2-reader.html",
+          "bytes": 1296708,
+          "sha256": "82bb7f09f77fd97f5441608d4022a3538fddef1077a5b212d871ed8dc56c3f0c"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-5.pdf",
-          "bytes": 708223,
-          "sha256": "646e4438dde441884e9a0246ae0c67be93ce63906485dfefbad9f57daf71b8cf",
-          "wrap": {
-            "spine": 0.7,
-            "color": "#3a4376",
-            "back": "institutes-of-the-christian-religion-v1-cover-vol-5-back.webp",
-            "spine_image": "institutes-of-the-christian-religion-v1-cover-vol-5-spine.webp",
-            "front": "institutes-of-the-christian-religion-v1-cover-vol-5-front.webp"
-          }
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-2-compare.html",
+          "bytes": 2010509,
+          "sha256": "7424bb1b14a154270497c5267cb1d9a0be810a26ec6fa1e17d3b0220453c9b3f"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-6.pdf",
-          "bytes": 708224,
-          "sha256": "3b0718180e1e24ef91c7866eb6f5d1e88b7d1aa2e418dcb2932fc796126fdabc",
-          "wrap": {
-            "spine": 0.61,
-            "color": "#3f3865",
-            "back": "institutes-of-the-christian-religion-v1-cover-vol-6-back.webp",
-            "spine_image": "institutes-of-the-christian-religion-v1-cover-vol-6-spine.webp",
-            "front": "institutes-of-the-christian-religion-v1-cover-vol-6-front.webp"
-          }
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-2-parallel.html",
+          "bytes": 2168531,
+          "sha256": "b86ad3169db2370716c78f4ace5bb910da48597614627c4ed65fb46c77d87765"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-1-reader.html",
-          "bytes": 1100824,
-          "sha256": "55652a7e74d32007e29b732088f39ee9d655a19a8b252f9218cb8a42e22be68f"
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-3-reader.html",
+          "bytes": 1018496,
+          "sha256": "9e995991ebf7504dd7b43f8dc1b28a76f048ef2e5ba3e345cda9d9f31e0b7f63"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-1-compare.html",
-          "bytes": 1509947,
-          "sha256": "8236edb12a9f0c7971f8bd43a8d346b0de202d2b2f63185def4ac8cef403d756"
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-3-compare.html",
+          "bytes": 1254257,
+          "sha256": "3184bc808c62c972fbeadc806fcf715a8ff5da55fc672b789dc57cedd08b3217"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-1-parallel.html",
-          "bytes": 1622108,
-          "sha256": "807524d5f38b2ac4aa6ee264799d3234c038e0f03bfde26b7af9b38d2504b542"
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-3-parallel.html",
+          "bytes": 1410214,
+          "sha256": "c8def94bbb4c6e5c528ad06f0e742a66305c517beefb3b2f03236a26a6daf7e6"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-2-reader.html",
-          "bytes": 1294928,
-          "sha256": "2be976c8cf2f4f20cecff798f17b80ca05aecec1544a952e74eda34f93a8d21b"
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-4-reader.html",
+          "bytes": 1280605,
+          "sha256": "a58da3820e8f1ca82cc395c06fa7517d7c105fe0d6a44143bf4b1a11561c03a0"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-2-compare.html",
-          "bytes": 2010511,
-          "sha256": "5bad4ed5616825c26dbc0f2ae26874fbee732ac074d0a72a821507a29b642e89"
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-4-compare.html",
+          "bytes": 1928609,
+          "sha256": "b64c0e2ee636729c425650024459bb9490d0aaf5fdb1c459e5455470029edcae"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-2-parallel.html",
-          "bytes": 2168533,
-          "sha256": "8f8a7b9c017cb944965905dbf8e5566c21797adcac2a55de8ed7934d77c2abfb"
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-4-parallel.html",
+          "bytes": 2163116,
+          "sha256": "ebe96301680ee668e4e51eae04ca89fcec49a99fb218ce986cfc6ac1673cead9"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-3-reader.html",
-          "bytes": 1016516,
-          "sha256": "e999458ff0c4dc5ef9a33ffdb095d0c6b7802ae8e065c869bb17508adbad3732"
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-5-reader.html",
+          "bytes": 1176729,
+          "sha256": "5f9e7a81519743fa5e9a75a99c4c2441b12a2bb745f902f79a8bcb93d042dd70"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-3-compare.html",
-          "bytes": 1254259,
-          "sha256": "efdf1b0b196c2da8cfca7c55d61663c21c807e79ba23c316183c1fe88f77d4ae"
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-5-compare.html",
+          "bytes": 1628543,
+          "sha256": "b10a5c5fc23c1f856503f47930cfb582bf6a27c5aac36ce251a00d97194724d7"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-3-parallel.html",
-          "bytes": 1410216,
-          "sha256": "46fbe2a8a01264887e0c183d6f9535a8d80f43bab8a57ad5409e4d297bf1cf63"
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-5-parallel.html",
+          "bytes": 1951405,
+          "sha256": "5f4ef38cf5954017c131e23504a35aa61b42416ed78d32c871e91ede57b6a5cd"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-4-reader.html",
-          "bytes": 1278553,
-          "sha256": "ede0ea7de5eb3598d5e8798662e2cc728a2d71cff29e92887259857aac14cf44"
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-6-reader.html",
+          "bytes": 1097482,
+          "sha256": "28a650b1e9dcc589694bbd721965feb177e0eb0801a7894fc9b901f81e911b08"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-4-compare.html",
-          "bytes": 1928611,
-          "sha256": "575e153673aebc0acd121649b7a377283759120c54f4203c935d2f09a9cc65a6"
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-6-compare.html",
+          "bytes": 1472216,
+          "sha256": "95cf31473138c599da79872ca151c15dce3780ea7bc2d151af5f9c962f8d3489"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-4-parallel.html",
-          "bytes": 2163118,
-          "sha256": "a6f1e69628f541ba0dd455c925b3b6c9611e9664da0085ac8d271c0c82643fdd"
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-6-parallel.html",
+          "bytes": 1749848,
+          "sha256": "63c931d6a3112ec2554eb616aa97a62ecb874caa6f6362b030ababd5a01e2d3d"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-5-reader.html",
-          "bytes": 1174969,
-          "sha256": "30a4f903d85d8104a4ae2442b1496f3d9a31f3a32ddddc3f91b9fc374ef54fce"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-5-compare.html",
-          "bytes": 1628545,
-          "sha256": "f30ae49d5bf5863a52090b33282627bbaff27a1e03fc318178a9b269213342bc"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-5-parallel.html",
-          "bytes": 1951407,
-          "sha256": "7c0115beb52932a84a16fae58fa00e54ce9083441228732f252934d9ab1607cc"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-6-reader.html",
-          "bytes": 1095918,
-          "sha256": "36a93d74ed0b4542b5fd8268ae74a67f2f45b41e69de18aba38823c309ce6ed0"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-6-compare.html",
-          "bytes": 1472218,
-          "sha256": "1b8196aae8aa2c0a62e27b4dc74b932b5f2249bcee4fe719e239fd510e32e334"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1.2-institutes-vol-6-parallel.html",
-          "bytes": 1749850,
-          "sha256": "2f7e7c6f3fee044bcea47ba232326722b6d2f5a6315a37b07fb6af26758cd990"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-1-back.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-1-back.webp",
           "bytes": 46054,
           "sha256": "01cef4bd9a34ccf7b30fbf9691e865ef9f794c581361aa5141d86c92ac2140f9"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-1-spine.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-1-spine.webp",
           "bytes": 6810,
           "sha256": "ce3550817238f92db1d3b8337b3d7f40a42871085b6c10ca5c83d8ed19c91bad"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-1-front.webp",
-          "bytes": 30772,
-          "sha256": "20507d578cb3961cd7dc3b0c1f52672c44ce3218897b8c916510ba9b1fd93df8"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-1-front.webp",
+          "bytes": 30670,
+          "sha256": "668e6b5f51be5a4a1d502bd11c733dace268e3b6ee0a945e39d26ded9ccc9ca5"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-2-back.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-2-back.webp",
           "bytes": 50034,
           "sha256": "e8ee0a3252153d8de9b861128b4e4f16cb3043f463ee501fd68bb2a30657ecce"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-2-spine.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-2-spine.webp",
           "bytes": 7454,
           "sha256": "af78ede249f7d8243ae87e9515de7327b6f79587506b709b41219429dc9366c8"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-2-front.webp",
-          "bytes": 32788,
-          "sha256": "a6a3ec0bc366e151060e79077c752f8e83fa4123248a8df60264b18beec35239"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-2-front.webp",
+          "bytes": 32678,
+          "sha256": "fa834541aa8a0083e53583d36c6f783a8862db6c794e103f814feae417bf00e7"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-3-back.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-3-back.webp",
           "bytes": 52708,
           "sha256": "7f2beea370112681a43b4251b455b3e357a4e1da93dfc87066cbe400630e8a16"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-3-spine.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-3-spine.webp",
           "bytes": 6094,
           "sha256": "69a57f9f15028a9f3b50fcbda77bf5cdcd692ac98c3ea5369ace174737d005b1"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-3-front.webp",
-          "bytes": 34132,
-          "sha256": "1ba5c67758570f1023d7b93a71b52a1e5d471dec738eefe6b31e04dda8e5a279"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-3-front.webp",
+          "bytes": 34088,
+          "sha256": "7f778e09c59366e0b2cff3b8484a188313cb18eed3c72b72527175fe32dd81b3"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-4-back.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-4-back.webp",
           "bytes": 50026,
           "sha256": "c11ff6b4c89fc0b40c59eceb9f4fef1232e5913a7814a0651f8f85fbda5d2ce0"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-4-spine.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-4-spine.webp",
           "bytes": 7628,
           "sha256": "c942ed50c04cca429c84c5052020b6655c2080e2175f4ded5926e8d1855c45ce"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-4-front.webp",
-          "bytes": 34114,
-          "sha256": "70f3449329a658d52f6fb7048e103d2fd0614a08bcf8b60d40de362d87d3102c"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-4-front.webp",
+          "bytes": 34032,
+          "sha256": "1af4f6f0dd331a283f643ee85835cf2af283894a9dbcca108f57a8d10afd96f0"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-5-back.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-5-back.webp",
           "bytes": 48910,
           "sha256": "60b15cef193336835c6fdf18e364726aa63b762b6cb885c73d42e69d997ea7a1"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-5-spine.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-5-spine.webp",
           "bytes": 7562,
           "sha256": "5b228b9a12ca280b61c4162b59c362b6e711a915bd2469afc79c31d6f38e6e5c"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-5-front.webp",
-          "bytes": 32968,
-          "sha256": "53fd767ba492ffa7150ea5d51143ffb6e58c459b3884ed89acab8ea14dc278b2"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-5-front.webp",
+          "bytes": 32886,
+          "sha256": "1a173fc7cc1dadcbbcac75320a1135f6d9d068e6ba0b460d751f7b828f552382"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-6-back.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-6-back.webp",
           "bytes": 48244,
           "sha256": "4219aa767c81d423fd05c142e46e48a78f2e665d60b57d118d7d8a7bed09ba26"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-6-spine.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-6-spine.webp",
           "bytes": 7224,
           "sha256": "cb06e5f7232138b6616bf89e85efa5507834653b9a0675a1eeab5acd92a5ebb3"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-6-front.webp",
-          "bytes": 32886,
-          "sha256": "dfb78a172e20fb2ab75f5eb00a9fc4296351820190f8d4be32ef786f4ace19bb"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-6-front.webp",
+          "bytes": 32826,
+          "sha256": "1d74c4276f2fdb2163c3d1ea04e365aedc88c791e3f36810305f93bb0091a6e6"
         }
       ]
     },
     {
-      "author": "John Calvin",
-      "based_on": "v1.2",
       "book": "john-calvin/institutes-of-the-christian-religion",
-      "built_with": "adopted from R2",
-      "carried": true,
-      "coverage": null,
+      "unit": "john-calvin/institutes-of-the-christian-religion/modern",
       "edition": "modern",
       "folder": "institutes-of-the-christian-religion",
-      "lulu_revision": 1,
-      "signed_off": {
-        "commit": "125454e80bbc1c503700580f5ebe912fa542dca4",
-        "date": "2026-12-05",
-        "note": "Based on: the Classic v1.2 (john-calvin/institutes-of-the-christian-religion/v1.2).",
-        "signature_verified": true,
-        "signer": "Courtney",
-        "tag": "john-calvin/institutes-of-the-christian-religion/modern/v1"
-      },
-      "sources": [],
-      "summary": "Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (Calvin Translation Society, Edinburgh, 1845), in six volumes: the CCEL text checked word for word against the 1845 printing and restored to it where CCEL departs.",
-      "template": "fgbooks 0.14.0",
       "title": "Institutes of the Christian Religion (Modern English)",
-      "unit": "john-calvin/institutes-of-the-christian-religion/modern",
-      "version": "v1",
+      "author": "John Calvin",
+      "version": "v2",
+      "lulu_revision": 2,
+      "summary": "Calvin's Institutes of the Christian Religion in Henry Beveridge's translation (Calvin Translation Society, Edinburgh, 1845), in six volumes: the CCEL text checked word for word against the 1845 printing and restored to it where CCEL departs.",
+      "based_on": "v1.2",
+      "signed_off": {
+        "tag": "john-calvin/institutes-of-the-christian-religion/modern/v2",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1.2 (john-calvin/institutes-of-the-christian-religion/v1.2).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.14.0",
+      "sources": [],
       "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
       "files": [
         {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-1-modern.pdf",
-          "bytes": 1908804,
-          "sha256": "1678377a0f0580303afdd1a7766cb79605df0124fa05e96f1ad79485b14be59b",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-1-modern-front.png",
+          "bytes": 151217,
+          "sha256": "51de2c87167eb70bd2b20e7f11a45e291596fc8a098bd5fc2b9101947a061f78"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-1-modern.pdf",
+          "bytes": 665527,
+          "sha256": "b98a343bf5c6f4199c722e89a73f0923883c49e57081f33050f005e32ef0998c",
+          "wrap": {
+            "spine": 0.637,
+            "color": "#44715e",
+            "back": "institutes-of-the-christian-religion-v2-cover-vol-1-modern-back.webp",
+            "spine_image": "institutes-of-the-christian-religion-v2-cover-vol-1-modern-spine.webp",
+            "front": "institutes-of-the-christian-religion-v2-cover-vol-1-modern-front.webp"
+          }
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-2-modern-front.png",
+          "bytes": 154350,
+          "sha256": "7694a6eb131102415c6000598f01fc19631633a64897f5f2c34c9f435eb9c509"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-2-modern.pdf",
+          "bytes": 665168,
+          "sha256": "ad5bd1007a0c5e6176b281964d04df3572a497ee41fbce96f9b892149d5c4581",
+          "wrap": {
+            "spine": 0.785,
+            "color": "#386d6f",
+            "back": "institutes-of-the-christian-religion-v2-cover-vol-2-modern-back.webp",
+            "spine_image": "institutes-of-the-christian-religion-v2-cover-vol-2-modern-spine.webp",
+            "front": "institutes-of-the-christian-religion-v2-cover-vol-2-modern-front.webp"
+          }
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-3-modern-front.png",
+          "bytes": 156099,
+          "sha256": "d255eab14e9dcc9f4a5df6d827d0210a9e073377c0241019e71fcbd796191954"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-3-modern.pdf",
+          "bytes": 666143,
+          "sha256": "7a306c9cd6e79ac1d487b4afd7f66b3142e594c882f18381e681f68708159bcb",
+          "wrap": {
+            "spine": 0.515,
+            "color": "#325e78",
+            "back": "institutes-of-the-christian-religion-v2-cover-vol-3-modern-back.webp",
+            "spine_image": "institutes-of-the-christian-religion-v2-cover-vol-3-modern-spine.webp",
+            "front": "institutes-of-the-christian-religion-v2-cover-vol-3-modern-front.webp"
+          }
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-4-modern-front.png",
+          "bytes": 155073,
+          "sha256": "1876180a4fa4031a51e950c3ffafa3ac30fa7556357d878d447f2c65b441bdb8"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-4-modern.pdf",
+          "bytes": 665774,
+          "sha256": "3375f35143220fad315467394181b876f714a33a918cd05663573bcbd9d9d61b",
+          "wrap": {
+            "spine": 0.751,
+            "color": "#34507a",
+            "back": "institutes-of-the-christian-religion-v2-cover-vol-4-modern-back.webp",
+            "spine_image": "institutes-of-the-christian-religion-v2-cover-vol-4-modern-spine.webp",
+            "front": "institutes-of-the-christian-religion-v2-cover-vol-4-modern-front.webp"
+          }
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-5-modern-front.png",
+          "bytes": 152946,
+          "sha256": "025b39a69f728fb6ce3ad910f1f537bc2c8e28f2f59d01e39e2d2337ad2eeecd"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-5-modern.pdf",
+          "bytes": 666569,
+          "sha256": "ff7d2e5bcd55ed903266f8e8f0a6b0ffb57f4eacaa19db383d37844777493c7a",
+          "wrap": {
+            "spine": 0.688,
+            "color": "#3b4476",
+            "back": "institutes-of-the-christian-religion-v2-cover-vol-5-modern-back.webp",
+            "spine_image": "institutes-of-the-christian-religion-v2-cover-vol-5-modern-spine.webp",
+            "front": "institutes-of-the-christian-religion-v2-cover-vol-5-modern-front.webp"
+          }
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-6-modern-front.png",
+          "bytes": 154893,
+          "sha256": "d1e1ddf1b608fc6915eb6e933f4a29ede13cdeabad4fdc2917202b65269fa11b"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-6-modern.pdf",
+          "bytes": 666365,
+          "sha256": "167bfa105a548d0b7615efaf316e2a73b75e6e4e62679e3878a7be871a0b42e2",
+          "wrap": {
+            "spine": 0.603,
+            "color": "#403865",
+            "back": "institutes-of-the-christian-religion-v2-cover-vol-6-modern-back.webp",
+            "spine_image": "institutes-of-the-christian-religion-v2-cover-vol-6-modern-spine.webp",
+            "front": "institutes-of-the-christian-religion-v2-cover-vol-6-modern-front.webp"
+          }
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-1-modern.epub",
+          "bytes": 596086,
+          "sha256": "6c7ed8aa8d6b8c81f3a1c29d352d4f7c9a8796ffd9b039096c0f5913f5460125"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-1-modern.pdf",
+          "bytes": 1908794,
+          "sha256": "9409057b150c7df2b6f731e7138be904bd09ddb0a4a059c1e8ef9150114cbb8b",
           "print": {
             "pages": 256,
             "width": 6.0,
@@ -2454,9 +3970,14 @@
           }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-2-modern.pdf",
-          "bytes": 2356182,
-          "sha256": "c5a21d4b6aeda8a32e37efd8c266051776d2f5ab25b90eb02a42dbecc2aa6bdd",
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-2-modern.epub",
+          "bytes": 656466,
+          "sha256": "cbe725ea8242410e066f03b91002d1abf49d89c6381924017648adfc1c909bd4"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-2-modern.pdf",
+          "bytes": 2356172,
+          "sha256": "bf65eda2f12187dd5cc4460756ae438daf5cb907e41bbf619b256c8e99426477",
           "print": {
             "pages": 322,
             "width": 6.0,
@@ -2464,9 +3985,14 @@
           }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-3-modern.pdf",
-          "bytes": 1601518,
-          "sha256": "5aeae02f352a26e5b2bab95ab153e93f140d6668a9f26c079a9612a2b0a7103d",
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-3-modern.epub",
+          "bytes": 546165,
+          "sha256": "cbef9e878ac09f7ec444d3712b35c2c25aa6ea5ed40aaf1e7d040c7cb244d434"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-3-modern.pdf",
+          "bytes": 1601508,
+          "sha256": "7ce2c6a922da59afecaca3807bad8427ecb4c4064f95a41f2d87a02f7860b584",
           "print": {
             "pages": 202,
             "width": 6.0,
@@ -2474,9 +4000,14 @@
           }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-4-modern.pdf",
-          "bytes": 2204488,
-          "sha256": "346be0c43178c3fa849a0443ca6df5c7eb9c08f4e561f5aa57a961555ea2cd7f",
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-4-modern.epub",
+          "bytes": 639212,
+          "sha256": "f2333ea9abe37eff4c81f7d2edaa28fa456a636adca5410bc15d3ecd4cab7c49"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-4-modern.pdf",
+          "bytes": 2204478,
+          "sha256": "de8d26c7733990022f9d56c01ec10b203152f5aa91020b65cb42d62d5d602e48",
           "print": {
             "pages": 307,
             "width": 6.0,
@@ -2484,9 +4015,14 @@
           }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-5-modern.pdf",
-          "bytes": 1938238,
-          "sha256": "534fc5e4dc7874b3d5b71cd538b29a2204ddda00528d8a7aa741413c5259d0b5",
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-5-modern.epub",
+          "bytes": 610392,
+          "sha256": "45917d3a51f40283c9814ce70b280e5776fdd5d3cd19ca90b05165c3bba4826c"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-5-modern.pdf",
+          "bytes": 1938228,
+          "sha256": "bdc8f7da2e356f851eada39f7a118d173cca806e5d85d8c7b49cfb42eecd3396",
           "print": {
             "pages": 279,
             "width": 6.0,
@@ -2494,9 +4030,14 @@
           }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-6-modern.pdf",
-          "bytes": 1701757,
-          "sha256": "67196d33b302c17ef76c5f1410f5d7f7bc7eea6c20387c5c6fab73a4bc8bc70f",
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-6-modern.epub",
+          "bytes": 570497,
+          "sha256": "75f000a67d0ec36aa2f61fb1d654691c2a919ff2458c7e08c637343a15750313"
+        },
+        {
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-6-modern.pdf",
+          "bytes": 1701747,
+          "sha256": "08c6f83eebf6b9e1c6731f94d151e4329cbd250e79df9e75ab865931c3b2dfed",
           "print": {
             "pages": 241,
             "width": 6.0,
@@ -2504,256 +4045,124 @@
           }
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-1-modern.pdf",
-          "bytes": 710682,
-          "sha256": "bd5bed62c02008b1c98eccdb83ee9a0d82d11440ade562279f59bfa6ae4cf370",
-          "wrap": {
-            "spine": 0.637,
-            "color": "#44715e",
-            "back": "institutes-of-the-christian-religion-v1-cover-vol-1-modern-back.webp",
-            "spine_image": "institutes-of-the-christian-religion-v1-cover-vol-1-modern-spine.webp",
-            "front": "institutes-of-the-christian-religion-v1-cover-vol-1-modern-front.webp"
-          }
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-1-modern-reader.html",
+          "bytes": 1114086,
+          "sha256": "169696b71397978e66abd875fbd688d6a84d17b089d71a01a74ab985bb4e887c"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-2-modern.pdf",
-          "bytes": 710313,
-          "sha256": "d464b425cc291ae432372f194916206d9da3f9f3f7c94a3a5b1b7680098207b6",
-          "wrap": {
-            "spine": 0.785,
-            "color": "#386d6f",
-            "back": "institutes-of-the-christian-religion-v1-cover-vol-2-modern-back.webp",
-            "spine_image": "institutes-of-the-christian-religion-v1-cover-vol-2-modern-spine.webp",
-            "front": "institutes-of-the-christian-religion-v1-cover-vol-2-modern-front.webp"
-          }
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-2-modern-reader.html",
+          "bytes": 1303376,
+          "sha256": "e2d41807467e0b06dca816ece2e7170805a482c4d43ba821d4f848f577ec24d8"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-3-modern.pdf",
-          "bytes": 710772,
-          "sha256": "7182ba361ad12b44a194357e9f36a94d37a5aa24a536a89cf5c65512bca24a6d",
-          "wrap": {
-            "spine": 0.515,
-            "color": "#325e78",
-            "back": "institutes-of-the-christian-religion-v1-cover-vol-3-modern-back.webp",
-            "spine_image": "institutes-of-the-christian-religion-v1-cover-vol-3-modern-spine.webp",
-            "front": "institutes-of-the-christian-religion-v1-cover-vol-3-modern-front.webp"
-          }
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-3-modern-reader.html",
+          "bytes": 1008118,
+          "sha256": "0c06e4315c83bdd80c5f0830e6a99226c5d69067371a033edf087df93e61305c"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-4-modern.pdf",
-          "bytes": 710908,
-          "sha256": "501729aa9fbdd6f637a01ee0f7e9cc31a01e5149baad7d5f7bb1ccb8bf221f9a",
-          "wrap": {
-            "spine": 0.751,
-            "color": "#34507a",
-            "back": "institutes-of-the-christian-religion-v1-cover-vol-4-modern-back.webp",
-            "spine_image": "institutes-of-the-christian-religion-v1-cover-vol-4-modern-spine.webp",
-            "front": "institutes-of-the-christian-religion-v1-cover-vol-4-modern-front.webp"
-          }
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-4-modern-reader.html",
+          "bytes": 1260578,
+          "sha256": "932dd270fcae432da065b9529cb646a42f18e5af6504aeadd3a81a5dc264463f"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-5-modern.pdf",
-          "bytes": 711256,
-          "sha256": "23d6ec4067e6ba21a66e6999dadc572fdf340ad0fd819590e43ed955e1398479",
-          "wrap": {
-            "spine": 0.688,
-            "color": "#3b4476",
-            "back": "institutes-of-the-christian-religion-v1-cover-vol-5-modern-back.webp",
-            "spine_image": "institutes-of-the-christian-religion-v1-cover-vol-5-modern-spine.webp",
-            "front": "institutes-of-the-christian-religion-v1-cover-vol-5-modern-front.webp"
-          }
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-5-modern-reader.html",
+          "bytes": 1180433,
+          "sha256": "5e95085b4ba1ba0d1274345ec259895ed35065868c766ba6d53a5923b2a0c981"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-6-modern.pdf",
-          "bytes": 711234,
-          "sha256": "78a32b4767766cc703317c5b839d36012ee5774c7d9548cf213c87a548a34007",
-          "wrap": {
-            "spine": 0.603,
-            "color": "#403865",
-            "back": "institutes-of-the-christian-religion-v1-cover-vol-6-modern-back.webp",
-            "spine_image": "institutes-of-the-christian-religion-v1-cover-vol-6-modern-spine.webp",
-            "front": "institutes-of-the-christian-religion-v1-cover-vol-6-modern-front.webp"
-          }
+          "name": "institutes-of-the-christian-religion-v2-institutes-vol-6-modern-reader.html",
+          "bytes": 1098970,
+          "sha256": "e71914933d946840f9a731361ee3f589018cac0e464ac5fc1926442b1c93b74f"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-1-modern-front.png",
-          "bytes": 150072,
-          "sha256": "407563a8ac0fca6355dc9337418bcb07ab82b084c6e27fdb8a6b6ff2b764eb27"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-1-modern.epub",
-          "bytes": 595085,
-          "sha256": "3e928cfe064510f3e8e18f2036084eb194dd6bdb9b993877f21389d4ec842699"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-2-modern-front.png",
-          "bytes": 153073,
-          "sha256": "f47e48de3c08b786b448f7c4f88f0aa6f1422fb95c4c11d9f29b621f5090492e"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-2-modern.epub",
-          "bytes": 655122,
-          "sha256": "d96e2cb5488f33dae24242c10c9f964b25cfb08a96c3200e01a173e4b661da06"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-3-modern-front.png",
-          "bytes": 154643,
-          "sha256": "da0ce004fc69a7f8a11a2f67e177f83a55800e38d2dff3bf86615bdf75627873"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-3-modern.epub",
-          "bytes": 544843,
-          "sha256": "ac16454af23c1a69444e86b27dbb649bef784ce237bb8c058c5001d13a2695bf"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-4-modern-front.png",
-          "bytes": 153586,
-          "sha256": "2fc043b5d83999f73745c02be324146411e6a63d6eb4984239315bee50c7e5d8"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-4-modern.epub",
-          "bytes": 637816,
-          "sha256": "67460abb6b11daab873af2e302e039fc6652fda6d39cc925d5d56638412088c1"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-5-modern-front.png",
-          "bytes": 151626,
-          "sha256": "9e10564174bc34f7047223d22f87f54cb224caaf645e53738ff38b12c77f56b3"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-5-modern.epub",
-          "bytes": 609087,
-          "sha256": "2f41344c40498b11aac2005611aed9deb53f3c9177c968f37f0d42c35a87e5b0"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-6-modern-front.png",
-          "bytes": 153799,
-          "sha256": "5f65d37373715016583144e4a7f8281e6cd3ba8f13cdf6380be3f76418dd6084"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-6-modern.epub",
-          "bytes": 569325,
-          "sha256": "f7beb7e154800266000b0c55576511a8594f70b05148547f00059e005484e595"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-1-modern-reader.html",
-          "bytes": 1112501,
-          "sha256": "365a7cc0be534b4900149cddb90f2e3b6064b9335068aee0f6369924d1bb5d7d"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-2-modern-reader.html",
-          "bytes": 1301676,
-          "sha256": "e7d0e949631993002a1550a2b97f4f71df0fdb29541fc6db6c88ed5c112ba73f"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-3-modern-reader.html",
-          "bytes": 1006178,
-          "sha256": "4b20b7fa34f9e337963e70153e157c2ef3a555ee562c10ce5159962a46e40663"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-4-modern-reader.html",
-          "bytes": 1258598,
-          "sha256": "caaa872ea4600f2f873e4b89ff64a147629dc004eef95eeb80dee4f65a5d3cc9"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-5-modern-reader.html",
-          "bytes": 1178673,
-          "sha256": "e15c7c5930a3969c750620f30739b0a3cd573aa39883213ad659fdbaa183165d"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-institutes-vol-6-modern-reader.html",
-          "bytes": 1097514,
-          "sha256": "c073eeba94e9b4b72208348358a51ec1cbf59a5ec05a612ad6a42bc06ba42a3f"
-        },
-        {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-1-modern-back.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-1-modern-back.webp",
           "bytes": 42752,
           "sha256": "7f147df018580fd959b09130341330c775813b32e218b2d0e808c9abf51c57b6"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-1-modern-spine.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-1-modern-spine.webp",
           "bytes": 7858,
           "sha256": "8a81fffbe69ada8e7a8e25cceea3d4ef4e5ab8fc4465030b95658509c1f957dc"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-1-modern-front.webp",
-          "bytes": 32116,
-          "sha256": "bd14fe70e94e10cef8572b111feb56d94218d1dde9e951c79bb714b7a1a99b85"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-1-modern-front.webp",
+          "bytes": 32020,
+          "sha256": "4190f64afc90d50a278520cf5e905f96316f0845adc101a66addfc1f0a562ce3"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-2-modern-back.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-2-modern-back.webp",
           "bytes": 46760,
           "sha256": "288c77bbb197f4eb5ae53c5d53d3670417e9191e0686872cef5a674f7f873b59"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-2-modern-spine.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-2-modern-spine.webp",
           "bytes": 8354,
           "sha256": "a6c9eeee818a6e31a92d645202e888284d55d5ca7c96cf03176ee6033ad80ec0"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-2-modern-front.webp",
-          "bytes": 34034,
-          "sha256": "2662b7c108802e320c3ce92317094151a4ee327d2d4a056c6ee3ba13228dbfb3"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-2-modern-front.webp",
+          "bytes": 33934,
+          "sha256": "999507a182e07f679f3dce5d7e42799ed9f15f9c071686637e50d48cde543c68"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-3-modern-back.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-3-modern-back.webp",
           "bytes": 49340,
           "sha256": "2b1ea001422a373a9c965c9fabd33b48bee0991827cd3b96686df268b99e628e"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-3-modern-spine.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-3-modern-spine.webp",
           "bytes": 7026,
           "sha256": "9a28e15cbdd0782ab9b0f54f8f87b3c68e143fea6e543e20009f119bba8c24c4"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-3-modern-front.webp",
-          "bytes": 35660,
-          "sha256": "eaa3735a171589d58f35ff49f251615e8fc9b0d8357f0620675b7cce5cda82df"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-3-modern-front.webp",
+          "bytes": 35636,
+          "sha256": "d1de28fca2993ca3c89a49e026515fe9594a0819f0a9664004d3ca96f990505b"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-4-modern-back.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-4-modern-back.webp",
           "bytes": 46706,
           "sha256": "cebb9fae5873f1060a846ea8262a493657ae0c0e8b0e93bd4a170a87082710ba"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-4-modern-spine.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-4-modern-spine.webp",
           "bytes": 8802,
           "sha256": "48c0b76bd3a513aea5c2aa82286bfaef71eea912eb1ffd45b41659aaad0c792f"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-4-modern-front.webp",
-          "bytes": 35532,
-          "sha256": "61bd626edead4c3009b2f5a7f06b3fa7cf69ddb192cf91350af1a6926ca2b2d8"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-4-modern-front.webp",
+          "bytes": 35464,
+          "sha256": "38eabb5fe6a80b8d2c63931b5bdd82861c47f1a3ae86f34f5670bf3b260b84c6"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-5-modern-back.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-5-modern-back.webp",
           "bytes": 46020,
           "sha256": "f1b0017f9ef2dc3f5ba08db98b3e063c0783cdc60eb31c8bf56f104e84df9a4d"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-5-modern-spine.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-5-modern-spine.webp",
           "bytes": 8970,
           "sha256": "8fd22efbb020df83c5ddbc9a086d1dfb303c0a9a194b8a62858e2ac2f56d1d7e"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-5-modern-front.webp",
-          "bytes": 34500,
-          "sha256": "1041687b1c4c2167ab28d99c00398102dc278762ebb93cb6469c1742fb99b23f"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-5-modern-front.webp",
+          "bytes": 34400,
+          "sha256": "504c1ecee95dd27c60b6382b316cfcb8a632ea776a8018860319dbbbffdec03f"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-6-modern-back.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-6-modern-back.webp",
           "bytes": 45130,
           "sha256": "6734da3e803ca40f0a83e0f26c5ae4c135f5b3e6ea5729b81aeb638fb0578193"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-6-modern-spine.webp",
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-6-modern-spine.webp",
           "bytes": 8306,
           "sha256": "adcf58f4802f60c6bdbe14468f80a0c011b4f56e3eb04865e558e7f840ae1c31"
         },
         {
-          "name": "institutes-of-the-christian-religion-v1-cover-vol-6-modern-front.webp",
-          "bytes": 34308,
-          "sha256": "6222edca5ea0c574b659920772d413db2f2dc240458ac8baa5e0c9eae0280a83"
+          "name": "institutes-of-the-christian-religion-v2-cover-vol-6-modern-front.webp",
+          "bytes": 34324,
+          "sha256": "3adbfefd6103b55f3c36e8af06a21ab4521cebe33f39caca7aa6b8db3e31adf7"
         }
       ]
     },
@@ -2775,7 +4184,7 @@
         "note": "",
         "signature_verified": true
       },
-      "carried": false,
+      "carried": true,
       "template": "",
       "sources": [
         {
@@ -3283,7 +4692,7 @@
         "note": "",
         "signature_verified": true
       },
-      "carried": false,
+      "carried": true,
       "template": "",
       "sources": [
         {
@@ -4296,6 +5705,216 @@
           "name": "a-day-of-sacred-rest-v1-cover-modern-front.webp",
           "bytes": 31856,
           "sha256": "3eff5a6e63782b2f9a3b8c6dedb1db372222e485022acbe88bda791a869aec9f"
+        }
+      ]
+    },
+    {
+      "book": "john-owen/communion-with-god",
+      "unit": "john-owen/communion-with-god",
+      "edition": "classic",
+      "folder": "communion-with-god",
+      "title": "Communion with God",
+      "author": "John Owen",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "John Owen's Of Communion with God the Father, Son, and Holy Ghost, each person distinctly, in love, grace, and consolation (1657), in modern spelling from the EEBO-TCP transcription of the Oxford first printing, checked against its page images, with every Greek and Hebrew passage the transcription lacked read from the page.",
+      "signed_off": {
+        "tag": "john-owen/communion-with-god/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [
+        {
+          "file": "source/A53713.tcp.xml",
+          "description": "EEBO-TCP A53713: Of Communion with God the Father, Sonne, and Holy Ghost (Oxford, A. Lichfield for Tho. Robinson, 1657; Wing O778)",
+          "url": "https://github.com/textcreationpartnership/A53713",
+          "sha256": "31cd5b1c03644e81739fc78f19b8c427b67d9fe300133e576852d06b73da1f20"
+        },
+        {
+          "file": "source/A53713.supplied.xml",
+          "description": "The transcription's misreadings corrected to the 1657 page, and the section numbers of its margin, each read on the page images (the TCP file untouched)",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_of-communion-with-god_owen-john_1657",
+          "sha256": "eb68b1541bbfcf7376f114bfa627faa101fadec5366b2c3c083f10de86bf2004"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The 1657 first printing (EEBO film): three local OCR readings of all 324 images (Kraken, PaddleOCR, PaddleOCR-VL) collated with the TCP, every candidate and all 241 gaps (211 of them Greek or Hebrew) read on the page images",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_of-communion-with-god_owen-john_1657"
+        },
+        {
+          "description": "The Works of John Owen, ed. William H. Goold, vol. 2 (Edinburgh, 1851), as the Christian Classics Ethereal Library has it: a cross-check for the Greek and Hebrew, the Scripture references and the outline",
+          "url": "https://ccel.org/ccel/owen/communion"
+        }
+      ],
+      "coverage": {
+        "words": 144101,
+        "form": 16722,
+        "grammar": 64,
+        "wording": 1325,
+        "added": 231,
+        "removed": 618,
+        "by_editor": 7522,
+        "by_machine": 14067,
+        "gaps": 239,
+        "restored": 239,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 6,
+        "unchanged": 87.4,
+        "form_pct": 11.6,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.9
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "communion-with-god-v1.epub",
+          "bytes": 1357575,
+          "sha256": "d0e761fc21a8eeed520366f549f83b1946936560c9b8ba4b6bb2a8f94801fa77"
+        },
+        {
+          "name": "communion-with-god-v1.pdf",
+          "bytes": 4763116,
+          "sha256": "41d61093f9c50bff0052c7fd9ce9d25e2b6ad3bebe9defa2f0efde40db8438c5",
+          "print": {
+            "pages": 428,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "communion-with-god-v1-cover-front.png",
+          "bytes": 804809,
+          "sha256": "0a030af72452aedfbe99d62dfd619064687786ab8f388a3589df36da1a6f67a3"
+        },
+        {
+          "name": "communion-with-god-v1-cover.pdf",
+          "bytes": 3085105,
+          "sha256": "cccb8d323135a9d7ae681a223a278135fb3abb7de8365ee8416478be97818ef0",
+          "wrap": {
+            "spine": 1.024,
+            "color": "#b0c8d4",
+            "back": "communion-with-god-v1-cover-back.webp",
+            "spine_image": "communion-with-god-v1-cover-spine.webp",
+            "front": "communion-with-god-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "communion-with-god-v1-reader.html",
+          "bytes": 2388982,
+          "sha256": "6be549ddd97432a3d72af1b14a3c7d84a8ad7eef8f7d1675f869de480ab3e051"
+        },
+        {
+          "name": "communion-with-god-v1-compare.html",
+          "bytes": 6792394,
+          "sha256": "d516890a6faf85eb6a1886f06cb6c1215178f25e6f5bf7b74fd885acd0bc397c"
+        },
+        {
+          "name": "communion-with-god-v1-cover-back.webp",
+          "bytes": 24646,
+          "sha256": "0fb8b19d41bc4aed317c1ce8f316e999bb310752a82e5b1edfc5336f62d7c163"
+        },
+        {
+          "name": "communion-with-god-v1-cover-spine.webp",
+          "bytes": 6056,
+          "sha256": "aa387d374a712ef3a902153eefc49733393bae253d4e190323b2cb21122f4175"
+        },
+        {
+          "name": "communion-with-god-v1-cover-front.webp",
+          "bytes": 139158,
+          "sha256": "094b18e82bbc2ff0b9beb4b332850b8078ea9d55e97b2f7325892c8dbcf83251"
+        }
+      ]
+    },
+    {
+      "book": "john-owen/communion-with-god",
+      "unit": "john-owen/communion-with-god/modern",
+      "edition": "modern",
+      "folder": "communion-with-god",
+      "title": "Communion with God (Modern English)",
+      "author": "John Owen",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Owen's Communion with God in Modern English, the whole book: To the Reader, Part I (communion with the Father, in love), Part II (with the Son, in grace, personal and purchased, with the two digressions on Christ's excellence and on all wisdom laid up in him) and Part III (with the Holy Spirit, in consolation). Scripture from the Berean Standard Bible, kept closer to Owen's own Bible where his argument rests on its wording; his Latin and Greek translated in brackets.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "john-owen/communion-with-god/modern/v1",
+        "commit": "4379a764ea288d85cecaa0d51044c065161cbf0d",
+        "date": "2026-12-29",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (john-owen/communion-with-god/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.15.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "communion-with-god-v1-modern.epub",
+          "bytes": 1347494,
+          "sha256": "9fc74cc6199071111cbb7150b9070719c127b95e1823c98c1b2068dda499afec"
+        },
+        {
+          "name": "communion-with-god-v1-modern.pdf",
+          "bytes": 3143822,
+          "sha256": "08691987560382b38f0dd1e33c27be8b49fc9565bfe59b0beec45d479fdb25d6",
+          "print": {
+            "pages": 446,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "communion-with-god-v1-cover-modern-front.png",
+          "bytes": 808537,
+          "sha256": "39d880ab7654fd913e90f29b71a9b60ed8efd64b573a11e059495163fc493a0c"
+        },
+        {
+          "name": "communion-with-god-v1-cover-modern.pdf",
+          "bytes": 3088598,
+          "sha256": "84834bee1f4d90f316e01aea9c088545f661836f2466a7827beda1234ba78bca",
+          "wrap": {
+            "spine": 1.065,
+            "color": "#b0c8d3",
+            "back": "communion-with-god-v1-cover-modern-back.webp",
+            "spine_image": "communion-with-god-v1-cover-modern-spine.webp",
+            "front": "communion-with-god-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "communion-with-god-v1-modern-reader.html",
+          "bytes": 2311892,
+          "sha256": "f3ef6fc6075d6e2ccaaeb1871ce4b921e3b1ccdf4eebce4779eb30f3f97e3a73"
+        },
+        {
+          "name": "communion-with-god-v1-cover-modern-back.webp",
+          "bytes": 24532,
+          "sha256": "705c2da87dec88f4297f00c8f4b41efe9b3de5239680438b144347d87759049e"
+        },
+        {
+          "name": "communion-with-god-v1-cover-modern-spine.webp",
+          "bytes": 8056,
+          "sha256": "5a6c0bbef3c5f2255cf0032c849904dded35940e850dde9d3649b8a171e0253b"
+        },
+        {
+          "name": "communion-with-god-v1-cover-modern-front.webp",
+          "bytes": 141090,
+          "sha256": "23c29cc548dc1ffa40616be3cab94d689764cca3940cbd92e756349d0284bdfb"
         }
       ]
     },

@@ -93,16 +93,34 @@ TAG = re.compile(r"^\d{4}\.\d{2}\.\d{2}(\.\d+)?$")
 SERVED = re.compile(r"^[a-z0-9][a-z0-9._-]*\.(pdf|epub|zip|png|webp|html)$")
 
 
+def pairs(names):
+    """{interior PDF: its cover PDF} of one edition's release names. The interior is
+    the-book-v3<tail>.pdf for the cover the-book-v3-cover<tail>.pdf, or, where the PDF has a
+    name of its own (hus-on-simony-v1-on-simony.pdf, ...-v1-institutes-vol-1.pdf), the one
+    interior of that version that ends in <tail>."""
+    out = {}
+    inside = [n for n in names if n.endswith(".pdf") and not COVER.match(n)]
+    for n in names:
+        m = COVER.match(n)
+        if not m:
+            continue
+        base, tail = m.groups()
+        own = [i for i in inside if i == f"{base}{tail}.pdf"] or \
+              [i for i in inside if i.startswith(f"{base}-") and i.endswith(f"{tail}.pdf")]
+        if len(own) == 1:
+            out[own[0]] = n
+        else:
+            print(f"no print-ready zip for {n}: {len(own)} interiors fit it")
+    return out
+
+
 def downloads(cat):
     """{edition key: [release names]} of what goes to the bucket, the zips
     included; an edition key is (folder, modern?)."""
     out = {}
     for e in cat["books"]:
         names = [f["name"] for f in e["files"] if Path(f["name"]).suffix in FILES]
-        for n in list(names):
-            m = COVER.match(n)
-            if m and f"{m.group(1)}{m.group(2)}.pdf" in names:
-                names.append(f"{m.group(1)}{m.group(2)}-print-ready.zip")
+        names += [f"{inside[:-4]}-print-ready.zip" for inside in pairs(names)]
         key = (e["folder"], e.get("edition") == "modern")
         out.setdefault(key, []).extend(names)
     return out
@@ -160,12 +178,13 @@ def sha256_file(path):
 
 
 def print_ready(rel, name):
-    """Make the-book-v3-print-ready.zip from the-book-v3.pdf and
-    the-book-v3-cover.pdf in rel: stored, not compressed, with fixed dates,
-    so the same files make the same zip."""
+    """Make the-book-v3-print-ready.zip from the-book-v3.pdf and its cover
+    (pairs) in rel: stored, not compressed, with fixed dates, so the same
+    files make the same zip."""
     stem = name[:-len("-print-ready.zip")]
-    m = re.match(rf"^(.+?-{VERSION})(.*)$", stem)
-    cover = f"{m.group(1)}-cover{m.group(4)}.pdf"
+    cat = json.loads((rel / "catalog.json").read_text(encoding="utf-8"))
+    cover = next(p[f"{stem}.pdf"] for p in (pairs([f["name"] for f in e["files"]])
+                                            for e in cat["books"]) if f"{stem}.pdf" in p)
     path = rel / name
     with zipfile.ZipFile(path, "w", zipfile.ZIP_STORED) as z:
         for f in (f"{stem}.pdf", cover):

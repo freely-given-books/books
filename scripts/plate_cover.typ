@@ -104,6 +104,8 @@
   subtitle: none,
   author: [Author],
   spine-title: none,
+  // spine-author: none takes `author`; false (opt-in) leaves the name off a wide spine, the title alone
+  // and larger (The Apostolic Fathers)
   spine-author: none,
   // the clear space between anything on a thin spine and each fold: Lulu's
   // 1/8in, the most its trim can move the spine toward either cover
@@ -126,6 +128,11 @@
   epigraph: none,
   epigraph-source: none,
   isbn: none,
+  // band: a deep band round the whole wrap behind the title block (opt-in; the church fathers,
+  // scripts/fathers_cover.typ): (height: from the trim's head, fill, text, accent). On the spine the
+  // author stands in it (nothing with spine-author: false, but a diamond) and the title below it; the
+  // back's words begin under it. It crosses the folds level, so a spine that drifts shows nothing.
+  band: none,
   pages: 200,
   trim-width: 5.5in,
   trim-height: 8.5in,
@@ -178,7 +185,8 @@
       // --- spine and back: the plate's ground --------------------------------
       // `ground` is gradient stops (head to foot) or any fill
       let ground-fill = if type(ground) == array { gradient.linear(dir: ttb, ..ground) } else { ground }
-      place(top + left, rect(width: front-x, height: page-height, fill: ground-fill))
+      // (with a band the ground is one colour: it runs under the front too, so no hairline shows at the fold)
+      place(top + left, rect(width: if band != none { page-width } else { front-x }, height: page-height, fill: ground-fill))
 
       // --- front: the plate, cut at the fold and the bleed --------------------
       place(top + left, dx: front-x, box(width: trim-width + BLEED, height: page-height, clip: true, {
@@ -193,6 +201,9 @@
     }
     // the ground pass ends here; the rest is the type over it
     if layer != "ground" {
+    if band != none {
+      place(top + left, rect(width: page-width, height: BLEED + band.height, fill: band.fill))
+    }
     if wrap-art != none {
       place(top + left, wrap-art(spine-x, spine, page-height))
     }
@@ -242,9 +253,57 @@
     // running down it from that same point. The title runs down the rest.
     // Everything inside what survives the trim.
     let safe = spine - 2 * SPINE_TRIM
-    let spine-name = if spine-author != none { spine-author } else { author }
+    let spine-name = if spine-author == false { [] } else if spine-author != none { spine-author } else { author }
     let spine-title = if spine-title != none { spine-title } else { title }
-    if safe > 0.2in {
+    if band != none and safe <= 0.2in {
+      // a banded cover with a thin spine (about 100 to 180 pages): the name in the band and the title under it,
+      // each on one line down the strip that is `spine-clearance` from both folds; no seal
+      let w = spine - 2 * spine-clearance
+      assert(w > 0.06in, message: "a banded cover needs a spine of about 110 pages or more")
+      let size = calc.min(12pt, w / 0.7 * FIT)
+      let down(from, to, body) = place(top + center, dy: from, rotate(90deg, reflow: true,
+        box(width: to - from, height: spine, align(center + horizon, {
+          set text(top-edge: "bounds", bottom-edge: "bounds")
+          body
+        }))))
+      place(top + left, dx: spine-x, dy: BLEED, box(width: spine, height: trim-height, {
+        set align(center)
+        if spine-author != false {
+          down(0.5in, band.height - 0.14in, text(font: SERIF, weight: "medium", size: size * 0.95, tracking: 0.1em,
+            fill: band.text, upper(spine-name)))
+        }
+        down(band.height + 0.2in, trim-height - 0.5in, text(font: DISPLAY, weight: "bold", size: size, fill: ink,
+          upper(spine-title)))
+      }))
+    } else if band != none {
+      place(top + left, dx: spine-x, dy: BLEED, box(width: spine, height: trim-height, {
+        set align(center)
+        for (y, w, c) in ((0.42in, 1.2pt, band.accent), (0.48in, 0.5pt, band.accent)) {
+          place(top + center, dy: y, rect(width: safe, height: w, fill: c))
+        }
+        for (y, w) in ((0.42in, 1.2pt), (0.48in, 0.5pt)) {
+          place(bottom + center, dy: -y, rect(width: safe, height: w, fill: accent))
+        }
+        let s = calc.min(safe, 0.5in)
+        if seal != none { place(bottom + center, dy: -0.62in, seal(width: s, roundel: label, fountain: paper)) }
+        let foot = trim-height - 0.62in - s - 0.16in
+        // a line of type running down the spine between two heights, as large as fits
+        let down(from, to, body, most) = context {
+          let w = measure(body(10pt)).width
+          let size = calc.min(most, 10pt * ((to - from) / w))
+          place(top + center, dy: from, rotate(90deg, reflow: true,
+            box(width: to - from, height: safe, align(center + horizon, body(size)))))
+        }
+        if spine-author == false {
+          place(top + center, dy: (0.48in + band.height) / 2 - 5pt, diamond(12pt, band.accent, drawn: true))
+        } else {
+          down(0.62in, band.height - 0.14in, size => text(font: SERIF, weight: "medium", size: size,
+            tracking: 0.1em, fill: band.text, upper(spine-name)), calc.min(12pt, safe / 1in * 72pt * 0.5))
+        }
+        down(band.height + 0.2in, foot, size => text(font: DISPLAY, weight: "bold", size: size, fill: ink,
+          spine-title), calc.min(20pt, safe / 1in * 72pt * 0.62))
+      }))
+    } else if safe > 0.2in {
       place(top + left, dx: spine-x, dy: BLEED, box(width: spine, height: trim-height, {
         set align(center)
         for (edge, sign) in ((top, 1.0), (bottom, -1.0)) {
@@ -259,6 +318,11 @@
         let name-y = 0.66in
         let foot = trim-height - 0.62in - s - 0.16in
         let title-size = calc.min(14pt, safe / 1in * 72pt * 0.42)
+        if spine-author == false {
+          place(top + center, dy: name-y, rotate(90deg, reflow: true,
+            box(width: foot - name-y, height: safe, align(center + horizon,
+              text(font: DISPLAY, weight: "bold", size: calc.min(20pt, safe / 1in * 72pt * 0.62), fill: ink, spine-title)))))
+        } else {
         let name-text(size) = text(font: SERIF, weight: "medium", size: size, tracking: 0.1em,
           fill: accent, upper(spine-name))
         context {
@@ -287,6 +351,7 @@
                 if edition != none { h(0.1in); diamond(6pt, accent, drawn: drawn-diamonds); h(0.1in); if edition-art != none { box(baseline: 0pt, edition-art(title-size * 0.6 * 0.66)) } else { text(font: SERIF, weight: "medium", size: title-size * 0.6, tracking: 0.1em, fill: accent, upper(edition)) } }
               }))))
           }
+        }
         }
       }))
     } else if spine > 2 * spine-clearance {
@@ -327,7 +392,7 @@
     place(top + left, dx: back-x + SAFETY, dy: BLEED + SAFETY,
       box(width: trim-width - 2 * SAFETY, height: trim-height - 2 * SAFETY, {
         set align(center)
-        v(0.55in)
+        v(if band != none { band.height - SAFETY + 0.55in } else { 0.55in })
         if epigraph != none {
           diamond-rule(accent, width: 1.2in, drawn: drawn-diamonds)
           v(0.3in)

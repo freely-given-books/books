@@ -1,0 +1,141 @@
+== The Second Letter of Clement
+
+#align(center)[#emph[An Ancient Sermon]]
+
+=== 1. Think highly of Christ and his salvation
+
+#super[*1*]Brothers, we should think of Jesus Christ as we do of God, as the judge of the living and the dead.#footnote[Acts 10:42; 2 Tim 4:1; 1 Pet 4:5.] And we should not think little of our salvation. #super[*2*]For if we think little of him, we also hope to receive but little. And those who listen as if these were little things are sinning, and we are sinning,#footnote[‡ “Are sinning, and we” is in the Syriac translation but not in the Greek manuscripts.] because we do not know where we were called from, and by whom, and to what place, and how much Jesus Christ endured to suffer for our sake.
+
+#super[*3*]What repayment, then, shall we give him? What fruit can we bear that is worthy of what he has given us? And how many holy deeds do we owe him! #super[*4*]For he has given us the light. As a father he has called us sons. When we were perishing, he saved us. #super[*5*]What praise, then, shall we give him, or what payment in return for what we have received?
+
+#super[*6*]We were maimed in our understanding. We bowed down to stones and wood and gold and silver and bronze, the works of men, and our whole life was nothing but death. So we were wrapped in darkness, and our eyes were full of such thick mist. But we received our sight, when by his will we laid aside the cloud that was wrapped around us. #super[*7*]For he had mercy on us and in his compassion he saved us, when he saw in us so much error and ruin, and saw that we had no hope of salvation except the hope that comes from him. #super[*8*]For he called us when we did not exist, and out of nothing he willed us to be.#footnote[Compare Rom 4:17.]
+
+=== 2. The barren woman’s children
+
+#super[*1*]“Rejoice, barren woman, you who bear no children! Break forth and shout, you who are not in labor! For the children of the desolate woman are more than those of the woman who has a husband.”#footnote[Isa 54:1; Gal 4:27.] When he said, “Rejoice, barren woman, you who bear no children,” he meant us. For our church was barren before children were given to her. #super[*2*]And when he said, “Shout, you who are not in labor,” he means this: we should offer up our prayers to God sincerely and not lose heart, as women in labor do. #super[*3*]And he said, “For the children of the desolate woman are more than those of the woman who has a husband,” because our people seemed to be desolate, without God, but now that we have believed, we have become more than those who seemed to have God.
+
+#super[*4*]And another Scripture says, “I did not come to call the righteous, but sinners.”#footnote[Matt 9:13; Mark 2:17; Luke 5:32. ‡ The preacher calls a saying from the Gospels “Scripture,” as he does the prophets.] #super[*5*]He means this: that those who are perishing must be saved. #super[*6*]For this is great and wonderful, to make firm not the things that are standing but the things that are falling. #super[*7*]So Christ too willed to save what was perishing, and he saved many when he came and called us who were already perishing.#footnote[Luke 19:10; 1 Tim 1:15.]
+
+=== 3. Confess him with the whole heart
+
+#super[*1*]So great is the mercy he has shown us. First of all, we who are living do not sacrifice to gods that are dead, and we do not bow down to them, but through him we have come to know the Father of truth. What then is the knowledge that leads to him? Is it not this: not to deny the one through whom we came to know him?
+
+#super[*2*]And he himself says, “Whoever confesses me before men, I will confess him before my Father.”#footnote[Matt 10:32; Luke 12:8.] #super[*3*]This, then, is our reward, if we confess the one through whom we were saved.
+
+#super[*4*]But how do we confess him? By doing what he says and not disobeying his commandments, and by honoring him not only with our lips but with all our heart and with all our mind.#footnote[Deut 6:5; Mark 12:30.] #super[*5*]And he also says in Isaiah, “This people honors me with their lips, but their heart is far from me.”#footnote[Isa 29:13; Matt 15:8; Mark 7:6.]
+
+=== 4. Not only “Lord, Lord”
+
+#super[*1*]So let us not only call him Lord, for this will not save us. #super[*2*]For he says, “Not everyone who says to me, ‘Lord, Lord,’ will be saved, but the one who does righteousness.”#footnote[Compare Matt 7:21.]
+
+#super[*3*]So then, brothers, let us confess him by our works: by loving one another, by not committing adultery or slandering one another or being jealous, but by being self-controlled, merciful, and good. And we should feel for one another and not love money. By these works let us confess him, and not by their opposites. #super[*4*]And we must not fear men, but rather God.#footnote[Compare Acts 4:19; 5:29.] #super[*5*]This is why, if you#super[+] do such things, the Lord said, “If you#super[+] are gathered with me in my embrace and do not keep my commandments, I will throw you#super[+] out and will say to you#super[+], ‘Depart from me. I do not know where you#super[+] come from, you#super[+] workers of lawlessness.’”#footnote[Compare Matt 7:23; Luke 13:25–27. ‡ The first part of this saying is not in our Gospels. “Such things” are the opposites just named.]
+
+=== 5. Lambs among wolves
+
+#super[*1*]So then, brothers, let us leave behind our stay as strangers in this world and do the will of him who called us, and let us not be afraid to go out of this world. #super[*2*]For the Lord says, “You#super[+] will be like lambs among wolves.”#footnote[Luke 10:3.] #super[*3*]And Peter answers him, “What then if the wolves tear the lambs to pieces?” #super[*4*]Jesus said to Peter, “After they are dead, let the lambs not fear the wolves. And as for you#super[+], do not fear those who kill you#super[+] and can do nothing to you#super[+], but fear him who after you#super[+] die has power over soul and body, to throw them into the hell of fire.”#footnote[Compare Matt 10:28; Luke 12:4–5. ‡ This conversation is not in our Gospels, and we do not know what book it comes from. “Hell” is literally “Gehenna.”]
+
+#super[*5*]And know this, brothers: the stay of this flesh in this world is small and lasts only a short time, but the promise of Christ is great and wonderful, and so is the rest of the coming kingdom and of eternal life. #super[*6*]What then must we do to gain these things? We must live in a holy and righteous way, and consider the things of this world as not our own, and not desire them. #super[*7*]For when we desire to get these things, we fall away from the righteous path.
+
+=== 6. This age and the age to come
+
+#super[*1*]And the Lord says, “No servant can serve two masters.”#footnote[Luke 16:13; Matt 6:24.] If we want to serve both God and money, it does us no good.#footnote[‡ “Money” is literally “mammon,” as in the Gospels.] #super[*2*]“For what good is it if someone gains the whole world but loses his soul?”#footnote[Matt 16:26; Mark 8:36; Luke 9:25.]
+
+#super[*3*]Now this age and the age to come are two enemies. #super[*4*]This one speaks of adultery and corruption and love of money and deception, but that one says farewell to these things. #super[*5*]So we cannot be friends of both. We must say farewell to this one and keep company with that one. #super[*6*]We think that it is better to hate the things that are here, because they are small and last only a short time and decay, and to love the things that are there, the good things that never decay. #super[*7*]For if we do the will of Christ, we will find rest.#footnote[Matt 11:29.] But if not, nothing will rescue us from eternal punishment, if we disobey his commandments.#footnote[Matt 25:46.]
+
+#super[*8*]And the Scripture also says in Ezekiel, “If Noah and Job and Daniel should rise up, they will not rescue their children in the captivity.”#footnote[Ezek 14:14, 18, 20. ‡ The words “in the captivity” are not in Ezekiel 14.] #super[*9*]And if even such righteous men cannot rescue their children by their own righteous deeds, what confidence can we have of entering the kingdom of God if we do not keep our baptism pure and undefiled? Or who will be our advocate if we are not found to have holy and righteous works?
+
+=== 7. The contest and the crown
+
+#super[*1*]So then, my brothers, let us compete, knowing that the contest is at hand. Many sail off to the contests that do not last, but not all of them are crowned, only those who have labored hard and competed well.#footnote[1 Cor 9:24–25; 2 Tim 2:5. ‡ The word for “sail off” is used of ships putting in to harbor. People came by sea to the great games of Greece.] #super[*2*]So let us compete, so that we may all be crowned. #super[*3*]So let us run the straight course, the contest that lasts forever. Let many of us sail to it and compete, so that we too may be crowned. And if we cannot all be crowned, let us at least come near the crown.
+
+#super[*4*]We must know that if someone competing in a contest that does not last is found breaking the rules, he is whipped, taken away, and thrown out of the stadium. #super[*5*]What do you#super[+] think? What will happen to the one who breaks the rules in the contest that lasts forever?#footnote[‡ There is a play on words here. “Break the rules” is literally “corrupt,” “does not last” is “corruptible,” and “lasts forever” is “incorruptible.”] #super[*6*]For of those who have not kept the seal he says, “Their worm will not die, and their fire will not be quenched, and they will be a sight for all flesh to see.”#footnote[Isa 66:24; Mark 9:48. ‡ “The seal” is probably baptism. Compare 6:9.]
+
+=== 8. Repent while there is time
+
+#super[*1*]So while we are on earth, let us repent. #super[*2*]For we are clay in the craftsman’s hand. If the potter is making a vessel and it twists or breaks in his hands, he shapes it over again. But once he has put it into the fiery kiln, he can no longer help it. In the same way, while we are in this world, let us also repent with our whole heart of the evil things we have done in the flesh, so that we may be saved by the Lord while we still have time for repentance.#footnote[Jer 18:4–6; Rom 9:21.] #super[*3*]For after we have gone out of the world, we can no longer confess there or repent anymore.
+
+#super[*4*]So then, brothers, if we do the will of the Father and keep the flesh pure and guard the commandments of the Lord, we will receive eternal life. #super[*5*]For the Lord says in the gospel, “If you#super[+] did not keep what is small, who will give you#super[+] what is great? For I tell you#super[+] that whoever is faithful in very little is also faithful in much.”#footnote[Compare Luke 16:10–12.] #super[*6*]So this is what he means: keep the flesh pure and the seal without stain, so that we may receive eternal life.
+
+=== 9. This flesh will rise
+
+#super[*1*]And let none of you#super[+] say that this flesh is not judged and does not rise again. #super[*2*]Consider: in what were you#super[+] saved, in what did you#super[+] receive your#super[+] sight, if it was not while you#super[+] were in this flesh? #super[*3*]So we must guard the flesh as a temple of God.#footnote[1 Cor 3:16; 6:19.] #super[*4*]For just as you#super[+] were called in the flesh, you#super[+] will also come in the flesh.
+
+#super[*5*]If Christ the Lord, who saved us, was spirit at first but became flesh, and in this way called us, so we too will receive our reward in this flesh.#footnote[Compare John 1:14. ‡ “If” is found in a Syriac fragment. The Greek manuscripts and the Syriac translation have “one Christ.” One manuscript has “word” instead of “spirit.”] #super[*6*]So let us love one another, so that we may all come into the kingdom of God.
+
+#super[*7*]While we have time to be healed, let us give ourselves into the hands of God our healer, and give him repayment. #super[*8*]What repayment? Repentance from a sincere heart. #super[*9*]For he knows all things beforehand, and he knows what is in our hearts. #super[*10*]So let us give him praise, not only from the mouth but also from the heart, so that he may welcome us as sons. #super[*11*]For the Lord also said, “My brothers are those who do the will of my Father.”#footnote[Matt 12:50; Mark 3:35; Luke 8:21.]
+
+=== 10. Pursue what is good
+
+#super[*1*]So then, my brothers, let us do the will of the Father who called us, so that we may live. Let us rather pursue virtue, and leave wickedness behind as the forerunner of our sins, and flee from ungodliness, so that evils do not overtake us. #super[*2*]For if we are eager to do good, peace will pursue us.#footnote[Compare Ps 34:14.]
+
+#super[*3*]For this is the reason why a man cannot find peace: they bring in human fears and prefer the enjoyment that is here to the promise that is to come.#footnote[‡ The text here seems to be damaged. The Greek has only “it is not possible to find a man,” and editors have tried to mend it. “Find peace” follows one conjecture. Lightfoot’s is “attain happiness.”] #super[*4*]For they do not know how great a torment the enjoyment here brings, and what delight the promise to come brings. #super[*5*]And if they alone were doing these things, it could be endured. But now they go on teaching evil to innocent souls, not knowing that they will have a double judgment, both they and those who listen to them.
+
+=== 11. Do not be double-minded
+
+#super[*1*]So let us serve God with a pure heart, and we will be righteous. But if we do not serve him, because we do not believe the promise of God, we will be miserable. #super[*2*]For the word of prophecy also says, “Miserable are the double-minded, who doubt in their heart and say, ‘We heard these things long ago, even in the time of our fathers, but we have waited day after day and have seen none of them.’ #super[*3*]Fools! Compare yourselves#super[+] to a tree. Take a vine: first it sheds its leaves, then a shoot comes, after that a sour grape, then a full ripe cluster. #super[*4*]So also my people have had turmoil and afflictions, but afterward they will receive good things.”#footnote[‡ This prophecy is not in the Bible, and we do not know what book it comes from. Clement’s letter to the Corinthians quotes it too (1 Clement 23:3–4). Compare 2 Pet 3:4.]
+
+#super[*5*]So then, my brothers, let us not be double-minded, but let us hope and endure, so that we may also receive the reward. #super[*6*]For he is faithful who has promised#footnote[Heb 10:23.] to repay each person for his works.#footnote[Matt 16:27; Rom 2:6; Rev 22:12.] #super[*7*]So if we do what is righteous in the sight of God, we will enter his kingdom and receive the promises that no ear has heard and no eye has seen, and that have not entered the heart of man.#footnote[1 Cor 2:9. Compare Isa 64:4.]
+
+=== 12. When the kingdom will come
+
+#super[*1*]So let us wait for the kingdom of God hour by hour, in love and righteousness, since we do not know the day of God’s appearing. #super[*2*]For when the Lord himself was asked by someone when his kingdom would come, he said, “When the two are one, and the outside is like the inside, and the male with the female, neither male nor female.”#footnote[‡ This saying is not in our Gospels. Clement of Alexandria, writing around the year 200, says that one much like it stood in the #emph[Gospel of the Egyptians], a book the church did not accept.]
+
+#super[*3*]Now “the two are one” when we speak the truth to one another, and there is one soul in two bodies with no pretense. #super[*4*]And by “the outside like the inside” he means this: by “the inside” he means the soul, and by “the outside” he means the body. So just as your body can be seen, let your soul also be plainly seen in good works. #super[*5*]And by “the male with the female, neither male nor female,” he means this: that when a brother sees a sister, he should have no thought of her as female, and she should have no thought of him as male.#footnote[‡ “She” is supplied. The Syriac translation has “when a sister sees a brother.”] #super[*6*]“When you#super[+] do these things,” he says, “the kingdom of my Father will come.”
+
+=== 13. That the Name may not be blasphemed
+
+#super[*1*]So, brothers, let us repent now at last. Let us be sober and turn to what is good, for we are full of much folly and wickedness. Let us wipe away our former sins from ourselves, and let us repent with all our soul and be saved.#footnote[Compare Acts 3:19.] Let us not be people-pleasers.#footnote[Eph 6:6.] And let us not want to please only one another, but also those outside by our righteousness, so that the Name may not be blasphemed because of us.
+
+#super[*2*]For the Lord says, “My name is continually blasphemed among all the Gentiles,”#footnote[Isa 52:5; Rom 2:24.] and again, “Woe to him because of whom my name is blasphemed.”#footnote[‡ This second saying is in the Syriac translation, and its source is not known. The Greek manuscript has only “Therefore my name is blasphemed.”] How is it blasphemed? When you#super[+] do not do what I want.#footnote[‡ “I” is still the Lord. The Syriac translation has “when we do not do what we say.”] #super[*3*]For when the Gentiles hear the sayings of God from our mouth, they marvel at them as beautiful and great. Then, when they find out that our works are not worthy of the words we speak, they turn from this to blasphemy, and say that it is a myth and a delusion.
+
+#super[*4*]For when they hear from us that God says, “It is no credit to you#super[+] if you#super[+] love those who love you#super[+], but it is a credit to you#super[+] if you#super[+] love your#super[+] enemies and those who hate you#super[+],”#footnote[Compare Luke 6:27, 32, 35.] when they hear this, they marvel at such surpassing goodness. But when they see that we not only do not love those who hate us, but do not even love those who love us, they laugh at us, and the Name is blasphemed.
+
+=== 14. The living church
+
+#super[*1*]So then, brothers, if we do the will of God our Father, we will belong to the first church, the spiritual one, which was created before the sun and moon.#footnote[Compare Eph 1:4. ‡ The preacher speaks of the church as something God had before the world was made. Compare Ps 72:5, 17, where the LXX has “before the moon” and “before the sun.”] But if we do not do the will of the Lord, we will belong to the Scripture that says, “My house has become a den of robbers.”#footnote[Jer 7:11; Matt 21:13.] So then, let us choose to belong to the church of life, so that we may be saved.
+
+#super[*2*]Now I do not think that you#super[+] are unaware that the living church is the body of Christ.#footnote[Eph 1:22–23.] For the Scripture says, “God made man male and female.”#footnote[Gen 1:27. Compare Eph 5:31–32.] The male is Christ, and the female is the church. And the books and the apostles also say that the church does not belong only to the present, but has been from the beginning.#footnote[‡ “Say” is in the Syriac translation. The Greek has no verb here. “The books” are probably the books of the Old Testament, and the Syriac translation has “the books of the prophets.” “From the beginning” can also mean “from above.”] For she was spiritual, as our Jesus also was, but he was revealed in the last days to save us.#footnote[1 Pet 1:20. ‡ Or “she was revealed.”] #super[*3*]Now the church, which is spiritual, was revealed in the flesh of Christ. This shows us that if any of us keeps her in the flesh and does not corrupt her, he will receive her back in the Holy Spirit. For this flesh is a copy of the spirit. So no one who has corrupted the copy will share in the original. This, then, brothers, is what he means: keep the flesh pure, so that you#super[+] may share in the spirit.#footnote[‡ It is not always clear in this chapter whether “spirit” means the Holy Spirit.]
+
+#super[*4*]But if we say that the flesh is the church and the spirit is Christ, then whoever has abused the flesh has abused the church. Such a person, then, will not share in the spirit, which is Christ. #super[*5*]So great are the life and immortality that this flesh can share in when the Holy Spirit is joined to it. No one can tell or speak of the things that the Lord has prepared for his elect.#footnote[1 Cor 2:9.]
+
+=== 15. A speaker’s reward
+
+#super[*1*]Now I do not think that I have given any small advice about self-control. If anyone follows it, he will not regret it, but will save both himself and me who advised him.#footnote[Compare Ezek 3:21; 1 Tim 4:16.] For it is no small reward to turn a wandering and perishing soul so that it may be saved.#footnote[Jas 5:19–20.] #super[*2*]For this is the repayment we can give back to God who created us, if the one who speaks and the one who hears both speak and hear with faith and love.
+
+#super[*3*]So let us remain righteous and holy in what we have believed, so that we may ask God with confidence, who says, “While you are still speaking, I will say, ‘Here I am.’”#footnote[Isa 58:9.] #super[*4*]For this saying is the sign of a great promise, since the Lord says that he is more ready to give than the one who asks is to ask. #super[*5*]So since we share in such great kindness, let us not begrudge ourselves the gaining of so many good things. For as great as is the pleasure that these words bring to those who do them, so great is the condemnation they bring to those who disobey.
+
+=== 16. The day of judgment is coming
+
+#super[*1*]So then, brothers, since we have been given no small opportunity to repent, let us turn to God who called us while there is time, while we still have one who accepts us. #super[*2*]For if we say farewell to these pleasures and conquer our soul by not doing its evil desires, we will share in the mercy of Jesus.
+
+#super[*3*]But you#super[+] know that the day of judgment is already coming like a burning oven,#footnote[Mal 4:1.] and some of the heavens will melt,#footnote[Compare Isa 34:4; 2 Pet 3:10, 12. ‡ Lightfoot conjectures “the powers of the heavens” in place of “some of the heavens.”] and the whole earth will be like lead melting in the fire. And then the hidden and the open works of men will appear. #super[*4*]So giving to the poor is good, as repentance from sin is.#footnote[‡ Or “as repentance for sin.”] Fasting is better than prayer, but giving to the poor is better than both. And “love covers a multitude of sins,”#footnote[Prov 10:12; 1 Pet 4:8.] but prayer from a good conscience rescues from death. Blessed is everyone who is found full of these things. For giving to the poor lightens the load of sin.#footnote[Tobit 12:8–9. ‡ The preacher speaks here in the manner of Tobit. Compare what he says in chapter 1 about the mercy that saved us.]
+
+=== 17. Help one another on the way
+
+#super[*1*]So let us repent with our whole heart, so that none of us may perish along the way. For if we have commandments to do this too, to draw people away from idols and teach them, how much more must a soul that already knows God not perish! #super[*2*]So let us help one another and lead the weak back to what is good, so that we may all be saved. And let us turn one another back and admonish one another.
+
+#super[*3*]And let us not seem to believe and pay attention only now, while we are being admonished by the elders. But when we have gone home, let us also remember the commands of the Lord, and not be dragged the other way by worldly desires.#footnote[Titus 2:12.] Instead, let us come here more often and try to make progress in the commandments of the Lord, so that we may all be of the same mind#footnote[Rom 12:16; Phil 2:2.] and be gathered together into life.#footnote[‡ “Come here” is to the meeting of the church. The Syriac translation has “pray” in place of “come.”] #super[*4*]For the Lord said, “I am coming to gather together all the nations, tribes, and languages.”#footnote[Isa 66:18; compare Dan 3:7.] By this he means the day of his appearing, when he will come and redeem us, each according to his works.#footnote[Ps 62:12; Prov 24:12.]
+
+#super[*5*]And the unbelievers will see his glory and power,#footnote[Isa 66:18.] and they will be astonished when they see that the kingdom of the world belongs to Jesus, and will say, “Woe to us, because it was you, and we did not know it and did not believe, and we did not obey the elders when they told us about our salvation.” And “their worm will not die, and their fire will not be quenched, and they will be a sight for all flesh to see.”#footnote[Isa 66:24.] #super[*6*]He means that day of judgment, when people will see those among us who lived ungodly lives and played false with the commandments of Jesus Christ.
+
+#super[*7*]But the righteous, who have done good and endured torments and hated the pleasures of the soul, will see how those who went astray and denied Jesus by their words or by their deeds are punished with terrible torments in unquenchable fire. And they will give glory to their God and say, “There will be hope for the one who has served God with his whole heart.”#footnote[Compare Rev 11:13.]
+
+=== 18. The preacher himself
+
+#super[*1*]So let us also be among those who give thanks, who have served God, and not among the ungodly who are judged. #super[*2*]For I myself am sinful through and through. I have not yet escaped temptation, but am still in the midst of the devil’s instruments. Yet I am eager to pursue righteousness, so that I may have the strength at least to come near it, since I fear the judgment to come.#footnote[Compare Phil 3:12–14.]
+
+=== 19. A little suffering, an undying harvest
+
+#super[*1*]So then, brothers and sisters, now that you#super[+] have heard the God of truth, I am reading you#super[+] an appeal to pay attention to what is written, so that you#super[+] may save both yourselves#super[+] and the one who reads among you#super[+].#footnote[‡ “You#super[+] have heard” is supplied. The Greek says only “after the God of truth,” that is, after the reading of the Scriptures. The sermon was read aloud.] For as a reward I ask you#super[+] to repent with your#super[+] whole heart, giving yourselves#super[+] salvation and life. For if we do this, we will set a goal#footnote[‡ So the Syriac translation. The Greek manuscript has “toil” in place of “goal.”] for all the young who want to work hard at godliness and the kindness of God.
+
+#super[*2*]And let us not be displeased and annoyed, unwise as we are, when someone admonishes us and turns us back from unrighteousness to righteousness. For sometimes we do evil and do not know it, because of the double-mindedness and unbelief that are in our hearts, and we are darkened in our understanding by our empty desires.#footnote[Eph 4:17–18.]
+
+#super[*3*]So let us do what is righteous, so that we may be saved in the end. Blessed are those who obey these commands. Though they may suffer for a short time in this world, they will gather the undying fruit of the resurrection. #super[*4*]So the godly person must not be sad if he is miserable in these present times. A blessed time awaits him. He will live again above with the fathers and will rejoice through an age without sorrow.
+
+=== 20. Why the reward does not come at once
+
+#super[*1*]And do not let this trouble your#super[+] mind either, that we see the unrighteous rich and the servants of God in hardship. #super[*2*]So let us have faith, brothers and sisters. We are competing in the contest of the living God, and we are being trained by the present life so that we may be crowned in the life to come.
+
+#super[*3*]None of the righteous has received his fruit quickly, but he waits for it. #super[*4*]For if God paid the righteous their reward without delay, we would at once be training ourselves in business and not in reverence for God. For we would seem to be righteous while pursuing not what is godly but what is profitable. And this is why divine judgment has struck a spirit that is not righteous and weighed it down with chains.#footnote[Compare Jude 6. ‡ This may mean the fallen angels, or people who seek gain from religion.]
+
+#super[*5*]To the only God, who is invisible,#footnote[1 Tim 1:17.] the Father of truth, who sent to us the Savior and founder of immortality,#footnote[Acts 3:15; 5:31.] through whom he also made known to us the truth and the heavenly life, to him be the glory forever and ever. Amen.

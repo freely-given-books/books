@@ -1,0 +1,29 @@
+# Release record of The Pastoral Rule: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, gregory-the-great/the-pastoral-rule/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Gregory the Great's Pastoral Rule in the English of James Barmby, with his preface, corrected to the printing of 1895."
+
+[[source]]
+file = "source/barmby-1895.thml.xml"
+description = "Our text of James Barmby's translation in A Select Library of Nicene and Post-Nicene Fathers, second series, vol. XII (New York: The Christian Literature Company, 1895) (CC0): begun from CCEL's text and corrected to scans of the print. Method: source/SOURCES.md"
+url = "https://archive.org/details/selectlibraryofn12scha"
+sha256 = "fd48fde95aa417f8709a718deced6846601e35ec87aec6f0c7717d9394f1bc5f"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "A second scan of the same volume"
+url = "https://archive.org/details/selectlibraryofn12schauoft"
+
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (gregory-the-great/the-pastoral-rule/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+summary = "Gregory the Great's Pastoral Rule in modern English: James Barmby's translation of 1895, modernized, and corrected from the Latin of the Benedictine edition as H. R. Bramley (Oxford, 1874) and Migne print it, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []
