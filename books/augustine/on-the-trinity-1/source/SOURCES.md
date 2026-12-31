@@ -1,4 +1,4 @@
-# Sources: Augustine, On the Trinity, Volume One
+# Sources: Augustine, On the Trinity, Volume I
 
 *De Trinitate*, books 1 to 8 (the whole work about 400 to 420). A translated book (EDITION-RULES.md section 8; D-141): the Latin is the Classic (site and
 PDF, not printed for sale); our English translation is the Modern.

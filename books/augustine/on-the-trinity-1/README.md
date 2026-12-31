@@ -1,4 +1,4 @@
-# On the Trinity, Volume One — Augustine
+# On the Trinity, Volume I — Augustine
 
 *De Trinitate* (begun about 400, finished about 420), books 1 to 8 of fifteen: what Scripture teaches of the Father, the Son and the Holy Spirit, and how the church speaks of them: one essence, three persons. A translated book (EDITION-RULES.md
 section 8, D-141): the Latin is the Classic, our English translation the Modern.

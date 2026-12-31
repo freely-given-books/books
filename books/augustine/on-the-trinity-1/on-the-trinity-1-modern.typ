@@ -11,7 +11,7 @@
 }
 
 #show: book.with(
-  title: [On the~Trinity, #box[Volume One]],
+  title: [On the~Trinity, #box[Volume I]],
   subtitle: [#text(size: 0.85em, tracking: 0.12em)[TRANSLATED FROM THE LATIN]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
