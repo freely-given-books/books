@@ -59,6 +59,6 @@ quoted, in the numbering of English Bibles. No older English translation was the
 
 ## Cover
 
-Noah's ark, etching by Jonas Umbach, 17th century, Rijksmuseum RP-P-OB-11.113 (CC0):
-https://id.rijksmuseum.nl/200121092
-(`art/umbach-ark.jpg`; `art/fade.py` makes `art/plate.png`).
+The Three Oaks (*De drie eiken*), etching by Jacob van Ruisdael, 1649, Rijksmuseum RP-P-OB-4866 (CC0):
+https://id.rijksmuseum.nl/200128273
+(`art/ruisdael-oaks.jpg`; `art/fade.py` makes `art/plate.png`).
