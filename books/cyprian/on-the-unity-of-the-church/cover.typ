@@ -8,8 +8,8 @@
 //
 // This file is the Latin original's (ebook and PDF; it has no paperback); cover-modern.typ is the paperback's.
 #let cover(label: [Latin original], epigraph: [
-    Habere non potest Deum patrem qui ecclesiam non habet matrem.
-  ], epigraph-source: [De Catholicae Ecclesiae Unitate, 6], pages: 200) = fathers-cover(
+    Si heredes Christi sumus, in Christi pace maneamus: \ si filii Dei sumus, pacifici esse debemus.
+  ], epigraph-source: [De Catholicae Ecclesiae Unitate, 24], pages: 200) = fathers-cover(
   group: "early",
   by: [Cyprian],
   title: ([The Unity of], [the Catholic Church], [and Other Treatises],),
