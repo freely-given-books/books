@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/on-the-trinity-2"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 419
+description = "Books 9 to 15 of Augustine's On the Trinity in his own Latin: the Benedictines' text, typed from the printed page."
+paperback = false
+
+["augustine/on-the-trinity-2/modern"]
+description = "We are made in the image of God. Then is there in us some likeness of the Trinity? In the last seven books of On the Trinity Augustine looks for it in the human mind: in the mind, its knowledge and its love; in memory, understanding, and will. He finds that the image is truest when the mind remembers, understands, and loves the God who made it, and that it is healed by faith in Christ. But he will not let us take the image for God himself. We see now through a mirror, in a riddle, and he ends with a prayer. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
