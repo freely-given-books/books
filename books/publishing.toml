@@ -522,6 +522,15 @@ paperback = false
 ready = { date = "2026-12-30", commit = "1a2dec54" }
 description = "How should we read the Bible, and how should we teach what we find there? Augustine's answer guided the church for a thousand years. Three books on understanding the Scriptures, whose whole aim is the love of God and neighbor; how to deal with unknown words, figures and doubtful places; and a fourth on speaking so that people understand, listen gladly, and obey. Newly translated from the Latin into plain modern English."
 
+["augustine/enchiridion-and-other-books-on-the-faith"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 421
+description = "Six works in which Augustine teaches the faith simply, in his own Latin, typed from the printed page: the Enchiridion, On Catechizing Beginners, On Faith and the Creed, On Faith in Things Unseen, The Profit of Believing, and a sermon on the Creed."
+paperback = false
+
+["augustine/enchiridion-and-other-books-on-the-faith/modern"]
+description = "Six works in which Augustine teaches the faith simply. The Enchiridion is the handbook a friend asked him for, the whole of the faith under faith, hope, and love. On Catechizing Beginners helps a tired deacon who thinks he teaches badly, and gives him two addresses to use. On Faith and the Creed explains the Creed line by line. On Faith in Things Unseen answers people who will believe only what they see. The Profit of Believing asks a friend to trust the church’s teaching before he understands it. The Sermon on the Creed takes people about to be baptized through its words. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
