@@ -1,5 +1,5 @@
 # Editorial settings for Augustine, Writings on Grace, Volume Two (De Gratia Dei: Volumen 2): a translated book (EDITION-RULES.md
-# section 8, D-141). The Classic is the Latin of C. F. Urba and J. Zycha (Vienna, CSEL 42, 1902), our own typing of it kept as ThML so the
+# section 8, D-141). The Classic is the Latin of the Vienna critical edition (CSEL 60, 1913), our own typing of it kept as ThML so the
 # pipeline reads it as it reads a CCEL text; the Modern is our English translation (chapters/modern). Read by
 # build_tei.py, tei_extract.py and ./fgb.
 #
@@ -16,7 +16,7 @@ QUOTE_BLOCK = True
 SKIP_DIVISIONS = {"titlePage"}
 DIV_LEVELS = {"section": 3}
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
-PARTS = [("retractations-1", "Retractationum Liber Secundus: De Gestis Pelagii"), ("proceedings-of-pelagius", "De Gestis Pelagii"), ("retractations-2", "Retractationum Liber Secundus: De Gratia Christi et De Peccato Originali"), ("grace-of-christ", "De Gratia Christi"), ("original-sin", "De Peccato Originali")]
+PARTS = [("retractations-1", "Retractationum Liber Secundus: De Anima et eius Origine"), ("soul-and-its-origin-1", "De Anima et eius Origine: Liber Primus"), ("soul-and-its-origin-2", "De Anima et eius Origine: Liber Secundus"), ("soul-and-its-origin-3", "De Anima et eius Origine: Liber Tertius"), ("soul-and-its-origin-4", "De Anima et eius Origine: Liber Quartus"), ("retractations-2", "Retractationum Liber Secundus: Contra Duas Epistulas Pelagianorum"), ("two-letters-1", "Contra Duas Epistulas Pelagianorum: Liber Primus"), ("two-letters-2", "Contra Duas Epistulas Pelagianorum: Liber Secundus"), ("two-letters-3", "Contra Duas Epistulas Pelagianorum: Liber Tertius"), ("two-letters-4", "Contra Duas Epistulas Pelagianorum: Liber Quartus")]
 
 
 def LAYOUT(root):
@@ -29,7 +29,7 @@ def LAYOUT(root):
 # ./fgb epub / pdf / build (paths from the book folder)
 EPUB = {"title": "Writings on Grace, Volume Two", "author": "Augustine",
         "file": "writings-on-grace-2.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "lang": "la", "parallel_label": "The Vienna edition, 1902",
+        "cover": "cover.typ", "lang": "la", "parallel_label": "The critical edition, 1913",
         "css": ["../../resources/css/ebook.css", "ebook-override.css"],
         "modern": {"chapters": "chapters/modern", "file": "writings-on-grace-2-modern.epub",
                    "cover": "cover-modern.typ", "front": "ebook-front-modern.html",
@@ -37,7 +37,7 @@ EPUB = {"title": "Writings on Grace, Volume Two", "author": "Augustine",
 PRINT = ["writings-on-grace-2.typ", "writings-on-grace-2-modern.typ"]
 
 # what the TEI header calls the source, in place of "the CCEL text"
-SOURCE_LABEL = "our typing of the Latin text of the Vienna edition (CSEL 42, 1902)"
+SOURCE_LABEL = "our typing of the Latin text of the Vienna edition (CSEL 60, 1913)"
 
 # the notes are numbered afresh in each part: style.typ says where each one is set, for the print check
 NOTE_PAGES = True

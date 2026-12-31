@@ -469,12 +469,12 @@ description = "Gregory the Great's book on the care of souls, written about 591 
 
 ["augustine/writings-on-grace-2"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
-year = 417
-description = "Three of Augustine's books on Pelagius and grace in his own Latin, the critical text typed from the printed page: On the Proceedings of Pelagius, On the Grace of Christ, and On Original Sin."
+year = 420
+description = "On the Soul and Its Origin and Against Two Letters of the Pelagians in Augustine's own Latin, the critical text typed from the printed page."
 paperback = false
 
 ["augustine/writings-on-grace-2/modern"]
-description = "In 415 fourteen bishops in Palestine questioned Pelagius and declared him a catholic. What had he told them? In On the Proceedings of Pelagius Augustine goes through the record of that day line by line. Then, in 418, friends ask him what Pelagius really means when he says that he believes in grace, and he answers with On the Grace of Christ and On Original Sin: is grace only free will, the law and good teaching, or does God himself work within us? Newly translated from the Latin into plain modern English."
+description = "Two works of Augustine, written about 420. In On the Soul and Its Origin a clever young man has written against him, and Augustine patiently answers. Does the soul come from our parents, or does God make each one new? He confesses that he does not know, and shows why it is safer to say so. Then the bishop of Rome sent him two letters from Julian of Eclanum and his friends, and he answered them in Against Two Letters of the Pelagians, on free choice, the law, baptism and grace. Newly translated from the Latin into plain modern English."
 
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed

@@ -1,5 +1,5 @@
-== Augustine on the Other Two Books
+== Augustine on the Second Work
 
-1\. The Pelagian heresy and its founders were refuted and condemned by the bishops of the church of Rome, first Innocent and then Zosimus, with the support of letters from the councils of Africa. After this I wrote two books against them, one on the grace of Christ, the other on original sin.
+1\. Next come the four books that I wrote against two letters of the Pelagians, to Boniface, bishop of the church of Rome. When the letters had come into his hands, he himself sent them to me, because he found that my name had been brought into them with slanders.
 
-2\. This work begins, “How much we rejoice over your#super[+] bodily health, and above all your#super[+] spiritual health …”
+2\. This work begins, “I had indeed come to know you by the praise of your widespread fame.”

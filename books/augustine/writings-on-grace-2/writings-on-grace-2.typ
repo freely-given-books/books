@@ -7,9 +7,9 @@
   subtitle: [Writings on Grace, Volume Two \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
-    Latin text of the critical edition of C. F. Urba and J. Zycha (_Corpus Scriptorum Ecclesiasticorum Latinorum_ 42, Vienna, 1902). Augustine’s own notes on the books are from his _Retractations_ (P. Knöll, Vienna, 1902). Words in _italics_ are Scripture.
+    Latin text of the critical edition of C. F. Urba and J. Zycha (_Corpus Scriptorum Ecclesiasticorum Latinorum_ 60, Vienna, 1913). Augustine’s own notes on them are from his _Retractations_ (P. Knöll, Vienna, 1902). Words in _italics_ are Scripture.
   ]),
-  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 0.625in),
+  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1in),
 )
 #import "style.typ": note-pages
 #show: note-pages
@@ -19,10 +19,20 @@
 #counter(footnote).update(0)
 #include "chapters/typ/retractations-1.typ"
 #counter(footnote).update(0)
-#include "chapters/typ/proceedings-of-pelagius.typ"
+#include "chapters/typ/soul-and-its-origin-1.typ"
+#counter(footnote).update(0)
+#include "chapters/typ/soul-and-its-origin-2.typ"
+#counter(footnote).update(0)
+#include "chapters/typ/soul-and-its-origin-3.typ"
+#counter(footnote).update(0)
+#include "chapters/typ/soul-and-its-origin-4.typ"
 #counter(footnote).update(0)
 #include "chapters/typ/retractations-2.typ"
 #counter(footnote).update(0)
-#include "chapters/typ/grace-of-christ.typ"
+#include "chapters/typ/two-letters-1.typ"
 #counter(footnote).update(0)
-#include "chapters/typ/original-sin.typ"
+#include "chapters/typ/two-letters-2.typ"
+#counter(footnote).update(0)
+#include "chapters/typ/two-letters-3.typ"
+#counter(footnote).update(0)
+#include "chapters/typ/two-letters-4.typ"
