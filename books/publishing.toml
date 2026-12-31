@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/writings-on-grace-4"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 427
+description = "Augustine's last four books on grace in his own Latin, the Benedictines' text typed from the printed page: On Grace and Free Will, On Rebuke and Grace, On the Predestination of the Saints, and On the Gift of Perseverance."
+paperback = false
+
+["augustine/writings-on-grace-4/modern"]
+description = "Augustine's last four books on grace: On Grace and Free Will, On Rebuke and Grace, On the Predestination of the Saints, and On the Gift of Perseverance. Monks in Africa and Christians in Gaul were asking him hard questions. If God gives us even the will to do good, is our will still free? If perseverance is his gift, why rebuke anyone who falls? Does faith at least begin with us? He answers that to begin, to will and to hold on to the end are all gifts of God. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407

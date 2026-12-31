@@ -1,0 +1,24 @@
+# Release record of Writings on Grace, Volume Four: what this edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, augustine/writings-on-grace-4/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Augustine's last four books on grace, with our own English translation: the Benedictines' Latin, typed from the printed page, and a new translation into modern English checked against it, with notes."
+
+[[source]]
+file = "source/writings-on-grace-4-1845.thml.xml"
+description = "Our transcription (CC0) of four books of Augustine on grace, Patrologia Latina 44-45 (Paris, 1845). Method and list: source/SOURCES.md"
+url = "https://archive.org/details/patrologiaecursu0044mign"
+sha256 = "12a0970434b38c62505f794cb64d1092e6ee59dac07b263fa7a6d51afe000d25"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "Other machine readings of the same volumes, compared word by word"
+url = "https://archive.org/details/patrologiaecursu0045mign"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (augustine/writings-on-grace-4/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+summary = "Our English translation of Augustine's last four books on grace, made from the Benedictines' Latin and checked against it section by section, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"
