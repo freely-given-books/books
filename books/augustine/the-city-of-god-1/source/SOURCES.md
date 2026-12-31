@@ -1,4 +1,4 @@
-# Sources: Augustine, The City of God, Volume One
+# Sources: Augustine, The City of God, Volume I
 
 *De civitate Dei*, books 1 to 5 (the whole work 413 to 426). A translated book (EDITION-RULES.md section 8; D-141): the Latin is the Classic (site and
 PDF, not printed for sale); our English translation is the Modern.

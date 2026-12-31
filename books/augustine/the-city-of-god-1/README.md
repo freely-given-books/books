@@ -1,4 +1,4 @@
-# The City of God, Volume One — Augustine
+# The City of God, Volume I — Augustine
 
 *De civitate Dei* (413 to 426), books 1 to 5 of twenty-two: the gods did not give Rome its good fortune, nor did Christ bring its fall. Augustine himself divided
 the work into five parts, and the five volumes of this edition follow him. A translated book (EDITION-RULES.md section 8, D-141): the Latin is the Classic,
