@@ -4,7 +4,7 @@
 
 #show: book.with(
   title: [De Gratia Dei: Volumen 1],
-  subtitle: [Writings on Grace, Volume One \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
+  subtitle: [Writings on Grace, Volume I \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
     Latin text of the critical edition of C. F. Urba and J. Zycha (_Corpus Scriptorum Ecclesiasticorum Latinorum_ 60, Vienna, 1913). Augustine’s own notes on them are from his _Retractations_ (P. Knöll, Vienna, 1902). Words in _italics_ are Scripture.

@@ -1,4 +1,4 @@
-# Sources: Augustine, Writings on Grace, Volume One
+# Sources: Augustine, Writings on Grace, Volume I
 
 *De peccatorum meritis et remissione et de baptismo paruulorum* and *De spiritu et littera* (412), to Marcellinus, and *De natura et gratia* (415), to Timasius and
 James, with Augustine’s own notes on them from the *Retractations*. A translated book (EDITION-RULES.md section 8;
@@ -11,7 +11,7 @@ works (*Retractationes* 2.59, 2.63 and 2.68; 2.33, 2.37 and 2.42 in older editio
 
 Scans: https://archive.org/details/corpusscriptorum60auguuoft ; https://archive.org/details/sanctiaureliaugu36augu .
 
-The four volumes follow the critical editions: Volumes One and Two are CSEL 60, in its own order; Volume Three is CSEL 42; Volume Four has the four last
+The four volumes follow the critical editions: Volumes I and II are CSEL 60, in its own order; Volume III is CSEL 42; Volume IV has the four last
 works, whose critical editions (CSEL 92 and 105) are in copyright.
 
 ## Our Latin (`writings-on-grace-1-1913.thml.xml`)
