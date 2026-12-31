@@ -32,7 +32,7 @@
 
 === Chapter 8
 
-9\. See what he has said. But I say that an infant, born in a place where he could not be helped by the baptism of Christ, and overtaken by death, was such, that is, departed without the washing of regeneration, because he could not have been anything else. Let our author acquit him, then, and open the kingdom of heaven to him, against the sentence of the Lord.#footnote[Compare John 3:5.] But the apostle does not acquit him, for he says, “Through one man sin entered the world, and through sin death, and so it passed on to all men, in whom all sinned.”#footnote[Rom 5:12. ‡ Augustine’s Latin has “in whom,” that is, in Adam, for the Greek “because all sinned.”] Rightly, then, by that condemnation which runs through the whole lump, the infant is not admitted into the kingdom of heaven, although he not only was not a Christian, but could not have been one.
+9\. See what he has said. But I say that an infant, born in a place where he could not be helped by the baptism of Christ, and overtaken by death, was such, that is, departed without the washing of regeneration, because he could not have been anything else. Let our author acquit him, then, and open the kingdom of heaven to him, against the sentence of the Lord.#footnote[Compare John 3:5.] But the apostle does not acquit him, for he says, “Through one man sin entered the world, and through sin death, and so it passed on to all men, in whom all sinned.”#footnote[Rom 5:12.] Rightly, then, by that condemnation which runs through the whole lump, the infant is not admitted into the kingdom of heaven, although he not only was not a Christian, but could not have been one.
 
 === Chapter 9
 

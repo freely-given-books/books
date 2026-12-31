@@ -3,7 +3,7 @@
 
 // The church fathers' cover (scripts/fathers_cover.typ; the band is wine red, Augustine's). The picture: Moses with the
 // tables of the law, an engraving after Abraham Bloemaert, after 1610, Rijksmuseum RP-P-BI-1211, public domain
-// (source/SOURCES.md, Cover): the letter of the book's title is the law written on stone (sections 28 to 30).
+// (source/SOURCES.md, Cover): in On the Spirit and the Letter the letter is the law written on stone (sections 28 to 30).
 // art/fade.py takes it in one ink and fades it into the paper on every side (art/plate.png).
 //
 // This file is the Latin original's (ebook and PDF; it has no paperback); cover-modern.typ is the paperback's.
@@ -12,7 +12,7 @@
   ], epigraph-source: [De Spiritu et Littera, 34], pages: 200) = fathers-cover(
   group: "augustine",
   by: [Augustine],
-  title: ([Writings on Grace], [#text(size: 15pt, weight: "regular", font: "EB Garamond", style: "italic")[Volume One]], [#text(size: 12.5pt, weight: "regular", font: "EB Garamond", style: "italic")[The Spirit and the Letter · Nature and Grace]], [#text(size: 12.5pt, weight: "regular", font: "EB Garamond", style: "italic")[Man’s Perfection in Righteousness]],),
+  title: ([Writings on Grace], [#text(size: 15pt, weight: "regular", font: "EB Garamond", style: "italic")[Volume One]], [#text(size: 12.5pt, weight: "regular", font: "EB Garamond", style: "italic")[The Merits and Forgiveness of Sins]], [#text(size: 12.5pt, weight: "regular", font: "EB Garamond", style: "italic")[The Spirit and the Letter · Nature and Grace]],),
   title-size: 25pt,
   label: label,
   plate: read("art/plate.png", encoding: none),

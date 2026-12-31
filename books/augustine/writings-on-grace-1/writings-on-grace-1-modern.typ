@@ -15,7 +15,7 @@
   subtitle: [#text(size: 0.85em, tracking: 0.12em)[TRANSLATED FROM THE LATIN]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
-    Newly translated from the Latin of the critical editions of C. F. Urba and J. Zycha (_Corpus Scriptorum Ecclesiasticorum Latinorum_ 60, Vienna, 1913, and 42, Vienna, 1902). Augustine’s own notes on the books translated from his _Retractations_ (P. Knöll, Vienna, 1902).
+    Newly translated from the Latin of the critical edition of C. F. Urba and J. Zycha (_Corpus Scriptorum Ecclesiasticorum Latinorum_ 60, Vienna, 1913). Augustine’s own notes on them are translated from his _Retractations_ (P. Knöll, Vienna, 1902).
   ]),
   preface: [
     #align(center + horizon)[
@@ -37,14 +37,20 @@
 #counter(footnote).update(0)
 #include "chapters/modern/retractations-1.typ"
 #counter(footnote).update(0)
-#include "chapters/modern/spirit-and-letter.typ"
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 103%, tracking: 0em)
+  #include "chapters/modern/forgiveness-of-sins-1.typ"
+]
+#counter(footnote).update(0)
+#include "chapters/modern/forgiveness-of-sins-2.typ"
+#counter(footnote).update(0)
+#include "chapters/modern/forgiveness-of-sins-3.typ"
 #counter(footnote).update(0)
 #include "chapters/modern/retractations-2.typ"
 #counter(footnote).update(0)
-#include "chapters/modern/nature-and-grace.typ"
+#include "chapters/modern/spirit-and-letter.typ"
 #counter(footnote).update(0)
-// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
-#[
-  #set text(spacing: 108%, tracking: 0em)
-  #include "chapters/modern/perfection.typ"
-]
+#include "chapters/modern/retractations-3.typ"
+#counter(footnote).update(0)
+#include "chapters/modern/nature-and-grace.typ"

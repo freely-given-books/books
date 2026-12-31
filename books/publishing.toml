@@ -470,11 +470,11 @@ description = "Gregory the Great's book on the care of souls, written about 591 
 ["augustine/writings-on-grace-1"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 412
-description = "Three of Augustine's books on grace in his own Latin, the critical text typed from the printed page: On the Spirit and the Letter, On Nature and Grace, and On Man's Perfection in Righteousness."
+description = "On the Merits and Forgiveness of Sins, On the Spirit and the Letter, and On Nature and Grace in Augustine's own Latin, the critical text typed from the printed page."
 paperback = false
 
 ["augustine/writings-on-grace-1/modern"]
-description = "Three of Augustine's books on grace. On the Spirit and the Letter opens Paul's words, “The letter kills, but the Spirit gives life.” On Nature and Grace answers a book that praised human nature so highly that the cross of Christ seemed hardly needed. On Man's Perfection in Righteousness takes up, one by one, sixteen short arguments that a person can live without sin. The law shows what God asks; only the love he pours into our hearts makes us able to do it gladly. Newly translated from the Latin into plain modern English."
+description = "Augustine's first three works on grace, from 412 to 415. On the Merits and Forgiveness of Sins asks why little children are baptized if they have done no wrong, and whether anyone in this life is without sin. On the Spirit and the Letter opens Paul's words, “The letter kills, but the Spirit gives life.” On Nature and Grace answers a book that praised human nature so highly that the cross of Christ seemed hardly needed. The law shows what God asks; only the love he pours into our hearts makes us able to do it gladly. Newly translated from the Latin into plain modern English."
 
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
