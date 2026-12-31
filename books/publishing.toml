@@ -501,14 +501,14 @@ ready = { date = "2026-12-30", commit = "1a2dec54" }
 description = "Cyprian was bishop of Carthage for ten years, through persecution, schism and plague, and died a martyr in 258. These eleven short books begin with his own conversion and go on to a pastor's words to his people: why the church is one, what must become of those who gave way under persecution, what we ask for in the Lord's Prayer, how Christians face death in a time of plague, why they give to the poor, and how patience heals what envy destroys. Newly translated from the Latin into plain modern English."
 
 ["augustine/confessions"]
-ready = { date = "2026-12-30", commit = "1a2dec54" }
+ready = { date = "2026-12-30", commit = "11757ed4" }
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 400
 description = "Augustine's Confessions in his own Latin, all thirteen books: Knöll's critical text of 1896, typed from the printed page and corrected from the manuscripts."
 paperback = false
 
 ["augustine/confessions/modern"]
-ready = { date = "2026-12-30", commit = "1a2dec54" }
+ready = { date = "2026-12-30", commit = "11757ed4" }
 description = "Augustine tells God, and lets us hear, how God found him: the stolen pears, the years among the Manichaeans, his mother's tears, the garden at Milan. All thirteen books, newly translated from the Latin into plain modern English."
 
 ["augustine/on-christian-doctrine"]
