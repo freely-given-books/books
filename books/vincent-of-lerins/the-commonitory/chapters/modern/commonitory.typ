@@ -1,4 +1,4 @@
-== The Commonitory
+== Vincent of Lérins: The Commonitory
 
 Here begins the treatise of Peregrinus for the antiquity and universality of the catholic faith, against the profane novelties of all heretics.
 

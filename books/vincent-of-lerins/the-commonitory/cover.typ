@@ -9,11 +9,11 @@
 // This file is the Latin original's (ebook and PDF; it has no paperback); cover-modern.typ is the paperback's.
 #let cover(label: [Latin original], epigraph: [
     In ipsa item catholica ecclesia magnopere curandum est ut id teneamus quod ubique, quod semper, quod ab omnibus creditum est.
-  ], epigraph-source: [Chapter 2], pages: 200) = fathers-cover(
+  ], epigraph-source: [Commonitorium, 2], pages: 200) = fathers-cover(
   group: "latin",
   by: [Vincent of Lérins],
-  title: ([The Commonitory],),
-  title-size: 26pt,
+  title: ([The Commonitory], [with Phoebadius], [and Leporius],),
+  title-size: 20pt,
   label: label,
   plate: read("art/plate.png", encoding: none),
   plate-width: 5.3in,

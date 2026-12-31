@@ -3,13 +3,13 @@
 #import "@local/fgbooks:0.16.0": *
 
 #show: book.with(
-  title: [Commonitorium],
-  subtitle: [The Commonitory \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
+  title: [Commonitorium, cum Phoebadio et Leporio],
+  subtitle: [The Commonitory, with Phoebadius and Leporius \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
   author: "Vincent of Lérins",
   publishing-info: publisher-page(note: [
-    Latin text of R. S. Moxon’s critical edition (_The Commonitorium of Vincentius of Lerins_, Cambridge, 1915). Words in _italics_ are Scripture.
+    Latin text of these editions: _Commonitorium_, R. S. Moxon (Cambridge, 1915); Phoebadius, J.-P. Migne (_Patrologia Latina_ 20, Paris, 1845), corrected from the manuscript as printed by J. Durengues (Agen, 1927); Leporius, J.-P. Migne (_Patrologia Latina_ 31, Paris, 1846); the letter, A. Goldbacher (_Corpus Scriptorum Ecclesiasticorum Latinorum_ 57, Vienna, 1911). Words in _italics_ are Scripture.
   ]),
-  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 0.5in),
+  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 0.625in),
 )
 #import "style.typ": note-pages
 #show: note-pages
@@ -18,3 +18,9 @@
 
 #counter(footnote).update(0)
 #include "chapters/typ/commonitory.typ"
+#counter(footnote).update(0)
+#include "chapters/typ/against-the-arians.typ"
+#counter(footnote).update(0)
+#include "chapters/typ/recantation.typ"
+#counter(footnote).update(0)
+#include "chapters/typ/letter-about-leporius.typ"

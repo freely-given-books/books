@@ -6,6 +6,6 @@
   epigraph: [
     Within the catholic church itself we must take great care to hold what has been believed everywhere, always, by all.
   ],
-  epigraph-source: [Chapter 2],
-  pages: 64,
+  epigraph-source: [The Commonitory, 2],
+  pages: 116,
 )

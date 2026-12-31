@@ -1,4 +1,4 @@
-== Commonitorium
+== Vincentius Lerinensis: Commonitorium
 
 Incipit tractatus Peregrini pro catholicae fidei antiquitate et uniuersitate aduersus profanas omnium haereticorum nouitates.
 
