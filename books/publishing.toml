@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/on-the-trinity-1"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 419
+description = "Books 1 to 8 of Augustine's On the Trinity in his own Latin: the Benedictines' text, typed from the printed page."
+paperback = false
+
+["augustine/on-the-trinity-1/modern"]
+description = "How can the Father be God, the Son God, and the Holy Spirit God, and yet there be only one God? Augustine worked at this book for about twenty years. In the first eight of its fifteen books he begins with Scripture. The Son is equal to the Father, and is also less than he in the form of a servant. He was sent, and yet he was never absent. Then Augustine asks what we mean when we say one essence and three persons, and he ends by seeking God in truth, in goodness, and in love. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
