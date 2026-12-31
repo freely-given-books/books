@@ -8,7 +8,7 @@ summary = "Augustine's Confessions, all thirteen books, with our own English tra
 file = "source/confessiones-1896.thml.xml"
 description = "Our transcription (CC0) of Confessionum libri tredecim, ed. P. Knöll, CSEL 33 (Vienna, 1896), corrected from the manuscripts he reports. Method and list: source/SOURCES.md"
 url = "https://archive.org/details/corpusscriptoru11wiengoog"
-sha256 = "dec3a67c1f752af5730881c79c22ac543a42534d9ec15297841d643936b6e91c"
+sha256 = "be4609d1c4c4dcaa88e7891533daf0684afa380db136ab0077d782b3deb00783"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
