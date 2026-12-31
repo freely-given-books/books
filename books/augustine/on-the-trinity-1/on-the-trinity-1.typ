@@ -7,7 +7,7 @@
   subtitle: [On the Trinity, Volume One \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
-    Latin text of the Benedictines of Saint-Maur (Paris, 1688), as reprinted in Migne’s _Patrologia Latina_, volume 42 (Paris, 1845; printing of 1886). Words in _italics_ are Scripture. Augustine’s own note on the work is from his _Retractations_ (P. Knöll, Vienna, 1902).
+    Latin text of the Benedictines of Saint-Maur (Paris, 1688), as reprinted in Migne’s _Patrologia Latina_, volume 42 (Paris, 1845; printing of 1886, corrected from the first). Words in _italics_ are Scripture. Augustine’s own note on the work is from his _Retractations_ (P. Knöll, Vienna, 1902).
   ]),
   page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1in),
 )

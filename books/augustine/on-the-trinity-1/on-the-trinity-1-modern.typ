@@ -15,7 +15,7 @@
   subtitle: [#text(size: 0.85em, tracking: 0.12em)[TRANSLATED FROM THE LATIN]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
-    Newly translated from the Latin of the Benedictines of Saint-Maur (Paris, 1688), as reprinted in Migne’s _Patrologia Latina_, volume 42 (Paris, 1845; printing of 1886). Augustine’s own note on the work is from his _Retractations_ (P. Knöll, Vienna, 1902).
+    Newly translated from the Latin of the Benedictines of Saint-Maur (Paris, 1688), as reprinted in Migne’s _Patrologia Latina_, volume 42 (Paris, 1845; printing of 1886, corrected from the first). Augustine’s own note on the work is from his _Retractations_ (P. Knöll, Vienna, 1902).
   ]),
   preface: [
     #align(center + horizon)[

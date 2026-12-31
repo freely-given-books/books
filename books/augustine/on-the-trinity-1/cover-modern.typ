@@ -7,5 +7,5 @@
     Nowhere is error more dangerous, or the search more laborious, or the finding more fruitful.
   ],
   epigraph-source: [Book One, 5],
-  pages: 287,
+  pages: 285,
 )

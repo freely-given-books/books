@@ -8,7 +8,7 @@ summary = "Books 1 to 8 of Augustine's On the Trinity, with our own English tran
 file = "source/de-trinitate-1-1886.thml.xml"
 description = "Our transcription (CC0) of De Trinitate, books 1 to 8, Patrologia Latina 42 (Paris, 1886 printing). Method and list: source/SOURCES.md"
 url = "https://archive.org/details/patrologiaecursu0042mign"
-sha256 = "3bce559468e6ddcfd7ad2303a2568349911bb59f792775a75cf38cf27ee8e0d1"
+sha256 = "d09b82a5bd3c8cc113d0dede0409051755b1fa361114cf098d5f5a83c1a718a2"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
