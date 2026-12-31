@@ -52,8 +52,8 @@ Plain misprints of 1868, corrected here:
 
 ## Our English (`chapters/modern`)
 
-An AI translation from this Latin, at the level the editor approved for these translations (2026-12-29). The English was read as English alone and
-smoothed; then every section was checked against the Latin. Scripture is translated as Cyprian's Latin has it, close to
+An AI translation from this Latin, at the level the editor approved for these translations (2026-12-29). Every section was checked
+against the Latin, and the whole was read as English alone and smoothed. Scripture is translated as Cyprian's Latin has it, close to
 the Berean Standard Bible where the Latin allows. Notes beginning with ‡ are ours; the other notes give the places
 quoted, in the numbering of English Bibles. No older English translation was the base of any sentence.
 
