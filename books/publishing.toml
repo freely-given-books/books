@@ -485,6 +485,15 @@ paperback = false
 ["tertullian/the-apology/modern"]
 description = "In 197 Christians could be put to death for the name alone. Tertullian of Carthage, trained in the law and gifted with the sharpest pen of the early church, wrote to the governors who judged them: What is our crime? He takes up the rumors one by one, turns them against the accusers, laughs at the gods, and shows what Christians believe, how they meet, pray and share, and why killing them only makes them more. Two shorter works follow: The Testimony of the Soul calls the pagan's own everyday words as a witness for God, and To Scapula warns a governor who has begun to persecute. Newly translated from the Latin into plain modern English."
 
+["cyprian/on-the-unity-of-the-church"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 251
+description = "Eleven treatises of Cyprian, bishop of Carthage, on conversion, the unity of the church, the lapsed, the Lord's Prayer, mortality, martyrdom, alms, patience and envy, in his own Latin: Hartel's critical text of 1868, typed from the printed page."
+paperback = false
+
+["cyprian/on-the-unity-of-the-church/modern"]
+description = "Cyprian was bishop of Carthage for ten years, through persecution, schism and plague, and died a martyr in 258. These eleven short books begin with his own conversion and go on to a pastor's words to his people: why the church is one, what must become of those who gave way under persecution, what we ask for in the Lord's Prayer, how Christians face death in a time of plague, why they give to the poor, and how patience heals what envy destroys. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
