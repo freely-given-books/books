@@ -1375,3 +1375,17 @@ check = ""
 back_apply = "none"
 pending = []
 note = "Differs from D-129 (three texts) in leaving out the old English. Level and method are D-131's. Gregory and Athanasius are not redone. The book says plainly how it was translated."
+
+[[decision]]
+id = "D-143"
+date = 2026-12-30
+by = "editor"
+scope = "church fathers"
+edition = "both"
+rule = "Volumes that gather a church father's works follow the critical editions (CSEL, GCS and the like), not Schaff's Ante-Nicene and Nicene and Post-Nicene Fathers. Works that stand together in one critical volume stay together, in its order; a long volume is divided where a work ends. Where the critical edition is in copyright, or the works are scattered over many volumes, they are grouped by subject."
+source = "Chat, the editor 2026-12-30: 'it's better to lump things together based on critical text collections, not Schaff'; to the proposal: 'Yeah do that and regroup things'"
+doc = ""
+check = ""
+back_apply = "augustine/writings-on-grace-1 to 4"
+pending = []
+note = "Writings on Grace One and Two are CSEL 60, Three is CSEL 42, Four the last four works."
