@@ -1,4 +1,4 @@
-# On the Trinity, Volume Two — Augustine
+# On the Trinity, Volume II — Augustine
 
 *De Trinitate* (begun about 400, finished about 420), books 9 to 15 of fifteen: the image of the Trinity in the human mind, and how far it falls short of God. A translated book (EDITION-RULES.md
 section 8, D-141): the Latin is the Classic, our English translation the Modern.

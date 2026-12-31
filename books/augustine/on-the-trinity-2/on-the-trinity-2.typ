@@ -4,7 +4,7 @@
 
 #show: book.with(
   title: [De Trinitate: Libri IX–XV],
-  subtitle: [On the Trinity, Volume Two \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
+  subtitle: [On the Trinity, Volume II \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
     Latin text of the Benedictines of Saint-Maur (Paris, 1688), as reprinted in Migne’s _Patrologia Latina_, volume 42 (Paris, 1845; printing of 1886, corrected from the first). Words in _italics_ are Scripture.

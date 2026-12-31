@@ -1,4 +1,4 @@
-# Editorial settings for Augustine, On the Trinity, Volume Two (De Trinitate: Libri IX–XV): a translated book (EDITION-RULES.md
+# Editorial settings for Augustine, On the Trinity, Volume II (De Trinitate: Libri IX–XV): a translated book (EDITION-RULES.md
 # section 8, D-141). The Classic is the Latin of the Benedictines of Saint-Maur (Migne, Patrologia Latina 42, 1886 printing), our own typing of it kept as ThML so the
 # pipeline reads it as it reads a CCEL text; the Modern is our English translation (chapters/modern). Read by
 # build_tei.py, tei_extract.py and ./fgb.
@@ -27,7 +27,7 @@ def LAYOUT(root):
 
 
 # ./fgb epub / pdf / build (paths from the book folder)
-EPUB = {"title": "On the Trinity, Volume Two", "author": "Augustine",
+EPUB = {"title": "On the Trinity, Volume II", "author": "Augustine",
         "file": "on-the-trinity-2.epub", "front": "ebook-front.html",
         "cover": "cover.typ", "lang": "la", "parallel_label": "The Benedictines’ text, 1886",
         "css": ["../../resources/css/ebook.css", "ebook-override.css"],
