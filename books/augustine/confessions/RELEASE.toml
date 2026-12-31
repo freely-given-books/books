@@ -1,0 +1,27 @@
+# Release record of Confessions: what this edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, augustine/confessions/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Augustine's Confessions, all thirteen books, with our own English translation: the Latin of Knöll's critical edition (Vienna, 1896), typed from the printed page, and a new translation into modern English checked against it, with notes."
+
+[[source]]
+file = "source/confessiones-1896.thml.xml"
+description = "Our transcription (CC0) of Confessionum libri tredecim, ed. P. Knöll, CSEL 33 (Vienna, 1896), corrected from the manuscripts he reports. Method and list: source/SOURCES.md"
+url = "https://archive.org/details/corpusscriptoru11wiengoog"
+sha256 = "dec3a67c1f752af5730881c79c22ac543a42534d9ec15297841d643936b6e91c"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "J. Gibb and W. Montgomery, The Confessions of Augustine (Cambridge, 1908): the check on Knöll's use of the manuscripts"
+
+[[witness]]
+description = "A second copy of Knöll's edition, read by machine and compared word by word"
+url = "https://archive.org/details/corpusscriptorum0033unse"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (augustine/confessions/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+summary = "Our English translation of Augustine's Confessions, all thirteen books, made from the Latin of Knöll's critical edition (Vienna, 1896) and checked against it section by section, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"
