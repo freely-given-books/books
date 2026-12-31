@@ -1,4 +1,4 @@
-# Sources: Augustine, Writings on Grace, Volume Three
+# Sources: Augustine, Writings on Grace, Volume III
 
 *De perfectione iustitiae hominis* (about 415), *De gestis Pelagii* (417), *De gratia Christi et de peccato originali* (418) and *De nuptiis et concupiscentia*
 (419 to 420) with the letter to Count Valerius: the whole of CSEL 42, with Augustine’s own notes on the last three from the *Retractations*. A translated book (EDITION-RULES.md section 8;
@@ -11,7 +11,7 @@ C. F. Urba and J. Zycha, CSEL 42 (Vienna, 1902), pp. 3-319: the critical edition
 
 Scans: https://archive.org/details/CorpusScriptorumEcclesiasticorumLatinorum42 ; https://archive.org/details/sanctiaureliaugu36augu .
 
-The four volumes follow the critical editions: Volumes One and Two are CSEL 60, in its own order; Volume Three is CSEL 42; Volume Four has the four last
+The four volumes follow the critical editions: Volumes I and II are CSEL 60, in its own order; Volume III is CSEL 42; Volume IV has the four last
 works, whose critical editions (CSEL 92 and 105) are in copyright.
 
 ## Our Latin (`writings-on-grace-3-1902.thml.xml`)

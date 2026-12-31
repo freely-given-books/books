@@ -1,4 +1,4 @@
-# Editorial settings for Augustine, Writings on Grace, Volume Three (De Gratia Dei: Volumen 3): a translated book (EDITION-RULES.md
+# Editorial settings for Augustine, Writings on Grace, Volume III (De Gratia Dei: Volumen 3): a translated book (EDITION-RULES.md
 # section 8, D-141). The Classic is the Latin of the Vienna critical edition (CSEL 42, 1902), our own typing of it kept as ThML so the
 # pipeline reads it as it reads a CCEL text; the Modern is our English translation (chapters/modern). Read by
 # build_tei.py, tei_extract.py and ./fgb.
@@ -27,7 +27,7 @@ def LAYOUT(root):
 
 
 # ./fgb epub / pdf / build (paths from the book folder)
-EPUB = {"title": "Writings on Grace, Volume Three", "author": "Augustine",
+EPUB = {"title": "Writings on Grace, Volume III", "author": "Augustine",
         "file": "writings-on-grace-3.epub", "front": "ebook-front.html",
         "cover": "cover.typ", "lang": "la", "parallel_label": "The critical edition, 1902",
         "css": ["../../resources/css/ebook.css", "ebook-override.css"],

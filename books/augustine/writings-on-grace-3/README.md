@@ -1,4 +1,4 @@
-# Writings on Grace, Volume Three — Augustine
+# Writings on Grace, Volume III — Augustine
 
 *De perfectione iustitiae hominis* (about 415), *De gestis Pelagii* (417), *De gratia Christi et de peccato originali* (418) and *De nuptiis et concupiscentia*
 (419 to 420) with the letter to Count Valerius: the whole of CSEL 42, with Augustine’s own notes on the last three from the *Retractations*. A translated book (EDITION-RULES.md
