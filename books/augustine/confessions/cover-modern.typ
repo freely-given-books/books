@@ -8,5 +8,5 @@
     you. … You called, and cried out, and broke through my deafness.
   ],
   epigraph-source: [Book 10],
-  pages: 406,
+  pages: 397,
 )

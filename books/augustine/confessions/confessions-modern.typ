@@ -23,7 +23,7 @@
     ]
   ],
   show-outline: false,   // contents, above: the thirteen books, without the 278 chapters
-  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1.125in),   // Lulu: 401-600 pages
+  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1.0in),   // Lulu: 151-400 pages
 )
 // 278 short chapters: a small centred line, not a display heading
 #show heading.where(level: 3): it => block(above: 1.3em, below: 0.8em, width: 100%, sticky: true,
@@ -37,13 +37,17 @@
 #counter(footnote).update(0)
 #include "chapters/modern/book-1.typ"
 #counter(footnote).update(0)
-// page fit: a note stood on the page before its marker; the spacing set so it falls well (page-fit skill)
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
 #[
-  #set text(tracking: 0.01em)
+  #set text(spacing: 115%, tracking: 0.012em)
   #include "chapters/modern/book-2.typ"
 ]
 #counter(footnote).update(0)
-#include "chapters/modern/book-3.typ"
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 103%, tracking: 0em)
+  #include "chapters/modern/book-3.typ"
+]
 #counter(footnote).update(0)
 #include "chapters/modern/book-4.typ"
 #counter(footnote).update(0)
@@ -53,26 +57,22 @@
 #counter(footnote).update(0)
 #include "chapters/modern/book-7.typ"
 #counter(footnote).update(0)
-// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
-#[
-  #set text(tracking: -0.01em)
-  #include "chapters/modern/book-8.typ"
-]
+#include "chapters/modern/book-8.typ"
 #counter(footnote).update(0)
 #include "chapters/modern/book-9.typ"
 #counter(footnote).update(0)
-// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
 #[
-  #set text(tracking: 0.01em)
+  #set text(spacing: 105%, tracking: 0em)
   #include "chapters/modern/book-10.typ"
 ]
 #counter(footnote).update(0)
-#include "chapters/modern/book-11.typ"
-#counter(footnote).update(0)
-// page fit: a note stood on the page before its marker; the spacing set so it falls well (page-fit skill)
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
 #[
-  #set text(spacing: 105%)
-  #include "chapters/modern/book-12.typ"
+  #set text(spacing: 115%, tracking: 0em)
+  #include "chapters/modern/book-11.typ"
 ]
+#counter(footnote).update(0)
+#include "chapters/modern/book-12.typ"
 #counter(footnote).update(0)
 #include "chapters/modern/book-13.typ"
