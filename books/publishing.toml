@@ -469,12 +469,12 @@ description = "Gregory the Great's book on the care of souls, written about 591 
 
 ["augustine/writings-on-grace-3"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
-year = 427
-description = "Augustine's last four books on grace in his own Latin, the Benedictines' text typed from the printed page: On Grace and Free Will, On Rebuke and Grace, On the Predestination of the Saints, and On the Gift of Perseverance."
+year = 418
+description = "On Man's Perfection in Righteousness, On the Proceedings of Pelagius, On the Grace of Christ and on Original Sin, and On Marriage and Desire in Augustine's own Latin, the critical text typed from the printed page."
 paperback = false
 
 ["augustine/writings-on-grace-3/modern"]
-description = "Augustine's last four books on grace: On Grace and Free Will, On Rebuke and Grace, On the Predestination of the Saints, and On the Gift of Perseverance. Monks in Africa and Christians in Gaul were asking him hard questions. If God gives us even the will to do good, is our will still free? If perseverance is his gift, why rebuke anyone who falls? Does faith at least begin with us? He answers that to begin, to will and to hold on to the end are all gifts of God. Newly translated from the Latin into plain modern English."
+description = "Four works of Augustine, from about 415 to 420. On Man's Perfection in Righteousness takes up, one by one, sixteen short arguments that a person can live without sin. On the Proceedings of Pelagius goes line by line through the hearing at which fourteen bishops in Palestine declared Pelagius a catholic. On the Grace of Christ and on Original Sin asks what he really meant by grace: only free will, the law and good teaching, or God himself at work within us? On Marriage and Desire answers the charge that whoever teaches original sin condemns marriage. Newly translated from the Latin into plain modern English."
 
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed

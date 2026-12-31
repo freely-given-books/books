@@ -1,5 +1,5 @@
-== Retractationum Liber Secundus: De Correptione et Gratia
+== Retractationum Liber Secundus: De Gestis Pelagii
 
-1\. Rursus ad eosdem scripsi alterum librum, quem de correptione et gratia praenotaui, cum mihi nuntiatum esset dixisse ibi quendam neminem corripiendum, si dei praecepta non facit, sed pro illo, ut faciat, tantummodo orandum.
+1\. Per idem tempus in oriente, hoc est in Syria Palaestina, Pelagius a quibusdam catholicis fratribus ad episcopalia gesta perductus eisque absentibus, qui de illo libellum dederant, quoniam ad diem synodi non potuerunt occurrere, ab episcopis quattuordecim auditus est, ubi eum dogmata ipsa damnantem, quae inimica gratiae Christi aduersus eum de libello legebantur, catholicum pronuntiarunt. sed cum in manus nostras eadem gesta uenissent, scripsi de his librum, ne illo uelut absoluto eadem quoque dogmata putarentur iudices adprobasse, quae ille nisi damnasset, nullo modo ab eis nisi damnatus exisset.
 
-2\. Hic liber sic incipit: #emph[Lectis litteris uestris, Valentine frater dilectissime.]
+2\. Hic liber sic incipit: #emph[Posteaquam in manus nostras.]

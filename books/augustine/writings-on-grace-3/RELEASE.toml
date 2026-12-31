@@ -2,23 +2,23 @@
 # off with a signed tag, augustine/writings-on-grace-3/vN (./fgb release sign).
 
 # One or two sentences for the release catalog: the edition, its source.
-summary = "Augustine's last four books on grace, with our own English translation: the Benedictines' Latin, typed from the printed page, and a new translation into modern English checked against it, with notes."
+summary = "Augustine's four works against Pelagius and his followers in the order of the critical edition, from On Man's Perfection in Righteousness to On Marriage and Desire, with our own English translation: the Latin of the Vienna critical edition (1902), typed from the printed page, and a new translation into modern English checked against it, with notes."
 
 [[source]]
-file = "source/writings-on-grace-3-1845.thml.xml"
-description = "Our transcription (CC0) of four books of Augustine on grace, Patrologia Latina 44-45 (Paris, 1845). Method and list: source/SOURCES.md"
-url = "https://archive.org/details/patrologiaecursu0044mign"
-sha256 = "ff9f7f0515dfa616688391af064bc4b244d6e14825f9fe1c3bddacf1c0fd91c1"
+file = "source/writings-on-grace-3-1902.thml.xml"
+description = "Our transcription (CC0) of De perfectione iustitiae hominis, De gestis Pelagii, De gratia Christi et de peccato originali and De nuptiis et concupiscentia, ed. Urba and Zycha, CSEL 42 (Vienna, 1902). Method and list: source/SOURCES.md"
+url = "https://archive.org/details/CorpusScriptorumEcclesiasticorumLatinorum42"
+sha256 = "cb70acee99c247a320867d402ecc8744fa00fa1b8607c08b0f586a7c1e6663fd"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
-description = "Other machine readings of the same volumes, compared word by word"
-url = "https://archive.org/details/patrologiaecursu0045mign"
+description = "The Benedictines' text in Migne, Patrologia Latina 44 (Paris, 1845), compared by machine word by word"
+url = "https://archive.org/details/patrologiaecursu0044mign"
 
 # The Modern English edition: a paperback and ebook of its own, signed off
 # on its own (augustine/writings-on-grace-3/modern/vN: ./fgb release sign BOOK --modern), with
 # its own Lulu revisions. A change to this table holds back only it.
 [modern]
-summary = "Our English translation of Augustine's last four books on grace, made from the Benedictines' Latin and checked against it section by section, with notes."
+summary = "Our English translation of Augustine's four works against Pelagius and his followers in the order of the critical edition, from On Man's Perfection in Righteousness to On Marriage and Desire, made from the Latin of the Vienna critical edition (1902) and checked against it section by section, with notes."
 # The Classic version whose text it follows.
 based_on = "v1"

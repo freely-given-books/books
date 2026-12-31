@@ -1,13 +1,13 @@
-"""The cover's plate: the potter at his wheel (luyken-potter-1694.jpg), the part of it that the cover uses, in one ink on the
+"""The cover's plate: Gideon wringing the dew out of the fleece (luyken-gideon-1712.jpg), the part of it that the cover uses, in one ink on the
 cover's ground, the paper's tone taken out, faded into the ground on every side. 256 colours from ink to ground, so its
 edge is exactly the ground. Run with numpy and pillow: python -I fade.py (from this folder)."""
 import numpy as np
 from PIL import Image
 INK, GROUND = (0x2A, 0x23, 0x20), (0xF1, 0xE9, 0xD7)  # scripts/fathers_cover.typ
-im = Image.open("luyken-potter-1694.jpg").convert("L").crop((330, 800, 2790, 3520))
+im = Image.open("luyken-gideon-1712.jpg").convert("L").crop((576, 104, 2808, 2594))
 im = im.resize((3000, round(3000 * im.height / im.width)), Image.LANCZOS)
 a = np.asarray(im, float)
-lo, hi = np.percentile(a, 1), np.percentile(a, 55)
+lo, hi = np.percentile(a, 1), np.percentile(a, 60)
 a = np.clip((a - lo) / (hi - lo), 0, 1)
 h, w = a.shape
 y, x = np.mgrid[0:h, 0:w].astype(float)

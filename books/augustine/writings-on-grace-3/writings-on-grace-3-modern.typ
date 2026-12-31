@@ -15,7 +15,7 @@
   subtitle: [#text(size: 0.85em, tracking: 0.12em)[TRANSLATED FROM THE LATIN]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
-    Newly translated from the Latin of the Benedictines of Saint-Maur (Paris, 1690), as reprinted in Migne’s _Patrologia Latina_, volumes 44 and 45 (Paris, 1845). Augustine’s own notes on the books translated from his _Retractations_ (P. Knöll, Vienna, 1902).
+    Newly translated from the Latin of the critical edition of C. F. Urba and J. Zycha (_Corpus Scriptorum Ecclesiasticorum Latinorum_ 42, Vienna, 1902). Augustine’s own notes on them are translated from his _Retractations_ (P. Knöll, Vienna, 1902).
   ]),
   preface: [
     #align(center + horizon)[
@@ -35,22 +35,34 @@
 
 // the notes are numbered afresh in each part
 #counter(footnote).update(0)
-#include "chapters/modern/retractations-1.typ"
-#counter(footnote).update(0)
 // page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
 #[
-  #set text(spacing: 103%, tracking: 0em)
-  #include "chapters/modern/grace-and-free-will.typ"
+  #set text(spacing: 108%, tracking: 0em)
+  #include "chapters/modern/perfection.typ"
 ]
 #counter(footnote).update(0)
 #include "chapters/modern/retractations-2.typ"
 #counter(footnote).update(0)
-#include "chapters/modern/rebuke-and-grace.typ"
+#include "chapters/modern/proceedings-of-pelagius.typ"
 #counter(footnote).update(0)
-#include "chapters/modern/predestination.typ"
+#include "chapters/modern/retractations-3.typ"
 #counter(footnote).update(0)
 // page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
 #[
   #set text(spacing: 103%, tracking: 0em)
-  #include "chapters/modern/perseverance.typ"
+  #include "chapters/modern/grace-of-christ.typ"
 ]
+#counter(footnote).update(0)
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 105%, tracking: 0em)
+  #include "chapters/modern/original-sin.typ"
+]
+#counter(footnote).update(0)
+#include "chapters/modern/retractations-4.typ"
+#counter(footnote).update(0)
+#include "chapters/modern/letter-to-valerius.typ"
+#counter(footnote).update(0)
+#include "chapters/modern/marriage-and-desire-1.typ"
+#counter(footnote).update(0)
+#include "chapters/modern/marriage-and-desire-2.typ"
