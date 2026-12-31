@@ -6,6 +6,6 @@
   epigraph: [
     We even grow in number each time we are mown down by you: the blood of Christians is seed!
   ],
-  epigraph-source: [Chapter 50],
-  pages: 107,
+  epigraph-source: [The Apology, 50],
+  pages: 130,
 )

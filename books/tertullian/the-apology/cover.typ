@@ -8,17 +8,17 @@
 // This file is the Latin original's (ebook and PDF; it has no paperback); cover-modern.typ is the paperback's.
 #let cover(label: [Latin original], epigraph: [
     Plures efficimur, quotiens metimur a vobis: semen est sanguis Christianorum!
-  ], epigraph-source: [Chapter 50], pages: 200) = fathers-cover(
+  ], epigraph-source: [Apologeticum, 50], pages: 200) = fathers-cover(
   group: "early",
   by: [Tertullian],
-  title: ([The Apology],),
-  title-size: 32pt,
+  title: ([The Apology], [and Other Writings],),
+  title-size: 25pt,
   label: label,
   plate: read("art/plate.png", encoding: none),
   plate-width: 3.95in,
   plate-height: 4.26in,
   plate-dy: 2.45in,
-  spine-title: [The Apology],
+  spine-title: [The Apology and Other Writings],
   spine-author: [Tertullian],
   pages: pages,
   seal: press-seal,

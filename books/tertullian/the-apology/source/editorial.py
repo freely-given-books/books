@@ -1,5 +1,5 @@
-# Editorial settings for Tertullian, The Apology (Apologeticum): a translated book (EDITION-RULES.md
-# section 8, D-141). The Classic is the Latin of J.-P. Waltzing (Liege and Paris, 1919), our own typing of it kept as ThML so the
+# Editorial settings for Tertullian, The Apology and Other Writings (Apologeticum et Alia Opuscula): a translated book (EDITION-RULES.md
+# section 8, D-141). The Classic is the Latin of J.-P. Waltzing (1919), A. Reifferscheid and G. Wissowa (1890) and F. Oehler (1853), our own typing of it kept as ThML so the
 # pipeline reads it as it reads a CCEL text; the Modern is our English translation (chapters/modern). Read by
 # build_tei.py, tei_extract.py and ./fgb.
 #
@@ -16,7 +16,7 @@ QUOTE_BLOCK = True
 SKIP_DIVISIONS = {"titlePage"}
 DIV_LEVELS = {"section": 3}
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
-PARTS = [("apology", "Apologeticum")]
+PARTS = [("apology", "Apologeticum"), ("testimony", "De Testimonio Animae"), ("scapula", "Ad Scapulam")]
 
 
 def LAYOUT(root):
@@ -27,9 +27,9 @@ def LAYOUT(root):
 
 
 # ./fgb epub / pdf / build (paths from the book folder)
-EPUB = {"title": "The Apology", "author": "Tertullian",
+EPUB = {"title": "The Apology and Other Writings", "author": "Tertullian",
         "file": "the-apology.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "lang": "la", "parallel_label": "Waltzing’s edition, 1919",
+        "cover": "cover.typ", "lang": "la", "parallel_label": "The Latin",
         "css": ["../../resources/css/ebook.css", "ebook-override.css"],
         "modern": {"chapters": "chapters/modern", "file": "the-apology-modern.epub",
                    "cover": "cover-modern.typ", "front": "ebook-front-modern.html",
@@ -37,7 +37,7 @@ EPUB = {"title": "The Apology", "author": "Tertullian",
 PRINT = ["the-apology.typ", "the-apology-modern.typ"]
 
 # what the TEI header calls the source, in place of "the CCEL text"
-SOURCE_LABEL = "our typing of Waltzing's Latin text (Liege and Paris, 1919)"
+SOURCE_LABEL = "our typing of the Latin text (Waltzing, 1919; Reifferscheid and Wissowa, CSEL 20, 1890; Oehler, 1853)"
 
 # the notes are numbered afresh in each part: style.typ says where each one is set, for the print check
 NOTE_PAGES = True

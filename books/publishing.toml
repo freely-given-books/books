@@ -470,11 +470,11 @@ description = "Gregory the Great's book on the care of souls, written about 591 
 ["tertullian/the-apology"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 197
-description = "Tertullian's defense of the Christians, written at Carthage in 197 to the governors of the Roman empire, in his own Latin: Waltzing's critical text of 1919, typed from the printed page."
+description = "Tertullian's defense of the Christians, written at Carthage in 197 to the governors of the Roman empire, with two shorter defenses, The Testimony of the Soul and To Scapula, in his own Latin: the critical texts of 1919, 1890 and 1853, typed from the printed page."
 paperback = false
 
 ["tertullian/the-apology/modern"]
-description = "In 197 Christians could be put to death for the name alone. Tertullian of Carthage, trained in the law and gifted with the sharpest pen of the early church, wrote to the governors who judged them: What is our crime? He takes up the rumors one by one, turns them against the accusers, laughs at the gods, and shows what Christians believe, how they meet, pray and share, and why killing them only makes them more. Newly translated from the Latin into plain modern English."
+description = "In 197 Christians could be put to death for the name alone. Tertullian of Carthage, trained in the law and gifted with the sharpest pen of the early church, wrote to the governors who judged them: What is our crime? He takes up the rumors one by one, turns them against the accusers, laughs at the gods, and shows what Christians believe, how they meet, pray and share, and why killing them only makes them more. Two shorter works follow: The Testimony of the Soul calls the pagan's own everyday words as a witness for God, and To Scapula warns a governor who has begun to persecute. Newly translated from the Latin into plain modern English."
 
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed

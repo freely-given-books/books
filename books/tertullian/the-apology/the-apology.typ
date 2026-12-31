@@ -3,11 +3,11 @@
 #import "@local/fgbooks:0.16.0": *
 
 #show: book.with(
-  title: [Apologeticum],
-  subtitle: [The Apology \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
+  title: [Apologeticum et Alia Opuscula],
+  subtitle: [The Apology and Other Writings \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
   author: "Tertullian",
   publishing-info: publisher-page(note: [
-    Latin text of J.-P. Waltzing’s critical edition (_Tertullien, Apologétique_, Liège and Paris, 1919).
+    Latin text of the critical editions: _Apologeticum_, J.-P. Waltzing (Liège and Paris, 1919); _De testimonio animae_, A. Reifferscheid and G. Wissowa (_Corpus Scriptorum Ecclesiasticorum Latinorum_ 20, Vienna, 1890); _Ad Scapulam_, F. Oehler (Leipzig, 1853).
   ]),
   page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 0.625in),
 )
@@ -18,3 +18,11 @@
 
 #counter(footnote).update(0)
 #include "chapters/typ/apology.typ"
+#counter(footnote).update(0)
+// page fit: the chapter would end on two lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.012em)
+  #include "chapters/typ/testimony.typ"
+]
+#counter(footnote).update(0)
+#include "chapters/typ/scapula.typ"
