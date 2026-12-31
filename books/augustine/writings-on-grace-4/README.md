@@ -1,4 +1,4 @@
-# Writings on Grace, Volume Four — Augustine
+# Writings on Grace, Volume IV — Augustine
 
 *De gratia et libero arbitrio*, *De correptione et gratia*, *De praedestinatione sanctorum* and *De dono perseverantiae* (426 to 429):
 Augustine’s last four books on grace, to the monks of Hadrumetum and to Prosper and Hilary, with his own notes on the first two. A translated book (EDITION-RULES.md

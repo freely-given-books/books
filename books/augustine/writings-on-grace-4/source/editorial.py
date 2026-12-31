@@ -1,4 +1,4 @@
-# Editorial settings for Augustine, Writings on Grace, Volume Four (De Gratia Dei: Volumen 4): a translated book (EDITION-RULES.md
+# Editorial settings for Augustine, Writings on Grace, Volume IV (De Gratia Dei: Volumen 4): a translated book (EDITION-RULES.md
 # section 8, D-141). The Classic is the Latin of the Benedictines of Saint-Maur (Migne, Patrologia Latina 44-45, 1845), our own typing of it kept as ThML so the
 # pipeline reads it as it reads a CCEL text; the Modern is our English translation (chapters/modern). Read by
 # build_tei.py, tei_extract.py and ./fgb.
@@ -27,7 +27,7 @@ def LAYOUT(root):
 
 
 # ./fgb epub / pdf / build (paths from the book folder)
-EPUB = {"title": "Writings on Grace, Volume Four", "author": "Augustine",
+EPUB = {"title": "Writings on Grace, Volume IV", "author": "Augustine",
         "file": "writings-on-grace-4.epub", "front": "ebook-front.html",
         "cover": "cover.typ", "lang": "la", "parallel_label": "The Benedictines’ text, 1845",
         "css": ["../../resources/css/ebook.css", "ebook-override.css"],

@@ -4,7 +4,7 @@
 
 #show: book.with(
   title: [De Gratia Dei: Volumen 4],
-  subtitle: [Writings on Grace, Volume Four \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
+  subtitle: [Writings on Grace, Volume IV \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
     Latin text of the Benedictines of Saint-Maur (Paris, 1690), as reprinted in Migne’s _Patrologia Latina_, volumes 44 and 45 (Paris, 1845). Augustine’s own notes on the books are from his _Retractations_ (P. Knöll, Vienna, 1902). Words in _italics_ are Scripture.

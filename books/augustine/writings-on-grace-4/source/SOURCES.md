@@ -1,4 +1,4 @@
-# Sources: Augustine, Writings on Grace, Volume Four
+# Sources: Augustine, Writings on Grace, Volume IV
 
 *De gratia et libero arbitrio* and *De correptione et gratia* (426 or 427), to Valentinus and the monks of Hadrumetum; *De praedestinatione
 sanctorum* and *De dono perseverantiae* (428 or 429), to Prosper and Hilary. A translated book (EDITION-RULES.md section 8; D-141): the Latin is

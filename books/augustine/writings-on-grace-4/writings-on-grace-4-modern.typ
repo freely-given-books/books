@@ -11,7 +11,7 @@
 }
 
 #show: book.with(
-  title: [Writings on~Grace, #box[Volume Four]],
+  title: [Writings on~Grace, #box[Volume IV]],
   subtitle: [#text(size: 0.85em, tracking: 0.12em)[TRANSLATED FROM THE LATIN]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
