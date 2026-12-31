@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["vincent-of-lerins/the-commonitory"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 434
+description = "Vincent of Lérins's reminder, written in 434, on how to tell the old faith from new error, in his own Latin, with three shorter works from the church in Gaul and Africa: Phoebadius of Agen against the Arians, the Recantation of the monk Leporius, and the African bishops' letter about him."
+paperback = false
+
+["vincent-of-lerins/the-commonitory/modern"]
+description = "In 434 a monk on an island off the coast of Gaul wrote himself a reminder: how can a Christian tell the true faith from the novelties of the heretics, when they too quote Scripture? His rule became famous: hold what has been believed everywhere, always, by all. Three shorter works follow. Phoebadius, bishop of Agen, answers line by line the creed of 357 that forbade the church to speak of one substance. Leporius, a monk of Gaul, takes back his error about Christ in public. And the African bishops, Augustine among them, send him home with a letter. Newly translated from the Latin into plain modern English."
+
 ["tertullian/the-apology"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 197
