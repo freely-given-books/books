@@ -1,4 +1,4 @@
-# The City of God, Volume Four — Augustine
+# The City of God, Volume IV — Augustine
 
 *De civitate Dei* (413 to 426), books 15 to 18 of twenty-two: the course of the two cities through history, from Cain and Abel to Christ and his church. Augustine himself divided
 the work into five parts, and the five volumes of this edition follow him. A translated book (EDITION-RULES.md section 8, D-141): the Latin is the Classic,
