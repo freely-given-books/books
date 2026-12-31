@@ -1,4 +1,4 @@
-# The City of God, Volume Three — Augustine
+# The City of God, Volume III — Augustine
 
 *De civitate Dei* (413 to 426), books 11 to 14 of twenty-two: how the two cities began: the creation of the world, the fall of the angels, and the fall of man. Augustine himself divided
 the work into five parts, and the five volumes of this edition follow him. A translated book (EDITION-RULES.md section 8, D-141): the Latin is the Classic,

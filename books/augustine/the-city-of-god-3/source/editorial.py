@@ -1,4 +1,4 @@
-# Editorial settings for Augustine, The City of God, Volume Three (De Civitate Dei: Libri XI–XIV): a translated book (EDITION-RULES.md
+# Editorial settings for Augustine, The City of God, Volume III (De Civitate Dei: Libri XI–XIV): a translated book (EDITION-RULES.md
 # section 8, D-141). The Classic is the Latin of Bernhard Dombart's critical edition (Leipzig: Teubner, 3rd ed., 1905 and 1908), our own typing of it kept as ThML so the
 # pipeline reads it as it reads a CCEL text; the Modern is our English translation (chapters/modern). Read by
 # build_tei.py, tei_extract.py and ./fgb.
@@ -27,7 +27,7 @@ def LAYOUT(root):
 
 
 # ./fgb epub / pdf / build (paths from the book folder)
-EPUB = {"title": "The City of God, Volume Three", "author": "Augustine",
+EPUB = {"title": "The City of God, Volume III", "author": "Augustine",
         "file": "the-city-of-god-3.epub", "front": "ebook-front.html",
         "cover": "cover.typ", "lang": "la", "parallel_label": "The critical edition, 1905 and 1908",
         "css": ["../../resources/css/ebook.css", "ebook-override.css"],

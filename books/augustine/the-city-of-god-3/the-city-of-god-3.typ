@@ -4,7 +4,7 @@
 
 #show: book.with(
   title: [De Civitate Dei: Libri XI–XIV],
-  subtitle: [The City of God, Volume Three \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
+  subtitle: [The City of God, Volume III \ #v(0.6em) #text(size: 0.85em, tracking: 0.12em)[LATIN ORIGINAL]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
     Latin text of the critical edition of Bernhard Dombart (Leipzig, third edition, 1905 and 1908). Words in _italics_ are Scripture.
