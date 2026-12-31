@@ -19,7 +19,7 @@
   plate-width: 3.24in,
   plate-height: 4.3in,
   plate-dy: 2.46in,
-  spine-title: [The Enchiridion and Other Books],
+  spine-title: [The Enchiridion],
   spine-author: [Augustine],
   pages: pages,
   seal: press-seal,
