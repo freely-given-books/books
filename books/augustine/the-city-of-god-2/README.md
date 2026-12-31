@@ -1,4 +1,4 @@
-# The City of God, Volume Two — Augustine
+# The City of God, Volume II — Augustine
 
 *De civitate Dei* (413 to 426), books 6 to 10 of twenty-two: the many gods cannot give eternal life, the best of the philosophers came near to God and missed the way, and Christ is the one Mediator. Augustine himself divided
 the work into five parts, and the five volumes of this edition follow him. A translated book (EDITION-RULES.md section 8, D-141): the Latin is the Classic,
