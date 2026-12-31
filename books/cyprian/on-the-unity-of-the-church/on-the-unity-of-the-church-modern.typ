@@ -23,7 +23,7 @@
     ]
   ],
   show-outline: false,   // contents, above
-  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 0.625in),
+  page-margin: (bottom: 0.6in, top: 0.9in, outside: 0.75in, inside: 1in),
 )
 // short chapters: a small centred line, not a display heading
 #show heading.where(level: 3): it => block(above: 1.3em, below: 0.8em, width: 100%, sticky: true,
@@ -35,7 +35,15 @@
 
 // the notes are numbered afresh in each part
 #counter(footnote).update(0)
-#include "chapters/modern/unity.typ"
+#include "chapters/modern/donatus.typ"
+#counter(footnote).update(0)
+#include "chapters/modern/dress.typ"
+#counter(footnote).update(0)
+// page fit: a note broken over a page or a homily ended short; its word spacing set so it falls well (page-fit skill)
+#[
+  #set text(spacing: 111%, tracking: 0.012em)
+  #include "chapters/modern/unity.typ"
+]
 #counter(footnote).update(0)
 #include "chapters/modern/lapsed.typ"
 #counter(footnote).update(0)
@@ -43,4 +51,12 @@
 #counter(footnote).update(0)
 #include "chapters/modern/mortality.typ"
 #counter(footnote).update(0)
+#include "chapters/modern/fortunatus.typ"
+#counter(footnote).update(0)
+#include "chapters/modern/demetrianus.typ"
+#counter(footnote).update(0)
+#include "chapters/modern/works-and-alms.typ"
+#counter(footnote).update(0)
 #include "chapters/modern/patience.typ"
+#counter(footnote).update(0)
+#include "chapters/modern/jealousy.typ"

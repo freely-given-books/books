@@ -7,5 +7,5 @@
     No one can have God as his Father who does not have the church as his mother.
   ],
   epigraph-source: [The Unity of the Catholic Church, 6],
-  pages: 124,
+  pages: 267,
 )

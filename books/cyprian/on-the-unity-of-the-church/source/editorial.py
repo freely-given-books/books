@@ -16,7 +16,7 @@ QUOTE_BLOCK = True
 SKIP_DIVISIONS = {"titlePage"}
 DIV_LEVELS = {"section": 3}
 XML_ID = "{http://www.w3.org/XML/1998/namespace}id"
-PARTS = [("unity", "De Catholicae Ecclesiae Unitate"), ("lapsed", "De Lapsis"), ("lords-prayer", "De Dominica Oratione"), ("mortality", "De Mortalitate"), ("patience", "De Bono Patientiae")]
+PARTS = [("donatus", "Ad Donatum"), ("dress", "De Habitu Virginum"), ("unity", "De Catholicae Ecclesiae Unitate"), ("lapsed", "De Lapsis"), ("lords-prayer", "De Dominica Oratione"), ("mortality", "De Mortalitate"), ("fortunatus", "Ad Fortunatum"), ("demetrianus", "Ad Demetrianum"), ("works-and-alms", "De Opere et Eleemosynis"), ("patience", "De Bono Patientiae"), ("jealousy", "De Zelo et Livore")]
 
 
 def LAYOUT(root):

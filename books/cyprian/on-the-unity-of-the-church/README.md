@@ -1,13 +1,14 @@
 # The Unity of the Catholic Church and Other Treatises — Cyprian
 
-Five treatises of Cyprian, bishop of Carthage: *De catholicae ecclesiae unitate* and *De lapsis* (251), *De dominica oratione* and
-*De mortalitate* (about 252), *De bono patientiae* (256). A translated book (EDITION-RULES.md section 8, D-141): the Latin is the
+Eleven treatises of Cyprian, bishop of Carthage, in the order of the edition: *Ad Donatum* (about 246), *De habitu uirginum* (about 249),
+*De catholicae ecclesiae unitate* and *De lapsis* (251), *De dominica oratione*, *De mortalitate*, *Ad Fortunatum*, *Ad Demetrianum* and
+*De opere et eleemosynis* (about 252 to 253), *De bono patientiae* and *De zelo et liuore* (256). A translated book (EDITION-RULES.md section 8, D-141): the Latin is the
 Classic, our English translation the Modern.
 
 | Path | What it is |
 | --- | --- |
 | `source/tractatus-1868.thml.xml` | our Latin transcription (ThML) |
-| `source/editorial.py` | settings: a Latin text (no modernizing), five parts |
+| `source/editorial.py` | settings: a Latin text (no modernizing), eleven parts |
 | `source/SOURCES.md` | the base, how the Latin was checked and the English made, cover |
 | `chapters/typ/` | the Latin, from the TEI |
 | `chapters/modern/` | our English translation, section for section |

@@ -2,13 +2,13 @@
 # off with a signed tag, cyprian/on-the-unity-of-the-church/vN (./fgb release sign).
 
 # One or two sentences for the release catalog: the edition, its source.
-summary = "Five treatises of Cyprian of Carthage: The Unity of the Catholic Church, On the Lapsed, On the Lord's Prayer, On Mortality and On the Good of Patience, with our own English translation: the Latin of Hartel's critical edition (1868), typed from the printed page, and a new translation into modern English checked against it, with notes."
+summary = "Eleven treatises of Cyprian of Carthage, among them The Unity of the Catholic Church, On the Lapsed, On the Lord's Prayer, On Mortality and On Works and Alms, with our own English translation: the Latin of Hartel's critical edition (1868), typed from the printed page, and a new translation into modern English checked against it, with notes."
 
 [[source]]
 file = "source/tractatus-1868.thml.xml"
-description = "Our transcription (CC0) of five treatises of Cyprian, ed. Hartel, CSEL 3.1 (Vienna, 1868). Method and list: source/SOURCES.md"
+description = "Our transcription (CC0) of eleven treatises of Cyprian, ed. Hartel, CSEL 3.1 (Vienna, 1868). Method and list: source/SOURCES.md"
 url = "https://archive.org/details/sthascicaecilic00hartgoog"
-sha256 = "fda009f5f5db7512d15404ad2fa5c979f35c5a48a141d4943da14b0b7bac3c30"
+sha256 = "60584016ebb637d8364ddeee32cecc7a8becd0ed89307cec76594607148cd9ad"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
@@ -18,6 +18,6 @@ description = "Another machine reading of the same print, compared word by word"
 # on its own (cyprian/on-the-unity-of-the-church/modern/vN: ./fgb release sign BOOK --modern), with
 # its own Lulu revisions. A change to this table holds back only it.
 [modern]
-summary = "Our English translation of five treatises of Cyprian of Carthage, made from the Latin of Hartel's critical edition (1868) and checked against it section by section, with notes."
+summary = "Our English translation of eleven treatises of Cyprian of Carthage, made from the Latin of Hartel's critical edition (1868) and checked against it section by section, with notes."
 # The Classic version whose text it follows.
 based_on = "v1"
