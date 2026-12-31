@@ -11,7 +11,7 @@
 }
 
 #show: book.with(
-  title: [The City of~God, #box[Volume Five]],
+  title: [The City of~God, #box[Volume V]],
   subtitle: [#text(size: 0.85em, tracking: 0.12em)[TRANSLATED FROM THE LATIN]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
