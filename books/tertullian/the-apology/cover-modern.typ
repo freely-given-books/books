@@ -4,7 +4,7 @@
 #cover(
   label: [Translated from the Latin],
   epigraph: [
-    We even grow in number each time you reap us: the blood of Christians is seed!
+    We even grow in number each time you reap us: \ the blood of Christians is seed!
   ],
   epigraph-source: [The Apology, 50],
   pages: 130,
