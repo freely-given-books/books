@@ -467,6 +467,15 @@ ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
 
+["augustine/on-lying-and-other-books"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 395
+description = "Augustine's books on lying, the work of monks, patience and the care of the dead in his own Latin, the critical text typed from the printed page."
+paperback = false
+
+["augustine/on-lying-and-other-books/modern"]
+description = "Is it ever right to tell a lie: to save a life, to spare the sick, to unmask a heretic? Augustine wrote two books on the question, and his answer in both is no. The other works here take up questions that people brought to him. Should monks work with their hands, or live like the birds of the air? Where does true patience come from? Does it help the dead to be buried near a martyr’s grave, and do they know what we do? Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
