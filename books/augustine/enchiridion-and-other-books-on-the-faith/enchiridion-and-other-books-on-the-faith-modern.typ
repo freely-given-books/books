@@ -15,7 +15,7 @@
   subtitle: [#text(size: 0.85em, tracking: 0.12em)[TRANSLATED FROM THE LATIN]],
   author: "Augustine",
   publishing-info: publisher-page(note: [
-    Newly translated from the Latin: the _Enchiridion_ from J. G. Krabinger’s critical edition (Tübingen, 1861); _On Faith and the Creed_ from J. Zycha’s (_Corpus Scriptorum Ecclesiasticorum Latinorum_ 41, Vienna, 1900); the other two from the Benedictines of Saint-Maur, as reprinted in Migne’s _Patrologia Latina_, volume 40 (Paris, 1845). Augustine’s own notes on the books translated from his _Retractations_ (P. Knöll, Vienna, 1902).
+    Newly translated from the Latin: the _Enchiridion_ from J. G. Krabinger’s critical edition (Tübingen, 1861); _The Profit of Believing_ and _On Faith and the Creed_ from J. Zycha’s (_Corpus Scriptorum Ecclesiasticorum Latinorum_ 25, 1 and 41, Vienna, 1891 and 1900); the other three from the Benedictines of Saint-Maur, as reprinted in Migne’s _Patrologia Latina_, volume 40 (Paris, 1845). Augustine’s own notes on the books translated from his _Retractations_ (P. Knöll, Vienna, 1902).
   ]),
   preface: [
     #align(center + horizon)[
@@ -60,3 +60,9 @@
   #set text(spacing: 103%, tracking: 0em)
   #include "chapters/modern/things-unseen.typ"
 ]
+#counter(footnote).update(0)
+#include "chapters/modern/retractations-5.typ"
+#counter(footnote).update(0)
+#include "chapters/modern/profit-of-believing.typ"
+#counter(footnote).update(0)
+#include "chapters/modern/sermon-on-the-creed.typ"

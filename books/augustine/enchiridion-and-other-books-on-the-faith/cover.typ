@@ -12,7 +12,7 @@
   ], epigraph-source: [Enchiridion, 27], pages: 200) = fathers-cover(
   group: "augustine",
   by: [Augustine],
-  title: ([The Enchiridion], [#text(size: 16pt, weight: "regular", font: "EB Garamond", style: "italic")[and Other Books on the Faith]], [#text(size: 12.5pt, weight: "regular", font: "EB Garamond", style: "italic")[On Catechizing Beginners · On Faith and the Creed]], [#text(size: 12.5pt, weight: "regular", font: "EB Garamond", style: "italic")[On Faith in Things Unseen]],),
+  title: ([The Enchiridion], [#text(size: 16pt, weight: "regular", font: "EB Garamond", style: "italic")[and Other Books on the Faith]], [#text(size: 11pt, weight: "regular", font: "EB Garamond", style: "italic")[Catechizing Beginners · Faith and the Creed · Faith in Things Unseen]], [#text(size: 11pt, weight: "regular", font: "EB Garamond", style: "italic")[The Profit of Believing · Sermon on the Creed]],),
   title-size: 27pt,
   label: label,
   plate: read("art/plate.png", encoding: none),

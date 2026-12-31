@@ -1,20 +1,22 @@
 # Sources: Augustine, The Enchiridion and Other Books on the Faith
 
 *Enchiridion ad Laurentium de fide, spe et caritate* (about 421); *De catechizandis rudibus* (about 400), to the deacon Deogratias; *De fide et symbolo* (393),
-an address to a council; *De fide rerum quae non videntur* (about 400). A translated book (EDITION-RULES.md section 8; D-141): the Latin is
+an address to a council; *De fide rerum quae non videntur* (about 400); *De utilitate credendi* (391 or 392), to his friend Honoratus; *De symbolo sermo ad
+catechumenos*, the sermon on the Creed. A translated book (EDITION-RULES.md section 8; D-141): the Latin is
 the Classic (site and PDF, not printed for sale); our English translation is the Modern.
 
 ## Base
 
 - *Enchiridion*: J. G. Krabinger's critical edition from nine Munich manuscripts (Tübingen, 1861). The newer one (E. Evans, Corpus Christianorum 46, Turnhout, 1969) is in copyright and was not used.
-- *De catechizandis rudibus* and *De fide rerum quae non videntur*: the text of the Benedictines of Saint-Maur (Paris, 1685), as reprinted in Migne, *Patrologia
-  Latina* 40, cols. 309-348 and 171-180 (Paris, 1845). The later critical editions are in copyright and were not used.
+- *De catechizandis rudibus*, *De fide rerum quae non videntur* and *De symbolo sermo ad catechumenos*: the text of the Benedictines of Saint-Maur (Paris, 1685), as reprinted in Migne, *Patrologia
+  Latina* 40, cols. 309-348, 171-180 and 627-636 (Paris, 1845). The later critical editions are in copyright and were not used.
 - *De fide et symbolo*: J. Zycha, CSEL 41 (Vienna, 1900), pp. 3-32, the critical edition.
-- Augustine's own notes (*Retractationes* 2.89, 2.40 and 1.16; 2.63, 2.14 and 1.17 in older editions): P. Knöll, CSEL 36 (Vienna, 1902), pp. 202, 146-147, 84-85. He wrote none on the last book.
+- *De utilitate credendi*: J. Zycha, CSEL 25, 1 (Vienna, 1891), pp. 3-48, the critical edition.
+- Augustine's own notes (*Retractationes* 2.89, 2.40, 1.16 and 1.13; 2.63, 2.14, 1.17 and 1.14 in older editions): P. Knöll, CSEL 36 (Vienna, 1902), pp. 202, 146-147, 84-85 and 65-71. He wrote none on *De fide rerum quae non videntur* or on the sermon.
 
 All are in the public domain. Scans: https://archive.org/details/saureliiaugusti01augugoog ;
 https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_40 ; https://archive.org/details/sanctiavreliavg01zychgoog ;
-https://archive.org/details/corpusscriptoru18wiengoog (the same print, for pages 4 and 16) ; https://archive.org/details/sanctiaureliaugu36augu .
+https://archive.org/details/corpusscriptoru18wiengoog (the same print, for pages 4 and 16) ; https://archive.org/details/sanctiaureliaugu36augu ; https://archive.org/details/sanctiaureliaugu251augu .
 
 ## Our Latin (`enchiridion-and-other-books.thml.xml`)
 
@@ -32,10 +34,10 @@ Plain misprints corrected here:
 | Krabinger 60, 13 | uimia | nimia |
 | Krabinger 125, 11 | Atiquando | Aliquando |
 | Krabinger 150 (section 121) | Ibi autem eius explicet | Ibi autem quis explicet |
-| PL 171 (Things Unseen 1) | eum vel credere nos | cum vel credere nos |
 | PL 318, 42 | argius | largius |
 | PL 324, 13 | novita-tatis | novitatis |
 | PL 341, 55 | ill | illa |
+| CSEL 25 29, 14 | n numero | in numero |
 
 In section 19 of the *Enchiridion* the English follows the Benedictines' text, where Krabinger's words turn the sense round (our note there).
 

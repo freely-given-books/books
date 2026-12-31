@@ -7,5 +7,5 @@
     God judged it better to do good out of evils than to allow no evils to exist.
   ],
   epigraph-source: [The Enchiridion, 27],
-  pages: 230,
+  pages: 305,
 )
