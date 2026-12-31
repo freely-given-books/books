@@ -1,4 +1,4 @@
-# Sources: Augustine, Writings on Grace, Volume Two
+# Sources: Augustine, Writings on Grace, Volume II
 
 *De anima et eius origine* (about 420), to Renatus, Peter and Vincentius Victor, and *Contra duas epistulas Pelagianorum* (about 420), to Boniface of Rome,
 with Augustine’s own notes on them from the *Retractations*. A translated book (EDITION-RULES.md section 8;
@@ -11,7 +11,7 @@ works (*Retractationes* 2.82 and 2.87; 2.56 and 2.61 in older editions): P. Knö
 
 Scans: https://archive.org/details/corpusscriptorum60auguuoft ; https://archive.org/details/sanctiaureliaugu36augu .
 
-The four volumes follow the critical editions: Volumes One and Two are CSEL 60, in its own order; Volume Three is CSEL 42; Volume Four has the four last
+The four volumes follow the critical editions: Volumes I and II are CSEL 60, in its own order; Volume III is CSEL 42; Volume IV has the four last
 works, whose critical editions (CSEL 92 and 105) are in copyright.
 
 ## Our Latin (`writings-on-grace-2-1913.thml.xml`)

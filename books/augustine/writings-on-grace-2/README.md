@@ -1,4 +1,4 @@
-# Writings on Grace, Volume Two — Augustine
+# Writings on Grace, Volume II — Augustine
 
 *De anima et eius origine* (about 420), to Renatus, Peter and Vincentius Victor, and *Contra duas epistulas Pelagianorum* (about 420), to Boniface of Rome,
 with Augustine’s own notes on them from the *Retractations*. A translated book (EDITION-RULES.md
