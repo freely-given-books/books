@@ -1,0 +1,9 @@
+== Retractationum Liber Secundus: De Peccatorum Meritis et Remissione
+
+1\. Venit etiam necessitas, quae me cogeret aduersus Pelagianam heresem scribere, contra quam, cum opus erat, non scriptis, sed sermonibus et conlocutionibus agebamus, ut quisque nostrum poterat aut debebat. missis ergo mihi a Carthagine quaestionibus eorum, quas rescribendo dissoluerem, scripsi primum tres libros, quorum titulus est: de peccatorum meritis et remissione.
+
+2\. Vbi maxime disputatur de baptismate paruulorum propter originale peccatum, et de gratia, qua iustificamur, hoc est iusti efficimur, quamuis in hac uita nemo ita #emph[seruat mandata] iustitiae, ut non sit ei necessarium pro suis peccatis orando dicere: #emph[dimitte nobis debita nostra]. contra quae omnia sentientes illi nouam heresem condiderunt. in his autem libris tangenda adhuc arbitratus sum nomina eorum sic eos facilius posse corrigi sperans, immo etiam in tertio libro, quae est epistula, sed in libris habita propter duos, quibus eam conectendam putaui, Pelagi ipsius nomen non sine aliqua laude posui, quia uita eius a multis praedicabatur, et eius illa redargui, quae in suis scriptis non ex persona sua posuit, sed quid ab aliis diceretur exposuit, quae tamen postea iam hereticus pertinacissima animositate defendit. Caelestius uero discipulus eius iam propter tales assertiones apud Carthaginem in episcopali iudicio, ubi ego non interfui, excommunicationem meruerat.
+
+3\. In secundo libro quodam loco: #emph[hoc quibusdam], inquam, #emph[etiam in fine largietur, ut mortem repentina commutatione non sentiant], seruans locum diligentiori de hac re inquisitioni. aut enim non morientur aut de ista uita in mortem et de morte in aeternam uitam celerrima commutatione tamquam #emph[in ictu oculi] transeundo mortem non sentient.
+
+4\. Hoc opus sic incipit: #emph[Quamuis in mediis et magnis curarum aestibus.]
