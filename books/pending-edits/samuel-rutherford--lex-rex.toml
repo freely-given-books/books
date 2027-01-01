@@ -1,0 +1,10 @@
+# Pending edits of samuel-rutherford/lex-rex: see README.md. Found 1 on 2026-12-19 (the spelling layer of Rutherford's Letters).
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/question-28.typ"
+current = "to go thorough three kingdoms"
+change = "to go through three kingdoms"
+why = "print 'thorow' = through; source/spelling_book.py maps 'thorow' -> 'thorough': change the mapping to 'through' too (the only place in Lex, Rex; all 44 in his Letters mean through). The Modern already reads 'go through three kingdoms'. The tested fix was commit 80d81e02 on branch lex-rex-thorow (PR #374, reverted there)."
+found = 2026-12-19
+source = "the spelling layer of Rutherford's Letters (work/rutherford-letters/stage2)"
