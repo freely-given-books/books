@@ -255,11 +255,13 @@
     let safe = spine - 2 * SPINE_TRIM
     let spine-name = if spine-author == false { [] } else if spine-author != none { spine-author } else { author }
     let spine-title = if spine-title != none { spine-title } else { title }
-    if band != none and safe <= 0.2in {
+    if band != none and spine - 2 * spine-clearance <= 0.06in {
+      // a banded cover under about 110 pages: no room for type `spine-clearance` from both folds, so the spine
+      // is plain, the band running across it
+    } else if band != none and safe <= 0.2in {
       // a banded cover with a thin spine (about 100 to 180 pages): the name in the band and the title under it,
       // each on one line down the strip that is `spine-clearance` from both folds; no seal
       let w = spine - 2 * spine-clearance
-      assert(w > 0.06in, message: "a banded cover needs a spine of about 110 pages or more")
       let size = calc.min(12pt, w / 0.7 * FIT)
       let down(from, to, body) = place(top + center, dy: from, rotate(90deg, reflow: true,
         box(width: to - from, height: spine, align(center + horizon, {

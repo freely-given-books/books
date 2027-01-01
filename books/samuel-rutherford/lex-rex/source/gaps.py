@@ -1223,7 +1223,7 @@ GAP_FIXES = {
          'scan 315 "thereunto"', '#editor'),
     609: ('r', 'high',
          'scan 316 margin "injuria" (r blurred)', '#editor'),
-    610: ('t;s', 'medium',
+    610: ('t; s', 'medium',
          'scan 316 margin "tit:ſed" (compe-/tit:ſed): three bullets = t, a blurred mark (looks like : , read as ; "competit; sed"), long s', '#editor'),
     611: ('e', 'high',
          'scan 316 margin "tuendiſe": TCP read the s, the lost letter is e', '#editor'),
