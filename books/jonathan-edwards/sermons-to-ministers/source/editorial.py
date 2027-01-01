@@ -153,14 +153,14 @@ def LAYOUT(root):
     body = root.find(f".//{T}body")
     example, watchman, charge, excellency, marriage = [d for d in body if d.tag == f"{T}div"]
     return [
-        {"file": "1-watchman.typ", "part": WATCHMAN, "title": "The Watchman’s Duty and Account",
+        {"file": "watchman.typ", "part": WATCHMAN, "title": "The Watchman’s Duty and Account",
          "parts": layout.sections(watchman)},
-        {"file": "1-watchman-charge.typ", "title": "The Charge Given by the Rev. Mr. Hopkins of Springfield",
+        {"file": "charge.typ", "title": "The Charge Given by the Rev. Mr. Hopkins of Springfield",
          "short": "The Charge Given by Mr. Hopkins", "parts": layout.sections(charge)},
-        {"file": "2-excellency.typ", "part": EXCELLENCY, "title": "The True Excellency of a Gospel Minister",
+        {"file": "excellency.typ", "part": EXCELLENCY, "title": "The True Excellency of a Gospel Minister",
          "parts": layout.sections(excellency)},
-        {"file": "3-marriage.typ", "part": MARRIAGE, "title": MARRIAGE, "parts": layout.sections(marriage)},
-        {"file": "4-example.typ", "part": EXAMPLE, "title": "Christ the Example of Ministers",
+        {"file": "marriage.typ", "part": MARRIAGE, "title": MARRIAGE, "parts": layout.sections(marriage)},
+        {"file": "example.typ", "part": EXAMPLE, "title": "Christ the Example of Ministers",
          "parts": layout.sections(example)},
     ]
 

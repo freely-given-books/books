@@ -10,8 +10,8 @@ working title.
 
 | Path | What it is |
 | --- | --- |
-| `chapters/typ/1-watchman.typ`, `1-watchman-charge.typ` | the first sermon and the Charge printed with it |
-| `chapters/typ/2-excellency.typ`, `3-marriage.typ`, `4-example.typ` | the other three sermons |
+| `chapters/typ/watchman.typ`, `charge.typ` | the first sermon and the Charge printed with it |
+| `chapters/typ/excellency.typ`, `marriage.typ`, `example.typ` | the other three sermons |
 | `sermons-to-ministers.typ` | print edition: a part page for each sermon, with its title-page lines |
 | `cover.typ` | the Lulu cover wrap on `scripts/plate_cover.typ` |
 | `ebook-front.html` | ebook front matter |
