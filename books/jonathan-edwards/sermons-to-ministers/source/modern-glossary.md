@@ -73,6 +73,23 @@ sermons and the Charge. The sermons' titles stay as printed (so "Excellency" in 
 | Heb 2:16; Isa 54:10; 60; 61 (woven in) | *he does not take hold of angels, but he takes hold of the descendants of* Abraham; the rest BSB turned into his own sentence | "as the words are in the original" |
 | the rest | BSB as it is, some cut short | “seventy-two”, Luke 10:17, is the BSB’s |
 
+### Christ the Example of Ministers
+
+| Verse | Modern | Why it departs from the BSB |
+|---|---|---|
+| John 13:15, 16 (the text) | “I have given you⁺ an example, that you⁺ should do as I have done for you⁺. Truly, truly, I tell you⁺, the servant is not greater than his Lord, nor is he who is sent greater than the one who sent him.” | he argues from *example*, *he who is sent*, and "the servant is not greater than his Lord" (BSB: no servant … his master, nor is a messenger). "FOR YOU⁺" is the BSB’s, and his point: "what he has done *for their souls*" |
+| John 13:13, 14 | “Master and Lord”, “Lord and Master” | his refrain *Lord and Master* (BSB: Teacher) |
+| Matt 20:27 | “must be your⁺ servant” | *servant* throughout (BSB: slave) |
+| Mark 6:34 | “He was moved with compassion for them” | he explains the word (BSB: had compassion on) |
+| Luke 19:42 | “If only you had known, even you …” | his aside turns on "even you"; to Jerusalem, singular |
+| Luke 22:42, 44 (woven in) | “Your will be done”; *great drops of blood* | the Lord’s prayer; his own telling |
+| 2 Cor 12:15 | “And I will most gladly spend and be spent for you⁺.” | his refrain *spend and be spent* (BSB: spend my money and myself) |
+| Isa 53:11 | as in The Watchman | |
+| Isa 50:4 | “… the tongue of the learned, to know how to speak a word in season to him who is weary.” | Christ fitted his words to "persons, seasons and occasions" (BSB: the tongue of discipleship, to sustain the weary with a word) |
+| 2 Cor 2:16 | “for who is sufficient for such a task?” | he goes on, "Who is fit, or worthy?" (BSB: qualified) |
+| Ps 8:2; Heb 8:2; Acts 10:38; John 21:25; Prov 3:9 (woven in) | BSB turned into his own sentence | |
+| the rest | BSB as it is, some cut short | |
+
 Scripture he weaves into his own sentence without quoting it stays in italics, as in the Classic, in modern words, with
 his lowercase "he, his".
 
@@ -174,6 +191,21 @@ his lowercase "he, his".
 | latter day glory | glory in the latter days |
 | society of the saints | community of the saints |
 | affair (Christ’s marriage) | matter, business |
+| co-workers with Christ | fellow workers with Christ (2 Cor 6:1, BSB) |
+| improve mere creatures | make use of |
+| sensible presence of Christ | felt |
+| conversation (Christ’s, with his disciples) | company |
+| amazing (sufferings, view of the cup) | overwhelming |
+| affecting (prayer) | moving |
+| bowels moved with pity | inmost being |
+| injurious to him | had wronged him |
+| set at naught | treated with contempt |
+| mean (offices, people) | lowly |
+| condescension (Christ’s and ministers’, to the poor) | stooping, readiness to stoop |
+| spoiled principalities | disarmed |
+| countervail | outweigh |
+| overcharged (hearts) | weighed down |
+| immediately (by his ministrations) | directly |
 | viz.; i. e.; &c. | namely; that is; and so on |
 | I would (show, apply myself to) | I wish to (show, address myself to) |
 | would have (your pastor a blessing) | want |
@@ -193,5 +225,7 @@ doctrine; visible kingdom or church; discipline; the pastoral office; travail (I
   the Lord's questions to him included; his own "Lord, you know" is to the Lord, singular. Application II: the people, plural throughout.
 - **Marriage.** The bride of Isaiah and the Song is one person: unmarked. "You have now heard, Reverend Sir" and the three paragraphs after it:
   the new minister, singular. From "Let me take occasion, dear brethren" to the end: the people, plural; but Laban’s "Come, you who are blessed" is to one.
+- **Example.** The doctrine has "you" only in verses. III speaks of ministers as "we". IV, from "And you, my brethren", is to the people: plural to
+  the end; but Prov 3:9 (*your wealth, your harvest*) is to one. Singular verses: John 13:8; Luke 19:42; 1 Tim 4:16; words to God.
 - **Verses.** To groups: John 5:35; Matt 3:11; 5:14–16; 10:40; John 15:8, 10, 14; Luke 10:7; 1 Cor 9:11, 13; 2 Cor 1:24; Heb 13:7, 17;
   Mal 3:9, 10. To one: Luke 1:76; Rev 1:20; 1 Tim 4:11, 12; Titus 2:7; Prov 3:9, 10; Ezra 10:4; Ezek 33:2; words to God.
