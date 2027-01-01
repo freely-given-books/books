@@ -50,6 +50,21 @@ def _letter(root):
     return next(q for q in root.iter(f"{T}q") if q.find(f"{T}floatingText") is not None)
 
 
+_closer_lines = layout.closer_lines
+
+
+def _as_printed(closer, layer="reg"):
+    """The testimony closes as the print has it, place and date first, then the name; the library's house order
+    is the name first. Every other closer, of any book, is left to the library."""
+    if "TIMOTHY EDWARDS" in "".join(closer.itertext()):
+        return _closer_lines(closer, "orig")
+    return _closer_lines(closer, layer)
+
+
+if _closer_lines.__name__ != "_as_printed":       # settings read twice in one run: wrap once
+    layout.closer_lines = _as_printed
+
+
 def _parts(div):
     """A division's blocks, the testimony's paragraph, date and name as blocks of their own."""
     for c in layout.sections(div):

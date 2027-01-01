@@ -48,15 +48,40 @@ Found in reading the edition through, and corrected in the reading text in the s
 | 41 | 2 Tim. 6. 4, 5 | 1 Tim 6:4, 5 | 2 Timothy has four chapters; the words are in 1 Timothy |
 | 102 | [Isaiah] Chap. 18. 19. | ch. 41:18, 19 | "I will open rivers in high places" |
 | 102 | Isai. 24. 19. | Isaiah 24:16 | "From the uttermost part of the earth have we heard songs" |
+| 105 | [Isaiah] 66. 12. | 66:22 | the new creation: "the new heavens and the new earth, which I will make"; no other verse of the chapter names it |
 | 112 | Deut. 32. 20, 21, 22, 23. | Num 32:20, 21, 22, 23 | Moses to the tribes of Reuben and Gad |
+| 135 | are often spoken in the Prophecies of Scripture, as Times wherein | are often spoken of in | a word left out |
+| 143 | there is a good Work carried on the Country | carried on in the country | a word left out |
 | 154 | [Isaiah 40] Ver. 2. | v. 3 | "The voice of him that crieth in the wilderness"; verse 2 has just been quoted |
 | 159 | Peformances | performances | |
+| 168 | and needless Diversions, that has lately been spent | than has lately been spent | "more time has been saved … than" |
 | 178 | [Zechariah 9] (Ver. 20.) | (v. 10) | the chapter has 17 verses; the universal kingdom is in verse 10 |
 | 182 | rejoycing iu God | rejoicing in God | |
+| 204 | Languge | language | |
 | 249 | Eph. 4. 5. | Col 4:5 | "walk in wisdom, towards them that are without" |
 | 253 | 1 Cor. 3. 11. 2. | 1 Cor 3:1, 2 | milk, and not meat |
-| 315 | viz. “What I am going to do, will be for the dishonor of Christ and religion: | the quotation mark left out | it is never closed |
+| 315 | viz. “What I am going to do, will be for the Dishonour of Christ and Religion: And so | the quotation closed after "religion" | the mark opens and is never closed |
 | 331 | Matth. 5. 9. | Matt 5:5 | the meek shall inherit the earth |
+| 337 | Thy Gates shall he open continually | shall be open | Isa 60:11 |
+| 368 | Jer. 2. seven first Verses | Jer 7, seven first verses | moral duties set above the temple worship; chapter 2 has nothing of it |
 
-Left as printed: p. 254, Mark 4:33 "as they were able to *bear* it", where the King James Bible has "to *hear* it". Edwards quotes the verse
-for what the disciples could not yet bear, so the word may be his own and not the printer's.
+Points only, set right where the print's stop cuts a sentence: p. 24 "1 Cor. 2. 9. Yet it", p. 141 "Ver. 10. & 23, 28. and", p. 164 "what
+they were in Danger of." (a question).
+
+## Left as printed
+
+The sense or the reference is doubtful, but the right reading is not certain.
+
+| p. | as printed | what may have been meant |
+| --- | --- | --- |
+| 109 | Acts 27:9 "because the feast was now already past" | the King James Bible has "fast"; the argument (the feast of tabernacles, the last of the year) leans on "feast" |
+| 136 | Isa. 56. 7, 8, 9, &c. | the shepherds are in verses 9-12; the "etc." takes them in |
+| 234 | most excellent kind Assistance | "kind of assistance" |
+| 250 | becoming credible and customary | "creditable" |
+| 254 | Mark 4:33 "as they were able to *bear* it" | the King James Bible has "to *hear* it"; he quotes the verse for what the disciples could not yet bear, so the word may be his own |
+| 260 | which he thinks God required and approves | "requires" |
+| 308 | 1 Cor. 1. 16, 17. | verse 17 alone, or 9:16, 17 |
+| 309 | "an high look is an abomination to the Lord," Prov. 21. 4. | 21:4 has "an high look … is sin"; "abomination" is from 6:16, 17: two verses quoted as one |
+| 313 | Rom 12:3 "the proportion of faith" | "measure" in verse 3, "proportion" in verse 6 |
+| 357 | So is God's Will, thro' his wonderful Grace, that | "So it is God's will" |
+| 368 | Matth. 23. 14, 25, & 34. | the last is probably 23 (tithe of mint) or 24; verse 34 is of the prophets sent |

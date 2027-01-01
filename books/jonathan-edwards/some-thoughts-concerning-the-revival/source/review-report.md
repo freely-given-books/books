@@ -2,15 +2,21 @@
 
 | kind | count |
 | --- | --- |
-| case | 1428 |
-| punctuation | 1001 |
-| spelling | 522 |
-| spacing | 497 |
-| emendation | 490 |
-| italic | 218 |
-| level | 182 |
+| case | 1467 |
+| punctuation | 1019 |
+| spelling | 531 |
+| spacing | 505 |
+| emendation | 497 |
+| italic | 226 |
+| level | 185 |
 | gap | 3 |
 | quotation | 3 |
+| split | 2 |
+
+## split
+
+- [part-2.typ] paragraph → 2 split(s) at 1, 2
+- [part-4.typ] paragraph → 3 split(s) at 1, 2, 3
 
 ## gap
 
@@ -58,9 +64,11 @@
 - [part-1.typ] New - → new
 - [part-1.typ] sun - shine → sunshine
 - [part-1.typ] out - pouring → outpouring
+- [part-1.typ] . Of → of
 - [part-1.typ] my self → myself
 - [part-1.typ] out - cries → outcries
 - [part-1.typ] over - flowed → overflowed
+- [part-1.typ] . Are → are
 - [part-1.typ] New - → new
 - [part-1.typ] over - powered → overpowered
 - [part-1.typ] our selves → ourselves
@@ -135,6 +143,7 @@
 - [part-2.typ] some thing → something
 - [part-2.typ] out - pouring → outpouring
 - [part-2.typ] Isai . → Isaiah
+- [part-2.typ] 12 → :2
 - [part-2.typ] out - pourings → outpourings
 - [part-2.typ] . And → and
 - [part-2.typ] Zech . → Zechariah
@@ -212,6 +221,7 @@
 - [part-2.typ] Matth . → Matt
 - [part-2.typ] your selves → yourselves
 - [part-2.typ] hither to → hitherto
+- [part-2.typ] spoken → spoken of
 - [part-2.typ] . Throughout → throughout
 - [part-2.typ] . Throughout → throughout
 - [part-2.typ] out - pouring → outpouring
@@ -228,6 +238,7 @@
 - [part-2.typ] re - built → rebuilt
 - [part-2.typ] . At → at
 - [part-2.typ] Jud . → Judg
+- [part-2.typ] on → on in
 - [part-2.typ] out - pourings → outpourings
 - [part-3.typ] it self → itself
 - [part-3.typ] it self → itself
@@ -434,6 +445,7 @@
 - [part-5.typ] Joh . → John
 - [part-5.typ] Isa . → Isaiah
 - [part-5.typ] . Of → of
+- [part-5.typ] he → be
 - [part-5.typ] out - pouring → outpouring
 - [part-5.typ] Isai . → Isaiah
 - [part-5.typ] . The → the
@@ -479,6 +491,7 @@
 - [part-5.typ] to the 18 . And → and
 - [part-5.typ] . And → and
 - [part-5.typ] . And → and
+- [part-5.typ] 2 → 
 - [part-5.typ] ver → v
 - [part-5.typ] Mat . → Matt
 - [part-5.typ] Jam → James 2 from v
@@ -520,6 +533,7 @@
 - [part-1.typ] . → :
 - [part-1.typ] . → 
 - [part-1.typ] . → :
+- [part-1.typ] . → ."
 - [part-1.typ] — → 
 - [part-1.typ] — → 
 - [part-1.typ] . → :
@@ -567,14 +581,24 @@
 - [part-1.typ] . → :
 - [part-1.typ] . → 
 - [part-1.typ] . → :
+- [part-1.typ] . → ,
 - [part-1.typ] & → and
 - [part-1.typ] . → ,
 - [part-1.typ] . → ,
+- [part-1.typ] , → , "
+- [part-1.typ] ! → !"
+- [part-1.typ] , → , "
+- [part-1.typ] . → ."
+- [part-1.typ] ! → !"
+- [part-1.typ] , → , "
+- [part-1.typ] ! → !"
 - [part-1.typ] & → and
 - [part-1.typ] . → ,
 - [part-1.typ] & → and
 - [part-1.typ] & → and
 - [part-1.typ] - → 
+- [part-1.typ] , → , "
+- [part-1.typ] ! → !"
 - [part-1.typ] & → and
 - [part-1.typ] . → :
 - [part-1.typ] . → 
@@ -662,6 +686,8 @@
 - [part-2.typ] & → and
 - [part-2.typ] . → :
 - [part-2.typ] . → :
+- [part-2.typ] , → , "
+- [part-2.typ] . → ."
 - [part-2.typ] . → :
 - [part-2.typ] . → :
 - [part-2.typ] . → :
@@ -687,7 +713,7 @@
 - [part-2.typ] & → and
 - [part-2.typ] . → :
 - [part-2.typ] . → 
-- [part-2.typ] . → 
+- [part-2.typ] . → ,
 - [part-2.typ] - → 
 - [part-2.typ] - → 
 - [part-2.typ] & → and
@@ -695,8 +721,8 @@
 - [part-2.typ] . → :
 - [part-2.typ] . → 
 - [part-2.typ] & → and
-- [part-2.typ] . → :
 - [part-2.typ] . → 
+- [part-2.typ] . → 2
 - [part-2.typ] & → and
 - [part-2.typ] . → 
 - [part-2.typ] . → :
@@ -846,6 +872,7 @@
 - [part-2.typ] & → and
 - [part-2.typ] . → 
 - [part-2.typ] . → :
+- [part-2.typ] . → ,
 - [part-2.typ] & → and
 - [part-2.typ] & → and
 - [part-2.typ] . → 
@@ -900,6 +927,7 @@
 - [part-3.typ] . → :
 - [part-3.typ] . → :
 - [part-3.typ] . → :
+- [part-3.typ] . → ?
 - [part-3.typ] & → and
 - [part-3.typ] . → 
 - [part-3.typ] . → :
@@ -988,6 +1016,7 @@
 - [part-4.typ] . → :
 - [part-4.typ] . → 
 - [part-4.typ] . → :
+- [part-4.typ] . → ."
 - [part-4.typ] & → and
 - [part-4.typ] . → :
 - [part-4.typ] & → and
@@ -1002,6 +1031,7 @@
 - [part-4.typ] . → :
 - [part-4.typ] . → :
 - [part-4.typ] & → and
+- [part-4.typ] ? → ?"
 - [part-4.typ] . → :
 - [part-4.typ] . → :
 - [part-4.typ] & → and
@@ -1215,7 +1245,6 @@
 - [part-4.typ] . → :
 - [part-4.typ] . → :
 - [part-4.typ] . → :
-- [part-4.typ] " → 
 - [part-4.typ] & → and
 - [part-4.typ] & → and
 - [part-4.typ] & → and
@@ -1456,7 +1485,7 @@
 - [part-5.typ] . → 
 - [part-5.typ] . → ,
 - [part-5.typ] . → 
-- [part-5.typ] . → ,
+- [part-5.typ] . → 7,
 - [part-5.typ] & → and
 - [part-5.typ] . → t
 - [part-5.typ] . → :
@@ -1495,6 +1524,8 @@
 - [part-5.typ] . → :
 - [part-5.typ] & → and
 - [part-5.typ] & → and
+- [part-5.typ] . → . "
+- [part-5.typ] . → ."
 - [part-5.typ] . → :
 - [part-5.typ] & → and
 - [part-5.typ] & → and
@@ -1527,21 +1558,26 @@
 - Acts → acts (×17)
 - King → king (×15)
 - That → that (×13)
-- Of → of (×8)
+- master → Master (×10)
 - Lay → lay (×7)
-- master → Master (×7)
+- Of → of (×7)
+- shepherd → Shepherd (×7)
 - A → a (×6)
 - Father → father (×6)
 - The → the (×6)
+- captain → Captain (×6)
+- sun → Sun (×6)
 - SPIRIT → Spirit (×5)
 - They → they (×5)
-- sun → Sun (×5)
+- head → Head (×5)
+- high → High (×5)
 - Co → co (×4)
 - Lamb → lamb (×4)
 - New → new (×4)
 - Son → son (×4)
 - Subtlety → subtlety (×4)
 - Which → which (×4)
+- searcher → Searcher (×4)
 - As → as (×3)
 - By → by (×3)
 - He → he (×3)
@@ -1549,9 +1585,7 @@
 - SAVIOR → Savior (×3)
 - Whether → whether (×3)
 - fulfilling → Fulfilling (×3)
-- high → High (×3)
 - most → Most (×3)
-- Are → are (×2)
 - Ark's → ark's (×2)
 - Colonies → colonies (×2)
 - Core → core (×2)
@@ -1573,10 +1607,14 @@
 - Vapors → vapors (×2)
 - With → with (×2)
 - am → AM (×2)
+- being → Being (×2)
+- judge → Judge (×2)
 - old → Old (×2)
 - one → One (×2)
+- priest → Priest (×2)
 - Acting → acting
 - An → an
+- Are → are
 - Array → array
 - Ax → ax
 - Brethren → brethren
@@ -1594,6 +1632,7 @@
 - Father's → father's
 - First → first
 - Four → four
+- Fox → fox
 - Gentleman → gentleman
 - Glorious → glorious
 - Hard → hard
@@ -1617,6 +1656,7 @@
 - Peace → peace
 - Perhaps → perhaps
 - Physic → physic
+- Place → place
 - Public → public
 - Redem → redem
 - Rest → rest
@@ -1633,12 +1673,16 @@
 - Who → who
 - Woman → woman
 - Worldly → worldly
+- Yet → yet
 - and → And
+- bridegroom → Bridegroom
 - but → But
 - for → For
+- heir → Heir
 - highest → Highest
 - indeed → Indeed
 - lot → Lot
+- majesty → Majesty
 - mark → Mark
 - martha → Martha
 - mighty → Mighty
@@ -1647,26 +1691,28 @@
 - sea → Sea
 - that → THAT
 - those → Those
+- what → What
 
 ## spelling
 
 - 'em → ’em (×144)
-- 'tis → ’tis (×107)
+- 'tis → ’tis (×106)
 - 'Tis → ’Tis (×58)
 - 'till → ’till (×40)
 - persons → persons' (×14)
 - chap → ch (×12)
 - others → others' (×9)
-- apostles → apostles' (×8)
+- apostles → apostles' (×7)
 - churches → church's (×7)
 - it's → its (×7)
+- apostles → apostle's (×4)
 - least → lest (×4)
 - v → vv (×4)
-- apostles → apostle's (×3)
 - strait → straight (×3)
 - won't → wont (×3)
 - Christ’s → Christ's (×2)
 - Psal → Ps (×2)
+- carcass → carcasses (×2)
 - goats → goats' (×2)
 - hallow → halloo (×2)
 - ministers → ministers' (×2)
@@ -1678,6 +1724,7 @@
 - sinners → sinners' (×2)
 - tho'ts → thoughts (×2)
 - 'Till → ’Till
+- 'tis → "’Tis
 - 'tis → ’Tis
 - 'waked → waked
 - 25 → 25th
@@ -1700,6 +1747,7 @@
 - Numb → Numbers
 - abundently → abundantly
 - all → al
+- always → alway
 - asses → ass's
 - badgers → badgers'
 - bare → bear
@@ -1724,6 +1772,7 @@
 - hearers → hearers'
 - her's → hers
 - humane → human
+- lilly → lily
 - loose → lose
 - marvellously → marvelously
 - oar → ore
@@ -1738,18 +1787,23 @@
 - r → er
 - rams → rams'
 - regardlesness → regardlessness
+- religion → religion"
 - rotenness → rottenness
 - saints → saint's
 - sinᵉ → sine
 - so → also
 - souls → souls'
 - tend → tends
+- that → than
 - then → than
+- there → "There
 - ths → the
 - treasure → treasuring
 - weak'ned → weakened
+- what → "What
 - whether → whither
 - women → woman
 - work → works
+- yea → "Yea
 - years → years'
 

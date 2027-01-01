@@ -21,7 +21,18 @@ mistake shared by both readings was found.
 
 **The print's errata** (p. 378) are applied in the reading text (each listed in `errata.md`); the as-printed layer keeps the print. One of them is itself
 misprinted: for p. 82, line 21 it has "do this" where the sentence needs "do his" ("Satan will do his utmost endeavor").
-Twelve more slips of the print, nine of them wrong Scripture references, are corrected in the same way and listed there with their pages.
+19 more slips of the print, eleven of them wrong Scripture references, are corrected in the same way and listed there with their pages,
+and after them the doubtful places left as printed.
 
 **Italics:** where the print has a name in italics and its possessive *'s* in roman (22 places: "*Ezekiel*'s"), the
 transcription has the whole word in italics, and the edition follows the transcription.
+
+**Quotation marks:** the print marks quoted matter with a mark at the head of every line. The edition marks where each quotation begins
+and ends: set off as a block (Timothy Edwards's letter, p. 28; Flavel's story, pp. 29-30; Doddridge's letter, pp. 351-352), or in quotation
+marks (pp. 7, 26-27, 30, 93, 214, 219, 315, 372-373).
+
+**Titles of God and of Christ:** the print gives every noun a capital. The edition lowers the common nouns and keeps the capital where a title
+names God or Christ himself: the good (great, gentle, merciful) Shepherd, the Searcher of hearts, the divine Being, the divine Majesty, his Master,
+the Captain of the host, the Head of the church, High Priest, Judge, Heir of the world, the Sun of the new heavens, the Bridegroom of his church.
+It lowers them in a comparison (a king crowned, a bridegroom on his wedding day, a compassionate physician), for Hezekiah as a type ("the king
+and captain of the church"), and in the King James Bible's own phrase "the angel of the Lord".

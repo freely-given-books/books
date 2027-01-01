@@ -34,7 +34,11 @@
 #metadata[I. A Glorious Work of God] <short>
 #include "chapters/typ/part-1.typ"
 #metadata[II. The Obligation to Promote This Work] <short>
-#include "chapters/typ/part-2.typ"
+// its last lines would stand alone on the last page: its spacing opened a little (page-fit skill)
+#[
+  #set text(spacing: 103%)
+  #include "chapters/typ/part-2.typ"
+]
 #metadata[III. Its Promoters Injuriously Blamed] <short>
 #include "chapters/typ/part-3.typ"
 #metadata[IV. What Is to Be Corrected or Avoided] <short>
