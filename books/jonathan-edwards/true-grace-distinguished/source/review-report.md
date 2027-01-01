@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| case | 327 |
+| case | 342 |
 | spelling | 166 |
 | emendation | 109 |
 | spacing | 81 |
@@ -221,15 +221,19 @@
 - Conclusiveness → conclusiveness (×2)
 - Existence → existence (×2)
 - Gainsayers → gainsayers (×2)
+- Kings → kings (×2)
+- Mark → mark (×2)
 - Property → property (×2)
 - Speechless → speechless (×2)
 - That → that (×2)
 - A → a
 - Acceptableness → acceptableness
 - Acquiescence → acquiescence
+- Acts → acts
 - Adversary → adversary
 - Affiance → affiance
 - Affinity → affinity
+- Angels → angels
 - Arrangement → arrangement
 - Bar → bar
 - Brothers → brothers
@@ -242,6 +246,7 @@
 - Comprehension → comprehension
 - Concurrence → concurrence
 - Crowns → crowns
+- Deluge → deluge
 - Dens → dens
 - Destroyer → destroyer
 - Disorder → disorder
@@ -254,7 +259,9 @@
 - Extent → extent
 - Fifty → fifty
 - Foundations → foundations
+- Fruits → fruits
 - GOD' → God'
+- Garden → garden
 - Generations → generations
 - Hart → hart
 - His → his
@@ -265,6 +272,7 @@
 - Insinuations → insinuations
 - JEHOVAH → Jehovah
 - Joint → joint
+- Joy → joy
 - Lilies → lilies
 - Line → line
 - Long → long
@@ -274,11 +282,13 @@
 - Memory → memory
 - More → more
 - Murderer → murderer
+- Name → name
 - Negative → negative
 - Nourishment → nourishment
 - Objector → objector
 - Offices → offices
 - Palaces → palaces
+- Peace → peace
 - Plains → plains
 - Plants → plants
 - Pleading → pleading
@@ -289,8 +299,10 @@
 - Providences → providences
 - Rebel → rebel
 - Reproof → reproof
+- S → s
 - Scribes → scribes
 - Sinner's → sinner's
+- Stars → stars
 - Streets → streets
 - Ten → ten
 - Their → their
@@ -301,6 +313,7 @@
 - Worm → worm
 - Wretch → wretch
 - holy → Holy
+- sodom → Sodom
 - these → These
 - they → They
 
