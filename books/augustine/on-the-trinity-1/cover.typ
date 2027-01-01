@@ -8,8 +8,8 @@
 //
 // This file is the Latin original's (ebook and PDF; it has no paperback); cover-modern.typ is the paperback's.
 #let cover(label: [Latin original], epigraph: [
-    Nec periculosius alicubi erratur, nec laboriosius aliquid quæritur, nec fructuosius aliquid invenitur.
-  ], epigraph-source: [Liber I, 5], pages: 200) = fathers-cover(
+    Hoc est plenum gaudium nostrum, quo amplius non est, frui Trinitate Deo ad cujus imaginem facti sumus.
+  ], epigraph-source: [Liber I, 18], pages: 200) = fathers-cover(
   group: "augustine",
   by: [Augustine],
   title: ([On the Trinity], [#text(size: 14pt, weight: "regular", font: "EB Garamond", style: "italic")[Volume I · Books One to Eight]], [#text(size: 12.5pt, weight: "regular", font: "EB Garamond", style: "italic")[The Teaching of Scripture and of the Church]],),
