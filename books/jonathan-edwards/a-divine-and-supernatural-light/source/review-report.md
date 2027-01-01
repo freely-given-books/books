@@ -2,8 +2,8 @@
 
 | kind | count |
 | --- | --- |
-| case | 241 |
-| spelling | 128 |
+| case | 242 |
+| spelling | 169 |
 | punctuation | 44 |
 | emendation | 36 |
 | level | 27 |
@@ -47,7 +47,7 @@
 - [sermon.typ] as → 
 - [sermon.typ] our selves → ourselves
 - [sermon.typ] his → this
-- [sermon.typ] 'tis → . 'Tis
+- [sermon.typ] 'tis → . ’Tis
 - [sermon.typ] states - men → statesmen
 - [sermon.typ] there → . There
 - [sermon.typ] Cor → Cor 3:18
@@ -113,7 +113,7 @@
 - CHRIST → Christ (×38)
 - JESUS → Jesus (×9)
 - THIS → This (×8)
-- 'TIS → 'Tis (×7)
+- he → He (×8)
 - AND → And (×4)
 - LORD → Lord (×4)
 - SPIRIT → Spirit (×4)
@@ -162,6 +162,9 @@
 ## spelling
 
 - knowlege → knowledge (×41)
+- 'tis → ’tis (×23)
+- 'Tis → ’Tis (×11)
+- 'TIS → ’Tis (×7)
 - meer → mere (×7)
 - obtain'd → obtained (×7)
 - concern'd → concerned (×6)
