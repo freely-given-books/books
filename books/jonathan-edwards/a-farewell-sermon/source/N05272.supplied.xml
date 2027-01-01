@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Places the TCP transcription misread, corrected as the source is read (colophon/sources.py); the
+  TCP file itself is untouched. The 1751 printing it was keyed from (archive.org, the British Museum
+  copy on microfilm; work/farewell-sermon/scan-1751) was read with Tesseract and collated, words and
+  punctuation, together with archive.org's own OCR (work/farewell-sermon/collate), 2027-01-01.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Two points the TCP transcription misread, read on the page images of the 1751 printing.</desc>
+    <fix pb="5" before="ple" tcp="" print="." after=" 'Tis evident"
+         evidence="scan p. 15: 'their Peo-|ple. 'Tis evident by the Text'"/>
+    <fix pb="21" before="truly conscientious careful" tcp="." print="" after=" Regard to my"
+         evidence="scan p. 31: 'from a truly conscientious careful Regard to my', no point printed"/>
+  </corrections>
+</supplement>

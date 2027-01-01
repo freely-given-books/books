@@ -1,0 +1,23 @@
+# Release record of A Farewell Sermon: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, jonathan-edwards/a-farewell-sermon/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Edwards's last sermon as pastor of Northampton, on 2 Cor 1:14, preached June 22, 1750, with his own preface, in modern spelling from the Evans-TCP transcription of the Boston printing of 1751, checked against a scan of the same printing."
+
+[[source]]
+file = "source/N05272.tcp.xml"
+description = "Evans-TCP N05272: A Farewel-Sermon Preached at the first Precinct in Northampton (Boston, S. Kneeland, 1751; Evans 6665)"
+url = "https://github.com/textcreationpartnership/N05272"
+sha256 = "f39c69ef5f386c453b368da6ab32167188228d14913f2f6729f62fec23ec649e"
+
+[[source]]
+file = "source/N05272.supplied.xml"
+description = "Two points the transcription misread, corrected to the page images of the 1751 printing"
+url = "https://archive.org/details/bim_eighteenth-century_a-farewel-sermon-preache_edwards-jonathan_1751"
+sha256 = "8285f4f99c1447e780b45df43d6994689dbaa52b5d564a11703fa8b98712f98b"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "Scan of the 1751 printing (British Museum copy, archive.org): the transcription collated with two OCR readings of it, doubtful places read on the page images"
+url = "https://archive.org/details/bim_eighteenth-century_a-farewel-sermon-preache_edwards-jonathan_1751"
