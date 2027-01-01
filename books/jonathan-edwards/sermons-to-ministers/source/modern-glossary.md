@@ -45,8 +45,33 @@ sermons and the Charge. The sermons' titles stay as printed (so "Excellency" in 
 | Matt 16:26 | “… yet loses his soul?” | "the infinite loss you will sustain if they are lost" (BSB: forfeits) |
 | 1 Cor 9:6 | “Have we no right to refrain from working?” | he leaves out Barnabas (BSB: are Barnabas and I the only apostles who must work for a living?) |
 | 1 Cor 9:4–14 | BSB, in three pieces: vv. 4, 5; 6–11; 13, 14 | where he leaves words out ("as do the other apostles …", v. 12) |
+| Mal 3:9 | “You⁺ are cursed with a curse, for you⁺—the whole nation—are robbing Me.” | the scarcity was the punishment of their withholding (BSB: yet you … are still robbing Me) |
 | Hag 1:6, 9, 10 (woven in) | BSB, turned into "they" | as he tells it |
 | the rest | BSB as it is | |
+
+### The Church’s Marriage to Her Sons, and to Her God
+
+| Verse | Modern | Why it departs from the BSB |
+|---|---|---|
+| Isa 62:4, 5 (the text) | “… and your land will be married.” “For as a young man marries a virgin, so your sons will marry you; and as a bridegroom rejoices over his bride, so your God will rejoice over you.” | he argues from *married* and *a virgin*, the chaste virgin of 2 Cor 11:2 (BSB: will be His bride; a young woman). "You" is the church, one person: never marked. The refrain is “as a bridegroom rejoices over his bride” wherever he repeats it |
+| his literal version | “As a young man is married to a virgin, so will your sons be married to you.” | his own |
+| Isa 62:1, 6, 7 | BSB | “You⁺ who call on the LORD”: plural |
+| 2 Cor 11:2 | “… For I have betrothed you⁺ to one husband, to present you⁺ as a chaste virgin to Christ.” | his refrain *betroth*, *chaste virgin* (BSB: promised; pure) |
+| Obad 21 | “And saviors will ascend Mount Zion.” | ministers "are called her saviors" (BSB: The deliverers). The same in Christ the Example |
+| Lam 4:7 | “Her Nazirites were brighter than snow …” | joined with Amos 2:11 (BSB: dignitaries) |
+| 2 Cor 1:14 | “As you⁺ have also acknowledged us in part, that we are your⁺ rejoicing, just as you⁺ also are ours” | as in A Farewell Sermon |
+| 2 Cor 7:13 | “We were comforted in your⁺ comfort.” | shared comfort is the point (BSB: we are encouraged) |
+| Eph 5:30–32 | “For we are members of His body, of His flesh, and of His bones. …” “This is a great mystery, but I am speaking about Christ and the church.” | he expounds both phrases (the first is not in the BSB’s text; BSB: This mystery is profound) |
+| Isa 48:10; Ps 122:8 | “I have *chosen* you in the furnace of affliction”; “my brothers and *companions*” | *chosen*, *companions* (BSB: tested; friends) |
+| Song 6:9 | “My dove, my perfect one, is the only one, the choice one of the mother who bore her.” | "chosen above all the rest" (BSB: is unique, the favorite) |
+| Song 1:4; 3:11 | “The king has brought me to his chambers”; “on the day of his betrothal” | he takes the first as done; conversion is Christ’s *betrothal* (BSB: May the king bring; wedding) |
+| Zeph 3:17 | “He will rest in His love” | "sweet rest and delight in his love" (BSB: quiet you with) |
+| Gal 4:14 | “You⁺ received me as an angel of God, as if I were Christ Jesus Himself.” | the people *receive* the minister (BSB: welcomed). The same in Christ the Example |
+| Heb 2:13 | “Here am I, and the children You have given Me” | as in The Watchman |
+| 1 Thess 2:19 | “our crown of rejoicing” | his refrain |
+| Isa 30:20 | “Your teachers will no longer hide themselves—with your own eyes you will see them.” | he applies it to ministers (BSB: your Teacher, Him) |
+| Heb 2:16; Isa 54:10; 60; 61 (woven in) | *he does not take hold of angels, but he takes hold of the descendants of* Abraham; the rest BSB turned into his own sentence | "as the words are in the original" |
+| the rest | BSB as it is, some cut short | “seventy-two”, Luke 10:17, is the BSB’s |
 
 Scripture he weaves into his own sentence without quoting it stays in italics, as in the Classic, in modern words, with
 his lowercase "he, his".
@@ -92,6 +117,10 @@ his lowercase "he, his".
 | peculiar, in a peculiar manner | special(ly), in a special manner |
 | improve, improvement | use, make use of |
 | enforce (duties) | press |
+| dispose of, disposal (God’s, of his creatures) | order, ordering |
+| out of the way (of people) | gone astray |
+| another day (the day of judgment) | one day; on that day |
+| should, where it now reads as "ought to" | would |
 | event (of things); eventually | outcome; in the outcome of things |
 | grand (argument, affair) | great |
 | furniture; furnish | equipment; kept |
@@ -121,13 +150,30 @@ his lowercase "he, his".
 | passions (unhallowed) | kept; "reflecting upon" → casting blame on |
 | penuriousness | stinginess |
 | soul cases | cases of the soul |
-| extravasated; fermentation | burst out; ferment |
+| extravasated; fermentation | poured out; ferment |
 | strange wives | foreign wives |
 | publicans | tax collectors |
 | Elias | Elijah |
 | candlestick; candle | lampstand; lamp |
 | seraphims | seraphim |
 | fly (from wrath) | flee |
+| espouse (of ministers and the church) | marry; of a minister and the church in general, wed ("espouses the interest" → weds himself to the interest) |
+| espouse (them to Christ), espousals | betroth, betrothal; marriage, wedding where the marriage itself is meant |
+| concomitants | things that accompany it |
+| in order to (the purpose of the union) | for the sake of; "the purpose of this union is that they may be …" |
+| complacence | delight |
+| converse; conversation (of a couple) | fellowship; companionship |
+| entertainments (Christ’s table) | feast, delights |
+| propriety in each other | ownership of each other |
+| strict, strictness (of a union) | close, closeness |
+| minority (a bride’s) | not yet come of age; childhood |
+| treat and transact with her, our treaty | negotiate and act; our dealings |
+| engage (to faithfulness); engaged in the business | bind, move; earnest in |
+| elect pastor | the pastor you have chosen |
+| occasional guests | guests for the occasion |
+| latter day glory | glory in the latter days |
+| society of the saints | community of the saints |
+| affair (Christ’s marriage) | matter, business |
 | viz.; i. e.; &c. | namely; that is; and so on |
 | I would (show, apply myself to) | I wish to (show, address myself to) |
 | would have (your pastor a blessing) | want |
@@ -145,5 +191,7 @@ doctrine; visible kingdom or church; discipline; the pastoral office; travail (I
   as "they". VII speaks to the people of the place: plural throughout.
 - **Watchman.** No "you" in the doctrine but the quoted ones. Application I ("dear Sir", "dear brother"): singular throughout,
   the Lord's questions to him included; his own "Lord, you know" is to the Lord, singular. Application II: the people, plural throughout.
+- **Marriage.** The bride of Isaiah and the Song is one person: unmarked. "You have now heard, Reverend Sir" and the three paragraphs after it:
+  the new minister, singular. From "Let me take occasion, dear brethren" to the end: the people, plural; but Laban’s "Come, you who are blessed" is to one.
 - **Verses.** To groups: John 5:35; Matt 3:11; 5:14–16; 10:40; John 15:8, 10, 14; Luke 10:7; 1 Cor 9:11, 13; 2 Cor 1:24; Heb 13:7, 17;
   Mal 3:9, 10. To one: Luke 1:76; Rev 1:20; 1 Tim 4:11, 12; Titus 2:7; Prov 3:9, 10; Ezra 10:4; Ezek 33:2; words to God.
