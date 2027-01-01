@@ -8,7 +8,7 @@
 | spacing | 81 |
 | punctuation | 69 |
 | italic | 24 |
-| level | 17 |
+| level | 12 |
 | heading | 4 |
 | grammar | 2 |
 | split | 1 |
