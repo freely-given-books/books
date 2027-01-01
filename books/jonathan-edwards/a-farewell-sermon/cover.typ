@@ -83,8 +83,10 @@
   trim-width: tw,
   trim-height: th,
   ground: ground,
-  art: place(top + left, dx: tw * 0.05, dy: -0.06in, scale(90%, origin: top + left, art)),
-  title-y: 3.5in,
+  // a little smaller and higher on the Modern English cover, so its label clears the seal
+  art: if edition == none { place(top + left, dx: tw * 0.05, dy: -0.06in, scale(90%, origin: top + left, art)) }
+       else { place(top + left, dx: tw * 0.1, dy: -0.02in, scale(80%, origin: top + left, art)) },
+  title-y: if edition == none { 3.5in } else { 3.13in },
   seal: press-seal,
   title: [A Farewell],
   tail: [Sermon],

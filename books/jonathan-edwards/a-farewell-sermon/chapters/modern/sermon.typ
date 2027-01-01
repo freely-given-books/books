@@ -163,7 +163,7 @@ From now on I am likely to have no more opportunity to take the care and charge 
 
 I have often reminded you#super[+] that, whatever your#super[+] claims to experiences, revelations, comforts, and joys have been, at that day everyone will be judged according to his works; and then you#super[+] will find it so.
 
-May you#super[+] have a minister of greater knowledge of the word of God, and better acquaintance with the cases of souls, and of greater skill in dealing with souls, whose discourses may be more searching and convincing; that those of you#super[+] who have held fast to deceit under my preaching may have your#super[+] eyes opened by his; that you#super[+] may be undeceived before that great day.
+May you#super[+] have a minister of greater knowledge of the word of God, and better acquaintance with the cases of souls, and of greater skill in dealing with souls, whose discourses may be more searching and convincing, so that those of you#super[+] who have held fast to deceit under my preaching may have your#super[+] eyes opened by his, and you#super[+] may be undeceived before that great day.
 
 What means and helps for instruction and self-examination you#super[+] may have hereafter is uncertain. But one thing is certain, that the time is short; your#super[+] opportunity for correcting mistakes in so important a concern will soon come to an end. We live in a world of great changes. There is now a great change come to pass: you#super[+] have withdrawn yourselves#super[+] from my ministry, under which you#super[+] have continued for so many years. But the time is coming, and will soon come, when you#super[+] will pass out of time into eternity, and so will pass from under all means of grace whatsoever.
 
