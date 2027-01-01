@@ -569,6 +569,15 @@ paperback = false
 ["augustine/writings-on-grace-2/modern"]
 description = "Two works of Augustine, written about 420. In On the Soul and Its Origin a clever young man has written against him, and Augustine patiently answers. Does the soul come from our parents, or does God make each one new? He confesses that he does not know, and shows why it is safer to say so. Then the bishop of Rome sent him two letters from Julian of Eclanum and his friends, and he answered them in Against Two Letters of the Pelagians, on free choice, the law, baptism and grace. Newly translated from the Latin into plain modern English."
 
+["augustine/writings-on-grace-3"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 418
+description = "On Man's Perfection in Righteousness, On the Proceedings of Pelagius, On the Grace of Christ and on Original Sin, and On Marriage and Desire in Augustine's own Latin, the critical text typed from the printed page."
+paperback = false
+
+["augustine/writings-on-grace-3/modern"]
+description = "Four works of Augustine, from about 415 to 420. On Man's Perfection in Righteousness takes up, one by one, sixteen short arguments that a person can live without sin. On the Proceedings of Pelagius goes line by line through the hearing at which fourteen bishops in Palestine declared Pelagius a catholic. On the Grace of Christ and on Original Sin asks what he really meant by grace: only free will, the law and good teaching, or God himself at work within us? On Marriage and Desire answers the charge that whoever teaches original sin condemns marriage. Newly translated from the Latin into plain modern English."
+
 ["augustine/homilies-on-first-john"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 407
