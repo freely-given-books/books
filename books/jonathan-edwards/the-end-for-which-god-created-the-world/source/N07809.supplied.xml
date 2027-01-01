@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Places the TCP transcription misread, corrected as the source is read (colophon/sources.py); the
+  TCP file itself is untouched. The 1765 printing it was keyed from was read with Kraken, PP-OCRv6
+  and PaddleOCR-VL in two copies (Princeton Theological Seminary, archive.org twodissertations00edwa;
+  and the ECCO copy, for pp. 57-58, which the Princeton copy lacks, and as a second witness) and
+  collated, words and punctuation (work/end-of-creation/collate), 2027-01-01. Each place was then
+  read on the page image.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words and points the TCP transcription misread, left out or doubled, read on the page images of the 1765 printing.</desc>
+    <fix pb="unknown:009962_0002_0F7B3D0281604B80" before="have reviſed them" tcp="" print="," after=" and rendred"
+         evidence="1765 preface p. i, Princeton copy: &#x27;have reviſed them, and rendred&#x27;"/>
+    <fix pb="ii." before="peculiar " tcp="caſe" print="eaſe" after=", profit"
+         evidence="1765 preface p. ii, Princeton copy: &#x27;peculiar eaſe, profit&#x27;"/>
+    <fix pb="15" before="degree of regard" tcp="" print="," after=""
+         evidence="1765 p. 15, Princeton copy: &#x27;degree of regard,&#x27;"/>
+    <fix pb="18" before="mate end of creation" tcp="." print="" after="—For we"
+         evidence="1765 p. 18, Princeton copy: &#x27;mate end of creation—For we&#x27;"/>
+    <fix pb="19" before="ſtep farther, and aſſert" tcp="." print="" after=""
+         evidence="1765 p. 19, Princeton copy: &#x27;ep farther, and aſſert&#x27;; the line ends without a point"/>
+    <fix pb="37" before="principles; " tcp="ſhould" print="ſhou&#x27;d" after=" make his private"
+         evidence="1765 p. 37, Princeton copy: &#x27;principles; ſhou&#x27;d make his private&#x27;"/>
+    <fix pb="38" before="generoſity. " tcp="It" print="If" after=" by ſelfiſhneſs"
+         evidence="1765 p. 38, Princeton copy: &#x27;generoſity. If by ſelfiſhneſs&#x27;"/>
+    <fix pb="52" before="but only " tcp="or" print="of" after=" ſome of them"
+         evidence="1765 p. 52, Princeton copy: &#x27;but only of ſome of them&#x27;"/>
+    <fix pb="70" before="in Eph" tcp="" print="." after=" 1. 3"
+         evidence="1765 p. 70, Princeton copy: &#x27;in Eph. 1. 3&#x27;"/>
+    <fix pb="71" before="14, 15" tcp="" print="." after=""
+         evidence="1765 p. 71, Princeton copy: &#x27;14, 15.&#x27;"/>
+    <fix pb="76" before="In the " tcp="both" print="20th" after=" chap. of"
+         evidence="1765 p. 76, Princeton copy: &#x27;In the 20th chap. of&#x27;"/>
+    <fix pb="77" before="in ver. 9" tcp="." print="," after=" 14, 22"
+         evidence="1765 p. 77, Princeton copy: &#x27;in ver. 9, 14, 22&#x27;"/>
+    <fix pb="77" before="exerciſing goodneſs" tcp="" print="," after=" and promoting"
+         evidence="1765 p. 77, Princeton copy: &#x27;exerciſing goodneſs, and promoting&#x27;"/>
+    <fix pb="80" before="1 Chron" tcp="" print="." after=" 16. 8"
+         evidence="1765 p. 80, Princeton copy: &#x27;1 Chron. 16. 8&#x27;"/>
+    <fix pb="82" before="Exod. 7. 5" tcp="" print="." after=" and Deut"
+         evidence="1765 p. 82, Princeton copy: &#x27;Exod. 7. 5. and Deut&#x27;"/>
+    <fix pb="82" before="Ezek" tcp="" print="." after=" 20. 34"
+         evidence="1765 p. 82, Princeton copy: &#x27;Ezek. 20. 34&#x27;"/>
+    <fix pb="84" before="moral world" tcp="," print="." after=" Matt. 21"
+         evidence="1765 p. 84, Princeton copy: &#x27;moral world. Matt. 21&#x27;"/>
+    <fix pb="85" before=" " tcp="in" print="is" after=" the deſirable"
+         evidence="1765 p. 85, Princeton copy: &#x27;is the deſirable&#x27;"/>
+    <fix pb="86" before="Neh. 9. 17" tcp="" print="." after=""
+         evidence="1765 p. 86, Princeton copy: &#x27;Neh. 9. 17.&#x27;"/>
+    <fix pb="88" before="When thou " tcp="ſhall" print="ſhalt" after=" make his"
+         evidence="1765 p. 88, Princeton copy: &#x27;When thou ſhalt make his&#x27;"/>
+    <fix pb="89" before="Make thy " tcp="to face" print="face to" after=" ſhine"
+         evidence="1765 p. 89, Princeton copy: &#x27;Make thy face to ſhine&#x27;"/>
+    <fix pb="89" before="in heaven " tcp="und" print="and" after=" earth"
+         evidence="1765 p. 89, Princeton copy: &#x27;in heaven and earth&#x27;"/>
+    <fix pb="90" before="17, 18, 19" tcp="," print="." after=" 20"
+         evidence="1765 p. 90, Princeton copy: &#x27;17, 18, 19. 20&#x27;"/>
+    <fix pb="91" before="in, in " tcp="connect on" print="connection" after=" with the"
+         evidence="1765 p. 91, Princeton copy: &#x27;in, in connection with the&#x27;; the i faintly inked"/>
+    <fix pb="93" before="12. 4, 5" tcp="." print="," after=""
+         evidence="1765 p. 93, Princeton copy: &#x27;12. 4, 5,&#x27;"/>
+    <fix pb="93" before="12. 12, 25" tcp="." print="," after=" to the end"
+         evidence="1765 p. 93, Princeton copy: &#x27;12. 12, 25, to the end&#x27;"/>
+    <fix pb="94" before="to ſignify what is " tcp="infernal" print="internal" after=", what"
+         evidence="1765 p. 94, Princeton copy: &#x27;to ſignify what is internal, what&#x27;"/>
+    <fix pb="96" before="Sheweth him all" tcp=" all" print="" after=" the kingdoms"
+         evidence="1765 p. 96, Princeton copy: &#x27;Sheweth him all the kingdoms&#x27;"/>
+    <fix pb="97" before="In 2" tcp="." print="" after=" Cor"
+         evidence="1765 p. 97, Princeton copy: &#x27;In 2 Cor&#x27;"/>
+    <fix pb="97" before="4. 4. &quot;" tcp="Left" print="Leſt" after=""
+         evidence="1765 p. 97, Princeton copy: &#x27;4. 4. &quot;Leſt&#x27;"/>
+    <fix pb="203" before="mine own ſake will" tcp="" print=" I" after=" do it"
+         evidence="1765 p. 103 (printed 203), Princeton copy: &#x27;mine own ſake will I do it&#x27;"/>
+    <fix pb="104" before="glory " tcp="or" print="of" after=" thy name"
+         evidence="1765 p. 104, Princeton copy: &#x27;glory of thy name&#x27;"/>
+    <fix pb="105" before="ſame " tcp="illuſtrous" print="illuſtrious" after=" brightneſs"
+         evidence="1765 p. 105, Princeton copy: &#x27;ſame illuſtrious brightneſs&#x27;"/>
+    <fix pb="107" before="fruit " tcp="or" print="of" after=" that power"
+         evidence="1765 p. 107, Princeton copy: &#x27;fruit of that power&#x27;"/>
+  </corrections>
+</supplement>
