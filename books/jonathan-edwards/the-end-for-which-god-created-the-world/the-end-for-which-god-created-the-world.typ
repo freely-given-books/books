@@ -28,10 +28,14 @@
 #set text(costs: (orphan: 0%))
 #show footnote.entry: it => block(breakable: false, it)
 // the section titles are the 1765 printing's own, whole sentences: set smaller than a short title
-#show heading.where(level: 2): set text(size: 0.8em, hyphenate: false)
+#show heading.where(level: 2): it => { show text: set text(size: 14pt, hyphenate: false); it }
 
 #metadata[The Preface of 1765] <short>
-#include "chapters/typ/preface.typ"
+// its last lines would stand alone on the next page: its spacing set a little closer (page-fit skill)
+#[
+  #set text(tracking: -0.02em)
+  #include "chapters/typ/preface.typ"
+]
 #metadata[Introduction] <short>
 #include "chapters/typ/introduction.typ"
 
@@ -57,7 +61,11 @@
 #metadata[IV. For His Name and for His Praise] <short>
 #include "chapters/typ/chapter-2/section-4.typ"
 #metadata[V. Communication of Good to the Creature] <short>
-#include "chapters/typ/chapter-2/section-5.typ"
+// its last lines would stand alone on the next page: its spacing set a little closer (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/typ/chapter-2/section-5.typ"
+]
 #metadata[VI. The Glory and the Name of God] <short>
 #include "chapters/typ/chapter-2/section-6.typ"
 #metadata[VII. The Ultimate End Is But One] <short>

@@ -2,11 +2,11 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 883 |
-| spacing | 726 |
+| punctuation | 887 |
+| spacing | 723 |
 | emendation | 411 |
-| case | 323 |
-| spelling | 286 |
+| case | 330 |
+| spelling | 288 |
 | level | 60 |
 | italic | 23 |
 | grammar | 6 |
@@ -42,7 +42,6 @@
 - [chapter-2/section-3.typ] Isai . → Isaiah
 - [chapter-2/section-3.typ] . Isai . → Isa
 - [chapter-2/section-3.typ] . ver → v
-- [chapter-2/section-3.typ] . The → the
 - [chapter-2/section-3.typ] Jer → Jeremiah
 - [chapter-2/section-3.typ] . 44 . 23 → 1:5, 6
 - [chapter-2/section-3.typ] Isai . → Isaiah
@@ -81,7 +80,6 @@
 - [chapter-2/section-3.typ] Joh . → John
 - [chapter-2/section-3.typ] . That → that
 - [chapter-2/section-3.typ] Joh . → John
-- [chapter-2/section-3.typ] . It → it
 - [chapter-2/section-3.typ] Joh . → John
 - [chapter-2/section-3.typ] . And → and
 - [chapter-2/section-3.typ] Joh . → John
@@ -109,6 +107,7 @@
 - [chapter-2/section-3.typ] . Psalm → psalm
 - [chapter-2/section-3.typ] . Psalm → psalm
 - [chapter-2/section-3.typ] ver → v
+- [chapter-2/section-3.typ] in → 
 - [chapter-2/section-3.typ] Isai . → Isa
 - [chapter-2/section-3.typ] Psal . → Psalm
 - [chapter-2/section-4.typ note] Psal . → Ps
@@ -154,7 +153,6 @@
 - [chapter-2/section-4.typ] ver → vv
 - [chapter-2/section-4.typ] Isai . → Isa
 - [chapter-2/section-4.typ] Ezek . → Ezekiel
-- [chapter-2/section-4.typ] . The → the
 - [chapter-2/section-4.typ] Jer . → Jeremiah
 - [chapter-2/section-4.typ] Act . → Acts
 - [chapter-2/section-4.typ] Joh . → John
@@ -189,6 +187,7 @@
 - [chapter-2/section-4.typ] . And → and
 - [chapter-2/section-4.typ] Isai . → Isa
 - [chapter-2/section-4.typ] . And → and
+- [chapter-2/section-4.typ] to → 
 - [chapter-2/section-4.typ] King . → Kgs
 - [chapter-2/section-4.typ] King . → Kgs
 - [chapter-2/section-4.typ] . And → and
@@ -383,6 +382,7 @@
 - [chapter-2/section-6.typ] . Is → is
 - [chapter-2/section-6.typ] ver → v
 - [chapter-2/section-6.typ] . And → and
+- [chapter-2/section-6.typ] 23 . → 23d
 - [chapter-2/section-6.typ] Ver . → Verses
 - [chapter-2/section-6.typ] Isai . → Isaiah
 - [chapter-2/section-6.typ] Psal . → Ps
@@ -600,6 +600,7 @@
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → ,
 - [chapter-2/section-3.typ] , → 
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] & → and
@@ -714,6 +715,7 @@
 - [chapter-2/section-4.typ] . → 
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → ,
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → 
 - [chapter-2/section-4.typ] . → :
@@ -1321,6 +1323,8 @@
 - [chapter-2/section-7.typ] ▪ → ,
 - [chapter-2/section-7.typ] ▪ → ,
 - [chapter-2/section-7.typ] & → and
+- [chapter-2/section-7.typ] . → ,
+- [chapter-2/section-7.typ] . → ,
 
 ## case
 
@@ -1337,6 +1341,7 @@
 - IN → In (×6)
 - In → in (×6)
 - OF → of (×6)
+- The → the (×6)
 - WHEN → When (×6)
 - testament → Testament (×6)
 - GOD → God (×5)
@@ -1347,7 +1352,6 @@
 - christians → Christians (×5)
 - And → and (×4)
 - HERE → Here (×4)
-- The → the (×4)
 - old → Old (×4)
 - AGAIN → Again (×3)
 - ANOTHER → Another (×3)
@@ -1388,7 +1392,9 @@
 - HENCE → Hence
 - HIMSELF → himself
 - HIS → his
+- He → he
 - High → high
+- It → it
 - Its → its
 - JEHOVAH → Jehovah
 - LET → Let
@@ -1400,6 +1406,7 @@
 - ON → On
 - ONE → One
 - OUR → Our
+- Of → of
 - Our → our
 - SECONDLY → Secondly
 - SEVENTHLY → Seventhly
@@ -1408,6 +1415,7 @@
 - SIXTHLY → Sixthly
 - SOMETIMES → Sometimes
 - SUCH → Such
+- Sect → sect
 - Should → should
 - Solidity → solidity
 - THEREFORE → therefore
@@ -1420,6 +1428,7 @@
 - WITH → With
 - WOULD → would
 - What → what
+- Where → where
 - Which → which
 - With → with
 - bible → Bible
@@ -1464,6 +1473,7 @@
 - them → them. (×2)
 - things → things. (×2)
 - you → you. (×2)
+- 'that → that
 - 104 → 104:
 - 2 → 2:
 - 3 → 3:
@@ -1472,6 +1482,7 @@
 - Chron → Chr
 - God → God,
 - Isai → Isa
+- Obi → obj
 - Psal → Ps
 - THEIR'S → theirs
 - again → again,

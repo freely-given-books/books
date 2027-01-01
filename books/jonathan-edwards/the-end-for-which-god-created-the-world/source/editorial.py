@@ -17,6 +17,26 @@ QUOTE_BLOCK = True
 MODERNIZE_NOTES = "case"
 MODERNIZE_FILLS = True
 SMALLCAPS = "smallcaps"
+# the words the print sets in capitals for emphasis
+SMALLCAPS_PHRASES = [
+    'diffuſe his own [FULNESS], which we',
+    'is the Lord, [TO THE GLORY OF GOD THE FATHER]". So God\'s',
+    'the adoption of children,—[TO THE PRAISE OF THE GLORY OF HIS GRACE]". And in',
+    'we ſhould be [TO THE PRAISE OF HIS GLORY], who firſt',
+    'the purchaſed poſſeſſion, [UNTO THE PRAISE OF HIS GLORY]". The ſame',
+    'of many, redound [TO THE GLORY OF GOD]',
+    'redeemed Jacob, and [GLORIFIED HIMSELF] in Iſrael."',
+    'and I will [BE GLORIFIED], ſaith the',
+    'in him amen, [TO THE GLORY OF GOD] by us."',
+    'be filled with [THE GLORY OF JEHOVAH]. Becauſe all',
+    'and I WILL [BE GLORIFIED] in the',
+    "ſpeak of God's [PRAISE], in many",
+    'providence, was called [PRAISE], with reference',
+    "ſpoken of as [THEIR'S]. 1 Cor.",
+    'firſt, with the [GLORY OF GOD]',
+    'in the phraſe, [THE GLORY OF GOD], as we',
+    'and comprehenſively called, [THE GLORY OF GOD;] by which',
+]
 # the opening word in small capitals, a numeral opening a point not
 OPENING_SMALLCAPS = "words"
 # a decorated initial and its word printed in capitals ("HAving") set as a word (Having)
