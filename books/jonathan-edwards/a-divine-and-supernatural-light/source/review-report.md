@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| case | 238 |
+| case | 241 |
 | spelling | 128 |
 | punctuation | 44 |
 | emendation | 36 |
@@ -142,6 +142,7 @@
 - MESSIAH → Messiah
 - Play → play
 - Prejudices → prejudices
+- Proceed → proceed
 - Q → q
 - RATIONAL → rational
 - SCRIPTURAL → scriptural
@@ -155,6 +156,8 @@
 - WHAT → What
 - WHEN → When
 - blessed → Blessed
+- red → Red
+- sea → Sea
 
 ## spelling
 
