@@ -103,3 +103,15 @@ Glorified.
 - Christ's imagined speeches to Peter (the two points on "Blessed are you") are singular. The one exception is "as you⁺
   have now told me": Edwards changes there from "thou" to "you", and it was the disciples who gave that account.
 - Luke 12:57 and the two questions after it speak to the Jews: plural. John 14:19, 2 Pet 1:16, 1 Cor 1:26: plural.
+
+## From the second read (2026-12-31)
+
+| Edwards | Modern English |
+|---|---|
+| evidently (plainly to be seen) | clearly ("evident divinity" stays) |
+| whimsy | imagining |
+| construction (put upon) | view |
+| cleave to | cling to |
+| but (only), "be but seen" | only |
+| nextly | directly |
+| illiterate (without schooling) | unlettered, not "illiterate" (today: unable to read) |
