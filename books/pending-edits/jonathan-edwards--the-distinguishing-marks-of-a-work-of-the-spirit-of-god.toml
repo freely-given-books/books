@@ -9,3 +9,83 @@ why = "an \"Act.\" reference left unconverted: colophon's nouns.py lowercased \"
 found = 2026-12-12
 source = "a scan for the colophon faults found on The Young Man's Guide"
 
+[[edit]]
+edition = "classic"
+where = "chapters/typ/preface.typ"
+current = "set up his sanctuary amongst us: he has indeed] glorified"
+change = "set up his sanctuary amongst us: He has indeed] glorified"
+why = "the print capitalizes this pronoun for God, Christ or the Spirit; the shared noun list (nouns.py) lowercased it (EDITION-RULES 3)"
+found = 2027-01-01
+source = "a read of every pronoun the machine pass lowered, after the fault was found in A Farewell Sermon"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/preface.typ"
+current = "in sincerity, we shall rejoice to see] him"
+change = "in sincerity, we shall rejoice to see] Him"
+why = "the print capitalizes this pronoun for God, Christ or the Spirit; the shared noun list (nouns.py) lowercased it (EDITION-RULES 3)"
+found = 2027-01-01
+source = "a read of every pronoun the machine pass lowered, after the fault was found in A Farewell Sermon"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/sermon.typ"
+current = "for that Jesus, and leads to him, can be no"
+change = "for that Jesus, and leads to Him, can be no"
+why = "the print capitalizes this pronoun for God, Christ or the Spirit; the shared noun list (nouns.py) lowercased it (EDITION-RULES 3)"
+found = 2027-01-01
+source = "a read of every pronoun the machine pass lowered, after the fault was found in A Farewell Sermon"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/sermon.typ"
+current = "operates as a Spirit of truth: he represents things as"
+change = "operates as a Spirit of truth: He represents things as"
+why = "the print capitalizes this pronoun for God, Christ or the Spirit; the shared noun list (nouns.py) lowercased it (EDITION-RULES 3)"
+found = 2027-01-01
+source = "a read of every pronoun the machine pass lowered, after the fault was found in A Farewell Sermon"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/sermon.typ"
+current = "represents things as they are indeed: he brings men to"
+change = "represents things as they are indeed: He brings men to"
+why = "the print capitalizes this pronoun for God, Christ or the Spirit; the shared noun list (nouns.py) lowercased it (EDITION-RULES 3)"
+found = 2027-01-01
+source = "a read of every pronoun the machine pass lowered, after the fault was found in A Farewell Sermon"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/sermon.typ"
+current = "the excellency of Jesus Christ; representing him as the chief"
+change = "the excellency of Jesus Christ; representing Him as the chief"
+why = "the print capitalizes this pronoun for God, Christ or the Spirit; the shared noun list (nouns.py) lowercased it (EDITION-RULES 3)"
+found = 2027-01-01
+source = "a read of every pronoun the machine pass lowered, after the fault was found in A Farewell Sermon"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/sermon.typ"
+current = "raise mens value and esteem of him: he would not"
+change = "raise mens value and esteem of Him: he would not"
+why = "the print capitalizes this pronoun for God, Christ or the Spirit; the shared noun list (nouns.py) lowercased it (EDITION-RULES 3)"
+found = 2027-01-01
+source = "a read of every pronoun the machine pass lowered, after the fault was found in A Farewell Sermon"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/sermon.typ"
+current = "and the world knew him not: he came to his"
+change = "and the world knew him not: He came to his"
+why = "the print capitalizes this pronoun for God, Christ or the Spirit; the shared noun list (nouns.py) lowercased it (EDITION-RULES 3)"
+found = 2027-01-01
+source = "a read of every pronoun the machine pass lowered, after the fault was found in A Farewell Sermon"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/sermon.typ"
+current = "on his favorites and dear children: he has sometimes thrown"
+change = "on his favorites and dear children: He has sometimes thrown"
+why = "the print capitalizes this pronoun for God, Christ or the Spirit; the shared noun list (nouns.py) lowercased it (EDITION-RULES 3)"
+found = 2027-01-01
+source = "a read of every pronoun the machine pass lowered, after the fault was found in A Farewell Sermon"
