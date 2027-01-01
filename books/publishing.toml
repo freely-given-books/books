@@ -533,6 +533,33 @@ paperback = false
 ready = { date = "2026-12-31", commit = "738dbd90" }
 description = "Six works in which Augustine teaches the faith simply. The Enchiridion is the handbook a friend asked him for, the whole of the faith under faith, hope, and love. On Catechizing Beginners helps a tired deacon who thinks he teaches badly, and gives him two addresses to use. On Faith and the Creed explains the Creed line by line. On Faith in Things Unseen answers people who will believe only what they see. The Profit of Believing asks a friend to trust the church’s teaching before he understands it. The Sermon on the Creed takes people about to be baptized through its words. Newly translated from the Latin into plain modern English."
 
+["augustine/on-marriage-and-virginity"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 401
+description = "Augustine's books on the good of marriage, holy virginity, the good of widowhood and continence in his own Latin, the critical text typed from the printed page."
+paperback = false
+
+["augustine/on-marriage-and-virginity/modern"]
+description = "Is marriage good, or only less evil than the alternative? Around the year 400 some teachers said that marriage and virginity were equal, and others defended virginity by running marriage down. Augustine does neither. In The Good of Marriage he shows what is good in it: children, faithfulness and the sacred bond. In Holy Virginity he praises the greater gift, and warns that without humility it is worth nothing. The Good of Widowhood is a letter to a Christian widow, and On Continence asks where the strength to master our desires comes from. Newly translated from the Latin into plain modern English."
+
+["augustine/on-lying-and-other-books"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 395
+description = "Augustine's books on lying, the work of monks, patience and the care of the dead in his own Latin, the critical text typed from the printed page."
+paperback = false
+
+["augustine/on-lying-and-other-books/modern"]
+description = "Is it ever right to tell a lie: to save a life, to spare the sick, to unmask a heretic? Augustine wrote two books on the question, and his answer in both is no. The other works here take up questions that people brought to him. Should monks work with their hands, or live like the birds of the air? Where does true patience come from? Does it help the dead to be buried near a martyr’s grave, and do they know what we do? Newly translated from the Latin into plain modern English."
+
+["augustine/writings-on-grace-1"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 412
+description = "On the Merits and Forgiveness of Sins, On the Spirit and the Letter, and On Nature and Grace in Augustine's own Latin, the critical text typed from the printed page."
+paperback = false
+
+["augustine/writings-on-grace-1/modern"]
+description = "Augustine's first three works on grace, from 412 to 415. On the Merits and Forgiveness of Sins asks why little children are baptized if they have done no wrong, and whether anyone in this life is without sin. On the Spirit and the Letter opens Paul's words, “The letter kills, but the Spirit gives life.” On Nature and Grace answers a book that praised human nature so highly that the cross of Christ seemed hardly needed. The law shows what God asks; only the love he pours into our hearts makes us able to do it gladly. Newly translated from the Latin into plain modern English."
+
 ["augustine/writings-on-grace-2"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 420
