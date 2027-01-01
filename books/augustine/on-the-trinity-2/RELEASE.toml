@@ -1,0 +1,24 @@
+# Release record of On the Trinity, Volume II: what this edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, augustine/on-the-trinity-2/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Books 9 to 15 of Augustine's On the Trinity, with our own English translation: the Benedictines' Latin, typed from the printed page, and a new translation into modern English checked against it, with notes."
+
+[[source]]
+file = "source/de-trinitate-2-1886.thml.xml"
+description = "Our transcription (CC0) of De Trinitate, books 9 to 15, Patrologia Latina 42 (Paris, 1886 printing). Method and list: source/SOURCES.md"
+url = "https://archive.org/details/patrologiaecursu0042mign"
+sha256 = "4af0dec5224bbb7434357ccd1c702c9c29c8450662bfc46c69a2956fa911e6fa"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The first printing of the same volume (Paris, 1845), compared word by word"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_42"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (augustine/on-the-trinity-2/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+summary = "Our English translation of books 9 to 15 of Augustine's On the Trinity, made from the Benedictines' Latin and checked against it section by section, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"
