@@ -90,6 +90,17 @@ sermons and the Charge. The sermons' titles stay as printed (so "Excellency" in 
 | Ps 8:2; Heb 8:2; Acts 10:38; John 21:25; Prov 3:9 (woven in) | BSB turned into his own sentence | |
 | the rest | BSB as it is, some cut short | |
 
+### The Charge (Hopkins)
+
+| Verse | Modern | Why it departs from the BSB |
+|---|---|---|
+| Col 4:17 (woven in) | *take heed to the ministry which* you now *receive from the Lord Jesus, that you fulfill it* | his heads repeat "Take heed that you *fulfill* that part of the ministry" |
+| 2 Tim 2:15 | “… a workman who does not need to be ashamed, rightly dividing the word of truth.” | "Thus, Sir, *divide* the word of truth" (BSB: an unashamed workman who accurately handles) |
+| Titus 3:10 | “Reject a man who is a heretic after a first and second admonition” | he lists the kinds to be censured (BSB: a divisive man) |
+| 2 Thess 3:6 | “\[Keep away\] from any brother …” | the brackets are the Classic’s: the words are not legible in the source |
+| 1 Pet 5:2–4 (woven in) | *not out of compulsion, but willingly*; *God’s heritage* | his wording (BSB: because it is God’s will; those entrusted to you) |
+| the rest | BSB, quoted or woven in | |
+
 Scripture he weaves into his own sentence without quoting it stays in italics, as in the Classic, in modern words, with
 his lowercase "he, his".
 
@@ -206,6 +217,14 @@ his lowercase "he, his".
 | countervail | outweigh |
 | overcharged (hearts) | weighed down |
 | immediately (by his ministrations) | directly |
+| secure in sin | complacent |
+| treating of souls | dealing with souls |
+| easy of access; make application to you | easy to approach; come to you for help |
+| gainsayer; those who oppose themselves | the one who opposes the truth; those who set themselves against it |
+| composures | compositions |
+| want their portion; the use of edifying | lack; building them up |
+| approve your heart to God | have a heart approved by God |
+| charity and communion | love and communion |
 | viz.; i. e.; &c. | namely; that is; and so on |
 | I would (show, apply myself to) | I wish to (show, address myself to) |
 | would have (your pastor a blessing) | want |
@@ -227,5 +246,6 @@ doctrine; visible kingdom or church; discipline; the pastoral office; travail (I
   the new minister, singular. From "Let me take occasion, dear brethren" to the end: the people, plural; but Laban’s "Come, you who are blessed" is to one.
 - **Example.** The doctrine has "you" only in verses. III speaks of ministers as "we". IV, from "And you, my brethren", is to the people: plural to
   the end; but Prov 3:9 (*your wealth, your harvest*) is to one. Singular verses: John 13:8; Luke 19:42; 1 Tim 4:16; words to God.
+- **Charge.** To the new minister alone: singular throughout, nothing marked.
 - **Verses.** To groups: John 5:35; Matt 3:11; 5:14–16; 10:40; John 15:8, 10, 14; Luke 10:7; 1 Cor 9:11, 13; 2 Cor 1:24; Heb 13:7, 17;
   Mal 3:9, 10. To one: Luke 1:76; Rev 1:20; 1 Tim 4:11, 12; Titus 2:7; Prov 3:9, 10; Ezra 10:4; Ezek 33:2; words to God.
