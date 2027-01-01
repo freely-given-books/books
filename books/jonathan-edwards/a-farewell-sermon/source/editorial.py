@@ -70,11 +70,18 @@ ITALIC_SENTENCE_QUIRK = False
 SKIP_DIVISIONS = {"half_title", "title_page", "publishers_advertisement"}
 
 
+def _opened(part):
+    """The letter to Mr. Clark (a floatingText) part by part, so that its date line stands on a
+    line of its own, as printed (p. v)."""
+    body = part.find(f"{T}body") if part.tag == f"{T}floatingText" else None
+    return [part] if body is None else [x for x in body if isinstance(x.tag, str)]
+
+
 def LAYOUT(root):
     """Edwards's preface, then the sermon in one file."""
     divs = {d.get("type"): d for d in root.iter(f"{T}div")}
     return [{"file": "preface.typ", "title": "The Preface",
-             "parts": layout.sections(divs["preface"])},
+             "parts": [x for p in layout.sections(divs["preface"]) for x in _opened(p)]},
             {"file": "sermon.typ", "title": "A Farewell Sermon",
              "parts": [b for b in layout.sections(divs["sermon"]) if b not in SKIP_BLOCKS(root)]}]
 

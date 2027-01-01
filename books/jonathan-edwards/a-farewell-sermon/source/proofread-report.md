@@ -31,10 +31,23 @@ have heard"; p. 26 "whither I have or no" (whether); p. 31 "earnesty" (earnestly
 Contentions which has lately been ... the greatest of your Contention" (the s of the one belongs to the
 other: contention ... contentions; the first half seen on the page); p. 14 "faithful Ministers. To those
 who have been successful. Dan." (pointed as one sentence).
-From the transcription, not looked up on the page: p. 21 "exceding", "Admision"; p. 22 "partiticularly"
+First taken from the transcription, since checked on the page: p. 21 "exceding", "Admision"; p. 22 "partiticularly"
 (the OCR of the page reads the same); p. 27 and p. 34 "least" (lest); p. 28 "grevious".
 
 ## Kept as printed
 
 "How often have I spoke"; "an happy people", "such an one"; "'em", "ben't", "mayn't"; "betrustment",
 "slighty"; "GOD called me" (p. 19); "to-you-wards".
+
+## Independent proofread (Sonnet 5.6, 2027-01-01)
+
+The whole reading text was read; print pp. i-vii, 1-2 and 31-36 were compared word for word with the
+page images, and every correction listed above was checked on its page and matches. No wrong word,
+spelling or reference was found. Two faults, both corrected:
+
+- He / Him for God and Christ, which the print capitalizes, had been lowered by the shared noun list
+  (22 places). Two stay lowercase: the title page's "their relation to him" (Edwards) and "had
+  acknowledged him as their spiritual father" (Paul).
+- Preface, print p. v: the letter's date line stands on its own line, as printed.
+
+Kept as printed: "vindicate and honor as such" (p. 21); "the sinners of Sodom" (p. 14).

@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| case | 101 |
+| case | 123 |
 | punctuation | 66 |
 | spelling | 47 |
 | emendation | 46 |
@@ -10,11 +10,6 @@
 | spacing | 18 |
 | italic | 5 |
 | heading | 4 |
-| skipped | 1 |
-
-## skipped
-
-- [preface.typ] merge at 'Northampton' → not a paragraph
 
 ## emendation
 
@@ -69,7 +64,7 @@
 
 - [preface.typ] - → 
 - [preface.typ] - → 
-- [preface.typ] . → .”
+- [preface.typ] — → ”
 - [preface.typ] . → ,
 - [preface.typ] . → .”
 - [preface.typ] . → .”
@@ -137,9 +132,11 @@
 ## case
 
 - judge → Judge (×31)
+- him → Him (×18)
 - Spirit → spirit (×10)
 - CLARK → Clark (×6)
 - Father → father (×4)
+- he → He (×4)
 - Master → master (×3)
 - Farewell → farewell (×2)
 - Shepherd → shepherd (×2)
