@@ -47,8 +47,8 @@
 #show: outline-marks
 
 #metadata[True Grace] <short>
-// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+// page fit: the chapter would end on a few lines alone; its word spacing opened a little so it falls well (page-fit skill)
 #[
-  #set text(tracking: -0.01em)
+  #set text(spacing: 104%)
   #include "chapters/typ/sermon.typ"
 ]
