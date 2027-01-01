@@ -2,8 +2,8 @@
 
 | kind | count |
 | --- | --- |
-| case | 343 |
-| spelling | 168 |
+| case | 364 |
+| spelling | 221 |
 | emendation | 109 |
 | spacing | 81 |
 | punctuation | 69 |
@@ -212,6 +212,8 @@
 - GOD → God (×152)
 - CHRIST → Christ (×53)
 - JESUS → Jesus (×13)
+- he → He (×9)
+- him → Him (×9)
 - Father → father (×4)
 - Damned → damned (×3)
 - Demonstrations → demonstrations (×3)
@@ -227,6 +229,7 @@
 - S → s (×2)
 - Speechless → speechless (×2)
 - That → that (×2)
+- his → His (×2)
 - A → a
 - Acceptableness → acceptableness
 - Acquiescence → acquiescence
@@ -317,9 +320,12 @@
 - sodom → Sodom
 - these → These
 - they → They
+- thou → Thou
 
 ## spelling
 
+- 'tis → ’tis (×30)
+- 'Tis → ’Tis (×23)
 - tho' → though (×10)
 - Saviour → Savior (×8)
 - it's → its (×8)
