@@ -89,7 +89,7 @@
   title-y: if edition == none { 3.5in } else { 3.13in },
   seal: press-seal,
   title: [A Farewell],
-  tail: [Sermon],
+  tail: [#v(0.07in)Sermon],   // a little air under "A Farewell"
   subtitle: [Preached at Northampton, June 22, 1750],
   author: [Jonathan Edwards],
   spine-author: [Edwards],
