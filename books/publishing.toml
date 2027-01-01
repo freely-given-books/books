@@ -321,7 +321,7 @@ description = "Thomas Shepard of Cambridge, New England, on the fourth commandme
 note = "New author on the site: Thomas Shepard (1605-1649), pastor at Cambridge, Massachusetts. The text is the 1650 octavo, the EEBO-TCP transcription checked against its page images, with the 1649 first printing as the witness for misprints."
 
 ["samuel-rutherford/lex-rex"]
-ready = { date = "2026-12-18", commit = "a7c74545" }
+ready = { date = "2026-12-31", commit = "c3019979" }
 year = 1644
 description = "Samuel Rutherford's argument, in forty-four Questions, against the royalist claim that a king is above the law. He holds that government is from God and the law of nature, but that the king is made by the people and is bound to them by oath and covenant. His power is therefore limited, and subjects and the Estates may lawfully defend themselves by arms against the king's violence. Much of it answers a prelate who wrote for the king's absolute power.\n\nThe 1644 London printing."
 
@@ -360,7 +360,7 @@ ready = { date = "2026-12-18", commit = "a7c74545" }
 description = "Jan Hus on simony, the buying and selling of spiritual things, newly translated from his Czech: what heresy is, how pope, bishops, priests, monks and lords trade in holy things, and why what was freely received must be freely given."
 
 ["samuel-rutherford/lex-rex/modern"]
-ready = { date = "2026-12-18", commit = "a7c74545" }
+ready = { date = "2026-12-31", commit = "c3019979" }
 # the Modern English edition's own (the Classic's names the 1644 printing as transcribed); year as the book's
 description = "Samuel Rutherford's Lex, Rex in modern English: his argument, in forty-four Questions, that the king is under the law, made by the people and bound to them by covenant, and that subjects may lawfully defend themselves against a king's violence. Brought into today's words from the 1644 London printing."
 
