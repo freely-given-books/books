@@ -25,7 +25,7 @@ def walk(e, i, s):
     if n == 'g':
         assert e.get('ref') == 'char:EOLhyphen'
         A.append(('\x02', 0, 0))
-    i, s = i or n == 'hi', s or e.get('rend') == 'smallcaps'
+    i, s = i or n == 'hi', s or e.get('rend') in ('smallcaps', 'small-capitals')
     put(e.text, i, s)
     for c in e:
         walk(c, i, s)

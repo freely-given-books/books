@@ -137,6 +137,8 @@ def emit():
         elif mk == '#T':
             cur.append(f'<head type="sub">{x}</head>')
         elif mk == '#S':
+            # the reference's small capitals marked apart: the reading edition sets its own reference, plain
+            x = x.replace('<seg rend="smallcaps">', '<seg rend="small-capitals">')
             cur.append(f'<epigraph><p>{x}</p></epigraph>')
         elif mk == '#G':
             closer.append(f'<signed>{x}</signed>')
