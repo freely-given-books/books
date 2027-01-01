@@ -158,6 +158,8 @@
          evidence="1742 p. 116 (image f128): 'Judg. Chap. 8. This, in all'"/>
     <fix pb="118" before="weaned; " tcp="left" print="lest" after=" we should"
          evidence="1742 p. 118 (image f130): 'he was weaned; lest we should'; long s + t ligature"/>
+    <fix pb="118" before="born after the " tcp="Flesh, that persecuted him that was born after the" print="" after="Flesh, that"
+         evidence="1742 p. 118 (image f130): 'that was born after the Flesh, that persecuted him that was born after the Spirit'; printed once only, seen again 2027-01-01 (the first verdict was wrong)"/>
     <fix pb="119" before="Souls " tcp="as" print="at" after=" their"
          evidence="1742 p. 119 (image f131): 'God gives Souls at their Conversion.'; worn t"/>
     <fix pb="122" before="" tcp="Siscra?" print="Sisera?" after=" Judg."
