@@ -21,3 +21,15 @@ sha256 = "8285f4f99c1447e780b45df43d6994689dbaa52b5d564a11703fa8b98712f98b"
 [[witness]]
 description = "Scan of the 1751 printing (British Museum copy, archive.org): the transcription collated with two OCR readings of it, doubtful places read on the page images"
 url = "https://archive.org/details/bim_eighteenth-century_a-farewel-sermon-preache_edwards-jonathan_1751"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (jonathan-edwards/a-farewell-sermon/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+# summary = ""
+# The Classic version whose text it follows: set once that Classic is signed (its next
+# version), before the Modern is signed.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []

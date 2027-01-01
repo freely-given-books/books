@@ -98,8 +98,10 @@ OUTLINE_MARKS = True
 
 EPUB = {"title": "A Farewell Sermon", "author": "Jonathan Edwards",
         "file": "a-farewell-sermon.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["a-farewell-sermon.typ"]
+        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "a-farewell-sermon-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["a-farewell-sermon.typ", "a-farewell-sermon-modern.typ"]
 
 # The TCP's one illegible place, read on the page image of the same printing.
 GAP_FIXES = {

@@ -70,7 +70,15 @@
   flame(0.085in, 0.31in, foot - 2.40in, rgb("#FFF0BE"))
 })
 
-#let cover(edition: none) = plate-cover(
+// the back's words; the Modern English cover (cover-modern.typ) gives its own wording
+#let classic-epigraph = [
+  May you have truly a burning and shining light set up in this candlestick;
+  and may you, not only for a season, but during his whole life, and that a
+  long life, be willing to rejoice in his light.
+]
+
+// edition: the Modern English edition's label
+#let cover(edition: none, epigraph: classic-epigraph) = plate-cover(
   edition: edition,
   trim-width: tw,
   trim-height: th,
@@ -89,11 +97,7 @@
   accent: gold,
   label: gold,
   paper: rgb("#3E1A1B"),
-  epigraph: [
-    May you have truly a burning and shining light set up in this candlestick;
-    and may you, not only for a season, but during his whole life, and that a
-    long life, be willing to rejoice in his light.
-  ],
+  epigraph: epigraph,
   epigraph-source: [A Farewell Sermon],
 )
 
