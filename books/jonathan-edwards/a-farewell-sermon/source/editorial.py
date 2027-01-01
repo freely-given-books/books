@@ -76,7 +76,7 @@ def LAYOUT(root):
     return [{"file": "preface.typ", "title": "The Preface",
              "parts": layout.sections(divs["preface"])},
             {"file": "sermon.typ", "title": "A Farewell Sermon",
-             "parts": layout.sections(divs["sermon"])}]
+             "parts": [b for b in layout.sections(divs["sermon"]) if b not in SKIP_BLOCKS(root)]}]
 
 
 def SKIP_BLOCKS(root):

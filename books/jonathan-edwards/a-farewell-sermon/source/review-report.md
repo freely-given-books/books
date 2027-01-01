@@ -2,20 +2,27 @@
 
 | kind | count |
 | --- | --- |
-| case | 92 |
+| case | 93 |
 | punctuation | 65 |
+| level | 60 |
 | emendation | 45 |
-| spacing | 20 |
-| spelling | 12 |
+| spacing | 18 |
+| spelling | 13 |
 | italic | 5 |
 | heading | 4 |
+| skipped | 1 |
+
+## skipped
+
+- [preface.typ] merge at 'Northampton' → not a paragraph
 
 ## emendation
 
 - [preface.typ] Farewel - → farewell
 - [preface.typ] - village → Village
+- [preface.typ] thô → though
 - [sermon.typ] II . COR . I . → 2 Cor 1:
-- [sermon.typ] 'tis → . 'Tis
+- [sermon.typ] Thô → Though
 - [sermon.typ] . Iv . → 4:
 - [sermon.typ] xiv → 14
 - [sermon.typ] Xiii → 
@@ -35,7 +42,6 @@
 - [sermon.typ] Xxv → 25
 - [sermon.typ] . Iv . → 4:
 - [sermon.typ] my self → myself
-- [sermon.typ] . Regard → regard
 - [sermon.typ] Mat . Xxii . → Matt 22:
 - [sermon.typ] my self → myself
 - [sermon.typ] have → 
@@ -62,7 +68,7 @@
 
 - [preface.typ] - → 
 - [preface.typ] - → 
-- [preface.typ] — → —"
+- [preface.typ] . → ."
 - [preface.typ] . → ,
 - [preface.typ] . → ."
 - [preface.typ] . → ."
@@ -73,7 +79,7 @@
 - [sermon.typ] — → –
 - [sermon.typ] . → ,
 - [sermon.typ] . → 
-- [sermon.typ] . → rews 13:
+- [sermon.typ] . → 13:
 - [sermon.typ] & → and
 - [sermon.typ] . → :
 - [sermon.typ] . → ;
@@ -128,7 +134,7 @@
 
 ## case
 
-- judge → Judge (×30)
+- judge → Judge (×31)
 - Spirit → spirit (×10)
 - CLARK → Clark (×6)
 - Father → father (×4)
@@ -173,6 +179,7 @@
 
 - I → "I (×3)
 - least → lest (×2)
+- Althô → Although
 - chap → ch
 - contention → contentions
 - contentions → contention
