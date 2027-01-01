@@ -9,7 +9,7 @@ summary = "Jonathan Edwards's sixteen lectures on 1 Corinthians 13, preached in 
 file = "source/CF1852.tcp.xml"
 description = "Our transcription of the first edition (New York: Robert Carter & Brothers, 1852, edited by Tryon Edwards), from page images of the Library of Congress copy"
 url = "https://archive.org/details/charityitsfruits00edw"
-sha256 = "3f71d45ea885349f07cde8449151e1fea0261543670b73d374344518408998db"
+sha256 = "ebfd491c166cea2799779805293906d3c9f6e87f37b462879ec8cb1b364d6488"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]

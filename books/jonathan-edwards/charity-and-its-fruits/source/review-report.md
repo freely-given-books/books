@@ -2,12 +2,12 @@
 
 | kind | count |
 | --- | --- |
-| spacing | 598 |
-| emendation | 568 |
-| level | 400 |
-| punctuation | 394 |
-| spelling | 138 |
-| case | 13 |
+| spacing | 602 |
+| emendation | 573 |
+| punctuation | 402 |
+| level | 335 |
+| spelling | 147 |
+| case | 15 |
 | italic | 4 |
 
 ## emendation
@@ -215,11 +215,13 @@
 - [lecture-05.typ] xxviii → 28
 - [lecture-05.typ] Corinthians → Cor
 - [lecture-05.typ] ix → 9
+- [lecture-05.typ] that → 
 - [lecture-05.typ] x → 10
 - [lecture-05.typ] Psalm → Ps
 - [lecture-05.typ] xli → 41
 - [lecture-05.typ] xii → 12
 - [lecture-05.typ] xiv → 14
+- [lecture-05.typ] Psalm cxii . → Ps 112
 - [lecture-05.typ] xxv → 25
 - [lecture-06.typ] . Xiii . → 13:
 - [lecture-06.typ] xi → 11
@@ -350,6 +352,7 @@
 - [lecture-08.typ] xiii → 13
 - [lecture-08.typ] xxi → 21
 - [lecture-08.typ] iii → 3
+- [lecture-08.typ] of → or
 - [lecture-08.typ] xii → 12
 - [lecture-08.typ] Leviticus → Lev
 - [lecture-08.typ] xix → 19
@@ -439,6 +442,7 @@
 - [lecture-11.typ] Galatians → Gal
 - [lecture-11.typ] v → 5
 - [lecture-11.typ] ii → 2
+- [lecture-11.typ] with → will
 - [lecture-11.typ] xxviii → 28
 - [lecture-11.typ] xlii → 42
 - [lecture-11.typ] viii → 8
@@ -510,6 +514,7 @@
 - [lecture-12.typ] cxix → 119
 - [lecture-12.typ] . Xxvi . → 26:
 - [lecture-12.typ] iii . → 3
+- [lecture-12.typ] vi → 6
 - [lecture-12.typ] . Xii . → 12:
 - [lecture-13.typ] . Xiii . → 13:
 - [lecture-13.typ] Psalm → Ps
@@ -561,7 +566,7 @@
 - [lecture-16.typ] . Xxi . → 21:
 - [lecture-16.typ] chil dren → children
 - [lecture-16.typ] per fectly → perfectly
-- [lecture-16.typ] . Ix . → 9:
+- [lecture-16.typ] . Ix . 23 → 10:11
 - [lecture-16.typ] . Iv . → 4:
 - [lecture-16.typ] xix → 19
 - [lecture-16.typ] xxxvii → 37
@@ -637,6 +642,7 @@
 - [lecture-02.typ] . → :
 - [lecture-02.typ] . → :
 - [lecture-02.typ] - → –
+- [lecture-02.typ] ? → .
 - [lecture-03.typ] . → 
 - [lecture-03.typ] . → :
 - [lecture-03.typ] . → :
@@ -742,6 +748,7 @@
 - [lecture-05.typ] . → :
 - [lecture-05.typ] . → :
 - [lecture-06.typ] . → 
+- [lecture-06.typ] , → 
 - [lecture-06.typ] . → :
 - [lecture-06.typ] . → :
 - [lecture-06.typ] . → :
@@ -766,6 +773,7 @@
 - [lecture-06.typ] . → :
 - [lecture-06.typ] . → :
 - [lecture-06.typ] . → :
+- [lecture-06.typ] ? → .
 - [lecture-06.typ] . → :
 - [lecture-06.typ] . → :
 - [lecture-06.typ] . → :
@@ -918,6 +926,7 @@
 - [lecture-11.typ] . → :
 - [lecture-11.typ] . → :
 - [lecture-11.typ] . → :
+- [lecture-11.typ] . → ?
 - [lecture-12.typ] . → 
 - [lecture-12.typ] . → :
 - [lecture-12.typ] . → :
@@ -931,6 +940,7 @@
 - [lecture-12.typ] - → –
 - [lecture-12.typ] . → :
 - [lecture-12.typ] - → –
+- [lecture-12.typ] ; → ,
 - [lecture-12.typ] . → :
 - [lecture-12.typ] . → :
 - [lecture-12.typ] . → :
@@ -938,6 +948,7 @@
 - [lecture-12.typ] . → :
 - [lecture-12.typ] . → :
 - [lecture-12.typ] . → :
+- [lecture-12.typ] , → –
 - [lecture-12.typ] . → :
 - [lecture-12.typ] - → –
 - [lecture-12.typ] . → :
@@ -970,6 +981,7 @@
 - [lecture-15.typ] . → 
 - [lecture-15.typ] . → :
 - [lecture-15.typ] . → :
+- [lecture-15.typ] . → 
 - [lecture-15.typ] . → :
 - [lecture-16.typ] ” → ” — 1 Cor 13:8–10
 - [lecture-16.typ] . → :
@@ -977,11 +989,13 @@
 - [lecture-16.typ] . → 
 - [lecture-16.typ] . → :
 - [lecture-16.typ] . → :
+- [lecture-16.typ] , → 
 
 ## case
 
 - And → and (×4)
 - For → for (×2)
+- father → Father (×2)
 - Charity → charity
 - Giving → giving
 - He → he
@@ -1005,18 +1019,26 @@
 - Esther → Esth (×3)
 - Exodus → Exod (×2)
 - Hosea → Hos (×2)
+- Saviour’s → Savior’s (×2)
 - Daniel → Dan
 - Ezekiel → Ezek
 - Numbers → Num
 - Zechariah → Zech
 - acconnt → account
+- any → any,
 - buisness → business
 - cxcellence → excellence
 - devouriug → devouring
+- draws → draw
 - grace → grace.
+- inasmuch → insomuch
+- least → last
+- others’ → other’s
+- other’s → others’
 - prophesy → prophecy
 - tnat → that
 - uithout → without
 - understandtng → understanding
+- viz → viz.
 - whc → who
 

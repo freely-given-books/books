@@ -69,6 +69,7 @@ page	line	word	nth	to
 187	5	a	1	I
 187	27	I	2	I
 187	27	would	1	I
+187	27	is	1	I
 188	13	A	1	I
 190	5	a	1	I
 197	7	A	1	I
@@ -87,6 +88,7 @@ page	line	word	nth	to
 259	1	ex	1	I
 260	14	be	1	I
 260	26	end	1	I
+264	9	welfare	1	I
 269	20	be	1	I
 279	20	be	1	I
 298	15	a	1	I

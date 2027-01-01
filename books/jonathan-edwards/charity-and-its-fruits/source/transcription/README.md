@@ -23,5 +23,5 @@ python3 check_source.py` rebuilds and checks everything (standard library only, 
 - `front-pages.txt`: title page, its back, contents and pp. 302-303, typed from the images.
 - `settled-text.txt`: the whole book, line for line; the marks are explained at the top of `settle.py`.
 - `print-slips.tsv`: the print's own slips. They stand in the source; the reading text corrects them. The list
-  comes from a word check and a check of quotation marks and brackets, not from a reading, so a few more may turn up.
+  comes from a word check, a check of quotation marks, brackets and references, and an independent proofread of the whole text.
 - `emit_charity.py` with `cf-header.xml` writes `../CF1852.tcp.xml`; `check_source.py` reads it back and compares it with the settled text.

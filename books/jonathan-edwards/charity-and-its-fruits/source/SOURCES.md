@@ -1,7 +1,7 @@
 # Charity and Its Fruits: sources
 
 `CF1852.tcp.xml` is the source for colophon, the 1852 print as printed, its own slips included. The reading text
-(`../chapters/typ/`) corrects them: `transcription/print-slips.tsv`, 42 places, 15 of them references (one of these, over Lecture XVI, supplied).
+(`../chapters/typ/`) corrects them: `transcription/print-slips.tsv`, 61 places, 17 of them references (one of these, over Lecture XVI, supplied).
 
 **Base:** Jonathan Edwards, *Charity and Its Fruits; or, Christian Love as Manifested in the Heart and Life*, edited by
 Tryon Edwards (New York: Robert Carter & Brothers, 1852). Copyright entered 1851; introduction dated New London, November 1851.

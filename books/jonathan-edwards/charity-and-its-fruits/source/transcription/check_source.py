@@ -75,6 +75,8 @@ def spaced(x):          # the same words: spaces as well as letters
 
 src = spaced(' '.join(''.join('\x02' if y.tag == N + 'g' else '' for y in ()) or ''.join(e.itertext()) for e in root.find(N + 'text').iter() if e.tag.removeprefix(N) in BLOCK))
 t = '\n'.join(l for l in (HERE / 'settled-text.txt').read_text(encoding='utf-8').split('\n') if not l.startswith('==='))
+t = re.sub(r'(—(?:</?sc>|_)*)\n(?:#S )?(?![#¶])', r'\1', t)        # a dash at a line's end or head is printed close
+t = re.sub(r'\n(?:#S )?(?=(?:</?sc>|_)*—)', '', t)
 t = re.sub(r'(?m)^(#\w|¶) ', '', t).replace(' | ', ' ')
 t = re.sub(r'</?sc>|_', '', t)
 keep = {c.split('\t')[0] for c in (HERE / 'hyphens.tsv').read_text().split('\n')[1:]}

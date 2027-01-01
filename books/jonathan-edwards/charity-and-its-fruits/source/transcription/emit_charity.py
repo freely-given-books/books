@@ -70,6 +70,9 @@ def inline(lines):
         return a + h + tag + b + pb.replace('\x01', '\x03')
     s = re.sub(rf'([A-Za-z’-]+)-\|\n({PB})((?:</?sc>|_)?)({W})', join, s)
     assert '-|' not in s, s
+    # a dash at a line's end or head is printed close: the line's end is no space beside it
+    s = re.sub(rf'(—(?:</?sc>|_)*)\n', r'\1', s)
+    s = re.sub(rf'\n(?={PB}(?:</?sc>|_)*—)', '', s)
     s = re.sub(r'\n', ' ', s)
     s = escape(s.replace('<sc>', '\x04').replace('</sc>', '\x05'))
     on = False

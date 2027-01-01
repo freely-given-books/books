@@ -21,8 +21,8 @@ SPELLING = {
     "blest": "blessed", "counselling": "counseling", "levelling": "leveling", "revellings": "revelings",
     "defence": "defense", "self-defence": "self-defense", "dulness": "dullness", "fulfil": "fulfill",
     "fulness": "fullness", "loth": "loath", "marvellous": "marvelous", "moulded": "molded", "offence": "offense",
-    "offences": "offenses", "practise": "practice", "practised": "practiced", "pretence": "pretense", "saviour": "savior",
-    "subtilty": "subtlety", "travelling": "traveling", "unevennesses": "unevennesses", "wilful": "willful",
+    "offences": "offenses", "practise": "practice", "practised": "practiced", "pretence": "pretense", "saviour": "savior", "saviour’s": "savior’s",
+    "subtilty": "subtlety", "travelling": "traveling", "unevennesses": "unevennesses", "wilful": "willful", "wilfulness": "willfulness",
     "worshipped": "worshiped", "worshippers": "worshipers"}
 
 # The print's title page, imprint and contents are not reproduced (EDITION-RULES 6).
