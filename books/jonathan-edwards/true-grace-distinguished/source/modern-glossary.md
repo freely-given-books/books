@@ -126,3 +126,15 @@ virtue; excellence (not "excellency"); **legal humiliation** (the named term, as
   particular": singular throughout that paragraph, but for Luke 6:32.
 - John 8:44, 1 John 2:13, Matt 5:20, Luke 6:32, Rom 12:16, Phil 2:3: plural. Jas 2:19, 20, Ps 50:21, Eccl 11:5, John 3:8,
   Matt 22:12: singular.
+
+## From the second read (2027-01-01)
+
+| Edwards | Modern English |
+|---|---|
+| devices (Satan's) | schemes |
+| guilty of death | liable to death |
+| has in design | aims at |
+| should (though they should) | even if they |
+| who shall (say, set) | who can |
+| so (likewise) | likewise |
+| unspeakable (joy) | inexpressible; "unspeakable torment" stays |
