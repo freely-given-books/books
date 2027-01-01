@@ -175,8 +175,10 @@ OUTLINE_MARKS = True
 
 EPUB = {"title": "Sermons to Ministers", "author": "Jonathan Edwards",
         "file": "sermons-to-ministers.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["sermons-to-ministers.typ"]
+        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "sermons-to-ministers-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["sermons-to-ministers.typ", "sermons-to-ministers-modern.typ"]
 
 # The places the transcriptions could not read. Only the 1750 sermon has a free scan of its own
 # printing; the other three are filled from the first collected editions that reprint them, in the

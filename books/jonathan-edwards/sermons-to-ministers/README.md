@@ -13,6 +13,8 @@ working title.
 | `chapters/typ/watchman.typ`, `charge.typ` | the first sermon and the Charge printed with it |
 | `chapters/typ/excellency.typ`, `marriage.typ`, `example.typ` | the other three sermons |
 | `sermons-to-ministers.typ` | print edition: a part page for each sermon, with its title-page lines |
+| `chapters/modern/` | the Modern English edition's text, paragraph for paragraph with `chapters/typ`; its choices in `source/modern-glossary.md` |
+| `sermons-to-ministers-modern.typ`, `cover-modern.typ`, `ebook-front-modern.html` | the Modern English edition: print, cover, ebook front |
 | `cover.typ` | the Lulu cover wrap on `scripts/plate_cover.typ` |
 | `ebook-front.html` | ebook front matter |
 | `source/N0*.xml` | the four Evans-TCP transcriptions, untouched; `N05154.supplied.xml` joins them |

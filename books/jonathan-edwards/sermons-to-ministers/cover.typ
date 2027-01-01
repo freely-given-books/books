@@ -83,7 +83,15 @@
   }
 })
 
-#let cover(edition: none) = plate-cover(
+#let classic-epigraph = [
+  They should exercise a meek and condescending spirit to the mean and weak
+  and poor, and should as it were wash the feet of Christ's disciples;
+  considering how Christ condescended to them … and abased himself to wash
+  their feet.
+]
+
+// edition: the Modern English edition's label
+#let cover(edition: none, epigraph: classic-epigraph) = plate-cover(
   edition: edition,
   trim-width: tw,
   trim-height: th,
@@ -92,7 +100,8 @@
   title-y: 1.0in,
   seal: press-seal,
   title: [Sermons],
-  tail: [to Ministers],
+  // a little air under "Sermons" on the Modern English cover; the Classic's stands as it was
+  tail: if edition == none { [to Ministers] } else { [#v(0.07in)to Ministers] },
   subtitle: [Four Sermons, 1743–1749],
   author: [Jonathan Edwards],
   spine-author: [Edwards],
@@ -102,12 +111,7 @@
   accent: copper,
   label: copper,
   paper: rgb("#16363A"),
-  epigraph: [
-    They should exercise a meek and condescending spirit to the mean and weak
-    and poor, and should as it were wash the feet of Christ's disciples;
-    considering how Christ condescended to them … and abased himself to wash
-    their feet.
-  ],
+  epigraph: epigraph,
   epigraph-source: [Christ the Great Example of Gospel Ministers],
 )
 
