@@ -37,12 +37,14 @@
   polygon(fill: fill, ..pts)
 }
 
-#let art = box(width: tw, height: th, {
+// labelled: the Modern English cover, which keeps the sky clear behind its label
+#let art(labelled) = box(width: tw, height: th, {
   // a few faint stars, high up, at no regular place
   for i in range(34) {
     let x = calc.rem(calc.abs(calc.sin(i * 12.9898)) * 43758.5453, 1.0) * tw
     let t = calc.rem(calc.abs(calc.sin(i * 78.233)) * 24634.6345, 1.0)
     let y = 2.45in + t * 1.7in
+    if labelled and y < 2.8in and x > 1.1in and x < 3.15in { continue }
     let a = 30% + 50% * (1 - t)
     place(dx: x, dy: y, circle(radius: 0.45pt + 0.5pt * (1 - t), fill: color.mix((ink, a), (sky(y), 100% - a))))
   }
@@ -78,12 +80,20 @@
   ))
 })
 
-#let cover(edition: none) = plate-cover(
+// the back's words; the Modern English cover (cover-modern.typ) gives its own wording
+#let classic-epigraph = [
+  ’Tis the dawning of the light of glory. ’Tis the day-star risen in the
+  heart, that is a sure forerunner of that sun’s rising, which will bring on
+  an everlasting day.
+]
+
+// edition: the Modern English edition's label
+#let cover(edition: none, epigraph: classic-epigraph) = plate-cover(
   edition: edition,
   trim-width: tw,
   trim-height: th,
   ground: stops,
-  art: art,
+  art: art(edition != none),
   title-y: 0.62in,
   seal: press-seal,
   title: [True Grace],
@@ -97,11 +107,7 @@
   accent: gold,
   label: gold,
   paper: rgb("#111A2E"),
-  epigraph: [
-    ’Tis the dawning of the light of glory. ’Tis the day-star risen in the
-    heart, that is a sure forerunner of that sun’s rising, which will bring on
-    an everlasting day.
-  ],
+  epigraph: epigraph,
   epigraph-source: [True Grace, Distinguished from the Experience of Devils],
 )
 

@@ -57,8 +57,10 @@ def SKIP_BLOCKS(root):
 
 EPUB = {"title": "True Grace, Distinguished from the Experience of Devils", "author": "Jonathan Edwards",
         "file": "true-grace-distinguished.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["true-grace-distinguished.typ"]
+        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "true-grace-distinguished-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["true-grace-distinguished.typ", "true-grace-distinguished-modern.typ"]
 
 # The TCP's four illegible places in True Grace (gaps 4-10 are in Sinners, not this edition).
 # No 1753 page image is free to use: each is read from the sense, the Leeds Works (1806, vol. 8,
