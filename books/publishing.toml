@@ -321,7 +321,7 @@ description = "Thomas Shepard of Cambridge, New England, on the fourth commandme
 note = "New author on the site: Thomas Shepard (1605-1649), pastor at Cambridge, Massachusetts. The text is the 1650 octavo, the EEBO-TCP transcription checked against its page images, with the 1649 first printing as the witness for misprints."
 
 ["samuel-rutherford/lex-rex"]
-ready = { date = "2026-12-18", commit = "a7c74545" }
+ready = { date = "2026-12-31", commit = "c3019979" }
 year = 1644
 description = "Samuel Rutherford's argument, in forty-four Questions, against the royalist claim that a king is above the law. He holds that government is from God and the law of nature, but that the king is made by the people and is bound to them by oath and covenant. His power is therefore limited, and subjects and the Estates may lawfully defend themselves by arms against the king's violence. Much of it answers a prelate who wrote for the king's absolute power.\n\nThe 1644 London printing."
 
@@ -360,7 +360,7 @@ ready = { date = "2026-12-18", commit = "a7c74545" }
 description = "Jan Hus on simony, the buying and selling of spiritual things, newly translated from his Czech: what heresy is, how pope, bishops, priests, monks and lords trade in holy things, and why what was freely received must be freely given."
 
 ["samuel-rutherford/lex-rex/modern"]
-ready = { date = "2026-12-18", commit = "a7c74545" }
+ready = { date = "2026-12-31", commit = "c3019979" }
 # the Modern English edition's own (the Classic's names the 1644 printing as transcribed); year as the book's
 description = "Samuel Rutherford's Lex, Rex in modern English: his argument, in forty-four Questions, that the king is under the law, made by the people and bound to them by covenant, and that subjects may lawfully defend themselves against a king's violence. Brought into today's words from the 1644 London printing."
 
@@ -466,6 +466,72 @@ paperback = false
 ready = { date = "2026-12-28", commit = "1655ebb9" }
 # Barmby's translation in modern English, corrected from the Latin
 description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
+
+["vincent-of-lerins/the-commonitory"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 434
+description = "Vincent of Lérins's reminder, written in 434, on how to tell the old faith from new error, in his own Latin, with three shorter works from the church in Gaul and Africa: Phoebadius of Agen against the Arians, the Recantation of the monk Leporius, and the African bishops' letter about him."
+paperback = false
+
+["vincent-of-lerins/the-commonitory/modern"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+description = "In 434 a monk on an island off the coast of Gaul wrote himself a reminder: how can a Christian tell the true faith from the novelties of the heretics, when they too quote Scripture? His rule became famous: hold what has been believed everywhere, always, by all. Three shorter works follow. Phoebadius, bishop of Agen, answers line by line the creed of 357 that forbade the church to speak of one substance. Leporius, a monk of Gaul, takes back his error about Christ in public. And the African bishops, Augustine among them, send him home with a letter. Newly translated from the Latin into plain modern English."
+
+["tertullian/the-apology"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 197
+description = "Tertullian's defense of the Christians, written at Carthage in 197 to the governors of the Roman empire, with two shorter defenses, The Testimony of the Soul and To Scapula, in his own Latin: the critical texts of 1919, 1890 and 1853, typed from the printed page."
+paperback = false
+
+["tertullian/the-apology/modern"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+description = "In 197 Christians could be put to death for the name alone. Tertullian of Carthage, trained in the law and gifted with the sharpest pen of the early church, wrote to the governors who judged them: What is our crime? He takes up the rumors one by one, turns them against the accusers, laughs at the gods, and shows what Christians believe, how they meet, pray and share, and why killing them only makes them more. Two shorter works follow: The Testimony of the Soul calls the pagan's own everyday words as a witness for God, and To Scapula warns a governor who has begun to persecute. Newly translated from the Latin into plain modern English."
+
+["cyprian/on-the-unity-of-the-church"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 251
+description = "Eleven treatises of Cyprian, bishop of Carthage, on conversion, the unity of the church, the lapsed, the Lord's Prayer, mortality, martyrdom, alms, patience and envy, in his own Latin: Hartel's critical text of 1868, typed from the printed page."
+paperback = false
+
+["cyprian/on-the-unity-of-the-church/modern"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+description = "Cyprian was bishop of Carthage for ten years, through persecution, schism and plague, and died a martyr in 258. These eleven short books begin with his own conversion and go on to a pastor's words to his people: why the church is one, what must become of those who gave way under persecution, what we ask for in the Lord's Prayer, how Christians face death in a time of plague, why they give to the poor, and how patience heals what envy destroys. Newly translated from the Latin into plain modern English."
+
+["augustine/confessions"]
+ready = { date = "2026-12-30", commit = "11757ed4" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 400
+description = "Augustine's Confessions in his own Latin, all thirteen books: Knöll's critical text of 1896, typed from the printed page and corrected from the manuscripts."
+paperback = false
+
+["augustine/confessions/modern"]
+ready = { date = "2026-12-30", commit = "11757ed4" }
+description = "Augustine tells God, and lets us hear, how God found him: the stolen pears, the years among the Manichaeans, his mother's tears, the garden at Milan. All thirteen books, newly translated from the Latin into plain modern English."
+
+["augustine/on-christian-doctrine"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 426
+description = "Augustine's four books on how to understand the Scriptures and how to teach them, in his own Latin: the Benedictines' text, typed from the printed page."
+paperback = false
+
+["augustine/on-christian-doctrine/modern"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+description = "How should we read the Bible, and how should we teach what we find there? Augustine's answer guided the church for a thousand years. Three books on understanding the Scriptures, whose whole aim is the love of God and neighbor; how to deal with unknown words, figures and doubtful places; and a fourth on speaking so that people understand, listen gladly, and obey. Newly translated from the Latin into plain modern English."
+
+["augustine/enchiridion-and-other-books-on-the-faith"]
+ready = { date = "2026-12-31", commit = "738dbd90" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 421
+description = "Six works in which Augustine teaches the faith simply, in his own Latin, typed from the printed page: the Enchiridion, On Catechizing Beginners, On Faith and the Creed, On Faith in Things Unseen, The Profit of Believing, and a sermon on the Creed."
+paperback = false
+
+["augustine/enchiridion-and-other-books-on-the-faith/modern"]
+ready = { date = "2026-12-31", commit = "738dbd90" }
+description = "Six works in which Augustine teaches the faith simply. The Enchiridion is the handbook a friend asked him for, the whole of the faith under faith, hope, and love. On Catechizing Beginners helps a tired deacon who thinks he teaches badly, and gives him two addresses to use. On Faith and the Creed explains the Creed line by line. On Faith in Things Unseen answers people who will believe only what they see. The Profit of Believing asks a friend to trust the church’s teaching before he understands it. The Sermon on the Creed takes people about to be baptized through its words. Newly translated from the Latin into plain modern English."
 
 ["augustine/writings-on-grace-1"]
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed

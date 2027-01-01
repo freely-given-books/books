@@ -1377,6 +1377,20 @@ pending = []
 note = "Differs from D-129 (three texts) in leaving out the old English. Level and method are D-131's. Gregory and Athanasius are not redone. The book says plainly how it was translated."
 
 [[decision]]
+id = "D-142"
+date = 2026-12-29
+by = "editor"
+scope = "augustine/confessions"
+edition = "modern"
+rule = "In the Confessions, Scripture is set in italics without quotation marks, with the reference in a note: Augustine weaves the verses into his own prayer, often several in a paragraph."
+source = "Vikunja #297, the editor 2026-12-29: '2 - italics'"
+doc = ""
+check = ""
+back_apply = "none"
+pending = []
+note = "The two homily books keep quotation marks."
+
+[[decision]]
 id = "D-143"
 date = 2026-12-30
 by = "editor"
