@@ -2,11 +2,11 @@
 
 | kind | count |
 | --- | --- |
-| case | 1402 |
-| punctuation | 989 |
-| spelling | 507 |
-| spacing | 494 |
-| emendation | 487 |
+| case | 1428 |
+| punctuation | 1001 |
+| spelling | 522 |
+| spacing | 497 |
+| emendation | 490 |
 | italic | 218 |
 | level | 182 |
 | gap | 3 |
@@ -341,10 +341,12 @@
 - [part-4.typ] Luk . → Luke
 - [part-4.typ] . & → ;
 - [part-4.typ] Pre - meditation → premeditation
+- [part-4.typ] some times → sometimes
 - [part-4.typ] found → found by
 - [part-4.typ] it self → itself
 - [part-4.typ] Mat . → Matt
 - [part-4.typ] Isa . → Isaiah
+- [part-4.typ] Eph . → Col
 - [part-4.typ] out - pouring → outpouring
 - [part-4.typ] our selves → ourselves
 - [part-4.typ] Jam . → Jas
@@ -354,6 +356,7 @@
 - [part-4.typ] Joh . → John
 - [part-4.typ] mark . → Mark
 - [part-4.typ] he → be
+- [part-4.typ] . Throughout → throughout
 - [part-4.typ] it self → itself
 - [part-4.typ] . & → and
 - [part-4.typ] . To → to
@@ -363,20 +366,21 @@
 - [part-4.typ] our selves → ourselves
 - [part-4.typ] some body → somebody
 - [part-4.typ] it self → itself
+- [part-4.typ] an → on
+- [part-4.typ] stead fastly → steadfastly
 - [part-4.typ] but → 
 - [part-4.typ] our selves → ourselves
 - [part-4.typ] Rom . → Romans
 - [part-4.typ] . Mentions → mentions
 - [part-4.typ] country men → countrymen
-- [part-4.typ] insomuch → inso much
 - [part-4.typ] over - much → overmuch
 - [part-4.typ] out - pouring → outpouring
 - [part-4.typ] a - while → awhile
 - [part-4.typ] act . → Acts
 - [part-4.typ] Isa . → Isaiah
-- [part-4.typ] & rottenness → androttenness
 - [part-4.typ] my self → myself
 - [part-4.typ] Jam . → Jas
+- [part-4.typ] law giver → lawgiver
 - [part-4.typ] our selves → ourselves
 - [part-4.typ] Lay - men → laymen
 - [part-4.typ] Tit . → Titus
@@ -394,7 +398,6 @@
 - [part-4.typ] it self → itself
 - [part-4.typ] it self → itself
 - [part-4.typ] Mat . → Matthew
-- [part-4.typ] streets & → streetsand
 - [part-4.typ] house - tops → housetops
 - [part-4.typ] Isa . → Isaiah
 - [part-4.typ] Psal . → Ps
@@ -734,6 +737,8 @@
 - [part-2.typ] . → :
 - [part-2.typ] . → :
 - [part-2.typ] . → 
+- [part-2.typ] ) → 
+- [part-2.typ] . → 
 - [part-2.typ] . → :
 - [part-2.typ] & → and
 - [part-2.typ] . → 
@@ -896,6 +901,7 @@
 - [part-3.typ] . → :
 - [part-3.typ] . → :
 - [part-3.typ] & → and
+- [part-3.typ] . → 
 - [part-3.typ] . → :
 - [part-3.typ] . → :
 - [part-3.typ] . → :
@@ -1040,10 +1046,13 @@
 - [part-4.typ] . → 
 - [part-4.typ] . → :
 - [part-4.typ] . → 
+- [part-4.typ] . → 
+- [part-4.typ] . → 
 - [part-4.typ] . → :
 - [part-4.typ] . → :
 - [part-4.typ] . → 
 - [part-4.typ] & → and
+- [part-4.typ] . → ,
 - [part-4.typ] & → and
 - [part-4.typ] & → and
 - [part-4.typ] & → and
@@ -1057,18 +1066,17 @@
 - [part-4.typ] & → and
 - [part-4.typ] . → :
 - [part-4.typ] & → and
-- [part-4.typ] . → 
-- [part-4.typ] . → :
-- [part-4.typ] . → 
-- [part-4.typ] . → :
-- [part-4.typ] . → 
-- [part-4.typ] . → :
-- [part-4.typ] . → :
 - [part-4.typ] . → 
 - [part-4.typ] . → :
 - [part-4.typ] . → 
 - [part-4.typ] . → :
 - [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
 - [part-4.typ] . → :
 - [part-4.typ] . → 
 - [part-4.typ] . → :
@@ -1096,6 +1104,7 @@
 - [part-4.typ] . → :
 - [part-4.typ] . → :
 - [part-4.typ] & → and
+- [part-4.typ] . → ,
 - [part-4.typ] & → and
 - [part-4.typ] . → 
 - [part-4.typ] . → :
@@ -1115,8 +1124,10 @@
 - [part-4.typ] . → 
 - [part-4.typ] . → :
 - [part-4.typ] & → and
+- [part-4.typ] — → .
 - [part-4.typ] & → and
 - [part-4.typ] & → and
+- [part-4.typ] . → 
 - [part-4.typ] & → and
 - [part-4.typ] & → and
 - [part-4.typ] & → and
@@ -1150,6 +1161,7 @@
 - [part-4.typ] & → and
 - [part-4.typ] & → and
 - [part-4.typ] & → and
+- [part-4.typ] ; → .
 - [part-4.typ] & → and
 - [part-4.typ] & → and
 - [part-4.typ] & → and
@@ -1159,6 +1171,7 @@
 - [part-4.typ] & → and
 - [part-4.typ] . → :
 - [part-4.typ] . → :
+- [part-4.typ] & → and
 - [part-4.typ] & → and
 - [part-4.typ] & → and
 - [part-4.typ] & → and
@@ -1202,10 +1215,12 @@
 - [part-4.typ] . → :
 - [part-4.typ] . → :
 - [part-4.typ] . → :
+- [part-4.typ] " → 
 - [part-4.typ] & → and
 - [part-4.typ] & → and
 - [part-4.typ] & → and
 - [part-4.typ] . → :
+- [part-4.typ] & → and
 - [part-4.typ] & → and
 - [part-4.typ] . → :
 - [part-4.typ] . → :
@@ -1504,21 +1519,22 @@
 
 - GOD → God (×822)
 - CHRIST → Christ (×189)
-- Spirit → spirit (×56)
+- Spirit → spirit (×57)
 - LORD → Lord (×26)
 - JESUS → Jesus (×24)
 - And → and (×21)
 - holy → Holy (×18)
 - Acts → acts (×17)
 - King → king (×15)
-- That → that (×12)
+- That → that (×13)
 - Of → of (×8)
 - Lay → lay (×7)
+- master → Master (×7)
 - A → a (×6)
-- master → Master (×6)
-- Father → father (×5)
+- Father → father (×6)
+- The → the (×6)
 - SPIRIT → Spirit (×5)
-- The → the (×5)
+- They → they (×5)
 - sun → Sun (×5)
 - Co → co (×4)
 - Lamb → lamb (×4)
@@ -1528,15 +1544,19 @@
 - Which → which (×4)
 - As → as (×3)
 - By → by (×3)
+- He → he (×3)
 - Lord → lord (×3)
 - SAVIOR → Savior (×3)
 - Whether → whether (×3)
 - fulfilling → Fulfilling (×3)
+- high → High (×3)
+- most → Most (×3)
 - Are → are (×2)
 - Ark's → ark's (×2)
 - Colonies → colonies (×2)
 - Core → core (×2)
 - God → god (×2)
+- Having → having (×2)
 - I → i (×2)
 - In → in (×2)
 - JEHOVAH → Jehovah (×2)
@@ -1548,17 +1568,18 @@
 - Skins → skins (×2)
 - Stiff → stiff (×2)
 - Their → their (×2)
+- Those → those (×2)
 - To → to (×2)
 - Vapors → vapors (×2)
 - With → with (×2)
 - am → AM (×2)
-- high → High (×2)
-- most → Most (×2)
 - old → Old (×2)
+- one → One (×2)
 - Acting → acting
 - An → an
 - Array → array
 - Ax → ax
+- Brethren → brethren
 - But → but
 - COMFORTER → Comforter
 - Ch → ch
@@ -1571,16 +1592,17 @@
 - Eternal → eternal
 - Example → example
 - Father's → father's
+- First → first
 - Four → four
 - Gentleman → gentleman
 - Glorious → glorious
 - Hard → hard
-- He → he
 - His → his
 - Hounds → hounds
 - Human → human
 - Illustration → illustration
 - Imprecation → imprecation
+- Impulses → impulses
 - Irr → irr
 - It → it
 - Lift → lift
@@ -1591,6 +1613,7 @@
 - Moth → moth
 - Much → much
 - My → my
+- Natural → natural
 - Peace → peace
 - Perhaps → perhaps
 - Physic → physic
@@ -1603,22 +1626,24 @@
 - Spitting → spitting
 - Supplications → supplications
 - Ten → ten
-- They → they
-- Those → those
-- Throughout → throughout
+- There → there
 - Vigor → vigor
 - Vipe → vipe
 - When → when
 - Who → who
 - Woman → woman
 - Worldly → worldly
+- and → And
 - but → But
+- for → For
 - highest → Highest
+- indeed → Indeed
 - lot → Lot
 - mark → Mark
 - martha → Martha
-- one → One
+- mighty → Mighty
 - red → Red
+- reformation → Reformation
 - sea → Sea
 - that → THAT
 - those → Those
@@ -1626,30 +1651,34 @@
 ## spelling
 
 - 'em → ’em (×144)
-- 'tis → ’tis (×108)
+- 'tis → ’tis (×107)
 - 'Tis → ’Tis (×58)
 - 'till → ’till (×40)
+- persons → persons' (×14)
 - chap → ch (×12)
-- persons → persons' (×11)
 - others → others' (×9)
-- apostles → apostles' (×7)
+- apostles → apostles' (×8)
 - churches → church's (×7)
 - it's → its (×7)
+- least → lest (×4)
 - v → vv (×4)
 - apostles → apostle's (×3)
+- strait → straight (×3)
 - won't → wont (×3)
 - Christ’s → Christ's (×2)
 - Psal → Ps (×2)
 - goats → goats' (×2)
-- least → lest (×2)
+- hallow → halloo (×2)
+- ministers → ministers' (×2)
 - others → other's (×2)
+- person's → persons' (×2)
 - prophecy → prophesy (×2)
 - saints → saints' (×2)
 - set → sit (×2)
 - sinners → sinners' (×2)
-- strait → straight (×2)
 - tho'ts → thoughts (×2)
 - 'Till → ’Till
+- 'tis → ’Tis
 - 'waked → waked
 - 25 → 25th
 - 90 → 90th
@@ -1674,12 +1703,14 @@
 - asses → ass's
 - badgers → badgers'
 - bare → bear
+- battle → battle)
 - behoves → behooves
 - body → anybody
 - born → borne
 - bring → brings
 - burn't → burnt
 - come → came
+- complements → compliments
 - concerns → concern
 - crys → cries
 - dont → don't
@@ -1687,6 +1718,7 @@
 - enemies → enemies'
 - fathers → teachers
 - gate → gait
+- groundlesly → groundlessly
 - habitual → habitable
 - ha’nt → han't
 - hearers → hearers'
@@ -1694,13 +1726,12 @@
 - humane → human
 - loose → lose
 - marvellously → marvelously
-- ministers → ministers'
+- oar → ore
 - opposes → oppresses
-- originally → originaly
+- ought → aught
 - parents → parents'
 - peoples → people's
 - persecution → persecution.
-- person's → persons'
 - prescribed → subscribed
 - princes → prince's
 - prophesyed → prophesied

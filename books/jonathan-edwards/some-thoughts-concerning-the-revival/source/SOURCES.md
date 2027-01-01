@@ -21,6 +21,7 @@ mistake shared by both readings was found.
 
 **The print's errata** (p. 378) are applied in the reading text (each listed in `errata.md`); the as-printed layer keeps the print. One of them is itself
 misprinted: for p. 82, line 21 it has "do this" where the sentence needs "do his" ("Satan will do his utmost endeavor").
+Twelve more slips of the print, nine of them wrong Scripture references, are corrected in the same way and listed there with their pages.
 
 **Italics:** where the print has a name in italics and its possessive *'s* in roman (22 places: "*Ezekiel*'s"), the
 transcription has the whole word in italics, and the edition follows the transcription.

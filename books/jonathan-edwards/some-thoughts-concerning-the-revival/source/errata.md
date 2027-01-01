@@ -38,3 +38,25 @@ order of the book.
 
 One erratum is itself misprinted: for p. 82, line 21 the list has "do this" where the sentence needs "do his"
 ("Satan will do his utmost endeavor").
+
+# Slips of the print that its own list does not name
+
+Found in reading the edition through, and corrected in the reading text in the same way. Each was seen on the page of 1742.
+
+| p. | as printed | corrected | why |
+| --- | --- | --- | --- |
+| 41 | 2 Tim. 6. 4, 5 | 1 Tim 6:4, 5 | 2 Timothy has four chapters; the words are in 1 Timothy |
+| 102 | [Isaiah] Chap. 18. 19. | ch. 41:18, 19 | "I will open rivers in high places" |
+| 102 | Isai. 24. 19. | Isaiah 24:16 | "From the uttermost part of the earth have we heard songs" |
+| 112 | Deut. 32. 20, 21, 22, 23. | Num 32:20, 21, 22, 23 | Moses to the tribes of Reuben and Gad |
+| 154 | [Isaiah 40] Ver. 2. | v. 3 | "The voice of him that crieth in the wilderness"; verse 2 has just been quoted |
+| 159 | Peformances | performances | |
+| 178 | [Zechariah 9] (Ver. 20.) | (v. 10) | the chapter has 17 verses; the universal kingdom is in verse 10 |
+| 182 | rejoycing iu God | rejoicing in God | |
+| 249 | Eph. 4. 5. | Col 4:5 | "walk in wisdom, towards them that are without" |
+| 253 | 1 Cor. 3. 11. 2. | 1 Cor 3:1, 2 | milk, and not meat |
+| 315 | viz. “What I am going to do, will be for the dishonor of Christ and religion: | the quotation mark left out | it is never closed |
+| 331 | Matth. 5. 9. | Matt 5:5 | the meek shall inherit the earth |
+
+Left as printed: p. 254, Mark 4:33 "as they were able to *bear* it", where the King James Bible has "to *hear* it". Edwards quotes the verse
+for what the disciples could not yet bear, so the word may be his own and not the printer's.
