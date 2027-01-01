@@ -54,7 +54,7 @@ have not been crushed"; "like the fire, and the hammer that breaks the rock in p
 | affectedly and industriously | deliberately and diligently |
 | convenient (fitting); "a convenient opportunity" | fitting; kept |
 | peculiar, in a peculiar manner | special(ly), in a special manner; distinctive |
-| intercourse; interviews | dealings; conversations |
+| intercourse; interviews | dealings; encounters |
 | entertain, entertainment (ministers) | receive, welcome; reception |
 | improve, improvement (time, a ministry); (of a doctrine); others' improvement | use; use; employment |
 | maintenance | financial support |
@@ -73,7 +73,7 @@ have not been crushed"; "like the fire, and the hammer that breaks the rock in p
 | temper | disposition |
 | engage (to care) | oblige |
 | notes (of piety) | marks |
-| discoveries | revelations |
+| discoveries | manifestations |
 | uses of examination (the sermon's "uses") | applications for self-examination |
 | try, rules of trial | test, rules of testing; a cause or a life "tried" by a judge, "a state of trial" stay |
 | interest in Christ | share in Christ |
@@ -84,7 +84,8 @@ have not been crushed"; "like the fire, and the hammer that breaks the rock in p
 | abortive | come to nothing |
 | amiable | lovely |
 | levity and extravagance | frivolity and wild excess |
-| obnoxious (exposed to ill will) | hated |
+| obnoxious (exposed to ill will) | the object of so much ill will |
+| charity (the grace) | love |
 | quick and dead | the living and the dead |
 | painfulness | great pains |
 | government (family) | government in the home |
