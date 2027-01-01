@@ -2,8 +2,8 @@
 
 | kind | count |
 | --- | --- |
-| case | 342 |
-| spelling | 166 |
+| case | 343 |
+| spelling | 168 |
 | emendation | 109 |
 | spacing | 81 |
 | punctuation | 69 |
@@ -212,8 +212,8 @@
 - GOD → God (×152)
 - CHRIST → Christ (×53)
 - JESUS → Jesus (×13)
-- Damned → damned (×4)
 - Father → father (×4)
+- Damned → damned (×3)
 - Demonstrations → demonstrations (×3)
 - Science → science (×3)
 - And → and (×2)
@@ -224,6 +224,7 @@
 - Kings → kings (×2)
 - Mark → mark (×2)
 - Property → property (×2)
+- S → s (×2)
 - Speechless → speechless (×2)
 - That → that (×2)
 - A → a
@@ -288,6 +289,7 @@
 - Objector → objector
 - Offices → offices
 - Palaces → palaces
+- Partaking → partaking
 - Peace → peace
 - Plains → plains
 - Plants → plants
@@ -299,7 +301,6 @@
 - Providences → providences
 - Rebel → rebel
 - Reproof → reproof
-- S → s
 - Scribes → scribes
 - Sinner's → sinner's
 - Stars → stars
@@ -402,11 +403,13 @@
 - prevent → pervert
 - publick → public
 - rejoycing → rejoicing
+- sinners → sinner's
 - stopp'd → stopped
 - suns → sun's
 - supream → supreme
 - surprize → surprise
 - that → than
+- then → than
 - this → this,
 - unrestrain'd → unrestrained
 - with → which
