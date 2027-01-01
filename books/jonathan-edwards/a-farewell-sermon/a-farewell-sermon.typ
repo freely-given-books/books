@@ -45,5 +45,8 @@
 // the outline: every level full width, each numbered point marked by its level
 #show: outline-marks
 
+// the right-hand running heads: the sermon's own title would repeat the book's, so its text stands there
+#metadata[The Preface] <short>
 #include "chapters/typ/preface.typ"
+#metadata[2 Corinthians 1:14] <short>
 #include "chapters/typ/sermon.typ"

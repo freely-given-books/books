@@ -2,12 +2,12 @@
 
 | kind | count |
 | --- | --- |
-| case | 93 |
-| punctuation | 65 |
+| case | 101 |
+| punctuation | 66 |
 | level | 60 |
-| emendation | 45 |
+| emendation | 46 |
 | spacing | 18 |
-| spelling | 13 |
+| spelling | 15 |
 | italic | 5 |
 | heading | 4 |
 | skipped | 1 |
@@ -48,6 +48,7 @@
 - [sermon.typ] your - selves → yourselves
 - [sermon.typ] . Iv . → 4:
 - [sermon.typ] my self → myself
+- [sermon.typ] in as much → inasmuch
 - [sermon.typ] . Vi . → 6:
 - [sermon.typ] your selves → yourselves
 - [sermon.typ] my self → myself
@@ -83,6 +84,7 @@
 - [sermon.typ] & → and
 - [sermon.typ] . → :
 - [sermon.typ] . → ;
+- [sermon.typ] & → and
 - [sermon.typ] . → 
 - [sermon.typ] . → 33:
 - [sermon.typ] . → ;
@@ -138,19 +140,27 @@
 - Spirit → spirit (×10)
 - CLARK → Clark (×6)
 - Father → father (×4)
-- Master → master (×4)
+- Master → master (×3)
 - Farewell → farewell (×2)
 - Shepherd → shepherd (×2)
 - Them → them (×2)
+- christless → Christless (×2)
 - A → a
 - Comprehension → comprehension
 - DODDRIDGE → Doddridge
+- Discipline → discipline
 - Extravagance → extravagance
+- Having → having
+- Indulge → indulge
 - JESUS → Jesus
 - LORD → Lord
 - Lead → lead
+- Live → live
+- Remembering → remembering
+- Sometimes → sometimes
 - Son → son
 - That → that
+- Though → though
 - To → to
 - WATTS → Watts
 - WATTS'S → Watts's
@@ -183,8 +193,10 @@
 - chap → ch
 - contention → contentions
 - contentions → contention
+- intrusted → entrusted
 - others → other's
 - others → others'
+- pretence → pretense
 - souls → souls'
 - whither → whether
 
