@@ -1,0 +1,24 @@
+# Release record of On Lying and Other Books on the Christian Life: what this edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, augustine/on-lying-and-other-books/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Augustine's works on lying, manual work, patience and care for the dead, with our own English translation: the Latin of the Vienna critical edition (1900), typed from the printed page, and a new translation into modern English checked against it, with notes."
+
+[[source]]
+file = "source/de-mendacio-et-alia-1900.thml.xml"
+description = "Our transcription (CC0) of De mendacio, Contra mendacium, De opere monachorum, De patientia and De cura pro mortuis gerenda, ed. Zycha, CSEL 41 (Vienna, 1900). Method and list: source/SOURCES.md"
+url = "https://archive.org/details/sanctiavreliavg01zychgoog"
+sha256 = "c16998845b7578fb5bbcae042149f5b976b0d0b1fe5fe1b7879e1aef5510457f"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The Benedictines' text in Migne, Patrologia Latina 40 (Paris, 1845), compared by machine word by word"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_40"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (augustine/on-lying-and-other-books/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+summary = "Our English translation of Augustine's works on lying, manual work, patience and care for the dead, made from the Latin of the Vienna critical edition (1900) and checked against it section by section, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"
