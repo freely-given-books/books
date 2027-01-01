@@ -1,0 +1,16 @@
+p {
+  text-indent: 0;
+  margin-top: 0.6em;
+  margin-bottom: 0.6em;
+}
+
+/* Owen's argument under each chapter's title: a line's space before the first paragraph */
+p.inset.summary {
+  margin-bottom: 1.6em;
+}
+
+/* the section numbers of the 1657 margin, at the head of their paragraphs (D-140) */
+span.secmark { color: #595959; font-size: 0.75em; font-style: normal; }
+
+/* lists as the print sets them: their printed numbers, no bullet beside them */
+ul { list-style: none; }

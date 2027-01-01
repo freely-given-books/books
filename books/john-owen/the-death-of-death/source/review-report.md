@@ -2,12 +2,13 @@
 
 | kind | count |
 | --- | --- |
-| spacing | 2565 |
-| emendation | 2178 |
-| punctuation | 630 |
+| spacing | 2562 |
+| emendation | 2173 |
+| punctuation | 631 |
 | spelling | 289 |
 | grammar | 45 |
 | list | 22 |
+| note | 17 |
 | italic | 7 |
 | case | 1 |
 | split | 1 |
@@ -20,8 +21,6 @@
 
 - [epistle-dedicatory.typ] tendered → tendered for and
 - [epistle-dedicatory.typ] and for → 
-- [to-the-reader.typ note] page 153 of → below in
-- [to-the-reader.typ note] so → to
 - [to-the-reader.typ note] ver → v
 - [to-the-reader.typ] . ix . → 9:
 - [to-the-reader.typ] . ix . → 9:
@@ -468,9 +467,6 @@
 - [book-2/chapter-01.typ] and → 
 - [book-2/chapter-01.typ] . v . → 5:
 - [book-2/chapter-01.typ] . viii . → 8:
-- [book-2/chapter-02.typ note] the → the author’s
-- [book-2/chapter-02.typ note] by the author at the end of this volume , → 
-- [book-2/chapter-02.typ note] Justitiâ → Justitiâ” (in volume 10 of his Works)
 - [book-2/chapter-02.typ] xvii → 17
 - [book-2/chapter-02.typ] . i . → 1:
 - [book-2/chapter-02.typ] ii → 2
@@ -619,10 +615,6 @@
 - [book-2/chapter-03.typ] x → 10
 - [book-2/chapter-03.typ] this → the
 - [book-2/chapter-03.typ] for → 
-- [book-2/chapter-04.typ note] ii → 2 and ch
-- [book-2/chapter-04.typ note] and chap . iv . → 4
-- [book-2/chapter-04.typ note] iii → 3
-- [book-2/chapter-04.typ note] . v . → 5:
 - [book-2/chapter-04.typ] to → of
 - [book-2/chapter-04.typ] wise → ways
 - [book-2/chapter-04.typ] . liii . → 53:
@@ -957,6 +949,7 @@
 - [book-3/chapter-07.typ] . iii . → 3:
 - [book-3/chapter-07.typ] . viii . → 8:
 - [book-3/chapter-07.typ] . viii . → 8:
+- [book-3/chapter-08.typ] g → q
 - [book-3/chapter-08.typ] but → and
 - [book-3/chapter-08.typ] . ix . → 9:
 - [book-3/chapter-08.typ] xiii → 13
@@ -1193,6 +1186,7 @@
 - [book-4/chapter-01.typ] . ix . → 9:
 - [book-4/chapter-01.typ] . i . → 1:
 - [book-4/chapter-01.typ] xiii → 13
+- [book-4/chapter-01.typ] 28 → 39
 - [book-4/chapter-01.typ] . xxviii . → 28:
 - [book-4/chapter-01.typ] xvi → 16
 - [book-4/chapter-01.typ] in → 
@@ -1530,7 +1524,7 @@
 - [book-4/chapter-04.typ] . ix . → 9:
 - [book-4/chapter-04.typ] hath done → doth
 - [book-4/chapter-04.typ] hath pleased → pleaseth in heaven and earth
-- [book-4/chapter-04.typ] . cxv . → 115:
+- [book-4/chapter-04.typ] . cxv . 3 → 135:6
 - [book-4/chapter-04.typ] army → host
 - [book-4/chapter-04.typ] . iv . → 4:
 - [book-4/chapter-04.typ] xi → 11
@@ -1720,7 +1714,8 @@
 - [book-4/chapter-06.typ] in → to
 - [book-4/chapter-06.typ] the → the two
 - [book-4/chapter-06.typ] two → 
-- [book-4/chapter-06.typ] . xii . 6 , xviii . → 12:1; 18:
+- [book-4/chapter-06.typ] . xii . → 12:
+- [book-4/chapter-06.typ] xviii → 18
 - [book-4/chapter-06.typ] cxix → 119
 - [book-4/chapter-06.typ] 4 → 40
 - [book-4/chapter-06.typ] . xiv . → 14:
@@ -1818,6 +1813,7 @@
 - [book-4/chapter-06.typ] . xlv . → 45:
 - [book-4/chapter-06.typ] xvii → 17
 - [book-4/chapter-06.typ] i → 1
+- [book-4/chapter-06.typ] 19 → 9
 - [book-4/chapter-06.typ] . i . → 1:
 - [book-4/chapter-06.typ] . xix . → 19:
 - [book-4/chapter-06.typ] xiv → 14
@@ -2066,7 +2062,7 @@
 - [book-4/chapter-07.typ] their → that
 - [book-4/chapter-07.typ] them → them by name
 - [book-4/chapter-07.typ] iii → 3
-- [book-4/chapter-07.typ] . l . → 50:
+- [book-4/chapter-07.typ] . l . 11 → 50:10
 - [book-4/chapter-07.typ] v → 5
 - [book-4/chapter-07.typ] too → too too
 - [book-4/chapter-07.typ] . viii . → 8:
@@ -2346,7 +2342,6 @@
 - [book-2/chapter-01.typ] . → :
 - [book-2/chapter-01.typ] , → 
 - [book-2/chapter-01.typ] , → , it
-- [book-2/chapter-02.typ note] ” → 
 - [book-2/chapter-02.typ] . → :
 - [book-2/chapter-02.typ] . → :
 - [book-2/chapter-02.typ] . → :
@@ -2383,7 +2378,6 @@
 - [book-2/chapter-03.typ] , → , (
 - [book-2/chapter-03.typ] . → :
 - [book-2/chapter-03.typ] . → :
-- [book-2/chapter-04.typ note] . → :
 - [book-2/chapter-04.typ] . → :
 - [book-2/chapter-04.typ] . → :
 - [book-2/chapter-04.typ] . → :
@@ -2423,6 +2417,7 @@
 - [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → 
+- [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → :
 - [book-3/chapter-04.typ] . → :
@@ -2667,6 +2662,8 @@
 - [book-4/chapter-06.typ] . → :
 - [book-4/chapter-06.typ] , → ;
 - [book-4/chapter-06.typ] . → :
+- [book-4/chapter-06.typ] , → ;
+- [book-4/chapter-06.typ] . → :
 - [book-4/chapter-06.typ] . → :
 - [book-4/chapter-06.typ] , → , that
 - [book-4/chapter-06.typ] , → ;
@@ -2862,7 +2859,7 @@
 
 ## spelling
 
-- chap → ch (×73)
+- chap → ch (×72)
 - James → Jas (×6)
 - those → these (×6)
 - to → unto (×6)
@@ -2979,6 +2976,7 @@
 - sakes → sake
 - servant → servants
 - shoulder → shoulders
+- shred → sherd
 - sinners → sins
 - soles → sole
 - sometime → sometimes

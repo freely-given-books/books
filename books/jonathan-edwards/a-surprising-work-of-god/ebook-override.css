@@ -1,0 +1,15 @@
+p {
+  text-indent: 0;
+  margin-top: 0.6em;
+  margin-bottom: 0.6em;
+}
+
+/* a part page's descriptive lines (volume.toml part_notes): the work's own title-page lines, under its title */
+.part-note {
+  margin: 2em 8% 0;
+  text-align: center;
+  font-size: 0.9em;
+  line-height: 1.4;
+}
+.part-note p { text-indent: 0; margin: 0.8em 0; }
+.part-note .epigraph { margin-top: 1.6em; }

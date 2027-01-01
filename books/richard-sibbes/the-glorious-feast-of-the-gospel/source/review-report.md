@@ -7,15 +7,15 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 2289 |
+| punctuation | 2288 |
 | case | 1761 |
-| spelling | 1689 |
-| emendation | 805 |
+| spelling | 1688 |
+| emendation | 807 |
 | italic | 583 |
 | note | 385 |
 | spacing | 183 |
 | split | 67 |
-| grammar | 51 |
+| grammar | 49 |
 | merge | 29 |
 | list | 22 |
 | quotation | 15 |
@@ -473,6 +473,8 @@
 - [chapter4.typ] us → us,' Rom 5:10
 - [chapter4.typ] judgement . Now → judgment! Note,
 - [chapter4.typ] ; nay → . Nay,
+- [chapter4.typ] overcome → overcome. Christ,
+- [chapter4.typ] : Christ → ,
 - [chapter4.typ] it self → itself
 - [chapter4.typ] Now → Use 1. Now
 - [chapter4.typ] it self → itself
@@ -911,7 +913,6 @@
 - disgest → digest (×2)
 - exprest → expressed (×2)
 - inrageth → enrageth (×2)
-- inuiteth → inviteth (×2)
 - joyneth → joineth (×2)
 - lyeth → lieth (×2)
 - prest → pressed (×2)
@@ -1974,7 +1975,6 @@
 - [chapter4.typ] ; → ,
 - [chapter4.typ] , → .
 - [chapter4.typ] ; → .
-- [chapter4.typ] : → .
 - [chapter4.typ] , → .
 - [chapter4.typ] : → .
 - [chapter4.typ] ; → .
@@ -4350,7 +4350,6 @@
 - others → others,
 - ought → ought,
 - over → ever
-- overcome → overcome,
 - past → passed
 - peace → 'peace
 - peece → piece

@@ -76,6 +76,24 @@
 
 #let plain-par(body) = par(first-line-indent: (amount: 12pt, all: true), fresh + body)
 
+// an ordinal point: its grey mark, then the count at its level moved on
+#let marked-point(lv, k, word, body, num) = {
+  show regex("^(?i:" + word + ")"): it => if lv == 0 { smallcaps(it) } else { it }
+  spaced(lv, par(first-line-indent: (amount: 12pt, all: true),
+    [#box(text(fill: luma(90), context mark-text(lv, num(counts.get()))))<omark>] + h(0.35em) + body))
+  counts.update(c => {
+    let n = num(c)
+    let out = c
+    out.at(k) = n
+    for j in range(k + 1, 5) { out.at(j) = 0 }
+    out
+  })
+}
+#let lastly-point(lv, k, body) = {
+  let word = lead-text(body).trim().match(regex("^(\\w+)")).captures.at(0)
+  marked-point(lv, k, word, body, c => c.at(k) + 1)
+}
+
 // One paragraph's body; `level` from its set-in distance, or none for a top-level paragraph.
 //   an ordinal word: a grey mark before it naming the level (the top level's word in small caps);
 //   a figure: at a set-in level, a plain 1. restyled to the level's shape (Watson's figures);
@@ -110,16 +128,10 @@
   let lv = if level == none { 0 } else { level }
   let k = calc.min(lv, 4)
   let num = c => if key == "lastly" { c.at(k) + 1 } else { ORDINALS.at(key) }
-  show regex("^(?i:" + word + ")"): it => if lv == 0 { smallcaps(it) } else { it }
-  spaced(lv, par(first-line-indent: (amount: 12pt, all: true),
-    [#box(text(fill: luma(90), context mark-text(lv, num(counts.get()))))<omark>] + h(0.35em) + body))
-  counts.update(c => {
-    let n = if key == "lastly" { c.at(k) + 1 } else { ORDINALS.at(key) }
-    let out = c
-    out.at(k) = n
-    for j in range(k + 1, 5) { out.at(j) = 0 }
-    out
-  })
+  // a "Lastly" with no point counted before it at its level closes a run the print does not
+  // number (Owen's A Day of Sacred Rest I §6, after §§ 2-6): no mark, never "1." (colophon 0.79.0)
+  if key == "lastly" { return context if counts.get().at(k) == 0 { plain-par(body) } else { lastly-point(lv, k, body) } }
+  marked-point(lv, k, word, body, num)
 }
 
 #let outline-marks(doc) = {

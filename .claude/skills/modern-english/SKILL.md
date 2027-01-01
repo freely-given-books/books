@@ -30,10 +30,17 @@ at the top, and one Vikunja task per question.
 
 ## How to run a book
 
-Run each book as **one background coordinator subagent** (general-purpose, opus). It spawns its own
-drafters and readers, and the main session stays small. Brief it with this skill, the paths, and anything
-the editor has said about this book. A book of 80,000 to 100,000 words takes about 2 to 3 hours of agents.
-Everything below is the coordinator's job, in order. Each stage has a **gate**: do not go on until it passes.
+Run each book as **one worker per stage** (the editor, 2026-12-05), not one long coordinator: about
+100–120 tool calls or 150k context per worker, briefed from `.claude/skills/BRIEF-TEMPLATE.md` with this
+skill, the paths, and anything the editor has said about this book. Each worker ends by refreshing
+`work/<book>-modern/STATE.md` and making a checkpoint commit; the main session then starts a fresh worker for
+the next stage, and runs one book at a time. Workers spawn their own drafters and readers (slices of about
+7–9k words). A book of 80,000 to 100,000 words takes about 2 to 3 hours of agents. The stages below are
+`PROCESS.md` stages 7 and 8, in order. Each stage has a **gate**: do not go on until it passes.
+
+First step of every stage: `git fetch` and bring the latest Classic branch in (rebase only while the branch
+is unpushed; after that `git merge origin/<classic-branch>`, never a force-push), then check that
+`git diff HEAD origin/<classic-branch> -- books/<author>/<book>/chapters/typ` is empty.
 
 Work files go in `~/Projects/fgbooks/work/<book>-modern/`, never in /tmp. Use a worktree from the newest
 branch that carries the latest rules (`git worktree add ../wt-<book>-modern -b <book>-modern origin/<base>`,
@@ -112,31 +119,49 @@ a misprint; when one is fixed, say so.
 
 **Gate:** every row answered; fixes applied.
 
-### 6. Meaning audit: two passes, coverage proven
+### 6. Review: one sample read, the GPU proofread (the editor, 2026-12-02)
 
-1. `assign.py PAIRS AUDIT_DIR/readers` writes pass A; `assign.py ... --pass B` writes pass B, offset by
-   half a run.
-2. Pass A readers are opus/high and pass B readers sonnet/high, each at most 10,000 words, all with
-   `references/reader-brief.md`.
-3. For each reader run `coverage.py PAIRS <reader>.ids <reader>.tsv <reader>-ledger.tsv`: a verdict for every
-   paragraph and a clause ledger that covers it. **A reader that fails is redone.** Time is not the test.
-4. Settle every finding: accept, adjust, or reject with a reason. Put the corrections in
-   `<book>-audit-edits.py`, each edit with a comment saying why. Where two readers disagree, read the Classic
-   yourself.
-5. **Review the edits:** sonnet/high on the edit script's diff (`check-prompts.md` §6).
-6. Plural marks: `plurals.py BOOK_DIR` lists every unmarked you/your in a paragraph that carries a you⁺;
-   settle each against the Classic (ye / you to a group, or thou / a polite singular you) and mark the plurals
-   (`--write` marks them all, only for a book whose plural-address paragraphs speak to the group throughout).
-   Run it again after any edit script.
+This replaced the two-pass audit and the independent assessment. On The Bruised Reed and The Resurrection of
+the Dead, once the targeted checks were in, each later pass found only one or two small faults, and a full
+read cost ~470k Claude tokens. Budget about 100k Claude tokens for this stage.
 
-### 7. Independent assessment (fable or opus, xhigh)
+1. **Sample read (one opus agent, ~90k tokens):** `sample-rank.py CLASSIC_DIR MODERN_DIR MEANING.jsonl
+   SPLITS.tsv OUT_DIR [seed]` scores every pair (length change, Scripture density, sentence splits,
+   fragment suspects, GPU flags, length) and writes `sample.md`: the top 15% of words by score plus a random
+   5% of the rest (seed printed). Pass an empty file for MEANING.jsonl if the GPU check was not run. Give one
+   agent `sample.md` alone and the faults to report (`references/check-prompts.md` lists them); it returns
+   findings as text (subagents may not write report files). Settle each against the Classic. A "First" or a
+   number that completes a numbered list is the editor's rule, not an addition. Record the seed and counts
+   in REPORT.md. If the sample finds more than a handful of real faults, ask the editor before reading more,
+   with a token estimate.
+2. **GPU proofread** (local 3090, one job at a time): `local-tools/local_proof.py MODERN_DIR OUT.jsonl
+   --model qwen3.8:27b --think --focus --chunk 100 --book "..."`. Settle each flag. Flags like "TheThe" or
+   "ItMan's" are footnote markers it stripped, not faults.
+3. **GPU meaning check (optional):** `gpu-meaning.py CLASSIC_DIR MODERN_DIR OUT.jsonl` (qwen3.8:27b, ~2 h for
+   45k words). Settle only `"confidence": "high"` flags: on the Resurrection that kept both real faults
+   and cut the settling to a quarter. Long-paragraph flags are often window artifacts; check them against
+   the whole paragraph.
+4. **Split sentences (one opus agent, ~90k tokens with the Scripture rows):** if stage 5's split-point
+   verdicts are not complete (Codex left them half done on the Resurrection), give one reader the pairs where
+   the Modern has MORE sentences than the Classic and which are not in the sample, plus `audit-scripture.py`'s
+   rows. Joined sentences are low risk. On the Resurrection this found 4 real faults in 9,000 words (a
+   speaker change lost, "for" dropped twice, a broken-off clause), the best rate of any pass. Also look for
+   Scripture the Classic sets in italics that the Modern leaves unquoted.
+5. **Plural marks:** `plurals.py BOOK_DIR` lists every unmarked you/your in a paragraph that carries a you⁺;
+   settle each against the Classic (ye / you to a group, or thou / a polite singular you).
+6. A full read (the old two-pass audit, `assign.py` + `coverage.py` + `references/reader-brief.md`) or the
+   independent assessment (`references/assessment-prompt-example.md`) runs only when the editor says yes to
+   a cost estimate.
 
-Use a fresh agent from `references/assessment-prompt-example.md`, which must not open the audit. Its readers
-work as in stage 6, with `coverage.py`, so the coverage is proven. It writes `assessment.md` (coverage, a
-score out of 10, a verdict, findings) and `corrections.tsv`.
+**Gate:** every sample finding and every proofread flag settled; fixes applied; `plurals.py` settled.
 
-Apply its corrections in the wording closest to the author, not the reviewer's paraphrase, and run the
-review of edits on them. The order matters when re-running: audit edits first, then the assessment's.
+### 7. Who drafts
+
+The editor picks per book: opus workers as below, or **Codex** when Claude tokens are tight
+(2026-12-02: The Bruised Reed and The Resurrection of the Dead). A Codex brief is in
+`~/Projects/fgbooks/work/resurrection-of-the-dead-modern/CODEX-BRIEF.md`: stages 1–5 and 8, the editor's
+standing decisions, and the cheap checks before its report. Claude then vets and applies Codex's proposed
+corrections, and runs stage 6. Codex may not reach GitHub or Nextcloud: Claude commits, pushes and copies.
 
 ### 8. Build, page, hand over
 
@@ -148,11 +173,11 @@ review of edits on them. The order matters when re-running: audit edits first, t
    - page fit: no chapter ends on 1 to 4 lines, and no note is set off its page. `pagefit.py` tightens
      tracking on a chapter.
 3. Make the side-by-side page: `side_by_side.py BOOK_DIR TITLE OUT.html NOTES.html`. NOTES has the editor's
-   questions at the top, each with the passage. Copy it and the drafts to Nextcloud (see the
-   `review-locations` memory).
+   questions at the top, each with the passage (each also a Vikunja card, step 5). Copy it and the drafts
+   to Nextcloud `drafts/<book>/` (`PROCESS.md` stage 5).
 4. Commit with explicit paths. **Never `git add -A books` after a build**: it picks up regenerated
-   `.cover-ground.png` files. Push and open the PR, with a body like
-   `work/precious-remedies-modern/pr-body.md`.
+   `.cover-ground.png` files. Push and open the PR, its body from `.github/pull_request_template.md`
+   (questions as card links only).
 5. Vikunja: one stand-alone task per editor question, made with `card()`. It gives where, the texts, the
    question, numbered options, your recommendation and what happens next. Add a note on the book's queue
    task.
@@ -197,13 +222,15 @@ gives the second reading, and opus or fable drafts and judges. Pass `model` and 
 | Script | Does |
 |---|---|
 | `slice.py`, `join.py` | slices in book order (long chapters cut at headings) and back, by `plan.json` |
-| `check.py` | one slice or book: paragraph and mark counts, references, notes, length, archaic forms (VERSE=1 for verse) |
+| `check.py` | one slice or book: paragraph and mark counts, references, notes, length, archaic forms, lost conclusions (Therefore/Hence → "So", rules §3.10) (VERSE=1 for verse) |
 | `harmonize.py` | LORD, Holy Spirit, quotes, headings after the join |
 | `audit-pairs.py` | `pairs.jsonl` + `pairs-<file>.md`, in book order |
 | `lint.py` | whole-book mechanical checks |
 | `renderings.py` | one verse or opener rendered several ways (within one book, or across books with several PAIRS) |
 | `ff-scan.py` | false-friend hits with the Classic paragraph (`references/false-friends.tsv`) |
 | `split-points.py` | rebuilt paragraphs for the grammar and referent checks |
+| `sample-rank.py` | the risk-ranked sample for the stage 6 read (top 15% + random 5%) |
+| `gpu-meaning.py` | optional meaning check on the local GPU (Ollama qwen3.8:27b), flags only |
 | `audit-negation.py`, `audit-negflag.py`, `audit-negshow.py` | negation and limiter differences, and showing them |
 | `audit-terms.py`, `audit-show.py` | technical terms that must survive (not false friends) |
 | `audit-scripture.py`, `bsb.py` | quotations against the BSB; verse lookup |

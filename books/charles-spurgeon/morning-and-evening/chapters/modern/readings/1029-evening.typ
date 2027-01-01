@@ -1,0 +1,9 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[October 29 ◆ Evening][October 29]
+
+#text-line[#emph[“But their eyes were kept from recognizing Him.”]]
+
+#text-ref[Luke 24:16]
+
+The disciples ought to have known Jesus; they had heard His voice so often, and gazed on that marred face so frequently, that it is a wonder they did not recognize Him. Yet is it not so with you also? You have not seen Jesus lately. You have been to His table, and you have not met Him there. You are in a dark trouble this evening, and though He plainly says, “It is I; do not be afraid,” yet you cannot discern Him. Alas! our eyes are kept from recognizing Him. We know His voice; we have looked into His face; we have leaned our head on His breast; and yet, though Christ is very near us, we are saying, “If only I knew where to find Him!” We should recognize Jesus, for we have the Scriptures to reflect His image; and yet how possible it is for us to open that precious book and have no glimpse of the Well-beloved! Dear child of God, are you in that state? Jesus feeds among the lilies of the word, and you walk among those lilies, and yet you do not see Him. He is accustomed to walk through the glades of Scripture, and to commune with His people, as the Father did with Adam in the cool of the day; and yet you are in the garden of Scripture, but cannot see Him, though He is always there. And why do we not see Him? It must be ascribed in our case, as in the disciples’, to unbelief. They evidently did not expect to see Jesus, and therefore they did not recognize Him. To a great extent in spiritual things we get what we expect from the Lord. Faith alone can bring us to see Jesus. Make it your prayer, “Lord, open my eyes, that I may see my Savior present with me.” It is a blessed thing to #emph[want] to see Him; but oh! it is far better to gaze on Him. To those who seek Him He is kind; but to those who find Him, He is dear beyond expression!

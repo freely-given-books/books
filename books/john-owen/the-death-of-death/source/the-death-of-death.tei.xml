@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>The Death of Death in the Death of Christ</title><author>John Owen</author><respStmt><resp>review of modernized spelling, emendations, list structure</resp><name xml:id="editor">Courtney Allen Hicks</name></respStmt><respStmt><resp>automatic spelling modernization, abbreviation expansion and reconstruction of illegible letters (build_tei.py)</resp><name xml:id="auto">Machine pass</name></respStmt></titleStmt><publicationStmt><publisher>Grand Rapids, MI: Christian Classics Ethereal Library</publisher><idno>deathofdeath</idno><availability><p>Public domain.</p></availability></publicationStmt><sourceDesc><bibl><title>The Death of Death in the Death of Christ</title><author>John Owen</author><note>The Banner of Truth Trust, Edinburgh, 1967.</note><note>Converted from the CCEL ThML file deathofdeath.thml.xml by colophon's thml_to_tei.py. The text is kept exactly; CCEL gives no page or line information, so this transcription is paragraph-faithful, not line-faithful.</note></bibl></sourceDesc></fileDesc><encodingDesc><projectDesc><p>ThML from the Christian Classics Ethereal Library (ccel.org), converted to TEI P5 for the Freely Given Books pipeline.</p></projectDesc><editorialDecl><p>This file is the CCEL text (converted from ThML) with editorial layers added inline; nothing of it has been removed.</p><p>choice/orig holds the text as printed; choice/reg holds the modern reading. reg/@resp says who decided it (#auto = machine, #editor = reviewed by hand); reg/@type is spelling, case, punctuation, spacing, grammar (an archaic form modernized: thou, hath, -eth), reference (a scripture reference in the modern style: Heb. xii. 5 as Heb 12:5) or emendation (another word, or a word added or removed). Where the editor overrode the machine, the editor's reg comes first and the machine's proposal follows as a second reg[@resp='#auto'].</p><p>list[@change='#review']: run-in enumerations (I. ... II. ...) set out as numbered lists; the printed numerals are kept in label.</p><p>head[@type='edition']: section title used by this edition; the printed heading is kept in the preceding head. @change='#review' points at the revisionDesc entry for these structural changes.</p><p>The text is CCEL's, paragraph by paragraph; CCEL gives no page or line information. quote: a block quotation or verse set off in the source.</p><p>reg[@type='punctuation'][@resp='#auto']: CCEL's straight quotes curled and its -- set as an em dash.</p><p>reg[@type='spacing']: a space this edition adds (empty orig) or removes (empty reg) between words.</p><p>@rend='inset': a paragraph or quotation this edition sets off, indented on both sides.</p><p>p[@rend='center']: a paragraph centered in the source, and in this edition.</p><p>hi inside reg: words of this edition's reading set in italic.</p><p>table[@rend='parallel']: two tables printed one against the other (@n 1 and 2, in document order), which this edition sets as two columns, item against item.</p></editorialDecl><classDecl><taxonomy xml:id="edition-layers"><category xml:id="print-only"><catDesc>in the printed text but not in this edition (italics set roman, a note dropped)</catDesc></category><category xml:id="edition-only"><catDesc>added by this edition (italics, a note)</catDesc></category></taxonomy></classDecl></encodingDesc><profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc><revisionDesc><change xml:id="review" when="2026-11-01" who="#editor">Enriched edition built from the CCEL text and the reviewed Typst chapters.</change><change>Converted from CCEL ThML (deathofdeath.thml.xml).</change></revisionDesc></teiHeader><text><front><titlePage xml:id="ccel-i.i"><titlePart type="sub" xml:id="ccel-i.i-p1"><seg>Salus electorum, sanguis
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>The Death of Death in the Death of Christ</title><author>John Owen</author><respStmt><resp>review of modernized spelling, emendations, list structure</resp><name xml:id="editor">Courtney Allen Hicks</name></respStmt><respStmt><resp>automatic spelling modernization, abbreviation expansion and reconstruction of illegible letters (build_tei.py)</resp><name xml:id="auto">Machine pass</name></respStmt></titleStmt><publicationStmt><publisher>Grand Rapids, MI: Christian Classics Ethereal Library</publisher><idno>deathofdeath</idno><availability><p>Public domain.</p></availability></publicationStmt><sourceDesc><bibl><title>The Death of Death in the Death of Christ</title><author>John Owen</author><note>The Banner of Truth Trust, Edinburgh, 1967.</note><note>Converted from the CCEL ThML file deathofdeath.thml.xml by colophon's thml_to_tei.py. The text is kept exactly; CCEL gives no page or line information, so this transcription is paragraph-faithful, not line-faithful.</note></bibl></sourceDesc></fileDesc><encodingDesc><projectDesc><p>ThML from the Christian Classics Ethereal Library (ccel.org), converted to TEI P5 for the Freely Given Books pipeline.</p></projectDesc><editorialDecl><p>This file is the CCEL text (converted from ThML) with editorial layers added inline; nothing of it has been removed.</p><p>choice/orig holds the text as printed; choice/reg holds the modern reading. reg/@resp says who decided it (#auto = machine, #editor = reviewed by hand); reg/@type is spelling, case, punctuation, spacing, grammar (an archaic form modernized: thou, hath, -eth), reference (a scripture reference in the modern style: Heb. xii. 5 as Heb 12:5) or emendation (another word, or a word added or removed). Where the editor overrode the machine, the editor's reg comes first and the machine's proposal follows as a second reg[@resp='#auto'].</p><p>list[@change='#review']: run-in enumerations (I. ... II. ...) set out as numbered lists; the printed numerals are kept in label.</p><p>head[@type='edition']: section title used by this edition; the printed heading is kept in the preceding head. @change='#review' points at the revisionDesc entry for these structural changes.</p><p>The text is CCEL's, paragraph by paragraph; CCEL gives no page or line information. quote: a block quotation or verse set off in the source.</p><p>reg[@type='punctuation'][@resp='#auto']: CCEL's straight quotes curled and its -- set as an em dash.</p><p>reg[@type='spacing']: a space this edition adds (empty orig) or removes (empty reg) between words.</p><p>@rend='inset': a paragraph or quotation this edition sets off, indented on both sides.</p><p>p[@rend='center']: a paragraph centered in the source, and in this edition.</p><p>hi inside reg: words of this edition's reading set in italic.</p><p>table[@rend='parallel']: two tables printed one against the other (@n 1 and 2, in document order), which this edition sets as two columns, item against item.</p></editorialDecl><classDecl><taxonomy xml:id="edition-layers"><category xml:id="print-only"><catDesc>in the printed text but not in this edition (italics set roman, a note dropped)</catDesc></category><category xml:id="edition-only"><catDesc>added by this edition (italics, a note)</catDesc></category></taxonomy></classDecl></encodingDesc><profileDesc><langUsage><language ident="eng">English</language></langUsage></profileDesc><revisionDesc><change xml:id="review" when="2026-12-05" who="#editor">Enriched edition built from the CCEL text and the reviewed Typst chapters.</change><change>Converted from CCEL ThML (deathofdeath.thml.xml).</change></revisionDesc></teiHeader><text><front><titlePage xml:id="ccel-i.i"><titlePart type="sub" xml:id="ccel-i.i-p1"><seg>Salus electorum, sanguis
 Jesu</seg>;</titlePart><titlePart type="sub" xml:id="ccel-i.i-p2">or,</titlePart><titlePart type="sub" xml:id="ccel-i.i-p3">the death of death in the death of Christ:</titlePart><titlePart type="sub" xml:id="ccel-i.i-p4">a treatise of the redemption and reconciliation that is in
 the blood of Christ;</titlePart><titlePart type="sub" xml:id="ccel-i.i-p5">with</titlePart><titlePart type="sub" xml:id="ccel-i.i-p6">the merit thereof, and the satisfaction wrought thereby:</titlePart><titlePart type="sub" xml:id="ccel-i.i-p7">wherein</titlePart><titlePart type="sub" xml:id="ccel-i.i-p8">the proper end of the death of Christ is asserted; the
 immediate effects and fruits thereof assigned, with their extent in respect
@@ -589,7 +589,7 @@ pregnant words of wisdom, that you will both delight in the reading and
 praise God for the writer.  That both he and it may be more and more
 profitable shall be my hearty prayers. — The unworthiest of the ministers
 of the gospel,</p>
-<signed xml:id="ccel-i.iv.i-p7.1"><seg><seg rend="smallcaps">Stanley Gower</seg></seg>.<note place="foot" n="2" xml:id="ccel-i.iv.i-p7.4">A Puritan
+<signed xml:id="ccel-i.iv.i-p7.1"><seg><seg rend="smallcaps">Stanley Gower</seg></seg>.<note place="foot" n="2" xml:id="ccel-i.iv.i-p7.4" ana="#print-only" change="#review">A Puritan
 divine of considerable eminence, and a member of the Westminster Assembly. 
 He was at first minister of Brampton Bryan, Herefordshire.  Latterly he was
 a minister at Dorchester, where he seems to have been alive about <seg><seg>1660</seg></seg>. — <seg rend="smallcaps">Ed</seg>.</note></signed>
@@ -652,7 +652,7 @@ elect through the redemption that is in Jesus Christ (which is external, or
 none at all), are the unfeigned desires and utmost aims of all that are
 truly Christian.  In pursuit of which desire and aims, I profess myself to
 be for ever to serve thee. — Thine in Christ Jesus,</p>
-<signed xml:id="ccel-i.iv.ii-p5.3"><seg><seg rend="smallcaps">Richard Byfield</seg></seg>.<note place="foot" n="3" xml:id="ccel-i.iv.ii-p5.6"><seg>Richard Byfield</seg> was ejected by the Act of
+<signed xml:id="ccel-i.iv.ii-p5.3"><seg><seg rend="smallcaps">Richard Byfield</seg></seg>.<note place="foot" n="3" xml:id="ccel-i.iv.ii-p5.6" ana="#print-only" change="#review"><seg>Richard Byfield</seg> was ejected by the Act of
 Uniformity from Long Ditton, in the county of Surrey.  Besides some sermons
 and tracts, he was the author of a quarto volume, “<seg>The Doctrine of the
 Sabbath Vindicated</seg>,” etc.  He suffered suspension and sequestration
@@ -711,9 +711,9 @@ fruit or profitable issue, the whole imaginary fabric of general
 redemption, which they had before erected.  Some of these make the decree
 of election to be “antecedaneous to the death of Christ” (as themselves
 absurdly speak), or the decree of the death of Christ: then frame a twofold
-election;<note place="foot" n="4" xml:id="ccel-i.v-p4.4"><seg>T. M., Universality of Free Grace</seg>.  [He refers to an author
-of the name of <seg>Thomas More</seg>.  See <choice><orig>page 153
-of</orig><reg resp="#editor" type="emendation">below in</reg></choice> this preface. — <seg rend="smallcaps">Ed</seg>.]</note> — one, of some to be
+election;<note place="foot" n="4" xml:id="ccel-i.v-p4.4" ana="#print-only" change="#review"><seg>T. M., Universality of Free Grace</seg>.  [He refers to an author
+of the name of <seg>Thomas More</seg>.  See page 153
+of this preface. — <seg rend="smallcaps">Ed</seg>.]</note> — one, of some to be
 the sons; the other, of the rest to be servants.  But this election of some
 to be servants the Scripture calls reprobation, and speaks of it as the
 issue of hatred, or a purpose of rejection, <ref type="scripture" cRef="Rom.9.11-Rom.9.13">Rom<choice><orig>.
@@ -768,7 +768,7 @@ attained in these days, being so useful to the general ransom that it
 cannot live a day without it.  Should it pass for true what the Scripture
 affirms, namely, that we are by nature “dead in
 trespasses and sins,” etc., there would not be left of the
-general ransom a shred to take fire from the hearth.  Like the wood of the
+general ransom a <choice><orig>shred</orig><reg resp="#editor" type="spelling">sherd</reg></choice> to take fire from the hearth.  Like the wood of the
 vine, it would not yield a pin to hang a garment upon: all which you shall
 find fully declared in the ensuing treatise.  But here, as though all the
 undertakings and Babylonish attempts of the old Pelagians, with their
@@ -1032,8 +1032,8 @@ effectual redemption of the elect only, being omitted, the book of <seg>Thomas M
 fully met withal and enervated.</p>
 
 <p xml:id="ccel-i.v-p25">Fourthly, Some men have, by I know not what
-misprision,<note place="foot" n="15" xml:id="ccel-i.v-p25.1">The word is here used in the obsolete sense of
-“<hi rend="italic">mistake</hi>,” and has no reference <choice><orig>so</orig><reg resp="#editor" type="emendation">to</reg></choice> the legal offence of evasion or
+misprision,<note place="foot" n="15" xml:id="ccel-i.v-p25.1" ana="#print-only" change="#review">The word is here used in the obsolete sense of
+“<hi rend="italic">mistake</hi>,” and has no reference so the legal offence of evasion or
 concealment now understood by the term. — <seg rend="smallcaps">Ed</seg>.</note> entertained a
 persuasion that the opinion of the Universalists serves exceedingly to set
 forth the love and free grace of God; yea, they make free grace, that
@@ -3662,9 +3662,9 @@ enable us to say unto it, and in the meantime rest contented in that of
 <seg>Augustine</seg>: “Though other ways of saving us
 were not wanting to his infinite wisdom, yet certainly the way which he did
 proceed in was the most convenient, because we find he proceeded
-therein.”<note place="foot" n="24" xml:id="ccel-i.viii.ii-p5.4">The reader may be referred to <choice><orig>the</orig><reg resp="#editor" type="emendation">the author’s</reg></choice> treatise <choice><orig>by the author
-at the end of this volume,</orig><reg resp="#editor" type="emendation"></reg></choice> “<seg>De
-Divinâ <choice><orig>Justitiâ</orig><reg resp="#editor" type="emendation">Justitiâ” (in volume 10 of his Works)</reg></choice></seg>,<choice><orig>”</orig><reg resp="#editor" type="punctuation"></reg></choice> for the full and mature expression of his views on
+therein.”<note place="foot" n="24" xml:id="ccel-i.viii.ii-p5.4" ana="#print-only" change="#review">The reader may be referred to the treatise by the author
+at the end of this volume, “<seg>De
+Divinâ Justitiâ</seg>,” for the full and mature expression of his views on
 the necessity of the atonement.  In the statements above, it is implied
 that salvation might have been accomplished without the absolute necessity
 of such a satisfaction to the claims of justice as the death of Christ
@@ -4253,7 +4253,7 @@ are not of his sheep, <ref type="scripture" cRef="John.10.26">John <choice><orig
 <choice><orig>what</orig><reg resp="#editor" type="emendation">which</reg></choice> is.  <hi rend="italic">Thirdly</hi>, It were easy to recriminate; but, —</p>
 
 <p xml:id="ccel-i.viii.iii-p24">Fourthly, “But,” says he, “the reason is deceitful and
-erroneous, for the Scripture doth nowhere say, — 2<choice><orig>.</orig><reg resp="#editor" type="punctuation">. <hi>(</hi></reg></choice><choice><orig> </orig><reg resp="#editor" type="spacing"/></choice><hi ana="#edition-only" change="#review"><choice><orig><choice><abbr><hi rend="sup">a </hi></abbr><expan>a </expan></choice></orig><reg resp="#editor" type="emendation">a) </reg></choice></hi><note place="foot" n="25" xml:id="ccel-i.viii.iii-p24.1">These figures
+erroneous, for the Scripture doth nowhere say, — 2<choice><orig>.</orig><reg resp="#editor" type="punctuation">. <hi>(</hi></reg></choice><choice><orig> </orig><reg resp="#editor" type="spacing"/></choice><hi ana="#edition-only" change="#review"><choice><orig><choice><abbr><hi rend="sup">a </hi></abbr><expan>a </expan></choice></orig><reg resp="#editor" type="emendation">a) </reg></choice></hi><note place="foot" n="25" xml:id="ccel-i.viii.iii-p24.1" ana="#print-only" change="#review">These figures
 are designed by the author to connect each argument which he is refuting
 with the answer he supplies to it in the succeeding paragraphs. — <seg rend="smallcaps">Ed</seg>.</note>Those many he died for
 are his sheep (much less his elect, as the reason intends it).  As for the
@@ -4750,8 +4750,8 @@ in himself.” <ref type="scripture" cRef="Col.1.19">Col<choice><orig>. i.</orig
 him should all fulness dwell.” <ref type="scripture" cRef="Rom.5.8">Rom<choice><orig>. v.</orig><reg resp="#editor" type="reference"> 5:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>8</ref>,
 “God <choice><orig>commendeth</orig><reg resp="#editor" type="grammar">commended</reg></choice> his love toward
 us, in that, while we were yet sinners, Christ died for us.” 
-These two<note place="foot" n="28" xml:id="ccel-i.viii.iv-p22.5">See book iv., <choice><orig>chap</orig><reg resp="#editor" type="reference">ch</reg></choice>. <choice><orig>ii</orig><reg resp="#editor" type="emendation">2 and ch</reg></choice>. <choice><orig>and chap. iv.</orig><reg resp="#editor" type="emendation">4</reg></choice>, where <ref type="scripture" cRef="John.3.16">John <choice><orig>iii</orig><reg resp="#editor" type="reference">3</reg></choice><choice><orig>.</orig><reg resp="#editor" type="reference">:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>16</ref>, and <ref type="scripture" cRef="Rom.5.8">Rom<choice><orig>.
-v.</orig><reg resp="#editor" type="reference"> 5:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>8</ref>, are very fully considered.  These must be the two passages
+These two<note place="foot" n="28" xml:id="ccel-i.viii.iv-p22.5" ana="#print-only" change="#review">See book iv., chap. ii. and chap. iv., where <ref type="scripture" cRef="John.3.16">John iii. 16</ref>, and <ref type="scripture" cRef="Rom.5.8">Rom.
+v. 8</ref>, are very fully considered.  These must be the two passages
 to which he refers. — <seg rend="smallcaps">Ed</seg>.</note> I shall, by the
 Lord’s assistance, fully clear, if the Lord give life and strength, and his
 people encouragement, to go through with the second part of this
@@ -6066,7 +6066,7 @@ procured it for them, that is, to be bestowed on them
 <hi rend="italic">conditionally</hi>, I desire that they would answer <seg><hi rend="italic">bona fide</hi></seg>, and roundly, in terms without
 equivocation or blind distinctions, assign that condition, that we may know
 what it is, <choice><orig>seeing</orig><reg resp="#editor" type="spelling">being</reg></choice> it is a thing of so infinite concernment to all our
-souls.  Let me know this condition which ye will maintain, and <seg><hi rend="italic">en herbam amici</hi></seg>!<note place="foot" n="30" xml:id="ccel-i.ix.iv-p13.9">“I own myself conquered,”
+souls.  Let me know this condition which ye will maintain, and <seg><hi rend="italic">en herbam amici</hi></seg>!<note place="foot" n="30" xml:id="ccel-i.ix.iv-p13.9" ana="#print-only" change="#review">“I own myself conquered,”
 <seg>Facciolati</seg>. — <seg rend="smallcaps">Ed</seg>.</note> the cause is yours. 
 Is it, as some say, if they do not resist the grace of God?  Now, what is
 it not to resist the grace of God? is it not to obey it?  And what is it to
@@ -6193,7 +6193,7 @@ should attain salvation, <ref type="scripture" cRef="Heb.11.6">Heb<choice><orig>
 according to his name, doth perfectly save us, <ref type="scripture" cRef="Matt.1.21">Matt<choice><orig>. i.</orig><reg resp="#editor" type="reference"> 1:</reg></choice><choice><orig>
 </orig><reg resp="#editor" type="reference"/></choice>21</ref>, procuring for us “eternal redemption,” <ref type="scripture" cRef="Heb.9.12">Heb<choice><orig>. ix.</orig><reg resp="#editor" type="reference"> 9:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>12</ref>,
 being, “able to save to the
-uttermost them that come unto God by him,” <ref type="scripture" cRef="Heb.7.25"><choice><orig>chap</orig><reg resp="#editor" type="reference">ch</reg></choice>. <choice><orig>vii</orig><reg resp="#editor" type="reference">7</reg></choice>. 25</ref>: and therefore must
+uttermost them that come unto God by him,” <ref type="scripture" cRef="Heb.7.25"><choice><orig>chap</orig><reg resp="#editor" type="reference">ch</reg></choice>. <choice><orig>vii</orig><reg resp="#editor" type="reference">7</reg></choice><choice><orig>.</orig><reg resp="#editor" type="reference">:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>25</ref>: and therefore must
 faith also be within the compass of those things that are procured by
 him.</p>
 
@@ -6446,7 +6446,7 @@ effects and issue of anger and enmity.  The word in the New Testament is
 reconcile</hi>; both from <seg>ἀλλάττω</seg>,
 <hi rend="italic">to change</hi>, or to turn from one thing, one mind, to another: whence
 the first native signification of those words is <seg><hi rend="italic">permutatio</hi></seg> and <seg><hi rend="italic">permutare</hi></seg>, (so <seg>Arist. Eth. 3</seg>, <seg>Τὸν βίον πρὸς
-μικρὰ κέρδη</seg> — <seg>καταλλάττονται</seg>,<note place="foot" n="31" xml:id="ccel-i.ix.vi-p2.13"><seg>Aristotle</seg>
+μικρὰ κέρδη</seg> — <seg>καταλλάττονται</seg>,<note place="foot" n="31" xml:id="ccel-i.ix.vi-p2.13" ana="#print-only" change="#review"><seg>Aristotle</seg>
 is speaking of soldiers who “barter their life for small gains.”  The
 quotation is exceedingly apt and felicitous when the reference is
 understood. — <seg rend="smallcaps">Ed</seg>.</note>)
@@ -6719,7 +6719,7 @@ same, nor equivalent unto it, but only in the gracious acceptation of the
 creditor, — it is worth our inquiry which of these it was that our Saviour
 did perform.</p>
 
-<p xml:id="ccel-i.ix.vii-p6"><pb n="268" xml:id="ccel-i.ix.vii-Page_268"/>He<note place="foot" n="32" xml:id="ccel-i.ix.vii-p6.1">The allusion is to <seg>Grotius</seg>, among whose varied and elaborate theological works
+<p xml:id="ccel-i.ix.vii-p6"><pb n="268" xml:id="ccel-i.ix.vii-Page_268"/>He<note place="foot" n="32" xml:id="ccel-i.ix.vii-p6.1" ana="#print-only" change="#review">The allusion is to <seg>Grotius</seg>, among whose varied and elaborate theological works
 there is a treatise entitled, “<seg><seg>Defensio Fidei Catholicæ de Satisfactione
 Christi, contra F. Socinum</seg></seg>.”  The distinguished reputation of
 <seg>Grotius</seg> in legal science explains some
@@ -7063,7 +7063,7 @@ of satisfaction by Christ, as a consequent of eternal election, was more
 than once, for the substance of it, objected to <seg>Austin</seg> by the old Pelagian heretics, upon his
 clearing and vindicating<choice><orig>,</orig><reg resp="#editor" type="punctuation"></reg></choice> that doctrine, is most apparent.  The same
 objection, renewed by others, is also answered by <seg>Calvin</seg>, <seg>Institut. lib. ii, cap. 16</seg>; as also divers schoolmen had
-before, in their way, proposed it to themselves, as <seg>Thom. iii. g. 49, a. 4</seg>. Yet, notwithstanding the
+before, in their way, proposed it to themselves, as <seg>Thom. iii. <choice><orig>g</orig><reg resp="#editor" type="emendation">q</reg></choice>. 49, a. 4</seg>. Yet, notwithstanding the
 apparent senselessness of the thing itself, together with the many solid
 answers whereby it was long before removed, the Arminians, at the <seg>Synod of Dort</seg>, greedily snatched it up again,
 and placed it in the very front of their arguments against the effectual
@@ -8138,7 +8138,7 @@ eternal Spirit,” and being itself “without spot,” <ref type="scripture" cR
 transcendently more precious than silver, or gold, or corruptible things,
 <ref type="scripture" cRef="1Pet.1.18">1 Pet<choice><orig>. i.</orig><reg resp="#editor" type="reference"> 1:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>18</ref>; able to give
 justification from all things, from which by the law men could not be
-justified, <ref type="scripture" cRef="Acts.13.28">Acts <choice><orig>xiii</orig><reg resp="#editor" type="reference">13</reg></choice><choice><orig>.</orig><reg resp="#editor" type="reference">:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>28</ref>.  Now, such as was the
+justified, <ref type="scripture" cRef="Acts.13.28">Acts <choice><orig>xiii</orig><reg resp="#editor" type="emendation">13</reg></choice><choice><orig>.</orig><reg resp="#editor" type="punctuation">:</reg></choice><choice><orig> </orig><reg resp="#editor" type="spacing"/></choice><choice><orig>28</orig><reg resp="#editor" type="emendation">39</reg></choice></ref>.  Now, such as was the
 sacrifice and offering of Christ in itself, such was it intended by his
 Father it should be.  It was, then, the purpose and intention of God that
 his Son should offer a sacrifice of infinite worth, value, and dignity,
@@ -8551,7 +8551,7 @@ communiter</seg>.<lb/>                    
                                                                 </item>
 <item><label>3.</label> <seg>Terrena conditione</seg>.<lb/>
                                                 </item></list></item>
-<item><label>2.</label> <seg>Maledictionis</seg>.<note place="foot" n="34" xml:id="ccel-i.x.i-p17.55"><p xml:id="ccel-i.x.i-p18">The following is a translation of the
+<item><label>2.</label> <seg>Maledictionis</seg>.<note place="foot" n="34" xml:id="ccel-i.x.i-p17.55" ana="#print-only" change="#review"><p xml:id="ccel-i.x.i-p18">The following is a translation of the
 above scheme:—</p><p xml:id="ccel-i.x.i-p19">The <hi rend="italic">World</hi> is taken,<lb/>
                 I. Subjectively,<lb/>                                 1.
 Universally.<lb/>                                 2. Partially; for<lb/>
@@ -10648,7 +10648,7 @@ affirmed: therefore, if these <hi rend="italic">all</hi> here be all and every o
 and every one shall certainly be saved.  “Let us eat and drink, for tomorrow we shall die.” 
 “Who hath resisted God’s
 will?” <ref type="scripture" cRef="Rom.9.19">Rom<choice><orig>. ix.</orig><reg resp="#editor" type="reference"> 9:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>19</ref>. “He <choice><orig>hath done</orig><reg resp="#editor" type="emendation">doth</reg></choice> whatsoever he <choice><orig>hath pleased</orig><reg resp="#editor" type="emendation">pleaseth in heaven and earth</reg></choice>,” <ref type="scripture" cRef="Ps.115.3">Ps<choice><orig>.
-cxv.</orig><reg resp="#editor" type="reference"> 115:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>3</ref>. “He
+cxv. 3</orig><reg resp="#editor" type="emendation"> 135:6</reg></choice></ref>. “He
 <choice><orig>doeth</orig><reg resp="#editor" type="grammar">doth</reg></choice> according to his will in the <choice><orig>army</orig><reg resp="#editor" type="emendation">host</reg></choice> of heaven, and among the
 <choice><orig>inhabitants</orig><reg resp="#editor" type="spelling">inhabiters</reg></choice> of the earth,” <ref type="scripture" cRef="Dan.4.35">Dan<choice><orig>. iv.</orig><reg resp="#editor" type="reference"> 4:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>35</ref>. 
 If <hi rend="italic">all</hi>, then, here be to be understood of all men universally, one
@@ -10768,7 +10768,7 @@ reasons:—</p>
 been done, especially the thing itself being such as scarce deserveth to be
 meddled with at all.  Now, much about the time that I was proceeding in
 this particular, the learned work of <seg>Mr
-Rutherford</seg>,<note place="foot" n="36" xml:id="ccel-i.x.iv-p17.3">He refers to the eminent Scotch divine, <seg>Samuel Rutherford</seg>, <seg>1600</seg>–<seg>1661</seg>. The work mentioned
+Rutherford</seg>,<note place="foot" n="36" xml:id="ccel-i.x.iv-p17.3" ana="#print-only" change="#review">He refers to the eminent Scotch divine, <seg>Samuel Rutherford</seg>, <seg>1600</seg>–<seg>1661</seg>. The work mentioned
 above was published in <seg>1647</seg>, and is entitled,
 “<seg>Christ Dying, and Drawing to Himself; or, a survey of our Saviour
 in his soul’s suffering</seg>,” etc.  The opinions of <seg>More</seg> are discussed in it from page 375 to 410. — <seg rend="smallcaps">Ed</seg>.</note> about the death of
@@ -11743,7 +11743,7 @@ aspersion of the symbol of the blood of Christ, they were externally
 sanctified, separated, and set apart, and were by all esteemed as saints
 and believers; <hi rend="italic">thirdly</hi>, The various significations of the word <seg>ἁγιάζω</seg> (here used) in the Scripture, whereof
 one most frequent is, to consecrate and set apart to any holy use, as
-<ref type="scripture" cRef="2Chr.29.33">2 <choice><orig>Chron. xxix.</orig><reg resp="#editor" type="reference">Chr 29:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>33</ref>, <pb n="368" xml:id="ccel-i.x.v-Page_368"/><ref type="scripture" cRef="Lev.16.4">Lev<choice><orig>. xvi.</orig><reg resp="#editor" type="reference"> 16:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>4</ref>;<note place="foot" n="37" xml:id="ccel-i.x.v-p22.6">In these passages the LXX.
+<ref type="scripture" cRef="2Chr.29.33">2 <choice><orig>Chron. xxix.</orig><reg resp="#editor" type="reference">Chr 29:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>33</ref>, <pb n="368" xml:id="ccel-i.x.v-Page_368"/><ref type="scripture" cRef="Lev.16.4">Lev<choice><orig>. xvi.</orig><reg resp="#editor" type="reference"> 16:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>4</ref>;<note place="foot" n="37" xml:id="ccel-i.x.v-p22.6" ana="#print-only" change="#review">In these passages the LXX.
 has <seg>ἡγιασμένοι μόσχοι</seg>, and <seg>χιτῶνα ἡγιασμένον</seg>. — <seg rend="smallcaps">Ed</seg>.</note> <hi rend="italic">fourthly</hi>, That
 Paul useth in this epistle many words and phrases in a temple sense,
 alluding, in the things and ways of the Christian church, unto the old
@@ -12020,8 +12020,8 @@ of the position which he intends to oppose.</p>
 <p xml:id="ccel-i.x.vi-p14">III. “That which the Scripture layeth forth as one end of
 the death of Christ, and one ground and cause of God’s exalting Christ to
 be the Lord and Judge of all, and of the equity of his judging, that is
-certainly to be believed, <ref type="scripture" cRef="Ps.12.6 Bible.kjv:Ps.18.30 Bible.kjv:Ps.109.4">Ps<choice><orig>. xii. 6,
-xviii.</orig><reg resp="#editor" type="emendation"> 12:1; 18:</reg></choice><choice><orig> </orig><reg resp="#editor" type="spacing"/></choice>130<choice><orig>,</orig><reg resp="#editor" type="punctuation">;</reg></choice> <choice><orig>cxix</orig><reg resp="#editor" type="emendation">119</reg></choice><choice><orig>.</orig><reg resp="#editor" type="punctuation">:</reg></choice><choice><orig> </orig><reg resp="#editor" type="spacing"/></choice><choice><orig>4</orig><reg resp="#editor" type="emendation">40</reg></choice></ref>;</p>
+certainly to be believed, <ref type="scripture" cRef="Ps.12.6 Bible.kjv:Ps.18.30 Bible.kjv:Ps.109.4">Ps<choice><orig>. xii.</orig><reg resp="#editor" type="emendation"> 12:</reg></choice><choice><orig> </orig><reg resp="#editor" type="spacing"/></choice>6<choice><orig>,</orig><reg resp="#editor" type="punctuation">;</reg></choice>
+<choice><orig>xviii</orig><reg resp="#editor" type="emendation">18</reg></choice><choice><orig>.</orig><reg resp="#editor" type="punctuation">:</reg></choice><choice><orig> </orig><reg resp="#editor" type="spacing"/></choice>130<choice><orig>,</orig><reg resp="#editor" type="punctuation">;</reg></choice> <choice><orig>cxix</orig><reg resp="#editor" type="emendation">119</reg></choice><choice><orig>.</orig><reg resp="#editor" type="punctuation">:</reg></choice><choice><orig> </orig><reg resp="#editor" type="spacing"/></choice><choice><orig>4</orig><reg resp="#editor" type="emendation">40</reg></choice></ref>;</p>
 
 <p xml:id="ccel-i.x.vi-p15">“But the Scripture layeth forth this for one end of the
 death and resurrection of Christ, that he might be the Lord of all,
@@ -12483,7 +12483,7 @@ and knock at the hearts of men, to invite them to repentance and seeking
 God, and so to lay hold on the grace and salvation offered: and this not in
 a show or pretence, but in truth and good-will, ready to bestow it on them.
  And this is all fully testified in Scripture, <ref type="scripture" cRef="Gen.6.3">Gen<choice><orig>. vi.</orig><reg resp="#editor" type="reference"> 6:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>3</ref>;
-<ref type="scripture" cRef="Isa.45.22">Isa<choice><orig>. xlv.</orig><reg resp="#editor" type="reference"> 45:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>22</ref>; <ref type="scripture" cRef="Acts.17.30-Acts.17.31">Acts <choice><orig>xvii</orig><reg resp="#editor" type="reference">17</reg></choice><choice><orig>.</orig><reg resp="#editor" type="reference">:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>30, 31</ref>; <ref type="scripture" cRef="John.1.19">John <choice><orig>i</orig><reg resp="#editor" type="reference">1</reg></choice><choice><orig>.</orig><reg resp="#editor" type="reference">:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>19</ref>.”</p>
+<ref type="scripture" cRef="Isa.45.22">Isa<choice><orig>. xlv.</orig><reg resp="#editor" type="reference"> 45:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>22</ref>; <ref type="scripture" cRef="Acts.17.30-Acts.17.31">Acts <choice><orig>xvii</orig><reg resp="#editor" type="reference">17</reg></choice><choice><orig>.</orig><reg resp="#editor" type="reference">:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>30, 31</ref>; <ref type="scripture" cRef="John.1.19">John <choice><orig>i</orig><reg resp="#editor" type="emendation">1</reg></choice><choice><orig>.</orig><reg resp="#editor" type="punctuation">:</reg></choice><choice><orig> </orig><reg resp="#editor" type="spacing"/></choice><choice><orig>19</orig><reg resp="#editor" type="emendation">9</reg></choice></ref>.”</p>
 
 <p xml:id="ccel-i.x.vi-p45"><hi rend="italic">Ans.</hi> First, “<seg>Parvas
 habet spes Troja, si tales habet.</seg>”  If the universality of
@@ -13716,7 +13716,7 @@ these subjoined:—</p>
 with that faith which is required to justification only.  Now, this is not
 a full persuasion that Christ died for any one in particular, in the
 intention and purpose of God, which revealeth not the object of
-justification, nor the way whereby a sinner may be justified.<note place="foot" n="38" xml:id="ccel-i.x.vii-p9.1">The last
+justification, nor the way whereby a sinner may be justified.<note place="foot" n="38" xml:id="ccel-i.x.vii-p9.1" ana="#print-only" change="#review">The last
 clauses of this sentence are obscure.  In the edition by the <seg>Rev. Adam Gib</seg>, <seg>1755</seg>, it is proposed to render them, — “which is not
 revealed to the object of justification, or in the way whereby a sinner may
 be justified.”  If we were at liberty to change the “nor” into “but,” a
@@ -13787,7 +13787,7 @@ upon fulfilling of the conditions thereto required.  5. To “believe on the nam
 Jesus Christ,” which is the command, <ref type="scripture" cRef="1John.3.23">1 John <choice><orig>iii</orig><reg resp="#editor" type="reference">3</reg></choice><choice><orig>.</orig><reg resp="#editor" type="reference">:</reg></choice><choice><orig>
 </orig><reg resp="#editor" type="reference"/></choice>23</ref>, is not to believe that it was the intention <pb n="409" xml:id="ccel-i.x.vii-Page_409"/>of
 God that Christ should die for us in particular, but to rest upon him for
-salvation, as <ref type="scripture" cRef="Isa.50.11">Isa<choice><orig>. l.</orig><reg resp="#editor" type="reference"> 50:</reg></choice><choice><orig> </orig><reg resp="#editor" type="reference"/></choice>11</ref>.  Neither, — 6. Is the
+salvation, as <ref type="scripture" cRef="Isa.50.11">Isa<choice><orig>. l. 11</orig><reg resp="#editor" type="emendation"> 50:10</reg></choice></ref>.  Neither, — 6. Is the
 testimony of God, to which we ought to set our seal that it is true, any
 other but this, “He that hath the Son hath life, but he that hath not the Son of God
 hath not life,” <ref type="scripture" cRef="1John.5.12">1 John <choice><orig>v</orig><reg resp="#editor" type="reference">5</reg></choice><choice><orig>.</orig><reg resp="#editor" type="reference">:</reg></choice><choice><orig>
@@ -13883,7 +13883,7 @@ Christ can be nothing but that which is common to them with those that
 perish.  Plainly, their faith in Christ will at length appear to be
 Socinian obedience.</p>
 
-<p xml:id="ccel-i.x.vii-p21">There be two<note place="foot" n="39" xml:id="ccel-i.x.vii-p21.1">From the particulars enumerated in the
+<p xml:id="ccel-i.x.vii-p21">There be two<note place="foot" n="39" xml:id="ccel-i.x.vii-p21.1" ana="#print-only" change="#review">From the particulars enumerated in the
 following sentence, and the three objections that are considered, “two”
 seems to have been written, by an oversight, for “three.” — <seg rend="smallcaps">Ed</seg>.</note> things that remain,
 about which there is no small contention, both things in themselves
@@ -14452,7 +14452,7 @@ price of his blood.”</p>
 
 <p xml:id="ccel-i.xi.i-p10">The same, or some other ancient and pious writer of the
 cardinal <choice><orig>works</orig><reg resp="#editor" type="emendation">works of</reg></choice> Christ, Serm. 7, secund. Rivet. Crit. Sac. in Cyp. [lib. ii.
-cap. 15] Scultet. Medul. Pat. Erasm. præfat, ad lib.<note place="foot" n="40" xml:id="ccel-i.xi.i-p10.1">These seven sermons on the
+cap. 15] Scultet. Medul. Pat. Erasm. præfat, ad lib.<note place="foot" n="40" xml:id="ccel-i.xi.i-p10.1" ana="#print-only" change="#review">These seven sermons on the
 cardinal works of Christ are the production of <seg>Arnoldus Carnotensis</seg>, abbot of the Benedictine
 monastery of Bonneval, in the diocese of Chartres.  He flourished about the
 middle of the twelfth century.  Several of his practical treatises were for
@@ -14601,7 +14601,7 @@ potestas.</seg></l>
 <p xml:id="ccel-i.xi.i-p28">“If there be none whom God would not have redeemed, why are
 not all saved?”</p>
 
-<p xml:id="ccel-i.xi.i-p29">X. <seg><seg rend="smallcaps">Concil. Valen.</seg></seg>,<note place="foot" n="41" xml:id="ccel-i.xi.i-p29.3">This was a
+<p xml:id="ccel-i.xi.i-p29">X. <seg><seg rend="smallcaps">Concil. Valen.</seg></seg>,<note place="foot" n="41" xml:id="ccel-i.xi.i-p29.3" ana="#print-only" change="#review">This was a
 council held at Valence in <seg><seg rend="smallcaps">a.d.</seg> 855</seg>, and convened from
 the three provinces of Lyons, Vienne, and Arles.  <seg>Remigius</seg> presided, five canons by a council in
 <seg><seg rend="smallcaps">a.d.</seg>

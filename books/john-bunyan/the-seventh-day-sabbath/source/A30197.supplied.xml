@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected as the source is read (colophon/sources.py);
+  the TCP file itself is untouched. The 1685 printing decides (EDITION-RULES 1-2): the printing
+  the TCP was keyed from (archive.org bim_early-english-books-1641-1700_questions-about-the-natu_
+  bunyan-john_1685, work/seventh-day-sabbath/scan-1685; printed p. n = scan n + 12) was read with
+  Kraken (CATMuS-Print fondue large) and Tesseract and collated with the TCP on 2026-12-08
+  (work/seventh-day-sabbath/collate, VERDICTS.md); every candidate was read on the page image.
+  Places at TCP gaps are filled in editorial.py (GAP_FIXES), not here.
+
+  fix/@pb: the printed page. before + tcp + after: the transcription's text there (in one text
+  node; any white space matches any white space), found exactly once on that page. print: what
+  is printed in place of tcp. evidence: kept in a comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread, read on the page images of the 1685 printing
+    (Kraken and Tesseract readings collated with the TCP).</desc>
+    <fix pb="2" before="" tcp="m" print="w" after=" unto himself,"
+         evidence="gap reading 2026-12-08, scan 14: the print reads 'for man is a Law unto himself' (Rom 2:14), the italic w blotted; the TCP keyed it as m after its one-letter gap"/>
+    <fix pb="2" before="the grounds of it are" tcp="thefe:" print="these:" after=""
+         evidence="page check 2026-12-08, scan 14: the print reads 'the grounds of it are these:' (a long s); the TCP keyed it as f"/>
+    <fix pb="36" before="to shew or" tcp="typisie" print="typifie" after="out,"
+         evidence="page check 2026-12-08, scan 48: the print reads 'to shew or typifie out'"/>
+    <fix pb="50" before="Exigencies, or" tcp="Ten" print="Tem" after=""
+         evidence="page check 2026-12-08, scan 70: the print reads 'or Tem-ptations' (the page's number misprinted 50; it is p. 58)"/>
+    <fix pb="54" before="the glory that" tcp="excelieth." print="excelleth." after=""
+         evidence="page check 2026-12-08, scan 66: the print reads 'the glory that excelleth' (2 Cor 3:10)"/>
+    <fix pb="66" before="" tcp="mad" print="made" after=" the head of the Corner"
+         evidence="page check 2026-12-08, scan 78: 'mad' visible, the e lost in the gutter of the film (the line ends there); 'was made the head of the Corner'"/>
+    <fix pb="68" before="the work of" tcp="Creation for" print="Creation; for" after="his making"
+         evidence="page check 2026-12-08, scan 80: the print reads 'the work of Creation; for his making of the Creation'"/>
+    <fix pb="68" before="God begat his beloved" tcp="So" print="Son" after="from the dead."
+         evidence="page check 2026-12-08, scan 80: 'So' visible, the n lost in the gutter of the film (the line ends there); 'his beloved Son from the dead'"/>
+    <fix pb="114" before="a long time with the" tcp="Jowish" print="Jewish" after="le"
+         evidence="page check 2026-12-08, scan 126: the print reads 'with the Jewish le-gal Christians'"/>
+    <fix pb="116" before="spoken of its" tcp="iustitution" print="institution" after="in the Testament"
+         evidence="page check 2026-12-08, scan 128: the print reads 'institution' (italic; the second letter an n, its arch at the top)"/>
+    <fix pb="122" before="and when" tcp="beautifled" print="beautified" after="with so many"
+         evidence="page check 2026-12-08, scan 134: the print reads 'beautified'"/>
+    <fix pb="127" before="remember that" tcp="might" print="night" after="in which they did come out"
+         evidence="collation 2026-12-08 (both OCR readings 'night'), scan 139: the print reads 'remember that night in which they did come out of Egypt'"/>
+    <fix pb="127" before="" tcp="finites" print="smites" after=""
+         evidence="page check 2026-12-08, scan 139: the print reads 'the Apostle smites the teachers of the Law upon the mouth' (italic long s and m)"/>
+    <fix pb="130" before="I would" tcp="gradly" print="gladly" after="see the place,"
+         evidence="page check 2026-12-08, scan 142: the print reads 'I would gladly see the place'"/>
+    <fix pb="132" before="I had rather" tcp="sanctific" print="sanctifie" after="that day"
+         evidence="page check 2026-12-08, scan 144: the print reads 'I had rather sanctifie that day'"/>
+    <fix pb="135" before="" tcp="calion" print="casion" after=" to write"
+         evidence="page check 2026-12-08, scan 147: the print reads 'oc-casion to write a second Part' (a long s)"/>
+    <fix pb="135" before="" tcp="niserations," print="nistrations," after=" left"
+         evidence="page check 2026-12-08, scan 147: the print reads 'Mi-nistrations'"/>
+    <fix pb="135" before="left" tcp="'by'" print="by" after=""
+         evidence="page check 2026-12-08, scan 147: the print reads 'left by one'; the marks the TCP keyed as quotation marks are specks on the film, as before 'one' and 'you' on the same line"/>
+    <fix pb="137" before="For" tcp="consident" print="confident" after="I am,"
+         evidence="page check 2026-12-08, scan 149: the print reads 'For confident I am'"/>
+    <!-- stage 3 (proofread, 2026-12-08): Sonnet readers' flags read on the page images -->
+    <fix pb="43" before="" tcp="he" print="be" after="kept? Kept, I"
+         evidence="proofread 2026-12-08, scan 55: the print reads 'How then can this Sabbath now be kept?'"/>
+    <fix pb="53" before="is" tcp="sound," print="found," after="that it has"
+         evidence="proofread 2026-12-08, scan 65: the print reads 'this Seventh-day-sabbath is found, that it has now NO glory' (f, not long s)"/>
+    <fix pb="74" before="put upon it" tcp="us" print="as" after="has the"
+         evidence="proofread 2026-12-08, scan 86: the print reads 'divine Grace put upon it as has the First day'"/>
+    <fix pb="142" before="with whom that worship" tcp="it" print="is" after="not?"
+         evidence="proofread 2026-12-08, scan 154: the print reads 'with whom that worship is not?'"/>
+  </corrections>
+</supplement>

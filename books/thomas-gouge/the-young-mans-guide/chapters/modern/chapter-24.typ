@@ -1,0 +1,60 @@
+== Chapter 24
+
+#align(center)[#block(width: 85%)[
+  #set par(justify: false)
+  #strong[Of Moderation in seeking after Riches]
+]]
+
+#v(0.9em)
+
+#smallcaps[III]. #emph[Be moderate in the pursuit of worldly things, in seeking after riches, so that you may not be drowned in their cares.] John 6:27: “Do not labor for food that perishes, but for food that endures to eternal life.” By #emph[food] our Savior means all things which this world provides for the use of man, one kind being put by a #emph[synecdoche] for all other kinds. And by #emph[laboring] he means an inordinate and immoderate endeavor after the things of this world. For the word in the Greek, ἐργάζεσθε, signifies to endeavor after things with the greatest earnestness, pains and diligence. So our Savior does not simply forbid laboring for earthly things, but,
+
+1\. #emph[The inordinate intentness of the mind of him who labors, when it is filled with zeal for these earthly things and with anxious, distrustful thoughts about them.] Oh, the carnal distrust of many worldlings, who think they will never have enough to keep them when they are old! This is a sinful anxiety, however veiled under the appearance of providing against future need; by it they only anticipate their cares, and create a needless distraction for themselves.
+
+2\. #emph[The manner of laboring, when temporal things are preferred before spiritual and heavenly ones:] therefore our Savior adds, “but for food that endures to eternal life”; that is, chiefly and especially. As much more excellent as the soul is than the body, and things eternal than those that are temporal, so much more ought we, both in our judgments and affections, to prefer and pursue spiritual grace and heavenly glory before these temporary trifles.
+
+3\. #emph[The measure of laboring,] when we never think we have laid up enough, but are continually and eagerly seeking after more, our hungry hearts always crying in our ears, “Gather, gather, lay up for the days to come”; when we cannot be content with suitable food, but seek after more than is needful both for the present and future maintenance of the charge God has committed to us.
+
+It is recorded of #emph[Esau] that, though he was a profane, earthly-minded man, yet he could say to his brother #emph[Jacob,] “I have enough,” Gen 33:9. Oh then, what a shame it is for those who make a profession of religion, and would seem to be of the seed of #emph[Jacob,] yet cannot say #emph[they have enough!] Oh, how many Christians come short of #emph[Esau] in this! Should you#super[+] by your#super[+] extraordinary care and pains attain to a considerable estate here, what would be your#super[+] advantage by it? Perhaps you#super[+] may wear better clothes, fare more sumptuously, provide greater portions for your#super[+] children, and at last go to hell with more standing than the poorer sort. And is this a privilege to be so much desired and labored after, to descend with pomp into the pit?
+
+Consider, I beseech you#super[+], how little good your#super[+] wealth can do you#super[+]. Can it free you#super[+] from cares? Can it lengthen your#super[+] days? Can it keep you#super[+] from dropsy, fever, gout or other bodily diseases? Can it preserve you#super[+] from death, or obtain the pardon of your#super[+] sins? You#super[+] may indeed procure the Pope’s pardon, but will God sell you#super[+] a pardon for money? Had you#super[+] all the wealth in the world, it could not purchase heaven for you#super[+], nor free you#super[+] from hell; no, nor procure you#super[+] a drop of water to cool your#super[+] tongue or quench your#super[+] thirst there. O who would spend himself wholly on that which cannot help him in his greatest distresses! “Riches are worthless in the day of wrath.”
+
+I beseech you#super[+] therefore, in the name of Christ, to cast out this worldliness and cherish it no longer. Know that it will turn out to be a murderer of your#super[+] souls; it will cheat you#super[+] of everlasting happiness, and entice you#super[+] into hell by pretenses of profit and advantage. It is notable that we do not find in all the Scripture that any saint was guilty of this sin, of setting his heart on the world and seeking immoderately after earthly riches. We read of #emph[Aaron’s] idolatry, #emph[Lot’s] incest, #emph[Noah’s] drunkenness, #emph[David’s] adultery, #emph[Peter’s] denial of his Master. But where do you#super[+] read in Scripture of any saint that was overcome by this sin? It is not to be denied that, as the seeds of all sin are in the best of men, so likewise are the seeds of this sin; but that any saint was given up to its power, we do not read. How this consideration should stir you#super[+] up to greater watchfulness against it!
+
+To draw you#super[+] away the better from an immoderate seeking after worldly riches, weigh these few considerations.
+
+1\. #emph[Consider the vanity of all earthly things,] which appears from the testimony of #emph[Solomon,] whom God for his wisdom chose, as it were, to be the #emph[foreman] of a grand jury impaneled to make inquiry into the state of the world and the things in it. Having seen and experienced and sucked out the juice, and even extracted the spirits, of all worldly things, to make the fuller trial of what there was in them, at length he gives in his verdict that they were #emph[sheer vanity:] not only #emph[vain,] but #emph[vanity] in the abstract, and therefore altogether powerless to make a man truly happy. He lays this down in this proposition, Eccl 1:2: “Vanity of vanities, vanity of vanities! Everything is vanity!” That is, all worldly things are most vain; for this is how the #emph[superlative degree] is usually expressed in #emph[Hebrew,] as the highest heaven is called #emph[the heaven of heavens,] and the most excellent song #emph[the Song of Songs.]
+
+All worldly things are said to be extremely vain,
+
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. #emph[Because there is no permanence in them,] being all subject to change and corruption.]]
+
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. #emph[Because they are false and deceitful,] deceiving those who trust in them. They promise much contentment and satisfaction, but they are so far from giving it that they often bring much grief and trouble of mind.]]
+
+#par(first-line-indent: (amount: 12pt, all: true))[2\. #emph[Consider that they are not only vanity, but vexation of spirit,] Eccl 2:11. Though riches are nothing in themselves, yet they are full of power and activity to inflict vexation on the spirit of a man. For there is vexation in getting them, vexation and care in keeping them, and vexation in parting with them. So worldliness is not only a sin but a torment and vexation; it is its own punishment. Most sins carry a delight in their face, as this one also does; but they have a sting in their tails: what is so beautiful in your eye will be gall in your heart and wormwood in your belly. As those who live godly lives must suffer tribulation, so must you also, who will live a worldly life; #emph[and through those many tribulations you must enter into the kingdom of everlasting darkness.]]
+
+3\. #emph[Consider that they are empty and unsavory, giving no true contentment to those who enjoy them.] For how many do we see abounding in wealth who yet have unquiet and discontented spirits! By this it appears that it is not in the power of outward things to satisfy the heart of man. It is true that these worldly riches promise contentment; and the worldling’s heart, deceiving him, makes him believe that when he has raised his estate to such a size, he will then rest satisfied and contented. But when he has obtained the estate, where is the contentment? “His appetite is never satisfied,” and “in the midst of his plenty, he will be distressed,” Job 20:20, 22.
+
+Be wise, O young man. If you have no more grace, yet learn more sense than to mind earthly things so intensely and seek after them so immoderately, which, when you have them, cannot add one cubit to your contentment. It is God alone who can satisfy the otherwise insatiable heart of man. The soul that seeks contentment in anything below God is likely to have the same success as the unclean spirit which sought rest in dry places. The full bags or barns will be as empty things as his dry places; you may seek rest in them, but you will find none.
+
+4\. #emph[Consider that worldly riches, as they are unsatisfying, so they are unprofitable, yielding little profit to those who have the most of them,] Matt 16:26: “What will it profit a man if he gains the whole world, yet loses his own soul?” As he assuredly will who sets his heart more on gold than on grace and godliness, and seeks more earnestly after worldly things than after a share in Christ, after the light of God’s countenance, and the assurance of his loving favor.
+
+Suppose a man has an abundance of this world’s goods; yet what profit or privilege has he above him who enjoys only a sufficiency? A little will be enough to a prudent mind, and enough is a feast. When you have the most, what will you have, out of all your store, more than food and clothing? For what is over and above, you must give account to your Lord and Master at the great day, how and where you have bestowed it for him.
+
+Objection. #emph[Perhaps you will reply that the rich may have daintier food and more costly clothing than the poorer sort of people.]
+
+#emph[Answer.] To this I answer that the rich have no greater privilege or profit by it, because the pleasure of eating and drinking consists not so much in the daintiness of the fare as in the goodness of the stomach. He who feeds on his coarse fare with a hungry appetite takes more delight in his food than he who is glutted with often feeding on his delicious fare. Nor has the rich man any more benefit from his costly clothing than the poor man from his plain dress, which keeps him as warm as the finer and richer.
+
+But how many rich misers there are who, though they have abundance of this world’s goods, yet do not have the heart to use them, but spare from their own backs and pinch their own bellies to fill their purses! What profit or benefit do such men have from their riches, but only beholding them with their eyes?
+
+Besides, no outward riches can make us better in the best things. They cannot make us more acceptable to God; nor can they make us richer in spiritual grace, more virtuous or religious. They cannot assure us of God’s love, nor of our future happiness. They will not profit us at the day of death, being then like #emph[Job’s friends, miserable comforters,] adding to our grief; nor will they benefit us at the day of judgment, but will rather increase our bills of account: how we have gotten them, how we have used and spent them. Thus you#super[+] see how unprofitable riches are to their owners and possessors.
+
+5\. #emph[Consider how riches are not only unprofitable but also hurtful and pernicious to those who set their hearts on them and seek after them inordinately.] Hurtful they are not in themselves and in their own nature, but through our corruption, by which we are apt to abuse them to evil.
+
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. The immoderate seeking after riches will both keep us from performing holy and religious duties and distract us in them.]]
+
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[2\. It will expose us to many temptations, as in 1 Tim 6:9, and drive us to commit any sin for the sake of obtaining a little worldly wealth.]]
+
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[3\. It will hinder us from attaining heavenly happiness; and, like the camel’s hump, keep us from entering the narrow gate.]]
+
+#par(first-line-indent: (amount: 12pt, all: true))[These considerations, seriously weighed, will be a special means to draw your heart away from an immoderate seeking after worldly riches.]

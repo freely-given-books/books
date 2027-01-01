@@ -1,0 +1,9 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[June 25 ◆ Morning][June 25]
+
+#text-line[#emph[“Go up on a high mountain.”]]
+
+#text-ref[Isaiah 40:9]
+
+Our knowledge of Christ is somewhat like climbing one of our Welsh mountains. When you are at the base you see very little: the mountain itself seems to be only half as high as it really is. Shut in a little valley, you can make out hardly anything but the rippling brooks as they run down into the stream at the foot of the mountain. Climb the first rising knoll, and the valley lengthens and widens beneath your feet. Go higher, and you see the country for four or five miles around, and you are delighted with the widening view. Climb on, and the scene grows larger; until at last, when you are on the summit, and look east, west, north, and south, you see almost all England lying before you. Over there is a forest in some distant county, perhaps two hundred miles away, and here the sea, and there a shining river and the smoking chimneys of a manufacturing town, or the masts of the ships in a busy port. All these things please and delight you, and you say, “I could not have imagined that so much could be seen from this height.” Now, the Christian life is of the same kind. When we first believe in Christ we see only a little of Him. The higher we climb, the more we discover of His beauties. But who has ever reached the summit? Who has known all the heights and depths of the love of Christ that surpasses knowledge? Paul, when grown old, sitting gray-haired and shivering in a dungeon in Rome, could say with greater emphasis than we can, “I know whom I have believed,” for each experience had been like the climbing of a hill, each trial had been like ascending another summit, and his death seemed like reaching the top of the mountain, from which he could see the whole of the faithfulness and the love of Him to whom he had committed his soul. Go up, dear friend, on a high mountain.

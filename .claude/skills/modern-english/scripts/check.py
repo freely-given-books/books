@@ -4,7 +4,9 @@ part-1/stage-01.typ: subfolders are searched). VERSE=1 in the environment: verse
 line by line) must be identical to the Classic (rules §1.5), and #speech[#smallcaps[Name]: speakers must match.
 Reports: paragraph counts; each paragraph's opening mark (I., 1., (1.), [1.], #smallcaps, ==, #block);
 Scripture references and footnotes present in the Classic but missing in the Modern; length ratio
-outside 0.75-1.5 (a sign of something dropped or added); archaic forms left (thou, hath, -eth)."""
+outside 0.75-1.5 (a sign of something dropped or added); archaic forms left (thou, hath, -eth); fewer
+conclusion words (therefore, wherefore, hence) carried into the Modern than the Classic has (rules §3.10:
+therefore/hence stay at his conclusions, never "So"; the editor, 2026-12-10, after 13 lost in Shepard)."""
 import re, sys
 from pathlib import Path
 
@@ -16,6 +18,12 @@ SPK = re.compile(r"^#speech\[#smallcaps\[[^\]]*\]:?")
 REF = re.compile(r"\b(?:[1-3] )?[A-Z][a-z]+ \d+:\d+")
 MARK = re.compile(r"^(=+ |#block|#smallcaps|\\?\[?\(?[0-9IVXL]+\\?\.\)?\]?|#emph\[(?:First|Secondly|Thirdly)|#pad)")
 ARCH = re.compile(r"\b(thou|thee|thy|thine|ye|hath|doth|art|wilt|shalt|unto|[a-z]{2,}eth)\b")
+# the author's conclusions (rules §3.10): each Classic therefore/wherefore/hence should come through as
+# therefore, hence or thus (wherefore → therefore); "So", "That is why" or nothing is the fault to fix
+# only where a sentence or clause opens with it ("… God. Therefore …", "; and therefore …"); a
+# mid-sentence "if therefore" or "from hence" may fairly become "so if", "from this"
+CONCL_C = re.compile(r"(?:^|[.;:?!]\s*(?:and\s+|but\s+)?|\band\s+)(?:#emph\[)?(?:therefore|wherefore|hence)\b", re.I)
+CONCL_M = re.compile(r"\b(?:therefore|hence|thus)\b", re.I)
 OK_ETH = {"teeth", "beneath", "seventh", "eleventh", "twentieth", "death", "breath", "faith", "with", "doeth"}
 bad = 0
 for f in files:
@@ -42,6 +50,9 @@ for f in files:
         wx, wy = len(x.split()), len(y.split())
         if wx > 25 and not 0.75 <= wy / wx <= 1.5:
             print(f"{f} ¶{k}: length {wx} -> {wy} words"); bad += 1
+        nc, nm = len(CONCL_C.findall(x)), len(CONCL_M.findall(y))
+        if nm < nc:
+            print(f"{f} ¶{k}: conclusions therefore/wherefore/hence {nc} -> {nm} (rules §3.10: keep them, not \"So\")"); bad += 1
         isverse = VERSE and re.match(r"#(stanza|quote)\[", y) and " \\\n" in y
         arch = [] if isverse else [w for w in ARCH.findall(re.sub(r"“[^”]*”", "", y)) if w not in OK_ETH]
         if arch:

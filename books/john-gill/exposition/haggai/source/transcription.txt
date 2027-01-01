@@ -1,0 +1,1662 @@
+# Haggai, John Gill’s Exposition. The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 634-645. As printed.
+# Format as jude/orig.final.txt: #page <printed> <frame>; #head/#sig/#catch = furniture; #block h|a|b; printed lines; {x} = note marker;
+# #notes = one note per line 'x | text'; long s as printed (ſ); italics marked <i>..</i>; #dropcap X before the line a drop cap begins;
+
+#page 634 f638
+#head [ 634 ]
+#block h
+H A G G A I.
+#block a
+#dropcap T
+THIS part of ſacred ſcripture, is in ſome
+<i>Hebrew</i> copies called <i>Sepher Haggai</i>, the
+book of <i>Haggai</i>; in the <i>Vulgate Latin</i>
+verſion, the prophecy of <i>Haggai</i>; and in the <i>Sy-</i>
+<i>riac</i> and <i>Arabic</i> verſions, the prophecy of the pro-
+phet <i>Haggai</i>. His name comes from a word{a},
+which ſignifies to keep a feaſt; and, according to
+<i>Jerom</i>{b}, ſignifies feſtival or merry; according to
+<i>Hillerus</i>{c}, the feaſt of the Lord; and according
+to <i>Cocceius</i>{d}, my feaſts: and the iſſue of his pro-
+phecy anſwered to his name; by which the peo-
+ple were encouraged to build the temple, whereby
+the feaſts of the Lord were reſtored and obſerved;
+and a particular feaſt appointed for the dedication
+of the temple. The notion entertained by ſome,
+that he was not a man, but an angel, founded on
+ch. i. 13. deſerves no regard; ſince the character
+there given of him, reſpects not his nature, but
+his office. Indeed no account is given of his pa-
+rentage; very probably he was born in <i>Babylon</i>;
+and according to <i>Pſeudo-Epiphanius</i>{e} and <i>Iſidore</i>{f},
+he came from thence a youth to <i>Jeruſalem</i>, at the
+return of the <i>Jews</i> from their captivity. The
+time of his prophecy is fixed in ch. i. 1. to the
+ſecond year of <i>Darius</i>, that is, <i>Hyſtaſpis</i>; which,
+according to biſhop <i>Uſher</i>, was in A. M. 3485;
+and of the <i>Julian</i> period 4194; and in the 65th
+<i>Olympiad</i>; about 520 years before the birth of
+Chriſt; and about 17 or 18 years after the pro-
+clamation of <i>Cyrus</i>, for the <i>Jews</i> to return to their
+#block b
+own land. <i>Jerom</i> ſays, this was in the 27th year
+of <i>Tarquinius Superbus</i>, the laſt of the <i>Roman</i>
+kings. <i>Haggai</i> was the firſt of the three pro-
+phets that propheſied after their return; and all
+his prophecies were within the ſpace of four
+months; and have their dates ſeverally put to
+them. Of the authority of this prophecy of <i>Hag-</i>
+<i>gai</i>, there is no room to queſtion; not only be-
+cauſe of the internal evidence of it, but from the
+teſtimony of <i>Ezra</i>, ch. iv. 24. and v. 1, 2. and
+vi. 14. and from a quotation out of ch. ii. 7, 8.
+by the author of the Epiſtle to the <i>Hebrews</i>, ch.
+xii. 26. The general deſign of this book is to re-
+prove the <i>Jews</i> for their negligence in building
+the temple, after they had liberty granted them
+by <i>Cyrus</i> to do it, and to encourage them in this
+work; which he does by the promiſe of the Meſ-
+ſiah, who ſhould come into it, and give it a greater
+glory than the firſt temple had. The name of this
+prophet is wrongly prefixed, with others, to ſe-
+veral of the pſalms, eſpecially thoſe called the
+<i>Hallelujah</i>-pſalms, in the <i>Septuagint</i>, <i>Vulgate Latin</i>,
+<i>Syriac</i>, <i>Arabic</i>, and <i>Ethiopic</i> verſions, as <i>Pſ.</i> cxii,
+cxxxviii, cxlvi, cxlvii, cxlviii. Where he died, is
+not certain; very probably in <i>Jeruſalem</i>; where,
+according to <i>Pſeudo-Epiphanius</i> and <i>Iſidore</i>{g}, he
+was buried, by the monuments of the prieſts; but
+according to the <i>Cippi Hebraici</i>{h}, he was buried in
+a large cave, in the declivity of the mount of
+<i>Olives</i>.
+#block h
+C H A P. I.
+#block a
+#dropcap T
+THIS chapter contains the firſt ſermon of
+the prophet <i>Haggai</i>, to the people of the
+<i>Jews</i>, directed to <i>Zerubbabel</i> the governor, and
+<i>Joſhua</i> the high-prieſt. The date of which is fixed,
+ꝟ. 1. It begins with a charge againſt that peo-
+ple; ſaying the time to build the houſe of the
+Lord was not come, ꝟ. 2. which is refuted by
+the prophet; arguing, that if the time to ciel their
+dwelling-houſes was come, then much more the
+time to build the Lord’s houſe, ꝟ. 3. 4. They
+are urged to conſider how unſucceſsful they had
+been in their civil employments and labours, which
+was owing to their neglect of building the temple;
+wherefore if they conſulted their own good, and
+the glory of God, the beſt way was to ſet about
+it in all haſte, and with diligence, ꝟ. 5, 6, 7, 8, 9.
+yea, even the famine, which they had been afflicted
+with for ſome time, and which affected both man
+and beaſt, ſprung from the ſame cauſe, ꝟ. 10, 11.
+This diſcourſe had ſuch an effect upon the gover-
+nor, high-prieſt, and people, that they immediately
+roſe up, and went about the work they were ex-
+#block b
+horted to; upon which the prophet, by a ſpecial
+meſſage from the Lord, promiſes his preſence with
+them, ꝟ. 12, 13, 14, 15.
+ꝟ. 1. <i>In the ſecond year of Darius the king</i>, &c.]
+That is, of <i>Perſia</i>; he is ſpoken of as if he was
+the only king in the world; and indeed he was
+the then greateſt king in it; and therefore is em-
+phatically called <i>the king</i>. This was not <i>Darius</i>
+the <i>Mede</i>, as <i>Genebrard</i>; who was cotemporary
+with <i>Cyrus</i>, and partner in the kingdom; nor <i>Da-</i>
+<i>rius Nothus</i>, as <i>Scaliger</i>, and thoſe that follow him;
+ſince the ſecond year of this <i>Darius</i> was, accord-
+ing to <i>Cocceius</i>, who follows this opinion, 138
+years after the firſt edict of <i>Cyrus</i>; and ſo <i>Zerub-</i>
+<i>babel</i> and <i>Joſhua</i> muſt exerciſe their office, the one
+of governor, the other of high-prieſt, ſuch a term
+of years, and more, which is not credible; and
+ſome of the <i>Jews</i> in captivity muſt have lived up-
+wards of 200 years; even thoſe who ſaw the tem-
+ple in its firſt glory, before the captivity, and now
+beheld it in <i>Haggai</i>’s time, in a very different con-
+#catch dition,
+#notes
+a | {he:חגג} feſtum celebravit, Buxtorf.
+b | Comment. in c. i. 1. So Stockius, p. 306.
+c | Onomaſt. Sacr. p. 262, 779.
+d | Comment. in c. i. 1.
+e | De Prophet. Vita & Interitu, c. 20.
+f | De Vita & Morte Sanct. c. 49.
+g | Ut ſupra.
+h | Ed. Hottinger, p. 27.
+
+#page 635 f639
+#head Ch. i. ꝟ. 2—5. <i>H A G G A I.</i> 635
+#block a
+dition, ch. ii. 3. It ſeems therefore more pro-
+bable, according to <i>Joſephus</i>{i}, and others, that
+this was <i>Darius Hyſtaſpis</i>, who was choſen king
+by the nobles of <i>Perſia</i>, upon his horſe’s neighing
+firſt, as <i>Herodotus</i>{k} relates: the ſecond year of his
+reign was about 17 or 18 years after the procla-
+mation of <i>Cyrus</i>; during whoſe reign, he being
+much engaged in affairs abroad, and the reign of
+his ſucceſſor <i>Cambyſes</i>, the enemies of the <i>Jews</i>,
+encouraged by the latter, greatly obſtructed the
+building of the temple, and diſcouraged them from
+going on with it; but when this king came to
+the throne, things took another turn, being fa-
+voured by him; for <i>Joſephus</i>{l} relates, that when
+a private perſon, he vowed if ever he became king,
+whatever of the holy veſſels were in <i>Babylon</i>, he
+would ſend to the temple at <i>Jeruſalem</i>; and upon
+ſolicitations made to him, the <i>Jews</i> were encou-
+raged to go on with the building of it: <i>in the</i>
+<i>ſixth month</i>; the month <i>Elul</i>, anſwering to part
+of <i>Auguſt</i>, and part of <i>September</i>; which was the
+ſixth, reckoning from the month <i>Niſan: in the</i>
+<i>firſt day of the month</i>; which was the feaſt of the
+new moon: <i>came the word of the Lord by Haggai</i>
+<i>the prophet</i>; or, <i>by the hand of Haggai</i>{m}; by his
+means; he was the inſtrument, by whom the Lord
+delivered his word; the word was not the pro-
+phet’s, but the Lord’s; and this is obſerved to
+give weight and authority to it: <i>unto Zerubbabel</i>
+<i>the ſon of Shealtiel</i>; the ſame who is called <i>Sala-</i>
+<i>thiel</i>, <i>Matt.</i> i. 12. <i>Luke</i> iii. 27. according to <i>Kim-</i>
+<i>chi</i> and <i>Ben Melech</i>, he was the grandſon of <i>Sala-</i>
+<i>thiel</i>; tho’ rather <i>Salathiel</i> ſeems to be his uncle,
+he being the ſon of <i>Pedaiah</i> his brother, 1 <i>Chron.</i>
+iii. 17, 18, 19. however, he was his heir and ſuc-
+ceſſor in the government, and ſo called his ſon;
+ſee the note on <i>Matt.</i> i. 12: <i>governor of Judah</i>;
+not king; for the country was under the domi-
+nion of the king of <i>Perſia</i>, and <i>Zerubbabel</i> was a
+deputy-governor under him; ſo the apocryphal
+<i>Ezra</i> calls him governor of <i>Judea</i>, 3 <i>Eſd.</i> vi. 27.
+and according to <i>Joſephus</i>{n}, he was made gover-
+nor of the captive <i>Jews</i>, when in <i>Babylon</i>, being
+in great favour with the king of <i>Babylon</i>; and
+with two more, were his body-guards; and he was
+continued governor by the <i>Perſians</i>, when the <i>Jews</i>
+returned to their land: <i>and to Joſhua the ſon of</i>
+<i>Joſedech the high-prieſt</i>; who is called <i>Jeſhua</i>, and
+his father <i>Jozadak</i>, <i>Ezra</i> iii. 2. his father was car-
+ried captive by <i>Nebuchadnezzar</i>, 1 <i>Chron.</i> vi. 15.
+now, to theſe two principal perſons in the com-
+monwealth of <i>Judea</i>, was the word of the Lord
+ſent by the prophet; the one having the chief
+power in civil things, and the other in things eccle-
+ſiaſtical; and both had an influence upon the peo-
+ple; but very probably were dilatory in the work
+of building the temple; and therefore have a meſ-
+ſage ſent to them, to ſtir them up to this ſervice:
+<i>ſaying</i>, as follows:
+ꝟ. 2. <i>Thus ſpeaketh the Lord of hoſts</i>, &c.] Of
+armies above and below; whom all ought to re-
+verence, honour, and obey; who was able to ſup-
+port his people in building his houſe, and protect
+them from their enemies, which ſhould have been
+an encouragement to them; and to puniſh them
+for their neglect of it, which might have deterred
+them from it. This preface is made, to ſhew that
+what follow were not the words of the prophet,
+#block b
+but of the Lord; and therefore to be the more
+regarded, and the truth of them not to be doubted
+of: <i>ſaying, this people ſay</i>; repeating the words of
+the people of the <i>Jews</i> to <i>Zerubbabel</i> and <i>Joſhua</i>,
+that they might obſerve them, and the wickedneſs
+and ingratitude in them. <i>This people</i>, lately brought
+out of the captivity of <i>Babylon</i>, and loaded with
+various bleſſings and benefits; and not a few of
+them, but the generality of them, the body of
+them, expreſſed themſelves after this manner, when
+preſſed to build the temple: <i>the time is not come</i>,
+<i>the time that the Lord’s houſe ſhould be built</i>; ſug-
+geſting, that the ſeventy years of <i>Jeruſalem</i>, and
+the temple lying in ruins, reckoning from the
+deſtruction of them in the 19th year of <i>Nebuchad-</i>
+<i>nezzar</i>, were not yet fulfilled; or rather intimating,
+that it was not the time in providence, ſince they
+had been forbid and hindered in former reigns from
+going on with the work; or ſince it had been a
+time of famine and diſtreſs with them, it was not
+a time fit and convenient to carry on ſuch a ſer-
+vice; and tho’ they did not lay aſide all thoughts
+of it, yet they judged it right and proper to defer
+it to a more convenient time, when they were bet-
+ter ſettled, and in a better capacity to engage
+in it.
+ꝟ. 3. <i>Then came the word of the Lord by Haggai</i>
+<i>the prophet</i>, &c.] This is a ſecond prophecy, di-
+ſtinct from the former; that was delivered to the
+two governors, ſetting forth the ſentiments and
+language of the people concerning the building of
+the temple, which was left with them to conſider
+how juſt it was; but this is ſent to the people
+themſelves, expoſtulating with them about the folly
+and ingratitude of it: <i>ſaying</i>, as follows:
+ꝟ. 4. <i>Is it time for you, O ye, to dwell in your</i>
+<i>cieled houſes?</i> &c.] They could not only find
+time, leiſure and conveniency to build houſes to
+dwell in; but to wainſcot them, and ciel them
+with boards of cedar, as the <i>Targum</i>; as bad as
+the times were complained of; and could ſit in
+them, indulging themſelves in luxury, eaſe and
+ſloth; and why then was it not a fit and con-
+venient time, as well to build the houſe of the
+Lord in? <i>and this houſe lie waſte?</i> or, <i>and ſhall</i>
+<i>this houſe lie waſte?</i> or, <i>when this houſe lies waſte</i>{o}?
+not indeed in its rubbiſh and ruins, as it was de-
+moliſhed by the <i>Chaldeans</i>, and left; but with a
+bare foundation, laid ſome years ago, and ever
+ſince neglected; the ſuperſtructure not carried on,
+and much leſs built up to be fit for ſervice; and
+therefore might be ſaid with propriety to lie waſte
+and deſolate, being unfiniſhed, unfit for uſe, and
+no regard had unto it. <i>David</i> was of another
+mind, 2 <i>Sam.</i> vii. 2. and truly religious perſons
+will be more concerned for the houſe of God than
+for their own houſes.
+ꝟ. 5. <i>Now therefore thus ſaith the Lord of hoſts</i>,
+&c.] The Lord God omniſcient and omnipotent,
+that ſaw all their actions, and could puniſh for
+them; ſince they were ſo careful of their own
+houſes, and adorning them, and ſo careleſs of his
+houſe; he would have them now ſit down, and
+ſeriouſly think of theſe things, and of what he
+ſhould further obſerve unto them: <i>conſider your</i>
+<i>ways</i>; their ſinful ways, and repent of them, and
+forſake them, particularly their ingratitude before
+obſerved; and their civil ways, their common ways
+#catch of
+#sig 2
+#notes
+i | Antiq. l. 11. c. 3. §. 1. and c. 4. §. 5, 7.
+k | Thalia, ſive l. 3. c. 84, 85, 86.
+l | Ut ſupra.
+m | {he:ביד חגי} in manu Aggæi. V. L. Pagninus, Montanus, Cocceius.
+n | Ut ſupra.
+o | {he:והבית הזה חרב} & domus iſta deſerta manebit? Druſius; quum domus hæc vaſta eſt? Junius & Tremellius, Piſcator; dum domus hæc deſolata eſt? Cocceius.
+
+#page 636 f640
+#head 636 <i>H A G G A I.</i> Ch. i. ꝟ. 6—9.
+#block a
+of life; their labour, work and buſineſs, they were
+continually employed in; and obſerve the event
+of them; what ſucceſs they had, what theſe iſſued
+in; whether there were not ſome viſible tokens of
+the divine diſpleaſure on them, which rendered all
+their attempts to ſupport and enrich themſelves and
+families vain, and of no effect: and they would
+do well to conſider, to what all this was to be im-
+puted; whether it was not chiefly owing to this,
+their neglect of the houſe of God; and this he
+would have conſidered, not in a ſlight, curſory
+way; but with great earneſtneſs, diligence, and
+application of mind: <i>put</i>, or <i>ſet your hearts upon</i>
+<i>your ways</i>{p}; ſo it may be literally rendered.
+ꝟ. 6. <i>Ye have ſown much, and bring in little</i>, &c.]
+Contrary to what is uſually done; the ſeed that
+is ſown is but little, in compariſon of what ſprings
+up, is reaped, and gathered into the barn; which
+commonly affords ſeed again to the ſower, and
+bread to the eater; but here much land was tilled,
+and a great deal of ſeed was ſown in it; but a
+thin crop was produced, little was gathered into
+the barn; a bleſſing being withheld from the earth,
+and from their labours, becauſe of their ſins; which
+they would do well to think of, and the cauſe of
+it: <i>ye eat, but ye have not enough</i>; what the earth
+did yield, and which they gathered in, they made
+food of, and ate of it; yet it was not ſufficient to
+ſatisfy their hunger; or it was not bleſſed for their
+nouriſhment; or they had a canine appetite in
+judgment given them, ſo that they were never
+ſatisfied: or, it was <i>not for fulneſs</i>{q}; they were
+not filled with it to ſatisfaction, but ſtill craved
+more; and yet it may be, durſt not eat more, if
+they had it, leſt they ſhould want the next day:
+<i>ye drink, but ye are not filled with drink</i>; or, <i>not to</i>
+<i>inebriation</i>{r}; it was not ſufficient to quench their
+thirſt, much leſs to make them merry and chearful:
+the vines produced ſuch a ſmall quantity of grapes,
+and thoſe ſo little wine, that they had not enough
+to drink, at leaſt could not drink freely, but ſpa-
+ringly, leſt it ſhould be all ſpent, before another
+vintage came: <i>ye clothe you, but there is none warm</i>;
+or, <i>but</i> it is <i>not for heat to him</i>{s}; to any one; ſo
+rigorous the ſeaſon, ſo extreme the cold, that his
+cloaths will not keep him warm, even tho’ the
+climate was naturally and uſually hot: <i>and he that</i>
+<i>earneth wages, earneth wages to put into a bag with</i>
+<i>holes</i>; or, <i>pierced thro’</i>{t}; if a man is hired as a
+labourer, and gets much wages, and brings it
+home, and lays it up; or if he trades and mer-
+chandiſes, and has great gains by it, and thinks
+to amaſs great riches; yet, what thro’ loſſes, and
+the dearneſs of proviſions, and the many ways he
+has for the ſpending of his money, it is as if he
+put it into a bag full of holes, and it ran thro’ as
+faſt as put into it; ſignifying hereby, that all his
+pains and labour were in vain.
+ꝟ. 7. <i>Thus ſaith the Lord of hoſts, conſider your</i>
+<i>ways.</i>] What they have been; what has been
+the conſequence of them; and to what the above
+things are to be aſcribed. This exhortation is re-
+peated, to impreſs it the more upon their minds;
+and to denote the importance of it, and the ne-
+ceſſity of ſuch a conduct; ſee the note on ꝟ. 5.
+#block b
+ꝟ. 8. <i>Go up to the mountain</i>, &c.] Or, <i>that</i>
+<i>mountain</i>{u}; pointing either to <i>Lebanon</i>, to cut
+down cedars, and bring them from thence for the
+building of the temple; or mount <i>Moriah</i>, on
+which the temple was to be built; and thither
+carry the wood they fetched from <i>Lebanon</i>, or were
+brought from thence by the <i>Tyrians: and bring</i>
+<i>wood</i>; or, <i>that ye may bring wood</i> from <i>Lebanon</i>;
+or any other mountain, on which wood grew, to
+mount <i>Moriah: and build the houſe</i>; the temple,
+whoſe foundation was already laid, but the ſuper-
+ſtructure was neglected: now the Lord would have
+them go on with it immediately, out of hand, with
+the utmoſt diligence, alacrity and vigour; and not
+deſiſt till the whole building was completed: <i>and</i>
+<i>I will take pleaſure in it</i>; as a type of Chriſt, for
+whoſe ſake he was ſo deſirous of having it built;
+into which he was to come, and there appear as
+the promiſed Saviour. It ſignifies moreover, that
+the Lord would not only take pleaſure in the tem-
+ple built, but in their work in building it; which
+would be acceptable to him, being according to
+his mind and will; and that he would take plea-
+ſure in, and accept of them, being worſhippers
+therein, when they worſhipped him in ſpirit, and
+in truth in it; and in their ſervices, ſacrifices,
+prayers and praiſes, being rightly offered; and
+that he would forgive their ſins, and be propitious
+to them for his Son’s ſake, the antitype of the
+temple: <i>and I will be glorified, ſaith the Lord</i>; by
+his people here, and by the worſhip and ſervice
+they ſhould perform: or, <i>I will ſhew myſelf glo-</i>
+<i>rious</i>{w}; that is, ſhew his glory, cauſing his She-
+kinah to dwell here in glory, as the <i>Targum</i> is.
+The <i>Jews</i> obſerve, that the letter {he:ה} is wanting in
+the word here uſed, which numerically ſignifies
+<i>five</i>; hence they gather that five things were want-
+ing in the ſecond temple, the ark, the Urim and
+Thummim, the fire from heaven, the Shekinah
+or the divine majeſty, and the Holy Ghoſt.
+ꝟ. 9. <i>Ye looked for much, and lo</i>, it came <i>to</i>
+<i>little</i>, &c.] They looked for a large harveſt, and
+very promiſing it was for a while; but in the end
+it came to little; it was a very ſmall crop, very
+little was reaped and gathered in: or, <i>in looking</i>,
+ye looked <i>to increaſe</i>{x}; your ſubſtance; had raiſed
+expectations of making themſelves and families by
+their agriculture, and by their plantations of vines
+and olives, and by their trade and merchandiſe;
+and it dwindled away, and came to little or no-
+thing; their riches, inſtead of being increaſed, were
+diminiſhed: <i>and when ye brought</i> it <i>home, I did</i>
+<i>blow upon it</i>; when they brought into their barns
+or houſes the produce of their land, labour and
+merchandiſe, which was but little; the Lord blew
+a blaſt upon that little, and brought rottenneſs and
+worms into it, as <i>Jarchi</i>; ſo that it was not a
+bleſſing to them, but a curſe. So the <i>Targum</i> in-
+terprets it, “behold I ſent a curſe upon it: or,
+<i>I blew it away</i>{y}; as any light thing, ſtraw or
+ſtubble, or thiſtle-down, are blown away with a
+wind; ſo eaſily can the Lord, and ſometimes he
+does, ſtrip men of that little ſubſtance they have;
+riches by his orders make themſelves wings, and
+flee away; or he, by one providence or another,
+#catch blows
+#sig 1
+#notes
+p | {he:שימו לבבכם} ponite corda veſtra, V. L. ponite cor veſtrum, Burkius.
+q | {he:לשבעה} ad ſatietatem, Calvin, De Dieu; ad ſaturitatem, Munſter.
+r | {he:לשכרה} ad ebrietatem, Tigurine verſion, Vatablus, Calvin, De Dieu.
+s | {he:ואין לחם לו} & non eſt ad calorem ei, De Dieu; ſed nemo ita ut ſit calor ipſi, Junius & Tremellius, Piſcator; ut calefiat ei, Burkius.
+t | {he:נקוב} pertuſum, V. L. Munſter, Tigurine verſion, Vatablus, Junius & Tremellius, Piſcator; perforatum, Munſter, Varenius.
+u | {he:ההר} in iſtum montem, Junius & Tremellius, Piſcator.
+w | {he:אכבד} glorioſum me oſtendam, Vatablus.
+x | {he:אל הרבה} ad rem augendam, Grotius.
+y | {he:נפחתי בו} exſufflo illud, Vatablus; efflo illud, Junius & Tremellius; difflo, Piſcator; difflavi, Druſius, Cocceius.
+
+#page 637 f641
+#head Ch. i. ꝟ. 10—13. <i>H A G G A I.</i> 637
+#block a
+blows them away like chaff before the wind: <i>why</i>,
+<i>ſaith the Lord of hoſts?</i> what was the cauſe and
+reaſon of this? which queſtion is put, not on his
+own account, who full well knew it; but for their
+ſakes, to whom he ſpeaks, that they might be
+made ſenſible of it; and in order to that, to in-
+troduce what follows, which is an anſwer to the
+queſtion: <i>becauſe of mine houſe, that is waſte</i>; which
+they ſuffered to lie waſte, and did not concern them-
+ſelves about the rebuilding of it: this the Lord
+reſented, and for this reaſon blaſted all their la-
+bours: <i>and ye run every man unto his own houſe</i>;
+were very eager, earneſt, and diligent in building,
+beautifying, and adorning their own houſes; taking
+care of their own domeſtic affairs; ſparing no coſt
+nor pains to promote their own ſecular intereſt;
+running in all haſte to do any thing, and every
+thing to increaſe their worldly ſubſtance; but ſat
+ſtill, were idle and ſlothful, careleſs and negligent
+about the houſe of God, and the affairs of it.
+ꝟ. 10. <i>Therefore the heaven over you is ſtayed from</i>
+<i>dew</i>, &c.] Or, <i>therefore over</i>, or <i>upon you</i>{a}; where
+ſhould be a ſtop; that is, becauſe of your neg-
+lect of the houſe of God; therefore upon you, and
+upon you only, and not upon other nations, the
+heaven is reſtrained from letting down the dew:
+or, <i>therefore</i> I am <i>againſt you</i>{b}; for the above
+reaſon, and which the following things ſhew; and
+ſad it is to have God to be an enemy, and againſt
+a people! or, <i>for your ſake</i>; ſo the <i>Syriac</i> verſion;
+to which ſenſe is the <i>Targum</i>, “therefore for your
+“ſins;” and ſo <i>Jarchi: the heaven is ſtayed from</i>
+<i>dew</i>; none deſcends from it; the Lord who has
+the ordering of it, will not ſuffer it: to have the
+dew fall upon the earth in the night-ſeaſon, is a
+great bleſſing; it makes the earth fruitful, revives
+the corn, plants and herbs, and cauſes them to
+flouriſh and increaſe; and to have it reſtrained is a
+judgment: <i>and the earth is ſtayed</i> from <i>her fruit</i>;
+from bringing forth its increaſe, which is the con-
+ſequence of the dew being withheld.
+ꝟ. 11. <i>And I called for a drought upon the land</i>,
+&c.] Upon the whole land of <i>Judea</i>; as he with-
+held the dew and rain from falling on it to moiſten
+it, refreſh it, and make it fruitful; ſo he ordered
+a vehement heat to dry and parch it; and directed
+the rays of the ſun to ſtrike with great force upon
+it, and cauſe the fruits of it to wither; and which
+is done by a word of his; when he calls, every
+creature obeys. There is an elegant <i>paronomaſia</i>,
+which ſhews the juſtneſs of ſuch a proceeding, that
+it was according to the law of retaliation; they
+ſuffered the houſe of God to lie {he:חרב} <i>waſte</i>, and
+therefore he calls for {he:חרב} a <i>waſting</i> drought to
+come upon their land: <i>and upon the mountains</i>;
+where herbage grew, and herds of cattel, and
+flocks of ſheep were fed; but now the graſs, thro’
+the drought was withered away, and ſo no pa-
+ſturage for them, and in courſe muſt periſh: <i>and</i>
+<i>upon the corn, and upon the new wine, and upon the</i>
+<i>oil</i>; that is, upon the corn-fields, and upon the
+vines, and olive-trees; ſo that they produced but
+very little corn, wine, and oil, and that not very
+good, and which was not ſatisfying and refreſhing;
+at leaſt there were not enough for their ſupport
+and comfort: now theſe three things were the prin-
+cipal neceſſaries of life in the country of <i>Judea</i>,
+and therefore a ſcarcity of them was very diſtreſ-
+#block b
+ſing: <i>and upon that which the ground bringeth forth</i>;
+whatever elſe not mentioned the earth produced,
+as figs, pomegranates, and other fruit: <i>and upon</i>
+<i>men, and upon cattel</i>; who not only ſuffered in this
+drought, by the above-ſaid things it came upon;
+but by diſeaſes it produced upon them, as the pe-
+ſtilence and fever among men, and murrain upon
+the cattel: <i>and upon all the labour of the hands</i>;
+of men; whatſoever fields and gardens, trees and
+plants of every kind, that were ſet and cultivated
+by them. Of this drought, and the famine that
+came upon it, we no where elſe read; but there is
+no doubt to be made of it.
+ꝟ. 12. <i>Then Zerubbabel the ſon of Shealtiel, and</i>
+<i>Joſhua the ſon of Joſedech the high-prieſt</i>, &c.]
+Here follows an account of the ſucceſs of <i>Haggai</i>’s
+prophecy; with what power and efficacy the word
+of the Lord by him was attended; how it at once
+reached and affected the hearts of princes and peo-
+ple, and brought them to obedience to the will of
+God. The governor and high-prieſt are men-
+tioned firſt, as being the principal perſons, and
+who very probably firſt declared their ſenſe of their
+former neglect, and their readineſs to do as they
+were directed; which was ſetting a good example
+to the people, and doubtleſs had ſome influence
+upon them: <i>with all the remnant of the people</i>,
+<i>obeyed the voice of the Lord their God</i>; not the two
+leading men in church and ſtate only; but all the
+people that came out of the <i>Babyloniſh</i> captivity,
+who were but a remnant; a few that were left
+thro’ various calamities they had been expoſed
+unto; theſe, one and all, ſignified how willing and
+ready they were to do the work of the Lord en-
+joined them: or, they <i>heard the voice of the Lord</i>{c};
+by the prophet, very attentively and ſeriouſly; and
+received and regarded it, not as the word of men,
+but as the word of God; and determined to act
+according to it: <i>and the words of Haggai the pro-</i>
+<i>phet</i>; or, <i>and for the words of Haggai the prophet</i>{d};
+becauſe of them, conſidering them as coming from
+the Lord himſelf: <i>(as the Lord their God had ſent</i>
+<i>him)</i>; regarding him as having a miſſion and com-
+miſſion from the Lord to deliver them to them:
+<i>and the people did fear before the Lord</i>; perceiving
+that he was diſpleaſed with them for the neglect of
+his houſe; and that this drought upon them was a
+chaſtiſement and correction for this ſin; and fear-
+ing leſt his wrath ſhould continue, and they ſhould
+be more ſeverely dealt with, on account of their
+tranſgreſſions.
+ꝟ. 13. <i>Then ſpake Haggai the Lord’s meſſenger</i>,
+&c.] Which ſome render <i>angel</i>; hence ſprung
+that notion, imbibed by ſome, that he was not a
+man, but an angel; whereas this only reſpects his
+office, being ſent of God as an embaſſador, in his
+name, with a meſſage to his people: he now ob-
+ſerving what effect his prophecy had upon the
+people; they being convinced of their ſin, and ter-
+rified with the judgments of God upon them, and
+fearing that worſe ſtill would attend them; in
+order to revive their ſpirits, and comfort them,
+ſpake the words unto them which follow: and this
+he <i>did in the Lord’s meſſage unto the people</i>; not of
+his own head, nor out of the pity of his own heart
+merely; but as a prophet of the Lord, having a
+freſh meſſage from him to carry a promiſe to them
+for their comfort and encouragement: <i>ſaying, I</i>
+#catch am
+#sig Vol. II. N. 42. 7 Y
+#notes
+a | {he:על־כן עליכם} propterea ſuper vos, Varenius, Reinbeck, Burkius.
+b | Idcirco contra vos, Junius & Tremellius, Piſcator.
+c | {he:וישמע} & audivit, Vulg. Lat. Pagninus, Montanus, Burkius.
+d | {he:ועל דברי חגי} idque propter verba Chaggai, Varenius, Reinbeck.
+
+#page 638 f642
+#head 638 <i>H A G G A I.</i> Ch. i. ꝟ. 14, 15.
+#block a
+am <i>with you, ſaith the Lord</i>; to pardon their ſins;
+to accept their perſons; to remove his rod from
+them; to aſſiſt them in the work of building the
+temple, they were now willing to engage in; to
+protect them from their enemies, and to ſtrengthen
+them to go on with the work till they had finiſhed
+it; a ſhort promiſe, but a very full one: it was
+ſaying much in a little, and enough to remove
+all their fears, to ſcatter all their doubts, and to
+bear them up, and thro’ all diſcouragements.
+ꝟ. 14. <i>And the Lord ſtirred up the ſpirit of Ze-</i>
+<i>rubbabel the ſon of Shealtiel, governor of Judah</i>;
+<i>and the ſpirit of Joſhua the ſon of Joſedech the high-</i>
+<i>prieſt</i>; <i>and the ſpirit of all the remnant of the peo-</i>
+<i>ple</i>, &c.] He rouſed them up from that ſleep
+and ſloth in which they were before, both the go-
+vernors and common people; he wrought in them
+both to will and do; or a willing mind to do his
+work in building his houſe; he gave them a ſpi-
+rit both of induſtry and courage; he enabled them
+to ſhake off that ſluggiſh diſpoſition they were at-
+tended with, and that fear of men which poſſeſſed
+them; he inſpired them with zeal and reſolution
+to enter upon the work at once, and purſue it with
+cloſe application; the Lord only could do this:
+<i>and they came and did work in the houſe of the Lord</i>
+<i>of hoſts their God</i>; the governor and high-prieſt
+came to direct and overſee, encourage and animate
+#block b
+the people, by their preſence and example; and
+the people to do the ſeveral parts of ſervice that
+belonged to them, according to their genius and
+employment.
+ꝟ. 15. <i>In the four and twentieth day of the ſixth</i>
+<i>month</i>, &c.] Or, <i>in the four and twentieth of the</i>
+<i>month, in the ſixth</i>; in that ſixth month before-
+mentioned, ꝟ. 1. On this day they came and
+worked; not the ſixth from <i>Tiſri</i>, for the <i>Jews</i>
+had two ways of beginning their years, which
+would have anſwered to part of <i>February</i>; and
+therefore choſe by ſome interpreters, as being a
+proper time to begin building; but no regard is
+had to the fitneſs of the ſeaſon, but to the order
+of the Lord; but the ſixth month from <i>Niſan</i>,
+and anſwers to part of <i>Auguſt</i>; for ſo the months
+are reckoned in the prophecy of <i>Zechariah</i>, who
+began to propheſy the ſame year as <i>Haggai</i> did;
+ſee <i>Zech.</i> i. 1, 7. and vii. 1. this was three and
+twenty days after the prophecy was delivered out;
+during which time they might be employed in
+cutting of ſtones, and ſawing and hewing of wood,
+as <i>Jarchi</i> ſuggeſts, and preparing for work in the
+temple: <i>in the ſecond year of Darius the king</i>; ſee
+the note on ꝟ. 1. Here ſome begin a new chapter,
+but wrongly; ſince if theſe words do not belong
+to the preceding, there would be a contradiction in
+joining them with the beginning of the next.
+#block h
+C H A P. II.
+#block a
+#dropcap T
+THIS chapter contains three ſermons or pro-
+phecies, delivered by the prophet to the
+people of the <i>Jews</i>. The deſign of the firſt is
+to encourage them to go on with the building of
+the temple, tho’ it might ſeem to come greatly
+ſhort of the former temple, as to its outward form
+and ſplendor. The time of the prophecy, ꝟ. 1.
+an order to deliver it to the governor, high-prieſt,
+and all the people, ꝟ. 2. A queſtion is put con-
+cerning the difference between this temple and the
+former; between which it is ſuggeſted there was
+no compariſon; which is aſſented to by ſilence,
+ꝟ. 3. nevertheleſs the prince, prieſt, and people
+are exhorted to go on ſtrenuouſly in the work of
+building; encouraged with a promiſe of the pre-
+ſence of the Lord of hoſts, and of his word, in
+whom he covenanted with them at their coming
+out of <i>Egypt</i>, and of the bleſſed Spirit, and his
+continuance with them, ꝟ. 4, 5. and the more to
+remove their fears and faintings, it is declared that
+in a very ſhort time a moſt wonderful thing ſhould
+be done in the world, which would affect all the
+nations of the earth; for that illuſtrious perſon
+would come, whom all nations do, or ſhould de-
+ſire; and not only come into the world, but into
+that temple they were building; and give it a
+greater glory than the former; yea a greater glory
+than if all the gold and ſilver of the world were
+laid out upon it, or brought into it; which being
+all the Lord’s, could have been eaſily done by
+him; but he would give in it ſomething infinitely
+greater than that, even the prince of peace, with
+all the bleſſings of it, ꝟ. 6, 7, 8, 9. then follows
+the ſecond ſermon or prophecy, the time of which
+is obſerved, ꝟ. 10. and it is introduced with ſome
+queſtions concerning ceremonial uncleanneſs, by
+an unclean perſon’s touching holy fleſh with the
+ſkirt of his garment; and other things, which is
+confirmed by the anſwer of the prieſts, ꝟ. 11,
+12, 13. the application of which is made to the
+#block b
+people of the <i>Jews</i>, who were alike unclean; they,
+their works, and their ſacrifices, ꝟ. 14. and theſe
+are directed to conſider, that during the time they
+had neglected to build the temple, they were at-
+tended with ſcarcity of proviſions; their fields and
+vineyards being blaſted with mildew, or deſtroyed
+by hail, and all their labours proved unſucceſsful,
+ꝟ. 15, 16, 17. but now, ſince they had begun the
+work of building, ’tis promiſed they ſhould be
+bleſſed with every thing, tho’ they had nothing in
+ſtore, and every thing was unpromiſing to them;
+which is deſigned to encourage them to go on
+chearfully in their begun work, ꝟ. 18, 19. and
+the chapter is concluded with the laſt diſcourſe or
+prophecy, the date of which is given, ꝟ. 20. an
+inſtruction to deliver it to <i>Zerubbabel</i>, ꝟ. 21. fore-
+telling the deſtruction of the kingdoms of the hea-
+then; and the ſetting up of the kingdom of the
+Meſſiah, of whom <i>Zerubbabel</i> was a type, precious
+and honourable in the ſight of God, ꝟ. 22, 23.
+ꝟ. 1. <i>In the ſeventh month</i>, &c.] The month
+<i>Tiſri</i>, which anſwers to part of <i>September</i>, and part
+of <i>October: in the one and twentieth</i> day <i>of the</i>
+<i>month</i>; being a month, wanting three days, from
+the time the <i>Jews</i> came and worked in the houſe of
+the Lord, ch. i. 14, 15. it was toward the cloſe of the
+feaſt of tabernacles; ſee <i>Lev.</i> xxiii. 34: <i>came the</i>
+<i>word of the Lord by the prophet Haggai</i>; the word of
+prophecy, as the <i>Targum</i>: this was from the Lord,
+not from the prophet himſelf; he was only the
+meſſenger ſent with it to deliver it: <i>ſaying</i>, to him
+the prophet, giving him orders, as follow:
+ꝟ. 2. <i>Speak now to Zerubbabel the ſon of Sheal-</i>
+<i>tiel, governor of Judah</i>, &c.] Of whom, his de-
+ſcent and dignity, ſee the note on ch. i. 1. The
+<i>Septuagint</i> verſion wrongly renders it, <i>of the tribe</i>
+<i>of Judah</i>; in which it is followed by the <i>Arabic</i>
+verſion; for tho’ he was of the tribe of <i>Judah</i>,
+this does not ſufficiently diſtinguiſh him; nor does
+#catch it
+#notes
+
+#page 639 f643
+#head Ch. ii. ꝟ. 3, 4. <i>H A G G A I.</i> 639
+#block a
+it anſwer to the word here uſed, which is expreſ-
+ſive of his office and dignity. The <i>Vulgate Latin</i>
+verſion, <i>Luther</i> and <i>Caſtalio</i>, omit the particle {he:נא},
+rendered <i>now</i>, which is very emphatical. The pro-
+phet is ordered to go and ſay what he is bid, di-
+rectly, immediately, at once, without any delay;
+the very day before mentioned, yea at that very
+inſtant or moment, the people being now at work,
+under the eye of their governor; in order to re-
+move an offence, which might diſcourage them in
+their work, taken from the meanneſs of the build-
+ing, in compariſon of the former temple: <i>and to</i>
+<i>Joſhua the ſon of Joſedech the high-prieſt</i>, <i>and to the</i>
+<i>reſidue of the people</i>; theſe, beſides the two for-
+mer, even the whole body of the people, the rem-
+nant that were come out of the captivity of <i>Ba-</i>
+<i>bylon: ſaying</i>, to the above perſons, as follows:
+ꝟ. 3. <i>Who</i> is <i>left among you that ſaw this houſe</i>
+<i>in her firſt glory?</i> &c.] Not taken away by death,
+yet alive, and dwelling among them; and who
+lived before the deſtruction of the firſt temple
+built by <i>Solomon</i>; and has ſeen it in all its mag-
+nificence; its grand and noble ſtructure; its ſtately
+pillars; its carved work and decorations of gold.
+This ſhows that it was not in the times of <i>Darius</i>
+<i>Nothus</i>, but of <i>Darius Hyſtaſpis</i>, that <i>Haggai</i> pro-
+pheſied: thoſe who go the former way, make theſe
+men to have lived near two hundred years at leaſt,
+which was greatly beyond the common time of
+man’s life in that age; or conſider theſe words as
+a mere ſuppoſition, that if there were, or had been
+ſuch perſons then living, this building, in com-
+pariſon of the former, muſt have appeared mean
+and contemptible unto them: but the words ma-
+nifeſtly imply that there were perſons among them
+then living, who had ſeen <i>Solomon</i>’s temple in all
+its glory; and who are particularly and perſonally
+addreſſed in the following clauſes; and of whom
+there might be ſeveral at this time, going the latter
+way; for the ſeventy years captivity are to be
+reckoned from the fourth year of <i>Jehoiakim</i>, in
+which the captivity began, and which was the firſt
+year of <i>Nebuchadnezzar</i>, <i>Jer.</i> xxv. 1, 11, 12. but
+it was not until the nineteenth year of his reign,
+that the temple was burnt by him, <i>Jer.</i> lii. 12, 13.
+and the time of <i>Haggai</i>’s propheſying being about
+ſeventeen or eighteen years after the proclamation
+of <i>Cyrus</i>, when the ſeventy years captivity ended;
+this ſhows that it was ſcarcely ſeventy years from
+the time the temple was deſtroyed; and therefore
+it may be reaſonably ſuppoſed there were ſeveral
+ancient perſons living that could remember to have
+ſeen it; and it is certain, that there were a great
+number of ſuch living that returned from <i>Babylon</i>,
+who wept when they ſaw the foundation of the ſe-
+cond temple laid, which was but fifteen years be-
+fore this, <i>Ezra</i> iii. 12. ſome of whom, in all pro-
+bability, were now alive, yea it is certain there
+were, to whom the following queſtions were put:
+<i>and how do ye ſee it now?</i> is not this that is build-
+ing very different from that? does it promiſe any
+thing like it? what ideas have you of it? can you
+conceive in your minds that it will ever riſe up
+to ſuch grandeur and ſtatelineſs as the former?
+what is your judgment, and what your ſentiments
+concerning it? can you think of it with equal de-
+light and pleaſure as of the former? is it <i>not in</i>
+<i>your eyes in compariſon of it as nothing?</i> don’t you
+think, that it is not to be mentioned, or once
+named, in compariſon of the former temple? or
+#block b
+that a man had as good ſay nothing at all, as to
+attempt a compariſon of them? or that this build-
+ing and nothing are alike? and that the one is a
+non-entity, as well as the other, comparatively
+ſpeaking, when ſet in competition with the firſt
+temple? and are not you of opinion, that the peo-
+ple had as good do nothing, and that in effect
+they are doing nothing, and all their labour loſt,
+who are working in this houſe? no anſwer is re-
+turned, nor any waited for: but it is as if the
+Lord had ſaid, I who am the omniſcient God, the
+diſcerner of the thoughts of men, know that theſe
+are your ſentiments, and theſe the reaſonings of
+your minds; and but now left diſcovering theſe
+thoughts of theirs, and ſpeaking out their minds
+freely as they might, which would tend to diſ-
+courage the governors and the people in carrying
+on the work they had engaged in; the Lord by
+the prophet ſays to them, as follows:
+ꝟ. 4. <i>Yet now be ſtrong</i>, <i>O Zerubbabel</i>, <i>ſaith the</i>
+<i>Lord</i>, &c.] Take heart, be of good courage,
+don’t be diſmayed at theſe things; tho’ the build-
+ing may be contemptible in the eyes of ſome, never-
+theleſs go on with it manfully and vigorouſly;
+let none deſpiſe the day of ſmall things; for from
+theſe low beginnings great things will ariſe, and
+glorious things will follow, as hereafter predicted;
+ſee <i>Zech.</i> iv. 9, 10. attend this work diligently,
+deſiſt not from it, continue to preſide over it, and
+encourage the people in it; let not thine heart
+faint, or thine hands be ſlack; act the part of a
+man, of a good man, and of a governor: <i>and be</i>
+<i>ſtrong</i>, <i>O Joſhua</i>, <i>ſon of Joſedech the high-prieſt</i>;
+don’t be diſheartened at what the ancients think
+and ſay concerning this temple, in which thou art
+to officiate as an high-prieſt, and as a type of him
+who ſhall come into this houſe, and ſo give it a
+glory the former never had; continue to give the
+neceſſary inſtructions to the builders, that every
+thing may be done in proper order, and to anſwer
+their end and uſe in the ſervice of the prieſthood;
+faint not, nor be diſcouraged, but act according
+to thy character, and ſhew thyſelf worthy of the
+office with which thou art inveſted; conſider in
+whoſe name thou acteſt, whoſe prieſt thou art, and
+in whoſe ſervice thou art employed: <i>and be ſtrong</i>,
+<i>all ye people of the land</i>, <i>ſaith the Lord</i>; let not
+your hearts ſink, or ſpirits fail, at hearing what
+the more ancient among you ſay of the difference
+between this and the former building, which your
+eyes never ſaw; don’t deſiſt from your work on
+this account, but go on with it; conſider what
+God has done for you, in bringing you out of
+captivity, and into your own land, and to the en-
+joyment of your civil privileges; conſider the ob-
+ligations you lie under to build an houſe for God;
+that this is not only a piece of gratitude, and
+ſhows a ſenſe of mercies received; but that it is
+for the glory of God, for your ſpiritual profit and
+advantage, and for the uſe and good of future
+poſterity; quit yourſelves therefore like men, and
+be ſtrong; ſee <i>Joſh.</i> i. 6, 7, 9. 1 <i>Cor.</i> xvi. 13: <i>and</i>
+<i>work</i>; that is, continue working, for they were at
+work; but there was danger of their leaving off
+working, being diſcouraged at what the ancient
+people ſaid; and therefore they are exhorted to go
+on in their work, and go thro’ it, and finiſh it;
+for ſo the word here uſed ſignifies, <i>and do</i>{e}; that
+is, the work thoroughly and effectually; or, as
+others render it, <i>and perfect</i>{f} the work begun, and
+#catch leave
+#sig 1
+#notes
+e | {he:ועשו} & facite, Vulg. Lat. Munſter, Pagninus, Montanus, Burkius.
+f | Perficite, Piſcator, Tarnovius, Varenius, Reinbeck.
+
+#page 640 f644
+#head 640 <i>H A G G A I.</i> Ch. ii. ꝟ. 5, 6.
+#block a
+leave it not unfiniſhed. <i>Aben Ezra</i>, <i>Jarchi</i>, <i>Kim-</i>
+<i>chi</i>, and <i>Ben Melech</i> connect this word with the
+beginning of the following verſe, thus, <i>and do the</i>
+<i>word</i>, or <i>thing which I covenanted with you</i>, &c.
+that is, obſerve the law, and do the command-
+ment then given; but very wrongly: nor is it
+only to be conſidered as directed to the people,
+but to the prince and prieſt alſo; for they had all
+work to do in the houſe of the Lord, as all ranks
+and degrees of men now have in the church of
+Chriſt; of which that houſe was typical: the
+prince or civil magiſtrate; not to preſcribe laws
+and rules to be obſerved in it, which only belongs
+to Chriſt, who is the ſole head, king, and law-
+giver; but to attend the ſervice of it, to protect
+and defend it, to promote the intereſt of it, and
+diſtribute chearfully to the maintenance of its mi-
+niſters, and to the neceſſities of the poor ſaints.
+Prieſts or miniſters of the word are to work;
+they are to labour in the word and doctrine; in
+preaching the goſpel; adminiſtring ordinances;
+governing the church; comforting ſaints; reprov-
+ing vice, and refuting error: deacons are to do
+their work, in taking care of the poor, and mind-
+ing the ſecular affairs of the church; and all pri-
+vate chriſtians are to work, to labour in prayer for
+the good of it; to hear the word, attend on all
+ordinances, and hold faſt the profeſſion of their
+faith; all which is to be done in the ſtrength and
+grace of Chriſt, without dependence on it, or ſeek-
+ing juſtification and ſalvation by it; encouraged,
+as the <i>Jews</i> are here, with the promiſe of the di-
+vine preſence: <i>(for I</i> am <i>with you</i>, <i>ſaith the Lord</i>
+<i>of hoſts)</i>; to help in every ſervice, and to protect
+from all enemies; and this makes the work and
+ſervice of the Lord’s houſe pleaſant and delight-
+ful, and ſecures from all doubts and fears, faint-
+ings and miſgivings of heart. This is to be un-
+derſtood of God the Father, the Lord of armies
+above and below; and if he is for, and with his
+people, they have nothing to fear from thoſe that
+are againſt them; or to be diſcouraged in his ſer-
+vice. The <i>Targum</i> wrongly interprets this of the
+word of the Lord, ſince he is meant in the next
+verſe.
+ꝟ. 5. According <i>to the word that I covenanted</i>
+<i>with you</i>, <i>when ye came out of Egypt</i>, &c.] Or
+rather, <i>with the word</i>, <i>in</i>, or <i>with whom I cove-</i>
+<i>nanted</i>{g}, &c. as ſome render it; that is, Chriſt,
+the eſſential Word, who was promiſed to the people
+of <i>Iſrael</i> at that time, <i>Deut.</i> xviii. 15. and in whom
+all the promiſes are, and the covenant of grace
+itſelf; and which covenant was indeed made with
+him from eternity, but was made manifeſt, or
+more clearly manifeſt, to the <i>Jewiſh</i> anceſtors,
+when they came out of <i>Egypt</i>: now it is here pro-
+miſed, for the encouragement of the <i>Jews</i> to go
+on in the work of the Lord, in building the tem-
+ple, that this divine Word ſhould be with them
+alſo, to counſel, aſſiſt, ſtrengthen, and protect
+them; even he who went before their fathers in
+the wilderneſs in a pillar of cloud by day, and of
+fire by night; the angel of God’s preſence that re-
+deemed, ſaved, and carried them all the days of
+old; the Word that was in the beginning with
+God, and was God; and by whom all things were
+created at firſt; and who would, as ſince he has,
+#block b
+become fleſh, and dwell among them, and ap-
+pear in this very temple they were now building;
+and who will be with all his churches, miniſters
+and people, unto the end of the world: <i>ſo my</i>
+<i>Spirit remaineth among you</i>; or rather, <i>and</i>, or <i>alſo</i>
+<i>my Spirit ſtandeth</i>, continueth <i>in the midſt of you</i>{h};
+not only <i>Jehovah</i> the Father, and his divine <i>Logos</i>
+or Word, were with them; but his Spirit alſo, his
+holy Spirit, the third perſon in the Trinity, of
+which theſe words are a proof; the ſame Spirit
+which was in <i>Moſes</i> and others in his time, for
+the building of the tabernacle is now promiſed
+unto, and ſhould continue with, the builders of
+this temple; as a ſpirit of wiſdom and counſel to
+direct them, and as a ſpirit of might and power
+to ſtrengthen and aſſiſt them: and ſo he is, and
+will be in the churches of Chriſt, and in the midſt
+of his people, to aſſiſt the miniſters of the word
+in preaching, the people in hearing, praying and
+praiſing; to carry on his own work in them; to
+be the comforter of them, and the ſeal, earneſt,
+and pledge of their future glory; nor does he,
+nor ever will he, depart from them; ſee <i>Iſ.</i> lix. 21.
+<i>John</i> xiv. 16: <i>fear ye not</i>; ſucceeding in the work,
+and finiſhing it; nor be diſmayed at what the an-
+cient people had ſaid; nor be afraid of enemies,
+who did all they could to hinder and diſcourage
+them from going on with their work; and indeed
+there is no reaſon to fear, let the ſervice be what
+it will, the Lord employs his people in; if he,
+Father, Son, and Spirit, are with them; ſee <i>Iſ.</i>
+xli. 10.
+ꝟ. 6. <i>For thus ſaith the Lord of hoſts</i>, &c.] For
+the further encouragement of the builders of the
+temple, they are told from the Lord of hoſts,
+that in a little time, when ſuch circumſtances ſhould
+meet as are here pointed at, the Meſſiah ſhould
+come, and appear in this houſe, and give it a
+greater glory than ever <i>Solomon</i>’s temple had; for
+that this paſſage is to be underſtood of the Meſſiah
+and his times, is clear from the apoſtle’s applica-
+tion of it, <i>Heb.</i> xii. 25, 26. and even the ancient
+<i>Jews</i> themſelves underſtood it of the Meſſiah, par-
+ticularly <i>R. Aquiba</i>{i}, who lived in the times of
+<i>Bar Cozbi</i> the falſe Meſſiah; tho’ the more modern
+ones, perceiving how they are embaraſſed with it,
+to ſupport their hypotheſis, ſhift it off from him:
+<i>yet once</i>, <i>it</i> is <i>a little while</i>; or, <i>once more</i>, as the
+apoſtle in the above place quotes it; which ſug-
+geſts, that the Lord had before done ſomething
+of the kind, that follows, ſhaking the heavens,
+&c. as at the giving of the law on mount <i>Sinai</i>;
+and would do the ſame again, and more abun-
+dantly in the times of the goſpel, or of the Meſ-
+ſiah. <i>Jarchi</i> interprets this of one trouble by the
+<i>Grecian</i> monarchy after the <i>Perſian</i>, which would
+not laſt long: his note is, “<i>yet once</i>, &c. after
+“that this kingdom of <i>Perſia</i> that rules over you
+“is ended, yet one ſhall riſe up to rule over you,
+“to diſtreſs you, the kingdom of <i>Greece</i>; but its
+“government ſhall be but a little time;” and
+not very foreign from this ſenſe does biſhop <i>Chan-</i>
+<i>dler</i>{k} render the words, <i>after one</i> kingdom (the
+<i>Grecian) it is a little while</i>; (or after that) <i>I will</i>
+<i>ſhake all the heavens</i>, &c. and tho’ it was five hun-
+dred years from this prophecy to the incarnation
+of Chriſt; yet this was but a little while with God,
+#catch with
+#sig 8
+#notes
+g | {he:את הדבר אשר כרתי} cum verbo quo pepigeram, Junius & Tremellius; cum verbo illo quo pepigi, Varenius; approved of by Reinbeck, Append. Doctrin. de Accent. p. 76, 77.
+h | {he:ורוחי עמדת בתוככם} & Spiritus meus ſtat in medio veſtri, Pagninus, Cocceius; ſtans, Montanus; Spiritus quoque meus ſtabit in medio veſtrûm, Vatablus
+i | T. Bab. Sanhedrin, fol. 97. 2. & Gloſſ. in ib.
+k | Defence of Chriſtianity, p. 88. adhuc unum modicum eſt, ſc. regni venturi. Akiba apud Lyram in loc.
+
+#page 641 f645
+#head Ch. ii. ꝟ. 7, 8. <i>H A G G A I.</i> 641
+#block a
+with whom a thouſand years are as one day; and
+indeed with men it was but a ſhort time, when
+compared with the firſt promiſe of his coming at
+the beginning of the world; or with the ſhaking
+of the earth at the giving of the law, quickly
+after <i>Iſrael</i> came out of <i>Egypt</i>: <i>and I will ſhake</i>
+<i>the heavens</i>, <i>and the earth</i>, <i>and the ſea</i>, <i>and the dry</i>
+<i>land</i>; which either intends the changes and revo-
+lutions made in the ſeveral kingdoms and nations
+of the world, between this prophecy and the co-
+ming of Chriſt, and which ſoon began to take
+place; for the <i>Perſian</i> monarchy now flouriſhing,
+was quickly ſhook and ſubdued by the <i>Grecians</i>;
+and in a little time the <i>Grecian</i> monarchy was de-
+ſtroyed by the <i>Romans</i>; and what changes they
+made in the ſeveral nations of the world is well
+known: or elſe this deſigns the wonderful things
+that were done in the heavens, earth, and ſea, at
+the birth of Chriſt, during his life, and at his
+death: at his birth a new ſtar appeared in the
+heavens, which brought the wiſe men from the
+eaſt to viſit him; the angels of heaven deſcended,
+and ſung glory to God in the higheſt; <i>Herod</i> and
+all the inhabitants of <i>Jeruſalem</i> were ſhaken, moved,
+and troubled at the tidings of his birth; yea peo-
+ple in all parts of <i>Judea</i> were in motion to be
+taxed in their reſpective cities at this time: ſtormy
+winds were raiſed, which agitated the waters of
+the ſea in his life-time; and on which he walked,
+and which he rebuked; and this ſhewed him to
+be the mighty God: at his death the heavens were
+darkened, the earth quaked, and rocks were rent
+aſunder: if any particular earthquake about this
+time ſhould be thought to be intended, the moſt
+terrible one was that which happened A. D. 17,
+when <i>Cælius Rufus</i> and <i>Pomponius Flaccus</i> were con-
+ſuls, which deſtroyed twelve cities of <i>Aſia</i>{l}; and
+theſe being near the ſea, cauſed a motion there alſo.
+The apoſtle applies theſe words to the change made
+in the worſhip of God by the coming of Chriſt,
+when the carnal ordinances of the law were removed,
+and evangelical ordinances inſtituted, which ſhall
+remain until his ſecond coming, <i>Heb.</i> xii. 26.
+ꝟ. 7. <i>And I will ſhake all nations</i>, &c.] By
+changing their governors, and forms of govern-
+ment; which was done by the <i>Romans</i>, when ſub-
+dued by them; and by bringing in wars among
+them, which produced thoſe changes; and by in-
+teſtine wars among the <i>Romans</i> themſelves, in the
+ſeveral nations that belonged to them, which were
+notorious a little before the coming of Chriſt: or
+elſe this was to be done, and was done, by the
+preaching of the goſpel, both in <i>Judea</i>, and in
+the <i>Gentile</i> world, when all the inhabitants thereof
+were ſhaken by it, in one ſenſe or another; ſome
+had their hearts and conſciences ſhaken by the Spi-
+rit and grace of God thro’ it, and were brought
+to embrace it, and profeſs it; yea, were brought
+to Chriſt, to yield obedience to him, his truths,
+and ordinances; and others were moved with envy,
+wrath, and indignation at it, and roſe up to op-
+poſe it, and ſtop the progreſs of it: <i>and the deſire</i>
+<i>of all nations ſhall come</i>; not the deſireable things
+of all nations, or them with them, as their gold
+and ſilver; and which is the ſenſe of <i>Jarchi</i>, <i>Kim-</i>
+<i>chi</i>, and <i>Aben Ezra</i>; but this is contrary to the
+ſyntax of the words, to the context, ꝟ. 8, 9. and
+to facts; and, if true, would not have given this
+temple a greater glory than <i>Solomon</i>’s: nor the elect
+#block b
+of God, as others, brought in thro’ the preaching
+of the goſpel; who are indeed the deſire of God,
+he takes pleaſure in them; and of Chriſt, whoſe
+delights have been always in them; and of the
+bleſſed Spirit, whoſe love to them, and eſteem of
+them, are very manifeſt; and with the ſaints they
+are the excellent in the earth, in whom is all their
+delight: yet not they, but one far more glorious
+and excellent is intended, even the Meſſiah, in
+whom all nations of the earth were to be bleſſed;
+and who, ſo far as he was known by good men or
+proſelytes among the <i>Gentiles</i>, was deſired by them,
+as by <i>Job</i>, and others; and who, when he came,
+brought all good things with him; and has all
+bleſſings in him, that may make him deſireable to
+men, being what they want; and tho’ he is not
+in fact deſired by all; yet of right he ſhould be,
+and to all ſenſible ſinners he is; even above all
+perſons and things in the whole world; on account
+of his perſonal excellencies and glories; his media-
+torial qualifications; his names, offices, and rela-
+tions; the bleſſings of grace in him; the works
+done by him; his truths and ordinances, people,
+ways, and worſhip: and when it is ſaid, he <i>ſhall</i>
+<i>come</i>; the meaning is, not only into the world by
+aſſumption of nature, to obtain redemption for his
+people; but into this temple now building, in that
+nature aſſumed; where he appeared at the preſen-
+tation of him by his parents; and at the paſſover,
+when twelve years of age; and when he drove out
+the buyers and ſellers from it; and when he often
+taught in it. The word <i>come</i> is in the plural num-
+ber; and may denote his frequent coming thither,
+as well as in different reſpects; his perſonal coming;
+his ſpiritual coming; his coming to take vengeance
+on the <i>Jews</i>; and his laſt coming, of which ſome
+underſtand the words particularly: <i>and I will fill</i>
+<i>this houſe with glory</i>, <i>ſaith the Lord</i>; alluding to the
+glory which filled the tabernacle of <i>Moſes</i>, and the
+temple of <i>Solomon</i>, <i>Exod.</i> xl. 35. 1 <i>Kings</i> viii. 10,
+11. but that was but a ſhadowy glory, this a real
+one; here Chriſt appeared in perſon, who is the
+brightneſs of his Father’s glory; here his glo-
+rious doctrines were taught, and glorious miracles
+wrought; and the Spirit of glory reſted on the
+diſciples, in his gifts and grace beſtowed upon
+them in an extraordinary manner, on the day of
+<i>Pentecoſt.</i>
+ꝟ. 8. <i>The ſilver is mine</i>, <i>and the gold is mine</i>,
+<i>ſaith the Lord of hoſts.</i>] This ſeems deſigned to
+anticipate an objection taken from the gold and
+ſilver, with which the firſt temple was either de-
+corated, or were in gifts dedicated to it; and which,
+it might eaſily be foreſeen, would be wanting in
+the ſecond temple; and in anſwer to which the
+Lord obſerves, that all the gold and ſilver in the
+world were his, were made by him, and were at
+his diſpoſe; and therefore whatever were beſtowed
+upon the former temple, was only giving him his
+own; what he had a prior right to, and was no
+acceſſion of riches or honour to him; and ſo it
+would be the ſame, let what would be expended
+on this; and therefore it was an article very incon-
+ſiderable, and of little ſignificance; nor did he re-
+gard, or was he delighted with any thing of this
+kind; and was he ſo diſpoſed, he could eaſily
+command all the gold and ſilver in the world to-
+gether, and bring it into this houſe, to enrich
+and adorn it, without doing any injury to any
+#catch perſon;
+#sig Vol. II. N°. XLIII. 7 Z
+#notes
+l | Taciti Annales, l. 2. c. 47.
+
+#page 642 f646
+#head 642 <i>H A G G A I.</i> Ch. ii. ꝟ. 9—13.
+#block a
+perſon; but theſe were things he delighted not in;
+and beſides, he had a far greater glory in view to
+put upon this houſe, as follows:
+ꝟ. 9. <i>The glory of this latter houſe ſhall be greater</i>
+<i>than of the former</i>, <i>ſaith the Lord of hoſts</i>, &c.]
+The <i>former</i> or firſt houſe, was the temple built
+by <i>Solomon</i>, which was a very glorious one; if we
+conſider the vaſt treaſure of riches laid up by
+<i>David</i>, and given to <i>Solomon</i> for the building of
+it; the great number of workmen employed in it;
+the ſtatelineſs of the fabric, the like to which was
+never ſeen, the model being drawn by the Lord
+himſelf; the decoration of it; the veſſels in it;
+and, above all, the glory of the Lord that filled
+it, and continued in it; and yet this <i>latter</i> or ſe-
+cond houſe exceeded it. It muſt be a glory very
+great indeed to exceed this! The <i>Jews</i>{m} them-
+ſelves own, there were ſeveral things wanting in
+the latter, which were in the former, as the <i>ark</i>,
+the <i>Urim</i> and <i>Thummim</i>, the <i>fire</i> from heaven, the
+<i>Shekinah</i> (or, as in ſome books, the anointing oil;
+and in others, the cherubim), and the <i>Holy Ghoſt</i>:
+by one of their writers{n}, they are reckoned in this
+order, the ark, the mercy-ſeat, and cherubim, one;
+the Shekinah or divine majeſty, the ſecond; the
+Holy Ghoſt, which is prophecy, the third; Urim
+and Thummim, the fourth; and the fire from
+heaven, the fifth: what could there be in it to
+compenſate the want of theſe, and put it upon a
+level, and even to cauſe it to excel the temple of
+<i>Solomon?</i> the excelling glory did not lie in the
+fabric; when the foundation of it was laid, the
+old men wept, becauſe it came ſo ſhort of the
+other; and as the building roſe, it was in their
+eyes as nothing; who were better judges than later
+<i>Jews</i>, who magnify the building of the ſecond
+temple, depending upon the authority of <i>Joſephus</i>
+<i>ben Gorion</i>, who is not to be truſted: nor did it
+lie in the duration of it, it continuing ten years
+longer, they ſay{o}, than the former; which, if
+true, could not anſwer to the deficiencies before-
+mentioned; or be an encouragement to the builders
+to go on in their work: nor in the riches brought
+into it by the <i>Gentiles</i> in the times of the <i>Maccabees</i>,
+which was very inconſiderable; and could never
+make it equal to <i>Solomon</i>’s temple, and much leſs
+preferable to it; nor by <i>Alexander</i> the Great ho-
+nouring it with his preſence{p}; for ſurely <i>Solomon</i>
+was greater than he. It remains, that what gave
+it the greater glory, was the perſonal preſence of
+the Meſſiah in it, his doctrines, and his miracles:
+<i>and</i>, or <i>for</i>, <i>in this place will I give peace</i>, <i>ſaith the</i>
+<i>Lord of hoſts</i>; not temporal peace, for there was
+little of that during the ſecond temple; witneſs
+the times of the <i>Maccabees</i>, and the wars with the
+<i>Romans</i>; but ſpiritual peace, thro’ the blood and
+righteouſneſs of Chriſt; peace with God; recon-
+ciliation for ſin thro’ the ſacrifice of the Son of
+God, in whom he is well pleaſed; yea Chriſt him-
+ſelf may be meant, the prince of peace, the man
+the peace, who is our peace, <i>Iſ.</i> ix. 6. <i>Mic.</i> v. 5.
+<i>Eph.</i> ii. 14. the author of peace between God and
+men, between <i>Jew</i> and <i>Gentile</i>; the giver of ſpi-
+ritual and eternal peace; him the Lord gave, <i>put</i>,
+and ſet in this place, the temple, as before ob-
+ſerved; and where the goſpel of peace was preached,
+and from whence it went forth into all the world.
+The <i>Arabic</i> verſion adds, “peace of ſoul, I ſay,
+#block b
+“to be poſſeſſed by every one that labours to raiſe
+“up this temple.”
+ꝟ. 10. <i>In the four and twentieth</i> day <i>of the ninth</i>
+month, &c.] The month <i>Ciſleu</i>, which anſwers
+to part of <i>November</i>, and part of <i>December</i>: this
+was two months and three days after the former
+diſcourſe or prophecy, and juſt three months from
+the time the <i>Jews</i> began to work in the houſe of
+the Lord, ch. i. 14, 15. and ii. 1: <i>in the ſecond</i>
+<i>year of Darius</i>; the ſame year that all the former diſ-
+courſes and prophecies were delivered in: <i>came the</i>
+<i>word of the Lord by Haggai the prophet</i>; for what
+he delivered was not his own, but from the Lord;
+he was only his miniſter and meſſenger. The <i>Vul-</i>
+<i>gate Latin</i> verſion, and ſo <i>Munſter</i> render it, <i>unto</i>
+<i>Haggai the prophet</i>; and indeed what is ſaid fol-
+lowing ſeems to be directed to him, and he is the
+only perſon that put the queſtions directed to:
+<i>ſaying</i>, as follows:
+ꝟ. 11. <i>Thus ſaith the Lord of hoſts</i>, &c.] To
+<i>Haggai</i> the prophet: <i>aſk now the prieſts</i> concerning
+<i>the law</i>; whoſe buſineſs it was to underſtand it,
+and teach it, and to anſwer queſtions, and reſolve
+doubts concerning it; not of their own heads,
+and according to their fanſies, will, and pleaſure;
+but according to the rules and inſtructions given
+in the word of God: and as this was their office,
+they were the proper perſons to apply to; and
+<i>Haggai</i>, tho’ a prophet, is ſent to the prieſts to
+propoſe queſtions to them; tho’ it may be not ſo
+much for his own information, as for the con-
+viction of the prieſts of their impurity, out of their
+own mouths, and of the people by them: <i>ſaying</i>;
+putting the following queſtions to them.
+ꝟ. 12. <i>If one bear holy fleſh in the ſkirt of his</i>
+<i>garment</i>, &c.] Or, <i>carry</i> it{q}; from one place to
+another in his pockets or bags, which were in the
+ſkirts of his garments. This is to be underſtood
+of the fleſh of creatures offered in ſacrifice, which
+were ſanctified or ſeparated for holy uſe; part of
+which belonged to the prieſts, who might carry it
+in their pockets to the proper place of eating it:
+<i>and with his ſkirt do touch bread</i>, <i>or pottage</i>, <i>or</i>
+<i>wine</i>, <i>or oil</i>, <i>or any meat</i>; which were not holy,
+and not ſeparated for holy uſe, but were common
+meats and drinks: now the queſtion upon this is,
+<i>ſhall it be holy?</i> that is, if either of thoſe common
+things were touched by the ſkirt, in the pockets
+of which the holy fleſh were carried, whether they
+were made holy by ſuch a touch, and no more
+remained common or profane? <i>and the prieſts an-</i>
+<i>ſwered and ſaid</i>, <i>no</i>; they were not ſanctified; for
+tho’ the garment itſelf was ſanctified thereby, and
+might not be employed in common uſe till waſhed,
+<i>Lev.</i> vi. 27. yet a garment ſo touched could not
+convey holineſs to whatſoever that touched, or that
+touched it.
+ꝟ. 13. <i>Then ſaid Haggai</i>, &c.] To the prieſts;
+having nothing to object to their anſwer; but
+being ſatisfied with it, he puts another queſtion:
+<i>if any one that is unclean by a dead body</i>; by the
+touch of it, <i>Lev.</i> xix. 11: <i>touch any of theſe</i>, <i>ſhall</i>
+<i>it be unclean?</i> that is, if ſuch an impure perſon,
+who was ſo in a ceremonial ſenſe, ſhould touch
+any of the above things, bread, pottage, wine, or
+oil, or any meat, would not they become unclean
+thereby, and ſo not fit for uſe? <i>and the prieſts</i>
+<i>anſwered and ſaid</i>, <i>it ſhall be unclean</i>; which was
+#catch rightly
+#sig 4
+#notes
+m | T. Hieroſ. Taaniot, fol. 65. 1. T. Bab. Yoma, fol. 21. 2. Jarchi & Kimchi in Hagg. i. 8.
+n | Baal Aruch in rad. {he:כבד}, fol. 75. 3.
+o | T. Bab. Bava Bathra, fol. 3. 1.
+p | Azariah, Meor Enayim, c. 51. fol. 160. 1. Vid. Ganz Tzemach David, par. 1. fol. 23. 2. & 24. 1.
+q | {he:ישא} portaverit, Munſter; portet, Varenius, Reinbeck.
+
+#page 643 f647
+#head Ch. ii. ꝟ. 14—19. <i>H A G G A I.</i> 643
+#block a
+rightly anſwered; for whatſoever ſuch an unclean
+perſon touched was unclean, according to the law,
+<i>Lev.</i> xix. 22. Pollution is more eaſily, and more
+extenſively conveyed, than holineſs.
+ꝟ. 14. <i>Then anſwered Haggai and ſaid</i>, &c.] To
+the prieſts, and before the people; and made an
+application of theſe things to them, which was
+the thing in view in putting the queſtions: <i>ſo is</i>
+<i>this people</i>, <i>and ſo is this nation before me</i>, <i>ſaith the</i>
+<i>Lord</i>; not only thoſe people that were preſent and
+at work in the temple, but thoſe that were ab-
+ſent, even the whole body of the people; who,
+tho’ they were pure in their own eyes, yet were not
+ſo before the Lord; who knew their hearts, and
+the ſpring of all their actions; what were their
+ends and views in all they did: as a garment carry-
+ing in it holy fleſh could not ſanctify other things
+touched by it that were common and profane, but
+left them as they were; ſo their ritual devotions,
+and externally holy actions did not, and could not
+ſanctify their impure hearts, but left them as un-
+clean as before; nor did they ſanctify their com-
+mon mercies, their bread, pottage, wine, and oil:
+and, on the other hand, as an impure perſon made
+every thing impure he touched; ſo they, being
+impure in heart, all their actions, even their reli-
+gious ones, were impure alſo, as follows: <i>and ſo</i>
+<i>is every work of their hands</i>, <i>and that which they</i>
+<i>offer there</i>, <i>is unclean</i>; pointing at the altar, which
+they had built, and offered ſacrifice on ever ſince
+they came out of <i>Babylon</i>, tho’ the temple was not
+yet built, <i>Ezra</i> iii. 3—6. but all their outward re-
+ligious ſervices, and all the ſacrifices they offered
+up, were in the Lord’s account impure and abo-
+minable, as well as themſelves; coming from an
+unſanctified heart, and offered up with unclean
+hands, and without repentance towards God, and
+faith in Chriſt; and living in other reſpects in
+diſobedience to God, and eſpecially whilſt they
+neglected the building of the temple; ſatisfying
+themſelves with offering ſacrifices on the altar, when
+the houſe of God lay deſolate; which is the prin-
+cipal thing reſpected, as appears by what fol-
+lows:
+ꝟ. 15. <i>And now</i>, <i>I pray you</i>, <i>conſider from this</i>
+<i>day and upward</i>, &c.] This being their caſe, and
+they ſo polluted with ſin, particularly thro’ their
+neglect of building the temple; they are moſt ear-
+neſtly and importunately intreated to <i>lay</i> it <i>to</i> their
+<i>hearts</i>, to ponder it in their minds, and thoroughly
+conſider how it had fared with them from this
+twenty-fourth day of the ninth month, in which
+the prophet was ſent unto them to encourage them
+in their work, and upwards or backwards, for
+ſome years paſt: even <i>from before a ſtone was laid</i>
+<i>upon a ſtone in the temple of the Lord</i>; the founda-
+tion of the temple was laid quickly after the <i>Jews</i>
+returned from <i>Babylon</i>, upon the proclamation of
+<i>Cyrus</i>, <i>Ezra</i> iii. 10. but thro’ difficulties and diſ-
+couragements they met with, they deſiſted from
+the work, and went no farther; a ſtone was not
+laid upon it; or, as the <i>Targum</i>, a row, or courſe
+upon courſe, until this time: and now all the in-
+termediate ſpace of time between the firſt laying
+the foundation of the temple, and their preſent
+going to work upon it, the prophet would have
+them take particular notice of; how it had been
+with them, as to their outward circumſtances;
+whereby it would appear they had ſinned, and the
+Lord had been offended with them.
+ꝟ. 16. <i>Since thoſe</i> days <i>were</i>, &c.] From the
+time the foundation of the temple was laid, unto
+#block b
+the time they began to work again, which was a
+ſpace of about fifteen or ſixteen years: <i>when one</i>
+<i>came to an heap of twenty</i> meaſures, <i>there were</i> but
+<i>ten</i>; when the huſbandman having gathered in his
+corn, and who was generally a good judge of what
+it would yield, came to a heap of it on his corn-
+floor, either of ſheaves unthreſhed, or corn un-
+winnowed, and expected it would have produced
+at leaſt twenty meaſures, ſeahs or buſhels; after-
+ward it was threſhed and winnowed, to his great
+diſappointment he had but ten out of it; there
+were ſo much ſtraw and chaff, and ſo little corn;
+or when he came to a heap of corn, wheat, or
+barley in his granary, where he thought he ſhould
+have twenty buſhels of it; but when he had mea-
+ſured it, proved but ten; being either ſtolen by
+thieves, or eaten by vermin; rather the latter:
+<i>when one came to the preſs-fat for to draw out fifty</i>
+veſſels <i>out of the preſs</i>, <i>there were</i> but <i>twenty</i>; by
+the quantity of grapes which he put into the preſs
+to tread and ſqueeze, he expected to have had
+fifty meaſures, or baths, or hogſheads of wine;
+but inſtead of that, had but twenty; the bunches
+were ſo thin, or the berries ſo bad: there was a
+greater decreaſe and deficiency in the wine than in
+the corn.
+ꝟ. 17. <i>I ſmote you with blaſting</i>, &c.] That is,
+their fields and vineyards, with burning winds,
+which conſumed them; with blights by eaſt-winds:
+this ſhows the reaſon of their diſappointment, and
+that it was from the Lord, and for their ſins, by
+way of chaſtiſement and correction: <i>and with mil-</i>
+<i>dew</i>; a kind of clammy dew, which corrupts and
+deſtroys the fruits of the earth; and is a kind of
+jaundice to them, as the word ſignifies; ſee <i>Amos</i>
+iv. 9: <i>and with hail</i>; which battered down the
+corn and the vines, and broke them to pieces;
+ſee <i>Exod.</i> ix. 25: <i>in all the labours of your hands</i>;
+in the corn they ſowed, and in the vines they
+planted: <i>yet ye</i> turned <i>not to me</i>, <i>ſaith the Lord</i>;
+did not conſider their evil ways as the cauſe of
+all this; nor repent of them, and turn from them
+to the Lord; to his worſhip, as the <i>Targum</i>; or
+to the building of his houſe, the thing chiefly
+complained of. Afflictions, unleſs ſanctified, have
+no effect upon men to turn them from their ſins
+to the Lord.
+ꝟ. 18. <i>Conſider now from this day and upward</i>,
+&c.] Or forward; for time to come, as the <i>Vul-</i>
+<i>gate Latin</i> verſion: <i>from the four and twentieth day</i>
+<i>of the ninth</i> month; before obſerved, ꝟ. 10, 15:
+even <i>from the day that the foundation of the Lord’s</i>
+<i>temple was laid</i>, <i>conſider it</i>; not from the time it
+was firſt laid after their return upon the proclama-
+tion of <i>Cyrus</i>, but from the time they began to
+clear that foundation, and to build upon it; and
+which having lain ſo long neglected, the renewal
+of it is repreſented as a freſh laying of it: now
+the prophet, as he had directed them to conſider
+what adverſity and calamities had attended them
+from the time of their neglect unto this time; ſo
+he would have them particularly obſerve what
+bleſſings they would enjoy from henceforward; by
+which it would appear, how pleaſing it was to the
+Lord that they had begun, and were going on
+with the building.
+ꝟ. 19. Is the <i>ſeed yet in the barn?</i> &c.] The
+ſeed for ſowing the land, in order for the next
+harveſt: this is by ſome anſwered in the affirma-
+tive, it was in the barn, it was not yet ſown; this
+being the ninth month, the month <i>Ciſleu</i>, which
+anſwers to part of our <i>November</i>; rather it ſhould
+#catch be
+#notes
+
+#page 644 f648
+#head 644 <i>H A G G A I.</i> Ch. ii. ꝟ. 20—23.
+#block a
+be in the negative, no, it was juſt ſown; and
+therefore no conjecture could be made, whether it
+would be a good harveſt, or no; yet the prophet,
+in the name of the Lord, promiſes them a good
+one ſo long before hand: for the month <i>Ciſleu</i>,
+which was the ninth month, was the laſt for ſow-
+ing, and even the firſt half of that; for ſo ſay{r}
+the <i>Jews</i>, “half <i>Tiſri</i>, all <i>Marcheſvan</i>, and half
+“<i>Ciſleu</i> is ſeeds-time;” ſo that this being that
+month, ſeeds-time muſt have been juſt over; and
+the ſenſe, is there any ſeed in the barn? no, it is
+ſown; and ſo, is there any remaining in the gra-
+nary for the ſupport of families until the next har-
+veſt? they knew there were none, or very little;
+and yet the Lord promiſes to bleſs them, ſo that
+they ſhould have enough: <i>yea, as yet the vine, and</i>
+<i>the fig-tree, and the pomegranate, and the olive-tree</i>
+<i>hath not brought forth</i>; their ſeveral fruits; this
+not being the time of their bearing fruit, for it
+was winter-time; and it could not be ſaid what
+they would bring forth in their ſeaſon ſo long
+before hand; yet it is ſuggeſted by the prophet,
+that they would be very fruitful; which were the
+principal fruit-trees the land of <i>Iſrael</i> abounded
+with, <i>Deut.</i> viii. 8. and on which their comfort-
+able ſubſiſtence depended. <i>Kimchi</i> obſerves, that
+it may be wondered at that the olive-tree ſhould
+be mentioned, becauſe the time of its bearing
+fruit were the months of <i>Marcheſvan</i> and <i>Ciſleu</i>;
+but perhaps the time of its bearing fruit was de-
+layed (as he ſays) becauſe of the curſe upon it:
+<i>from this day will I bleſs</i> you; with plenty of all
+good things, in their fields and gardens, in their
+vineyards and oliveyards; ſo that a difference be-
+tween former and preſent times, and thoſe to
+come, would eaſily be diſcerned, and the reaſons
+of it.
+ꝟ. 20. <i>And again the word of the Lord came</i>
+<i>unto Haggai</i>, &c.] Or a <i>ſecond</i>{s} time, even on
+the ſame day as the former: <i>in the four and twen-</i>
+<i>tieth</i> day <i>of the month</i>; of the ninth month <i>Ciſleu</i>,
+ꝟ, 10: <i>ſaying</i>, as follows:
+ꝟ. 21. <i>Speak to Zerubbabel governor of Judah</i>,
+&c.] The former diſcourſe or prophecy chiefly
+related to the people for their encouragement in
+building; this is directed to the prince over them,
+to ſupport him under all the changes and revolutions
+made in the world; that he ſhould be regarded
+by the Lord in a very tender manner, and his go-
+vernment continued, as a type of Chriſt and his
+kingdom: <i>ſaying, I will ſhake the heavens and the</i>
+<i>earth</i>; make great commotions, changes, and re-
+volutions in the world, by wars, and otherwiſe:
+the <i>Perſian</i> kingdom being ſubdued by the <i>Gre-</i>
+<i>cian</i>; the <i>Grecian</i> by the <i>Romans</i>; the <i>Roman</i> em-
+pire by the <i>Goths</i> and <i>Vandals</i>; and the antichriſtian
+ſtates, both <i>Papal</i> and <i>Mahometan</i>, by the vials of
+God’s wrath poured out upon them, by means of
+chriſtian princes: ſuch revolutions are often de-
+ſigned by the ſhaking of the heavens, eſpecially
+by earthquakes in the book of the <i>Revelation</i>; ſee
+ch. vi. 14. and viii. 5. and xi. 13. and xvi. 18.
+ꝟ. 22. <i>And I will overthrow the throne of king-</i>
+<i>doms</i>, &c.] The <i>Perſian</i> monarchy, which conſiſted
+of various kingdoms and nations, and was de-
+ſtroyed under <i>Darius Codomannus</i> by <i>Alexander</i> the
+Great, who fought with him three pitched battels,
+#block b
+and overcame him; but the thing was of the Lord
+according to his purpoſe and will, and by his
+power and providence; and therefore the overthrow
+is aſcribed to him. The <i>Jews</i>{t} ſay, that the <i>Per-</i>
+<i>ſian</i> monarchy fell by the <i>Grecians</i> thirty-four years
+after the building of the temple; but very wrong-
+ly, it laſted longer: <i>and I will deſtroy the ſtrength</i>
+<i>of the kingdoms of the heathen</i>; the empire of <i>Alex-</i>
+<i>ander</i>, which was a very ſtrong one, and contained
+in it many kingdoms and nations, even the whole
+world, at leaſt as he thought; and which was di-
+vided after his death into ſeveral kingdoms; the
+ſtrength of which was greatly weakened by one
+another, and at laſt entirely deſtroyed by the <i>Ro-</i>
+<i>mans</i> as inſtruments: <i>and I will overthrow the cha-</i>
+<i>riots, and thoſe that ride in them, and the horſes</i>,
+<i>and their riders ſhall come down</i>; which may refer,
+either to the chariots, and horſes, and their riders
+belonging to the <i>Grecians</i>, and uſed in their wars;
+or elſe this may deſcribe the empire of the <i>Romans</i>,
+which in its turn ſhould be deſtroyed, famous for
+their triumphal chariots: <i>every one by the ſword of</i>
+<i>his brother</i>; by inteſtine wars, which was remark-
+ably true of the ſucceſſors of <i>Alexander</i>, as appears
+from <i>Joſephus</i>{u} and <i>Juſtin</i>{w}: this may be applied
+to all the kingdoms of this world, which will all
+be demoliſhed, and be brought into ſubjection to
+Chriſt, and his kingdom ſhall be ſet up in the
+world, the ſon and antitype of <i>Zerubbabel</i>, of whom
+the following words are to be underſtood; ſee <i>Dan.</i>
+ii. 44. 1 <i>Cor.</i> xv. 24. <i>Rev.</i> xi. 15. <i>Abendana</i> in-
+terprets it of the army of <i>Gog</i> and <i>Magog</i>, who
+ſhall fall every one by the ſword of his brother.
+ꝟ. 23. <i>In that day, ſaith the Lord of hoſts</i>, &c.]
+When all theſe kingdoms, and their thrones and
+ſtrength are deſtroyed; which ſhows that what
+follows cannot be underſtood literally of <i>Zerub-</i>
+<i>babel</i>, who lived not to ſee theſe things done: <i>will</i>
+<i>I take thee, O Zerubbabel my ſervant, the ſon of</i>
+<i>Shealtiel, ſaith the Lord</i>; that is, the Meſſiah, as
+is owned by <i>Abarbinel</i>; who ſays{x}, “the king
+“Meſſiah ſhall come, who is of the ſeed of <i>Ze-</i>
+“<i>rubbabel</i>; and he ſhall be the ſeal of the ſtruc-
+“ture, and the end of the kingdoms; as it is
+“ſaid, <i>I will make thee as a ſignet, for I have</i>
+“<i>choſen thee, ſaith the Lord of hoſts</i>; for this no
+“doubt is ſaid concerning the days of the Meſ-
+“ſiah:” and another <i>Jewiſh</i> writer{y}, quoting the
+above author for the ſenſe of this paſſage, and
+<i>Ezek.</i> xxxvii. 25. adds, “for the king Meſſiah
+“he will be <i>David</i>, and he will be <i>Zerubbabel</i>, that
+“he may be a rod going out of their ſtem;” and
+another{z}, on theſe words obſerves, “without doubt
+“this is ſaid concerning the expected Meſſiah, who
+“will be of the ſeed of <i>Zerubbabel</i>; and there-
+“fore this promiſe was not at all fulfilled in him;
+“for in the time of this prophecy he was but go-
+“vernor of <i>Judah</i>, and he never roſe to greater
+“dignity than what he then had:” indeed theſe
+writers wrongly ſuppoſe the Meſſiah yet to come,
+and whom they in vain expect; and apply this,
+as they do many other prophecies, to the coming
+of Chriſt in the fleſh, which belong to his ſpiritual
+appearance in his churches, or to his perſonal
+coming at the laſt day: however, this ſhows the
+conviction on their minds, of the application of
+this, and ſuch like prophecies to the Meſſiah, who
+#catch may
+#sig 8
+#notes
+r | T. Bab. Bava Metzia, fol. 106. 2.
+s | {he:שנית} ſecundo, V. L. Pagninus, Montanus, Junius & Tremellius, Piſcator, Cocceius; ſecunda vice, Burkius.
+t | Seder Olam Rabba, c. 30. p. 91. Tzemach David, par. 1. fol. 18. 1.
+u | Antiq. l. 12. c. 1 §. 1.
+w | E Trogo, l. 13. c. 6.
+x | Mayene Jeſhuah, fol. 13. 4. vid. & Maſhmiah Jeſhuah, fol. 67. 2.
+y | Abendana in Miclol Yophi in loc.
+z | R. Iſaac, Chizzuk Emunah, par. 1. c. 34. p. 289, 290.
+
+#page 645 f649
+#head Ch. ii. ꝟ. 23. <i>H A G G A I.</i> 645
+#block a
+may be called <i>Zerubbabel</i>, as he is ſometimes <i>David</i>,
+becauſe he ſprung from him, was of his lineage;
+and becauſe he was a type of him, in bringing
+the people of the <i>Jews</i> out of the <i>Babyloniſh</i> cap-
+tivity, in rebuilding the temple, in the govern-
+ment of the people, and in being choſen of God,
+and precious; as well as a ſervant of the Lord, as
+here expreſſed, and which is often mentioned as a
+character of the Meſſiah, <i>Iſ.</i> xlix. 3. and liii. 11:
+<i>and will make thee as a ſignet</i>; preſerve, protect and
+defend, love, value and eſteem, and advance to
+great honour and dignity, power and authority:
+the ſignet or ſeal on a man’s right-hand being
+what he always wears, is ever in ſight, and he
+is careful of; as well as is what he greatly
+eſteems, and is dear unto him, and he highly
+values; and by which a prince ſigns his decrees
+and edicts; ſee <i>Iſ.</i> xlix. 2. <i>Cant.</i> viii. 6. <i>Matt.</i>
+xxviii. 18: <i>for I have choſen thee, ſaith the Lord</i>
+<i>of hoſts</i>; to be the Redeemer and Saviour of his
+#block b
+people; to be their king and governor, and the
+judge of the world. Chriſt is peculiarly God’s
+elect, and in whom all his people are choſen; he
+is the choſen of God, and precious, <i>Pſ.</i> lxxxix. 19.
+<i>Iſ.</i> xlii. 1. 1 <i>Pet.</i> i. 20. and ii. 4. The <i>Targum</i>
+is, “for in thee I am well pleaſed;” which is ſaid
+by God the Father concerning Chriſt more than
+once, <i>Matt.</i> iii. 17. and xvii. 5. It is a prophecy
+of the exaltation of Chriſt after he had done his
+work, as the Lord’s ſervant, and eſpecially in the
+latter day, when he ſhall be king over all the
+earth; all which cannot be ſo well applied to <i>Ze-</i>
+<i>rubbabel</i>; unleſs with <i>Reinbeck</i> we underſtand it of
+the time of his reſurrection from the dead at the
+laſt day; when great honour ſhall be put upon him
+as a faithful ſervant, and great love and affection
+expreſſed to him; but that will be no other than
+what will be common to all the ſaints, and choſen
+of God; Chriſt, in whom all prophecies termi-
+nate, and ſo this, is doubtleſs intended.
+#catch ZECHARIAH.
+#sig Vol. II. Nº 43. 8 A
+#notes

@@ -1,0 +1,18 @@
+# Words the TCP keyed with s where the print (1630 and 1635 alike) has f, read on the 1635 page:
+# the word pass took them for long-s misreadings by the OCR. TCP token: the printed word.
+3488: faith
+5462: for
+22996: feares
+27772: finde
+28171: felt
+28241: enforce
+36537: further
+39096: for
+41052: faileth
+42646: sinfull
+43616: fight
+44248: for
+44291: flame
+30431: folly
+35995: fits
+43159: fetters

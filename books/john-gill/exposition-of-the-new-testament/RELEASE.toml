@@ -1,0 +1,159 @@
+# Release record of Exposition of the New Testament: a print set made from its masters
+# (volume.toml texts). ./fgb release checks it; the editor signs a version
+# off with a signed tag, john-gill/exposition-of-the-new-testament/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the set, its source.
+summary = "John Gill's Exposition of the New Testament, a comment on every verse, in eight paperback volumes: newly transcribed from the first edition (London, 1746–48), in modern spelling, with his preface and every note."
+
+# Notes set a page from their marker or broken over a page that the editor
+# accepts, each by its message:
+accepted_print = [
+  "exposition-of-the-new-testament-vol-1.pdf: a footnote is set on page 12, its marker on page 11",
+  "exposition-of-the-new-testament-vol-1.pdf: a footnote is broken over from page 65 to page 66",
+  "exposition-of-the-new-testament-vol-1.pdf: a footnote is broken over from page 365 to page 366",
+  "exposition-of-the-new-testament-vol-2.pdf: a footnote is set on page 446, its marker on page 445",
+  "exposition-of-the-new-testament-vol-7.pdf: a footnote is set on page 259, its marker on page 258",
+]
+
+# The transcriptions this set is made from, written by
+# ./fgb release record john-gill/exposition-of-the-new-testament from the masters' folders.
+
+[[source]]
+file = "../exposition/prefaces/source/prefaces.tcp.xml"
+description = "An Exposition of the Old and New Testaments: the three prefaces; The first editions: New Testament vol. 1 (1746), pp. iii-xviii; Prophets vol. 1 (1757), pp. iii-xiv; Old Testament vol. 1 (1763), pp. iii-viii, transcribed for Freely Given Books"
+sha256 = "832a687794e457a9c25ff2e259a7194d6adccd05e76a43d32e5ca133d7fee548"
+
+[[source]]
+file = "../exposition/matthew/source/matthew-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Gospel according to St. Matthew; The first edition, 1746-48 (London: Aaron Ward and others), vol. 1, pp. 1-338, transcribed for Freely Given Books"
+sha256 = "758fb205374f4d347ebe8458c9673df877b2c7cb8bc9b65bcfba23db30b98c4b"
+
+[[source]]
+file = "../exposition/mark/source/mark-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Gospel according to St. Mark; The first edition, 1746-48 (London: Aaron Ward and others), vol. 1, pp. 339-447, transcribed for Freely Given Books"
+sha256 = "40ced3e0b50fded9be9e6dda348612389e2dabf91e455fcd979aa959615e809e"
+
+[[source]]
+file = "../exposition/luke/source/luke-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Gospel according to St. Luke; The first edition, 1746-48 (London: Aaron Ward and others), vol. 1, pp. 448-666, transcribed for Freely Given Books"
+sha256 = "b87ec8ec44e363b23fb26dbe30296db9ce396639c6c2f7eeee74cc0e3a8e59f5"
+
+[[source]]
+file = "../exposition/john/source/john-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Gospel according to St. John; The first edition, 1746-48 (London: Aaron Ward and others), vol. 1, pp. 667-776, and vol. 2, pp. 3-126, transcribed for Freely Given Books"
+sha256 = "6ee483688b0c3123ec196abbf685024ca332779b55d2fe25280c5ebe9f8bca8f"
+
+[[source]]
+file = "../exposition/acts/source/acts-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Acts of the Apostles; The first edition, 1746-48 (London: Aaron Ward and others), vol. 2, pp. 127-377, transcribed for Freely Given Books"
+sha256 = "b53459bf03ce5b6be0b16495fb8bfc9e06daf666da156dadb9265ef3913e514e"
+
+[[source]]
+file = "../exposition/romans/source/romans-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Epistle of Paul the Apostle to the Romans; The first edition, 1746-48 (London: Aaron Ward and others), vol. 2, pp. 378-546, transcribed for Freely Given Books"
+sha256 = "d0341efc9d1c8dee19295d40623f13ab7ba880d1881a3ed7825457d706348e3c"
+
+[[source]]
+file = "../exposition/1corinthians/source/1corinthians-1746.tcp.xml"
+description = "An Exposition of the New Testament: the First Epistle of Paul the Apostle to the Corinthians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 2, pp. 547-695, transcribed for Freely Given Books"
+sha256 = "f591fd86821638fa3b714d864d05b7938209c48929cb535ffa6d5c8074dc762d"
+
+[[source]]
+file = "../exposition/2corinthians/source/2corinthians-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Second Epistle of Paul the Apostle to the Corinthians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 2, pp. 696-785, transcribed for Freely Given Books"
+sha256 = "ef105d78347901521eed482d4b9c7cd74da71cdfa6de830b25a31bf710547597"
+
+[[source]]
+file = "../exposition/galatians/source/galatians-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Epistle of Paul the Apostle to the Galatians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 2, pp. 787-799, and vol. 3, pp. 3-56, transcribed for Freely Given Books"
+sha256 = "a023a1ed3a6c568fc7d109c4f86f9e7f01a2524872a687519deee257fb149767"
+
+[[source]]
+file = "../exposition/ephesians/source/ephesians-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Epistle to the Ephesians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 57-107, transcribed for Freely Given Books"
+sha256 = "beeb408031f003e903fb79d2dbc99022dd9824c76e95c235ee91fca19f253e33"
+
+[[source]]
+file = "../exposition/philippians/source/philippians-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Epistle of Paul the Apostle to the Philippians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 108-153, transcribed for Freely Given Books"
+sha256 = "de0c2b712bc6f2256116861f16316811dcb7bac08017e6d1270730157d8083af"
+
+[[source]]
+file = "../exposition/colossians/source/colossians-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Epistle of Paul the Apostle to the Colossians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 154-199, transcribed for Freely Given Books"
+sha256 = "1cc679ec0dbe4c8898d3a05bfbb6eb5fe33527a3b504a9ecb9fea7a7795f169f"
+
+[[source]]
+file = "../exposition/1thessalonians/source/1thessalonians-1746.tcp.xml"
+description = "An Exposition of the New Testament: the First Epistle of Paul the Apostle to the Thessalonians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 200-233, transcribed for Freely Given Books"
+sha256 = "5bf3a24586d51e05353761c5f36e5a7345b58de1157865d43689aac53aec6dcc"
+
+[[source]]
+file = "../exposition/2thessalonians/source/2thessalonians-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Second Epistle of Paul the Apostle to the Thessalonians; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 234-254, transcribed for Freely Given Books"
+sha256 = "5cb3d5ae02e105aa20502c52fcd0f11af4bbac920e7dc2d1fe5b4fd28aff2b35"
+
+[[source]]
+file = "../exposition/1timothy/source/1timothy-1746.tcp.xml"
+description = "An Exposition of the New Testament: the First Epistle to Timothy; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 255-297, transcribed for Freely Given Books"
+sha256 = "2176e7b404496b221e58b2e9aadbd0f927dad9e926dd68570cb39d3175c71d86"
+
+[[source]]
+file = "../exposition/2timothy/source/2timothy-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Second Epistle to Timothy; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 298-325, transcribed for Freely Given Books"
+sha256 = "c828550f4c35e8dbd556266cbe6c220401e9167f849fec40ebf2c3d1358b7b29"
+
+[[source]]
+file = "../exposition/titus/source/titus-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Epistle to Titus; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 326-343, transcribed for Freely Given Books"
+sha256 = "927df2df84abb3ac507554e1d64f4e9243baf9ef7c2de6fc0ca58a970d010ab4"
+
+[[source]]
+file = "../exposition/philemon/source/philemon-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Epistle of Paul the Apostle to Philemon; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 344-350, transcribed for Freely Given Books"
+sha256 = "0c4ecc9cc8abf0a54dfc1dd4cf31d94a8e34ab9db51f13bd0fd50d52bad71ba4"
+
+[[source]]
+file = "../exposition/hebrews/source/hebrews-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Epistle of Paul the Apostle to the Hebrews; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 351-462, transcribed for Freely Given Books"
+sha256 = "15a2eecb5a0d91d88273fddfedaa0cf98881323d2b2409e26099849c95aceda4"
+
+[[source]]
+file = "../exposition/james/source/james-1746.tcp.xml"
+description = "An Exposition of the New Testament: the General Epistle of James; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 463-493, transcribed for Freely Given Books"
+sha256 = "3057ed60cb6bbd4977789f31498af906ad1b7fe735663bf0b662484a6d60334a"
+
+[[source]]
+file = "../exposition/1peter/source/1peter-1746.tcp.xml"
+description = "An Exposition of the New Testament: the First Epistle General of Peter; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 494-547, transcribed for Freely Given Books"
+sha256 = "d536c504da5fe892fe666a998b464b0110cb8fd8a7b6333023dd943f65b5c7b8"
+
+[[source]]
+file = "../exposition/2peter/source/2peter-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Second Epistle General of Peter; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 548-577, transcribed for Freely Given Books"
+sha256 = "3843b4dcdd5a3983549b10842a43fe946e7ca6bff07ce598b7a26ec2e93fdfab"
+
+[[source]]
+file = "../exposition/1john/source/1john-1746.tcp.xml"
+description = "An Exposition of the New Testament: the First Epistle General of John; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 578-618, transcribed for Freely Given Books"
+sha256 = "37efe5acfd1bb6980d5f952073d89be7d576973774a7e5dae706f85a0eff2c0c"
+
+[[source]]
+file = "../exposition/2john/source/2john-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Second Epistle of John; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 619-622, transcribed for Freely Given Books"
+sha256 = "43c5f0e21d86d17b01cf0370834c28be09b17f8bcfc5d42420d8e56a3ef8cc4a"
+
+[[source]]
+file = "../exposition/3john/source/3john-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Third Epistle of John; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 622-626, transcribed for Freely Given Books"
+sha256 = "4e7aba73f9922e266120dde40b6956732e0411631506da7db3a434a0b3eab11d"
+
+[[source]]
+file = "../exposition/jude/source/jude-1748.tcp.xml"
+description = "An Exposition of the New Testament: the General Epistle of Jude; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 626-638, transcribed for Freely Given Books"
+sha256 = "9924674c30793328a7dfaa523ebc001d3030f7e14433095d8996e5067a2b32ec"
+
+[[source]]
+file = "../exposition/revelation/source/revelation-1746.tcp.xml"
+description = "An Exposition of the New Testament: the Revelation of St. John the Divine; The first edition, 1746-48 (London: Aaron Ward and others), vol. 3, pp. 639-813, transcribed for Freely Given Books"
+sha256 = "dc9385dbfb24262d75aaf3350450b19b2306a0b0e5ae297f0c9499c8a3b57f6e"

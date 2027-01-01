@@ -13,42 +13,141 @@
 #         says nothing of a paperback (the editor, 2026-11-18: a gentle launch
 #         with Simon Magus, Domestical Duties and Glorious Feast in print).
 #         false: no paperback of its own (printed in a volume)
+#   year  the year for the site's book page: the date signed in the book itself (a
+#         preface's or recommendation's date), else its first printing (the editor,
+#         2026-11-29). A Modern English edition takes its book's year, description
+#         and tags unless its own table gives them.
+#   description  a sentence or two for readers (not the edition summary)
+#   audio_ready  true: the editor calls this edition's wording final, ready for
+#         books.freely.giving to record as an audiobook (site.json "audioReady"; any
+#         later text change means re-recording). Unset: false, as every book is now
+#         (card #236, 2026-12-07). A Modern English edition has its own, never its book's.
+#   locked  the date the editor locked this edition (./fgb release lock BOOK [--modern]
+#         --reason TEXT, the editor 2026-12-10): printed, no edits (ebook included) until
+#         enough fixes in books/pending-edits/ deserve a reprint; sign refuses it, and it is
+#         ready for audio as audio_ready = true is. ./fgb release unlock takes it out.
+#   locked_reason  why, e.g. "printed: Lulu revision 2"
+#   tags  the site's tags; unset = ["classic"]
+#   The site's sync uses year, description and tags only for a book new to the
+#   site (the owner's own values win after that), so a book should have them
+#   before its first release (the site owner, 2026-11-26).
 
 ["anonymous/the-anatomy-of-simon-magus"]
+year = 1700
+description = "A modernized edition of a 1700 Anglican treatise on simony, with a foreword by Conley Owens. The Anatomy of Simon Magus examines the buying and selling of ecclesiastical office and its consequences for the church."
 paperback = true
 ready = { date = "2026-11-01", commit = "0dd6a9c" }
 lulu = "https://www.lulu.com/shop/anonymous-and-conley-owens-and-courtney-hicks/the-anatomy-of-simon-magus/paperback/product-gjpymn4.html"
 
 ["charles-spurgeon/all-of-grace"]
+year = 1886
+description = "Reader, do you mean business in reading these pages? If so, we are agreed at the outset; but nothing short of your finding Christ and Heaven is the business aimed at here. Oh that we may seek this together! I do so by dedicating this little book with prayer. Will not you join me by looking up to God, and asking Him to bless you while you read? Providence has put these pages in your way, you have a little spare time in which to read them, and you feel willing to give your attention to them. These are good signs. Who knows but the set time of blessing is come for you? At any rate, \"The Holy Ghost saith, Today, if ye will hear his voice, harden not your hearts.\""
 ready = { date = "2026-11-18", commit = "494cf54" }
 lulu = "https://www.lulu.com/shop/charles-spurgeon/all-of-grace/paperback/product-q6dwn5w.html"
 
+["charles-spurgeon/morning-and-evening"]
+# two paperbacks (Morning by Morning, Evening by Evening), one ebook day by day
+# year: Morning by Morning's first printing (Evening by Evening followed in 1868)
+year = 1866
+description = "Charles Spurgeon's daily readings, a short meditation on a verse of Scripture for every morning and every evening of the year, in their first text of 1866 and 1868, newly transcribed from the first printings."
+volume_descriptions = [
+  "Morning by Morning (1866): Charles Spurgeon's readings for every morning of the year, a short meditation on a verse of Scripture for each day, in its first text.",
+  "Evening by Evening (1868): Charles Spurgeon's readings for every evening of the year, a short meditation on a verse of Scripture for each day, in its first text.",
+]
+lulu = ["", ""]
+# books.freely.giving: the two paperbacks as books of their own (the editor, 2026-12-07), each
+# marked an edition of the site's own Morning and Evening (Michael's; editions side by side were
+# his idea, 2026-12-08), which stays its copy; our one ebook (no PDF) is not sent there yet
+site_books = [
+  { volume = 1, title = "Morning by Morning", slug = "morning-by-morning", year = 1866, edition_of = "morning-and-evening" },
+  { volume = 2, title = "Evening by Evening", slug = "evening-by-evening", year = 1868, edition_of = "morning-and-evening" },
+]
+
+["charles-spurgeon/morning-and-evening/modern"]
+# the Modern English edition's own (the Classic's speak of the first text as transcribed); year as the book's
+description = "Charles Spurgeon's daily readings in modern English, a short meditation on a verse of Scripture for every morning and every evening of the year, from their first text of 1866 and 1868, every reading whole and in his own voice."
+volume_descriptions = [
+  "Morning by Morning in modern English: Charles Spurgeon's readings for every morning of the year, a short meditation on a verse of Scripture for each day.",
+  "Evening by Evening in modern English: Charles Spurgeon's readings for every evening of the year, a short meditation on a verse of Scripture for each day.",
+]
+lulu = ["", ""]
+# books.freely.giving, as the Classic's: each paired with its Classic by its set
+site_books = [
+  { volume = 1, title = "Morning by Morning (Modern English)", slug = "morning-by-morning-modern", set = "morning-by-morning", year = 1866, edition_of = "morning-and-evening" },
+  { volume = 2, title = "Evening by Evening (Modern English)", slug = "evening-by-evening-modern", set = "evening-by-evening", year = 1868, edition_of = "morning-and-evening" },
+]
+
 ["john-bunyan/grace-abounding"]
+year = 1666
+description = "One of the most searching and honest spiritual autobiographies in the English language. John Bunyan recounts with piercing candor the story of his conversion — his years of wild youth, his years of agonizing doubt and temptation, and the slow, painful breaking of his soul by the grace of God. Written in Bedford jail, this book is not a polished memoir but a raw, numbered account of God's pursuit of a sinner. Bunyan's struggle with assurance, his terrors of conscience, his flashes of gospel comfort, and his final rest in Christ have brought strength to countless readers who have walked the same dark road.\n\nBunyan's enlarged text as CCEL gives it, with CCEL's slips and lost words corrected against the 1666 first edition and George Offor's 1855 edition."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 lulu = "https://www.lulu.com/shop/john-bunyan/grace-abounding-to-the-chief-of-sinners/paperback/product-p6mpygr.html"
 
 ["john-bunyan/the-pilgrims-progress"]
+year = 1678
+description = "From this world to that which is to come; delivered under the similitude of a dream."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 lulu = "https://www.lulu.com/shop/john-bunyan/the-pilgrims-progress/paperback/product-45y62qy.html"
 
+["john-bunyan/the-resurrection-of-the-dead"]
+# year: the 1665 first edition (its title page is undated; Wing and EEBO date it 1665), the only
+# printing in Bunyan's lifetime; his address to the reader is not dated
+year = 1665
+description = "Written in Bedford jail, Bunyan's treatise on Paul's hope, that there shall be a resurrection of the dead, both of the just and unjust. He proves the rising of the body from Scripture, shows how the saints will rise and give their account and the wicked come out of their graves, and then sets the great judgment before the reader: the books opened, the witnesses heard, the sentence passed, and the final end of all things."
+note = "New book by John Bunyan (already on the site). The text is the 1665 first edition (EEBO-TCP A30200), checked against the page images."
+
+["john-bunyan/the-seventh-day-sabbath"]
+# year: the 1685 printing (London, for Nath. Ponder), the only one in Bunyan's lifetime; his
+# address to the reader is not dated
+year = 1685
+description = "Bunyan's answer to those who would bring the Jewish seventh-day Sabbath back upon the churches, put as five questions: whether the seventh day is known by the light of nature, whether it was kept before Moses, whether the Gentiles were bound by it, whether it fell with the other ceremonies, and what day Christians are to keep. He shows from the resurrection, the meetings of the first churches, Pentecost and the collections for the saints that the first day of the week, the Lord's day, is the Christian Sabbath."
+note = "New book by John Bunyan (already on the site). The text is the 1685 printing (EEBO-TCP A30197), checked against the page images."
+
+["richard-sibbes/the-bruised-reed"]
+# year: first printed in 1630; this edition's text is the 1635 printing, Sibbes's last revision
+# (the enlarged text of 1631 with later touches); neither the epistle nor the preface is dated
+year = 1630
+description = "Sibbes's sermons on Matthew 12:20, \"A bruised reed shall he not break, and smoking flax shall he not quench,\" written for weaker Christians. He shows why Christ bruises before he heals, how tenderly he deals with the smallest spark of grace mingled with corruption, how weak believers may know and keep that spark, and why Christ's gentle rule in the heart is sure to prevail until he sends forth judgment into victory."
+note = "New book by Richard Sibbes (already on the site). The text is the 1635 printing, Sibbes's last and fullest, transcribed from the page images (the EEBO-TCP 1630 text corrected to the 1635 page)."
+
 ["jonathan-edwards/sinners-in-the-hands-of-an-angry-god"]
+year = 1741
+description = "\"Their foot shall slide in due time.\" - Deuteronomy 32:35.\nThe sword of divine justice is every moment brandished over their heads, and it is nothing but the hand of arbitrary mercy, and God's mere will, that holds it back."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 lulu = "https://www.lulu.com/shop/jonathan-edwards-and-courtney-hicks/sinners-in-the-hands-of-an-angry-god/paperback/product-65w6dz7.html"
 
 ["richard-sibbes/the-glorious-feast-of-the-gospel"]
+year = 1650
+description = "Christ's gracious invitation and royal entertainment of believers. Wherein amongst other things these comfortable doctrines are handles:\n\n1. The marriage feast between Christ and the Church.\n2. The vaile of Ignorance and Unbelief removed.\n3. Christ's conquest over death.\n4. The wiping away of tears from the faces of God's people.\n5. The taking away of their reproaches.\n6. The precious promises of God, and their certain performance.\n7. The Divine Authority of the Holy Scriptures.\n8. The duty and comfort of waiting upon God."
 paperback = true
 ready = { date = "2026-11-17", commit = "7efbb30" }
 lulu = "https://www.lulu.com/shop/richard-sibbes/the-glorious-feast-of-the-gospel/paperback/product-w4ywv7q.html"
 
 ["thomas-brooks/precious-remedies-against-satans-devices"]
+year = 1652
+description = "\"Lest Satan should get an advantage of us: for we are not ignorant of his devices.\" Brooks takes Paul's words for his text and then does the work: he names the devices one by one and sets a remedy against each. Twelve devices to draw the soul into sin, eight to keep souls from holy duties, eight to keep souls doubting, five to destroy all ranks of men, and five more in the appendix to keep souls from Christ altogether — followed by ten helps against all of them together.\n\nIt is the most practical of the Puritan books on temptation, and the most quoted: \"Christ is the greatest good, the choicest good, the chiefest good, the most suitable good, the most necessary good; he is a pure good, a real good, a total good, an eternal good, and a soul-satisfying good.\"\n\nFrom the second edition of 1653, corrected and enlarged, lightly modernized. The Greek and Hebrew lost from the transcription have been restored from the 1652 and 1658 printings, and the text proofread twice against Grosart's edition of 1866."
 ready = { date = "2026-11-18", commit = "b949cdb" }
 lulu = "https://www.lulu.com/shop/thomas-brooks/precious-remedies-against-satans-devices/paperback/product-dy7vjp4.html"
 
 ["thomas-brooks/the-secret-key-of-heaven"]
+year = 1665
+description = "\"But thou, when thou prayest, enter into thy closet, and when thou hast shut thy door, pray to thy Father which is in secret; and thy Father which seeth in secret shall reward thee openly.\" — Matthew 6:6\n\nBrooks wrote this treatise because he could find no other. He asked old disciples whether they had ever heard one sermon on closet prayer among the thousands they had heard, or read any book on it, and they answered no. So he set himself to the neglected duty, and pressed it home with twenty arguments: that the most eminent saints have been most in secret prayer, that Christ Himself much exercised it, that it distinguishes the Christian from the hypocrite, that in secret we may freely unbosom our souls to God, that secret duties shall have open rewards, and that \"every man is that really which he is secretly. There are many that sweat upon the stage that are key-cold in their closets.\"\n\nThe second half is all application — searching words for those who neglect closet prayer, answers to the six objections men commonly raise against it (we have much business, we are servants with no time of our own, we lack the gifts others have, God already knows our wants, we have no convenient place, our weaknesses shut us up), and eleven particulars of counsel for praying well in secret.\n\nSet from Thomas Brooks's The Privy Key of Heaven (1665) and lightly modernized."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 lulu = "https://www.lulu.com/shop/thomas-brooks-and-courtney-hicks/the-secret-key-of-heaven/paperback/product-65dnrmr.html"
 
+["william-gouge/the-sabbaths-sanctification"]
+year = 1641
+description = "William Gouge's short catechism on keeping the Lord's day, taught for years in his own household: why the Sabbath is moral, how all its hours are to be spent in duties of piety and mercy, why the Lord's day is the Christian's Sabbath, the errors about it, and thirteen motives to keep it holy."
+
 ["william-gouge/domestical-duties"]
+year = 1622
+description = "William Gouge's Of Domestical Duties (1622) in four volumes, on Ephesians 5:21 to 6:9: the duties of husbands and wives, children and parents, servants and masters. The most used English book on family life for a century after it appeared."
+volume_descriptions = [
+  "The first of four volumes of Gouge's Of Domestical Duties (1622), the most used English book on family life for a century after it appeared.\n\nThis volume holds the Epistle Dedicatory and the first treatise: Gouge's exposition of Ephesians 5:21–6:4, the text the whole work is built on. He takes it clause by clause — mutual submission in the fear of God, the wife's place and the husband's, the headship of Christ over the church as the pattern for marriage, the love that purifies, the ancient law of one flesh, and then the duties children owe parents and parents owe children. The seven treatises that follow in Volumes II to IV are the application of this one.\n\nSet from the 1622 first edition in modern spelling, with Gouge's own wording kept.",
+  "The second of four volumes of Gouge's Of Domestical Duties (1622), on husbands and wives.\n\nGouge begins before the wedding — how to seek a marriage and how to enter one — then takes up what a husband and wife owe each other in common: unity and faithfulness, living together in love, caring for each other's souls, guarding each other's health, reputation and property, and serving together in the worship of the household.\n\nThe rest is divided. For the wife: respect for her husband, not crossing his will, active obedience, and the limit of it all in her submission to Christ first. For the husband: authority held with affection, gentleness in place of harshness, patience in correcting, kindness in his daily conduct, provision for her, and a love that is sincere and does not run dry. It is the longest of the four volumes and the one the book is best known for.\n\nSet from the 1622 first edition in modern spelling, with Gouge's own wording kept.",
+  "The third of four volumes of Gouge's Of Domestical Duties (1622), on children and parents.\n\nFirst the child's part: showing respect to father and mother, asking their leave, obeying their instruction and submitting to their correction, giving back to them when they are old and in need, and doing all of it in the Lord.\n\nThen the parent's: loving, praying for and providing for children; nurturing, teaching and training them; admonishing and correcting them; directing them into adulthood and a calling; and dealing faithfully with every child under their care, not only the ones easiest to love.\n\nSet from the 1622 first edition in modern spelling, with Gouge's own wording kept.",
+  "The last of four volumes of Gouge's Of Domestical Duties (1622), on servants and masters — the part of the household a modern reader meets least expectedly and may find speaks most directly to work.\n\nThe servant's duties: reverence for his master, obedience, faithful and willing service rather than eye-service, and the point past which no master may be obeyed, because both of them answer to God.\n\nThe master's: authority rightly maintained, correction and government of the household, care for his servants' souls as well as their bodies, employing and rewarding them justly, and the remembrance that he has a Master of his own in heaven.\n\nSet from the 1622 first edition in modern spelling, with Gouge's own wording kept.",
+]
 paperback = true
 ready = { date = "2026-11-18", commit = "c77860b" }
 lulu = [
@@ -59,30 +158,44 @@ lulu = [
 ]   # volumes 1-4
 
 ["1689-baptist-confession/1689-baptist-confession"]
+year = 1689
+description = "\"Our whole design is accomplished, if we may obtain that Justice, as to be measured in our principles, and practice, and the judgment of both by others, according to what we have now published.\"\n\nThe Particular Baptists of London had a problem: everyone knew what they were said to believe, and almost no one knew what they actually believed. So in 1677 they published a confession — anonymously, since Charles II's reign was no time to sign your name to a dissenting document — and in 1689, once the Act of Toleration made it safe, an assembly of more than a hundred congregations met in London and put their names to it. Those signatories close the confession here.\n\nIts thirty-two chapters deliberately follow the order and, for the most part, the very wording of the Westminster Confession and the Savoy Declaration. The preface explains why: the authors had \"no itch to clogge Religion with new words,\" and wanted to show at a glance how much they held in common with their paedobaptist brethren, so that the places where they did differ — the church, baptism, the Lord's Supper, the magistrate — could be read plainly rather than guessed at. Every article carries its Scripture proofs in the margin, with the request that readers follow \"that (never enough commended) example of the noble Bereans.\"\n\nTwo catechisms follow the confession. The Baptist Catechism, long associated with Benjamin Keach, is the question-and-answer companion to it. An Orthodox Catechism is Hercules Collins's 1680 Baptist recension of the Heidelberg Catechism, which asks its famous first question — what is your only comfort in life and in death? — and then unfolds the Apostles' Creed, the Ten Commandments and the Lord's Prayer under the three heads of misery, deliverance and thankfulness.\n\nThe preface's closing burden is not doctrine but the family: the writers name the neglect of household worship and catechizing as \"one spring and cause of the decay of Religion in our day.\" The catechisms bound in with the confession are their answer to it."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 slug = "the-1689-baptist-confession-of-faith"
 lulu = "https://www.lulu.com/shop/courtney-hicks/the-1689-baptist-confession-of-faith/paperback/product-e76dy2y.html"
 
 ["william-perkins/christian-economy"]
+year = 1609
+description = "Perkins's short survey of the right manner of ordering a family according to the Scriptures: the duties of husband and wife, parents and children, masters and servants."
 ready = { date = "2026-11-18", commit = "79ced9d" }
 
 ["thomas-boston/the-crook-in-the-lot"]
+year = 1737
+description = "Boston on Ecclesiastes 7:13, \"Consider the work of God: for who can make that straight, which he hath made crooked?\": the sovereignty and wisdom of God in the afflictions of men, and how to bear them."
 ready = { date = "2026-11-18", commit = "6647157" }
 
 ["john-owen/of-temptation"]
+year = 1658
+description = "Owen on Matthew 26:41, \"Watch and pray, that ye enter not into temptation\": the nature and power of temptation, the danger of entering into it, and the means of preventing that danger."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 # printed only with The Mortification of Sin, in Owen on Sin (books/john-owen/owen-on-sin; the editor, 2026-11-05)
 paperback = false
 
 ["john-owen/the-mortification-of-sin"]
+year = 1656
+description = "Owen on Romans 8:13, \"If ye through the Spirit do mortify the deeds of the body, ye shall live\": how a believer is to fight the sin that remains in him, and by whose power."
 ready = { date = "2026-11-18", commit = "ffa70e1" }
 # printed only with Of Temptation, in Owen on Sin (books/john-owen/owen-on-sin; the editor, 2026-11-05)
 paperback = false
 
 ["john-owen/the-death-of-death"]
+year = 1648
+description = "Owen's long argument that Christ's death did not merely make salvation possible but actually secured the redemption and reconciliation of those for whom he died."
 ready = { date = "2026-11-17", commit = "7efbb30" }
 
 ["thomas-watson/a-divine-cordial"]
+year = 1663
+description = "Watson on Romans 8:28, \"All things work together for good to them that love God\": the comfort of that promise for believers under every kind of trouble."
 ready = { date = "2026-11-18", commit = "f12fff8" }
 
 # year (first published), description (a sentence or two for readers) and tags
@@ -94,6 +207,31 @@ ready = { date = "2026-11-18", commit = "6647157" }
 year = 1668
 description = "Owen on Romans 7:21, “I find then a law, that, when I would do good, evil is present with me”: the power and deceit of the sin that remains in believers, and how it works against the law and grace of God in them."
 
+["jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god"]
+year = 1741
+description = "How to tell a true work of the Spirit of God from a false one, in the middle of the Great Awakening: nine things that prove nothing either way, five scriptural marks from 1 John 4 that do, and an application to friends and foes of the revival."
+# a source unit of A Surprising Work of God (one_book: never published on its own; the editor, 2026-12-05)
+
+["jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god"]
+# year: the letter's own date (6 November 1736); the first printing is London, 1737
+year = 1736
+description = "Edwards's account of the revival that came to Northampton, Massachusetts, in 1734 and 1735: how it began among the young people, how it spread through the Connecticut River towns, and what it looked like in the people it reached, told in a letter to Dr. Colman of Boston. With the prefaces of Isaac Watts and John Guyse of London and of four Boston ministers, and the attestation of the Hampshire ministers."
+note = "New book. No EEBO-TCP or Evans text exists, so the text is our own transcription of the 1738 Boston printing (third edition), letters lost at the inner margin of the scan supplied from the London edition of 1737. Printed only in A Surprising Work of God."
+# a source unit of A Surprising Work of God (one_book: never published on its own; the editor, 2026-12-05)
+
+["jonathan-edwards/an-account-of-the-revival-at-northampton"]
+year = 1743
+description = "Edwards's letter to Thomas Prince, written at Northampton on 12 December 1743: how the town had changed since the revival of 1734, how the work of 1740 to 1742 began and spread, what went wrong in it, and the covenant his people took. First printed in The Christian History in January 1744."
+note = "New book. No EEBO-TCP or Evans text exists, so the text is our own transcription of the 1744 printing in The Christian History, Nos. 46-48. Printed only in A Surprising Work of God."
+# a source unit of A Surprising Work of God (one_book: never published on its own; the editor, 2026-12-05)
+
+["jonathan-edwards/a-surprising-work-of-god"]
+# one book made of three (volume.toml one_book, the editor 2026-12-05): one paperback, one ebook per
+# edition, one site entry. year: the latest date signed in the book, the Account's dateline (12 December 1743)
+year = 1743
+description = "Three of Jonathan Edwards's writings on the revival in New England, in the order he wrote them: A Faithful Narrative of the Surprising Work of God in Northampton (1736), The Distinguishing Marks of a Work of the Spirit of God (1741), and his letter to Thomas Prince on the revival at Northampton from 1740 to 1742 (1743)."
+
+
 ["jonathan-edwards/god-glorified-in-mans-dependence"]
 year = 1731
 description = "Edwards's first published sermon, on 1 Corinthians 1:29–31, preached at the Boston lecture: the redeemed have all their good of God, through God and in God, so that all the glory is his."
@@ -101,6 +239,14 @@ description = "Edwards's first published sermon, on 1 Corinthians 1:29–31, pre
 ["jonathan-edwards/religious-affections"]
 year = 1746
 description = "How to tell true religion from its counterfeits: true religion lies much in holy affections, but strong feelings prove nothing by themselves. Twelve signs that are no signs, and twelve that mark grace truly, the chief of them Christian practice."
+
+["thomas-gouge/the-young-mans-guide"]
+year = 1676
+description = "Thomas Gouge to the young men of London on Ecclesiastes 12:1, “Remember now thy Creator in the days of thy youth”: why to begin with God early, the six vices of youth, honest dealing in a trade, company, money and pleasure, and how to order a whole life by godliness."
+
+["thomas-gouge/the-young-mans-guide/modern"]
+# the Modern English edition's own (the Classic's quotes the verse as Gouge's Bible gives it); year as the book's
+description = "Thomas Gouge to the young men of London in modern English, on Ecclesiastes 12:1, “Remember now your Creator in the days of your youth”: why to begin with God early, the six vices of youth, honest dealing in a trade, company, money and pleasure, and how to order a whole life by godliness."
 
 ["thomas-gouge/the-surest-way-of-thriving"]
 year = 1673
@@ -117,3 +263,378 @@ ready = { date = "2026-11-18", commit = "c90fe50" }
 
 ["john-bunyan/grace-abounding/modern"]
 ready = { date = "2026-11-18", commit = "c90fe50" }
+
+["john-calvin/institutes-of-the-christian-religion"]
+# six volumes; digital only for now (the editor, 2026-11-24: website + ebooks first, Lulu later)
+# year: the edition translated, its Epistle to the Reader signed "Geneva, 1st August 1559"
+volume_descriptions = [
+  "Volume I of John Calvin's Institutes of the Christian Religion in Henry Beveridge's 1845 translation. Book First: Of the Knowledge of God the Creator.",
+  "Volume II of John Calvin's Institutes of the Christian Religion in Henry Beveridge's 1845 translation. Book Second: Of the Knowledge of God the Redeemer in Christ, as first manifested to the Fathers under the Law, and thereafter to us under the Gospel.",
+  "Volume III of John Calvin's Institutes of the Christian Religion in Henry Beveridge's 1845 translation. Book Third: The Mode of Obtaining the Grace of Christ, the benefits it confers, and the effects resulting from it.",
+  "Volume IV of John Calvin's Institutes of the Christian Religion in Henry Beveridge's 1845 translation. Book Third, continued: The Mode of Obtaining the Grace of Christ, the benefits it confers, and the effects resulting from it.",
+  "Volume V of John Calvin's Institutes of the Christian Religion in Henry Beveridge's 1845 translation. Book Fourth: Of the Holy Catholic Church.",
+  "Volume VI of John Calvin's Institutes of the Christian Religion in Henry Beveridge's 1845 translation. Book Fourth, continued: Of the Holy Catholic Church.",
+]
+year = 1559
+description = "John Calvin's summary of the Christian faith in the final form he gave it, in Henry Beveridge's 1845 translation, in six volumes: the knowledge of God the Creator; of God the Redeemer in Christ; how we receive the grace of Christ, with its benefits and effects; and the holy catholic church and the outward means by which God brings us into it and keeps us there."
+note = "Six volumes. Calvin's Latin (1559) and French (1560) come as parallel pages beside the English (Latin & French link)."
+
+["john-calvin/institutes-of-the-christian-religion/modern"]
+# the Modern English edition's own (the Classic's name Beveridge's 1845 translation as it stands)
+description = "John Calvin's Institutes of the Christian Religion in modern English: Henry Beveridge's translation brought into today's words and corrected against Calvin's 1559 Latin, in six volumes."
+volume_descriptions = [
+  "Volume I of John Calvin's Institutes of the Christian Religion in modern English, from Henry Beveridge's translation corrected against Calvin's 1559 Latin. Book First: Of the Knowledge of God the Creator.",
+  "Volume II of John Calvin's Institutes of the Christian Religion in modern English, from Henry Beveridge's translation corrected against Calvin's 1559 Latin. Book Second: Of the Knowledge of God the Redeemer in Christ, as first manifested to the Fathers under the Law, and thereafter to us under the Gospel.",
+  "Volume III of John Calvin's Institutes of the Christian Religion in modern English, from Henry Beveridge's translation corrected against Calvin's 1559 Latin. Book Third: The Mode of Obtaining the Grace of Christ, the benefits it confers, and the effects resulting from it.",
+  "Volume IV of John Calvin's Institutes of the Christian Religion in modern English, from Henry Beveridge's translation corrected against Calvin's 1559 Latin. Book Third, continued: The Mode of Obtaining the Grace of Christ, the benefits it confers, and the effects resulting from it.",
+  "Volume V of John Calvin's Institutes of the Christian Religion in modern English, from Henry Beveridge's translation corrected against Calvin's 1559 Latin. Book Fourth: Of the Holy Catholic Church.",
+  "Volume VI of John Calvin's Institutes of the Christian Religion in modern English, from Henry Beveridge's translation corrected against Calvin's 1559 Latin. Book Fourth, continued: Of the Holy Catholic Church.",
+]
+
+["benjamin-keach/the-gospel-ministers-maintenance-vindicated"]
+# year: the date the recommendation is signed, "London, July, 30. 1681." (the editor,
+# 2026-11-29); the book was printed in 1689
+year = 1681
+description = "Should churches support their ministers? Benjamin Keach answers from Scripture: Christ settled a regular, called ministry, and those who preach the gospel should live of the gospel. He answers every objection, and ends on the great and weighty work of a true gospel minister."
+note = "New author on the site: Benjamin Keach (1640-1704). A public-domain portrait is on the Common Weal Press site (public/authors/benjamin-keach.jpg, from Wikimedia Commons File:Benjamin_Keach.jpg). Wing and EEBO-TCP catalogue the book under Hanserd Knollys, who heads the eleven London elders signing its recommendation; the treatise is Keach's. The year is the date that recommendation is signed (1681); the book was printed in 1689."
+
+["john-owen/indwelling-sin/modern"]
+description = "Owen on Romans 7:21, “I find then a law, that, when I would do good, evil is present with me”: the power and deceit of the sin that remains in believers, and how it works against the law and grace of God in them."
+
+["john-owen/a-day-of-sacred-rest"]
+# year: the 1671 first edition (London, for Nathaniel Ponder); To the Reader is dated "Jan. 11.
+# 1670", the year reckoned from Lady Day (the second edition of 1671 dates it 1671)
+year = 1671
+description = "Owen's treatise on the Sabbath, written for his commentary on Hebrews and published first on its own. In six exercitations he traces the names of a day of sacred rest, its origin at the creation of the world, the law of nature and of the fourth commandment that requires it, the Jewish Sabbath and its end, and the Lord's day, the first day of the week, founded on Christ's resurrection and rest from his works; the last gives practical directions for keeping it, steering between Pharisaic rigor and careless liberty.\n\nThe 1671 London first edition."
+
+["john-owen/communion-with-god"]
+# year: the first printing (Oxford, 1657); the preface is dated July 10, 1657
+year = 1657
+description = "Owen on 1 John 1:3, “Truly our fellowship is with the Father, and with his Son Jesus Christ”: how believers hold communion with each person of the Trinity distinctly, with the Father in love, with the Son in grace, and with the Holy Spirit in consolation. Much of it opens the Song of Songs as the love between Christ and his church.\n\nThe 1657 Oxford first printing."
+
+["thomas-shepard/theses-sabbaticae"]
+# year: first printed in 1649 (London, quarto); this edition's text is the 1650 octavo, a new
+# setting of the same text (Shepard died in August 1649, so neither is his revision), with the
+# 1649 deciding the 1650's misprints; the preface is not dated
+year = 1649
+description = "Thomas Shepard of Cambridge, New England, on the fourth commandment, in numbered theses first preached as sermons to his congregation. He argues that a seventh part of our time is owed to God by a moral and perpetual law, not a ceremony of Moses; that the Sabbath was rightly changed to the first day of the week, the Lord's day of Christ's resurrection; that the day begins at evening; and how it is to be kept holy. Along the way he takes up whether the moral law is a rule of life to the believer, against the antinomians of his day.\n\nThe 1650 London printing, with the 1649 first printing deciding its misprints."
+note = "New author on the site: Thomas Shepard (1605-1649), pastor at Cambridge, Massachusetts. The text is the 1650 octavo, the EEBO-TCP transcription checked against its page images, with the 1649 first printing as the witness for misprints."
+
+["samuel-rutherford/lex-rex"]
+ready = { date = "2026-12-31", commit = "c3019979" }
+year = 1644
+description = "Samuel Rutherford's argument, in forty-four Questions, against the royalist claim that a king is above the law. He holds that government is from God and the law of nature, but that the king is made by the people and is bound to them by oath and covenant. His power is therefore limited, and subjects and the Estates may lawfully defend themselves by arms against the king's violence. Much of it answers a prelate who wrote for the king's absolute power.\n\nThe 1644 London printing."
+
+["samuel-rutherford/letters"]
+year = 1664
+description = "All 365 of Samuel Rutherford's letters, written between 1624 and his death in 1661: from his parish of Anwoth, from his banishment to Aberdeen in 1636-1638, and from St Andrews. He writes to noblewomen and farmers, ministers and parishioners, the bereaved and the persecuted, and his theme in almost every letter is the love of Christ, which he finds sweetest under the cross. They are set in Andrew Bonar's order, by date, with Bonar's numbers.\n\nThe letters were first printed in 1664, three years after his death, as Joshua Redivivus, or Mr. Rutherfoord's Letters: \"Joshua come back to life\", the leader of God's people speaking to them again in his letters. That title is on our cover. This edition follows the 1664 printing, the Third Part added in 1675, and the letters Bonar first printed in 1863."
+# two paperbacks (D-127: Volume I = Letters I-CLXXXIV, Volume II = CLXXXV-CCCLXV), one ebook of all 365
+volume_descriptions = [
+  "Volume I of Samuel Rutherford's Letters, 1-184, in Andrew Bonar's order by date: the letters from his parish of Anwoth (from 1624) and the first months of his banishment to Aberdeen, to June 1637, with the 1664 preface to the Christian reader.",
+  "Volume II of Samuel Rutherford's Letters, 185-365, in Andrew Bonar's order by date: the rest of the letters from his banishment in Aberdeen (1637-1638), and those from St Andrews and from London, where he sat in the Westminster Assembly, to his last letters of 1661.",
+]
+lulu = ["", ""]
+
+["john-wyclif/wyclif-on-simony"]
+ready = { date = "2026-12-18", commit = "a7c74545" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 1380
+description = "Wyclif's treatise against simony, the buying and selling of spiritual things, in his own Latin: the Wyclif Society's text of 1898, transcribed and checked against the printed page."
+paperback = false
+
+["john-wyclif/wyclif-on-simony/modern"]
+ready = { date = "2026-12-18", commit = "a7c74545" }
+# the English translation's own description; year as the book's (written c. 1379-80)
+description = "John Wyclif on simony, the buying and selling of spiritual things, newly translated from his Latin: why it is heresy, how it enters by the door of every church office, and how pope, bishops, lords and patrons must root it out."
+
+["jan-hus/hus-on-simony"]
+ready = { date = "2026-12-18", commit = "a7c74545" }
+# a translated book (EDITION-RULES.md section 8): this is the Czech original, on the site and as a PDF, not printed
+year = 1413
+description = "Jan Hus's treatise against simony, the buying and selling of spiritual things, in his own Czech: Václav Novotný's text of 1907, transcribed and checked against the printed page."
+paperback = false
+
+["jan-hus/hus-on-simony/modern"]
+ready = { date = "2026-12-18", commit = "a7c74545" }
+# the English translation's own description; year as the book's
+description = "Jan Hus on simony, the buying and selling of spiritual things, newly translated from his Czech: what heresy is, how pope, bishops, priests, monks and lords trade in holy things, and why what was freely received must be freely given."
+
+["samuel-rutherford/lex-rex/modern"]
+ready = { date = "2026-12-31", commit = "c3019979" }
+# the Modern English edition's own (the Classic's names the 1644 printing as transcribed); year as the book's
+description = "Samuel Rutherford's Lex, Rex in modern English: his argument, in forty-four Questions, that the king is under the law, made by the people and bound to them by covenant, and that subjects may lawfully defend themselves against a king's violence. Brought into today's words from the 1644 London printing."
+
+["john-gill/exposition-of-the-new-testament"]
+paperback = true
+# a print set, 8 paperbacks, no ebook (the editor, 2026-12-25; one site page for the set, 2026-12-26)
+year = 1746
+description = "John Gill's Exposition of the New Testament (1746–48), a comment on every verse, in 8 paperback volumes, newly transcribed from the first edition."
+volume_descriptions = [
+  "Volume I of John Gill's Exposition of the New Testament: his comments on every verse of Matthew, from the first edition of 1746–48.",
+  "Volume II of John Gill's Exposition of the New Testament: his comments on every verse of Mark and Luke, from the first edition of 1746–48.",
+  "Volume III of John Gill's Exposition of the New Testament: his comments on every verse of John, from the first edition of 1746–48.",
+  "Volume IV of John Gill's Exposition of the New Testament: his comments on every verse of Acts, from the first edition of 1746–48.",
+  "Volume V of John Gill's Exposition of the New Testament: his comments on every verse of Romans and 1 Corinthians, from the first edition of 1746–48.",
+  "Volume VI of John Gill's Exposition of the New Testament: his comments on every verse of 2 Corinthians to Colossians, from the first edition of 1746–48.",
+  "Volume VII of John Gill's Exposition of the New Testament: his comments on every verse of 1 Thessalonians to Hebrews, from the first edition of 1746–48.",
+  "Volume VIII of John Gill's Exposition of the New Testament: his comments on every verse of James to Revelation, from the first edition of 1746–48.",
+]
+lulu = ["", "", "", "", "", "", "", ""]   # volumes 1-8
+
+["john-gill/exposition-of-the-old-testament"]
+paperback = true
+# a print set, 14 paperbacks, no ebook (the editor, 2026-12-25; one site page for the set, 2026-12-26)
+# year: the first volumes printed, the Prophets (1757); the rest followed in 1763-66
+year = 1757
+description = "John Gill's Exposition of the Old Testament (1757–66), a comment on every verse, in 14 paperback volumes, newly transcribed from the first edition."
+volume_descriptions = [
+  "Volume I of John Gill's Exposition of the Old Testament: his comments on every verse of Genesis, from the first edition of 1757–66.",
+  "Volume II of John Gill's Exposition of the Old Testament: his comments on every verse of Exodus and Leviticus, from the first edition of 1757–66.",
+  "Volume III of John Gill's Exposition of the Old Testament: his comments on every verse of Numbers and Deuteronomy, from the first edition of 1757–66.",
+  "Volume IV of John Gill's Exposition of the Old Testament: his comments on every verse of Joshua, Judges, and Ruth, from the first edition of 1757–66.",
+  "Volume V of John Gill's Exposition of the Old Testament: his comments on every verse of 1 and 2 Samuel, from the first edition of 1757–66.",
+  "Volume VI of John Gill's Exposition of the Old Testament: his comments on every verse of 1 Kings to Esther, from the first edition of 1757–66.",
+  "Volume VII of John Gill's Exposition of the Old Testament: his comments on every verse of Job, from the first edition of 1757–66.",
+  "Volume VIII of John Gill's Exposition of the Old Testament: his comments on every verse of Psalms 1–72, from the first edition of 1757–66.",
+  "Volume IX of John Gill's Exposition of the Old Testament: his comments on every verse of Psalms 73–150, from the first edition of 1757–66.",
+  "Volume X of John Gill's Exposition of the Old Testament: his comments on every verse of Proverbs to the Song of Solomon, from the first edition of 1757–66.",
+  "Volume XI of John Gill's Exposition of the Old Testament: his comments on every verse of Isaiah, from the first edition of 1757–66.",
+  "Volume XII of John Gill's Exposition of the Old Testament: his comments on every verse of Jeremiah and Lamentations, from the first edition of 1757–66.",
+  "Volume XIII of John Gill's Exposition of the Old Testament: his comments on every verse of Ezekiel and Daniel, from the first edition of 1757–66.",
+  "Volume XIV of John Gill's Exposition of the Old Testament: his comments on every verse of Hosea to Malachi, from the first edition of 1757–66.",
+]
+lulu = ["", "", "", "", "", "", "", "", "", "", "", "", "", ""]   # volumes 1-14
+
+["jerome/commentary-on-the-minor-prophets"]
+paperback = true
+# a print set, 2 paperbacks, English only, no ebook (the editor, 2026-12-28); the text with the Latin is on the
+# commentary site. year: the last of the twelve commentaries was finished in 406
+year = 406
+description = "Jerome's commentaries on the twelve Minor Prophets, written at Bethlehem between about 392 and 406, in a new English translation from the Latin, in two paperback volumes, with notes and an index of Scripture."
+volume_descriptions = [
+  "Volume I of Jerome's Commentary on the Minor Prophets: Hosea, Joel, Amos, Obadiah, Jonah, and Micah, in a new English translation from the Latin.",
+  "Volume II of Jerome's Commentary on the Minor Prophets: Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, and Malachi, in a new English translation from the Latin.",
+]
+lulu = ["", ""]   # volumes 1-2
+
+["athanasius/on-the-incarnation"]
+# a book of the church fathers (EDITION-RULES.md section 8, D-129): this is the old translation, Robertson's of
+# 1892, on the site, as an ebook and as a PDF, not printed; year of that printing
+year = 1892
+description = "Athanasius's two early books in the English of Archibald Robertson as printed in 1892, with his introductions and notes: Against the Heathen, on idols, the soul and the God whom creation shows, and On the Incarnation of the Word, on why God the Word became man, died on the cross and rose."
+paperback = false
+
+["athanasius/on-the-incarnation/modern"]
+# Robertson's translation in modern English, corrected from the Greek
+description = "Why did the Word of God become man? Athanasius's two early books answer the Greeks and their idols, in plain modern English: Against the Heathen, on where evil and idols came from and how the soul and the creation show the one God, and On the Incarnation, on why the Word took a body, died on the cross and rose. Archibald Robertson's translation of 1892, modernized and corrected from the Greek."
+
+["apostolic-fathers/the-apostolic-fathers"]
+ready = { date = "2026-12-28", commit = "1655ebb9" }
+# a book of the church fathers (EDITION-RULES.md section 8, D-129): this is the old translation, Lightfoot's of
+# 1891, on the site, as an ebook and as a PDF, not printed; year of that printing
+year = 1891
+description = "The Apostolic Fathers in the English of J. B. Lightfoot, with his introductions, as printed in 1891: the letters of Clement, the seven letters of Ignatius, the letter of Polycarp and the account of his martyrdom, the Teaching of the Apostles, the Epistle of Barnabas and the Epistle to Diognetus."
+paperback = false
+
+["apostolic-fathers/the-apostolic-fathers/modern"]
+ready = { date = "2026-12-28", commit = "1655ebb9" }
+# our own new translation from the Greek
+description = "The earliest Christian writings after the New Testament, newly translated from the Greek into plain modern English: two letters under the name of Clement, the seven letters Ignatius wrote on his way to die at Rome, Polycarp's letter and the account of his martyrdom, the Didache, the Letter of Barnabas and the letter to Diognetus. With notes, and with J. B. Lightfoot's introductions of 1891."
+
+["gregory-the-great/on-simony"]
+ready = { date = "2026-12-28", commit = "1655ebb9" }
+# a book of the church fathers (EDITION-RULES.md section 8, D-129): the old translations, on the site, as an ebook
+# and as a PDF, not printed; year of the latest of their printings
+year = 1908
+description = "What Gregory the Great preached and wrote, between 590 and 603, against the buying and selling of holy orders: his homily to the bishops in the English of Patrick Boyle, 1908, and thirty-seven of his letters to bishops, kings and queens in the English of James Barmby, 1895 and 1898."
+paperback = false
+
+["gregory-the-great/on-simony/modern"]
+ready = { date = "2026-12-28", commit = "1655ebb9" }
+# Barmby's letters in modern English, corrected from the Latin; the homilies and the decree new from the Latin
+description = "Those who sold doves in the temple, said Gregory the Great, have their heirs in the church: all who take a price for the laying on of hands. Here is what he preached and wrote against simony between 590 and 603, in plain modern English: two homilies, the decree of his council at Rome, and thirty-seven letters to bishops, kings and queens. The letters are James Barmby's translation, modernized and corrected from the Latin; the homilies and the decree are newly translated."
+
+["gregory-the-great/the-pastoral-rule"]
+ready = { date = "2026-12-28", commit = "1655ebb9" }
+# a book of the church fathers (EDITION-RULES.md section 8, D-129): this is the old translation, Barmby's of 1895,
+# on the site, as an ebook and as a PDF, not printed; year of that printing
+year = 1895
+description = "Gregory the Great's book on the care of souls, written about 591, in the English of James Barmby as printed in 1895, with his preface: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, and how he should keep humble."
+paperback = false
+
+["gregory-the-great/the-pastoral-rule/modern"]
+ready = { date = "2026-12-28", commit = "1655ebb9" }
+# Barmby's translation in modern English, corrected from the Latin
+description = "Gregory the Great's book on the care of souls, written about 591 and read by pastors ever since, in plain modern English: who should come to the office of a pastor, how he should live, how he should teach and admonish people of every kind, the joyful and the sad, the proud and the fainthearted, and how he should keep humble. James Barmby's translation of 1895, modernized and corrected from the Latin."
+
+["vincent-of-lerins/the-commonitory"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 434
+description = "Vincent of Lérins's reminder, written in 434, on how to tell the old faith from new error, in his own Latin, with three shorter works from the church in Gaul and Africa: Phoebadius of Agen against the Arians, the Recantation of the monk Leporius, and the African bishops' letter about him."
+paperback = false
+
+["vincent-of-lerins/the-commonitory/modern"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+description = "In 434 a monk on an island off the coast of Gaul wrote himself a reminder: how can a Christian tell the true faith from the novelties of the heretics, when they too quote Scripture? His rule became famous: hold what has been believed everywhere, always, by all. Three shorter works follow. Phoebadius, bishop of Agen, answers line by line the creed of 357 that forbade the church to speak of one substance. Leporius, a monk of Gaul, takes back his error about Christ in public. And the African bishops, Augustine among them, send him home with a letter. Newly translated from the Latin into plain modern English."
+
+["tertullian/the-apology"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 197
+description = "Tertullian's defense of the Christians, written at Carthage in 197 to the governors of the Roman empire, with two shorter defenses, The Testimony of the Soul and To Scapula, in his own Latin: the critical texts of 1919, 1890 and 1853, typed from the printed page."
+paperback = false
+
+["tertullian/the-apology/modern"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+description = "In 197 Christians could be put to death for the name alone. Tertullian of Carthage, trained in the law and gifted with the sharpest pen of the early church, wrote to the governors who judged them: What is our crime? He takes up the rumors one by one, turns them against the accusers, laughs at the gods, and shows what Christians believe, how they meet, pray and share, and why killing them only makes them more. Two shorter works follow: The Testimony of the Soul calls the pagan's own everyday words as a witness for God, and To Scapula warns a governor who has begun to persecute. Newly translated from the Latin into plain modern English."
+
+["cyprian/on-the-unity-of-the-church"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 251
+description = "Eleven treatises of Cyprian, bishop of Carthage, on conversion, the unity of the church, the lapsed, the Lord's Prayer, mortality, martyrdom, alms, patience and envy, in his own Latin: Hartel's critical text of 1868, typed from the printed page."
+paperback = false
+
+["cyprian/on-the-unity-of-the-church/modern"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+description = "Cyprian was bishop of Carthage for ten years, through persecution, schism and plague, and died a martyr in 258. These eleven short books begin with his own conversion and go on to a pastor's words to his people: why the church is one, what must become of those who gave way under persecution, what we ask for in the Lord's Prayer, how Christians face death in a time of plague, why they give to the poor, and how patience heals what envy destroys. Newly translated from the Latin into plain modern English."
+
+["augustine/confessions"]
+ready = { date = "2026-12-30", commit = "11757ed4" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 400
+description = "Augustine's Confessions in his own Latin, all thirteen books: Knöll's critical text of 1896, typed from the printed page and corrected from the manuscripts."
+paperback = false
+
+["augustine/confessions/modern"]
+ready = { date = "2026-12-30", commit = "11757ed4" }
+description = "Augustine tells God, and lets us hear, how God found him: the stolen pears, the years among the Manichaeans, his mother's tears, the garden at Milan. All thirteen books, newly translated from the Latin into plain modern English."
+
+["augustine/on-christian-doctrine"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 426
+description = "Augustine's four books on how to understand the Scriptures and how to teach them, in his own Latin: the Benedictines' text, typed from the printed page."
+paperback = false
+
+["augustine/on-christian-doctrine/modern"]
+ready = { date = "2026-12-30", commit = "1a2dec54" }
+description = "How should we read the Bible, and how should we teach what we find there? Augustine's answer guided the church for a thousand years. Three books on understanding the Scriptures, whose whole aim is the love of God and neighbor; how to deal with unknown words, figures and doubtful places; and a fourth on speaking so that people understand, listen gladly, and obey. Newly translated from the Latin into plain modern English."
+
+["augustine/enchiridion-and-other-books-on-the-faith"]
+ready = { date = "2026-12-31", commit = "738dbd90" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 421
+description = "Six works in which Augustine teaches the faith simply, in his own Latin, typed from the printed page: the Enchiridion, On Catechizing Beginners, On Faith and the Creed, On Faith in Things Unseen, The Profit of Believing, and a sermon on the Creed."
+paperback = false
+
+["augustine/enchiridion-and-other-books-on-the-faith/modern"]
+ready = { date = "2026-12-31", commit = "738dbd90" }
+description = "Six works in which Augustine teaches the faith simply. The Enchiridion is the handbook a friend asked him for, the whole of the faith under faith, hope, and love. On Catechizing Beginners helps a tired deacon who thinks he teaches badly, and gives him two addresses to use. On Faith and the Creed explains the Creed line by line. On Faith in Things Unseen answers people who will believe only what they see. The Profit of Believing asks a friend to trust the church’s teaching before he understands it. The Sermon on the Creed takes people about to be baptized through its words. Newly translated from the Latin into plain modern English."
+
+["augustine/on-marriage-and-virginity"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 401
+description = "Augustine's books on the good of marriage, holy virginity, the good of widowhood and continence in his own Latin, the critical text typed from the printed page."
+paperback = false
+
+["augustine/on-marriage-and-virginity/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+description = "Is marriage good, or only less evil than the alternative? Around the year 400 some teachers said that marriage and virginity were equal, and others defended virginity by running marriage down. Augustine does neither. In The Good of Marriage he shows what is good in it: children, faithfulness and the sacred bond. In Holy Virginity he praises the greater gift, and warns that without humility it is worth nothing. The Good of Widowhood is a letter to a Christian widow, and On Continence asks where the strength to master our desires comes from. Newly translated from the Latin into plain modern English."
+
+["augustine/on-lying-and-other-books"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 395
+description = "Augustine's books on lying, the work of monks, patience and the care of the dead in his own Latin, the critical text typed from the printed page."
+paperback = false
+
+["augustine/on-lying-and-other-books/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+description = "Is it ever right to tell a lie: to save a life, to spare the sick, to unmask a heretic? Augustine wrote two books on the question, and his answer in both is no. The other works here take up questions that people brought to him. Should monks work with their hands, or live like the birds of the air? Where does true patience come from? Does it help the dead to be buried near a martyr’s grave, and do they know what we do? Newly translated from the Latin into plain modern English."
+
+["augustine/writings-on-grace-1"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 412
+description = "On the Merits and Forgiveness of Sins, On the Spirit and the Letter, and On Nature and Grace in Augustine's own Latin, the critical text typed from the printed page."
+paperback = false
+
+["augustine/writings-on-grace-1/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+description = "Augustine's first three works on grace, from 412 to 415. On the Merits and Forgiveness of Sins asks why little children are baptized if they have done no wrong, and whether anyone in this life is without sin. On the Spirit and the Letter opens Paul's words, “The letter kills, but the Spirit gives life.” On Nature and Grace answers a book that praised human nature so highly that the cross of Christ seemed hardly needed. The law shows what God asks; only the love he pours into our hearts makes us able to do it gladly. Newly translated from the Latin into plain modern English."
+
+["augustine/writings-on-grace-2"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 420
+description = "On the Soul and Its Origin and Against Two Letters of the Pelagians in Augustine's own Latin, the critical text typed from the printed page."
+paperback = false
+
+["augustine/writings-on-grace-2/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+description = "Two works of Augustine, written about 420. In On the Soul and Its Origin a clever young man has written against him, and Augustine patiently answers. Does the soul come from our parents, or does God make each one new? He confesses that he does not know, and shows why it is safer to say so. Then the bishop of Rome sent him two letters from Julian of Eclanum and his friends, and he answered them in Against Two Letters of the Pelagians, on free choice, the law, baptism and grace. Newly translated from the Latin into plain modern English."
+
+["augustine/writings-on-grace-3"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 418
+description = "On Man's Perfection in Righteousness, On the Proceedings of Pelagius, On the Grace of Christ and on Original Sin, and On Marriage and Desire in Augustine's own Latin, the critical text typed from the printed page."
+paperback = false
+
+["augustine/writings-on-grace-3/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+description = "Four works of Augustine, from about 415 to 420. On Man's Perfection in Righteousness takes up, one by one, sixteen short arguments that a person can live without sin. On the Proceedings of Pelagius goes line by line through the hearing at which fourteen bishops in Palestine declared Pelagius a catholic. On the Grace of Christ and on Original Sin asks what he really meant by grace: only free will, the law and good teaching, or God himself at work within us? On Marriage and Desire answers the charge that whoever teaches original sin condemns marriage. Newly translated from the Latin into plain modern English."
+
+["augustine/writings-on-grace-4"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 427
+description = "Augustine's last four books on grace in his own Latin, the Benedictines' text typed from the printed page: On Grace and Free Will, On Rebuke and Grace, On the Predestination of the Saints, and On the Gift of Perseverance."
+paperback = false
+
+["augustine/writings-on-grace-4/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+description = "Augustine's last four books on grace: On Grace and Free Will, On Rebuke and Grace, On the Predestination of the Saints, and On the Gift of Perseverance. Monks in Africa and Christians in Gaul were asking him hard questions. If God gives us even the will to do good, is our will still free? If perseverance is his gift, why rebuke anyone who falls? Does faith at least begin with us? He answers that to begin, to will and to hold on to the end are all gifts of God. Newly translated from the Latin into plain modern English."
+
+["augustine/on-the-trinity-1"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 419
+description = "Books 1 to 8 of Augustine's On the Trinity in his own Latin: the Benedictines' text, typed from the printed page."
+paperback = false
+
+["augustine/on-the-trinity-1/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+description = "How can the Father be God, the Son God, and the Holy Spirit God, and yet there be only one God? Augustine worked at this book for about twenty years. In the first eight of its fifteen books he begins with Scripture. The Son is equal to the Father, and is also less than he in the form of a servant. He was sent, and yet he was never absent. Then Augustine asks what we mean when we say one essence and three persons, and he ends by seeking God in truth, in goodness, and in love. Newly translated from the Latin into plain modern English."
+
+["augustine/on-the-trinity-2"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 419
+description = "Books 9 to 15 of Augustine's On the Trinity in his own Latin: the Benedictines' text, typed from the printed page."
+paperback = false
+
+["augustine/on-the-trinity-2/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
+description = "We are made in the image of God. Then is there in us some likeness of the Trinity? In the last seven books of On the Trinity Augustine looks for it in the human mind: in the mind, its knowledge and its love; in memory, understanding, and will. He finds that the image is truest when the mind remembers, understands, and loves the God who made it, and that it is healed by faith in Christ. But he will not let us take the image for God himself. We see now through a mirror, in a riddle, and he ends with a prayer. Newly translated from the Latin into plain modern English."
+
+["augustine/homilies-on-first-john"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 407
+description = "Augustine's ten homilies on the First Epistle of John in his own Latin: the Benedictines' text, typed from the printed page."
+paperback = false
+
+["augustine/homilies-on-first-john/modern"]
+description = "Ten homilies on the First Epistle of John, preached at Hippo in and after Easter week and newly translated from Augustine's Latin: what it is to love God and one's brother, how love is tested, and why he could say, \"Love, and do what you will.\""
+
+["augustine/homilies-on-the-songs-of-ascents"]
+# a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
+year = 407
+description = "Augustine's sermons on the fifteen Songs of Ascents, Psalms 120 to 134, in his own Latin: the Benedictines' text, typed from the printed page."
+paperback = false
+
+["augustine/homilies-on-the-songs-of-ascents/modern"]
+description = "Fifteen sermons on Psalms 120 to 134, the songs that pilgrims sang, preached to ordinary people in North Africa and newly translated from Augustine's Latin. For him they are the songs of everyone on the way home to God: we go up, he says, not with our feet but by loving."

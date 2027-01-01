@@ -17,9 +17,9 @@ In brief, the words contain a #emph[declaration of the great benefit which those
 
 To explain the words, I will briefly show you#super[+]:
 
-- 1\. Who is meant here by a #emph[prophet,] and who by a #emph[righteous man.]
-- 2\. What is meant by #emph[receiving] them.
-- 3\. What the #emph[reward] is which follows on it.
++ Who is meant here by a #emph[prophet,] and who by a #emph[righteous man.]
++ What is meant by #emph[receiving] them.
++ What the #emph[reward] is which follows on it.
 
 I. For the first: who is meant here by a #emph[prophet,] and who by a #emph[righteous] man.
 
@@ -81,8 +81,8 @@ Our Savior adds these words to the former to answer beforehand some objections w
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[They are called #emph[little ones] in two respects:]]
 
-- 1\. In regard to the world’s esteem of them.
-- 2\. In regard to their own estimate of themselves.
++ In regard to the world’s esteem of them.
++ In regard to their own estimate of themselves.
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[First, #emph[they are little in the world’s eye.] The world, which does not judge according to inward worth, holds them in low esteem. It goes with the servants as it went with their master: they are despised and rejected and trodden underfoot by men. Of old they were called “Desolate” and “Forsaken” (Isa 62:4). In the #emph[apostles’] time they were “the scum of the earth, the refuse of the world” (1 Cor 4:13). The experience of all ages confirms as much, and among other ages ours gives no small evidence of it.]]
 
@@ -94,6 +94,6 @@ Our Savior adds these words to the former to answer beforehand some objections w
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[The reason for this may be that the saints know themselves best. More thoroughly than other men, they search their hearts and observe their ways, and compare themselves with the pure and perfect law of God. They take notice of their inward, secret corruptions as well as of their outward and visible transgressions. In this way they come to know more of themselves than anyone else can know, or even suspect, of them. And this clearer sight of themselves brings them down and lays them low. This is what made Saint #emph[Paul] cry out, “What a wretched man I am! Who will rescue me from this body of death?” (Rom 7:24). This is a mark of true grace and of a sanctified heart. It is the #emph[poor in spirit,] not the proud in spirit, who are Christ’s blessed ones (Matt 5:3). The false disciple thinks highly of himself. He would be counted not ὁ μικρὸς, a #emph[little one,] like a true disciple of Christ, but μέγας τὶς, #emph[someone great,] like #emph[Simon Magus] (Acts 8:8, 9). This spirit is a satanic spirit. Test your spirit by this mark, whether it is of God or not.]]
 
-#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[But though all the servants of God are #emph[little ones] on the account just given, yet there are some among them less than others. #emph[In regard to their offices] and stations in the church, some are in higher offices and others in lower; some are in office and others not. So also #emph[in regard to their abilities and gifts,] and graces: some are strong and others are weak; some are the chief of the saints, others the least; some are like the head, and others only like the finger or the foot. And it is probable that the text has the most special regard (and its emphasis is the greater) to the least of all these little ones. So the expression is in Matt 25:40: “Whatever you#super[+] did for one #emph[of the least] of these brothers of Mine, you did for Me.”]]
+#pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[But though all the servants of God are #emph[little ones] on the account just given, yet there are some among them less than others. #emph[In regard to their offices] and stations in the church, some are in higher offices and others in lower; some are in office and others not. So also #emph[in regard to their abilities and gifts,] and graces: some are strong and others are weak; some are the chief of the saints, others the least; some are like the head, and others only like the finger or the foot. And it is probable that the text has the most special regard (and its emphasis is the greater) to the least of all these little ones. So the expression is in Matt 25:40: “Whatever you#super[+] did for one #emph[of the least] of these brothers of Mine, you#super[+] did for Me.”]]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[I take notice of this all the more to give Christians a hint: in their charitable gifts, let them have an eye to such ministers or Christians as are more obscure and less regarded in the world. It may be that those of greater worth and note taste deeply of their bounty, since almost everyone has a kindness for them. Meanwhile there may be some poor hidden ones whose worth is less but whose needs are greater. Being low in those gifts or graces which would commend them to more public notice, they are almost buried in forgetfulness. It is true that the more eminent the person who is relieved (#emph[caeteris paribus] \[other things being equal\]), the more excellent the work. Yet special care should be taken that the more obscure and least deserving among all who belong to God are not forgotten.]]

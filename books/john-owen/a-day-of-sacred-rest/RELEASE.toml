@@ -1,0 +1,42 @@
+# Release record of A Day of Sacred Rest: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, john-owen/a-day-of-sacred-rest/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "John Owen's Exercitations concerning the name, original, nature, use and continuance of a day of sacred rest (1671), six exercitations on the Sabbath from its institution at creation to the Lord's day, written for his commentary on Hebrews; in modern spelling from the EEBO-TCP transcription of the 1671 London first edition, checked against its page images, with every Greek and Hebrew passage the transcription lacked read from the page."
+
+[[source]]
+file = "source/A53694.tcp.xml"
+description = "EEBO-TCP A53694: Exercitations Concerning the Name, Original, Nature, Use, and Continuance of a Day of Sacred Rest (London, R. W. for Nath. Ponder, 1671; Wing O751)"
+url = "https://github.com/textcreationpartnership/A53694"
+sha256 = "3821f0769c8a409495e1e5bf8171976c6ebe76a6d7b506165c20db6d516974c6"
+
+[[source]]
+file = "source/A53694.supplied.xml"
+description = "The transcription's keying slips corrected to the 1671 page, each read on the page images (the TCP file untouched)"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_exercitations-concerning_owen-john_1671_0"
+sha256 = "e37d1cc1ff2ef4b7e5dbf3d228a20681b6f9068a5f99d4f955faf3d572382aec"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The 1671 first edition, the Union Theological Seminary copy the TCP was keyed from (EEBO film): local OCR (Kraken and Tesseract) collated with the TCP, every candidate and all 234 gaps (218 of them Greek or Hebrew) read on the page images"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_exercitations-concerning_owen-john_1671_0"
+
+[[witness]]
+description = "The second edition (London, 1671), a page-for-page resetting with no revision found: a check on hard readings and the Greek and Hebrew"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_exercitations-concerning_owen-john_1671"
+
+[[witness]]
+description = "The Works of John Owen, ed. William H. Goold, vol. 19 (Edinburgh, 1854): a cross-check for the Greek and Hebrew and the outline"
+url = "https://archive.org/details/worksofjohnowend0019owen"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (john-owen/a-day-of-sacred-rest/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+# summary = ""
+# The Classic version whose text it follows.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []

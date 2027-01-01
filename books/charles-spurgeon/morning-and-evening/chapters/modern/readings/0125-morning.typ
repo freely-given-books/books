@@ -1,0 +1,9 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[January 25 ◆ Morning][January 25]
+
+#text-line[#emph[“I will make known the #smallcaps[Lord]’s loving devotion and His praiseworthy acts, because of all that the #smallcaps[Lord] has done for us.”]]
+
+#text-ref[Isaiah 63:7]
+
+And can #emph[you] not do this? Are there no mercies that you #emph[have experienced]? Though you are gloomy now, can you forget that blessed hour when Jesus met you and said, “Come to Me”? Can you not remember that rapturous moment when He snapped your fetters, dashed your chains to the ground, and said, “I came to break your bonds and set you free”? Or if the love of your bridal days is forgotten, there must surely be some precious milestone along the road of life not quite overgrown with moss, on which you can read a happy memorial of His mercy toward you. What, did you never have a sickness like the one you are suffering now, and did He not restore you? Were you never poor before, and did He not supply your needs? Were you never in hard straits before, and did He not deliver you? Arise, go to the river of your experience, and pull up a few bulrushes, and weave them into an ark, in which your infant faith may float safely on the stream. Do not forget what your God has done for you; turn over the book of your remembrance, and consider the days of old. Can you not remember the hill Mizar? Did the Lord never meet with you at Hermon? Have you never climbed the Delectable Mountains? Have you never been helped in time of need? Indeed, I know you have. Go back, then, a little way to the choice mercies of yesterday, and though all may be dark #emph[now], light up the lamps of the past; they will glitter through the darkness, and you will trust in the Lord until the day breaks and the shadows flee away. “Remember, O #smallcaps[Lord], Your compassion and loving devotion, for they are from of old.”

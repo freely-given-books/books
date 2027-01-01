@@ -1,0 +1,11 @@
+# Pending edits of john-bunyan/the-seventh-day-sabbath: see README.md. Found 1 on 2026-12-12 (a scan for the colophon faults found on The Young Man's Guide).
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/question-5.typ"
+current = "with a lye)"
+change = "with a lie)"
+why = "old spelling the spelling pass missed: the dictionary accepts \"lye\""
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+

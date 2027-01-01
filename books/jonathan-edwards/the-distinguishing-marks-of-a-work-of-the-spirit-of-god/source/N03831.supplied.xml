@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected to the print (colophon/sources.py); the TCP file
+  itself is untouched. The 1741 printing (archive.org scan, work/distinguishing-marks/scan-1741)
+  was read with Kraken (CATMuS-Print) and Tesseract and collated with the TCP on 2026-12-04
+  (work/distinguishing-marks/tcp-collate); the places where both readings differ from the TCP
+  and the five errata items were read on the page images (work/distinguishing-marks/read).
+  The page-image proofread (2026-12-04) added 'be like', 'smites', 'brings us to' and 'loved us'. Three errata places (pp. 69, 91, 94) the TCP already has in their corrected form; the print
+  has the errors, restored here, and the reading text takes the errata's words.
+  Second recovery pass (2026-12-04): the Yale Beinecke copy of the same printing (Mia6 Ed96 A13,
+  colour images, work/distinguishing-marks/scan-1741-yale; image = printed page + 20 in the sermon,
+  + 2 in the preface) read with Kraken and Tesseract and collated with the orig layer word for word
+  and stop for stop (scripts/recheck.py; work/distinguishing-marks/recheck). Every place where the
+  readings agreed against the TCP was read on the Yale image, and where the archive.org copy is legible
+  there too (it agreed every time it could be read; one Yale-only mark, p. 61 'no,', was the archive
+  copy's 'no.' and is left as the TCP has it). Three whole pages read against the TCP found nothing more.
+
+  fix/@pb: the printed page. before + tcp + after: the transcription's text there (in one text
+  node), found exactly once on that page. print: what is printed in place of tcp. evidence: kept
+  in a comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words and stops the TCP transcription misread or left out, corrected to the print (scans bim_eighteenth-century_the-distinguishing-marks_edwards-jonathan_1741 and Yale Beinecke Mia6 Ed96 A13).</desc>
+    <fix pb="103" before="Wheat also" tcp="" print=":" after=" Let both" evidence="p. 103 (Yale img 123): italic 'Wheat also : Let both grow together' (colon dropped by the TCP)"/>
+    <fix pb="21" before="Paul" tcp="'" print="" evidence="p. 21: the print sets the apostrophe of Paul's in roman, outside the italic name (Yale image 41)"/>
+    <fix pb="21" before="" tcp="" print="'" after="s Rapture" evidence="p. 21: the print sets the apostrophe of Paul's in roman, outside the italic name (Yale image 41)"/>
+    <fix pb="26" before="Ruth" tcp="'" print="" evidence="p. 26: the print sets the apostrophe of Ruth's in roman, outside the italic name (Yale image 46)"/>
+    <fix pb="26" before="" tcp="" print="'" after="s following" evidence="p. 26: the print sets the apostrophe of Ruth's in roman, outside the italic name (Yale image 46)"/>
+    <fix pb="76" before="Solomon" tcp="'" print="" evidence="p. 76: the print sets the apostrophe of Solomon's in roman, outside the italic name (Yale image 96)"/>
+    <fix pb="76" before="" tcp="" print="'" after="s Ships" evidence="p. 76: the print sets the apostrophe of Solomon's in roman, outside the italic name (Yale image 96)"/>
+    <fix pb="83" before="Paul" tcp="'" print="" evidence="p. 83: the print sets the apostrophe of Paul's in roman, outside the italic name (Yale image 103)"/>
+    <fix pb="83" before="" tcp="" print="'" after="s Words" evidence="p. 83: the print sets the apostrophe of Paul's in roman, outside the italic name (Yale image 103)"/>
+    <fix pb="26" before="the Lord " tcp="founded" print="sounded" after=" forth" evidence="p. 26 (scan 46): 'ſounded forth to other Towns in Macedonia' (long s; 1 Thess. 1:8)"/>
+    <fix pb="31" tcp="Luke warmness" print="Lukewarmness" after=" in Religion" evidence="p. 31 (scan 51): 'Lukewarmneſs' one word at the paragraph start"/>
+    <fix pb="32" before="eateth not, and " tcp="given" print="giveth" after=" God Thanks" evidence="p. 32 (scan 52): italic Rom. 14:6 'and giveth God Thanks'"/>
+    <fix pb="4" before="and " tcp="Servents" print="Servants" after=" of Heaven" evidence="p. 4 l. 1 (scan 24): 'and Servants of Heaven'"/>
+    <fix pb="xii" before="it self " tcp="he" print="be" after=" like to spread" evidence="p. xii (scan 14): 'nor would the Work it self be like to spread so fast'"/>
+    <fix pb="51" before="he " tcp="finites" print="smites" after=" his Enemies" evidence="p. 51 (scan 71): 'with which he smites his Enemies' (long s and m read as f-i-n)"/>
+    <fix pb="52" before="and " tcp="bring upto" print="brings us to" after=" the Light" evidence="p. 52 (scan 72): 'and brings us to the Light; undeceives us'"/>
+    <fix pb="54" before="he loved " tcp="as" print="us" after=", and sent" evidence="p. 54 (scan 74): 'but that he loved us, and sent his Son'"/>
+    <fix pb="69" before="some who " tcp="on" print="in" after=" first In" evidence="p. 69 l. 22 (scan 89): 'who in first In-'; the errata's 'who on' (the TCP already has it)"/>
+    <fix pb="86" before="uncommon " tcp="exten" print="exter" evidence="p. 86 (scan 106): 'external Appearances'"/>
+    <fix pb="88" before="prudent, as " tcp="now" print="not" after=" openly" evidence="p. 88 (scan 108): 'as not openly to oppose'"/>
+    <fix pb="91" before="any " tcp="Lust" print="Lusts" after=" whatsoever" evidence="p. 91 l. 14 (scan 111): 'Lusts whatsoever'; the errata's 'Lust' (the TCP already has it)"/>
+    <fix pb="94" before="Company " tcp="lift" print="left" after=" up her Voice" evidence="p. 94 l. 24 (scan 114): 'left up her Voice'; the errata's 'lift' (the TCP already has it)"/>
+    <fix pb="101" before="State of the " tcp="Soul" print="Souls" after=" of others" evidence="p. 101 (scan 121): 'the State of the Souls of others'"/>
+    <!-- second recovery pass, 2026-12-04: the Yale (Beinecke) copy of the 1741 printing, Kraken + Tesseract, words and stops; see work/distinguishing-marks/recheck -->
+
+    <fix pb="xvi" before="great " tcp="Judgement" print="Judgment" after=" and Impartiality" evidence="p. xvi (Yale img 18; archive scan 18 agrees): italic 'with great Judgment and Impartiality'"/>
+    <fix pb="3" before="many Counterfeits" tcp=":" print=";" evidence="p. 3 (Yale img 23; archive scan 23 agrees): 'many Counterfeits ; because many false Prophets'"/>
+    <fix pb="ii" before="Isai. " tcp="61 2." print="61. 2," evidence="note: p. ii foot (Yale img 4, full-res crop read2/isai-full.jpg): '* Isai. 61. 2,'"/>
+    <fix pb="vii" tcp="Acts." print="Acts" after=" 11. 24." evidence="note: p. vii foot (Yale img 9): '* Acts 11. 24.' (no stop after Acts)"/>
+    <fix pb="x" tcp="Acts." print="Acts" after=" 17. 18. 34." evidence="note: p. x foot (Yale img 12): '† Acts 17. 18. 34. compar'd.'"/>
+    <fix pb="xiv" before="Math. " tcp="12 25," print="12. 25," evidence="note: p. xiv foot (Yale img 16): '† Math. 12. 25, 26.'"/>
+    <fix pb="26" before="for from you " tcp="founded" print="sounded" after=" out" evidence="p. 26 (Yale img 46, zoom read2/d46z.png): italic 1 Thess. 1:8 'for from you ſounded out the Word' (long s, no bar)"/>
+    <fix pb="37" tcp="1." print="I." after=" the" evidence="p. 37 (Yale img 57): 'King Charles I.' (roman capital I, not the figure 1); TCP has &lt;hi&gt;Charles&lt;/hi&gt; 1."/>
+    <fix pb="39" before="and " tcp="Warning" print="warning" after=" them to fly" evidence="p. 39 (Yale img 59): 'and warning them to fly from it' (lower-case w)"/>
+    <fix pb="42" before="3d Verses" tcp="" print="," evidence="p. 42 (Yale img 62, zoom read2/f62z.png): '2d &amp; 3d Verses, Hereby know ye' (comma, then italic Hereby: 1 John 4:2)"/>
+    <fix pb="42" tcp="thereby" print="Hereby" after=" know ye the Spirit" evidence="p. 42 (Yale img 62): italic 'Hereby know ye the Spirit of God' (1 John 4:2); the TCP read ', H' as 'th'"/>
+    <fix pb="50" before="and that " tcp="matter" print="mutter" evidence="p. 50 (Yale img 70): italic Isa. 8:19 'Wizards that peep, and that mutter'"/>
+    <fix pb="51" before="Characters of the " tcp="spirit" print="Spirit" after=" of God" evidence="p. 51 (Yale img 71): 'the two opposite Characters of the Spirit of God' (capital S)"/>
+    <fix pb="51" tcp="Sprit" print="Spirit" after=" of Truth" evidence="p. 51 (Yale img 71): italic 'a Spirit of Truth, leading Persons to Truth'"/>
+    <fix pb="52" before="Darkness of this " tcp="World" print="World." evidence="p. 52 (Yale img 72): italic 'the Rulers of the Darkness of this World.  What-ever Spirit' (full stop before the new sentence)"/>
+    <fix pb="54" before="be the " tcp="Prepitiation" print="Propitiation" after=" for our" evidence="p. 54 (Yale img 74): italic 1 John 4:10 'to be the Propitiation for our Sins'"/>
+    <fix pb="79" before="long expected" tcp="," print=";" evidence="p. 79 (Yale img 99; archive scan 99 agrees): 'and had been long expected ; and yet because'"/>
+    <fix pb="86" before="doubting and " tcp="wondering" print="wondring" evidence="p. 86 (Yale img 106; archive scan 106 agrees): 'doubting and wondring, and receive nothing'"/>
+    <fix pb="91" before="ever lived" tcp="." print="," after=")" evidence="p. 91 (Yale img 111; archive scan 111 agrees): '(tho' probably the most eminent Saint that ever lived,) was not'"/>
+    <fix pb="92" before="rit" tcp="" print="," evidence="p. 92 (Yale img 112; archive scan 112 agrees): 'Influences of the Spi-rit, viz. his ordinary gracious Influences'"/>
+    <fix pb="96" before="should cease" tcp=";" print="," evidence="p. 96 (Yale img 116; archive scan 116 agrees): 'but as Things that should cease, as the Church advanced'"/>
+    <fix pb="xii" before="not have so " tcp="much," print="much" after=" of the Glory" evidence="p. xii (Yale img 14; archive scan 14 agrees): italic 'and so God would not have so much of the Glory of it' (no comma)"/>
+    <fix pb="ii" before="Strength" tcp="" print="." after="—And" evidence="p. ii (Yale img 4; archive scan 4 agrees): italic 'goeth forth in his Strength.—And the chief Thing' (stop before the rule)"/>
+    <fix pb="ix" before="poor" tcp="" print="." after="—" evidence="p. ix (Yale img 11): 'the low &amp; poor.— Of other Countries' (stop before the rule)"/>
+    <fix pb="44" before="Testimony to" tcp="" print="," after=" and to whom" evidence="p. 44 (Yale img 64; archive scan 64 agrees): 'the Spirit gives Testimony to, and to whom'"/>
+    <fix pb="71" before="been calm'd" tcp="" print="," after=" and they" evidence="p. 71 (Yale img 91; archive scan 91 agrees): 'have been calm'd, and they have been brought'"/>
+    <fix pb="76" before="first green" tcp="" print="," after=" before" evidence="p. 76 (Yale img 96; archive scan 96 agrees): 'are first green, before they are ripe'"/>
+    <fix pb="80" before="these Accounts" tcp="" print="," after=" maliciously" evidence="p. 80 (Yale img 100; archive scan 100 agrees): 'Some upon these Accounts, maliciously and openly'"/>
+    <fix pb="102" tcp="" print="." after=" That Sort of Judging" evidence="p. 102 (Yale img 122; archive scan 122 agrees): 'Rev. 2. 22, 23. That Sort of Judging' (the stop after the gap-filled 3)"/>
+  </corrections>
+</supplement>

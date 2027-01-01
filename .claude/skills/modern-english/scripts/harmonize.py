@@ -4,7 +4,7 @@ import re, sys
 from pathlib import Path
 B = Path(sys.argv[1]); M, T = B / "chapters/modern", B / "chapters/typ"
 n = 0
-for p in sorted(M.glob("*.typ")):
+for p in sorted(M.rglob("*.typ")):
     t = p.read_text()
     u = re.sub(r"(?<![\w\[])LORD(?![\w\]])", "#smallcaps[Lord]", t)
     u = u.replace("Holy Ghost", "Holy Spirit")
@@ -15,9 +15,9 @@ print(n, "files harmonized")
 ARCH = re.compile(r"\b(hath|doth|thou|thee|thy|thine|ye|unto|betwixt|asunder|whilst|amongst|thereof|wherein|whereby|"
                   r"canst|wouldst|shalt|wilt|art|want|discovers?|prevalency|[a-z]{2,}eth)\b", re.I)
 OK = {"teeth", "beneath", "seventh", "eleventh", "twentieth", "death", "breath", "eighth", "twelfth"}
-for p in sorted(M.glob("*.typ")):
+for p in sorted(M.rglob("*.typ")):
     hm = [l for l in p.read_text().split("\n") if l.startswith("=")]
-    hc = [l for l in (T / p.name).read_text().split("\n") if l.startswith("=")]
+    hc = [l for l in (T / p.relative_to(M)).read_text().split("\n") if l.startswith("=")]
     assert len(hm) == len(hc), p.name
     for a, b in zip(hc, hm):
         bad = [w for w in ARCH.findall(b) if w.lower() not in OK]

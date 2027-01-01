@@ -1,0 +1,558 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| punctuation | 354 |
+| spacing | 185 |
+| italic | 126 |
+| spelling | 112 |
+| emendation | 105 |
+| level | 102 |
+| case | 42 |
+| heading | 10 |
+| grammar | 1 |
+
+## emendation
+
+- [to-the-reader.typ] Ephes . → Eph
+- [to-the-reader.typ] Isai . → Isa
+- [to-the-reader.typ] Christian-sabbath → Christian Sabbath
+- [question-1.typ] PERPE TUITY → PERPETUITY
+- [question-1.typ] 1 → I
+- [question-1.typ] Gen . → Genesis
+- [question-1.typ] Joh . → John
+- [question-1.typ] ) the → The
+- [question-1.typ] Gen . → Genesis
+- [question-1.typ] ch → ;
+- [question-1.typ] 28 → 20
+- [question-1.typ] Psal . → Ps
+- [question-1.typ] 20 → 20:13)
+- [question-1.typ] 13 . ) → 
+- [question-1.typ] Gen → Gen 2:3)
+- [question-1.typ] 2 . 3 . ) sanctified → Sanctified
+- [question-2.typ] be → he
+- [question-2.typ] Gen → Gen 3:11)
+- [question-2.typ] 3 . 11 . ) some → Some
+- [question-2.typ] Gen → Gen 4:10)
+- [question-2.typ] 4 . 10 . ) → 
+- [question-2.typ] 1 → 1:8)
+- [question-2.typ] 8 . ) they → They
+- [question-2.typ] Joh → John 10:36)
+- [question-2.typ] 10 . 36 . ) → 
+- [question-2.typ] Neh → Neh 9:14)
+- [question-2.typ] 9 . 14 . ) the → The
+- [question-2.typ] Numb . → Num
+- [question-2.typ] Matth . → Matthew
+- [question-2.typ] Rom . → Romans
+- [question-2.typ] Rom . → Romans
+- [question-2.typ] Tim . → Timothy
+- [question-3.typ] . 2 . → 20:
+- [question-3.typ] 7 → 7:38)
+- [question-3.typ] 31 . ) → 
+- [question-3.typ] Levit . → Lev
+- [question-3.typ] Numb . → Num
+- [question-3.typ] 7 → 
+- [question-3.typ] Matth . → Matt
+- [question-3.typ] Coloss . → Col
+- [question-4.typ] Revel . → Rev
+- [question-4.typ] Isai . → Isa
+- [question-4.typ] Matth . → Mal
+- [question-4.typ] Cor → Cor 3)
+- [question-4.typ] 3 . ) wherefore → Wherefore
+- [question-4.typ] Fourthly → Thirdly
+- [question-4.typ] it → if
+- [question-4.typ] Levit . → Lev
+- [question-4.typ] Numb . → Num
+- [question-4.typ] Coloss . → Col
+- [question-4.typ] Matth . → Matt
+- [question-4.typ] 9 → 8
+- [question-4.typ] Coloss . → Col
+- [question-4.typ] Isai . → Isa
+- [question-4.typ] Eighthly → Seventhly
+- [question-4.typ] . Intends → intends
+- [question-4.typ] . Were → were
+- [question-4.typ] Isai . → Isa
+- [question-4.typ] Matth . → Matt
+- [question-5.typ] . Shows → shows
+- [question-5.typ] he → 
+- [question-5.typ] Matth . → Matt
+- [question-5.typ] Coloss . → Col
+- [question-5.typ] Revel . → Rev
+- [question-5.typ] by → be
+- [question-5.typ] Luk . → Luke
+- [question-5.typ] Joh . → John
+- [question-5.typ] Levit . → Lev
+- [question-5.typ] 15 → 5
+- [question-5.typ] Coloss . → Col
+- [question-5.typ] enforce → in force
+- [question-5.typ] it → if
+- [question-5.typ] Levit → Lev 25)
+- [question-5.typ] 25 . ) now → Now
+- [question-5.typ] LT → it
+- [question-5.typ] Matth . → Matt
+- [question-5.typ] Coloss . → Col
+- [question-5.typ] Coloss . → Col
+- [question-5.typ] Joh . → John
+- [question-5.typ] Luk . → Luke
+- [question-5.typ] Joh . → John
+- [question-5.typ] Gen → Gen 28:17)
+- [question-5.typ] 28 . 17 . ) → 
+- [question-5.typ] Gen → Gen 30:27)
+- [question-5.typ] 30 . 27 . ) → 
+- [question-5.typ] Chro . → Chr
+- [question-5.typ] LO → TO
+- [question-5.typ] be → he
+- [question-5.typ] Cor → Cor 3)
+- [question-5.typ] 3 . ) ▪ → 
+- [question-5.typ] Tim → Tim 1:7)
+- [question-5.typ] 1 . 7 . ) → 
+- [question-5.typ] . — → –
+- [question-5.typ] for → ? For
+- [question-5.typ] was → 
+- [question-5.typ] Joh . → John
+- [question-5.typ] Isai . → Isa
+- [question-5.typ] will → will be
+- [question-5.typ] Levit . → Lev
+- [question-5.typ] Tit → Titus 1:14)
+- [question-5.typ] 1 . 14 . ) do → Do
+- [question-5.typ] Numb . → Num
+- [question-5.typ] Isai . → Isa
+- [question-5.typ] Isai . → Isa
+- [question-5.typ] Cor . → Corinthians
+
+## grammar
+
+- suteth → suiteth
+
+## punctuation
+
+- [to-the-reader.typ] . → :
+- [question-1.typ] ▪ → ,
+- [question-1.typ] . → 
+- [question-1.typ] . → 
+- [question-1.typ] . → 
+- [question-1.typ] . → :
+- [question-1.typ] . → 
+- [question-1.typ] ▪ → ,
+- [question-1.typ] . → :
+- [question-1.typ] . → ,
+- [question-1.typ] . → :
+- [question-1.typ] . → ;
+- [question-1.typ] . → 
+- [question-1.typ] . → :
+- [question-1.typ] . → :
+- [question-1.typ] . → ;
+- [question-1.typ] . → :
+- [question-1.typ] . → ;
+- [question-1.typ] . → :
+- [question-1.typ] . → ;
+- [question-1.typ] . → :
+- [question-1.typ] . → ;
+- [question-1.typ] . → :
+- [question-1.typ] . → ;
+- [question-1.typ] . → :
+- [question-1.typ] . → ;
+- [question-1.typ] . → :
+- [question-1.typ] . → 
+- [question-1.typ] . → 16:
+- [question-1.typ] . → ,
+- [question-1.typ] . → 
+- [question-1.typ] . → Gen
+- [question-1.typ] . → :
+- [question-1.typ] . → ;
+- [question-1.typ] . → :
+- [question-1.typ] . → ;
+- [question-1.typ] . → :
+- [question-1.typ] . → ;
+- [question-1.typ] . → :
+- [question-1.typ] . → 
+- [question-1.typ] . → :
+- [question-1.typ] . → ;
+- [question-1.typ] . → :
+- [question-1.typ] . → :
+- [question-1.typ] . → ;
+- [question-2.typ] . → 
+- [question-2.typ] . → :
+- [question-2.typ] . → 
+- [question-2.typ] . → 
+- [question-2.typ] . → :
+- [question-2.typ] . → 
+- [question-2.typ] . → :
+- [question-2.typ] ▪ → -
+- [question-2.typ] . → 
+- [question-2.typ] . → :
+- [question-2.typ] . → ;
+- [question-2.typ] . → :
+- [question-2.typ] . → ;
+- [question-2.typ] . → :
+- [question-2.typ] . → ;
+- [question-2.typ] . → :
+- [question-2.typ] . → ;
+- [question-2.typ] . → :
+- [question-2.typ] . → 
+- [question-2.typ] . → 
+- [question-2.typ] . → :
+- [question-2.typ] . → 
+- [question-2.typ] . → :
+- [question-2.typ] . → 
+- [question-2.typ] . → :
+- [question-2.typ] . → 
+- [question-2.typ] ▪ → -
+- [question-2.typ] . → :
+- [question-2.typ] . → 
+- [question-2.typ] . → :
+- [question-2.typ] . → ;
+- [question-2.typ] . → :
+- [question-2.typ] . → 
+- [question-2.typ] . → :
+- [question-2.typ] . → ;
+- [question-2.typ] . → ;
+- [question-2.typ] . → ;
+- [question-2.typ] . → ,
+- [question-2.typ] . → :
+- [question-2.typ] . → :
+- [question-2.typ] . → :
+- [question-2.typ] . → :
+- [question-2.typ] . → :
+- [question-2.typ] . → :
+- [question-2.typ] . → 
+- [question-2.typ] . → :
+- [question-2.typ] . → 
+- [question-2.typ] . → :
+- [question-2.typ] . → 
+- [question-2.typ] . → :
+- [question-2.typ] ▪ → ;
+- [question-2.typ] . → :
+- [question-2.typ] . → ;
+- [question-2.typ] . → :
+- [question-2.typ] ▪ → 
+- [question-2.typ] : → 
+- [question-2.typ] : → 
+- [question-3.typ] . → 
+- [question-3.typ] . → :
+- [question-3.typ] . → ;
+- [question-3.typ] . → 
+- [question-3.typ] . → :
+- [question-3.typ] : → 
+- [question-3.typ] . → :
+- [question-3.typ] . → :
+- [question-3.typ] . → 
+- [question-3.typ] . → :
+- [question-3.typ] . → 
+- [question-3.typ] . → :
+- [question-3.typ] . → 7:
+- [question-3.typ] . → 
+- [question-3.typ] . → 
+- [question-3.typ] . → :
+- [question-3.typ] . → :
+- [question-3.typ] . → 
+- [question-3.typ] . → :
+- [question-3.typ] . → 
+- [question-3.typ] . → :
+- [question-3.typ] . → 
+- [question-3.typ] . → :
+- [question-3.typ] . → ;
+- [question-3.typ] . → :
+- [question-3.typ] . → 
+- [question-3.typ] . → :
+- [question-3.typ] . → 
+- [question-3.typ] . → :
+- [question-3.typ] . → :
+- [question-4.typ] ▪ → ,
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → ,
+- [question-4.typ] . → :
+- [question-4.typ] . → :
+- [question-4.typ] . → :
+- [question-4.typ] . → :
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → ;
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → 
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → ,
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] ▪ → ,
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → :
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → :
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → ,
+- [question-4.typ] . → :
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-4.typ] . → :
+- [question-4.typ] . → 
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → ;
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] & → and
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] ▪ → ;
+- [question-5.typ] ▪ → ,
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] ▪ → ,
+- [question-5.typ] . → 
+- [question-5.typ] , → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → n
+- [question-5.typ] . → 0
+- [question-5.typ] - → 
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] ▪ → ,
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] - → 
+- [question-5.typ] , → 
+- [question-5.typ] ▪ → 
+- [question-5.typ] . → :
+- [question-5.typ] & → and
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] ▪ → ,
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] - → 
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] & → and
+- [question-5.typ] . → ?
+- [question-5.typ] . → :
+- [question-5.typ] . → ;
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] ▪ → ;
+- [question-5.typ] . → ,
+- [question-5.typ] ▪ → 
+- [question-5.typ] ▪ → ,
+- [question-5.typ] ▪ → ,
+- [question-5.typ] ▪ → ,
+- [question-5.typ] ; → ,
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] ▪ → ;
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] ▪ → 
+- [question-5.typ] . → :
+- [question-5.typ] ▪ → 
+- [question-5.typ] . → 
+- [question-5.typ] . → 
+- [question-5.typ] ▪ → 
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → 
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] ) → 
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+- [question-5.typ] . → :
+- [question-5.typ] . → 
+
+## case
+
+- new → New (×15)
+- old → Old (×4)
+- And → and (×3)
+- Judgment → judgment (×2)
+- But → but
+- Church-worship → church-worship
+- Compared → compared
+- In → in
+- Made → made
+- Manna-day → manna-day
+- Meat-offerings → meat-offerings
+- Mi → mi
+- Of → of
+- Privilege → privilege
+- Say → say
+- Where → where
+- Which → which
+- Would → would
+- but → But
+- he → He
+- holy → Holy
+- or → Or
+
+## spelling
+
+- Gods → God's (×20)
+- Lords → Lord's (×16)
+- Seventhday → Seventh-day (×11)
+- chap → ch (×8)
+- Jews → Jews' (×4)
+- Obi → Obj (×4)
+- daysabbath → day-sabbath (×4)
+- Christs → Christ's (×3)
+- days → day's (×3)
+- Christians → Christians' (×2)
+- 1 → 1)
+- 14 → 14)
+- 56 → 56)
+- Baaz → Boaz
+- Ezekiel → Ezek
+- Fifthly → Fourthly
+- Gollections → collections
+- Hamon → Haman
+- Israels → Israel's
+- Mans → Man's
+- Matth → Matt
+- Ninthly → Eighthly
+- Paul → Paul's
+- Pharaob → Pharaoh
+- Psal → Ps
+- Seventh → Seventh-
+- Seventhly → Sixthly
+- Sixthly → Fifthly
+- Turky → Turkey
+- brothers → brother's
+- concreat → concreate
+- fathers → Father's
+- individal → individual
+- left → lest
+- mans → man's
+- mens → men's
+- ministration → ministration,
+- plamly → plainly
+- put → put,
+- santasticalize → fantasticalize
+- siuners → sinners
+- sons → Son's
+- stonès → stones
+- the → he
+- thing → things
+- worlds → world's
+- worshiped → worshipped
+
