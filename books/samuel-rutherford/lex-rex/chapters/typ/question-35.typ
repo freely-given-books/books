@@ -2,7 +2,7 @@
 
 #align(center)[QUEST. XXXV. Whether or no the sufferings of the Martyrs in the Primitive Church militate against the lawfulness of defensive wars?]
 
-Royalists think they burden our cause much with hatred, when they bring the fathers and ancient martyrs against us. So the P. Prelate extracted out of other authors, testimonies for this,#footnote[#emph[Sacr. sance.] 6. #emph[pag.] 74, 75, 76. The Doctors of #emph[Aberdeen] in their #emph[Duplyes.]] and from #emph[I. Armagh,] in a sermon on Rom 13. #emph[Pag.] 20, 21. So the Do. Of #emph[Aberdeen.] The Prelat proveth from #emph[Clem. Alexand. L.] 7. #emph[C.] 17. #emph[That the King is constituted by the Lord.] So #emph[Ignatius.]
+Royalists think they burden our cause much with hatred, when they bring the fathers and ancient martyrs against us. So the P. Prelate extracted out of other authors, testimonies for this,#footnote[#emph[Sacr. sance.] 6. #emph[pag.] 74, 75, 76. The Doctors of #emph[Aberdeen] in their #emph[Duplies.]] and from #emph[I. Armagh,] in a sermon on Rom 13. #emph[Pag.] 20, 21. So the Do. Of #emph[Aberdeen.] The Prelat proveth from #emph[Clem. Alexand. L.] 7. #emph[C.] 17. #emph[That the King is constituted by the Lord.] So #emph[Ignatius.]
 
 #emph[Answ.] 1. Except he prove from these fathers that the King is from God only and immediately, he proveth nothing.
 
