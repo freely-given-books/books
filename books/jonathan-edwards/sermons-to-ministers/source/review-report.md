@@ -1,0 +1,748 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| punctuation | 329 |
+| spacing | 248 |
+| emendation | 235 |
+| case | 187 |
+| spelling | 156 |
+| italic | 55 |
+| gap | 13 |
+| grammar | 1 |
+| note moved | 1 |
+| skipped | 1 |
+| merge | 1 |
+| heading | 1 |
+
+## skipped
+
+- [1-watchman-charge.typ] new ¶ before 'Rev' → not a paragraph (e.g. a list heading); kept as is
+
+## gap
+
+- [1-watchman.typ] shall the Dust return to → shall the dust return to
+- [1-watchman.typ] Zech. 12. 1. → Zechariah 12:1
+- [1-watchman.typ] unto Life eternal → unto life eternal
+- [1-watchman-charge.typ note] 4. 17. → 4:17.
+- [1-watchman-charge.typ] Withdraw your self → Withdraw yourself]
+- [3-marriage.typ] Vine-Dressers → vinedressers
+- [3-marriage.typ] fine Linnen → fine linen
+- [3-marriage.typ] spiritual Bridegroom → spiritual bridegroom
+- [3-marriage.typ] cleanse it, as by the Washing → cleanse it, as by the washing
+- [3-marriage.typ] Preaching of the → preaching of the
+- [3-marriage.typ] some Sort be ours; → some sort be ours;
+- [3-marriage.typ] marries a Virgin, → marries a virgin,
+- [3-marriage.typ] his dear Spouse, → his dear spouse,
+
+## emendation
+
+- [1-watchman.typ] HEB . Xiii . → Heb 13:
+- [1-watchman.typ] your selves → yourselves
+- [1-watchman.typ] Numb . → Num
+- [1-watchman.typ] . And chap → and ch
+- [1-watchman.typ] Eccl . → Ecclesiastes
+- [1-watchman.typ] 'tis → ’tis to
+- [1-watchman.typ] to → 
+- [1-watchman.typ] Iid place → II. Place
+- [1-watchman.typ] every where → everywhere
+- [1-watchman.typ] Cant . → Song
+- [1-watchman.typ] . & → ;
+- [1-watchman.typ] Isai . → Isa
+- [1-watchman.typ] . And → ;
+- [1-watchman.typ] . And → and
+- [1-watchman.typ] . From → from
+- [1-watchman.typ] Ivth and → IV. And
+- [1-watchman.typ] Matth . → Matt
+- [1-watchman.typ] APPLICATION , → 
+- [1-watchman.typ] my self → myself
+- [1-watchman.typ] my self → myself
+- [1-watchman.typ] your self → yourself
+- [1-watchman.typ] your self → yourself
+- [1-watchman.typ] your self → yourself
+- [1-watchman.typ] Isai . → Isa
+- [1-watchman.typ] your self → yourself
+- [1-watchman.typ] my self → myself
+- [1-watchman.typ] my self → myself
+- [1-watchman.typ] your selves → yourselves
+- [1-watchman.typ] your selves → yourselves
+- [1-watchman.typ] Matth . → Matt
+- [1-watchman.typ] your selves → yourselves
+- [1-watchman.typ] . And chap → and ch
+- [1-watchman.typ] 29 → 29 and ch
+- [1-watchman.typ] And → 
+- [1-watchman.typ] Matth . → Matt
+- [1-watchman.typ] where - withal → wherewithal
+- [1-watchman.typ] . Chap . → 
+- [1-watchman.typ] Store - house → storehouse
+- [1-watchman.typ] your selves → yourselves
+- [1-watchman.typ] your selves → yourselves
+- [1-watchman.typ] your selves → yourselves
+- [1-watchman-charge.typ note] Isai . → Isa
+- [1-watchman-charge.typ note] Tit . → Titus
+- [1-watchman-charge.typ note] Thes . → Thess
+- [1-watchman-charge.typ] your self → yourself
+- [1-watchman-charge.typ] your self → yourself
+- [1-watchman-charge.typ] Brotherly - → brotherly
+- [1-watchman-charge.typ] Brotherly - → brotherly
+- [1-watchman-charge.typ] it self → itself
+- [1-watchman-charge.typ] it self → itself
+- [1-watchman-charge.typ] your self → yourself
+- [1-watchman-charge.typ] your self → yourself
+- [1-watchman-charge.typ] your self → yourself
+- [1-watchman-charge.typ] Long - suffering → longsuffering
+- [1-watchman-charge.typ] thy self → thyself
+- [1-watchman-charge.typ] your self → yourself
+- [1-watchman-charge.typ] your self → yourself
+- [2-excellency.typ] V → 5
+- [2-excellency.typ] . To → to
+- [2-excellency.typ] . Chap . → 
+- [2-excellency.typ] Matth . → Matthew
+- [2-excellency.typ] . To → to
+- [2-excellency.typ] 6 → 16
+- [2-excellency.typ] the → 
+- [2-excellency.typ] Joh . → John
+- [2-excellency.typ] Jam . → Jas
+- [2-excellency.typ] Zech . → Zechariah
+- [2-excellency.typ] in kindled → enkindled
+- [2-excellency.typ] Matth . → Matt
+- [2-excellency.typ] Matth . → Matt
+- [2-excellency.typ] Mat . → Matthew
+- [2-excellency.typ] . Says → says
+- [2-excellency.typ] Joh . → John
+- [2-excellency.typ] ver → v
+- [2-excellency.typ] thy self → thyself
+- [2-excellency.typ] Psal . → Ps
+- [2-excellency.typ] Isai . → Isa
+- [2-excellency.typ] Joh . → John
+- [2-excellency.typ] our selves → ourselves
+- [2-excellency.typ] my self → myself
+- [2-excellency.typ] your self → yourself
+- [2-excellency.typ] vain glory → vainglory
+- [2-excellency.typ] Back - → back
+- [2-excellency.typ] your selves → yourselves
+- [2-excellency.typ] fo → so
+- [3-marriage.typ] ISA . Lxii . → Isa 62:
+- [3-marriage.typ] ad → all
+- [3-marriage.typ] Lam → Lamentations
+- [3-marriage.typ] . Spoken → spoken
+- [3-marriage.typ] Cant . → Song
+- [3-marriage.typ] . And → ;
+- [3-marriage.typ] Joh . → John
+- [3-marriage.typ] thy self → thyself
+- [3-marriage.typ] Isa . → Isaiah
+- [3-marriage.typ] . Speaking → speaking
+- [3-marriage.typ] where ever → wherever
+- [3-marriage.typ] . And → and
+- [3-marriage.typ] . And → and
+- [3-marriage.typ] Isa . → Isaiah
+- [3-marriage.typ] . And → ;
+- [3-marriage.typ] . And → and
+- [3-marriage.typ] Eph . → Ephesians
+- [3-marriage.typ] 1 → 10
+- [3-marriage.typ] rejoice s over → rejoices over
+- [3-marriage.typ] Joh . → John
+- [3-marriage.typ] Psal . → Ps
+- [3-marriage.typ] Psal . → Ps
+- [3-marriage.typ] Heb . → Hebrews
+- [3-marriage.typ] Cant . → Song
+- [3-marriage.typ] Psal . → Ps
+- [3-marriage.typ] . To → to
+- [3-marriage.typ] Jam . → Jas
+- [3-marriage.typ] . And → ;
+- [3-marriage.typ] . & → ;
+- [3-marriage.typ] her self → herself
+- [3-marriage.typ] Isai . → Isaiah
+- [3-marriage.typ] Cant . → Song
+- [3-marriage.typ] Psal . → Ps
+- [3-marriage.typ] Cant . → Song
+- [3-marriage.typ] Psal . → Ps
+- [3-marriage.typ] . As → as
+- [3-marriage.typ] Cant . → Song
+- [3-marriage.typ] Cant . → Song
+- [3-marriage.typ] Joh . → John
+- [3-marriage.typ] . And → ;
+- [3-marriage.typ] Psal . → Ps
+- [3-marriage.typ] Cant . → Song
+- [3-marriage.typ] Cant . → Song
+- [3-marriage.typ] . She → she
+- [3-marriage.typ] Cant . → Song
+- [3-marriage.typ] Sol → Cant
+- [3-marriage.typ] Song → 
+- [3-marriage.typ] Psal . → Psalm
+- [3-marriage.typ] . At → at
+- [3-marriage.typ] act . → Acts
+- [3-marriage.typ] Cant . → Song
+- [3-marriage.typ] Matth . → Matt
+- [3-marriage.typ] Psal . → Psalm
+- [3-marriage.typ] act . → Acts
+- [3-marriage.typ] act . → Acts
+- [3-marriage.typ] Isai . → Isaiah
+- [3-marriage.typ] . Where → where
+- [3-marriage.typ] her self → herself
+- [3-marriage.typ] Rev . → Revelation
+- [3-marriage.typ] ver → v
+- [3-marriage.typ] them → them as
+- [3-marriage.typ] did → did beseech
+- [3-marriage.typ] Math . → Matthew
+- [3-marriage.typ] . Of → of
+- [3-marriage.typ] him self for it → himself for it
+- [3-marriage.typ] ear - Rings → earrings
+- [3-marriage.typ] our selves → ourselves
+- [3-marriage.typ] at → of
+- [3-marriage.typ] Joh . → John
+- [3-marriage.typ] ver → vv
+- [3-marriage.typ] our selves → ourselves
+- [3-marriage.typ] Joh . → John
+- [3-marriage.typ] . In → in
+- [3-marriage.typ] or → of
+- [3-marriage.typ] our selves → ourselves
+- [3-marriage.typ] Joh . → John
+- [3-marriage.typ] Thes . → Thess
+- [3-marriage.typ] our selves → ourselves
+- [3-marriage.typ] Joh . → John
+- [3-marriage.typ] Hos . → Hosea
+- [3-marriage.typ] Chap → 
+- [3-marriage.typ] Isai . → Isa
+- [3-marriage.typ] Isai . → Isaiah
+- [3-marriage.typ] our selves → ourselves
+- [3-marriage.typ] your self → yourself
+- [3-marriage.typ] Needle - work → needlework
+- [3-marriage.typ] your selves → yourselves
+- [3-marriage.typ] your selves → yourselves
+- [3-marriage.typ] Gen . → Genesis
+- [3-marriage.typ] ver → v
+- [3-marriage.typ] S → and
+- [4-example.typ] XIII → 13
+- [4-example.typ] Tit . Ii . → Titus 2:
+- [4-example.typ] . v . → 5:
+- [4-example.typ] xxii → 22
+- [4-example.typ] Xx → 
+- [4-example.typ] . Namely → namely
+- [4-example.typ] it self → itself
+- [4-example.typ] Chap . Xv . → Chapter 15:
+- [4-example.typ] iii → 3
+- [4-example.typ] X → 
+- [4-example.typ] . And → and
+- [4-example.typ] xx → 20
+- [4-example.typ] . Xx . → 20:
+- [4-example.typ] xxii → 22
+- [4-example.typ] . v . → 5:
+- [4-example.typ] my self → myself
+- [4-example.typ] i → 1
+- [4-example.typ] . And → and
+- [4-example.typ] vi → 6
+- [4-example.typ] vi → 6
+- [4-example.typ] xix → 19
+- [4-example.typ] Xxiii → 
+- [4-example.typ] . And → and
+- [4-example.typ] xiii → 13
+- [4-example.typ] i → 1
+- [4-example.typ] vi → 6
+- [4-example.typ] xvii → 17
+- [4-example.typ] xxii → 22
+- [4-example.typ] . With → with
+- [4-example.typ] Xxvi → 
+- [4-example.typ] v → 
+- [4-example.typ] . Was → was
+- [4-example.typ] Xl → 
+- [4-example.typ] Act . X . → Acts 10:
+- [4-example.typ] iii → 3
+- [4-example.typ] . I . → 1:
+- [4-example.typ] . Xii . → 12:
+- [4-example.typ] Isai . Liii . → Isa 53:
+- [4-example.typ] Isai . L . → Isa 50:
+- [4-example.typ] iv → 4
+- [4-example.typ] . And → and
+- [4-example.typ] . Vi . → 6:
+- [4-example.typ] . Iv . → 4:
+- [4-example.typ] thy self → thyself
+- [4-example.typ] . X . → 11:
+- [4-example.typ] . Ix . → 9:
+- [4-example.typ] . Viii . → 8:
+- [4-example.typ] . v . → 5:
+- [4-example.typ] my self → myself
+- [4-example.typ] . I . → 1:
+- [4-example.typ] . Ii . → 2:
+- [4-example.typ] Xiv → 
+- [4-example.typ] . And → and
+- [4-example.typ] . Xii . → 12:
+- [4-example.typ] iii → 3
+- [4-example.typ] . Iv . → 4:
+- [4-example.typ] your selves → yourselves
+- [4-example.typ] your selves → yourselves
+- [4-example.typ] . Iii . → 3:
+
+## grammar
+
+- seweth → soweth
+
+## punctuation
+
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] , → 
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] ▪ → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman.typ] & → and
+- [1-watchman.typ] . → 
+- [1-watchman.typ] . → :
+- [1-watchman.typ] . → :
+- [1-watchman-charge.typ note] . → 
+- [1-watchman-charge.typ note] . → 
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → 
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → 
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → 
+- [1-watchman-charge.typ note] , → :
+- [1-watchman-charge.typ note] . → 
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → 
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → 
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → 
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → 
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → 
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → 
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ note] . → 
+- [1-watchman-charge.typ note] . → :
+- [1-watchman-charge.typ] ▪ → 
+- [1-watchman-charge.typ] ▪ → . [
+- [1-watchman-charge.typ] ▪ → ;
+- [2-excellency.typ] . → :
+- [2-excellency.typ] - → 
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → 
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → 
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → 
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → 
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → 
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → 
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → 
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → 
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → 
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → 
+- [2-excellency.typ] . → :
+- [2-excellency.typ] & → and
+- [2-excellency.typ] & → and
+- [2-excellency.typ] & → and
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] & → and
+- [2-excellency.typ] & → and
+- [2-excellency.typ] & → and
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] . → :
+- [2-excellency.typ] - → 
+- [2-excellency.typ] . → 
+- [2-excellency.typ] . → :
+- [2-excellency.typ] - → 
+- [2-excellency.typ] . → 
+- [2-excellency.typ] . → :
+- [2-excellency.typ] & → and
+- [2-excellency.typ] & → and
+- [2-excellency.typ] & → and
+- [3-marriage.typ] . → 
+- [3-marriage.typ] & → and
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] ▪ → ;
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] - → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] & → and
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] & → and
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] & → and
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] & → and
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] & → and
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] & → and
+- [3-marriage.typ] . → ,
+- [3-marriage.typ] . → :
+- [3-marriage.typ] & → and
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] & → and
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] & → and
+- [3-marriage.typ] & → and
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] & → and
+- [3-marriage.typ] & → and
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → 
+- [3-marriage.typ] & → and
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → 
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] . → :
+- [3-marriage.typ] & → and
+- [3-marriage.typ] & → and
+- [3-marriage.typ] & → and
+- [3-marriage.typ] . → :
+- [3-marriage.typ] & → and
+- [4-example.typ] . → :
+- [4-example.typ] . → :
+- [4-example.typ] . → hew
+- [4-example.typ] . → 20:
+- [4-example.typ] . → :
+- [4-example.typ] . → t
+- [4-example.typ] . → 10:
+- [4-example.typ] . → :
+- [4-example.typ] . → :
+- [4-example.typ] . → :
+- [4-example.typ] . → :
+- [4-example.typ] . → :
+- [4-example.typ] . → 
+- [4-example.typ] . → 23:
+- [4-example.typ] . → :
+- [4-example.typ] . → 
+- [4-example.typ] . → :
+- [4-example.typ] . → :
+- [4-example.typ] . → :
+- [4-example.typ] . → 
+- [4-example.typ] . → 26:
+- [4-example.typ] . → 
+- [4-example.typ] . → 
+- [4-example.typ] . → 5:
+- [4-example.typ] . → 
+- [4-example.typ] . → 40:
+- [4-example.typ] . → :
+- [4-example.typ] . → 
+- [4-example.typ] . → :
+- [4-example.typ] . → 
+- [4-example.typ] . → 
+- [4-example.typ] . → n
+- [4-example.typ] . → 14:
+- [4-example.typ] . → :
+
+## case
+
+- Spirit → spirit (×28)
+- christian → Christian (×17)
+- holy → Holy (×11)
+- Co → co (×7)
+- Father → father (×7)
+- Messenger → messenger (×6)
+- Son → son (×6)
+- sun → Sun (×6)
+- Kings → kings (×5)
+- Master → master (×5)
+- Shepherds → shepherds (×5)
+- To → to (×5)
+- judge → Judge (×3)
+- And → and (×2)
+- But → but (×2)
+- CHRIST → Christ (×2)
+- Depositum → depositum (×2)
+- Fill → fill (×2)
+- In → in (×2)
+- Mark → mark (×2)
+- Master's → master's (×2)
+- Return → return (×2)
+- Sake → sake (×2)
+- That → that (×2)
+- The → the (×2)
+- bishop → Bishop (×2)
+- king → King (×2)
+- old → Old (×2)
+- the → The (×2)
+- Axe → axe
+- Beginning → beginning
+- EXHORTATIONS → exhortations
+- Father's → father's
+- Fathers → fathers
+- Feasting → feasting
+- Fellows → fellows
+- Following → following
+- Friend → friend
+- GOD → God
+- His → his
+- Ignis → ignis
+- Ignorant → ignorant
+- JOHN → John
+- Kingdom → kingdom
+- Laborers → laborers
+- Lamb → lamb
+- Light → light
+- Lords → lords
+- Man → man
+- Messengers → messengers
+- Minister → minister
+- Mount → mount
+- Of → of
+- Ornaments → ornaments
+- Participation → participation
+- Prophet → prophet
+- Relation: → relation:
+- SAVIOR → Savior
+- Seventy → seventy
+- Shepherd → shepherd
+- Stars → stars
+- Sun's → sun's
+- Thee → thee
+- Thou → thou
+- Traveler → traveler
+- V → v
+- When → when
+- Wherein → wherein
+- Workman → workman
+- babylonish → Babylonish
+- high → High
+- most → Most
+- then → Then
+
+## spelling
+
+- 'em → ’em (×21)
+- 'tis → ’tis (×20)
+- 'Tis → ’Tis (×15)
+- 'till → till (×9)
+- chap → ch (×9)
+- others → other's (×7)
+- disciple's → disciples' (×5)
+- mens → men's (×5)
+- shall → shalt (×4)
+- travel → travail (×4)
+- least → lest (×3)
+- ministers → ministers' (×3)
+- saints → saints' (×3)
+- won't → wont (×3)
+- loose → lose (×2)
+- 17 → 17th
+- 20 → 20th
+- 21 → 21st
+- Christs → Christ's
+- James → Jas
+- Rebeckah' → Rebekah'
+- a → as
+- become → became
+- bodies → body's
+- companions → companions'
+- days → days'
+- diverse → divers
+- enemies → enemy's
+- espousal's → espousals
+- ever → over
+- fees → sees
+- fet → set
+- gods → God's
+- has → hast
+- heaved → heaven
+- heaven → heavens
+- humane → human
+- land → hand
+- make → makes
+- me → me.
+- minister's → ministers'
+- ministers → minister's
+- ministers → ministers.
+- ministres → ministers
+- morn → moon
+- now → new
+- oar → ore
+- others → others'
+- owning → owing
+- render → tender
+- sat → set
+- speaks → speak
+- then → their
+- thorow → thorough
+- traveling → travailing
+- v → vv
+- wife → wise
+- wise → wife
+

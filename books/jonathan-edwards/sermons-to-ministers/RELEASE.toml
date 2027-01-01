@@ -1,0 +1,53 @@
+# Release record of Sermons to Ministers: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, jonathan-edwards/sermons-to-ministers/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Four sermons Edwards preached at the settling of other ministers, 1743 to 1749, with the Charge printed after the first, in modern spelling from the Evans-TCP transcriptions of the first printings (Boston, 1743, 1744, 1746 and 1750)."
+
+[[source]]
+file = "source/N05154.tcp.xml"
+description = "Evans-TCP N05154: Christ the great Example of Gospel Ministers (Boston, T. Fleet, 1750; Evans 6492)"
+url = "https://github.com/textcreationpartnership/N05154"
+sha256 = "92523248d78713ed69ffdf4ec3e22f948937d146c3368540bb9cd3b4c9601cb7"
+
+[[source]]
+file = "source/N05154.supplied.xml"
+description = "Joins the three other transcriptions to N05154; no text of its own"
+url = "https://github.com/textcreationpartnership/N05154"
+sha256 = "a358064fbb2383b329a1bc3d7e9ed74e4efeacebe5e070002103931ee25e7d9b"
+
+[[source]]
+file = "source/N04195.xml"
+description = "Evans-TCP N04195: The great Concern of a Watchman for Souls (Boston, Green, Bushell, and Allen, 1743; Evans 5172)"
+url = "https://github.com/textcreationpartnership/N04195"
+sha256 = "21241a9e39cbafac4fb692787f7d7382b7dac966bef51d4747d91a1a993d00ed"
+
+[[source]]
+file = "source/N04354.xml"
+description = "Evans-TCP N04354: The true Excellency of a Minister of the Gospel (Boston, Rogers and Fowle, 1744; Evans 5385)"
+url = "https://github.com/textcreationpartnership/N04354"
+sha256 = "c0f4e484334691bbeb8b9b0079cdcd52d2af3a37c1ace0490aab75dff059f0fb"
+
+[[source]]
+file = "source/N04634.xml"
+description = "Evans-TCP N04634: The Church's Marriage to her Sons, and to her God (Boston, S. Kneeland and T. Green, 1746; Evans 5766)"
+url = "https://github.com/textcreationpartnership/N04634"
+sha256 = "bcd3898799f3fe7fe2e71d98aba8d14f2f935a0e58aeb3067947497c49f8f96d"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "Scan of the 1750 printing of Christ the great Example (archive.org): its illegible places read on the page images, the transcription collated with two OCR readings"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_edwards-jonathan_1750"
+
+[[witness]]
+description = "The Works of President Edwards, vol. 8 (Worcester, 1809): the three sermons it has (Excellency, Marriage, Example) collated by OCR; their illegible places filled from it"
+url = "https://archive.org/details/worksofpresident08edwa"
+
+[[witness]]
+description = "The Works of President Edwards, vol. 8 (Leeds, 1806-11): The Church's Marriage collated by OCR; second witness for its illegible places"
+url = "https://archive.org/details/worksofpresident81edwa"
+
+[[witness]]
+description = "The Works of President Edwards, ed. Dwight, vol. 7 (New York, 1830): the Watchman collated by OCR; its illegible places filled from it"
+url = "https://archive.org/details/worksofpresidents07edwa"
