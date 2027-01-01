@@ -2,11 +2,12 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 741 |
-| spacing | 420 |
-| spelling | 237 |
-| emendation | 222 |
-| case | 207 |
+| punctuation | 883 |
+| spacing | 726 |
+| emendation | 411 |
+| case | 323 |
+| spelling | 286 |
+| level | 60 |
 | italic | 23 |
 | grammar | 6 |
 | gap | 1 |
@@ -19,65 +20,129 @@
 ## emendation
 
 - [chapter-1/section-1.typ] taken → taken no
+- [chapter-1/section-4.typ] has been → 
 - [chapter-1/section-4.typ] loveliness → love
+- [chapter-1/section-4.typ] . To → to
 - [chapter-1/section-4.typ] but → than
 - [chapter-2/section-1.typ] Isai . → Isaiah
+- [chapter-2/section-1.typ] . Cap → Ch
 - [chapter-2/section-1.typ] ver → v
 - [chapter-2/section-1.typ] ver → v
+- [chapter-2/section-1.typ] . Cap → Ch
+- [chapter-2/section-1.typ] . Cap → Ch
 - [chapter-2/section-1.typ] Prov . → Proverbs
 - [chapter-2/section-3.typ note] ver → v
+- [chapter-2/section-3.typ note] . And → and
 - [chapter-2/section-3.typ note] Isai . → Isa
+- [chapter-2/section-3.typ] WHAT → 1. What
 - [chapter-2/section-3.typ] Isai . → Isaiah
+- [chapter-2/section-3.typ] . Naturally → naturally
 - [chapter-2/section-3.typ] Rom . → Romans
+- [chapter-2/section-3.typ] . Naturally → naturally
 - [chapter-2/section-3.typ] Isai . → Isaiah
 - [chapter-2/section-3.typ] . Isai . → Isa
 - [chapter-2/section-3.typ] . ver → v
+- [chapter-2/section-3.typ] . The → the
 - [chapter-2/section-3.typ] Jer → Jeremiah
+- [chapter-2/section-3.typ] . 44 . 23 → 1:5, 6
 - [chapter-2/section-3.typ] Isai . → Isaiah
 - [chapter-2/section-3.typ] . Joh . → John
 - [chapter-2/section-3.typ] Thes . → Thess
+- [chapter-2/section-3.typ] . ver → vv
 - [chapter-2/section-3.typ] Phil . → Philippians
 - [chapter-2/section-3.typ] Joh . → John
 - [chapter-2/section-3.typ] Pet . → Peter
+- [chapter-2/section-3.typ] . The → the
 - [chapter-2/section-3.typ] Psal . → Ps
 - [chapter-2/section-3.typ] Isai . → Isa
 - [chapter-2/section-3.typ] Rom . → Romans
-- [chapter-2/section-3.typ] Luk . → Luke
+- [chapter-2/section-3.typ] 6 → 
+- [chapter-2/section-3.typ] 7 → 17
 - [chapter-2/section-3.typ] Psal . → Ps
 - [chapter-2/section-3.typ] Cor . → Corinthians
+- [chapter-2/section-3.typ] . Are → are
+- [chapter-2/section-3.typ] . That → that
 - [chapter-2/section-3.typ] Cor . → Corinthians
+- [chapter-2/section-3.typ] 30 → 31
 - [chapter-2/section-3.typ] Lev . → Leviticus
+- [chapter-2/section-3.typ] . That → that
 - [chapter-2/section-3.typ] . Chap . → Chapter
 - [chapter-2/section-3.typ] Chron . → Chr
 - [chapter-2/section-3.typ] Psal . → Ps
+- [chapter-2/section-3.typ] . And → and
 - [chapter-2/section-3.typ] Psal . → Ps
 - [chapter-2/section-3.typ] Isai . → Isa
+- [chapter-2/section-3.typ] . And → and
+- [chapter-2/section-3.typ] . And → and
 - [chapter-2/section-3.typ] Isai . → Isaiah
 - [chapter-2/section-3.typ] Luk . → Luke
 - [chapter-2/section-3.typ] Joh . → John
 - [chapter-2/section-3.typ] Joh . → John
 - [chapter-2/section-3.typ] Joh . → John
+- [chapter-2/section-3.typ] . That → that
 - [chapter-2/section-3.typ] Joh . → John
+- [chapter-2/section-3.typ] . It → it
 - [chapter-2/section-3.typ] Joh . → John
+- [chapter-2/section-3.typ] . And → and
 - [chapter-2/section-3.typ] Joh . → John
+- [chapter-2/section-3.typ] . That → that
 - [chapter-2/section-3.typ] Luk . → Luke
 - [chapter-2/section-3.typ] Phil . → Philippians
+- [chapter-2/section-3.typ] . Very → very
 - [chapter-2/section-3.typ] Joh . → John
+- [chapter-2/section-3.typ] . And → and
+- [chapter-2/section-3.typ] . And → and
+- [chapter-2/section-3.typ] TO THE GLORY OF GOD THE FATHER → to the glory of God the father.
+- [chapter-2/section-3.typ] TO THE PRAISE OF THE GLORY OF HIS GRACE → to the praise of the glory of his grace.
 - [chapter-2/section-3.typ] ver → v
 - [chapter-2/section-3.typ] ver → v
 - [chapter-2/section-3.typ] ver → v
 - [chapter-2/section-3.typ] ver → v
+- [chapter-2/section-3.typ] UNTO THE PRAISE OF HIS GLORY → unto the praise of his glory.
 - [chapter-2/section-3.typ] Cor . → Corinthians
+- [chapter-2/section-3.typ] TO THE GLORY OF GOD → to the glory of God.
+- [chapter-2/section-3.typ] old - testament → Old Testament
 - [chapter-2/section-3.typ] Psal . → Ps
 - [chapter-2/section-3.typ] Isai . → Isa
+- [chapter-2/section-3.typ] . And → and
 - [chapter-2/section-3.typ] Thes . → Thess
+- [chapter-2/section-3.typ] . Psalm → psalm
+- [chapter-2/section-3.typ] . Psalm → psalm
 - [chapter-2/section-3.typ] ver → v
 - [chapter-2/section-3.typ] Isai . → Isa
 - [chapter-2/section-3.typ] Psal . → Psalm
 - [chapter-2/section-4.typ note] Psal . → Ps
 - [chapter-2/section-4.typ note] Isai . → Isa
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
 - [chapter-2/section-4.typ note] King . → Kgs
+- [chapter-2/section-4.typ note] . And → and
 - [chapter-2/section-4.typ note] Psal . → Ps
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
+- [chapter-2/section-4.typ note] . And → and
 - [chapter-2/section-4.typ] Psal . → Ps
 - [chapter-2/section-4.typ] Psal . → Ps
 - [chapter-2/section-4.typ] Psal . → Ps
@@ -89,8 +154,10 @@
 - [chapter-2/section-4.typ] ver → vv
 - [chapter-2/section-4.typ] Isai . → Isa
 - [chapter-2/section-4.typ] Ezek . → Ezekiel
+- [chapter-2/section-4.typ] . The → the
 - [chapter-2/section-4.typ] Jer . → Jeremiah
 - [chapter-2/section-4.typ] Act . → Acts
+- [chapter-2/section-4.typ] Joh . → John
 - [chapter-2/section-4.typ] Psal . → Ps
 - [chapter-2/section-4.typ] Psal . → Ps
 - [chapter-2/section-4.typ] Psal . → Ps
@@ -98,6 +165,10 @@
 - [chapter-2/section-4.typ] Psal . → Ps
 - [chapter-2/section-4.typ] ver → v
 - [chapter-2/section-4.typ] Psal . → Ps
+- [chapter-2/section-4.typ] . After → after
+- [chapter-2/section-4.typ] Psal . → Ps
+- [chapter-2/section-4.typ] 18 → 11
+- [chapter-2/section-4.typ] 19 → 12
 - [chapter-2/section-4.typ] Psal . → Ps
 - [chapter-2/section-4.typ] Isai . → Isa
 - [chapter-2/section-4.typ] Isai . → Isa
@@ -105,20 +176,39 @@
 - [chapter-2/section-4.typ] . Isai . → Isa
 - [chapter-2/section-4.typ] . Ver . → Verses
 - [chapter-2/section-4.typ] Psal . → Ps
+- [chapter-2/section-4.typ] . And → and
+- [chapter-2/section-4.typ] . And → and
+- [chapter-2/section-4.typ] . And → and
+- [chapter-2/section-4.typ] . And → and
+- [chapter-2/section-4.typ] . And → and
+- [chapter-2/section-4.typ] . And → and
+- [chapter-2/section-4.typ] . And → and
+- [chapter-2/section-4.typ] . And → and
+- [chapter-2/section-4.typ] . And → and
+- [chapter-2/section-4.typ] . And → and
+- [chapter-2/section-4.typ] . And → and
 - [chapter-2/section-4.typ] Isai . → Isa
+- [chapter-2/section-4.typ] . And → and
 - [chapter-2/section-4.typ] King . → Kgs
 - [chapter-2/section-4.typ] King . → Kgs
+- [chapter-2/section-4.typ] . And → and
+- [chapter-2/section-4.typ] . And . → and
 - [chapter-2/section-4.typ] Chap . → Chapter
 - [chapter-2/section-4.typ] ver → v
 - [chapter-2/section-4.typ] Psal . → Ps
+- [chapter-2/section-4.typ] . And → and
 - [chapter-2/section-4.typ] Ver . → Verse
 - [chapter-2/section-4.typ] Ver . → Verse
+- [chapter-2/section-4.typ] . And → and
+- [chapter-2/section-4.typ] . And → and
 - [chapter-2/section-4.typ] Psal . → Ps
 - [chapter-2/section-4.typ] Heb . → Hebrews
 - [chapter-2/section-4.typ] Joh . → John
 - [chapter-2/section-4.typ] Isai . → Isa
+- [chapter-2/section-4.typ] . 4 → :1, 2
 - [chapter-2/section-4.typ] Isai . → Isa
 - [chapter-2/section-4.typ] Psal . → Ps
+- [chapter-2/section-4.typ] . At → at
 - [chapter-2/section-4.typ] Psal . → Ps
 - [chapter-2/section-4.typ] Psal . → Ps
 - [chapter-2/section-4.typ] Psal . → Ps
@@ -126,14 +216,19 @@
 - [chapter-2/section-4.typ] Isai . → Isa
 - [chapter-2/section-4.typ] ver → vv
 - [chapter-2/section-4.typ] Phil . → Philippians
+- [chapter-2/section-4.typ] . Is → is
 - [chapter-2/section-4.typ] Isai . → Isa
 - [chapter-2/section-4.typ] Psal . → Ps
+- [chapter-2/section-4.typ] . And → and
 - [chapter-2/section-5.typ note] Joh . → John
 - [chapter-2/section-5.typ note] Mat . → Matt
+- [chapter-2/section-5.typ note] . And → and
 - [chapter-2/section-5.typ note] Joh . → John
 - [chapter-2/section-5.typ] . Psal . → Ps
 - [chapter-2/section-5.typ] . Psal . → Ps
+- [chapter-2/section-5.typ] 10 → 18
 - [chapter-2/section-5.typ] Joh . → John
+- [chapter-2/section-5.typ] . Carry → carry
 - [chapter-2/section-5.typ] Joh . → John
 - [chapter-2/section-5.typ] Joh . → John
 - [chapter-2/section-5.typ] Isai . → Isa
@@ -145,35 +240,104 @@
 - [chapter-2/section-5.typ] . Psal . → Ps
 - [chapter-2/section-5.typ] . Psal . → Ps
 - [chapter-2/section-5.typ] Psal . → Ps
+- [chapter-2/section-5.typ] Mar . → Mark 2:27,
+- [chapter-2/section-5.typ] . 29 . → 
 - [chapter-2/section-5.typ] Deut . → Deuteronomy
 - [chapter-2/section-5.typ] Isai . → Isa
 - [chapter-2/section-5.typ] Psal . → Ps
 - [chapter-2/section-5.typ] ver → v
 - [chapter-2/section-5.typ] Ver . → Verses
 - [chapter-2/section-5.typ] . Jam . → Jas
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ note] Chron . → Chr
 - [chapter-2/section-6.typ note] Est . → Esth
 - [chapter-2/section-6.typ note] Psal . → Ps
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ note] Isai . → Isa
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ note] Luk . → Luke
 - [chapter-2/section-6.typ note] Joh . → John
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ note] Tit . → Titus
 - [chapter-2/section-6.typ note] Colos . → Col
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ note] Psal . → Ps
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ note] Isai . → Isa
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ note] King . → Kgs
 - [chapter-2/section-6.typ note] Chron . → Chr
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ note] Isai . → Isa
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ note] Act , → Acts
 - [chapter-2/section-6.typ note] 7. . → 7:
+- [chapter-2/section-6.typ note] . Of → of
+- [chapter-2/section-6.typ note] . Compared → compared
 - [chapter-2/section-6.typ note] ver → v
 - [chapter-2/section-6.typ note] Isai . → Isa
 - [chapter-2/section-6.typ note] 3 . → 
 - [chapter-2/section-6.typ note] Psal . → Ps
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ note] Psal . → Ps
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ note] Act . → Acts
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ note] Psal . → Ps
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ note] Psal . → Ps
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → 
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
+- [chapter-2/section-6.typ note] . And → and
 - [chapter-2/section-6.typ] King . → Kgs
 - [chapter-2/section-6.typ] Psal . → Ps
 - [chapter-2/section-6.typ] Isai . → Isa
@@ -181,6 +345,7 @@
 - [chapter-2/section-6.typ] Isai . → Isa
 - [chapter-2/section-6.typ] King . → Kgs
 - [chapter-2/section-6.typ] King . → Kgs
+- [chapter-2/section-6.typ] . And → and
 - [chapter-2/section-6.typ] Isai . → Isa
 - [chapter-2/section-6.typ] Psal . → Ps
 - [chapter-2/section-6.typ] Isai . → Isa
@@ -190,12 +355,17 @@
 - [chapter-2/section-6.typ] Isai . → Isa
 - [chapter-2/section-6.typ] Chap . → Chapter
 - [chapter-2/section-6.typ] Luk . → Luke
+- [chapter-2/section-6.typ] Joh . → John
+- [chapter-2/section-6.typ] 27 → 22
 - [chapter-2/section-6.typ] Chap . → Chapter
+- [chapter-2/section-6.typ] . And → and
 - [chapter-2/section-6.typ] Chap . → Chapter
+- [chapter-2/section-6.typ] THE → . The
 - [chapter-2/section-6.typ] Cor . → Corinthians
 - [chapter-2/section-6.typ] Ezek . → Ezekiel
 - [chapter-2/section-6.typ] Isai . → Isa
 - [chapter-2/section-6.typ] Joh . → John
+- [chapter-2/section-6.typ] 4 → 41
 - [chapter-2/section-6.typ] Isai . → Isa
 - [chapter-2/section-6.typ] Isai . → Isa
 - [chapter-2/section-6.typ] ver → v
@@ -205,11 +375,14 @@
 - [chapter-2/section-6.typ] ver → v
 - [chapter-2/section-6.typ] Ver . → Verse
 - [chapter-2/section-6.typ] Ver . → Verse
+- [chapter-2/section-6.typ] . 2 . → 3:
 - [chapter-2/section-6.typ] Phil . → Philippians
 - [chapter-2/section-6.typ] ver → v
 - [chapter-2/section-6.typ] ver → v
 - [chapter-2/section-6.typ] Joh . → John
+- [chapter-2/section-6.typ] . Is → is
 - [chapter-2/section-6.typ] ver → v
+- [chapter-2/section-6.typ] . And → and
 - [chapter-2/section-6.typ] Ver . → Verses
 - [chapter-2/section-6.typ] Isai . → Isaiah
 - [chapter-2/section-6.typ] Psal . → Ps
@@ -220,26 +393,43 @@
 - [chapter-2/section-6.typ] . Ver . → Verse
 - [chapter-2/section-6.typ] ver → v
 - [chapter-2/section-6.typ] Psal . → Psalm
+- [chapter-2/section-6.typ] 2 → 1
 - [chapter-2/section-6.typ] Exod . → Exodus
 - [chapter-2/section-6.typ] . Psal . → Ps
 - [chapter-2/section-6.typ] . Psal . → Ps
 - [chapter-2/section-6.typ] . Psal . → Ps
 - [chapter-2/section-6.typ] Isai . → Isa
 - [chapter-2/section-6.typ] . Ver . → Verse
-- [chapter-2/section-6.typ] . Isai . → Isa
+- [chapter-2/section-6.typ] . Isai . 49 . → Isa 59:
 - [chapter-2/section-6.typ] Isai . → Isa
+- [chapter-2/section-6.typ] . And → and
 - [chapter-2/section-6.typ] Jer . → Jeremiah
 - [chapter-2/section-6.typ] Exod . → Exodus
 - [chapter-2/section-6.typ] Isai . → Isa
 - [chapter-2/section-6.typ] Psal . → Psalm
-- [chapter-2/section-7.typ note] Psal . → Ps
+- [chapter-2/section-6.typ] . The → the
+- [chapter-2/section-7.typ note] Psal → Ps 19:8 and 119:105, 130
+- [chapter-2/section-7.typ note] 19 8 . And 119 . 105 . 130 → 
+- [chapter-2/section-7.typ note] . And → and
+- [chapter-2/section-7.typ note] . And → and
 - [chapter-2/section-7.typ note] Ecel . → Eccl
 - [chapter-2/section-7.typ note] Isai . → Isa
+- [chapter-2/section-7.typ note] . And → and
 - [chapter-2/section-7.typ note] Joh . → John
+- [chapter-2/section-7.typ note] . And → and
+- [chapter-2/section-7.typ note] . And → and
+- [chapter-2/section-7.typ note] . And → and
+- [chapter-2/section-7.typ note] . And → and
 - [chapter-2/section-7.typ note] Psal . → Ps
+- [chapter-2/section-7.typ note] . And → and
+- [chapter-2/section-7.typ note] . And → and
 - [chapter-2/section-7.typ note] Isai . → Isa
+- [chapter-2/section-7.typ note] . And → and
+- [chapter-2/section-7.typ note] . And → and
+- [chapter-2/section-7.typ note] . And → and
 - [chapter-2/section-7.typ] of → 
 - [chapter-2/section-7.typ] Joh . → John
+- [chapter-2/section-7.typ] . Where → where
 
 ## grammar
 
@@ -270,12 +460,12 @@
 - [chapter-1/section-4.typ] . → 
 - [chapter-1/section-4.typ] . → :
 - [chapter-2/section-1.typ] . → :
-- [chapter-2/section-1.typ] . → 
-- [chapter-2/section-1.typ] . → 
-- [chapter-2/section-1.typ] . → 
 - [chapter-2/section-1.typ] . → :
 - [chapter-2/section-1.typ] . → 
 - [chapter-2/section-1.typ] . → 
+- [chapter-2/section-1.typ] . → :
+- [chapter-2/section-1.typ] . → :
+- [chapter-2/section-1.typ] . → :
 - [chapter-2/section-1.typ] . → 
 - [chapter-2/section-1.typ] . → 
 - [chapter-2/section-1.typ] . → :
@@ -291,6 +481,8 @@
 - [chapter-2/section-2.typ] & → and
 - [chapter-2/section-2.typ] & → and
 - [chapter-2/section-2.typ] & → and
+- [chapter-2/section-3.typ note] . → :
+- [chapter-2/section-3.typ note] . → :
 - [chapter-2/section-3.typ note] . → :
 - [chapter-2/section-3.typ note] . → 
 - [chapter-2/section-3.typ note] . → :
@@ -314,15 +506,7 @@
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → ,
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → :
@@ -333,50 +517,16 @@
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → ;
 - [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → ;
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
-- [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → 
@@ -384,8 +534,60 @@
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → 7:
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → e
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → ;
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] , → :
 - [chapter-2/section-3.typ] . → 
@@ -410,6 +612,8 @@
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → esians
 - [chapter-2/section-3.typ] . → :
@@ -422,7 +626,6 @@
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → :
-- [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
@@ -438,6 +641,9 @@
 - [chapter-2/section-3.typ] . → :
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
+- [chapter-2/section-3.typ] . → :
+- [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] . → 
 - [chapter-2/section-3.typ] , → 
 - [chapter-2/section-3.typ] . → 
@@ -452,13 +658,41 @@
 - [chapter-2/section-4.typ note] . → :
 - [chapter-2/section-4.typ note] . → 
 - [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
 - [chapter-2/section-4.typ note] . → 
 - [chapter-2/section-4.typ note] . → :
 - [chapter-2/section-4.typ note] . → :
 - [chapter-2/section-4.typ note] . → :
-- [chapter-2/section-4.typ note] . → 
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
 - [chapter-2/section-4.typ note] . → :
 - [chapter-2/section-4.typ note] . → 
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → 
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
+- [chapter-2/section-4.typ note] . → :
 - [chapter-2/section-4.typ note] . → :
 - [chapter-2/section-4.typ note] . → :
 - [chapter-2/section-4.typ] . → 
@@ -517,6 +751,7 @@
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → 
 - [chapter-2/section-4.typ] . → 
 - [chapter-2/section-4.typ] . → :
@@ -526,6 +761,18 @@
 - [chapter-2/section-4.typ] . → 
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → 
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → 
@@ -545,15 +792,6 @@
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → 
 - [chapter-2/section-4.typ] . → :
-- [chapter-2/section-4.typ] . → 
-- [chapter-2/section-4.typ] . → :
-- [chapter-2/section-4.typ] . → 
-- [chapter-2/section-4.typ] . → :
-- [chapter-2/section-4.typ] . → 
-- [chapter-2/section-4.typ] . → :
-- [chapter-2/section-4.typ] . → :
-- [chapter-2/section-4.typ] . → 
-- [chapter-2/section-4.typ] . → 
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → 
@@ -564,9 +802,21 @@
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → 
+- [chapter-2/section-4.typ] . → 
+- [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → 
 - [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → 
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → 
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → 
+- [chapter-2/section-4.typ] . → :
+- [chapter-2/section-4.typ] . → 
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-4.typ] . → :
@@ -595,6 +845,7 @@
 - [chapter-2/section-4.typ] . → 
 - [chapter-2/section-4.typ] . → :
 - [chapter-2/section-5.typ note] . → 
+- [chapter-2/section-5.typ note] . → :
 - [chapter-2/section-5.typ note] . → :
 - [chapter-2/section-5.typ note] . → :
 - [chapter-2/section-5.typ note] . → :
@@ -654,6 +905,7 @@
 - [chapter-2/section-5.typ] . → 
 - [chapter-2/section-5.typ] . → 
 - [chapter-2/section-5.typ] . → 
+- [chapter-2/section-5.typ] . → 
 - [chapter-2/section-5.typ] . → :
 - [chapter-2/section-5.typ] . → :
 - [chapter-2/section-5.typ] . → :
@@ -670,11 +922,13 @@
 - [chapter-2/section-5.typ] . → :
 - [chapter-2/section-5.typ] . → 
 - [chapter-2/section-5.typ] . → :
+- [chapter-2/section-5.typ] . → ,
 - [chapter-2/section-5.typ] . → 
 - [chapter-2/section-5.typ] . → :
 - [chapter-2/section-5.typ] . → 
 - [chapter-2/section-5.typ] . → 
 - [chapter-2/section-5.typ] . → :
+- [chapter-2/section-5.typ] . → 
 - [chapter-2/section-5.typ] . → 
 - [chapter-2/section-5.typ] . → 
 - [chapter-2/section-5.typ] . → 
@@ -700,15 +954,31 @@
 - [chapter-2/section-5.typ] . → :
 - [chapter-2/section-6.typ note] . → 
 - [chapter-2/section-6.typ note] . → :
-- [chapter-2/section-6.typ note] . → 
-- [chapter-2/section-6.typ note] . → :
-- [chapter-2/section-6.typ note] . → 
-- [chapter-2/section-6.typ note] . → :
-- [chapter-2/section-6.typ note] . → 
-- [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
@@ -722,16 +992,8 @@
 - [chapter-2/section-6.typ note] , → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
-- [chapter-2/section-6.typ note] . → 
 - [chapter-2/section-6.typ note] . → :
-- [chapter-2/section-6.typ note] . → 
 - [chapter-2/section-6.typ note] . → :
-- [chapter-2/section-6.typ note] . → 
-- [chapter-2/section-6.typ note] . → :
-- [chapter-2/section-6.typ note] . → 
-- [chapter-2/section-6.typ note] . → 
-- [chapter-2/section-6.typ note] . → :
-- [chapter-2/section-6.typ note] . → 
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → 
@@ -742,14 +1004,10 @@
 - [chapter-2/section-6.typ note] . → 
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → 
-- [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → 
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → 
 - [chapter-2/section-6.typ note] . → :
-- [chapter-2/section-6.typ note] . → 
-- [chapter-2/section-6.typ note] . → :
-- [chapter-2/section-6.typ note] . → 
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → 
 - [chapter-2/section-6.typ note] . → :
@@ -763,10 +1021,40 @@
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → 
 - [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → 
 - [chapter-2/section-6.typ note] . → :
@@ -777,7 +1065,28 @@
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → 3:
 - [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
@@ -785,11 +1094,23 @@
 - [chapter-2/section-6.typ note] , → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
-- [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → 
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → 
+- [chapter-2/section-6.typ note] . → :
+- [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ note] . → 
 - [chapter-2/section-6.typ note] . → :
 - [chapter-2/section-6.typ] . → 
@@ -806,7 +1127,6 @@
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → :
-- [chapter-2/section-6.typ] . → 
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → 
 - [chapter-2/section-6.typ] . → :
@@ -822,23 +1142,6 @@
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → 
 - [chapter-2/section-6.typ] . → :
-- [chapter-2/section-6.typ] . → :
-- [chapter-2/section-6.typ] . → 
-- [chapter-2/section-6.typ] . → :
-- [chapter-2/section-6.typ] . → 
-- [chapter-2/section-6.typ] . → :
-- [chapter-2/section-6.typ] . → 
-- [chapter-2/section-6.typ] . → :
-- [chapter-2/section-6.typ] . → :
-- [chapter-2/section-6.typ] . → :
-- [chapter-2/section-6.typ] . → :
-- [chapter-2/section-6.typ] . → :
-- [chapter-2/section-6.typ] . → :
-- [chapter-2/section-6.typ] . → 
-- [chapter-2/section-6.typ] . → :
-- [chapter-2/section-6.typ] . → 
-- [chapter-2/section-6.typ] . → :
-- [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → 
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → :
@@ -848,15 +1151,29 @@
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → 
 - [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → 
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → 
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → 
+- [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → 
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → 
+- [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → 
+- [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → 
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → 
 - [chapter-2/section-6.typ] . → :
@@ -867,6 +1184,12 @@
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → 
+- [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → :
+- [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → 
 - [chapter-2/section-6.typ] . → :
@@ -919,7 +1242,6 @@
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → 
 - [chapter-2/section-6.typ] . → 
-- [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → :
 - [chapter-2/section-6.typ] . → 
@@ -959,6 +1281,17 @@
 - [chapter-2/section-7.typ note] . → 
 - [chapter-2/section-7.typ note] . → :
 - [chapter-2/section-7.typ note] . → :
+- [chapter-2/section-7.typ note] . → :
+- [chapter-2/section-7.typ note] . → 
+- [chapter-2/section-7.typ note] . → :
+- [chapter-2/section-7.typ note] . → :
+- [chapter-2/section-7.typ note] . → 
+- [chapter-2/section-7.typ note] . → :
+- [chapter-2/section-7.typ note] . → :
+- [chapter-2/section-7.typ note] . → :
+- [chapter-2/section-7.typ note] . → :
+- [chapter-2/section-7.typ note] . → :
+- [chapter-2/section-7.typ note] . → :
 - [chapter-2/section-7.typ note] . → 
 - [chapter-2/section-7.typ note] . → :
 - [chapter-2/section-7.typ note] . → :
@@ -967,10 +1300,9 @@
 - [chapter-2/section-7.typ note] . → :
 - [chapter-2/section-7.typ note] . → :
 - [chapter-2/section-7.typ note] . → :
-- [chapter-2/section-7.typ note] . → 
 - [chapter-2/section-7.typ note] . → :
 - [chapter-2/section-7.typ note] . → :
-- [chapter-2/section-7.typ note] . → 
+- [chapter-2/section-7.typ note] . → :
 - [chapter-2/section-7.typ note] . → :
 - [chapter-2/section-7.typ note] . → :
 - [chapter-2/section-7.typ note] . → :
@@ -993,45 +1325,74 @@
 ## case
 
 - AND → And (×30)
-- THE → The (×25)
+- THE → The (×24)
 - THIS → This (×17)
 - THAT → That (×16)
 - IT → It (×15)
+- gentiles → Gentiles (×12)
 - BUT → But (×7)
 - FROM → From (×6)
+- GLORY → glory (×6)
+- His → his (×6)
 - IN → In (×6)
+- In → in (×6)
+- OF → of (×6)
 - WHEN → When (×6)
+- testament → Testament (×6)
+- GOD → God (×5)
 - IF → If (×5)
+- THE → the (×5)
 - THUS → Thus (×5)
+- That → that (×5)
+- christians → Christians (×5)
+- And → and (×4)
 - HERE → Here (×4)
+- The → the (×4)
+- old → Old (×4)
 - AGAIN → Again (×3)
 - ANOTHER → Another (×3)
+- GLORIFIED → glorified (×3)
+- PRAISE → praise (×3)
 - THERE → There (×3)
 - THESE → These (×3)
 - WHATSOEVER → Whatsoever (×3)
+- hebrew → Hebrew (×3)
+- jews → Jews (×3)
 - AN → An (×2)
+- BE → be (×2)
 - NOR → Nor (×2)
 - SOME → Some (×2)
 - THEREFORE → Therefore (×2)
+- TO → to (×2)
 - WE → We (×2)
 - WHAT → What (×2)
 - WHATEVER → Whatever (×2)
+- christian → Christian (×2)
+- new → New (×2)
 - AGREEABLE → Agreeable
 - ALL → All
 - AS → As
+- As → as
 - BEGIN → begin
 - BESIDES → Besides
+- By → by
 - CONFESS → confess
 - DR → Dr
 - EIGHTHLY → Eighthly
 - FIFTHLY → Fifthly
 - FIRST → First
 - FOURTHLY → Fourthly
-- GOD → God
+- FULLNESS → fullness
 - GOD'S → God's
 - HAVING → Having
 - HENCE → Hence
+- HIMSELF → himself
+- HIS → his
+- High → high
+- Its → its
+- JEHOVAH → Jehovah
 - LET → Let
+- MANY → Many
 - MAY → May
 - MERELY → Merely
 - MOREOVER → Moreover
@@ -1039,23 +1400,39 @@
 - ON → On
 - ONE → One
 - OUR → Our
+- Our → our
 - SECONDLY → Secondly
 - SEVENTHLY → Seventhly
 - SHOULD → should
 - SINCE → Since
 - SIXTHLY → Sixthly
 - SOMETIMES → Sometimes
+- SUCH → Such
+- Should → should
+- Solidity → solidity
 - THEREFORE → therefore
 - THEY → They
 - THIRDLY → Thirdly
+- To → to
 - VIRTUE → Virtue
 - WHETHER → Whether
+- WILL → will
 - WITH → With
 - WOULD → would
+- What → what
+- Which → which
+- With → with
+- bible → Bible
+- christianity → Christianity
+- english → English
+- gentile → Gentile
+- presbyterian → Presbyterian
+- septuagint → Septuagint
 
 ## spelling
 
 - 'tis → ’tis (×59)
+- it's → its (×49)
 - chap → ch (×15)
 - 'Tis → ’Tis (×14)
 - amen → amen. (×9)
@@ -1074,6 +1451,7 @@
 - grace → grace. (×3)
 - last → last. (×3)
 - me → me. (×3)
+- 9 → 9: (×2)
 - Christ → Christ. (×2)
 - Israel → Israel. (×2)
 - Jesus → Jesus. (×2)
@@ -1087,29 +1465,26 @@
 - things → things. (×2)
 - you → you. (×2)
 - 104 → 104:
-- 19 → 19:
 - 2 → 2:
 - 3 → 3:
 - 37 → 37:
-- 9 → 9:
 - Amen → Amen.
 - Chron → Chr
-- FATHER → FATHER.
-- GLORY → GLORY.
-- GOD → GOD.
-- GRACE → GRACE.
 - God → God,
 - Isai → Isa
 - Psal → Ps
+- THEIR'S → theirs
 - again → again,
 - believe → believe.
 - comforted → comforted.
 - day → day.
 - else → else.
+- father's → fathers
 - fruit → fruit.
 - hear → hear.
 - heathen → heathen.
 - heavens → heavens,
+- her's → hers
 - himself → himself.
 - honor → honor.
 - images → images.
@@ -1123,6 +1498,7 @@
 - man → man.
 - myself → myself.
 - only → only.
+- other's → others
 - people → people.
 - praise → praise.
 - repentance → repentance.
