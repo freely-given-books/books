@@ -8,7 +8,7 @@ This people have, with one voice, chosen you to the work of the ministry among t
 
 We therefore now ordain you a minister of the church of Christ, and of this flock in particular; and in the name of the Lord Jesus Christ, in the presence of God, angels, and men, we beseech, we exhort, yes, we solemnly charge you, to #emph[take heed to the ministry which] you now #emph[receive from the Lord Jesus, that you fulfill it.]#footnote[Col 4:17.]
 
-Here we must come down to some particulars, and charge you with the following things.
+Here we must come down to some particulars, and lay the following things on you as a charge.
 
 I. Take heed that you are a faithful follower of Christ yourself, in the careful practice of that holy religion in which you are to instruct others.
 
@@ -28,7 +28,7 @@ Close application to study will be needful in the course of your ministry, to fu
 
 Labor to gain such an acquaintance with the Scriptures that you may be able to explain them; to apply them to the hearts and consciences of your hearers; to refute by them the one who opposes the truth; and to put to silence those who set themselves against it. Endeavor more and more to deserve that excellent description given of #emph[Apollos,] “well versed in the Scriptures.”#footnote[Acts 18:24.]
 
-Look well to the compositions you prepare for the public service of the house of God. Let your sermons be well studied. Do not offer to your people, in the name of God, what is raw and undigested; nor presume to depend upon direct assistance, in the neglect of previous preparation.
+Look well to the compositions you prepare for the public service of the house of God. Let your sermons be well studied. Do not offer to your people, in the name of God, what is raw and undigested; nor presume to depend upon direct assistance from God, in the neglect of previous preparation.
 
 III. Take heed that you fulfill that part of your ministry which consists in dealing privately with souls in the great matter of their eternal salvation.
 
@@ -54,13 +54,13 @@ Do not let believers lack their portion, that is, what is good for building them
 
 Thus, #emph[Sir,] divide the word of truth. Be that faithful and wise steward who gives to everyone his portion of food at the proper time. “Blessed is that servant whose master finds him doing so when he returns.”#footnote[Luke 12:43.]
 
-Administer the sacraments of the New Testament to those who are proper subjects of them. Urge your people not to neglect, in a careless manner, those sacred institutions of God our Savior; and use your best endeavors to prepare them for receiving them, and yourself for administering them.
+Administer the sacraments of the New Testament to those who are proper subjects of them. Urge your people not to neglect, in a careless manner, those sacred institutions of God our Savior; and use your best endeavors to prepare your people to receive them, and yourself to administer them.
 
 V. Finally, take heed that you fulfill that part of your ministry which consists in rule and government.
 
 The Holy Spirit makes you an overseer of this flock, a ruler in the house of God. You are therefore not only to labor in preaching and teaching, but also to #emph[rule well,] that you may be #emph[counted worthy of double honor.]
 
-Use those censures that Christ has appointed for those who will not be subject to his laws. “Those who persist in sin should be rebuked in front of everyone, so that the others will stand in fear of sin.”#footnote[1 Tim 5:20.] “Reject a man who is a heretic after a first and second admonition,”#footnote[Titus 3:10.] as unworthy of your Christian communion. “\[Keep away\] from any brother who leads an undisciplined life,”#footnote[2 Thess 3:6.] and continues impenitent in his offenses. Those who are humble and penitent restore to your love and communion, in the spirit of meekness. Exercise that authority and government in this church which will most tend to its stability, peace, and purity.
+Use those censures that Christ has appointed for those who will not be subject to his laws. “Those who persist in sin should be rebuked in front of everyone, so that the others will stand in fear of sin.”#footnote[1 Tim 5:20.] “Reject a man who is a heretic after a first and second admonition,”#footnote[Titus 3:10.] as unworthy of your Christian communion. “Keep away from any brother who leads an undisciplined life,”#footnote[2 Thess 3:6.] and continues impenitent in his offenses. Restore those who are humble and penitent to your love and communion, in the spirit of meekness. Exercise that authority and government in this church which will most tend to its stability, peace, and purity.
 
 In these and in all other parts of your work as a minister, endeavor to have a heart approved by God. And let the glory of his name, the interest of his kingdom, and the good of precious souls be powerful motives to stir you up to all possible diligence and faithfulness in the trust committed to you; but especially that strict account that you must one day give to God, the Judge of all.
 

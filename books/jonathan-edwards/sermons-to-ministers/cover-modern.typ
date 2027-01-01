@@ -4,9 +4,9 @@
 #cover(
   edition: [Modern English],
   epigraph: [
-    They should exercise a meek spirit that stoops to the lowly and weak and
-    poor, and should, as it were, wash the feet of Christ’s disciples,
-    considering how Christ stooped to them … and abased himself to wash their
-    feet.
+    Ministers should be stirred up in this work by a great love to the souls of
+    men … They should exercise a meek spirit that stoops to the lowly and weak
+    and poor, and should, as it were, wash the feet of Christ’s disciples,
+    considering how Christ stooped to them.
   ],
 )

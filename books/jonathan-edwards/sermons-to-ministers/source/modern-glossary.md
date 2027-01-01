@@ -81,7 +81,7 @@ sermons and the Charge. The sermons' titles stay as printed (so "Excellency" in 
 |---|---|---|
 | John 13:15, 16 (the text) | “I have given you⁺ an example, that you⁺ should do as I have done for you⁺. Truly, truly, I tell you⁺, the servant is not greater than his Lord, nor is he who is sent greater than the one who sent him.” | he argues from *example*, *he who is sent*, and "the servant is not greater than his Lord" (BSB: no servant … his master, nor is a messenger). "FOR YOU⁺" is the BSB’s, and his point: "what he has done *for their souls*" |
 | John 13:13, 14 | “Master and Lord”, “Lord and Master” | his refrain *Lord and Master* (BSB: Teacher) |
-| Matt 20:27 | “must be your⁺ servant” | *servant* throughout (BSB: slave) |
+| Matt 20:27 | “chief among you⁺ must be your⁺ servant” | *chief* (BSB: first), from his “chief among his followers”; *servant* throughout (BSB: slave) |
 | Mark 6:34 | “He was moved with compassion for them” | he explains the word (BSB: had compassion on) |
 | Luke 19:42 | “If only you had known, even you …” | his aside turns on "even you"; to Jerusalem, singular |
 | Luke 22:42, 44 (woven in) | “Your will be done”; *great drops of blood* | the Lord’s prayer; his own telling |
@@ -99,7 +99,7 @@ sermons and the Charge. The sermons' titles stay as printed (so "Excellency" in 
 | Col 4:17 (woven in) | *take heed to the ministry which* you now *receive from the Lord Jesus, that you fulfill it* | his heads repeat "Take heed that you *fulfill* that part of the ministry" |
 | 2 Tim 2:15 | “… a workman who does not need to be ashamed, rightly dividing the word of truth.” | "Thus, Sir, *divide* the word of truth" (BSB: an unashamed workman who accurately handles) |
 | Titus 3:10 | “Reject a man who is a heretic after a first and second admonition” | he lists the kinds to be censured (BSB: a divisive man) |
-| 2 Thess 3:6 | “\[Keep away\] from any brother …” | the brackets are the Classic’s: the words are not legible in the source |
+| 2 Thess 3:6 | “Keep away from any brother …” | BSB words; the Classic’s brackets (words not legible in the source) are dropped, since here they would mean our own addition |
 | 1 Pet 5:2–4 (woven in) | *not out of compulsion, but willingly*; *God’s heritage* | his wording (BSB: because it is God’s will; those entrusted to you) |
 | the rest | BSB, quoted or woven in | |
 
@@ -230,6 +230,14 @@ his lowercase "he, his".
 | viz.; i. e.; &c. | namely; that is; and so on |
 | I would (show, apply myself to) | I wish to (show, address myself to) |
 | would have (your pastor a blessing) | want |
+| of himself (spake nothing) | on his own |
+| friends (kin: Rebekah’s, Christ’s) | family |
+| dignified (servants) | of high dignity; higher in dignity (not: stately) |
+| evangelical (pastor) | gospel |
+| properly (does not … stand; not … the minister’s) | strictly; strictly speaking |
+| holy espousals (minister and people) | holy wedlock |
+| give you in charge | lay on you as a charge (not: charge you with) |
+| immediate assistance (in the pulpit) | direct assistance from God |
 
 ## Kept (Edwards's own terms, or not shifted)
 
