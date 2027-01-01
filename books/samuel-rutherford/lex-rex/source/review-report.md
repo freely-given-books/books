@@ -10,15 +10,15 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 2303 |
-| punctuation | 2116 |
+| spelling | 2634 |
+| punctuation | 2115 |
 | italic | 995 |
-| emendation | 848 |
-| case | 561 |
+| emendation | 852 |
+| case | 565 |
 | level | 493 |
-| spacing | 195 |
-| gap | 63 |
-| grammar | 17 |
+| spacing | 197 |
+| gap | 64 |
+| grammar | 55 |
 | note | 2 |
 | expansion | 2 |
 | note moved | 1 |
@@ -83,6 +83,7 @@
 - [question-38.typ note] Pag → pag
 - [question-38.typ note] Maj → maj
 - [question-38.typ note] Pag → pag
+- [question-39.typ note] conf.r → confer
 - [question-39.typ note] ildoers → evildoers
 - [question-40.typ note] Infam → infam
 - [question-41.typ] Parliavents → Parliaments
@@ -240,6 +241,7 @@
 - [question-08.typ] sothe → so the
 - [question-08.typ] rest → right
 - [question-08.typ] common - wealth → commonwealth
+- [question-08.typ] badest ▪ → baddest
 - [question-08.typ] it self → itself
 - [question-08.typ] common - wealth → commonwealth
 - [question-08.typ] Psal . → Ps
@@ -516,7 +518,7 @@
 - [question-22.typ] Act . → Acts
 - [question-22.typ] Esay → Isa
 - [question-22.typ] fidensevare → fidem servare
-- [question-23.typ note] . Interdited → interdited
+- [question-23.typ note] . Interdited → interdicted
 - [question-23.typ] Chron . → Chr
 - [question-23.typ] it self → itself
 - [question-23.typ] Ezech . → Ezek
@@ -544,6 +546,7 @@
 - [question-25.typ] Lament . → Lam
 - [question-25.typ] far → far as
 - [question-25.typ] it self → itself
+- [question-25.typ] Chyrurgion → surgeon
 - [question-25.typ] Samuel , → Sam
 - [question-25.typ] it → it is
 - [question-25.typ] Psal . → Ps
@@ -875,6 +878,7 @@
 - [question-40.typ] on → an
 - [question-40.typ] Gal . → Galatians
 - [question-40.typ] Psa . → Ps
+- [question-40.typ] now adayes → nowadays
 - [question-40.typ] Chro . → Chr
 - [question-40.typ] Eccles . → Eccl
 - [question-40.typ] Numb . → Num
@@ -941,17 +945,35 @@
 - [question-44.typ] common - wealth → commonwealth
 - [question-44.typ] common - wealth → commonwealth
 - [question-44.typ] Chro . → Chr
+- [question-44.typ] now adayes → nowadays
 - [question-44.typ] it self → itself
 - [question-44.typ] Vers . → Verse
 - [question-44.typ] Luk . → Luke
 
 ## grammar
 
+- denyeth → denieth (×12)
 - an → a (×8)
+- hundreth → hundred (×7)
 - wast → waste (×6)
+- avereth → averreth (×2)
+- exprest → expressed (×2)
+- forbideth → forbiddeth (×2)
+- powreth → poureth (×2)
 - aimeth → owneth
+- aymeth → aimeth
+- compeleth → compelleth
+- conteineth → containeth
+- infereth → inferreth
+- inlightneth → enlighteneth
+- inslaveth → enslaveth
 - oadest → oddest
+- priviledgeth → privilegeth
+- rendreth → rendereth
+- sayeth → saith
 - sesmeth → seemeth
+- suteth → suiteth
+- swarveth → swerveth
 
 ## punctuation
 
@@ -1336,7 +1358,6 @@
 - [question-08.typ note] ▪ → .
 - [question-08.typ note] ▪ → ,
 - [question-08.typ] , → .
-- [question-08.typ] ▪ → 
 - [question-08.typ] . → 
 - [question-08.typ] . → :
 - [question-08.typ] . → 
@@ -3197,7 +3218,11 @@
 - Ult → ult
 - Unbelief → unbelief
 - Ut → ut
+- Wolf → wolf
 - Yieldeth → yieldeth
+- december → December
+- february → February
+- hebrew → Hebrew
 - prince → Prince
 
 ## spelling
@@ -3207,15 +3232,19 @@
 - Kings → King's (×225)
 - peoples → people's (×115)
 - Lords → Lord's (×96)
+- borne → born (×86)
 - mans → man's (×63)
 - Christs → Christ's (×55)
 - Davids → David's (×39)
 - prelates → prelate's (×37)
 - natures → nature's (×31)
+- politick → politic (×30)
 - Soveraignty → Sovereignty (×29)
+- Lyon → lion (×26)
 - mens → men's (×23)
 - Sauls → Saul's (×21)
 - judgement → judgment (×20)
+- Lyons → lions (×14)
 - Uzzah → Uzziah (×14)
 - princes → prince's (×13)
 - Samuels → Samuel's (×12)
@@ -3229,28 +3258,43 @@
 - Pauls → Paul's (×7)
 - brothers → brother's (×7)
 - neighbors → neighbor's (×7)
+- paine → pain (×7)
 - royalists → royalists' (×7)
 - Aarons → Aaron's (×6)
 - Israels → Israel's (×6)
 - Solomons → Solomon's (×6)
 - churches → church's (×6)
+- indued → endued (×6)
 - Daniel → Dan (×5)
 - Kings → Kgs (×5)
 - Parliaments → Parliament's (×5)
 - Pilates → Pilate's (×5)
+- mould → mold (×5)
 - soveraignty → sovereignty (×5)
+- Iland → island (×4)
 - Jesuits → Jesuits' (×4)
 - Joabs → Joab's (×4)
 - Micah → Mic (×4)
+- losed → lost (×4)
 - masters → master's (×4)
+- moulded → molded (×4)
+- payed → paid (×4)
 - worlds → world's (×4)
 - Achabs → Achab's (×3)
 - Chro → Chr (×3)
 - Chron → Chr (×3)
+- Earle → Earl (×3)
 - Esa → Isa (×3)
+- Townes → towns (×3)
 - Turks → Turk's (×3)
+- adequat → adequate (×3)
+- bruit → brute (×3)
+- counsellors → counselors (×3)
 - first → fifth (×3)
 - judges → judges' (×3)
+- maist → mayest (×3)
+- merchandize → merchandise (×3)
+- offence → offense (×3)
 - 13 → 13: (×2)
 - 3 → 3. (×2)
 - 3 → 3: (×2)
@@ -3264,12 +3308,20 @@
 - Esther → Esth (×2)
 - Govarruvias → Covarruvias (×2)
 - Hosea → Hos (×2)
+- Paricide → parricide (×2)
+- Philistimes → Philistines (×2)
 - Pilate → pilot (×2)
+- Politick → Politic (×2)
 - Psal → Ps (×2)
 - Pursuivants → Pursuivant's (×2)
 - Queens → Queen's (×2)
 - Romans → Rom (×2)
+- Turcisme → Turcism (×2)
+- Wolfe → wolf (×2)
+- aide → aid (×2)
 - apostles → apostle's (×2)
+- barre → bar (×2)
+- compeare → compear (×2)
 - dictators → dictator's (×2)
 - fathers → fathers' (×2)
 - husbands → husband's (×2)
@@ -3278,16 +3330,24 @@
 - judges → judge's (×2)
 - kingdoms → kingdom's (×2)
 - least → lest (×2)
+- lyon → lion (×2)
+- misdemeanour → misdemeanor (×2)
 - mothers → mother's (×2)
 - on → one (×2)
 - onely → only (×2)
+- pretence → pretense (×2)
 - priests → priest's (×2)
 - princes → princes' (×2)
+- privat → private (×2)
+- secundary → secondary (×2)
 - stile → style (×2)
 - stiles → styles (×2)
 - subjects → subjects' (×2)
+- subtile → subtle (×2)
 - their → there (×2)
 - thought → though (×2)
+- unconceivable → inconceivable (×2)
+- wilfully → willfully (×2)
 - 1 → 1.
 - 14 → 14:
 - 16 → 16:
@@ -3314,20 +3374,26 @@
 - Cesars → Cesar's
 - Charca → Charta
 - Charls → Charls's
+- Chyrurgery → surgery
 - Commadement → Commandment
 - Commnity → Community
 - Cyrus → Tyrus
 - Doctors → Doctor's
 - Doegs → Doeg's
+- Duplyes → Duplies
 - Euthysiast → Enthusiast
 - Evahs → Evah's
 - Exodus → Exod
+- Expositers → expositors
+- Goaring → goring
 - Goliahes → Goliah's
 - Gootius → Grotius
+- Haukes → hawks
 - Heliogabolus → Heliogabalus
 - Here → Hear
 - Humne → Hume
 - Idololorum → Idolorum
+- Impire → empire
 - Inter → Infer
 - Isai → Isa
 - Jacobs → Jacob's
@@ -3339,11 +3405,15 @@
 - King → King's
 - Kings → Kings'
 - Kngs → Kings
+- Legats → legates
 - Levit → Lev
+- Lionness → lioness
 - Loyall → Loyal
 - Ludensium → Ladensium
 - Lyons → Lyon's
 - Maldorus → Malderus
+- Mandat → mandate
+- Marques → Marquess
 - Math → Mat
 - Mens → men's
 - Messiahs → Messiah's
@@ -3357,21 +3427,27 @@
 - P → P.
 - Paliament → Parliament
 - Papists → Papists'
+- Paracide → parricide
 - Pelates → Prelates
 - Peoples → People's
+- Phylistims → Philistines
 - Plagarius → Plagiarius
 - Polanus → Polanus,
 - Pre → Pro
 - Prelates → Prelate's
 - Preltes → prelates
 - Presbitery → Presbytery
+- Princés → princes
 - Robuffus → Rebuffus
 - Rollocu → Rollocus
 - Ruisaeus → Arnisaus
 - Satans → Satan's
 - Satutes → Statutes
+- Saul → Saul,
+- Scrine → screen
 - Severaign → Sovereign
 - Sinath → Ginath
+- Sophismes → sophisms
 - Sovereigns → Sovereign's
 - Spalatoes → Spalato's
 - Tertullians → Tertullian's
@@ -3385,19 +3461,26 @@
 - Unavoydably → Unavoidably
 - Unpossible → Impossible
 - Uzzahs → Uzziah's
+- Woolf → wolf
 - Zions → Zion's
 - absolutness → absoluteness
 - accidere → occidere
 - acd → ac
 - actos → actus
+- aery → airy
 - alia → alii
 - ambassadors → ambassador's
+- apostates → apostate's
 - apothecaries → apothecary's
+- armde → armed
 - armies → army's
 - authoriry → authority
 - authors → authors'
+- awsome → awesome
+- axeltree → axletree
+- barres → bars
 - bat → but
-- because → became
+- belye → belie
 - breachcs → breaches
 - brethrens → brethren's
 - canno → cannot
@@ -3407,18 +3490,31 @@
 - cloaths → clothes
 - coerccant → coerceant
 - communities → community's
+- compeir → compear
+- concret → concrete
+- confederat → confederate
 - connveniency → conveniency
 - consorts → consortes
 - constistuent → constituent
 - consuctudine → consuetudine
 - contemning → containing
+- contracters → contractors
+- cooperat → cooperate
 - corolary → corollary
 - corps → corpse
 - covecant → covenant
 - creatures → creature's
+- crookes → crooks
 - custome → custom
 - dayly → daily
 - days → day's
+- debtfull → debtful
+- declard → declared
+- deere → deer
+- defloor → deflower
+- delapidate → dilapidate
+- delapidation → dilapidation
+- derivats → derivates
 - devils → devil's
 - dispute → dispense
 - docitur → dicitur
@@ -3429,70 +3525,100 @@
 - eminency → eminence
 - enemies → enemy's
 - enferiour → inferior
+- equivolent → equivalent
 - ever → over
 - excercito → exercitio
 - expresly → expressly
+- extoll → extol
 - fafour → favor
-- far → for
+- falsness → falseness
 - fewdo → feudo
 - fre → free
 - futuras → futurus
+- ghosts → Ghost's
 - ghosts → ghost's
+- goaring → goring
 - grand → grande
+- graunder → grandeur
 - grett → great
 - gtace → grace
 - guiltyness → guiltiness
+- habilities → abilities
 - happyness → happiness
 - havt → have
 - he → they
 - heavens → heaven's
 - heir's → here's
 - him → him;
+- himselfe → himself
 - hoe → hoc
+- holyer → holier
 - husbandmans → husbandman's
 - ideus → idem
 - inature → nature
+- inclosed → enclosed
+- inhabled → enabled
 - inriour → inferior
 - intenton → intention
+- inthronization → enthronization
+- intrust → entrust
+- intrusted → entrusted
 - invention → intention
 - inviduall → individual
 - irreovocable → irrevocable
+- juditious → judicious
 - juduicandi → judicandi
 - just → iust
 - kissd → kissed
 - laetitia → laetitiae
+- laies → lays
+- launce → lance
 - law → law.
 - laws → law's
 - lawyers → lawyer's
+- leaper → leper
 - legittimated → legitimated
 - liac → laic
+- licenced → licensed
 - limita → limitatu
+- linage → lineage
 - lions → lion's
 - lions → lioness
+- lippe → lip
 - liveless → lifeless
 - lives → wives
 - loynes → loins
 - lrw → law
+- lyons → lions
+- majestie: → majesty:
 - majesties → Majesty's
 - majesties → majesty's
+- malefector → malefactor
 - man → mean
+- mandat → mandate
+- mandats → mandates
 - martial → marital
+- maters → matters
 - maxim → maxime
 - mediant → mediante
+- mediat → mediate
 - men → man
 - menbers → members
 - mettall → metal
+- mids → midst
 - monarchs → monarch's
 - multitudes → multitude's
 - needless → needful
 - neither → either
 - neithr → neither
 - not → no
+- nowne → noun
 - ocedique → occidique
 - oft → off
 - oover → over
 - orders → order's
 - owners → owner's
+- oyntment → ointment
 - paction → action
 - parce → parte
 - pawn'd → pawned
@@ -3501,32 +3627,45 @@
 - poc → pac
 - poere → poor
 - pour → pure
+- practises → practices
 - praeminum → praemium
+- precipy → precipice
 - prelates → prelates'
 - prophets → prophet's
+- proprieter → proprietor
+- publikeness → publicness
+- pupills → pupil's
 - purposed → proposed
 - queritu → queritur
 - radidically → radically
+- rajes → rays
 - rall → ral
 - rational → irrational
+- reasonlesly → reasonlessly
+- repudiat → repudiate
 - rhroat → throat
 - right → rite
 - ruliiusque → nulliusque
 - saevetiam → saevitiam
 - servanes → servants
 - servants → servant's
+- sharpe → sharp
 - simpliter → simpliciter
 - sixe → sive
+- skilful → skillful
 - smatters → smatterers
 - society → society.
 - solù → solum
 - sons → son's
+- steele → steel
 - subjects → subject's
+- subtilly → subtly
 - subtilty → subtlety
 - suite → suit
 - summa → summae
 - sun → Son
 - suod → synod
+- supplicat → supplicate
 - susceptability → susceptibility
 - sussragiis → suffragiis
 - the → thee
@@ -3540,7 +3679,11 @@
 - traitors → traitor's
 - travel'd → traveled
 - truth → birth
+- tusses → tussles
+- undeleble → indelible
 - unlawfull → unlawful
+- unpartially → impartially
+- unresistable → irresistible
 - vengeances → vengeance's
 - verfus → versus
 - vessells → vessels
@@ -3549,6 +3692,8 @@
 - welldoing → well-doing
 - whitens → whiteness
 - wives → wife's
+- wolfe → wolf
 - womans → woman's
 - works → worker
+- wrack → wreck
 
