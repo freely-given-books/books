@@ -32,7 +32,7 @@ Contentions which has lately been ... the greatest of your Contention" (the s of
 other: contention ... contentions; the first half seen on the page); p. 14 "faithful Ministers. To those
 who have been successful. Dan." (pointed as one sentence).
 From the transcription, not looked up on the page: p. 21 "exceding", "Admision"; p. 22 "partiticularly"
-(Tesseract reads the same); p. 27 and p. 34 "least" (lest); p. 28 "grevious".
+(the OCR of the page reads the same); p. 27 and p. 34 "least" (lest); p. 28 "grevious".
 
 ## Kept as printed
 

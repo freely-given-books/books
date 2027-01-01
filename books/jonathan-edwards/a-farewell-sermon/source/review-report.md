@@ -4,10 +4,10 @@
 | --- | --- |
 | case | 101 |
 | punctuation | 66 |
-| level | 60 |
+| spelling | 47 |
 | emendation | 46 |
+| level | 22 |
 | spacing | 18 |
-| spelling | 15 |
 | italic | 5 |
 | heading | 4 |
 | skipped | 1 |
@@ -69,10 +69,10 @@
 
 - [preface.typ] - → 
 - [preface.typ] - → 
-- [preface.typ] . → ."
+- [preface.typ] . → .”
 - [preface.typ] . → ,
-- [preface.typ] . → ."
-- [preface.typ] . → ."
+- [preface.typ] . → .”
+- [preface.typ] . → .”
 - [sermon.typ] . → ,
 - [sermon.typ] & → and
 - [sermon.typ] & → and
@@ -187,8 +187,12 @@
 
 ## spelling
 
-- I → "I (×3)
+- 'tis → ’tis (×14)
+- 'em → ’em (×9)
+- 'Tis → ’Tis (×8)
+- I → “I (×3)
 - least → lest (×2)
+- 'till → ’till
 - Althô → Although
 - chap → ch
 - contention → contentions
