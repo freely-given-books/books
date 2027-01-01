@@ -4,7 +4,7 @@
 #cover(
   label: [Translated from the Latin],
   epigraph: [
-    Let me remember you, let me understand you, let me love you. Increase these things in me, until you form me anew to wholeness.
+    Lord our God, we believe in you, Father, and Son, and Holy Spirit.
   ],
   epigraph-source: [Book Fifteen, 51],
   pages: 271,

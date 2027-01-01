@@ -8,7 +8,7 @@
 //
 // This file is the Latin original's (ebook and PDF; it has no paperback); cover-modern.typ is the paperback's.
 #let cover(label: [Latin original], epigraph: [
-    Meminerim tui, intelligam te, diligam te. Auge in me ista, donec me reformes ad integrum.
+    Domine Deus noster, credimus in te Patrem, et Filium, et Spiritum sanctum.
   ], epigraph-source: [Liber XV, 51], pages: 200) = fathers-cover(
   group: "augustine",
   by: [Augustine],
