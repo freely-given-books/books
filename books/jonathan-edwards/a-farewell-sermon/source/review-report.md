@@ -1,0 +1,183 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| case | 92 |
+| punctuation | 65 |
+| emendation | 45 |
+| spacing | 20 |
+| spelling | 12 |
+| italic | 5 |
+| heading | 4 |
+
+## emendation
+
+- [preface.typ] Farewel - → farewell
+- [preface.typ] - village → Village
+- [sermon.typ] II . COR . I . → 2 Cor 1:
+- [sermon.typ] 'tis → . 'Tis
+- [sermon.typ] . Iv . → 4:
+- [sermon.typ] xiv → 14
+- [sermon.typ] Xiii → 
+- [sermon.typ] . Of → of
+- [sermon.typ] xiv . That → 14 that
+- [sermon.typ] . Xii . → 12:
+- [sermon.typ] Isai . Xlix . → Isa 49:
+- [sermon.typ] Matth . X . → Matt 10:
+- [sermon.typ] . Ii . → 2:
+- [sermon.typ] Matth . X . → Matt 10:
+- [sermon.typ] . Xxxiii . → 33:
+- [sermon.typ] , — → –
+- [sermon.typ] Xxxiii → 
+- [sermon.typ] Xxiii → 
+- [sermon.typ] , — → –
+- [sermon.typ] . Ii . → 2:
+- [sermon.typ] Xxv → 25
+- [sermon.typ] . Iv . → 4:
+- [sermon.typ] my self → myself
+- [sermon.typ] . Regard → regard
+- [sermon.typ] Mat . Xxii . → Matt 22:
+- [sermon.typ] my self → myself
+- [sermon.typ] have → 
+- [sermon.typ] your - selves → yourselves
+- [sermon.typ] . Iv . → 4:
+- [sermon.typ] my self → myself
+- [sermon.typ] . Vi . → 6:
+- [sermon.typ] your selves → yourselves
+- [sermon.typ] my self → myself
+- [sermon.typ] my self → myself
+- [sermon.typ] my self → myself
+- [sermon.typ] your selves → yourselves
+- [sermon.typ] my self → myself
+- [sermon.typ] your selves → yourselves
+- [sermon.typ] . Iii . → 3:
+- [sermon.typ] Farewel - → farewell
+- [sermon.typ] . Xiii . → 13:
+- [sermon.typ] your selves → yourselves
+- [sermon.typ] your selves → yourselves
+- [sermon.typ] your selves → yourselves
+- [sermon.typ] your selves → yourselves
+
+## punctuation
+
+- [preface.typ] - → 
+- [preface.typ] - → 
+- [preface.typ] — → —"
+- [preface.typ] . → ,
+- [preface.typ] . → ."
+- [preface.typ] . → ."
+- [sermon.typ] . → ,
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] . → :
+- [sermon.typ] — → –
+- [sermon.typ] . → ,
+- [sermon.typ] . → 
+- [sermon.typ] . → rews 13:
+- [sermon.typ] & → and
+- [sermon.typ] . → :
+- [sermon.typ] . → ;
+- [sermon.typ] . → 
+- [sermon.typ] . → 33:
+- [sermon.typ] . → ;
+- [sermon.typ] . → 
+- [sermon.typ] . → 23:
+- [sermon.typ] & → and
+- [sermon.typ] . → :
+- [sermon.typ] . → 
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] , → 
+- [sermon.typ] . → ,
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+- [sermon.typ] & → and
+
+## case
+
+- judge → Judge (×30)
+- Spirit → spirit (×10)
+- CLARK → Clark (×6)
+- Father → father (×4)
+- Master → master (×4)
+- Farewell → farewell (×2)
+- Shepherd → shepherd (×2)
+- Them → them (×2)
+- A → a
+- Comprehension → comprehension
+- DODDRIDGE → Doddridge
+- Extravagance → extravagance
+- JESUS → Jesus
+- LORD → Lord
+- Lead → lead
+- Son → son
+- That → that
+- To → to
+- WATTS → Watts
+- WATTS'S → Watts's
+- Wherein → wherein
+- as → As
+- church → Church
+- communion → Communion
+- foundation → Foundation
+- in → In
+- labor → Labor
+- major → Major
+- notes → Notes
+- now → Now
+- progress → Progress
+- rational → Rational
+- regeneration → Regeneration
+- religion → Religion
+- sermons → Sermons
+- terms → Terms
+- that → That
+- the → The
+- then → Then
+- they → They
+
+## spelling
+
+- I → "I (×3)
+- least → lest (×2)
+- chap → ch
+- contention → contentions
+- contentions → contention
+- others → other's
+- others → others'
+- souls → souls'
+- whither → whether
+
