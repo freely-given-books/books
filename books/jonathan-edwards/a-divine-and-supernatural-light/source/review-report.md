@@ -6,7 +6,7 @@
 | spelling | 128 |
 | punctuation | 44 |
 | emendation | 36 |
-| level | 33 |
+| level | 27 |
 | italic | 21 |
 | spacing | 10 |
 | heading | 4 |
