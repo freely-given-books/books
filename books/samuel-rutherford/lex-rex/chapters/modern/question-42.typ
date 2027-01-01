@@ -52,7 +52,7 @@ P. Prelate. “I wish the Pope, who claims so near an alliance with Christ, woul
 
 #par(first-line-indent: (amount: 12pt, all: true))[P. Prelate. “What they intend by denying Kings to be Christ’s vicegerents is to set up an ecclesiastical sovereignty in presbyteries: to constrain Kings, repeal his laws, amend his statutes, reverse his judgments, to cite, summon, and censure Kings. And if there is no power to carry out what presbyteries decree, they may call and command the help of the people, in whom is the underived majesty; and promise, and swear, and covenant to defend their fancies against all mortal men, with their goods, lands and fortunes, and to admit no divisive motion. And this sovereign association makes every private man an armed magistrate.”]
 
-#emph[Answer.] You see the excommunicated apostate’s tusks against the presbytery of a Reformed Church, from which he had his baptism, faith and ministry.#footnote[The power of presbyteries ministerial.]
+#emph[Answer.] You see the excommunicated apostate’s tussles against the presbytery of a Reformed Church, from which he had his baptism, faith and ministry.#footnote[The power of presbyteries ministerial.]
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[1\. We deny the #emph[King] to be the head of the Church.]]
 
