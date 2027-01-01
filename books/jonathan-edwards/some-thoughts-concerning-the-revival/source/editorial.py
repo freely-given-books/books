@@ -45,19 +45,33 @@ PARTS = [
 ROMAN = ["I", "II", "III", "IV", "V"]
 
 
+def _letter(root):
+    """Timothy Edwards's testimony of 5 May 1742 (Part I, p. 28), a text within the text in the transcription."""
+    return next(q for q in root.iter(f"{T}q") if q.find(f"{T}floatingText") is not None)
+
+
+def _parts(div):
+    """A division's blocks, the testimony's paragraph, date and name as blocks of their own."""
+    for c in layout.sections(div):
+        if c.tag == f"{T}q" and c.find(f"{T}floatingText") is not None:
+            yield from (x for x in c.find(f".//{T}div") if x.tag in (f"{T}p", f"{T}closer"))
+        else:
+            yield c
+
+
 def LAYOUT(root):
     """The preface, then the five parts, one file each."""
     divs = {(d.get("type"), d.get("n")): d for d in root.iter(f"{T}div")}
     files = [{"file": "preface.typ", "title": "The Preface", "parts": layout.sections(divs["preface", None])}]
     for n, (title, short) in enumerate(PARTS, 1):
         files.append({"file": f"part-{n}.typ", "title": f"Part {ROMAN[n - 1]}. {title}", "short": short,
-                      "parts": layout.sections(divs["part", str(n)])})
+                      "parts": list(_parts(divs["part", str(n)]))})
     return files
 
 
 def SKIP_BLOCKS(root):
-    """The printed close, FINIS."""
-    return list(root.iter(f"{T}trailer"))
+    """The printed close, FINIS; and the wrapper of the testimony, whose blocks LAYOUT takes one by one."""
+    return list(root.iter(f"{T}trailer")) + [_letter(root)]
 
 
 OUTLINE_MARKS = True

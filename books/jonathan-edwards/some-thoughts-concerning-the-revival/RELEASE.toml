@@ -1,0 +1,27 @@
+# Release record of Some Thoughts Concerning the Present Revival of Religion in New England: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, jonathan-edwards/some-thoughts-concerning-the-revival/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Jonathan Edwards's treatise on the revival in New England, in five parts, in modern spelling from the Evans-TCP transcription of the first printing (Boston, 1742), corrected against page images of the same printing, the print's own errata applied."
+
+[[source]]
+file = "source/N04004.tcp.xml"
+description = "Evans-TCP N04004: Some Thoughts Concerning the Present Revival of Religion in New-England (Boston, S. Kneeland and T. Green, 1742; Evans 4939)"
+url = "https://github.com/textcreationpartnership/N04004"
+sha256 = "98b18fda24c4f03d5edbd7d4931302e54fe5481507cf04a4edf6fb88cdd08009"
+
+[[source]]
+file = "source/N04004.supplied.xml"
+description = "Words and points the transcription misread, left out or doubled, corrected to the page images of the 1742 printing"
+url = "https://archive.org/details/somethought00edwa"
+sha256 = "26cc49fe9be04598ea8ad104e4acc51a9161dd4b3ac03051bed6fee5a93ba29a"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "Scan of the 1742 printing, Princeton Theological Seminary copy (archive.org): every page read a second time from its picture and compared with the transcription"
+url = "https://archive.org/details/somethought00edwa"
+
+[[witness]]
+description = "Scan of the 1742 printing, the Eighteenth Century Collections copy (archive.org): pp. 281, 315 and 316, where the first copy's line ends are torn or hidden"
+url = "https://archive.org/details/bim_eighteenth-century_some-thoughts-concerning_edwards-jonathan-the-e_1742"

@@ -3,19 +3,14 @@
 | kind | count |
 | --- | --- |
 | case | 1402 |
-| punctuation | 988 |
+| punctuation | 989 |
 | spelling | 507 |
 | spacing | 494 |
-| emendation | 490 |
+| emendation | 487 |
 | italic | 218 |
-| level | 183 |
+| level | 182 |
 | gap | 3 |
-| skipped | 2 |
-
-## skipped
-
-- [part-1.typ] merge at 'I' → no paragraph before it
-- [part-1.typ] merge at 'Windsor' → not a paragraph
+| quotation | 3 |
 
 ## gap
 
@@ -65,9 +60,6 @@
 - [part-1.typ] out - pouring → outpouring
 - [part-1.typ] my self → myself
 - [part-1.typ] out - cries → outcries
-- [part-1.typ] TIMOTHY EDWARDS . → 
-- [part-1.typ] 5 → 5, 1742
-- [part-1.typ] 1742 → TIMOTHY EDWARDS
 - [part-1.typ] over - flowed → overflowed
 - [part-1.typ] New - → new
 - [part-1.typ] over - powered → overpowered
@@ -576,6 +568,7 @@
 - [part-1.typ] . → ,
 - [part-1.typ] . → ,
 - [part-1.typ] & → and
+- [part-1.typ] . → ,
 - [part-1.typ] & → and
 - [part-1.typ] & → and
 - [part-1.typ] - → 
