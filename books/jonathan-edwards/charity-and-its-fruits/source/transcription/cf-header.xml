@@ -1,0 +1,24 @@
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title>Charity and its fruits; or, Christian love as manifested in the heart and life</title>
+<author>Edwards, Jonathan, 1703-1758.</author>
+<editor>Edwards, Tryon, 1809-1894.</editor>
+</titleStmt>
+<editionStmt><edition>The first edition (New York: Robert Carter &amp; Brothers, 1852), transcribed for Freely Given Books</edition></editionStmt>
+<publicationStmt>
+<publisher>Freely Given Books</publisher>
+<availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0: this transcription of a public-domain print is dedicated to the public domain.</licence></availability>
+</publicationStmt>
+<sourceDesc>
+<biblFull>
+<titleStmt><title>Charity and its fruits; or, Christian love as manifested in the heart and life</title><author>Edwards, Jonathan, 1703-1758.</author></titleStmt>
+<publicationStmt><publisher>Robert Carter &amp; Brothers, 285 Broadway</publisher><pubPlace>New York</pubPlace><date>1852</date></publicationStmt>
+<notesStmt><note>Transcribed from the Library of Congress copy (archive.org charityitsfruits00edw), facs="c1852:image"; pp. 302-303, which that scan lacks, from a second copy of the same printing (archive.org charityanditsfr01edwagoog), facs="g1852:PDF page". The publisher's ten pages of advertisements at the end are left out.</note></notesStmt>
+</biblFull>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<projectDesc><p>The text was made from three machine readings (Kraken, PaddleOCR, PaddleOCR-VL) set against each other; every place where they left a doubt, the title page, the contents and pp. 302-303 were read on the page images. Italics come from the slant of the type and were checked on the images; small capitals have their large and small letters as printed. The print's own slips stand. Line-end hyphens are &lt;g ref="char:EOLhyphen"/&gt;; page breaks carry the printed page numbers; the running heads and the signature marks are left out.</p></projectDesc>
+</encodingDesc>
+</teiHeader>
