@@ -534,75 +534,91 @@ ready = { date = "2026-12-31", commit = "738dbd90" }
 description = "Six works in which Augustine teaches the faith simply. The Enchiridion is the handbook a friend asked him for, the whole of the faith under faith, hope, and love. On Catechizing Beginners helps a tired deacon who thinks he teaches badly, and gives him two addresses to use. On Faith and the Creed explains the Creed line by line. On Faith in Things Unseen answers people who will believe only what they see. The Profit of Believing asks a friend to trust the church’s teaching before he understands it. The Sermon on the Creed takes people about to be baptized through its words. Newly translated from the Latin into plain modern English."
 
 ["augustine/on-marriage-and-virginity"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 401
 description = "Augustine's books on the good of marriage, holy virginity, the good of widowhood and continence in his own Latin, the critical text typed from the printed page."
 paperback = false
 
 ["augustine/on-marriage-and-virginity/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 description = "Is marriage good, or only less evil than the alternative? Around the year 400 some teachers said that marriage and virginity were equal, and others defended virginity by running marriage down. Augustine does neither. In The Good of Marriage he shows what is good in it: children, faithfulness and the sacred bond. In Holy Virginity he praises the greater gift, and warns that without humility it is worth nothing. The Good of Widowhood is a letter to a Christian widow, and On Continence asks where the strength to master our desires comes from. Newly translated from the Latin into plain modern English."
 
 ["augustine/on-lying-and-other-books"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 395
 description = "Augustine's books on lying, the work of monks, patience and the care of the dead in his own Latin, the critical text typed from the printed page."
 paperback = false
 
 ["augustine/on-lying-and-other-books/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 description = "Is it ever right to tell a lie: to save a life, to spare the sick, to unmask a heretic? Augustine wrote two books on the question, and his answer in both is no. The other works here take up questions that people brought to him. Should monks work with their hands, or live like the birds of the air? Where does true patience come from? Does it help the dead to be buried near a martyr’s grave, and do they know what we do? Newly translated from the Latin into plain modern English."
 
 ["augustine/writings-on-grace-1"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 412
 description = "On the Merits and Forgiveness of Sins, On the Spirit and the Letter, and On Nature and Grace in Augustine's own Latin, the critical text typed from the printed page."
 paperback = false
 
 ["augustine/writings-on-grace-1/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 description = "Augustine's first three works on grace, from 412 to 415. On the Merits and Forgiveness of Sins asks why little children are baptized if they have done no wrong, and whether anyone in this life is without sin. On the Spirit and the Letter opens Paul's words, “The letter kills, but the Spirit gives life.” On Nature and Grace answers a book that praised human nature so highly that the cross of Christ seemed hardly needed. The law shows what God asks; only the love he pours into our hearts makes us able to do it gladly. Newly translated from the Latin into plain modern English."
 
 ["augustine/writings-on-grace-2"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 420
 description = "On the Soul and Its Origin and Against Two Letters of the Pelagians in Augustine's own Latin, the critical text typed from the printed page."
 paperback = false
 
 ["augustine/writings-on-grace-2/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 description = "Two works of Augustine, written about 420. In On the Soul and Its Origin a clever young man has written against him, and Augustine patiently answers. Does the soul come from our parents, or does God make each one new? He confesses that he does not know, and shows why it is safer to say so. Then the bishop of Rome sent him two letters from Julian of Eclanum and his friends, and he answered them in Against Two Letters of the Pelagians, on free choice, the law, baptism and grace. Newly translated from the Latin into plain modern English."
 
 ["augustine/writings-on-grace-3"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 418
 description = "On Man's Perfection in Righteousness, On the Proceedings of Pelagius, On the Grace of Christ and on Original Sin, and On Marriage and Desire in Augustine's own Latin, the critical text typed from the printed page."
 paperback = false
 
 ["augustine/writings-on-grace-3/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 description = "Four works of Augustine, from about 415 to 420. On Man's Perfection in Righteousness takes up, one by one, sixteen short arguments that a person can live without sin. On the Proceedings of Pelagius goes line by line through the hearing at which fourteen bishops in Palestine declared Pelagius a catholic. On the Grace of Christ and on Original Sin asks what he really meant by grace: only free will, the law and good teaching, or God himself at work within us? On Marriage and Desire answers the charge that whoever teaches original sin condemns marriage. Newly translated from the Latin into plain modern English."
 
 ["augustine/writings-on-grace-4"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 427
 description = "Augustine's last four books on grace in his own Latin, the Benedictines' text typed from the printed page: On Grace and Free Will, On Rebuke and Grace, On the Predestination of the Saints, and On the Gift of Perseverance."
 paperback = false
 
 ["augustine/writings-on-grace-4/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 description = "Augustine's last four books on grace: On Grace and Free Will, On Rebuke and Grace, On the Predestination of the Saints, and On the Gift of Perseverance. Monks in Africa and Christians in Gaul were asking him hard questions. If God gives us even the will to do good, is our will still free? If perseverance is his gift, why rebuke anyone who falls? Does faith at least begin with us? He answers that to begin, to will and to hold on to the end are all gifts of God. Newly translated from the Latin into plain modern English."
 
 ["augustine/on-the-trinity-1"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 419
 description = "Books 1 to 8 of Augustine's On the Trinity in his own Latin: the Benedictines' text, typed from the printed page."
 paperback = false
 
 ["augustine/on-the-trinity-1/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 description = "How can the Father be God, the Son God, and the Holy Spirit God, and yet there be only one God? Augustine worked at this book for about twenty years. In the first eight of its fifteen books he begins with Scripture. The Son is equal to the Father, and is also less than he in the form of a servant. He was sent, and yet he was never absent. Then Augustine asks what we mean when we say one essence and three persons, and he ends by seeking God in truth, in goodness, and in love. Newly translated from the Latin into plain modern English."
 
 ["augustine/on-the-trinity-2"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 # a translated book (EDITION-RULES.md section 8): this is the Latin original, on the site and as a PDF, not printed
 year = 419
 description = "Books 9 to 15 of Augustine's On the Trinity in his own Latin: the Benedictines' text, typed from the printed page."
 paperback = false
 
 ["augustine/on-the-trinity-2/modern"]
+ready = { date = "2026-12-31", commit = "53719c80" }
 description = "We are made in the image of God. Then is there in us some likeness of the Trinity? In the last seven books of On the Trinity Augustine looks for it in the human mind: in the mind, its knowledge and its love; in memory, understanding, and will. He finds that the image is truest when the mind remembers, understands, and loves the God who made it, and that it is healed by faith in Christ. But he will not let us take the image for God himself. We see now through a mirror, in a riddle, and he ends with a prayer. Newly translated from the Latin into plain modern English."
 
 ["augustine/homilies-on-first-john"]
