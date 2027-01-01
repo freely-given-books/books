@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Supplement to N05154.tcp.xml (Christ the Great Example of Gospel Ministers, 1750, untouched): the three
+     earlier sermons of the volume, each in its own Evans-TCP transcription beside it (untouched too), appended
+     to the body by colophon's sources.add (<add src>). The edition sets the four in the order of their dates
+     (editorial.py LAYOUT). The 1750 sermon is the base file because it is the only one of the four whose own
+     printing has a free scan, so its keying slips can be corrected to the page here (<corrections>); colophon
+     applies corrections to the base file's text only. -->
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<add src="N04195.xml" xml:id="add-1743-watchman"><desc>The Great Concern of a Watchman for Souls (Boston: Green, Bushell, and Allen, for N. Procter, 1743), with the Charge given by Mr. Hopkins printed after it: Evans-TCP N04195, untouched.</desc></add>
+<add src="N04354.xml" xml:id="add-1744-excellency"><desc>The True Excellency of a Minister of the Gospel (Boston: Rogers and Fowle, for W. McAlpine, 1744): Evans-TCP N04354, untouched.</desc></add>
+<add src="N04634.xml" xml:id="add-1746-marriage"><desc>The Church's Marriage to Her Sons, and to Her God (Boston: S. Kneeland and T. Green, 1746): Evans-TCP N04634, untouched.</desc></add>
+</TEI>
