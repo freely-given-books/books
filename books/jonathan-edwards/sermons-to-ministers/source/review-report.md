@@ -2,12 +2,12 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 331 |
+| punctuation | 337 |
 | spacing | 249 |
 | emendation | 237 |
-| case | 192 |
-| spelling | 157 |
-| italic | 55 |
+| case | 201 |
+| spelling | 163 |
+| italic | 57 |
 | gap | 13 |
 | grammar | 1 |
 | note moved | 1 |
@@ -68,6 +68,7 @@
 - [watchman.typ] your selves → yourselves
 - [watchman.typ] Matth . → Matt
 - [watchman.typ] your selves → yourselves
+- [watchman.typ] 17 → 21
 - [watchman.typ] Matth → Matt 10
 - [watchman.typ] 10 . → 
 - [watchman.typ] . And chap → and ch
@@ -76,13 +77,15 @@
 - [watchman.typ] Matth . → Matt
 - [watchman.typ] where - withal → wherewithal
 - [watchman.typ] . Chap . → 
+- [watchman.typ] . 1 , → :
 - [watchman.typ] Store - house → storehouse
 - [watchman.typ] your selves → yourselves
 - [watchman.typ] your selves → yourselves
 - [watchman.typ] your selves → yourselves
 - [charge.typ note] , — → –
 - [charge.typ note] Isai . → Isa
-- [charge.typ note] Tit . → Titus
+- [charge.typ note] Tit → Titus 3:10
+- [charge.typ note] 3 . 10 → 
 - [charge.typ note] Thes . → Thess
 - [charge.typ] your self → yourself
 - [charge.typ] your self → yourself
@@ -109,9 +112,8 @@
 - [excellency.typ] Zech . → Zechariah
 - [excellency.typ] in kindled → enkindled
 - [excellency.typ] Matth . → Matt
-- [excellency.typ] Matth . → Matt
+- [excellency.typ] Matth → ,
 - [excellency.typ] Mat . → Matthew
-- [excellency.typ] . Says → says
 - [excellency.typ] Joh . → John
 - [excellency.typ] ver → v
 - [excellency.typ] thy self → thyself
@@ -128,7 +130,6 @@
 - [marriage.typ] ISA . Lxii . → Isa 62:
 - [marriage.typ] ad → all
 - [marriage.typ] Lam → Lamentations
-- [marriage.typ] . Spoken → spoken
 - [marriage.typ] Cant . → Song
 - [marriage.typ] . And → ;
 - [marriage.typ] Joh . → John
@@ -180,7 +181,6 @@
 - [marriage.typ] act . → Acts
 - [marriage.typ] act . → Acts
 - [marriage.typ] Isai . → Isaiah
-- [marriage.typ] . Where → where
 - [marriage.typ] her self → herself
 - [marriage.typ] Rev . → Revelation
 - [marriage.typ] ver → v
@@ -220,7 +220,6 @@
 - [example.typ] . v . → 5:
 - [example.typ] xxii → 22
 - [example.typ] Xx → 
-- [example.typ] . Namely → namely
 - [example.typ] it self → itself
 - [example.typ] Chap . Xv . → Chapter 15:
 - [example.typ] iii → 3
@@ -250,6 +249,7 @@
 - [example.typ] Xl → 
 - [example.typ] Act . X . → Acts 10:
 - [example.typ] iii → 3
+- [example.typ] Philip , ii . → Phil 2:
 - [example.typ] . I . → 1:
 - [example.typ] . Xii . → 12:
 - [example.typ] Isai . Liii . → Isa 53:
@@ -289,6 +289,7 @@
 - [watchman.typ] . → :
 - [watchman.typ] . → :
 - [watchman.typ] . → :
+- [watchman.typ] . → ,
 - [watchman.typ] . → 
 - [watchman.typ] . → :
 - [watchman.typ] , → 
@@ -307,6 +308,7 @@
 - [watchman.typ] . → :
 - [watchman.typ] . → 
 - [watchman.typ] . → :
+- [watchman.typ] ! → ?
 - [watchman.typ] . → 
 - [watchman.typ] . → :
 - [watchman.typ] . → :
@@ -334,7 +336,6 @@
 - [watchman.typ] . → 
 - [watchman.typ] . → :
 - [watchman.typ] . → 
-- [watchman.typ] . → :
 - [watchman.typ] . → :
 - [watchman.typ] & → and
 - [watchman.typ] . → 
@@ -361,7 +362,6 @@
 - [charge.typ note] . → :
 - [charge.typ note] . → :
 - [charge.typ note] . → 
-- [charge.typ note] . → :
 - [charge.typ note] . → :
 - [charge.typ note] . → :
 - [charge.typ note] . → 
@@ -403,8 +403,10 @@
 - [excellency.typ] . → 
 - [excellency.typ] . → :
 - [excellency.typ] . → :
+- [excellency.typ] . → Matt
 - [excellency.typ] . → :
 - [excellency.typ] . → :
+- [excellency.typ] . → ,
 - [excellency.typ] . → :
 - [excellency.typ] . → 
 - [excellency.typ] . → :
@@ -435,6 +437,7 @@
 - [marriage.typ] & → and
 - [marriage.typ] . → :
 - [marriage.typ] . → :
+- [marriage.typ] . → ,
 - [marriage.typ] . → 
 - [marriage.typ] . → :
 - [marriage.typ] . → :
@@ -533,6 +536,7 @@
 - [marriage.typ] . → :
 - [marriage.typ] . → 
 - [marriage.typ] . → :
+- [marriage.typ] . → ,
 - [marriage.typ] . → :
 - [marriage.typ] & → and
 - [marriage.typ] . → 
@@ -582,6 +586,7 @@
 - [example.typ] . → :
 - [example.typ] . → hew
 - [example.typ] . → 20:
+- [example.typ] . → ,
 - [example.typ] . → :
 - [example.typ] . → t
 - [example.typ] . → 10:
@@ -595,6 +600,7 @@
 - [example.typ] . → :
 - [example.typ] . → 
 - [example.typ] . → :
+- [example.typ] — → –
 - [example.typ] . → :
 - [example.typ] . → :
 - [example.typ] . → 
@@ -617,7 +623,7 @@
 
 - Spirit → spirit (×28)
 - christian → Christian (×17)
-- holy → Holy (×11)
+- holy → Holy (×10)
 - Co → co (×7)
 - Father → father (×7)
 - Messenger → messenger (×6)
@@ -655,6 +661,7 @@
 - Following → following
 - Friend → friend
 - GOD → God
+- He → he
 - His → his
 - IN → In
 - Ignis → ignis
@@ -669,13 +676,16 @@
 - Messengers → messengers
 - Minister → minister
 - Mount → mount
+- Namely → namely
 - Of → of
 - Ornaments → ornaments
 - Participation → participation
 - Prophet → prophet
 - Relation: → relation:
 - SAVIOR → Savior
+- Says → says
 - Shepherd → shepherd
+- Spoken → spoken
 - Stars → stars
 - Sun's → sun's
 - THAT → That
@@ -685,12 +695,18 @@
 - V → v
 - WE → We
 - When → when
+- Where → where
 - Wherein → wherein
 - Workman → workman
 - babylonish → Babylonish
+- even → Even
 - high → High
+- highest → Highest
+- if → If
 - most → Most
+- say → Say
 - then → Then
+- to → TO
 
 ## spelling
 
@@ -702,12 +718,13 @@
 - others → other's (×7)
 - disciple's → disciples' (×5)
 - mens → men's (×5)
-- shall → shalt (×4)
+- shall → shalt (×5)
 - travel → travail (×4)
 - least → lest (×3)
 - ministers → ministers' (×3)
 - saints → saints' (×3)
 - won't → wont (×3)
+- called → called, (×2)
 - loose → lose (×2)
 - 16 → 16th
 - 17 → 17th
@@ -728,6 +745,7 @@
 - fees → sees
 - fet → set
 - gods → God's
+- hands → hands,
 - has → hast
 - heaved → heaven
 - heaven → heavens
@@ -736,16 +754,18 @@
 - make → makes
 - me → me.
 - minister's → ministers'
+- ministers → minister
 - ministers → minister's
-- ministers → ministers.
 - ministres → ministers
 - morn → moon
+- nature → nature,
 - now → new
 - oar → ore
 - others → others'
 - owning → owing
 - render → tender
 - sat → set
+- sister → sister,
 - speaks → speak
 - then → their
 - thorow → thorough

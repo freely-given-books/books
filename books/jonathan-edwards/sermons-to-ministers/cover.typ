@@ -31,7 +31,7 @@
   let r = pts.rev().map(((w, y)) => (cx + w, foot - y))
   place(top + left, polygon(fill: fill, ..l, ..r))
 }
-#let shape(fill, ..c) = place(top + left, curve(fill: fill, ..c, curve.close()))
+#let shape(fill, ..c) = place(top + left, curve(fill: fill, ..c, curve.close(mode: "straight")))
 
 #let art = box(width: tw, height: th, {
   let bx = tw / 2 - 0.42in    // the basin's middle
