@@ -2,12 +2,13 @@
 
 | kind | count |
 | --- | --- |
-| case | 1373 |
-| punctuation | 970 |
-| spacing | 485 |
-| spelling | 477 |
-| emendation | 475 |
+| case | 1402 |
+| punctuation | 988 |
+| spelling | 507 |
+| spacing | 494 |
+| emendation | 490 |
 | italic | 218 |
+| level | 183 |
 | gap | 3 |
 | skipped | 2 |
 
@@ -25,6 +26,7 @@
 ## emendation
 
 - [preface.typ] my self → myself
+- [preface.typ] some body → somebody
 - [preface.typ] my self → myself
 - [preface.typ] where - ever → wherever
 - [preface.typ] my self → myself
@@ -40,6 +42,7 @@
 - [part-1.typ] . And → and
 - [part-1.typ] Tim . → Timothy
 - [part-1.typ] . The → the
+- [part-1.typ] no body → nobody
 - [part-1.typ] it self → itself
 - [part-1.typ] it self → itself
 - [part-1.typ] my self → myself
@@ -300,17 +303,23 @@
 - [part-4.typ] it self → itself
 - [part-4.typ] it self → itself
 - [part-4.typ] Psal . → Ps
+- [part-4.typ] no body → nobody
+- [part-4.typ] first born Son → firstborn son
 - [part-4.typ] over - born → overborne
 - [part-4.typ] it self → itself
 - [part-4.typ] Psal . → Ps
 - [part-4.typ] it self → itself
+- [part-4.typ] Chap . → 
 - [part-4.typ] it self → itself
+- [part-4.typ] no body → nobody
 - [part-4.typ] over - whelmed → overwhelmed
 - [part-4.typ] over - throw → overthrow
+- [part-4.typ] no body → nobody
 - [part-4.typ] arch - angel → archangel
 - [part-4.typ] Eph . → Ephesians
 - [part-4.typ] it self → itself
 - [part-4.typ] it self → itself
+- [part-4.typ] where with → wherewith
 - [part-4.typ] out - cries → outcries
 - [part-4.typ] Psal . → Ps
 - [part-4.typ] Psal . → Ps
@@ -322,13 +331,17 @@
 - [part-4.typ] Pet . → Peter
 - [part-4.typ] it self → itself
 - [part-4.typ] it self → itself
+- [part-4.typ] any → 
 - [part-4.typ] Jam . → James
+- [part-4.typ] every body → everybody
+- [part-4.typ] every body → everybody
 - [part-4.typ] some - body → somebody
 - [part-4.typ] Psal . → Ps
 - [part-4.typ] our selves → ourselves
 - [part-4.typ] our selves → ourselves
 - [part-4.typ] your selves → yourselves
 - [part-4.typ] Tim . → Timothy
+- [part-4.typ] here after → hereafter
 - [part-4.typ] . Is → is
 - [part-4.typ] it self → itself
 - [part-4.typ] act . → Acts
@@ -354,12 +367,15 @@
 - [part-4.typ] . To → to
 - [part-4.typ] it self → itself
 - [part-4.typ] it self → itself
+- [part-4.typ] any body → anybody
 - [part-4.typ] our selves → ourselves
+- [part-4.typ] some body → somebody
 - [part-4.typ] it self → itself
 - [part-4.typ] but → 
 - [part-4.typ] our selves → ourselves
 - [part-4.typ] Rom . → Romans
 - [part-4.typ] . Mentions → mentions
+- [part-4.typ] country men → countrymen
 - [part-4.typ] insomuch → inso much
 - [part-4.typ] over - much → overmuch
 - [part-4.typ] out - pouring → outpouring
@@ -382,6 +398,7 @@
 - [part-4.typ] now - a - days → nowadays
 - [part-4.typ] it self → itself
 - [part-4.typ] it self → itself
+- [part-4.typ] no body → nobody
 - [part-4.typ] it self → itself
 - [part-4.typ] it self → itself
 - [part-4.typ] Mat . → Matthew
@@ -403,6 +420,7 @@
 - [part-5.typ] Psal . → Ps
 - [part-5.typ] Psal . → Ps
 - [part-5.typ] . And Matth . → and Matt
+- [part-5.typ] 9 → 5
 - [part-5.typ] Philip . → Phil
 - [part-5.typ] our selves → ourselves
 - [part-5.typ] Eccles . → Eccl
@@ -433,64 +451,62 @@
 - [part-5.typ] out - pouring → outpouring
 - [part-5.typ] out - pouring → outpouring
 - [part-5.typ] Deut . → Deuteronomy
-- [part-5.typ] . But → but
 - [part-5.typ] out - pouring → outpouring
 - [part-5.typ] Jer . → Jeremiah
 - [part-5.typ] our selves → ourselves
 - [part-5.typ] our selves → ourselves
 - [part-5.typ] our selves → ourselves
 - [part-5.typ] our selves → ourselves
-- [part-5.typ] cold & heartless → coldandheartless
-- [part-5.typ] & only → andonly
+- [part-5.typ] no body → nobody
 - [part-5.typ] i → 
 - [part-5.typ] Lay - men → laymen
 - [part-5.typ] Sam . → Samuel
-- [part-5.typ] continuance & increase → continuanceandincrease
-- [part-5.typ] & greater → andgreater
 - [part-5.typ] out - pourings → outpourings
 - [part-5.typ] Ezek . → Ezekiel
-- [part-5.typ] grace & supplication → graceandsupplication
 - [part-5.typ] Isa . → Isaiah
 - [part-5.typ] out - pouring → outpouring
 - [part-5.typ] act . → Acts
 - [part-5.typ] Luk . → Luke
+- [part-5.typ] 12 → 
+- [part-5.typ] chap → 12th chap
 - [part-5.typ] our selves & → ourselves and
 - [part-5.typ] our selves → ourselves
 - [part-5.typ] out - pourings → outpourings
 - [part-5.typ] Matth . → Matt
 - [part-5.typ] . At → at
-- [part-5.typ] & 6 → and6
-- [part-5.typ] & frequently → andfrequently
+- [part-5.typ] 5 . & 6 . v . Of → 5th and 6th verses of
 - [part-5.typ] our selves → ourselves
 - [part-5.typ] supper - time → suppertime
 - [part-5.typ] Mat . → Matt
 - [part-5.typ] old - → Old
 - [part-5.typ] Isa . → Isaiah
+- [part-5.typ] 12 → 12 to 18
+- [part-5.typ] to the 18 . And → and
 - [part-5.typ] . And → and
 - [part-5.typ] . And → and
-- [part-5.typ] . Ten → ten
-- [part-5.typ] . Seven → seven
-- [part-5.typ] . Four → four
 - [part-5.typ] ver → v
 - [part-5.typ] Mat . → Matt
-- [part-5.typ] Jam . → James
-- [part-5.typ] . From → from
+- [part-5.typ] Jam → James 2 from v
+- [part-5.typ] 2 . From → 
+- [part-5.typ] ver . To → to
 - [part-5.typ] 2d → 
 - [part-5.typ] chap → 2
 - [part-5.typ] ver → 
 - [part-5.typ] our selves → ourselves
 - [part-5.typ] Luk . → Luke
-- [part-5.typ] . The → the
 - [part-5.typ] Ver . → Verses
+- [part-5.typ] all → 
+- [part-5.typ] 58 chap . Of → 58th chapter of
 - [part-5.typ] . 7th v . → :7,
 - [part-5.typ] thy self → thyself
 - [part-5.typ] Rear - ward → rearward
 - [part-5.typ] noon - day → noonday
 - [part-5.typ] Psal . → Psalm
+- [part-5.typ] Ver . → ,
 - [part-5.typ] Joh . → John
 - [part-5.typ] re - taken → retaken
 - [part-5.typ] Gen . → Genesis
-- [part-5.typ] . And → and
+- [part-5.typ] . And → ,
 - [part-5.typ] Luk . → Luke
 - [part-5.typ] Mat . → Matt
 - [part-5.typ] Act . → Acts
@@ -1245,6 +1261,7 @@
 - [part-5.typ] . → 
 - [part-5.typ] . → :
 - [part-5.typ] & → and
+- [part-5.typ] . → ,
 - [part-5.typ] . → 
 - [part-5.typ] . → :
 - [part-5.typ] . → :
@@ -1268,8 +1285,11 @@
 - [part-5.typ] . → 
 - [part-5.typ] . → :
 - [part-5.typ] . → :
+- [part-5.typ] . → ;
 - [part-5.typ] & → and
 - [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
 - [part-5.typ] & → and
 - [part-5.typ] & → and
 - [part-5.typ] & → and
@@ -1347,7 +1367,10 @@
 - [part-5.typ] & → and
 - [part-5.typ] & → and
 - [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
 - [part-5.typ] . → :
+- [part-5.typ] & → and
 - [part-5.typ] . → 
 - [part-5.typ] . → :
 - [part-5.typ] & → and
@@ -1360,6 +1383,8 @@
 - [part-5.typ] . → :
 - [part-5.typ] & → and
 - [part-5.typ] & → and
+- [part-5.typ] . → ter
+- [part-5.typ] . → elation,
 - [part-5.typ] & → and
 - [part-5.typ] & → and
 - [part-5.typ] & → and
@@ -1399,28 +1424,36 @@
 - [part-5.typ] & → and
 - [part-5.typ] & → and
 - [part-5.typ] . → 
+- [part-5.typ] . → th
+- [part-5.typ] . → ter
+- [part-5.typ] . → thew
 - [part-5.typ] & → and
-- [part-5.typ] & → and
-- [part-5.typ] & → and
-- [part-5.typ] & → and
-- [part-5.typ] . → :
-- [part-5.typ] . → :
 - [part-5.typ] & → and
 - [part-5.typ] & → and
 - [part-5.typ] & → and
 - [part-5.typ] & → and
 - [part-5.typ] . → :
 - [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] — → ,
 - [part-5.typ] . → 
 - [part-5.typ] . → :
 - [part-5.typ] . → 
 - [part-5.typ] . → :
 - [part-5.typ] . → 
+- [part-5.typ] . → ,
 - [part-5.typ] . → 
+- [part-5.typ] . → ,
 - [part-5.typ] & → and
 - [part-5.typ] . → t
 - [part-5.typ] . → :
 - [part-5.typ] . → 
+- [part-5.typ] . → ,
 - [part-5.typ] . → 
 - [part-5.typ] . → :
 - [part-5.typ] & → and
@@ -1441,6 +1474,7 @@
 - [part-5.typ] . → 
 - [part-5.typ] . → :
 - [part-5.typ] . → :
+- [part-5.typ] . → ,
 - [part-5.typ] & → and
 - [part-5.typ] - → 
 - [part-5.typ] & → and
@@ -1476,38 +1510,42 @@
 ## case
 
 - GOD → God (×822)
-- CHRIST → Christ (×190)
+- CHRIST → Christ (×189)
 - Spirit → spirit (×56)
 - LORD → Lord (×26)
 - JESUS → Jesus (×24)
-- And → and (×22)
+- And → and (×21)
+- holy → Holy (×18)
 - Acts → acts (×17)
-- holy → Holy (×17)
 - King → king (×15)
 - That → that (×12)
-- Of → of (×10)
+- Of → of (×8)
 - Lay → lay (×7)
 - A → a (×6)
+- master → Master (×6)
+- Father → father (×5)
 - SPIRIT → Spirit (×5)
+- The → the (×5)
 - sun → Sun (×5)
 - Co → co (×4)
+- Lamb → lamb (×4)
 - New → new (×4)
+- Son → son (×4)
 - Subtlety → subtlety (×4)
-- The → the (×4)
 - Which → which (×4)
 - As → as (×3)
 - By → by (×3)
-- Lamb → lamb (×3)
 - Lord → lord (×3)
 - SAVIOR → Savior (×3)
-- Son → son (×3)
-- To → to (×3)
 - Whether → whether (×3)
+- fulfilling → Fulfilling (×3)
 - Are → are (×2)
 - Ark's → ark's (×2)
 - Colonies → colonies (×2)
 - Core → core (×2)
+- God → god (×2)
 - I → i (×2)
+- In → in (×2)
 - JEHOVAH → Jehovah (×2)
 - Let → let (×2)
 - Murderers → murderers (×2)
@@ -1516,39 +1554,45 @@
 - Sake → sake (×2)
 - Skins → skins (×2)
 - Stiff → stiff (×2)
+- Their → their (×2)
+- To → to (×2)
 - Vapors → vapors (×2)
 - With → with (×2)
 - am → AM (×2)
-- fulfilling → Fulfilling (×2)
 - high → High (×2)
-- master → Master (×2)
 - most → Most (×2)
 - old → Old (×2)
 - Acting → acting
 - An → an
 - Array → array
+- Ax → ax
+- But → but
 - COMFORTER → Comforter
 - Ch → ch
 - Changers → changers
+- Chap → chap
 - Chosen → chosen
 - Demonstration → demonstration
+- Divine → divine
 - Earthly → earthly
 - Eternal → eternal
 - Example → example
-- Father → father
 - Father's → father's
+- Four → four
 - Gentleman → gentleman
 - Glorious → glorious
-- God → god
 - Hard → hard
 - He → he
+- His → his
 - Hounds → hounds
+- Human → human
 - Illustration → illustration
 - Imprecation → imprecation
-- In → in
+- Irr → irr
 - It → it
 - Lift → lift
 - Long → long
+- Lords → lords
 - Mann → mann
 - Mocking → mocking
 - Moth → moth
@@ -1560,19 +1604,27 @@
 - Public → public
 - Redem → redem
 - Rest → rest
+- Seven → seven
 - Shittah → shittah
 - Shittim → shittim
 - Spitting → spitting
-- Their → their
+- Supplications → supplications
+- Ten → ten
+- They → they
 - Those → those
 - Throughout → throughout
 - Vigor → vigor
+- Vipe → vipe
 - When → when
 - Who → who
 - Woman → woman
+- Worldly → worldly
 - but → But
 - highest → Highest
+- lot → Lot
 - mark → Mark
+- martha → Martha
+- one → One
 - red → Red
 - sea → Sea
 - that → THAT
@@ -1585,46 +1637,61 @@
 - 'Tis → ’Tis (×58)
 - 'till → ’till (×40)
 - chap → ch (×12)
-- persons → persons' (×8)
+- persons → persons' (×11)
+- others → others' (×9)
 - apostles → apostles' (×7)
 - churches → church's (×7)
 - it's → its (×7)
-- others → others' (×4)
 - v → vv (×4)
 - apostles → apostle's (×3)
 - won't → wont (×3)
 - Christ’s → Christ's (×2)
 - Psal → Ps (×2)
 - goats → goats' (×2)
+- least → lest (×2)
 - others → other's (×2)
 - prophecy → prophesy (×2)
 - saints → saints' (×2)
 - set → sit (×2)
 - sinners → sinners' (×2)
+- strait → straight (×2)
 - tho'ts → thoughts (×2)
 - 'Till → ’Till
 - 'waked → waked
+- 25 → 25th
+- 90 → 90th
+- CHRIST → Christ's
+- Christians → Christians'
 - Chron → Chr
 - Chron → Chronicles
+- Cromwel → Cromwell
 - Isai → Isa
+- Isai → Isaiah
 - It's → Its
 - Jess → Jesse
 - Joshua → Josh
 - King → Kg
 - Levit → Lev
+- Matth → Matthew
 - Melchizedeck's → Melchizedek's
 - Nehem → Neh
 - Numb → Numbers
 - abundently → abundantly
+- all → al
 - asses → ass's
 - badgers → badgers'
+- bare → bear
 - behoves → behooves
+- body → anybody
 - born → borne
 - bring → brings
 - burn't → burnt
 - come → came
+- concerns → concern
 - crys → cries
+- dont → don't
 - down → down,
+- enemies → enemies'
 - fathers → teachers
 - gate → gait
 - habitual → habitable
@@ -1632,20 +1699,25 @@
 - hearers → hearers'
 - her's → hers
 - humane → human
-- least → lest
 - loose → lose
 - marvellously → marvelously
 - ministers → ministers'
 - opposes → oppresses
+- originally → originaly
 - parents → parents'
 - peoples → people's
+- persecution → persecution.
 - person's → persons'
 - prescribed → subscribed
 - princes → prince's
 - prophesyed → prophesied
 - r → er
 - rams → rams'
+- regardlesness → regardlessness
 - rotenness → rottenness
+- saints → saint's
+- sinᵉ → sine
+- so → also
 - souls → souls'
 - tend → tends
 - then → than
