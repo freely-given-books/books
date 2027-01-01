@@ -1,5 +1,5 @@
 {
-  "release": "2026.12.29",
+  "release": "2026.12.31",
   "colophon": "0.95.0",
   "books": [
     {
@@ -629,6 +629,419 @@
       ]
     },
     {
+      "book": "augustine/confessions",
+      "unit": "augustine/confessions",
+      "edition": "classic",
+      "folder": "confessions",
+      "title": "Confessions",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Augustine's Confessions, all thirteen books, with our own English translation: the Latin of Knöll's critical edition (Vienna, 1896), typed from the printed page, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "augustine/confessions/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/confessiones-1896.thml.xml",
+          "description": "Our transcription (CC0) of Confessionum libri tredecim, ed. P. Knöll, CSEL 33 (Vienna, 1896), corrected from the manuscripts he reports. Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/corpusscriptoru11wiengoog",
+          "sha256": "be4609d1c4c4dcaa88e7891533daf0684afa380db136ab0077d782b3deb00783"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "J. Gibb and W. Montgomery, The Confessions of Augustine (Cambridge, 1908): the check on Knöll's use of the manuscripts"
+        },
+        {
+          "description": "A second copy of Knöll's edition, read by machine and compared word by word",
+          "url": "https://archive.org/details/corpusscriptorum0033unse"
+        }
+      ],
+      "coverage": {
+        "words": 79592,
+        "form": 8,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 8,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "confessions-v1.epub",
+          "bytes": 1219295,
+          "sha256": "6092b96d5fd29b1bc3923bc2c1ad8e795c2bca84159873050e6f81b96516e1c9"
+        },
+        {
+          "name": "confessions-v1.pdf",
+          "bytes": 1647053,
+          "sha256": "8155e41a9e071b502270cc3227305029b00a7f16123589aaeae6b222034adea3",
+          "print": {
+            "pages": 313,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "confessions-v1-cover-front.png",
+          "bytes": 799145,
+          "sha256": "ce142413ced263d67cadd1ce37e939800fef47676f01a77d158f720bf469c1d2"
+        },
+        {
+          "name": "confessions-v1-cover.pdf",
+          "bytes": 8686387,
+          "sha256": "2d9f28e5af8a3c3928fa0a9cc6029a4a7256954609fe3c12e65f766d6f1d7cb0",
+          "wrap": {
+            "spine": 0.765,
+            "color": "#c7ada1",
+            "back": "confessions-v1-cover-back.webp",
+            "spine_image": "confessions-v1-cover-spine.webp",
+            "front": "confessions-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "confessions-v1-reader.html",
+          "bytes": 1895161,
+          "sha256": "205c889ec293f760740901ad7bca03c9d9ebe4e53a2ce00e69b64b4cf7329047"
+        },
+        {
+          "name": "confessions-v1-compare.html",
+          "bytes": 1144861,
+          "sha256": "5ff8b4b6e6dccc504d7aa99d02f7338ec4055bee64facac15ec8f32e7bc0f389"
+        },
+        {
+          "name": "confessions-v1-parallel.html",
+          "bytes": 1293346,
+          "sha256": "797b81237f5ef89153446de98119c1d2003ea49afebd2be1ec4205127d4be5ca"
+        },
+        {
+          "name": "confessions-v1-cover-back.webp",
+          "bytes": 10856,
+          "sha256": "7a7d235a876c91a5c5f3a820ad794fe254baa79bc3ff128c100fbf44f88ddc2a"
+        },
+        {
+          "name": "confessions-v1-cover-spine.webp",
+          "bytes": 7326,
+          "sha256": "5c98dd338d257d159f5cd796ec57f28b59b3cb66889475913f45a4f8b5273d58"
+        },
+        {
+          "name": "confessions-v1-cover-front.webp",
+          "bytes": 169424,
+          "sha256": "c5bfae85a58ee0d214daaf66ebddc13e77e0bf0ec5ce8f1889d90c81f78cec1b"
+        }
+      ]
+    },
+    {
+      "book": "augustine/confessions",
+      "unit": "augustine/confessions/modern",
+      "edition": "modern",
+      "folder": "confessions",
+      "title": "Confessions (Modern English)",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Augustine's Confessions, all thirteen books, made from the Latin of Knöll's critical edition (Vienna, 1896) and checked against it section by section, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "augustine/confessions/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (augustine/confessions/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "confessions-v1-modern.epub",
+          "bytes": 1280511,
+          "sha256": "0d9f73c93fb41cc1030beb0b07c321e6b178da21f77b9bfc8dee78de02d3a14c"
+        },
+        {
+          "name": "confessions-v1-modern.pdf",
+          "bytes": 3708634,
+          "sha256": "7ef17fb7fcc205ca471fc2bbd818e396e4e05ff7de15efa48f5e6e7f9eaf88c4",
+          "print": {
+            "pages": 406,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "confessions-v1-cover-modern-front.png",
+          "bytes": 802201,
+          "sha256": "d668f4c1dcceb2108e5fc2ba05f46def122de4ca8732e38571d874d4c8ab747b"
+        },
+        {
+          "name": "confessions-v1-cover-modern.pdf",
+          "bytes": 8690186,
+          "sha256": "c38a9700309ba277b8a5f3c47848c08e4fd9e71722a9504fd546540e8180c52f",
+          "wrap": {
+            "spine": 0.974,
+            "color": "#c8afa2",
+            "back": "confessions-v1-cover-modern-back.webp",
+            "spine_image": "confessions-v1-cover-modern-spine.webp",
+            "front": "confessions-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "confessions-v1-modern-reader.html",
+          "bytes": 2244632,
+          "sha256": "ba1c483f1b4756d0c568df312f2e18f06205d5458dbc1c91950f201c33592f53"
+        },
+        {
+          "name": "confessions-v1-cover-modern-back.webp",
+          "bytes": 17784,
+          "sha256": "ef8374b3eb58623881c75825c8e7fda8d2d66e37b8c948f4490b5f396c099419"
+        },
+        {
+          "name": "confessions-v1-cover-modern-spine.webp",
+          "bytes": 7494,
+          "sha256": "44fbad10ce575880ca7ecfa58deb55249430d031a4649d52412aa68f1e33dbda"
+        },
+        {
+          "name": "confessions-v1-cover-modern-front.webp",
+          "bytes": 170756,
+          "sha256": "6728ba43c4dc710f17aa6e57b402af8b9647c6858153dc80075662d73ce30595"
+        }
+      ]
+    },
+    {
+      "book": "augustine/enchiridion-and-other-books-on-the-faith",
+      "unit": "augustine/enchiridion-and-other-books-on-the-faith",
+      "edition": "classic",
+      "folder": "enchiridion-and-other-books-on-the-faith",
+      "title": "The Enchiridion and Other Books on the Faith",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Six works in which Augustine teaches the faith simply, the Enchiridion first, with our own English translation: the Latin typed from the best public-domain editions, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "augustine/enchiridion-and-other-books-on-the-faith/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/enchiridion-and-other-books.thml.xml",
+          "description": "Our transcription (CC0) of six works of Augustine on the faith (Krabinger, 1861; Patrologia Latina 40, 1845; CSEL 25, 1, 1891, and 41, 1900). Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/saureliiaugusti01augugoog",
+          "sha256": "391a8732486ea7f4cfc342cc530d4ee6a9c99d9bf37d24887ec4e8de7db0227e"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The Benedictines' text in Migne, Patrologia Latina 40 (Paris, 1845), compared word by word, and the source of the chapter and section numbers",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_40"
+        }
+      ],
+      "coverage": {
+        "words": 60582,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-cover-front.png",
+          "bytes": 688859,
+          "sha256": "498db401e7ffd4ba560ed2c7d6ad7f28db6ac0860a60589842d59adc927068bb"
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-cover.pdf",
+          "bytes": 11272615,
+          "sha256": "4205605b0956ba09b86337039b5730df60eeea536e80a6b5b214e4c2b1509375",
+          "wrap": {
+            "spine": 0.603,
+            "color": "#c8afa2",
+            "back": "enchiridion-and-other-books-on-the-faith-v1-cover-back.webp",
+            "spine_image": "enchiridion-and-other-books-on-the-faith-v1-cover-spine.webp",
+            "front": "enchiridion-and-other-books-on-the-faith-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1.epub",
+          "bytes": 1055655,
+          "sha256": "8fa0a007a721dea3ccd0219e8b169d1a6383e29f457cb910d8a4eed06e06477b"
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1.pdf",
+          "bytes": 1368145,
+          "sha256": "2017b74ece84993e91cbd66ad9a15290c88c3cd7bacfcc2abbed5c05ccfa6f11",
+          "print": {
+            "pages": 241,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-reader.html",
+          "bytes": 1633597,
+          "sha256": "742191137f12cb5e03017f271303c4987dd3d53bb28e8fc211c6b54f3a6fa3b6"
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-compare.html",
+          "bytes": 887966,
+          "sha256": "7fca87fa0039a4eb022414273ed0745b3bf3bfb0191fab6d8189864a5f0d5082"
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-parallel.html",
+          "bytes": 991563,
+          "sha256": "dd930b4e140904012b116b3f4727c18c9484fc3c6632545b986c4a07bb79dc1e"
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-cover-back.webp",
+          "bytes": 12510,
+          "sha256": "e3a0d302af2717be85debb037e81445d3a8065934307fc9648811759b222e7c4"
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-cover-spine.webp",
+          "bytes": 5870,
+          "sha256": "99265e840636d4dfa4dc508ea13e7ca095838e52f34e1e27594c16fbad7654ae"
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-cover-front.webp",
+          "bytes": 162272,
+          "sha256": "ca84ce9e552dcab657bf28bf8726923d568aebe4892b3188085a24c417684ff4"
+        }
+      ]
+    },
+    {
+      "book": "augustine/enchiridion-and-other-books-on-the-faith",
+      "unit": "augustine/enchiridion-and-other-books-on-the-faith/modern",
+      "edition": "modern",
+      "folder": "enchiridion-and-other-books-on-the-faith",
+      "title": "The Enchiridion and Other Books on the Faith (Modern English)",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of six works in which Augustine teaches the faith simply, the Enchiridion first, made from the Latin of the best public-domain editions and checked against it section by section, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "augustine/enchiridion-and-other-books-on-the-faith/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (augustine/enchiridion-and-other-books-on-the-faith/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-cover-modern-front.png",
+          "bytes": 691365,
+          "sha256": "43fd3fece347f7e1a421a0063caf42170d348c3ac65f7d4de1e9cc98f5c1cadc"
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-cover-modern.pdf",
+          "bytes": 11273210,
+          "sha256": "c6a193a478db1ba2fe5921412ba92ca6a69de3d0ee976540c4338013b7a0e947",
+          "wrap": {
+            "spine": 0.747,
+            "color": "#c5aca0",
+            "back": "enchiridion-and-other-books-on-the-faith-v1-cover-modern-back.webp",
+            "spine_image": "enchiridion-and-other-books-on-the-faith-v1-cover-modern-spine.webp",
+            "front": "enchiridion-and-other-books-on-the-faith-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-modern.epub",
+          "bytes": 1098464,
+          "sha256": "dff8a64550bab5905ab158f4019188337e0780cc36490a9990e064ebe4b8f451"
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-modern.pdf",
+          "bytes": 2625488,
+          "sha256": "a0060e2163c25a4e713af0a33d10cb00f3430afdf6607b00a3f94b94750c9e60",
+          "print": {
+            "pages": 305,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-modern-reader.html",
+          "bytes": 1876517,
+          "sha256": "f813d5e0127552d2fd9010cd9fe3a65db0b860d7e184a66c1b869fde600b4edb"
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-cover-modern-back.webp",
+          "bytes": 12370,
+          "sha256": "766df7f46243e23f836bebacc67d6e06fb0d5948549b816430be64255109973f"
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-cover-modern-spine.webp",
+          "bytes": 7658,
+          "sha256": "256c0f713a1f015a18eab2a104cc60da082e09c223b041a1e461bdab3c792fbb"
+        },
+        {
+          "name": "enchiridion-and-other-books-on-the-faith-v1-cover-modern-front.webp",
+          "bytes": 164030,
+          "sha256": "b15d30c007a35804ec573de9d88c59b336b9c42886b57445518245d4eb1a8d6c"
+        }
+      ]
+    },
+    {
       "book": "augustine/homilies-on-first-john",
       "unit": "augustine/homilies-on-first-john",
       "edition": "classic",
@@ -1039,6 +1452,1850 @@
       ]
     },
     {
+      "book": "augustine/on-christian-doctrine",
+      "unit": "augustine/on-christian-doctrine",
+      "edition": "classic",
+      "folder": "on-christian-doctrine",
+      "title": "On Christian Doctrine",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Augustine's four books On Christian Doctrine, with our own English translation: the Benedictines' Latin, typed from the printed page, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "augustine/on-christian-doctrine/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/de-doctrina-christiana-1845.thml.xml",
+          "description": "Our transcription (CC0) of De doctrina christiana, Patrologia Latina 34 (Paris, 1845). Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_34",
+          "sha256": "8fab10137c398e248c17be3f16e67f48c55475990d7d2f4b3ba068fb0bbf6ca9"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "Other machine readings of the same volume, compared word by word"
+        }
+      ],
+      "coverage": {
+        "words": 40599,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-christian-doctrine-v1-cover-front.png",
+          "bytes": 595739,
+          "sha256": "271f253f85ea8cc20e29a8e16703a6121027de0bb551d3bde0dbc4e851762209"
+        },
+        {
+          "name": "on-christian-doctrine-v1-cover.pdf",
+          "bytes": 8956191,
+          "sha256": "f3d6f5774c928e774cdcc5d73550085fdd4c137ce2b453f54a71ec50132324d0",
+          "wrap": {
+            "spine": 0.438,
+            "color": "#c8b0a4",
+            "back": "on-christian-doctrine-v1-cover-back.webp",
+            "spine_image": "on-christian-doctrine-v1-cover-spine.webp",
+            "front": "on-christian-doctrine-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "on-christian-doctrine-v1.epub",
+          "bytes": 912480,
+          "sha256": "991b5c01183f3fbfab919ea5c066cfac5ab97f65f8eec91f89b0e3afd9946a28"
+        },
+        {
+          "name": "on-christian-doctrine-v1.pdf",
+          "bytes": 1004043,
+          "sha256": "628a1bf9e7268b287d81e03dffb712db2ebbc9f6094fa6975e01d2fe4ae4d822",
+          "print": {
+            "pages": 168,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-christian-doctrine-v1-reader.html",
+          "bytes": 1376685,
+          "sha256": "fc06d339d428bfc9f18b511e059babb75741f75483f811946554372b56385043"
+        },
+        {
+          "name": "on-christian-doctrine-v1-compare.html",
+          "bytes": 624988,
+          "sha256": "d5383dba908c3f1d742ec75a4ffca81f7e1d5d44d72dd0afb4d34fe475f23d0d"
+        },
+        {
+          "name": "on-christian-doctrine-v1-parallel.html",
+          "bytes": 696174,
+          "sha256": "b613ba53d5dbe94c0fb2c20776fb9b0cf65043a7e3e7c48327e4fd015f070e1b"
+        },
+        {
+          "name": "on-christian-doctrine-v1-cover-back.webp",
+          "bytes": 18834,
+          "sha256": "d927a8e3c6f01cd23bb6ad7d044f2e59b4e94185182bd00ebef99e69464aba2b"
+        },
+        {
+          "name": "on-christian-doctrine-v1-cover-spine.webp",
+          "bytes": 4822,
+          "sha256": "7be0b93af78e99b2293cd13ddfa3760035f1ae6a0f8e39e7d135789335139e68"
+        },
+        {
+          "name": "on-christian-doctrine-v1-cover-front.webp",
+          "bytes": 129822,
+          "sha256": "403139d24d7b3992e48c5ba50d8c2ab4c02dcf21505cfff15a73f0f10193fb14"
+        }
+      ]
+    },
+    {
+      "book": "augustine/on-christian-doctrine",
+      "unit": "augustine/on-christian-doctrine/modern",
+      "edition": "modern",
+      "folder": "on-christian-doctrine",
+      "title": "On Christian Doctrine (Modern English)",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Augustine's four books On Christian Doctrine, made from the Benedictines' Latin and checked against it section by section, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "augustine/on-christian-doctrine/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (augustine/on-christian-doctrine/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-christian-doctrine-v1-cover-modern-front.png",
+          "bytes": 598064,
+          "sha256": "74a4d68a1f2ccf5c5401cd614fd36f9adbae7c88909e58f8efc1443815e4c9c6"
+        },
+        {
+          "name": "on-christian-doctrine-v1-cover-modern.pdf",
+          "bytes": 8984779,
+          "sha256": "65d318976fab7b767d74a10b26966c3a303582339f64d09a4eddaf89bda17bd2",
+          "wrap": {
+            "spine": 0.535,
+            "color": "#c8afa3",
+            "back": "on-christian-doctrine-v1-cover-modern-back.webp",
+            "spine_image": "on-christian-doctrine-v1-cover-modern-spine.webp",
+            "front": "on-christian-doctrine-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "on-christian-doctrine-v1-modern.epub",
+          "bytes": 941082,
+          "sha256": "5f94a31207d03acfb1e2469908cb3274514e14d65c7dd0aa551664660b51a951"
+        },
+        {
+          "name": "on-christian-doctrine-v1-modern.pdf",
+          "bytes": 1802444,
+          "sha256": "69b317e65a72e549e5cb70233e436e226ac40f0ef8eafcacdc8c87a7c35ce2a1",
+          "print": {
+            "pages": 211,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-christian-doctrine-v1-modern-reader.html",
+          "bytes": 1533969,
+          "sha256": "fac44b9ead8a27731554af0b6cfbb294f6a7c09690e3ca9ea6faa0d9351228d3"
+        },
+        {
+          "name": "on-christian-doctrine-v1-cover-modern-back.webp",
+          "bytes": 21608,
+          "sha256": "6f206d1592cb5314230f736a451e6df9e6c27d9094633d6ed14b65d55f175046"
+        },
+        {
+          "name": "on-christian-doctrine-v1-cover-modern-spine.webp",
+          "bytes": 5682,
+          "sha256": "d7073a2c175c1268c0c5a30be597fdd85abe95754bfadb0a6285bf25b082487b"
+        },
+        {
+          "name": "on-christian-doctrine-v1-cover-modern-front.webp",
+          "bytes": 130912,
+          "sha256": "f026cabd18bd1a370057454ab7e72a7ada70acd6563a97012dfbd4c8b41f8ee9"
+        }
+      ]
+    },
+    {
+      "book": "augustine/on-lying-and-other-books",
+      "unit": "augustine/on-lying-and-other-books",
+      "edition": "classic",
+      "folder": "on-lying-and-other-books",
+      "title": "On Lying and Other Books on the Christian Life",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Augustine's works on lying, manual work, patience and care for the dead, with our own English translation: the Latin of the Vienna critical edition (1900), typed from the printed page, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "augustine/on-lying-and-other-books/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/de-mendacio-et-alia-1900.thml.xml",
+          "description": "Our transcription (CC0) of De mendacio, Contra mendacium, De opere monachorum, De patientia and De cura pro mortuis gerenda, ed. Zycha, CSEL 41 (Vienna, 1900). Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/sanctiavreliavg01zychgoog",
+          "sha256": "c16998845b7578fb5bbcae042149f5b976b0d0b1fe5fe1b7879e1aef5510457f"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The Benedictines' text in Migne, Patrologia Latina 40 (Paris, 1845), compared by machine word by word",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_40"
+        }
+      ],
+      "coverage": {
+        "words": 48671,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-lying-and-other-books-v1-cover-front.png",
+          "bytes": 454289,
+          "sha256": "b4687a2d60dff81fbe9d15bc4fd98b9830db42b7fca6290cc27b1aefc273be5c"
+        },
+        {
+          "name": "on-lying-and-other-books-v1-cover.pdf",
+          "bytes": 2198619,
+          "sha256": "9633c56b67f76f7481ea9b38a2f7a461c3ab7a6e8bdd735430dec84daa2abcdb",
+          "wrap": {
+            "spine": 0.51,
+            "color": "#c8afa3",
+            "back": "on-lying-and-other-books-v1-cover-back.webp",
+            "spine_image": "on-lying-and-other-books-v1-cover-spine.webp",
+            "front": "on-lying-and-other-books-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "on-lying-and-other-books-v1.epub",
+          "bytes": 787346,
+          "sha256": "03e133b8fecf80110d12f4676c015a87ff11db82999397677cb67aa47fca07f7"
+        },
+        {
+          "name": "on-lying-and-other-books-v1.pdf",
+          "bytes": 1177899,
+          "sha256": "250b2533cd6cd338074f2acd6f63642c34d49c6f3d94ff2cfff32d3a56056d66",
+          "print": {
+            "pages": 200,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-lying-and-other-books-v1-reader.html",
+          "bytes": 1242600,
+          "sha256": "675f745744c2a6b1935edad2d7edf0cfb032de0287f5aaa0cb0ac6df9e6f1354"
+        },
+        {
+          "name": "on-lying-and-other-books-v1-compare.html",
+          "bytes": 728319,
+          "sha256": "5c02bbf944b9567a16b5923616a924e69aff39ffe88b66c91ac96ef91548f5e0"
+        },
+        {
+          "name": "on-lying-and-other-books-v1-parallel.html",
+          "bytes": 809377,
+          "sha256": "20af657689c6bff1978857008caccaaceaa4c5a3085da80b1baa97ba033b9cbf"
+        },
+        {
+          "name": "on-lying-and-other-books-v1-cover-back.webp",
+          "bytes": 16580,
+          "sha256": "701be23c690bf62a506514f83b93b89aa89961c51f3ea71c3bcdb931ac7ad147"
+        },
+        {
+          "name": "on-lying-and-other-books-v1-cover-spine.webp",
+          "bytes": 5424,
+          "sha256": "78419bb468762a7212ff97567c3b22946db6780eb110a52216b3c5ce41fdc0da"
+        },
+        {
+          "name": "on-lying-and-other-books-v1-cover-front.webp",
+          "bytes": 95268,
+          "sha256": "cca3736f7f57c341c0bc8ff44ee723cc56093734ea6ed589cd02b3a2db76db8a"
+        }
+      ]
+    },
+    {
+      "book": "augustine/on-lying-and-other-books",
+      "unit": "augustine/on-lying-and-other-books/modern",
+      "edition": "modern",
+      "folder": "on-lying-and-other-books",
+      "title": "On Lying and Other Books on the Christian Life (Modern English)",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Augustine's works on lying, manual work, patience and care for the dead, made from the Latin of the Vienna critical edition (1900) and checked against it section by section, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "augustine/on-lying-and-other-books/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (augustine/on-lying-and-other-books/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-lying-and-other-books-v1-cover-modern-front.png",
+          "bytes": 456592,
+          "sha256": "92f025f0c590a5836497f9bf6f6e2f8ee924ebc7a15835565d7ab71aa9d88d2f"
+        },
+        {
+          "name": "on-lying-and-other-books-v1-cover-modern.pdf",
+          "bytes": 2199265,
+          "sha256": "56bbc482b63d97cacc8411e25e621f64a7d7862d688a5b912376d5206bfe78b9",
+          "wrap": {
+            "spine": 0.614,
+            "color": "#c5aca0",
+            "back": "on-lying-and-other-books-v1-cover-modern-back.webp",
+            "spine_image": "on-lying-and-other-books-v1-cover-modern-spine.webp",
+            "front": "on-lying-and-other-books-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "on-lying-and-other-books-v1-modern.epub",
+          "bytes": 819702,
+          "sha256": "937c661bd20c84c6780f7c96c4f1262005626703bf81fc1c7d1b28f6aa8850cb"
+        },
+        {
+          "name": "on-lying-and-other-books-v1-modern.pdf",
+          "bytes": 2055974,
+          "sha256": "053a7a7371426b81efa1e5fc0917c83265331b696ecadbd706c6491efb6959f1",
+          "print": {
+            "pages": 246,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-lying-and-other-books-v1-modern-reader.html",
+          "bytes": 1418774,
+          "sha256": "35aad81e43278f0173cda2112b9b5215e6847ba02fec026a571073d4c5664497"
+        },
+        {
+          "name": "on-lying-and-other-books-v1-cover-modern-back.webp",
+          "bytes": 16558,
+          "sha256": "b542c5750a821017420b7c647e557df34679bb345363523c13790e8bd4d7f238"
+        },
+        {
+          "name": "on-lying-and-other-books-v1-cover-modern-spine.webp",
+          "bytes": 7600,
+          "sha256": "941fe199902ae9a615db40e2326f157502f25f3d9024b6a40a41c1a159e3a686"
+        },
+        {
+          "name": "on-lying-and-other-books-v1-cover-modern-front.webp",
+          "bytes": 96608,
+          "sha256": "1caf90943b52611e9382d7fa87855c821ac71327813d1d4a9316eff493d7a2f6"
+        }
+      ]
+    },
+    {
+      "book": "augustine/on-marriage-and-virginity",
+      "unit": "augustine/on-marriage-and-virginity",
+      "edition": "classic",
+      "folder": "on-marriage-and-virginity",
+      "title": "On Marriage and Virginity",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Augustine's works on marriage, virginity, widowhood and continence, with our own English translation: the Latin of the Vienna critical edition (1900), typed from the printed page, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "augustine/on-marriage-and-virginity/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/de-coniugio-et-uirginitate-1900.thml.xml",
+          "description": "Our transcription (CC0) of De bono coniugali, De sancta uirginitate, De bono uiduitatis and De continentia, ed. Zycha, CSEL 41 (Vienna, 1900). Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/sanctiavreliavg01zychgoog",
+          "sha256": "328d76470e4d1b3f3d00e40b991ac029eb86352bf62a5ab861315ae2a7e68581"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The Benedictines' text in Migne, Patrologia Latina 40 (Paris, 1845), compared by machine word by word",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_40"
+        }
+      ],
+      "coverage": {
+        "words": 37643,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-marriage-and-virginity-v1-cover-front.png",
+          "bytes": 578332,
+          "sha256": "57ea57fc3d1264213d825e89f23ca3e0516af6cc04dfd137bc6170cef4630d85"
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-cover.pdf",
+          "bytes": 3527368,
+          "sha256": "eebd36a1061bec4a77d268de67b36de9b11cc2d775bfc18af8b688d4dc4af6d1",
+          "wrap": {
+            "spine": 0.375,
+            "color": "#c8b0a3",
+            "back": "on-marriage-and-virginity-v1-cover-back.webp",
+            "spine_image": "on-marriage-and-virginity-v1-cover-spine.webp",
+            "front": "on-marriage-and-virginity-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "on-marriage-and-virginity-v1.epub",
+          "bytes": 882074,
+          "sha256": "1d938454ac9593d0dff1c289f859beebe256e57eeb07d85c5ed0255acea037f7"
+        },
+        {
+          "name": "on-marriage-and-virginity-v1.pdf",
+          "bytes": 957056,
+          "sha256": "6c5b9ce85226068f6c7e05faa373f7ba4a6cc813dd8af7632e892e82275394bb",
+          "print": {
+            "pages": 140,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-reader.html",
+          "bytes": 1331374,
+          "sha256": "e82c11ea98b15ea59969e075dc3eeca0b923c48e499eeca2ac23074c5a6d536c"
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-compare.html",
+          "bytes": 573373,
+          "sha256": "7f8d0c355502e7d4246d6178d90d76eb0e58f5c5d79103a3b4cff807b7fbd5ca"
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-parallel.html",
+          "bytes": 645383,
+          "sha256": "75bf5e191586f4083b2c236c76748f381854971a972f23940eda5c43de644281"
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-cover-back.webp",
+          "bytes": 16996,
+          "sha256": "bb7c78599617e8cd1f94c437bafdd3955666ffbc8a286e250c304fa1b90990b1"
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-cover-spine.webp",
+          "bytes": 4474,
+          "sha256": "bb7c8cd8baac2c5d236403126ff7c8a7bce55d26c67db27e32a6d504edf5d15f"
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-cover-front.webp",
+          "bytes": 119690,
+          "sha256": "1d5c489a79fdcf95aef0b4f3090a83788164f525296ef812bf2a3de9d658c7fe"
+        }
+      ]
+    },
+    {
+      "book": "augustine/on-marriage-and-virginity",
+      "unit": "augustine/on-marriage-and-virginity/modern",
+      "edition": "modern",
+      "folder": "on-marriage-and-virginity",
+      "title": "On Marriage and Virginity (Modern English)",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Augustine's works on marriage, virginity, widowhood and continence, made from the Latin of the Vienna critical edition (1900) and checked against it section by section, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "augustine/on-marriage-and-virginity/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (augustine/on-marriage-and-virginity/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-marriage-and-virginity-v1-cover-modern-front.png",
+          "bytes": 580456,
+          "sha256": "b10740e55088ce5fe00a0f110f8bf9ca88c386bd8133fb48ea0023fb5e7a84ce"
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-cover-modern.pdf",
+          "bytes": 3553886,
+          "sha256": "b94242141900c39b899018a7704fa80b8c1567bf09b1932a0b3b1f99c9e586d9",
+          "wrap": {
+            "spine": 0.508,
+            "color": "#c8afa3",
+            "back": "on-marriage-and-virginity-v1-cover-modern-back.webp",
+            "spine_image": "on-marriage-and-virginity-v1-cover-modern-spine.webp",
+            "front": "on-marriage-and-virginity-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-modern.epub",
+          "bytes": 911822,
+          "sha256": "c2a0575e3bdda3e2d95b8fb5eb129d7464e26aea3bb0bcdd4c32230bbf86a98f"
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-modern.pdf",
+          "bytes": 1894538,
+          "sha256": "57a03a2ff60a9073b8c9456755dfb65087a68afcb36fc617d47d86f83976c687",
+          "print": {
+            "pages": 199,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-modern-reader.html",
+          "bytes": 1501165,
+          "sha256": "ac55bddc1a8ded5ea2476fb019590669170366ae9d67755f90f27207a748ab49"
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-cover-modern-back.webp",
+          "bytes": 17202,
+          "sha256": "f32d1292fc370a271afd3075533c5d5fcc7fdbf6b72c19870f2f9bc04062a628"
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-cover-modern-spine.webp",
+          "bytes": 5340,
+          "sha256": "4e57d90bf351b1b68ae28ac6c5a8a8436d75e80a6ac6812e287148f6aabaf091"
+        },
+        {
+          "name": "on-marriage-and-virginity-v1-cover-modern-front.webp",
+          "bytes": 121698,
+          "sha256": "3a32870f1de2d1fa0afc1483478f9c49bbe262788a477c2e2d75235a4b08db25"
+        }
+      ]
+    },
+    {
+      "book": "augustine/on-the-trinity-1",
+      "unit": "augustine/on-the-trinity-1",
+      "edition": "classic",
+      "folder": "on-the-trinity-1",
+      "title": "On the Trinity, Volume I",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Books 1 to 8 of Augustine's On the Trinity, with our own English translation: the Benedictines' Latin, typed from the printed page, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "augustine/on-the-trinity-1/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/de-trinitate-1-1886.thml.xml",
+          "description": "Our transcription (CC0) of De Trinitate, books 1 to 8, Patrologia Latina 42 (Paris, 1886 printing). Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/patrologiaecursu0042mign",
+          "sha256": "d09b82a5bd3c8cc113d0dede0409051755b1fa361114cf098d5f5a83c1a718a2"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The first printing of the same volume (Paris, 1845), compared word by word",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_42"
+        }
+      ],
+      "coverage": {
+        "words": 59380,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-the-trinity-1-v1-cover-front.png",
+          "bytes": 530152,
+          "sha256": "3de52b11ea99703192274c6ace68fa7c46e79172400a4ea7f1f4214d1bc9c8ff"
+        },
+        {
+          "name": "on-the-trinity-1-v1-cover.pdf",
+          "bytes": 8168912,
+          "sha256": "8b93bf074ee83d2f20c39823728b1f74d49301ca382aa3c6a472b3797f1d1626",
+          "wrap": {
+            "spine": 0.567,
+            "color": "#c9b0a3",
+            "back": "on-the-trinity-1-v1-cover-back.webp",
+            "spine_image": "on-the-trinity-1-v1-cover-spine.webp",
+            "front": "on-the-trinity-1-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "on-the-trinity-1-v1.epub",
+          "bytes": 879996,
+          "sha256": "cb58221337a8c5a8cd48e18965eb935bd6716c55011c96cd5913105d2e87f418"
+        },
+        {
+          "name": "on-the-trinity-1-v1.pdf",
+          "bytes": 1336069,
+          "sha256": "11138670e7c824110d72e29a2b1a1119532319e3a27d0bb39a2af54cb5a8aef6",
+          "print": {
+            "pages": 225,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-the-trinity-1-v1-reader.html",
+          "bytes": 1399128,
+          "sha256": "6a228bcdd1034ce1317dc0e64e3b351f4fbe43a18c71a282f68b4798ae15e142"
+        },
+        {
+          "name": "on-the-trinity-1-v1-compare.html",
+          "bytes": 837504,
+          "sha256": "e7abd23686024c84e614e2fbd6cb306b4de216397c5d524593646fe0d337be53"
+        },
+        {
+          "name": "on-the-trinity-1-v1-parallel.html",
+          "bytes": 940399,
+          "sha256": "98cadc79a4cf62f9ab3a2fdc58845fa64a5d1ca2c855ba17aa854d8244db53f9"
+        },
+        {
+          "name": "on-the-trinity-1-v1-cover-back.webp",
+          "bytes": 13920,
+          "sha256": "2e737ab4c14bf8d65050228b07f8145d0fcf7af2760ee8702dc9b4a965f8a413"
+        },
+        {
+          "name": "on-the-trinity-1-v1-cover-spine.webp",
+          "bytes": 5144,
+          "sha256": "a053cf4ff8c6555d8ba3f5652037dcdd5167b5707863c43c6547187c6aa9c889"
+        },
+        {
+          "name": "on-the-trinity-1-v1-cover-front.webp",
+          "bytes": 96486,
+          "sha256": "03c7f0ee0f01e1310227205da5efa373114b04e801006ed4a96dbf7dbba1b2b5"
+        }
+      ]
+    },
+    {
+      "book": "augustine/on-the-trinity-1",
+      "unit": "augustine/on-the-trinity-1/modern",
+      "edition": "modern",
+      "folder": "on-the-trinity-1",
+      "title": "On the Trinity, Volume I (Modern English)",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of books 1 to 8 of Augustine's On the Trinity, made from the Benedictines' Latin and checked against it section by section, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "augustine/on-the-trinity-1/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (augustine/on-the-trinity-1/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-the-trinity-1-v1-cover-modern-front.png",
+          "bytes": 532565,
+          "sha256": "2cee3907c0af10d80788ad484f47548c4b88cf8c5ce43eaca9714cda6bfb2589"
+        },
+        {
+          "name": "on-the-trinity-1-v1-cover-modern.pdf",
+          "bytes": 8170421,
+          "sha256": "8b0ef87780e9d8ca7305165c2db03c7a473d3b25240c6c6a31b5f954f94ed97c",
+          "wrap": {
+            "spine": 0.702,
+            "color": "#c6ada0",
+            "back": "on-the-trinity-1-v1-cover-modern-back.webp",
+            "spine_image": "on-the-trinity-1-v1-cover-modern-spine.webp",
+            "front": "on-the-trinity-1-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "on-the-trinity-1-v1-modern.epub",
+          "bytes": 917063,
+          "sha256": "bf6c8d04b79011dd374558f9cb672bfc445bccae50ae6c7576054e619894bd60"
+        },
+        {
+          "name": "on-the-trinity-1-v1-modern.pdf",
+          "bytes": 2494325,
+          "sha256": "4ac028232abc7fb57c37d1a12280a987a002d410cea107d367faf1d9aa6f583c",
+          "print": {
+            "pages": 285,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-the-trinity-1-v1-modern-reader.html",
+          "bytes": 1632382,
+          "sha256": "61ce17f80007283e1b3358189d4385c6c601eb440157882662520c77979f0bbd"
+        },
+        {
+          "name": "on-the-trinity-1-v1-cover-modern-back.webp",
+          "bytes": 13872,
+          "sha256": "2080ecc51b1aef2b6cee8e0f16185ddadeab30f10f93ecc8cae1ca5a637d225e"
+        },
+        {
+          "name": "on-the-trinity-1-v1-cover-modern-spine.webp",
+          "bytes": 6966,
+          "sha256": "ae880d45e613ca125915b3bd97b0a843263f60b19a472e12985c772f95cca0c0"
+        },
+        {
+          "name": "on-the-trinity-1-v1-cover-modern-front.webp",
+          "bytes": 97594,
+          "sha256": "d882452ab0dd37cc6ae5a03bc3981d87ed77a123eb2faaa4655f014ab57c463f"
+        }
+      ]
+    },
+    {
+      "book": "augustine/on-the-trinity-2",
+      "unit": "augustine/on-the-trinity-2",
+      "edition": "classic",
+      "folder": "on-the-trinity-2",
+      "title": "On the Trinity, Volume II",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Books 9 to 15 of Augustine's On the Trinity, with our own English translation: the Benedictines' Latin, typed from the printed page, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "augustine/on-the-trinity-2/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/de-trinitate-2-1886.thml.xml",
+          "description": "Our transcription (CC0) of De Trinitate, books 9 to 15, Patrologia Latina 42 (Paris, 1886 printing). Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/patrologiaecursu0042mign",
+          "sha256": "4af0dec5224bbb7434357ccd1c702c9c29c8450662bfc46c69a2956fa911e6fa"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The first printing of the same volume (Paris, 1845), compared word by word",
+          "url": "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_42"
+        }
+      ],
+      "coverage": {
+        "words": 57703,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-the-trinity-2-v1-cover-front.png",
+          "bytes": 614877,
+          "sha256": "cacc8ea1151e412d4849bf9b4f2f23cc1a08de70bdeffd070a22c34568339879"
+        },
+        {
+          "name": "on-the-trinity-2-v1-cover.pdf",
+          "bytes": 5861287,
+          "sha256": "6299bae8ee8f7b5cf9362416c9e98aa1e7f6f266a08dc86c527265ffb1d3d2c0",
+          "wrap": {
+            "spine": 0.549,
+            "color": "#c9b0a3",
+            "back": "on-the-trinity-2-v1-cover-back.webp",
+            "spine_image": "on-the-trinity-2-v1-cover-spine.webp",
+            "front": "on-the-trinity-2-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "on-the-trinity-2-v1.epub",
+          "bytes": 961103,
+          "sha256": "438282290e40b92d8e0e53a88c1cb96ba18078753965a2e20dff775a191e2831"
+        },
+        {
+          "name": "on-the-trinity-2-v1.pdf",
+          "bytes": 1261001,
+          "sha256": "c445d3f917cd15926ac31443ec6a93592e7969f3df3df92afe1f1860d2e3c01e",
+          "print": {
+            "pages": 217,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-the-trinity-2-v1-reader.html",
+          "bytes": 1502316,
+          "sha256": "45601194199a118a2bd94c1333a29ebaae605006cdc41eb5e233e84d2a2d2cb4"
+        },
+        {
+          "name": "on-the-trinity-2-v1-compare.html",
+          "bytes": 819039,
+          "sha256": "a4264bc3f983991a4766643411335d95adc6185e4613901d58ff0b3aa81641c3"
+        },
+        {
+          "name": "on-the-trinity-2-v1-parallel.html",
+          "bytes": 910696,
+          "sha256": "5177e8583fe1d6b76f99bb26311fa9de95c73223d2dd1aac0b144eeb5f228e56"
+        },
+        {
+          "name": "on-the-trinity-2-v1-cover-back.webp",
+          "bytes": 11838,
+          "sha256": "22539719289efd43a8c5a5382da8a23f00f299cafd5715daa7b571eed97fe3a8"
+        },
+        {
+          "name": "on-the-trinity-2-v1-cover-spine.webp",
+          "bytes": 5066,
+          "sha256": "519181ca4f04c8b52dee4756a5fa07e4851260d2e4390fbfa9ff9e145f4ca701"
+        },
+        {
+          "name": "on-the-trinity-2-v1-cover-front.webp",
+          "bytes": 129068,
+          "sha256": "5df02a58b680c762eb1f4b59a5f422abb7470a30c6b4465ce3b54706d3044c5f"
+        }
+      ]
+    },
+    {
+      "book": "augustine/on-the-trinity-2",
+      "unit": "augustine/on-the-trinity-2/modern",
+      "edition": "modern",
+      "folder": "on-the-trinity-2",
+      "title": "On the Trinity, Volume II (Modern English)",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of books 9 to 15 of Augustine's On the Trinity, made from the Benedictines' Latin and checked against it section by section, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "augustine/on-the-trinity-2/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (augustine/on-the-trinity-2/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-the-trinity-2-v1-cover-modern-front.png",
+          "bytes": 616452,
+          "sha256": "5048e833fd0e2e6d9005d9f36379349e17d4c477c0a0e3364327104ee52c2f82"
+        },
+        {
+          "name": "on-the-trinity-2-v1-cover-modern.pdf",
+          "bytes": 5862623,
+          "sha256": "d02db15c1cfff7bf9f91180d249fea8b4727ca989b2822bd712d18647689286e",
+          "wrap": {
+            "spine": 0.67,
+            "color": "#c6ada1",
+            "back": "on-the-trinity-2-v1-cover-modern-back.webp",
+            "spine_image": "on-the-trinity-2-v1-cover-modern-spine.webp",
+            "front": "on-the-trinity-2-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "on-the-trinity-2-v1-modern.epub",
+          "bytes": 987373,
+          "sha256": "e70bafeaf3a2bf9bb6b88fab425f8e365e0fedfdf4c05256396eb5ddb4081aab"
+        },
+        {
+          "name": "on-the-trinity-2-v1-modern.pdf",
+          "bytes": 2030924,
+          "sha256": "28246143aab06a1e91e135082d59546ad2acc4c0cbb2d23da15c187b4bb1c3c4",
+          "print": {
+            "pages": 271,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-the-trinity-2-v1-modern-reader.html",
+          "bytes": 1673698,
+          "sha256": "65314d6dfb055b103bee7d512fd4df992a1ad69a534ea089f0c1c80d011ee7f2"
+        },
+        {
+          "name": "on-the-trinity-2-v1-cover-modern-back.webp",
+          "bytes": 11714,
+          "sha256": "60888769a818561755a798c2b6a3b1125ef988c3d082587fe7786ea7db4ac2f9"
+        },
+        {
+          "name": "on-the-trinity-2-v1-cover-modern-spine.webp",
+          "bytes": 6440,
+          "sha256": "110904c770da7106b9324694693e3b9d5c7e611aa5945edd040eb5ce97c6214d"
+        },
+        {
+          "name": "on-the-trinity-2-v1-cover-modern-front.webp",
+          "bytes": 130126,
+          "sha256": "93c0003eeabd8644fb176e4843fde7525bbf6f91ac3d306e7c379226f52da5ac"
+        }
+      ]
+    },
+    {
+      "book": "augustine/writings-on-grace-1",
+      "unit": "augustine/writings-on-grace-1",
+      "edition": "classic",
+      "folder": "writings-on-grace-1",
+      "title": "Writings on Grace, Volume I",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Augustine's first three works on grace, On the Merits and Forgiveness of Sins, On the Spirit and the Letter, and On Nature and Grace, with our own English translation: the Latin of the Vienna critical edition (1913), typed from the printed page, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "augustine/writings-on-grace-1/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/writings-on-grace-1-1913.thml.xml",
+          "description": "Our transcription (CC0) of De peccatorum meritis et remissione, De spiritu et littera and De natura et gratia, ed. Urba and Zycha, CSEL 60 (Vienna, 1913). Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/corpusscriptorum60auguuoft",
+          "sha256": "22a5e79eee86691d981475c47a519eea30fcc189442afab994d8c25956270c4f"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The Benedictines' text in Migne, Patrologia Latina 44 (Paris, 1845), compared by machine word by word",
+          "url": "https://archive.org/details/patrologiaecursu0044mign"
+        }
+      ],
+      "coverage": {
+        "words": 69685,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "writings-on-grace-1-v1-cover-front.png",
+          "bytes": 459205,
+          "sha256": "7e6ecf27ff0a3b287be3ede9fdce9025cd043977b997536c7b40950f207a5f48"
+        },
+        {
+          "name": "writings-on-grace-1-v1-cover.pdf",
+          "bytes": 6047571,
+          "sha256": "00243b6719237226aa6285b0b0b0ebeb380cc64e46b15345c331c4e878806125",
+          "wrap": {
+            "spine": 0.664,
+            "color": "#c5aca0",
+            "back": "writings-on-grace-1-v1-cover-back.webp",
+            "spine_image": "writings-on-grace-1-v1-cover-spine.webp",
+            "front": "writings-on-grace-1-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "writings-on-grace-1-v1.epub",
+          "bytes": 834916,
+          "sha256": "fd59cdd9fc6ae6992ed3c7a0e2a77824a6e6069d2697f513a2a443d67c9b40a9"
+        },
+        {
+          "name": "writings-on-grace-1-v1.pdf",
+          "bytes": 1554697,
+          "sha256": "af109cd31004f554ea45469d5853a92bea2ed7f1883ee902f80bf8d7f9018ff3",
+          "print": {
+            "pages": 268,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "writings-on-grace-1-v1-reader.html",
+          "bytes": 1388224,
+          "sha256": "310e3daea9e1dc438ff03a21269f594e5bdb41e4e3cd7de74eeac72509c697f7"
+        },
+        {
+          "name": "writings-on-grace-1-v1-compare.html",
+          "bytes": 1019393,
+          "sha256": "778e981b789b0ad79ff629eb0408b0e4e003a901acce1bb204a823e15f2f9a48"
+        },
+        {
+          "name": "writings-on-grace-1-v1-parallel.html",
+          "bytes": 1155458,
+          "sha256": "741524a17dd9704db8ddaaea55bdd27809c238ea6e170aa088e7f19b42dcaffe"
+        },
+        {
+          "name": "writings-on-grace-1-v1-cover-back.webp",
+          "bytes": 12472,
+          "sha256": "51c53683089a88a5acc4fca6cad8cf643e548585c7f67db45628dd1efc619eb8"
+        },
+        {
+          "name": "writings-on-grace-1-v1-cover-spine.webp",
+          "bytes": 7674,
+          "sha256": "7d9c7b5bf86018470bad8d5f0c6e8a5af4441ded506436aca59a9cccbcf38c1e"
+        },
+        {
+          "name": "writings-on-grace-1-v1-cover-front.webp",
+          "bytes": 90202,
+          "sha256": "ba84fd84c8dcc21bb2e7c81f65957e7022d92638ca8be7c326c2f61d9281e16a"
+        }
+      ]
+    },
+    {
+      "book": "augustine/writings-on-grace-1",
+      "unit": "augustine/writings-on-grace-1/modern",
+      "edition": "modern",
+      "folder": "writings-on-grace-1",
+      "title": "Writings on Grace, Volume I (Modern English)",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Augustine's first three works on grace, On the Merits and Forgiveness of Sins, On the Spirit and the Letter, and On Nature and Grace, made from the Latin of the Vienna critical edition (1913) and checked against it section by section, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "augustine/writings-on-grace-1/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (augustine/writings-on-grace-1/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "writings-on-grace-1-v1-cover-modern-front.png",
+          "bytes": 461428,
+          "sha256": "f170dde75f6a22a7cefa4c0eddefd554647febae66e737005e358b52703e7999"
+        },
+        {
+          "name": "writings-on-grace-1-v1-cover-modern.pdf",
+          "bytes": 6048559,
+          "sha256": "6c8b1414915fe56b5e080b08827aba74aeafb6d39c0fd77b7a04a2bd51c5482f",
+          "wrap": {
+            "spine": 0.846,
+            "color": "#c5aca0",
+            "back": "writings-on-grace-1-v1-cover-modern-back.webp",
+            "spine_image": "writings-on-grace-1-v1-cover-modern-spine.webp",
+            "front": "writings-on-grace-1-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "writings-on-grace-1-v1-modern.epub",
+          "bytes": 891240,
+          "sha256": "db1ecfb4ad3b75d9d63fd7238d4d891edd80edf14279b34fcc99efc91479f815"
+        },
+        {
+          "name": "writings-on-grace-1-v1-modern.pdf",
+          "bytes": 3407638,
+          "sha256": "5677747463507e8700b08389c8b25433f81e3e4ea7560f8c502323931d18a55f",
+          "print": {
+            "pages": 349,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "writings-on-grace-1-v1-modern-reader.html",
+          "bytes": 1725425,
+          "sha256": "19750ce98b1eb3d03fa255c4d16387e21d9cc25b97b38fb5135a0e29e39f1f68"
+        },
+        {
+          "name": "writings-on-grace-1-v1-cover-modern-back.webp",
+          "bytes": 15154,
+          "sha256": "81511e23d6c399ef6c2ffdd6b3b354ea1afaefd6b40364911df0c06af7ca5655"
+        },
+        {
+          "name": "writings-on-grace-1-v1-cover-modern-spine.webp",
+          "bytes": 8570,
+          "sha256": "f5282c4390bffefde798dd07715bf3ddbb8946506fadeaeb382383f93f6a877d"
+        },
+        {
+          "name": "writings-on-grace-1-v1-cover-modern-front.webp",
+          "bytes": 91602,
+          "sha256": "47ae2cc4425494a487df8e77a48c2aa667e86cece88809985b317e4c73209500"
+        }
+      ]
+    },
+    {
+      "book": "augustine/writings-on-grace-2",
+      "unit": "augustine/writings-on-grace-2",
+      "edition": "classic",
+      "folder": "writings-on-grace-2",
+      "title": "Writings on Grace, Volume II",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Augustine's four books on the soul and its origin and his four against two letters of the Pelagians, with our own English translation: the Latin of the Vienna critical edition (1913), typed from the printed page, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "augustine/writings-on-grace-2/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/writings-on-grace-2-1913.thml.xml",
+          "description": "Our transcription (CC0) of De anima et eius origine and Contra duas epistulas Pelagianorum, ed. Urba and Zycha, CSEL 60 (Vienna, 1913). Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/corpusscriptorum60auguuoft",
+          "sha256": "cdefcbd3daeea0f5566c397c6a3a50200e33f24ca25f3f5f2ee69274c777b3f1"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The Benedictines' text in Migne, Patrologia Latina 44 (Paris, 1845), compared by machine word by word",
+          "url": "https://archive.org/details/patrologiaecursu0044mign"
+        }
+      ],
+      "coverage": {
+        "words": 64238,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "writings-on-grace-2-v1-cover-front.png",
+          "bytes": 516795,
+          "sha256": "55da8d767b0325e1d997c893b699a7160b142d3375ccb8e1dcf8b63fbd860e7d"
+        },
+        {
+          "name": "writings-on-grace-2-v1-cover.pdf",
+          "bytes": 5485579,
+          "sha256": "e88d609829f76740a68fca59df1fe3094b4f4bff9b85ab07c44f93a6dac7088b",
+          "wrap": {
+            "spine": 0.621,
+            "color": "#c6ada1",
+            "back": "writings-on-grace-2-v1-cover-back.webp",
+            "spine_image": "writings-on-grace-2-v1-cover-spine.webp",
+            "front": "writings-on-grace-2-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "writings-on-grace-2-v1.epub",
+          "bytes": 884507,
+          "sha256": "b79dc9c8a4aed4f5d6990a88d62cf1147910a4a2d885645094446cc7ae4856f9"
+        },
+        {
+          "name": "writings-on-grace-2-v1.pdf",
+          "bytes": 1436035,
+          "sha256": "895f2334e4c7ceadeb0b99378fe6c1a8b07ae92cef57c6385febe916ce763314",
+          "print": {
+            "pages": 249,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "writings-on-grace-2-v1-reader.html",
+          "bytes": 1427654,
+          "sha256": "0864f52e164c37d3c479c5b9f33765409d63cda6520737db3989a1f2a661b02d"
+        },
+        {
+          "name": "writings-on-grace-2-v1-compare.html",
+          "bytes": 934940,
+          "sha256": "45ca306d7dfb3945e1952579f81f14592b27cd27ecc4bf3869a0c166eca2e2ce"
+        },
+        {
+          "name": "writings-on-grace-2-v1-parallel.html",
+          "bytes": 1044475,
+          "sha256": "68523ea950ebd8e5c5cd278794a40db25c99647bde4749cace723a7659a5d60f"
+        },
+        {
+          "name": "writings-on-grace-2-v1-cover-back.webp",
+          "bytes": 15140,
+          "sha256": "16743fcd7559ec5f7e11b94207b70750936a4aea39ba20e0e380d7f2885a43f1"
+        },
+        {
+          "name": "writings-on-grace-2-v1-cover-spine.webp",
+          "bytes": 7036,
+          "sha256": "f4840990346b91313d596a910e43b532dcb9d4696dcc41cd2bc4aabd1483338a"
+        },
+        {
+          "name": "writings-on-grace-2-v1-cover-front.webp",
+          "bytes": 111324,
+          "sha256": "ca4239af9d6f34beb2d55279b5a3107585698e5d6fef37c96c1ac6349c50f3e8"
+        }
+      ]
+    },
+    {
+      "book": "augustine/writings-on-grace-2",
+      "unit": "augustine/writings-on-grace-2/modern",
+      "edition": "modern",
+      "folder": "writings-on-grace-2",
+      "title": "Writings on Grace, Volume II (Modern English)",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Augustine's four books on the soul and its origin and his four against two letters of the Pelagians, made from the Latin of the Vienna critical edition (1913) and checked against it section by section, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "augustine/writings-on-grace-2/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (augustine/writings-on-grace-2/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "writings-on-grace-2-v1-cover-modern-front.png",
+          "bytes": 518780,
+          "sha256": "c3c616b298260a879063a449d82115ed8a70b936a3d7184d17c3dfb27caec18b"
+        },
+        {
+          "name": "writings-on-grace-2-v1-cover-modern.pdf",
+          "bytes": 5487339,
+          "sha256": "1bc5adfb6519477635b59d3fc21d71d204ce73ab0315f92974becbdcb720be57",
+          "wrap": {
+            "spine": 0.785,
+            "color": "#c5ab9f",
+            "back": "writings-on-grace-2-v1-cover-modern-back.webp",
+            "spine_image": "writings-on-grace-2-v1-cover-modern-spine.webp",
+            "front": "writings-on-grace-2-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "writings-on-grace-2-v1-modern.epub",
+          "bytes": 926034,
+          "sha256": "ada9a7f6a324245b6c3e964ec8ba58ecc5343ee994fa694f481815b69463af1d"
+        },
+        {
+          "name": "writings-on-grace-2-v1-modern.pdf",
+          "bytes": 2670263,
+          "sha256": "046a63871743dc9582c8249f5864313a0d14f44764facdd434bc7e2adc19e56d",
+          "print": {
+            "pages": 322,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "writings-on-grace-2-v1-modern-reader.html",
+          "bytes": 1669097,
+          "sha256": "277f330a1d2dfee74048058271aecc4e75fc61759bf559964a0548730e927a79"
+        },
+        {
+          "name": "writings-on-grace-2-v1-cover-modern-back.webp",
+          "bytes": 16390,
+          "sha256": "00f534a2ced0a470c32935cec07d30e4fb81fe039c8c1233042fda7852524411"
+        },
+        {
+          "name": "writings-on-grace-2-v1-cover-modern-spine.webp",
+          "bytes": 8662,
+          "sha256": "5d6393690844d67faab406b5538eff789e429a8d5991c86d75ceabf6f28da668"
+        },
+        {
+          "name": "writings-on-grace-2-v1-cover-modern-front.webp",
+          "bytes": 112424,
+          "sha256": "c5639110fb2f28def4acc2a6b5f9b4d3d3c3a702b1c1f9ec15b34b4180ff3eb7"
+        }
+      ]
+    },
+    {
+      "book": "augustine/writings-on-grace-3",
+      "unit": "augustine/writings-on-grace-3",
+      "edition": "classic",
+      "folder": "writings-on-grace-3",
+      "title": "Writings on Grace, Volume III",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Augustine's four works against Pelagius and his followers in the order of the critical edition, from On Man's Perfection in Righteousness to On Marriage and Desire, with our own English translation: the Latin of the Vienna critical edition (1902), typed from the printed page, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "augustine/writings-on-grace-3/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/writings-on-grace-3-1902.thml.xml",
+          "description": "Our transcription (CC0) of De perfectione iustitiae hominis, De gestis Pelagii, De gratia Christi et de peccato originali and De nuptiis et concupiscentia, ed. Urba and Zycha, CSEL 42 (Vienna, 1902). Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/CorpusScriptorumEcclesiasticorumLatinorum42",
+          "sha256": "cb70acee99c247a320867d402ecc8744fa00fa1b8607c08b0f586a7c1e6663fd"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "The Benedictines' text in Migne, Patrologia Latina 44 (Paris, 1845), compared by machine word by word",
+          "url": "https://archive.org/details/patrologiaecursu0044mign"
+        }
+      ],
+      "coverage": {
+        "words": 68964,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 4,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "writings-on-grace-3-v1-cover-front.png",
+          "bytes": 694639,
+          "sha256": "57bfb458dc58f661f5e88c30938bbadbc23d45b0df5c249e115892fddc6d5e78"
+        },
+        {
+          "name": "writings-on-grace-3-v1-cover.pdf",
+          "bytes": 9483509,
+          "sha256": "b0b100efc6a00025ce413fb2e4f9b7dbaec7a7c42851ffa81bc90de1c925cbf8",
+          "wrap": {
+            "spine": 0.677,
+            "color": "#c5ab9f",
+            "back": "writings-on-grace-3-v1-cover-back.webp",
+            "spine_image": "writings-on-grace-3-v1-cover-spine.webp",
+            "front": "writings-on-grace-3-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "writings-on-grace-3-v1.epub",
+          "bytes": 1071917,
+          "sha256": "c92cd1346a62eae4123b8ed52ffd4dcc9d29e28b11947aa20a4abafc15068356"
+        },
+        {
+          "name": "writings-on-grace-3-v1.pdf",
+          "bytes": 1547617,
+          "sha256": "2ea2b7dfd34e22e7e55c39ba67a07badfa7457bc41c6b99eba8efaaf0d9da719",
+          "print": {
+            "pages": 274,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "writings-on-grace-3-v1-reader.html",
+          "bytes": 1702252,
+          "sha256": "1ebd9c5314f2a7aa18061307a524cbb42e596ac540ee603ffe8d3698b233ff62"
+        },
+        {
+          "name": "writings-on-grace-3-v1-compare.html",
+          "bytes": 1023148,
+          "sha256": "5beed10932d92a276753d158ab651774a5667821379ffe43f63d37d377d137e1"
+        },
+        {
+          "name": "writings-on-grace-3-v1-parallel.html",
+          "bytes": 1149555,
+          "sha256": "b28829891744b06b75e352bd6b530bc1a92de062f2d30a498386aafc6240c1dd"
+        },
+        {
+          "name": "writings-on-grace-3-v1-cover-back.webp",
+          "bytes": 20598,
+          "sha256": "b700dae78549d703602c9890cecb73cf2d056259cfd68f397adfbf1a5c6d4a8d"
+        },
+        {
+          "name": "writings-on-grace-3-v1-cover-spine.webp",
+          "bytes": 7898,
+          "sha256": "787f7319ad257c7e322f34f08b423852cb416e5b270237eca8e0ef46e3a53017"
+        },
+        {
+          "name": "writings-on-grace-3-v1-cover-front.webp",
+          "bytes": 163970,
+          "sha256": "66ad617257db28b2ec5e65de42b29f81f6ff8fd036f9aa9c6bc80999f4c8957f"
+        }
+      ]
+    },
+    {
+      "book": "augustine/writings-on-grace-3",
+      "unit": "augustine/writings-on-grace-3/modern",
+      "edition": "modern",
+      "folder": "writings-on-grace-3",
+      "title": "Writings on Grace, Volume III (Modern English)",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Augustine's four works against Pelagius and his followers in the order of the critical edition, from On Man's Perfection in Righteousness to On Marriage and Desire, made from the Latin of the Vienna critical edition (1902) and checked against it section by section, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "augustine/writings-on-grace-3/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (augustine/writings-on-grace-3/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "writings-on-grace-3-v1-cover-modern-front.png",
+          "bytes": 697466,
+          "sha256": "bbb5947337089968c601c262e74f97b08ca7911d69927fc420976496b0cb5739"
+        },
+        {
+          "name": "writings-on-grace-3-v1-cover-modern.pdf",
+          "bytes": 9484115,
+          "sha256": "72072709af68f2fd51d8945ce884589eaa07449d75acf55a62707eeeda0d7c0e",
+          "wrap": {
+            "spine": 0.853,
+            "color": "#c5ac9f",
+            "back": "writings-on-grace-3-v1-cover-modern-back.webp",
+            "spine_image": "writings-on-grace-3-v1-cover-modern-spine.webp",
+            "front": "writings-on-grace-3-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "writings-on-grace-3-v1-modern.epub",
+          "bytes": 1123576,
+          "sha256": "468dabcc8408a0f4903dd17c3e976f0d8da2f3f3b49c280cf8fb61f135e33149"
+        },
+        {
+          "name": "writings-on-grace-3-v1-modern.pdf",
+          "bytes": 3095597,
+          "sha256": "f7ff03bafd5945b8fbed8ce6044624fdf1707da482a257d437300f81e9ed21eb",
+          "print": {
+            "pages": 352,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "writings-on-grace-3-v1-modern-reader.html",
+          "bytes": 1995229,
+          "sha256": "f04fd61a8a2b2538fac22e9d31d96a5088a4e7811200b853f66eebe4962d9d22"
+        },
+        {
+          "name": "writings-on-grace-3-v1-cover-modern-back.webp",
+          "bytes": 21580,
+          "sha256": "34bb5eebf9666e71e4080ac7c102901a82061a792818830fb08bd17346f72ef4"
+        },
+        {
+          "name": "writings-on-grace-3-v1-cover-modern-spine.webp",
+          "bytes": 8706,
+          "sha256": "5be5a74b47832248e9570a232ab8088cc88b829e49ef5d558c52754b80c274f6"
+        },
+        {
+          "name": "writings-on-grace-3-v1-cover-modern-front.webp",
+          "bytes": 164912,
+          "sha256": "94e1bfd61f154b8fb052ed034df63c70d396b06792dcaa443c30959ed73cefc3"
+        }
+      ]
+    },
+    {
+      "book": "augustine/writings-on-grace-4",
+      "unit": "augustine/writings-on-grace-4",
+      "edition": "classic",
+      "folder": "writings-on-grace-4",
+      "title": "Writings on Grace, Volume IV",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Augustine's last four books on grace, with our own English translation: the Benedictines' Latin, typed from the printed page, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "augustine/writings-on-grace-4/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/writings-on-grace-4-1845.thml.xml",
+          "description": "Our transcription (CC0) of four books of Augustine on grace, Patrologia Latina 44-45 (Paris, 1845). Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/patrologiaecursu0044mign",
+          "sha256": "12a0970434b38c62505f794cb64d1092e6ee59dac07b263fa7a6d51afe000d25"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "Other machine readings of the same volumes, compared word by word",
+          "url": "https://archive.org/details/patrologiaecursu0045mign"
+        }
+      ],
+      "coverage": {
+        "words": 54344,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "writings-on-grace-4-v1-cover-front.png",
+          "bytes": 762336,
+          "sha256": "e3ad2433fd4c489e0a9616e41d3d7f1a34cde685704c0372a123843ba737e05a"
+        },
+        {
+          "name": "writings-on-grace-4-v1-cover.pdf",
+          "bytes": 9270461,
+          "sha256": "27ac19cd5714de57981ec493b0c262a4080ec3d6bc2187f575bf9f78df3128b0",
+          "wrap": {
+            "spine": 0.519,
+            "color": "#c9b0a3",
+            "back": "writings-on-grace-4-v1-cover-back.webp",
+            "spine_image": "writings-on-grace-4-v1-cover-spine.webp",
+            "front": "writings-on-grace-4-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "writings-on-grace-4-v1.epub",
+          "bytes": 1100165,
+          "sha256": "b2e556db1e68386b6c638be5e7eac667cd5f34f58786e11595b5e8e9ea43c94c"
+        },
+        {
+          "name": "writings-on-grace-4-v1.pdf",
+          "bytes": 1275098,
+          "sha256": "a0f4fda726a2b2e74f64f5735c782d37638c7494ae75bdd133c5c5d1fba99462",
+          "print": {
+            "pages": 204,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "writings-on-grace-4-v1-reader.html",
+          "bytes": 1681456,
+          "sha256": "59afd17d98a448168dd7dccfcf692a469a8b101957681ee505de1402a5aa9ceb"
+        },
+        {
+          "name": "writings-on-grace-4-v1-compare.html",
+          "bytes": 782279,
+          "sha256": "9ca1c40c233f11844bfb6ab42d2db8e6994affc3fbfcdcaf9bc2699531a2aa2c"
+        },
+        {
+          "name": "writings-on-grace-4-v1-parallel.html",
+          "bytes": 885855,
+          "sha256": "a09b9ca2cf408b747766694c08cdb3b00f37c1185c89b94b72083646a7606f7d"
+        },
+        {
+          "name": "writings-on-grace-4-v1-cover-back.webp",
+          "bytes": 14924,
+          "sha256": "4b089ef309c58e704fa9a934083ffa7c11dac2b70a5cebccbc6bad7c1ac793e8"
+        },
+        {
+          "name": "writings-on-grace-4-v1-cover-spine.webp",
+          "bytes": 5142,
+          "sha256": "f0655c1a2b28d3a8d1a3eb5f871ba072ac4feb910921083012a2299d6f78cbd5"
+        },
+        {
+          "name": "writings-on-grace-4-v1-cover-front.webp",
+          "bytes": 178666,
+          "sha256": "fdc46b648b16b3bfd822754b176c1d8c1e99b0d60a94d0eaacf41e4589c6b44f"
+        }
+      ]
+    },
+    {
+      "book": "augustine/writings-on-grace-4",
+      "unit": "augustine/writings-on-grace-4/modern",
+      "edition": "modern",
+      "folder": "writings-on-grace-4",
+      "title": "Writings on Grace, Volume IV (Modern English)",
+      "author": "Augustine",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Augustine's last four books on grace, made from the Benedictines' Latin and checked against it section by section, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "augustine/writings-on-grace-4/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (augustine/writings-on-grace-4/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "writings-on-grace-4-v1-cover-modern-front.png",
+          "bytes": 764617,
+          "sha256": "4879ef3b808a452262e789bffa62c6e41309d629b01e1079236f410704ad357c"
+        },
+        {
+          "name": "writings-on-grace-4-v1-cover-modern.pdf",
+          "bytes": 9271620,
+          "sha256": "e4c85bcacfee1b96b7f6f17cef95e1f79907c3e7ff46c58709a32e2f71af9744",
+          "wrap": {
+            "spine": 0.668,
+            "color": "#c5aca0",
+            "back": "writings-on-grace-4-v1-cover-modern-back.webp",
+            "spine_image": "writings-on-grace-4-v1-cover-modern-spine.webp",
+            "front": "writings-on-grace-4-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "writings-on-grace-4-v1-modern.epub",
+          "bytes": 1140887,
+          "sha256": "e75f2fdacf3388959654ea95d4dc1dfa27d5261519c3aab19ba2ec0ca9f92de2"
+        },
+        {
+          "name": "writings-on-grace-4-v1-modern.pdf",
+          "bytes": 2798612,
+          "sha256": "4105dab6f89752daf29352ac4f2688d8cb9336dc74f5331501fe9f18eb1b2664",
+          "print": {
+            "pages": 270,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "writings-on-grace-4-v1-modern-reader.html",
+          "bytes": 1952746,
+          "sha256": "f7d7f164cc89bfaa399903964b0e8c2de4218771b242d29d934c98f0939b9c7d"
+        },
+        {
+          "name": "writings-on-grace-4-v1-cover-modern-back.webp",
+          "bytes": 16352,
+          "sha256": "1ae9fe601756e07c7c878322b690e801bce0971b2a3db4d018abe9999bee0119"
+        },
+        {
+          "name": "writings-on-grace-4-v1-cover-modern-spine.webp",
+          "bytes": 7856,
+          "sha256": "c6b7f271c35649809853deb752bf1e0bc7a29689dfa8b3ee4328c469a07df0a2"
+        },
+        {
+          "name": "writings-on-grace-4-v1-cover-modern-front.webp",
+          "bytes": 180228,
+          "sha256": "83dc670f14574e58d077d3eee75624a10928032f19aa5d00c8742a305c763440"
+        }
+      ]
+    },
+    {
       "book": "benjamin-keach/the-gospel-ministers-maintenance-vindicated",
       "unit": "benjamin-keach/the-gospel-ministers-maintenance-vindicated",
       "edition": "classic",
@@ -1362,14 +3619,14 @@
       "folder": "all-of-grace",
       "title": "All of Grace (Modern English)",
       "author": "Charles Spurgeon",
-      "version": "v2",
-      "lulu_revision": 2,
+      "version": "v3",
+      "lulu_revision": 3,
       "summary": "Spurgeon's All of Grace in the words of the 1886 printing (New York, Robert Carter & Brothers), newly transcribed from the page images, in place of CCEL's reworded text.",
       "based_on": "v17",
       "signed_off": {
-        "tag": "charles-spurgeon/all-of-grace/modern/v2",
-        "commit": "c5dee0bf4f668d91adb22f81d69459462d91a3b9",
-        "date": "2026-11-22",
+        "tag": "charles-spurgeon/all-of-grace/modern/v3",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
         "signer": "Courtney",
         "note": "Based on: the Classic v17 (charles-spurgeon/all-of-grace/v17).",
         "signature_verified": true
@@ -1379,12 +3636,20 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
       "files": [
         {
-          "name": "all-of-grace-v2-modern.pdf",
-          "bytes": 754908,
-          "sha256": "7086840ed9f82aa0382d1f6c97482305c5caca69e159f6698f604e5633727e7f",
+          "name": "all-of-grace-v3-modern.epub",
+          "bytes": 1422688,
+          "sha256": "b496897f7ea9e94d1172353eb3fda110a9073fa600fd460e2cf30fb0b968af15"
+        },
+        {
+          "name": "all-of-grace-v3-modern.pdf",
+          "bytes": 754898,
+          "sha256": "12d7370f0848962756226c61c05566ac17b83c6cf773772d8782357b3b9d8a1d",
           "print": {
             "pages": 117,
             "width": 5.5,
@@ -1392,46 +3657,41 @@
           }
         },
         {
-          "name": "all-of-grace-v2-cover-modern.pdf",
-          "bytes": 2684687,
-          "sha256": "0ddd0f76a40dc1d71ac9ffbf6e1222c11209947cd6c781ca0945a87625a2dbbf",
-          "wrap": {
-            "spine": 0.324,
-            "color": "#c0d8e8",
-            "back": "all-of-grace-v2-cover-modern-back.webp",
-            "spine_image": "all-of-grace-v2-cover-modern-spine.webp",
-            "front": "all-of-grace-v2-cover-modern-front.webp"
-          }
-        },
-        {
-          "name": "all-of-grace-v2-cover-modern-front.png",
+          "name": "all-of-grace-v3-cover-modern-front.png",
           "bytes": 1128157,
           "sha256": "b2863e9a0063a0a9ad8460052d8448e5b4697619989d2d3495d4eb07d8956dd9"
         },
         {
-          "name": "all-of-grace-v2-modern.epub",
-          "bytes": 1422445,
-          "sha256": "d64e443d62e4bc435ec8fb03137af69f18bb285359561af86dad1d3d8398ec82"
+          "name": "all-of-grace-v3-cover-modern.pdf",
+          "bytes": 4354302,
+          "sha256": "d3731c6d3a884e9638231835136a5b6d052ba736fc5339c90b2947b283c8d04c",
+          "wrap": {
+            "spine": 0.324,
+            "color": "#c0d8e8",
+            "back": "all-of-grace-v3-cover-modern-back.webp",
+            "spine_image": "all-of-grace-v3-cover-modern-spine.webp",
+            "front": "all-of-grace-v3-cover-modern-front.webp"
+          }
         },
         {
-          "name": "all-of-grace-v2-modern-reader.html",
-          "bytes": 1986661,
-          "sha256": "78a6bd6f541ae28de428cdd702d4acf90116cb9c7aed500a87a1045b6cea8c60"
+          "name": "all-of-grace-v3-modern-reader.html",
+          "bytes": 1987423,
+          "sha256": "a751ea0e77f06cad3491c6a9ff3bf0a15dc19472db82b9e7f03fd1947b83cab5"
         },
         {
-          "name": "all-of-grace-v2-cover-modern-back.webp",
-          "bytes": 17728,
-          "sha256": "2971987689f7c839ddff694822c20888d94732a99fcf3395ff24fc6720600870"
+          "name": "all-of-grace-v3-cover-modern-back.webp",
+          "bytes": 17792,
+          "sha256": "ff9e9bfbab7c8aaddb4fac0dac76e8d8b0317574a7b3f8dd6a235ce2ddf7a093"
         },
         {
-          "name": "all-of-grace-v2-cover-modern-spine.webp",
-          "bytes": 3054,
-          "sha256": "42030deaa45473ad0fe44706feb62291c3655ea6fdf529b77386a205911bd259"
+          "name": "all-of-grace-v3-cover-modern-spine.webp",
+          "bytes": 2294,
+          "sha256": "03482514404f68302e9099debff20a6901fc57a74bdcdad961dcaf5b3f0eac88"
         },
         {
-          "name": "all-of-grace-v2-cover-modern-front.webp",
-          "bytes": 242628,
-          "sha256": "75f51e3b4efeb821410b582f96891d5ed179f90bbdd61236a71dff047902aaa9"
+          "name": "all-of-grace-v3-cover-modern-front.webp",
+          "bytes": 244750,
+          "sha256": "33b4e2c0651af163366b26dc450c225ab3db35fda94d4d8251227143a758fff9"
         }
       ]
     },
@@ -1756,6 +4016,210 @@
           "name": "morning-and-evening-v1-cover-vol-2-modern-front.webp",
           "bytes": 204736,
           "sha256": "6bbbf4e1ffcaa23877d434f03280f649a8044af62652f9bff876892927476016"
+        }
+      ]
+    },
+    {
+      "book": "cyprian/on-the-unity-of-the-church",
+      "unit": "cyprian/on-the-unity-of-the-church",
+      "edition": "classic",
+      "folder": "on-the-unity-of-the-church",
+      "title": "The Unity of the Catholic Church and Other Treatises",
+      "author": "Cyprian",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Eleven treatises of Cyprian of Carthage, among them The Unity of the Catholic Church, On the Lapsed, On the Lord's Prayer, On Mortality and On Works and Alms, with our own English translation: the Latin of Hartel's critical edition (1868), typed from the printed page, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "cyprian/on-the-unity-of-the-church/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/tractatus-1868.thml.xml",
+          "description": "Our transcription (CC0) of eleven treatises of Cyprian, ed. Hartel, CSEL 3.1 (Vienna, 1868). Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/sthascicaecilic00hartgoog",
+          "sha256": "60584016ebb637d8364ddeee32cecc7a8becd0ed89307cec76594607148cd9ad"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "Another machine reading of the same print, compared word by word"
+        }
+      ],
+      "coverage": {
+        "words": 50977,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-the-unity-of-the-church-v1-cover-front.png",
+          "bytes": 573847,
+          "sha256": "dea2b5eacb35a2feeca67385d2743fe2731787077777410302ae4fc26a12e055"
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-cover.pdf",
+          "bytes": 6273372,
+          "sha256": "523df5ca240c6258bb233645d4a58abebf6e42711099285cf509b8b4975d3238",
+          "wrap": {
+            "spine": 0.517,
+            "color": "#c2b4a0",
+            "back": "on-the-unity-of-the-church-v1-cover-back.webp",
+            "spine_image": "on-the-unity-of-the-church-v1-cover-spine.webp",
+            "front": "on-the-unity-of-the-church-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1.epub",
+          "bytes": 926505,
+          "sha256": "282b09fbf27e3a0305f78d6e100b5546ea3c401332a8b65e595596843db8f7b7"
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1.pdf",
+          "bytes": 1189232,
+          "sha256": "8c6e6ac73dca543010fc0483e012dd65919bdc42d4fda8e2095bbbc7b66df70b",
+          "print": {
+            "pages": 203,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-reader.html",
+          "bytes": 1417245,
+          "sha256": "1e9dc74ff00821284135e4ecf48e8cd45543faf9589470ec157f23608fdbf2ba"
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-compare.html",
+          "bytes": 756136,
+          "sha256": "387b13a8d479c991934f183e7ce1a7cae71fce8f65f8614b919447a389bb5632"
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-parallel.html",
+          "bytes": 881743,
+          "sha256": "02457944f34c2854424b5b42eebcd91fba1aef9c5b8aac405d99830e1bd99a88"
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-cover-back.webp",
+          "bytes": 14856,
+          "sha256": "744861cddaaeaa3bf7ee914f7252bfea0f8e94d8059905c3746aa72fbe783bad"
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-cover-spine.webp",
+          "bytes": 4784,
+          "sha256": "ab113d3d7670dc36e5c1999914da2248bbbb1c395dc4850b2fb9bb0e38eb6593"
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-cover-front.webp",
+          "bytes": 134254,
+          "sha256": "0c83a292e5db27bb1807f99b943283cb3ac04474342fb7bc8fdec4759db85763"
+        }
+      ]
+    },
+    {
+      "book": "cyprian/on-the-unity-of-the-church",
+      "unit": "cyprian/on-the-unity-of-the-church/modern",
+      "edition": "modern",
+      "folder": "on-the-unity-of-the-church",
+      "title": "The Unity of the Catholic Church and Other Treatises (Modern English)",
+      "author": "Cyprian",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of eleven treatises of Cyprian of Carthage, made from the Latin of Hartel's critical edition (1868) and checked against it section by section, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "cyprian/on-the-unity-of-the-church/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (cyprian/on-the-unity-of-the-church/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "on-the-unity-of-the-church-v1-cover-modern-front.png",
+          "bytes": 576269,
+          "sha256": "257be2372e6223b53d55523dd2eb5fce6ac303290d1014efd7ecc67bf1d0fa0d"
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-cover-modern.pdf",
+          "bytes": 6274685,
+          "sha256": "d1f4850a0dd9ba7419ed94d11f6a22ce53bf2c86e47443cfa25b334184cca4c0",
+          "wrap": {
+            "spine": 0.661,
+            "color": "#bfb09c",
+            "back": "on-the-unity-of-the-church-v1-cover-modern-back.webp",
+            "spine_image": "on-the-unity-of-the-church-v1-cover-modern-spine.webp",
+            "front": "on-the-unity-of-the-church-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-modern.epub",
+          "bytes": 975004,
+          "sha256": "f19d162cb4a51b355624384e02f4665c25acc75447f7d79ef2856ad204374936"
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-modern.pdf",
+          "bytes": 2482911,
+          "sha256": "3d23d63d672a2cd553c775ba8b83c359c5ad00e095378787776a0d1a73be6a67",
+          "print": {
+            "pages": 267,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-modern-reader.html",
+          "bytes": 1658194,
+          "sha256": "d2a9d130810642bedb0994f47e110ccb9f1df8ca48245b5fa6510074f6f8cf72"
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-cover-modern-back.webp",
+          "bytes": 15968,
+          "sha256": "d3bc10578bb73f8b59f946fde9790becb2be40e62103d897872af67de58acef7"
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-cover-modern-spine.webp",
+          "bytes": 7610,
+          "sha256": "432b2a5ea00640ab468b9428293f39ab264f74acfd8e5d2f6da02b736eeeda49"
+        },
+        {
+          "name": "on-the-unity-of-the-church-v1-cover-modern-front.webp",
+          "bytes": 135342,
+          "sha256": "74179204fe1ef66b0a0be5cfe919da567f15327faa6b932efe023a319210a7d4"
         }
       ]
     },
@@ -2965,15 +5429,15 @@
       "folder": "the-resurrection-of-the-dead",
       "title": "The Resurrection of the Dead and Eternal Judgment",
       "author": "John Bunyan",
-      "version": "v1.1",
-      "lulu_revision": 1,
+      "version": "v2",
+      "lulu_revision": 2,
       "summary": "Bunyan's The Resurrection of the Dead, and Eternal Judgment in the words and italics of the first edition (1665), the only one printed in his lifetime: the EEBO-TCP transcription checked against the page images, its slips and gaps read from the page, in modern spelling.",
       "signed_off": {
-        "tag": "john-bunyan/the-resurrection-of-the-dead/v1.1",
-        "commit": "3a9dd667cff74244d723b5469748d6b0359fe2fb",
-        "date": "2026-12-05",
+        "tag": "john-bunyan/the-resurrection-of-the-dead/v2",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
         "signer": "Courtney",
-        "note": "Print: changed since v1 (the-resurrection-of-the-dead.pdf: 24 page(s) differ: 5, 71, 73, 77, 79, 81, 83, 87, 89, 93, 95, 99 ...); not a Lulu revision.\n\nChapter 7 short title dropped from contents and running heads",
+        "note": "",
         "signature_verified": true
       },
       "carried": false,
@@ -3030,24 +5494,36 @@
         "wording_pct": 0.6
       },
       "built_with": {
-        "downloads": "adopted from R2",
-        "print": "adopted from R2"
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
       },
       "files": [
         {
-          "name": "the-resurrection-of-the-dead-v1-cover-front.png",
+          "name": "the-resurrection-of-the-dead-v2-cover-front.png",
           "bytes": 837908,
           "sha256": "db623bd59d5c5f4641624e784663db52734635c08ed91f60cd4274d6782d0be0"
         },
         {
-          "name": "the-resurrection-of-the-dead-v1.1.epub",
-          "bytes": 1147788,
-          "sha256": "df0f3e3bb43e003caed9875b2ad0c499016671f2393d373e1575f1a2fa23ccd0"
+          "name": "the-resurrection-of-the-dead-v2-cover.pdf",
+          "bytes": 2723628,
+          "sha256": "cf15bbe76affb80922eba22e7cb229127c715d3e284917f68becd6a6b8fc324a",
+          "wrap": {
+            "spine": 0.353,
+            "color": "#302b1e",
+            "back": "the-resurrection-of-the-dead-v2-cover-back.webp",
+            "spine_image": "the-resurrection-of-the-dead-v2-cover-spine.webp",
+            "front": "the-resurrection-of-the-dead-v2-cover-front.webp"
+          }
         },
         {
-          "name": "the-resurrection-of-the-dead-v1.pdf",
-          "bytes": 993950,
-          "sha256": "30a53e32760fa3e69170a5acc673ef7c0d72867715eb75c2e99aaaffb6e8e128",
+          "name": "the-resurrection-of-the-dead-v2.epub",
+          "bytes": 1147789,
+          "sha256": "94f9f98e775b598cdb3b0cff4b8f8c692e66266f76107c2363b2b697ad642ef0"
+        },
+        {
+          "name": "the-resurrection-of-the-dead-v2.pdf",
+          "bytes": 993668,
+          "sha256": "262313b48039a52dd223d6a93d013e5a3ba8af073778834d2f687f62a6b2009e",
           "print": {
             "pages": 130,
             "width": 5.5,
@@ -3055,39 +5531,27 @@
           }
         },
         {
-          "name": "the-resurrection-of-the-dead-v1-cover.pdf",
-          "bytes": 2723638,
-          "sha256": "2d68114e09ced666a48c3ade5fa6207aa4ab954b53b34b7c83ae10584ea23ce3",
-          "wrap": {
-            "spine": 0.353,
-            "color": "#302b1e",
-            "back": "the-resurrection-of-the-dead-v1-cover-back.webp",
-            "spine_image": "the-resurrection-of-the-dead-v1-cover-spine.webp",
-            "front": "the-resurrection-of-the-dead-v1-cover-front.webp"
-          }
+          "name": "the-resurrection-of-the-dead-v2-reader.html",
+          "bytes": 1690675,
+          "sha256": "8c009f4fa92f3c37070066ecf4f2da93e0a806269b8c02731ced3379238cf409"
         },
         {
-          "name": "the-resurrection-of-the-dead-v1.1-reader.html",
-          "bytes": 1690679,
-          "sha256": "433ae9198089d6d97fe9ae2d093171448ec5afc44c9e34968b657a285fecacac"
+          "name": "the-resurrection-of-the-dead-v2-compare.html",
+          "bytes": 2010351,
+          "sha256": "2a1ee958f6b9b387097eef59c41cf59b9717d26bbe2c3ee9e9a0492bee84341c"
         },
         {
-          "name": "the-resurrection-of-the-dead-v1.1-compare.html",
-          "bytes": 2010353,
-          "sha256": "7d11afd8319f2c3910fdfd2f5903260923d051054496a7d7468c53c98f4a9311"
-        },
-        {
-          "name": "the-resurrection-of-the-dead-v1-cover-back.webp",
+          "name": "the-resurrection-of-the-dead-v2-cover-back.webp",
           "bytes": 29292,
           "sha256": "34abed63ca9b91ccb2ea55d8d7ed5143b1b200710c9baebbc2e4de4b71277026"
         },
         {
-          "name": "the-resurrection-of-the-dead-v1-cover-spine.webp",
+          "name": "the-resurrection-of-the-dead-v2-cover-spine.webp",
           "bytes": 3596,
           "sha256": "7da8af47e46c4787954a2bbca934ce19e9bb12db8b50dc35c52c46ddaf6c2f2f"
         },
         {
-          "name": "the-resurrection-of-the-dead-v1-cover-front.webp",
+          "name": "the-resurrection-of-the-dead-v2-cover-front.webp",
           "bytes": 144756,
           "sha256": "cec048f6df3bd3e87195b5de478fa9a6cb778e6eb1cec08318227d0b2a3e86e8"
         }
@@ -8530,13 +10994,13 @@
       "folder": "lex-rex",
       "title": "Lex, Rex",
       "author": "Samuel Rutherford",
-      "version": "v1",
-      "lulu_revision": 1,
+      "version": "v2",
+      "lulu_revision": 2,
       "summary": "Samuel Rutherford's Lex, Rex (London, 1644), forty-four Questions on the power of kings and the rights of the people; in modern spelling from the EEBO-TCP transcription of the 1644 printing (Thomason copy), checked against page images of the Oxford copy and the 1843 Edinburgh reprint, with the Oxford copy's fuller errata list applied.",
       "signed_off": {
-        "tag": "samuel-rutherford/lex-rex/v1",
-        "commit": "1b9991b91d010245230660dbf0ccc586d519944e",
-        "date": "2026-12-18",
+        "tag": "samuel-rutherford/lex-rex/v2",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
         "signer": "Courtney",
         "note": "",
         "signature_verified": true
@@ -8573,54 +11037,54 @@
       ],
       "coverage": {
         "words": 218416,
-        "form": 27324,
-        "grammar": 17,
-        "wording": 810,
+        "form": 27641,
+        "grammar": 59,
+        "wording": 816,
         "added": 148,
-        "removed": 400,
-        "by_editor": 5996,
-        "by_machine": 22674,
+        "removed": 402,
+        "by_editor": 6375,
+        "by_machine": 22645,
         "gaps": 1156,
         "restored": 1156,
         "open": 0,
         "notes_added": 0,
         "notes_dropped": 2,
-        "unchanged": 87.1,
-        "form_pct": 12.5,
+        "unchanged": 86.9,
+        "form_pct": 12.7,
         "grammar_pct": 0.0,
         "wording_pct": 0.4
       },
       "built_with": {
-        "colophon": "0.87.0",
+        "colophon": "0.95.0",
         "typst": "typst 0.15.1 (9dfd3a08)"
       },
       "files": [
         {
-          "name": "lex-rex-v1-cover-front.png",
+          "name": "lex-rex-v2-cover-front.png",
           "bytes": 909880,
           "sha256": "3fa63d781b1117cd24607f237a80c38a2f3e2e7e2f2669a6a3fac078de0a0b0b"
         },
         {
-          "name": "lex-rex-v1-cover.pdf",
+          "name": "lex-rex-v2-cover.pdf",
           "bytes": 3034828,
-          "sha256": "8daf902fe9547f7e0bfdf7cebcf6fcce701964e38eaa42c3c370533f3b87b594",
+          "sha256": "46cdca9a5dbc9a827b11e3dbba6c55479787dd4e81035d071f5811a5a8645046",
           "wrap": {
             "spine": 1.272,
             "color": "#ebdfcc",
-            "back": "lex-rex-v1-cover-back.webp",
-            "spine_image": "lex-rex-v1-cover-spine.webp",
-            "front": "lex-rex-v1-cover-front.webp"
+            "back": "lex-rex-v2-cover-back.webp",
+            "spine_image": "lex-rex-v2-cover-spine.webp",
+            "front": "lex-rex-v2-cover-front.webp"
           }
         },
         {
-          "name": "lex-rex-v1.epub",
-          "bytes": 1629861,
-          "sha256": "b9f605d30a1d9c9ddfd6093f27de8f81a9352455be0467fc88f1dbf373431d84"
+          "name": "lex-rex-v2.epub",
+          "bytes": 1629728,
+          "sha256": "4f7f94e5ff5985442f7df145a5ee40e58251d27cfef5e70c77bc19b94dcb5ae0"
         },
         {
-          "name": "lex-rex-v1.pdf",
-          "bytes": 5954229,
-          "sha256": "3d253c9a569c24c99623dbf87754bd3fe2eaf63c303172e862aa72316f943531",
+          "name": "lex-rex-v2.pdf",
+          "bytes": 5954950,
+          "sha256": "717a32af02b8442efc62524eaf161138d803dac41f5407866dea08ad60fe5703",
           "print": {
             "pages": 538,
             "width": 6.0,
@@ -8628,27 +11092,27 @@
           }
         },
         {
-          "name": "lex-rex-v1-reader.html",
-          "bytes": 2984917,
-          "sha256": "7c01fb80c058ab026986405277e3bec1c2ff8388f4565776f71409ad894f9afa"
+          "name": "lex-rex-v2-reader.html",
+          "bytes": 2984766,
+          "sha256": "ae457e732b8a2f5abaec72e86975ca28a209defd6627fabceb2f45cd38a9a414"
         },
         {
-          "name": "lex-rex-v1-compare.html",
-          "bytes": 9478349,
-          "sha256": "836db7659139dc71aed47ff1a18b00480a1c220606be7671d95c43a1ee3d0610"
+          "name": "lex-rex-v2-compare.html",
+          "bytes": 9553795,
+          "sha256": "292403e401edc2143ac7cceee405c32e09a6f7540f574125d10e9a75a2a5030e"
         },
         {
-          "name": "lex-rex-v1-cover-back.webp",
+          "name": "lex-rex-v2-cover-back.webp",
           "bytes": 20918,
           "sha256": "e86b0a8f926bab39fe0a9f87ba70a1f7d300fb50949122bf66773260b1d7df50"
         },
         {
-          "name": "lex-rex-v1-cover-spine.webp",
+          "name": "lex-rex-v2-cover-spine.webp",
           "bytes": 5002,
           "sha256": "1516ca2f68e59f1e686e6c2eaff9d4e6a42b0c3f4058daa9c50d41bf8046b33a"
         },
         {
-          "name": "lex-rex-v1-cover-front.webp",
+          "name": "lex-rex-v2-cover-front.webp",
           "bytes": 163372,
           "sha256": "7936e7efc884da1a3c01afa7377b25df5a2c60934a2880a3e2f0854ec22aef30"
         }
@@ -8661,16 +11125,16 @@
       "folder": "lex-rex",
       "title": "Lex, Rex (Modern English)",
       "author": "Samuel Rutherford",
-      "version": "v1",
-      "lulu_revision": 1,
+      "version": "v2",
+      "lulu_revision": 2,
       "summary": "Samuel Rutherford's Lex, Rex (London, 1644), forty-four Questions on the power of kings and the rights of the people; in modern spelling from the EEBO-TCP transcription of the 1644 printing (Thomason copy), checked against page images of the Oxford copy and the 1843 Edinburgh reprint, with the Oxford copy's fuller errata list applied.",
-      "based_on": "v1",
+      "based_on": "v2",
       "signed_off": {
-        "tag": "samuel-rutherford/lex-rex/modern/v1",
-        "commit": "1b9991b91d010245230660dbf0ccc586d519944e",
-        "date": "2026-12-18",
+        "tag": "samuel-rutherford/lex-rex/modern/v2",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
         "signer": "Courtney",
-        "note": "Based on: the Classic v1 (samuel-rutherford/lex-rex/v1).",
+        "note": "Based on: the Classic v2 (samuel-rutherford/lex-rex/v2).",
         "signature_verified": true
       },
       "carried": false,
@@ -8679,36 +11143,36 @@
       "witnesses": [],
       "coverage": null,
       "built_with": {
-        "colophon": "0.87.0",
+        "colophon": "0.95.0",
         "typst": "typst 0.15.1 (9dfd3a08)"
       },
       "files": [
         {
-          "name": "lex-rex-v1-cover-modern-front.png",
+          "name": "lex-rex-v2-cover-modern-front.png",
           "bytes": 912773,
           "sha256": "0799f9be43386a09088ee22cfed914eab4303c14194ec97212ad3456bb073f2d"
         },
         {
-          "name": "lex-rex-v1-cover-modern.pdf",
+          "name": "lex-rex-v2-cover-modern.pdf",
           "bytes": 3032219,
-          "sha256": "fd5c65147dee4fd11931d8266fa0e4e51c06cc33f961ebe5e091b428daaefdfc",
+          "sha256": "d857e7f8959cd887ed4767989960b1752c02f6cdb1a6d3a3193456ce93d1a67c",
           "wrap": {
             "spine": 1.315,
             "color": "#ebdfcb",
-            "back": "lex-rex-v1-cover-modern-back.webp",
-            "spine_image": "lex-rex-v1-cover-modern-spine.webp",
-            "front": "lex-rex-v1-cover-modern-front.webp"
+            "back": "lex-rex-v2-cover-modern-back.webp",
+            "spine_image": "lex-rex-v2-cover-modern-spine.webp",
+            "front": "lex-rex-v2-cover-modern-front.webp"
           }
         },
         {
-          "name": "lex-rex-v1-modern.epub",
-          "bytes": 1643886,
-          "sha256": "8db5aa22210f65ea4c0435a4e32a003ee079956fd829ff5a501e17a7547037c5"
+          "name": "lex-rex-v2-modern.epub",
+          "bytes": 1643882,
+          "sha256": "5553b929942a2605d68cc99104a9a27b844a49e6490195cde4c230414d0b4dc2"
         },
         {
-          "name": "lex-rex-v1-modern.pdf",
-          "bytes": 5881631,
-          "sha256": "7b284e6cc3a1813e66dedfa8da8426078bc05f20c2b0f1d996f43e7be8044244",
+          "name": "lex-rex-v2-modern.pdf",
+          "bytes": 5881625,
+          "sha256": "5c3a97ef1e33e8e9ef18a249c6d94dd1d8ae127645bf8e8a3678f862f117a352",
           "print": {
             "pages": 557,
             "width": 6.0,
@@ -8716,24 +11180,228 @@
           }
         },
         {
-          "name": "lex-rex-v1-modern-reader.html",
-          "bytes": 3021032,
-          "sha256": "3ae2a59c7f835277e941826adea754c6cebe649d1d44616664b52a8828ad86ae"
+          "name": "lex-rex-v2-modern-reader.html",
+          "bytes": 3021036,
+          "sha256": "dec7f585906d479ea4c3ac30de550afdbdd86e945322d9851bf1522c6d058bb3"
         },
         {
-          "name": "lex-rex-v1-cover-modern-back.webp",
+          "name": "lex-rex-v2-cover-modern-back.webp",
           "bytes": 20486,
           "sha256": "5e7dedc052efb73dd93dabf98559095f1def888a8c101e2d0d9e4449585a3518"
         },
         {
-          "name": "lex-rex-v1-cover-modern-spine.webp",
+          "name": "lex-rex-v2-cover-modern-spine.webp",
           "bytes": 6500,
           "sha256": "4ed8045b4f1353870f92f9791e2ec581f855400d442a15cc0571ad3c1684082c"
         },
         {
-          "name": "lex-rex-v1-cover-modern-front.webp",
+          "name": "lex-rex-v2-cover-modern-front.webp",
           "bytes": 163564,
           "sha256": "8ac4473a1e0289c3d64f489bc7cbf820b0b776299b92c4c538a1a8a5435a74cc"
+        }
+      ]
+    },
+    {
+      "book": "tertullian/the-apology",
+      "unit": "tertullian/the-apology",
+      "edition": "classic",
+      "folder": "the-apology",
+      "title": "The Apology and Other Writings",
+      "author": "Tertullian",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Tertullian's Apology, his defense of the Christians before the governors of the Roman empire (197), with The Testimony of the Soul and To Scapula, and our own English translation: the Latin of the critical editions (1919, 1890, 1853), typed from the printed page, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "tertullian/the-apology/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/apologeticum-1919.thml.xml",
+          "description": "Our transcription (CC0) of the Apologeticum, ed. J.-P. Waltzing (1919), De testimonio animae, ed. A. Reifferscheid and G. Wissowa (CSEL 20, 1890), and Ad Scapulam, ed. F. Oehler (1853). Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/waltzingtertullienapologe",
+          "sha256": "ec27d4499ba6901b835fba29f17a0309f73a8d62402c29ec2b2a004f672638ec"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "Rauschen, Florilegium patristicum 6 (Bonn, 1912), and other machine readings of the same print, compared word by word"
+        }
+      ],
+      "coverage": {
+        "words": 24042,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-apology-v1-cover-front.png",
+          "bytes": 714872,
+          "sha256": "29852d5d0c8cec78b2c3203146441afb43625cf0ccde04a88f61c5998f36e978"
+        },
+        {
+          "name": "the-apology-v1-cover.pdf",
+          "bytes": 8780889,
+          "sha256": "e1a3733d8337c2d5e43b02de5b3fdc222c321b4c11c55ae8e9e3ded5631a08c8",
+          "wrap": {
+            "spine": 0.267,
+            "color": "#c7b8a4",
+            "back": "the-apology-v1-cover-back.webp",
+            "spine_image": "the-apology-v1-cover-spine.webp",
+            "front": "the-apology-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "the-apology-v1.epub",
+          "bytes": 991308,
+          "sha256": "8ec1782d8b164a8f50b0a362debd39ec061e35fb4533f3a37944da58a9e563db"
+        },
+        {
+          "name": "the-apology-v1.pdf",
+          "bytes": 663162,
+          "sha256": "b7ad45885eec1535347eec08a2c7e4fc3eec7145ca0bc1785deb4f16685f4933",
+          "print": {
+            "pages": 92,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "the-apology-v1-reader.html",
+          "bytes": 1419476,
+          "sha256": "6b2187eadab65d776a9c7849dc32b2b5b0a6f950f3d35f6e70b671b3081ee6f4"
+        },
+        {
+          "name": "the-apology-v1-compare.html",
+          "bytes": 386073,
+          "sha256": "19c488e7bf6d0a8cebd4d7ca6ff4b5b0cc2af5a4994c599b167dc3308d2d34c1"
+        },
+        {
+          "name": "the-apology-v1-parallel.html",
+          "bytes": 447591,
+          "sha256": "36794b968c127d4bc3cfdea8e5a3856be693ce03656357b93e2406bed5048c64"
+        },
+        {
+          "name": "the-apology-v1-cover-back.webp",
+          "bytes": 12538,
+          "sha256": "d50507d694e5684012277c6cd7f54046470e9b82c366b989ee4cb9d639e36d4d"
+        },
+        {
+          "name": "the-apology-v1-cover-spine.webp",
+          "bytes": 236,
+          "sha256": "649d8f31bd26468bd496a7337d79f376700ee37dc37ff1445085457d539cd9b7"
+        },
+        {
+          "name": "the-apology-v1-cover-front.webp",
+          "bytes": 162998,
+          "sha256": "e0926ae8e3dacbe86986866c6d8b08ac8ec096daa4fcd3df63ebf381ec17a4e4"
+        }
+      ]
+    },
+    {
+      "book": "tertullian/the-apology",
+      "unit": "tertullian/the-apology/modern",
+      "edition": "modern",
+      "folder": "the-apology",
+      "title": "The Apology and Other Writings (Modern English)",
+      "author": "Tertullian",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Tertullian's Apology, The Testimony of the Soul and To Scapula, made from the Latin of the critical editions (1919, 1890, 1853) and checked against it paragraph by paragraph, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "tertullian/the-apology/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (tertullian/the-apology/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-apology-v1-cover-modern-front.png",
+          "bytes": 716989,
+          "sha256": "348f5906694c33707edb758fb5a6725cb6f9a89fa07d5625b0cfd41526079cdd"
+        },
+        {
+          "name": "the-apology-v1-cover-modern.pdf",
+          "bytes": 8790151,
+          "sha256": "289ed0b15ff9960d1d180a842c3bc30a0441a181f9e4f95e5eed5b011116bd66",
+          "wrap": {
+            "spine": 0.353,
+            "color": "#c3b4a1",
+            "back": "the-apology-v1-cover-modern-back.webp",
+            "spine_image": "the-apology-v1-cover-modern-spine.webp",
+            "front": "the-apology-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "the-apology-v1-modern.epub",
+          "bytes": 1023727,
+          "sha256": "aba73d1a3e498a18f8de9967a8931d8fb6aa69106ba69216181b67ce18245ecc"
+        },
+        {
+          "name": "the-apology-v1-modern.pdf",
+          "bytes": 1321601,
+          "sha256": "8494cbb509fe14787f8b3ca7013683d9004d12fb27c6549da3af8c2d07ad74b2",
+          "print": {
+            "pages": 130,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "the-apology-v1-modern-reader.html",
+          "bytes": 1550385,
+          "sha256": "9438c911f670516c5280c5307321804e6cdc7729983e1908057c7982bf53eae8"
+        },
+        {
+          "name": "the-apology-v1-cover-modern-back.webp",
+          "bytes": 12350,
+          "sha256": "cb8db5eaab8a34d695ebdf3ed2f16512150a52fa983a7ee2e3462d40d300250f"
+        },
+        {
+          "name": "the-apology-v1-cover-modern-spine.webp",
+          "bytes": 3900,
+          "sha256": "e6cb1990e683190c062a5692015a8f3acb87f70b16e3a35607358cca86ac0be9"
+        },
+        {
+          "name": "the-apology-v1-cover-modern-front.webp",
+          "bytes": 163826,
+          "sha256": "16f0aabfa89c8b0902c984150e29614f65a6b13f08b56cfdda0ba8383d56844c"
         }
       ]
     },
@@ -9082,14 +11750,14 @@
       "folder": "precious-remedies-against-satans-devices",
       "title": "Precious Remedies Against Satan’s Devices (Modern English)",
       "author": "Thomas Brooks",
-      "version": "v1",
-      "lulu_revision": 1,
+      "version": "v2",
+      "lulu_revision": 2,
       "summary": "Brooks's Precious Remedies Against Satan's Devices from the second edition (1653, corrected and enlarged), lightly modernized, its lost Greek and Hebrew restored from the 1652 and 1658 printings and the text proofread twice against Grosart's edition (1866).",
       "based_on": "v3",
       "signed_off": {
-        "tag": "thomas-brooks/precious-remedies-against-satans-devices/modern/v1",
-        "commit": "c5dee0bf4f668d91adb22f81d69459462d91a3b9",
-        "date": "2026-11-22",
+        "tag": "thomas-brooks/precious-remedies-against-satans-devices/modern/v2",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
         "signer": "Courtney",
         "note": "Based on: the Classic v3 (thomas-brooks/precious-remedies-against-satans-devices/v3).",
         "signature_verified": true
@@ -9099,12 +11767,37 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
       "files": [
         {
-          "name": "precious-remedies-against-satans-devices-v1-modern.pdf",
-          "bytes": 3211631,
-          "sha256": "6272ca5d133ff6db27bce8ab2d675d5d69fb302862150df7a1fea99a61edcc7f",
+          "name": "precious-remedies-against-satans-devices-v2-cover-modern-front.png",
+          "bytes": 385968,
+          "sha256": "cb46e293d04094568cc074db7840331ee0a39867fe3d7fd1ee3e425b754e81bb"
+        },
+        {
+          "name": "precious-remedies-against-satans-devices-v2-cover-modern.pdf",
+          "bytes": 1490982,
+          "sha256": "62632b9808a2c278f30d2393bc7deceed6db09e24533a0c343a793c62cc9be5b",
+          "wrap": {
+            "spine": 0.844,
+            "color": "#cbdbd5",
+            "back": "precious-remedies-against-satans-devices-v2-cover-modern-back.webp",
+            "spine_image": "precious-remedies-against-satans-devices-v2-cover-modern-spine.webp",
+            "front": "precious-remedies-against-satans-devices-v2-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "precious-remedies-against-satans-devices-v2-modern.epub",
+          "bytes": 860845,
+          "sha256": "a73bee99fd715c9921c4d71b354fceea0dcac74331bc5711aad150f22df39d67"
+        },
+        {
+          "name": "precious-remedies-against-satans-devices-v2-modern.pdf",
+          "bytes": 3211621,
+          "sha256": "05c0520f00c7267fb554aa6e9a3ecb76c58eefb970e1df7caa633b1ba832d4b5",
           "print": {
             "pages": 348,
             "width": 5.5,
@@ -9112,46 +11805,24 @@
           }
         },
         {
-          "name": "precious-remedies-against-satans-devices-v1-cover-modern.pdf",
-          "bytes": 1348757,
-          "sha256": "6e8404b5994321f495c0540f3906239a4925a4a2397707fb03d1ba0040a62b44",
-          "wrap": {
-            "spine": 0.844,
-            "color": "#cbdbd5",
-            "back": "precious-remedies-against-satans-devices-v1-cover-modern-back.webp",
-            "spine_image": "precious-remedies-against-satans-devices-v1-cover-modern-spine.webp",
-            "front": "precious-remedies-against-satans-devices-v1-cover-modern-front.webp"
-          }
+          "name": "precious-remedies-against-satans-devices-v2-modern-reader.html",
+          "bytes": 1528167,
+          "sha256": "5d64a71e63141311aa0297ad764d172fbcce6cd911e8898e7f3b10e059e8b0fe"
         },
         {
-          "name": "precious-remedies-against-satans-devices-v1-cover-modern-front.png",
-          "bytes": 385968,
-          "sha256": "cb46e293d04094568cc074db7840331ee0a39867fe3d7fd1ee3e425b754e81bb"
+          "name": "precious-remedies-against-satans-devices-v2-cover-modern-back.webp",
+          "bytes": 14686,
+          "sha256": "74c1189d70598dbf2fc997de25cd59c5b738bce46536ea3d284c60757f42ec73"
         },
         {
-          "name": "precious-remedies-against-satans-devices-v1-modern.epub",
-          "bytes": 860721,
-          "sha256": "c14b794b82ea053ab4828694c70a6afb8f50175c9f3c7f4d839130c7fc130384"
+          "name": "precious-remedies-against-satans-devices-v2-cover-modern-spine.webp",
+          "bytes": 12250,
+          "sha256": "0b4fff10914ffd1a94957896caf0d7d03d5541c8fa4b28208d3f80e8e8dec753"
         },
         {
-          "name": "precious-remedies-against-satans-devices-v1-modern-reader.html",
-          "bytes": 1527818,
-          "sha256": "253dc96de5a1715f3e04c3b5e0df396eb0773cd1521b2eac27835902fc9cf2d5"
-        },
-        {
-          "name": "precious-remedies-against-satans-devices-v1-cover-modern-back.webp",
-          "bytes": 14534,
-          "sha256": "b95991463f05138d39a8d160337f6b21cf232cd2e2b8f087fd1949b8f9dda1aa"
-        },
-        {
-          "name": "precious-remedies-against-satans-devices-v1-cover-modern-spine.webp",
-          "bytes": 12266,
-          "sha256": "1d428f9c1a5d3e12a6810d276ca8f39f9ea79e5e0150fdf267f8f9c0bcadb3ef"
-        },
-        {
-          "name": "precious-remedies-against-satans-devices-v1-cover-modern-front.webp",
-          "bytes": 85972,
-          "sha256": "1e2efc7dcd673f731c3be09e945d7962becfecab4236842ec8e7d0e7b5e45cfd"
+          "name": "precious-remedies-against-satans-devices-v2-cover-modern-front.webp",
+          "bytes": 86900,
+          "sha256": "60faf4a79cea3ddd40dc0bf9aab52208d62cb56435a9afcfb7d3056c48efb3d0"
         }
       ]
     },
@@ -10197,6 +12868,214 @@
       ]
     },
     {
+      "book": "vincent-of-lerins/the-commonitory",
+      "unit": "vincent-of-lerins/the-commonitory",
+      "edition": "classic",
+      "folder": "the-commonitory",
+      "title": "The Commonitory, with Phoebadius and Leporius",
+      "author": "Vincent of Lérins",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Vincent of Lérins's Commonitory, on how to tell the catholic faith from heresy, with Phoebadius of Agen's Against the Arians, the Recantation of Leporius and the African bishops' letter about him, and our own English translation: the Latin of the editions of 1915, 1845, 1846 and 1911, typed from the printed page, and a new translation into modern English checked against it, with notes.",
+      "signed_off": {
+        "tag": "vincent-of-lerins/the-commonitory/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [
+        {
+          "file": "source/commonitorium-1915.thml.xml",
+          "description": "Our transcription (CC0) of the Commonitorium, ed. R. S. Moxon (1915), Phoebadius, Contra Arianos (Migne, 1845, corrected from Durengues, 1927), Leporius, Libellus emendationis (Migne, 1846), and Augustine, Letter 219 (CSEL 57, 1911). Method and list: source/SOURCES.md",
+          "url": "https://archive.org/details/commonitoriumofv00vinc",
+          "sha256": "d69ab86e815cff9cdef7090a959eefbf1b766bcc610dff6299a9c8f735ce08e0"
+        }
+      ],
+      "witnesses": [
+        {
+          "description": "Other machine readings of the same print, compared word by word"
+        },
+        {
+          "description": "Le livre de saint Phebade contre les Ariens, ed. J. Durengues (Agen, 1927), which prints the Leiden manuscript exactly",
+          "url": "https://gallica.bnf.fr/ark:/12148/bpt6k755031"
+        }
+      ],
+      "coverage": {
+        "words": 22575,
+        "form": 0,
+        "grammar": 0,
+        "wording": 0,
+        "added": 0,
+        "removed": 0,
+        "by_editor": 0,
+        "by_machine": 0,
+        "gaps": 0,
+        "restored": 0,
+        "open": 0,
+        "notes_added": 0,
+        "notes_dropped": 0,
+        "unchanged": 100.0,
+        "form_pct": 0.0,
+        "grammar_pct": 0.0,
+        "wording_pct": 0.0
+      },
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-commonitory-v1-cover-front.png",
+          "bytes": 641024,
+          "sha256": "81812443a18dee64d733b750e694e8de34ef6d4461d753bff565cfcd685c75fe"
+        },
+        {
+          "name": "the-commonitory-v1-cover.pdf",
+          "bytes": 5668474,
+          "sha256": "c0d406425f111a3f25380c2064a04d0b002556a9a1b5e8aa8331d43747c6509d",
+          "wrap": {
+            "spine": 0.26,
+            "color": "#bbbdab",
+            "back": "the-commonitory-v1-cover-back.webp",
+            "spine_image": "the-commonitory-v1-cover-spine.webp",
+            "front": "the-commonitory-v1-cover-front.webp"
+          }
+        },
+        {
+          "name": "the-commonitory-v1.epub",
+          "bytes": 909684,
+          "sha256": "99809bf92d9db619a634406310b55281ae5cfd118b3307a76fe5d09812b5c928"
+        },
+        {
+          "name": "the-commonitory-v1.pdf",
+          "bytes": 707007,
+          "sha256": "2679e5d68f9a06754db633a5160830c2ae62c9802b287e74808913572a4ea9be",
+          "print": {
+            "pages": 89,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "the-commonitory-v1-reader.html",
+          "bytes": 1313746,
+          "sha256": "6765d14d947638d844e5478e21403214b77f9eb4f9cb800892e4a9da0ad8f970"
+        },
+        {
+          "name": "the-commonitory-v1-compare.html",
+          "bytes": 363336,
+          "sha256": "abf4eb40ac6f3b612357ee1852f498a43ae5f4bdd7184c660a3895b7fd92eb1b"
+        },
+        {
+          "name": "the-commonitory-v1-parallel.html",
+          "bytes": 413965,
+          "sha256": "23dccc94242b51b2782bc10260aa46abf7756fc515f93bfc164e3d6f58763a9c"
+        },
+        {
+          "name": "the-commonitory-v1-cover-back.webp",
+          "bytes": 16056,
+          "sha256": "2aa5dbab965605fa6c550e803a88a664b329cd138e5d96df54f3d0d8df804fe4"
+        },
+        {
+          "name": "the-commonitory-v1-cover-spine.webp",
+          "bytes": 228,
+          "sha256": "5ed41ca9fd8246293022a4f451c8eacad4926bdb5aad2b2373522c0eefc8c9eb"
+        },
+        {
+          "name": "the-commonitory-v1-cover-front.webp",
+          "bytes": 123590,
+          "sha256": "bab4488af28f430a2fec17e2fea68f55e4c4751c49906a20753b21a7a6298696"
+        }
+      ]
+    },
+    {
+      "book": "vincent-of-lerins/the-commonitory",
+      "unit": "vincent-of-lerins/the-commonitory/modern",
+      "edition": "modern",
+      "folder": "the-commonitory",
+      "title": "The Commonitory, with Phoebadius and Leporius (Modern English)",
+      "author": "Vincent of Lérins",
+      "version": "v1",
+      "lulu_revision": 1,
+      "summary": "Our English translation of Vincent of Lérins's Commonitory, Phoebadius of Agen's Against the Arians, the Recantation of Leporius and the African bishops' letter about him, made from the Latin and checked against it paragraph by paragraph, with notes.",
+      "based_on": "v1",
+      "signed_off": {
+        "tag": "vincent-of-lerins/the-commonitory/modern/v1",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
+        "signer": "Courtney",
+        "note": "Based on: the Classic v1 (vincent-of-lerins/the-commonitory/v1).",
+        "signature_verified": true
+      },
+      "carried": false,
+      "template": "fgbooks 0.16.0",
+      "sources": [],
+      "witnesses": [],
+      "coverage": null,
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
+      "files": [
+        {
+          "name": "the-commonitory-v1-cover-modern-front.png",
+          "bytes": 643435,
+          "sha256": "3ccb3f24ac5b9ce213d62f4a1274e2bffbb20b5bcabb150034371a1ee4264e90"
+        },
+        {
+          "name": "the-commonitory-v1-cover-modern.pdf",
+          "bytes": 5677703,
+          "sha256": "86b96683f9fc200974425f835095b315ca533869bdd75e850029b77e7aff9c0b",
+          "wrap": {
+            "spine": 0.321,
+            "color": "#babcaa",
+            "back": "the-commonitory-v1-cover-modern-back.webp",
+            "spine_image": "the-commonitory-v1-cover-modern-spine.webp",
+            "front": "the-commonitory-v1-cover-modern-front.webp"
+          }
+        },
+        {
+          "name": "the-commonitory-v1-modern.epub",
+          "bytes": 934651,
+          "sha256": "5566e64ba77e6c30a7cf9c9aa07b06907a7c56f0890bba8e212e56b139beed60"
+        },
+        {
+          "name": "the-commonitory-v1-modern.pdf",
+          "bytes": 1319813,
+          "sha256": "fa7f186c47f2f0e73b135c6e0578424cedc6c05d49cedee8f621145bec811815",
+          "print": {
+            "pages": 116,
+            "width": 5.5,
+            "height": 8.5
+          }
+        },
+        {
+          "name": "the-commonitory-v1-modern-reader.html",
+          "bytes": 1437661,
+          "sha256": "0302b9a2d89ca60d05c366023db6c1470fe62fb96cd90512fcf7d5ab55f90f24"
+        },
+        {
+          "name": "the-commonitory-v1-cover-modern-back.webp",
+          "bytes": 15230,
+          "sha256": "7d32ff449dabd63f2890659398203fc2336a32750fff6d87990dc6d592280425"
+        },
+        {
+          "name": "the-commonitory-v1-cover-modern-spine.webp",
+          "bytes": 2230,
+          "sha256": "e041cb67bb37ab65dd8f16d94aa449f4b9b1eeaeccc83aebc7ee64fbbc336e42"
+        },
+        {
+          "name": "the-commonitory-v1-cover-modern-front.webp",
+          "bytes": 124924,
+          "sha256": "4e5542b8e16130545a688c5c17132c8ffa6c4a23bfc16b5b5be6656fda8c7c0a"
+        }
+      ]
+    },
+    {
       "book": "william-gouge/domestical-duties",
       "unit": "william-gouge/domestical-duties",
       "edition": "classic",
@@ -11072,14 +13951,14 @@
       "folder": "christian-economy",
       "title": "Christian Economy (Modern English)",
       "author": "William Perkins",
-      "version": "v1",
-      "lulu_revision": 1,
+      "version": "v2",
+      "lulu_revision": 2,
       "summary": "Perkins's Christian Oeconomie (1609), translated from the Latin by Thomas Pickering, in modern spelling from the EEBO-TCP transcription; footnotes kept in the original spelling; readings corrected and words the transcription left out restored from the 1609 page images.",
       "based_on": "v5",
       "signed_off": {
-        "tag": "william-perkins/christian-economy/modern/v1",
-        "commit": "c5dee0bf4f668d91adb22f81d69459462d91a3b9",
-        "date": "2026-11-22",
+        "tag": "william-perkins/christian-economy/modern/v2",
+        "commit": "bf75c51d51ea2eae5c67dcf81435f50bfa0937ea",
+        "date": "2026-12-31",
         "signer": "Courtney",
         "note": "Based on: the Classic v5 (william-perkins/christian-economy/v5).",
         "signature_verified": true
@@ -11089,12 +13968,20 @@
       "sources": [],
       "witnesses": [],
       "coverage": null,
-      "built_with": "adopted from R2",
+      "built_with": {
+        "colophon": "0.95.0",
+        "typst": "typst 0.15.1 (9dfd3a08)"
+      },
       "files": [
         {
-          "name": "christian-economy-v1-modern.pdf",
-          "bytes": 934687,
-          "sha256": "7f17023988d8eefa7e5e431f8e9efc1e7aaf8899501bd1a644909389328c44f3",
+          "name": "christian-economy-v2-modern.epub",
+          "bytes": 1144219,
+          "sha256": "102c13f8cabac7255593c0f2a3e83cce65b119f32e2473dd01f5c9cdaaf35401"
+        },
+        {
+          "name": "christian-economy-v2-modern.pdf",
+          "bytes": 934677,
+          "sha256": "2ba70bf555fa0c89d81e1c0cfeb048d82e1152d6b220c5d2c6f8ec6aa366022e",
           "print": {
             "pages": 124,
             "width": 5.5,
@@ -11102,46 +13989,41 @@
           }
         },
         {
-          "name": "christian-economy-v1-cover-modern.pdf",
-          "bytes": 1622204,
-          "sha256": "de06478f08ae6773c2256b0cbe48169a826a5fcf5af23fe5748699a8ad0c6649",
-          "wrap": {
-            "spine": 0.339,
-            "color": "#e9dde2",
-            "back": "christian-economy-v1-cover-modern-back.webp",
-            "spine_image": "christian-economy-v1-cover-modern-spine.webp",
-            "front": "christian-economy-v1-cover-modern-front.webp"
-          }
-        },
-        {
-          "name": "christian-economy-v1-cover-modern-front.png",
+          "name": "christian-economy-v2-cover-modern-front.png",
           "bytes": 846435,
           "sha256": "dee94c58c099803fe135483874741f40eceb8bd6941d0ec01622c4135e3d753f"
         },
         {
-          "name": "christian-economy-v1-modern.epub",
-          "bytes": 1144121,
-          "sha256": "afa7e2e8030a5cb410b283de81cb7147319b1bed4f5090cf9c87054dda39459e"
+          "name": "christian-economy-v2-cover-modern.pdf",
+          "bytes": 2925462,
+          "sha256": "c649f7b7efe1141bb5c8d168ae6444a2c9693100877bce9ce75e7069a67037d5",
+          "wrap": {
+            "spine": 0.339,
+            "color": "#e9dde2",
+            "back": "christian-economy-v2-cover-modern-back.webp",
+            "spine_image": "christian-economy-v2-cover-modern-spine.webp",
+            "front": "christian-economy-v2-cover-modern-front.webp"
+          }
         },
         {
-          "name": "christian-economy-v1-modern-reader.html",
-          "bytes": 1636588,
-          "sha256": "f9b475b3155d04001e9126e852d38f715885a8e9dcd77af41cc7f7e20f9214c7"
+          "name": "christian-economy-v2-modern-reader.html",
+          "bytes": 1636862,
+          "sha256": "6f8af3520800d49b744afcfdb687c915fcc7b35d2279c02d288704606ac08339"
         },
         {
-          "name": "christian-economy-v1-cover-modern-back.webp",
-          "bytes": 17984,
-          "sha256": "afabbab3eb90fd44952f378d9510df00a8055bb11a15b5fde0eeed526e74ad67"
+          "name": "christian-economy-v2-cover-modern-back.webp",
+          "bytes": 18022,
+          "sha256": "30c0e54d7df7928f241362b00389989958263b27b36caa2cda7df5481df168dd"
         },
         {
-          "name": "christian-economy-v1-cover-modern-spine.webp",
-          "bytes": 3622,
-          "sha256": "6b97fe7e4885f7f8be6a51912afb1130dd3c29be0acd5f8c722a2d3723efdc38"
+          "name": "christian-economy-v2-cover-modern-spine.webp",
+          "bytes": 3756,
+          "sha256": "a39e75d9bd779f4fb1b9fa6a87b4b8e17324d5305124b4709efba305e374d3d3"
         },
         {
-          "name": "christian-economy-v1-cover-modern-front.webp",
-          "bytes": 214052,
-          "sha256": "d4ef263f3a62d4014af1349ccc404f6d167a80f44c0f2bef0c2f826cedaf9c8b"
+          "name": "christian-economy-v2-cover-modern-front.webp",
+          "bytes": 213982,
+          "sha256": "4bb82620a268a363d10c355326c660a777126a682fb7f6c79dadbfc6e87729bf"
         }
       ]
     }

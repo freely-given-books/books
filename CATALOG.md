@@ -1,4 +1,4 @@
-# Freely Given Books: release 2026.12.29
+# Freely Given Books: release 2026.12.31
 
 Get it: `git clone --recursive -b stable https://github.com/freely-given-books/books.git`, then `./fgb build`.
 
@@ -32,16 +32,40 @@ Built with colophon 0.95.0.
 | [The Apostolic Fathers (Modern English)](#the-apostolic-fathers-modern-english) | Clement, Ignatius, Polycarp, and Others | Modern English | v1 | 2026-12-29 |
 | [Against the Heathen and On the Incarnation](#against-the-heathen-and-on-the-incarnation) | Athanasius | Classic | v1 | 2026-12-29 |
 | [Against the Heathen and On the Incarnation (Modern English)](#against-the-heathen-and-on-the-incarnation-modern-english) | Athanasius | Modern English | v1 | 2026-12-29 |
+| [Confessions](#confessions) | Augustine | Classic | v1 | 2026-12-31 |
+| [Confessions (Modern English)](#confessions-modern-english) | Augustine | Modern English | v1 | 2026-12-31 |
+| [The Enchiridion and Other Books on the Faith](#the-enchiridion-and-other-books-on-the-faith) | Augustine | Classic | v1 | 2026-12-31 |
+| [The Enchiridion and Other Books on the Faith (Modern English)](#the-enchiridion-and-other-books-on-the-faith-modern-english) | Augustine | Modern English | v1 | 2026-12-31 |
 | [Homilies on First John](#homilies-on-first-john) | Augustine | Classic | v1 | 2026-12-29 |
 | [Homilies on First John (Modern English)](#homilies-on-first-john-modern-english) | Augustine | Modern English | v1 | 2026-12-29 |
 | [Homilies on the Songs of Ascents](#homilies-on-the-songs-of-ascents) | Augustine | Classic | v1 | 2026-12-29 |
 | [Homilies on the Songs of Ascents (Modern English)](#homilies-on-the-songs-of-ascents-modern-english) | Augustine | Modern English | v1 | 2026-12-29 |
+| [On Christian Doctrine](#on-christian-doctrine) | Augustine | Classic | v1 | 2026-12-31 |
+| [On Christian Doctrine (Modern English)](#on-christian-doctrine-modern-english) | Augustine | Modern English | v1 | 2026-12-31 |
+| [On Lying and Other Books on the Christian Life](#on-lying-and-other-books-on-the-christian-life) | Augustine | Classic | v1 | 2026-12-31 |
+| [On Lying and Other Books on the Christian Life (Modern English)](#on-lying-and-other-books-on-the-christian-life-modern-english) | Augustine | Modern English | v1 | 2026-12-31 |
+| [On Marriage and Virginity](#on-marriage-and-virginity) | Augustine | Classic | v1 | 2026-12-31 |
+| [On Marriage and Virginity (Modern English)](#on-marriage-and-virginity-modern-english) | Augustine | Modern English | v1 | 2026-12-31 |
+| [On the Trinity, Volume I](#on-the-trinity-volume-i) | Augustine | Classic | v1 | 2026-12-31 |
+| [On the Trinity, Volume I (Modern English)](#on-the-trinity-volume-i-modern-english) | Augustine | Modern English | v1 | 2026-12-31 |
+| [On the Trinity, Volume II](#on-the-trinity-volume-ii) | Augustine | Classic | v1 | 2026-12-31 |
+| [On the Trinity, Volume II (Modern English)](#on-the-trinity-volume-ii-modern-english) | Augustine | Modern English | v1 | 2026-12-31 |
+| [Writings on Grace, Volume I](#writings-on-grace-volume-i) | Augustine | Classic | v1 | 2026-12-31 |
+| [Writings on Grace, Volume I (Modern English)](#writings-on-grace-volume-i-modern-english) | Augustine | Modern English | v1 | 2026-12-31 |
+| [Writings on Grace, Volume II](#writings-on-grace-volume-ii) | Augustine | Classic | v1 | 2026-12-31 |
+| [Writings on Grace, Volume II (Modern English)](#writings-on-grace-volume-ii-modern-english) | Augustine | Modern English | v1 | 2026-12-31 |
+| [Writings on Grace, Volume III](#writings-on-grace-volume-iii) | Augustine | Classic | v1 | 2026-12-31 |
+| [Writings on Grace, Volume III (Modern English)](#writings-on-grace-volume-iii-modern-english) | Augustine | Modern English | v1 | 2026-12-31 |
+| [Writings on Grace, Volume IV](#writings-on-grace-volume-iv) | Augustine | Classic | v1 | 2026-12-31 |
+| [Writings on Grace, Volume IV (Modern English)](#writings-on-grace-volume-iv-modern-english) | Augustine | Modern English | v1 | 2026-12-31 |
 | [The Gospel Minister’s Maintenance Vindicated](#the-gospel-ministers-maintenance-vindicated) | Benjamin Keach | Classic | v1 | 2026-12-05 |
 | [The Gospel Minister’s Maintenance Vindicated (Modern English)](#the-gospel-ministers-maintenance-vindicated-modern-english) | Benjamin Keach | Modern English | v1 | 2026-12-05 |
 | [All of Grace](#all-of-grace) | Charles Spurgeon | Classic | v17 | 2026-11-18 |
-| [All of Grace (Modern English)](#all-of-grace-modern-english) | Charles Spurgeon | Modern English | v2 | 2026-11-22 |
+| [All of Grace (Modern English)](#all-of-grace-modern-english) | Charles Spurgeon | Modern English | v3 | 2026-12-31 |
 | [Morning and Evening](#morning-and-evening) | Charles Spurgeon | Classic | v1 | 2026-12-07 |
 | [Morning and Evening](#morning-and-evening) | Charles Spurgeon | Modern English | v1.1 (between Lulu revisions) | 2026-12-12 |
+| [The Unity of the Catholic Church and Other Treatises](#the-unity-of-the-catholic-church-and-other-treatises) | Cyprian | Classic | v1 | 2026-12-31 |
+| [The Unity of the Catholic Church and Other Treatises (Modern English)](#the-unity-of-the-catholic-church-and-other-treatises-modern-english) | Cyprian | Modern English | v1 | 2026-12-31 |
 | [On Simony](#on-simony) | Gregory the Great | Classic | v1 | 2026-12-29 |
 | [On Simony (Modern English)](#on-simony-modern-english) | Gregory the Great | Modern English | v1 | 2026-12-29 |
 | [The Pastoral Rule](#the-pastoral-rule) | Gregory the Great | Classic | v1 | 2026-12-29 |
@@ -53,7 +77,7 @@ Built with colophon 0.95.0.
 | [Grace Abounding to the Chief of Sinners (Modern English)](#grace-abounding-to-the-chief-of-sinners-modern-english) | John Bunyan | Modern English | v2 | 2026-11-22 |
 | [The Pilgrim's Progress](#the-pilgrims-progress) | John Bunyan | Classic | v17 | 2026-11-27 |
 | [The Pilgrim's Progress (Modern English)](#the-pilgrims-progress-modern-english) | John Bunyan | Modern English | v1 | 2026-11-22 |
-| [The Resurrection of the Dead and Eternal Judgment](#the-resurrection-of-the-dead-and-eternal-judgment) | John Bunyan | Classic | v1.1 (between Lulu revisions) | 2026-12-05 |
+| [The Resurrection of the Dead and Eternal Judgment](#the-resurrection-of-the-dead-and-eternal-judgment) | John Bunyan | Classic | v2 | 2026-12-31 |
 | [The Resurrection of the Dead and Eternal Judgment (Modern English)](#the-resurrection-of-the-dead-and-eternal-judgment-modern-english) | John Bunyan | Modern English | v1 | 2026-12-05 |
 | [Questions about the Nature and Perpetuity of the Seventh-Day Sabbath](#questions-about-the-nature-and-perpetuity-of-the-seventh-day-sabbath) | John Bunyan | Classic | v1 | 2026-12-11 |
 | [Questions about the Nature and Perpetuity of the Seventh-Day Sabbath (Modern English)](#questions-about-the-nature-and-perpetuity-of-the-seventh-day-sabbath-modern-english) | John Bunyan | Modern English | v1 | 2026-12-11 |
@@ -89,12 +113,14 @@ Built with colophon 0.95.0.
 | [The Glorious Feast of the Gospel (Modern English)](#the-glorious-feast-of-the-gospel-modern-english) | Richard Sibbes | Modern English | v1 | 2026-11-22 |
 | [Letters](#letters) | Samuel Rutherford | Classic | v1 | 2026-12-22 |
 | [Letters](#letters) | Samuel Rutherford | Modern English | v1 | 2026-12-22 |
-| [Lex, Rex](#lex-rex) | Samuel Rutherford | Classic | v1 | 2026-12-18 |
-| [Lex, Rex (Modern English)](#lex-rex-modern-english) | Samuel Rutherford | Modern English | v1 | 2026-12-18 |
+| [Lex, Rex](#lex-rex) | Samuel Rutherford | Classic | v2 | 2026-12-31 |
+| [Lex, Rex (Modern English)](#lex-rex-modern-english) | Samuel Rutherford | Modern English | v2 | 2026-12-31 |
+| [The Apology and Other Writings](#the-apology-and-other-writings) | Tertullian | Classic | v1 | 2026-12-31 |
+| [The Apology and Other Writings (Modern English)](#the-apology-and-other-writings-modern-english) | Tertullian | Modern English | v1 | 2026-12-31 |
 | [The Crook in the Lot](#the-crook-in-the-lot) | Thomas Boston | Classic | v3 | 2026-11-27 |
 | [The Crook in the Lot (Modern English)](#the-crook-in-the-lot-modern-english) | Thomas Boston | Modern English | v2 | 2026-11-27 |
 | [Precious Remedies Against Satan’s Devices](#precious-remedies-against-satans-devices) | Thomas Brooks | Classic | v3.1 (between Lulu revisions) | 2026-12-11 |
-| [Precious Remedies Against Satan’s Devices (Modern English)](#precious-remedies-against-satans-devices-modern-english) | Thomas Brooks | Modern English | v1 | 2026-11-22 |
+| [Precious Remedies Against Satan’s Devices (Modern English)](#precious-remedies-against-satans-devices-modern-english) | Thomas Brooks | Modern English | v2 | 2026-12-31 |
 | [The Secret Key of Heaven](#the-secret-key-of-heaven) | Thomas Brooks | Classic | v9.1 (between Lulu revisions) | 2026-12-11 |
 | [The Secret Key of Heaven (Modern English)](#the-secret-key-of-heaven-modern-english) | Thomas Brooks | Modern English | v1 | 2026-11-22 |
 | [The Surest and Safest Way of Thriving](#the-surest-and-safest-way-of-thriving) | Thomas Gouge | Classic | v2.1 (between Lulu revisions) | 2026-12-11 |
@@ -105,12 +131,14 @@ Built with colophon 0.95.0.
 | [Theses Sabbaticae (Modern English)](#theses-sabbaticae-modern-english) | Thomas Shepard | Modern English | v1 | 2026-12-11 |
 | [A Divine Cordial](#a-divine-cordial) | Thomas Watson | Classic | v3 | 2026-11-18 |
 | [A Divine Cordial (Modern English)](#a-divine-cordial-modern-english) | Thomas Watson | Modern English | v2 | 2026-11-22 |
+| [The Commonitory, with Phoebadius and Leporius](#the-commonitory-with-phoebadius-and-leporius) | Vincent of Lérins | Classic | v1 | 2026-12-31 |
+| [The Commonitory, with Phoebadius and Leporius (Modern English)](#the-commonitory-with-phoebadius-and-leporius-modern-english) | Vincent of Lérins | Modern English | v1 | 2026-12-31 |
 | [Of Domestical Duties](#of-domestical-duties) | William Gouge | Classic | v4.1 (between Lulu revisions) | 2026-12-11 |
 | [Of Domestical Duties (Modern English)](#of-domestical-duties-modern-english) | William Gouge | Modern English | v1 | 2026-11-22 |
 | [The Sabbath’s Sanctification](#the-sabbaths-sanctification) | William Gouge | Classic | v1 | 2026-12-11 |
 | [The Sabbath’s Sanctification (Modern English)](#the-sabbaths-sanctification-modern-english) | William Gouge | Modern English | v1 | 2026-12-11 |
 | [Christian Economy](#christian-economy) | William Perkins | Classic | v5 | 2026-11-22 |
-| [Christian Economy (Modern English)](#christian-economy-modern-english) | William Perkins | Modern English | v1 | 2026-11-22 |
+| [Christian Economy (Modern English)](#christian-economy-modern-english) | William Perkins | Modern English | v2 | 2026-12-31 |
 
 ## The 1689 Baptist Confession of Faith: With Catechisms
 
@@ -220,6 +248,71 @@ Athanasius's Against the Heathen and On the Incarnation in modern English: Archi
 - sign-off note: Based on: the Classic v1 (athanasius/on-the-incarnation/v1).
 - files: `on-the-incarnation-v1-cover-modern-front.png`, `on-the-incarnation-v1-cover-modern.pdf`, `on-the-incarnation-v1-modern.epub`, `on-the-incarnation-v1-modern.pdf`, `on-the-incarnation-v1-modern-reader.html`, `on-the-incarnation-v1-cover-modern-back.webp`, `on-the-incarnation-v1-cover-modern-spine.webp`, `on-the-incarnation-v1-cover-modern-front.webp`
 
+## Confessions
+
+Augustine's Confessions, all thirteen books, with our own English translation: the Latin of Knöll's critical edition (Vienna, 1896), typed from the printed page, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/augustine/confessions`
+- version v1: tag `augustine/confessions/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of Confessionum libri tredecim, ed. P. Knöll, CSEL 33 (Vienna, 1896), corrected from the manuscripts he reports. Method and list: source/SOURCES.md <https://archive.org/details/corpusscriptoru11wiengoog>, `source/confessiones-1896.thml.xml` (sha256 `be4609d1c4c4dcaa…`)
+- witness: J. Gibb and W. Montgomery, The Confessions of Augustine (Cambridge, 1908): the check on Knöll's use of the manuscripts
+- witness: A second copy of Knöll's edition, read by machine and compared word by word <https://archive.org/details/corpusscriptorum0033unse>
+- files: `confessions-v1.epub`, `confessions-v1.pdf`, `confessions-v1-cover-front.png`, `confessions-v1-cover.pdf`, `confessions-v1-reader.html`, `confessions-v1-compare.html`, `confessions-v1-parallel.html`, `confessions-v1-cover-back.webp`, `confessions-v1-cover-spine.webp`, `confessions-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 79,592 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 8 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## Confessions (Modern English)
+
+Our English translation of Augustine's Confessions, all thirteen books, made from the Latin of Knöll's critical edition (Vienna, 1896) and checked against it section by section, with notes.
+
+- folder: `books/augustine/confessions`
+- version v1: tag `augustine/confessions/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (augustine/confessions/v1).
+- files: `confessions-v1-modern.epub`, `confessions-v1-modern.pdf`, `confessions-v1-cover-modern-front.png`, `confessions-v1-cover-modern.pdf`, `confessions-v1-modern-reader.html`, `confessions-v1-cover-modern-back.webp`, `confessions-v1-cover-modern-spine.webp`, `confessions-v1-cover-modern-front.webp`
+
+## The Enchiridion and Other Books on the Faith
+
+Six works in which Augustine teaches the faith simply, the Enchiridion first, with our own English translation: the Latin typed from the best public-domain editions, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/augustine/enchiridion-and-other-books-on-the-faith`
+- version v1: tag `augustine/enchiridion-and-other-books-on-the-faith/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of six works of Augustine on the faith (Krabinger, 1861; Patrologia Latina 40, 1845; CSEL 25, 1, 1891, and 41, 1900). Method and list: source/SOURCES.md <https://archive.org/details/saureliiaugusti01augugoog>, `source/enchiridion-and-other-books.thml.xml` (sha256 `391a8732486ea7f4…`)
+- witness: The Benedictines' text in Migne, Patrologia Latina 40 (Paris, 1845), compared word by word, and the source of the chapter and section numbers <https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_40>
+- files: `enchiridion-and-other-books-on-the-faith-v1-cover-front.png`, `enchiridion-and-other-books-on-the-faith-v1-cover.pdf`, `enchiridion-and-other-books-on-the-faith-v1.epub`, `enchiridion-and-other-books-on-the-faith-v1.pdf`, `enchiridion-and-other-books-on-the-faith-v1-reader.html`, `enchiridion-and-other-books-on-the-faith-v1-compare.html`, `enchiridion-and-other-books-on-the-faith-v1-parallel.html`, `enchiridion-and-other-books-on-the-faith-v1-cover-back.webp`, `enchiridion-and-other-books-on-the-faith-v1-cover-spine.webp`, `enchiridion-and-other-books-on-the-faith-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 60,582 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## The Enchiridion and Other Books on the Faith (Modern English)
+
+Our English translation of six works in which Augustine teaches the faith simply, the Enchiridion first, made from the Latin of the best public-domain editions and checked against it section by section, with notes.
+
+- folder: `books/augustine/enchiridion-and-other-books-on-the-faith`
+- version v1: tag `augustine/enchiridion-and-other-books-on-the-faith/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (augustine/enchiridion-and-other-books-on-the-faith/v1).
+- files: `enchiridion-and-other-books-on-the-faith-v1-cover-modern-front.png`, `enchiridion-and-other-books-on-the-faith-v1-cover-modern.pdf`, `enchiridion-and-other-books-on-the-faith-v1-modern.epub`, `enchiridion-and-other-books-on-the-faith-v1-modern.pdf`, `enchiridion-and-other-books-on-the-faith-v1-modern-reader.html`, `enchiridion-and-other-books-on-the-faith-v1-cover-modern-back.webp`, `enchiridion-and-other-books-on-the-faith-v1-cover-modern-spine.webp`, `enchiridion-and-other-books-on-the-faith-v1-cover-modern-front.webp`
+
 ## Homilies on First John
 
 Augustine's ten homilies on the First Epistle of John, with our own English translation: the Latin of the Benedictines of Saint-Maur (1680, reprinted 1845), typed from the printed page, and a new translation into modern English checked against it, with explanatory notes.
@@ -284,6 +377,294 @@ Our English translation of Augustine's sermons on the fifteen Songs of Ascents (
 - sign-off note: Based on: the Classic v1 (augustine/homilies-on-the-songs-of-ascents/v1).
 - files: `homilies-on-the-songs-of-ascents-v1-cover-modern-front.png`, `homilies-on-the-songs-of-ascents-v1-cover-modern.pdf`, `homilies-on-the-songs-of-ascents-v1-modern.epub`, `homilies-on-the-songs-of-ascents-v1-modern.pdf`, `homilies-on-the-songs-of-ascents-v1-modern-reader.html`, `homilies-on-the-songs-of-ascents-v1-cover-modern-back.webp`, `homilies-on-the-songs-of-ascents-v1-cover-modern-spine.webp`, `homilies-on-the-songs-of-ascents-v1-cover-modern-front.webp`
 
+## On Christian Doctrine
+
+Augustine's four books On Christian Doctrine, with our own English translation: the Benedictines' Latin, typed from the printed page, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/augustine/on-christian-doctrine`
+- version v1: tag `augustine/on-christian-doctrine/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of De doctrina christiana, Patrologia Latina 34 (Paris, 1845). Method and list: source/SOURCES.md <https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_34>, `source/de-doctrina-christiana-1845.thml.xml` (sha256 `8fab10137c398e24…`)
+- witness: Other machine readings of the same volume, compared word by word
+- files: `on-christian-doctrine-v1-cover-front.png`, `on-christian-doctrine-v1-cover.pdf`, `on-christian-doctrine-v1.epub`, `on-christian-doctrine-v1.pdf`, `on-christian-doctrine-v1-reader.html`, `on-christian-doctrine-v1-compare.html`, `on-christian-doctrine-v1-parallel.html`, `on-christian-doctrine-v1-cover-back.webp`, `on-christian-doctrine-v1-cover-spine.webp`, `on-christian-doctrine-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 40,599 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## On Christian Doctrine (Modern English)
+
+Our English translation of Augustine's four books On Christian Doctrine, made from the Benedictines' Latin and checked against it section by section, with notes.
+
+- folder: `books/augustine/on-christian-doctrine`
+- version v1: tag `augustine/on-christian-doctrine/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (augustine/on-christian-doctrine/v1).
+- files: `on-christian-doctrine-v1-cover-modern-front.png`, `on-christian-doctrine-v1-cover-modern.pdf`, `on-christian-doctrine-v1-modern.epub`, `on-christian-doctrine-v1-modern.pdf`, `on-christian-doctrine-v1-modern-reader.html`, `on-christian-doctrine-v1-cover-modern-back.webp`, `on-christian-doctrine-v1-cover-modern-spine.webp`, `on-christian-doctrine-v1-cover-modern-front.webp`
+
+## On Lying and Other Books on the Christian Life
+
+Augustine's works on lying, manual work, patience and care for the dead, with our own English translation: the Latin of the Vienna critical edition (1900), typed from the printed page, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/augustine/on-lying-and-other-books`
+- version v1: tag `augustine/on-lying-and-other-books/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of De mendacio, Contra mendacium, De opere monachorum, De patientia and De cura pro mortuis gerenda, ed. Zycha, CSEL 41 (Vienna, 1900). Method and list: source/SOURCES.md <https://archive.org/details/sanctiavreliavg01zychgoog>, `source/de-mendacio-et-alia-1900.thml.xml` (sha256 `c16998845b7578fb…`)
+- witness: The Benedictines' text in Migne, Patrologia Latina 40 (Paris, 1845), compared by machine word by word <https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_40>
+- files: `on-lying-and-other-books-v1-cover-front.png`, `on-lying-and-other-books-v1-cover.pdf`, `on-lying-and-other-books-v1.epub`, `on-lying-and-other-books-v1.pdf`, `on-lying-and-other-books-v1-reader.html`, `on-lying-and-other-books-v1-compare.html`, `on-lying-and-other-books-v1-parallel.html`, `on-lying-and-other-books-v1-cover-back.webp`, `on-lying-and-other-books-v1-cover-spine.webp`, `on-lying-and-other-books-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 48,671 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## On Lying and Other Books on the Christian Life (Modern English)
+
+Our English translation of Augustine's works on lying, manual work, patience and care for the dead, made from the Latin of the Vienna critical edition (1900) and checked against it section by section, with notes.
+
+- folder: `books/augustine/on-lying-and-other-books`
+- version v1: tag `augustine/on-lying-and-other-books/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (augustine/on-lying-and-other-books/v1).
+- files: `on-lying-and-other-books-v1-cover-modern-front.png`, `on-lying-and-other-books-v1-cover-modern.pdf`, `on-lying-and-other-books-v1-modern.epub`, `on-lying-and-other-books-v1-modern.pdf`, `on-lying-and-other-books-v1-modern-reader.html`, `on-lying-and-other-books-v1-cover-modern-back.webp`, `on-lying-and-other-books-v1-cover-modern-spine.webp`, `on-lying-and-other-books-v1-cover-modern-front.webp`
+
+## On Marriage and Virginity
+
+Augustine's works on marriage, virginity, widowhood and continence, with our own English translation: the Latin of the Vienna critical edition (1900), typed from the printed page, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/augustine/on-marriage-and-virginity`
+- version v1: tag `augustine/on-marriage-and-virginity/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of De bono coniugali, De sancta uirginitate, De bono uiduitatis and De continentia, ed. Zycha, CSEL 41 (Vienna, 1900). Method and list: source/SOURCES.md <https://archive.org/details/sanctiavreliavg01zychgoog>, `source/de-coniugio-et-uirginitate-1900.thml.xml` (sha256 `328d76470e4d1b3f…`)
+- witness: The Benedictines' text in Migne, Patrologia Latina 40 (Paris, 1845), compared by machine word by word <https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_40>
+- files: `on-marriage-and-virginity-v1-cover-front.png`, `on-marriage-and-virginity-v1-cover.pdf`, `on-marriage-and-virginity-v1.epub`, `on-marriage-and-virginity-v1.pdf`, `on-marriage-and-virginity-v1-reader.html`, `on-marriage-and-virginity-v1-compare.html`, `on-marriage-and-virginity-v1-parallel.html`, `on-marriage-and-virginity-v1-cover-back.webp`, `on-marriage-and-virginity-v1-cover-spine.webp`, `on-marriage-and-virginity-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 37,643 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## On Marriage and Virginity (Modern English)
+
+Our English translation of Augustine's works on marriage, virginity, widowhood and continence, made from the Latin of the Vienna critical edition (1900) and checked against it section by section, with notes.
+
+- folder: `books/augustine/on-marriage-and-virginity`
+- version v1: tag `augustine/on-marriage-and-virginity/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (augustine/on-marriage-and-virginity/v1).
+- files: `on-marriage-and-virginity-v1-cover-modern-front.png`, `on-marriage-and-virginity-v1-cover-modern.pdf`, `on-marriage-and-virginity-v1-modern.epub`, `on-marriage-and-virginity-v1-modern.pdf`, `on-marriage-and-virginity-v1-modern-reader.html`, `on-marriage-and-virginity-v1-cover-modern-back.webp`, `on-marriage-and-virginity-v1-cover-modern-spine.webp`, `on-marriage-and-virginity-v1-cover-modern-front.webp`
+
+## On the Trinity, Volume I
+
+Books 1 to 8 of Augustine's On the Trinity, with our own English translation: the Benedictines' Latin, typed from the printed page, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/augustine/on-the-trinity-1`
+- version v1: tag `augustine/on-the-trinity-1/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of De Trinitate, books 1 to 8, Patrologia Latina 42 (Paris, 1886 printing). Method and list: source/SOURCES.md <https://archive.org/details/patrologiaecursu0042mign>, `source/de-trinitate-1-1886.thml.xml` (sha256 `d09b82a5bd3c8cc1…`)
+- witness: The first printing of the same volume (Paris, 1845), compared word by word <https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_42>
+- files: `on-the-trinity-1-v1-cover-front.png`, `on-the-trinity-1-v1-cover.pdf`, `on-the-trinity-1-v1.epub`, `on-the-trinity-1-v1.pdf`, `on-the-trinity-1-v1-reader.html`, `on-the-trinity-1-v1-compare.html`, `on-the-trinity-1-v1-parallel.html`, `on-the-trinity-1-v1-cover-back.webp`, `on-the-trinity-1-v1-cover-spine.webp`, `on-the-trinity-1-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 59,380 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## On the Trinity, Volume I (Modern English)
+
+Our English translation of books 1 to 8 of Augustine's On the Trinity, made from the Benedictines' Latin and checked against it section by section, with notes.
+
+- folder: `books/augustine/on-the-trinity-1`
+- version v1: tag `augustine/on-the-trinity-1/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (augustine/on-the-trinity-1/v1).
+- files: `on-the-trinity-1-v1-cover-modern-front.png`, `on-the-trinity-1-v1-cover-modern.pdf`, `on-the-trinity-1-v1-modern.epub`, `on-the-trinity-1-v1-modern.pdf`, `on-the-trinity-1-v1-modern-reader.html`, `on-the-trinity-1-v1-cover-modern-back.webp`, `on-the-trinity-1-v1-cover-modern-spine.webp`, `on-the-trinity-1-v1-cover-modern-front.webp`
+
+## On the Trinity, Volume II
+
+Books 9 to 15 of Augustine's On the Trinity, with our own English translation: the Benedictines' Latin, typed from the printed page, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/augustine/on-the-trinity-2`
+- version v1: tag `augustine/on-the-trinity-2/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of De Trinitate, books 9 to 15, Patrologia Latina 42 (Paris, 1886 printing). Method and list: source/SOURCES.md <https://archive.org/details/patrologiaecursu0042mign>, `source/de-trinitate-2-1886.thml.xml` (sha256 `4af0dec5224bbb74…`)
+- witness: The first printing of the same volume (Paris, 1845), compared word by word <https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_42>
+- files: `on-the-trinity-2-v1-cover-front.png`, `on-the-trinity-2-v1-cover.pdf`, `on-the-trinity-2-v1.epub`, `on-the-trinity-2-v1.pdf`, `on-the-trinity-2-v1-reader.html`, `on-the-trinity-2-v1-compare.html`, `on-the-trinity-2-v1-parallel.html`, `on-the-trinity-2-v1-cover-back.webp`, `on-the-trinity-2-v1-cover-spine.webp`, `on-the-trinity-2-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 57,703 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## On the Trinity, Volume II (Modern English)
+
+Our English translation of books 9 to 15 of Augustine's On the Trinity, made from the Benedictines' Latin and checked against it section by section, with notes.
+
+- folder: `books/augustine/on-the-trinity-2`
+- version v1: tag `augustine/on-the-trinity-2/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (augustine/on-the-trinity-2/v1).
+- files: `on-the-trinity-2-v1-cover-modern-front.png`, `on-the-trinity-2-v1-cover-modern.pdf`, `on-the-trinity-2-v1-modern.epub`, `on-the-trinity-2-v1-modern.pdf`, `on-the-trinity-2-v1-modern-reader.html`, `on-the-trinity-2-v1-cover-modern-back.webp`, `on-the-trinity-2-v1-cover-modern-spine.webp`, `on-the-trinity-2-v1-cover-modern-front.webp`
+
+## Writings on Grace, Volume I
+
+Augustine's first three works on grace, On the Merits and Forgiveness of Sins, On the Spirit and the Letter, and On Nature and Grace, with our own English translation: the Latin of the Vienna critical edition (1913), typed from the printed page, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/augustine/writings-on-grace-1`
+- version v1: tag `augustine/writings-on-grace-1/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of De peccatorum meritis et remissione, De spiritu et littera and De natura et gratia, ed. Urba and Zycha, CSEL 60 (Vienna, 1913). Method and list: source/SOURCES.md <https://archive.org/details/corpusscriptorum60auguuoft>, `source/writings-on-grace-1-1913.thml.xml` (sha256 `22a5e79eee86691d…`)
+- witness: The Benedictines' text in Migne, Patrologia Latina 44 (Paris, 1845), compared by machine word by word <https://archive.org/details/patrologiaecursu0044mign>
+- files: `writings-on-grace-1-v1-cover-front.png`, `writings-on-grace-1-v1-cover.pdf`, `writings-on-grace-1-v1.epub`, `writings-on-grace-1-v1.pdf`, `writings-on-grace-1-v1-reader.html`, `writings-on-grace-1-v1-compare.html`, `writings-on-grace-1-v1-parallel.html`, `writings-on-grace-1-v1-cover-back.webp`, `writings-on-grace-1-v1-cover-spine.webp`, `writings-on-grace-1-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 69,685 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## Writings on Grace, Volume I (Modern English)
+
+Our English translation of Augustine's first three works on grace, On the Merits and Forgiveness of Sins, On the Spirit and the Letter, and On Nature and Grace, made from the Latin of the Vienna critical edition (1913) and checked against it section by section, with notes.
+
+- folder: `books/augustine/writings-on-grace-1`
+- version v1: tag `augustine/writings-on-grace-1/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (augustine/writings-on-grace-1/v1).
+- files: `writings-on-grace-1-v1-cover-modern-front.png`, `writings-on-grace-1-v1-cover-modern.pdf`, `writings-on-grace-1-v1-modern.epub`, `writings-on-grace-1-v1-modern.pdf`, `writings-on-grace-1-v1-modern-reader.html`, `writings-on-grace-1-v1-cover-modern-back.webp`, `writings-on-grace-1-v1-cover-modern-spine.webp`, `writings-on-grace-1-v1-cover-modern-front.webp`
+
+## Writings on Grace, Volume II
+
+Augustine's four books on the soul and its origin and his four against two letters of the Pelagians, with our own English translation: the Latin of the Vienna critical edition (1913), typed from the printed page, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/augustine/writings-on-grace-2`
+- version v1: tag `augustine/writings-on-grace-2/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of De anima et eius origine and Contra duas epistulas Pelagianorum, ed. Urba and Zycha, CSEL 60 (Vienna, 1913). Method and list: source/SOURCES.md <https://archive.org/details/corpusscriptorum60auguuoft>, `source/writings-on-grace-2-1913.thml.xml` (sha256 `cdefcbd3daeea0f5…`)
+- witness: The Benedictines' text in Migne, Patrologia Latina 44 (Paris, 1845), compared by machine word by word <https://archive.org/details/patrologiaecursu0044mign>
+- files: `writings-on-grace-2-v1-cover-front.png`, `writings-on-grace-2-v1-cover.pdf`, `writings-on-grace-2-v1.epub`, `writings-on-grace-2-v1.pdf`, `writings-on-grace-2-v1-reader.html`, `writings-on-grace-2-v1-compare.html`, `writings-on-grace-2-v1-parallel.html`, `writings-on-grace-2-v1-cover-back.webp`, `writings-on-grace-2-v1-cover-spine.webp`, `writings-on-grace-2-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 64,238 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## Writings on Grace, Volume II (Modern English)
+
+Our English translation of Augustine's four books on the soul and its origin and his four against two letters of the Pelagians, made from the Latin of the Vienna critical edition (1913) and checked against it section by section, with notes.
+
+- folder: `books/augustine/writings-on-grace-2`
+- version v1: tag `augustine/writings-on-grace-2/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (augustine/writings-on-grace-2/v1).
+- files: `writings-on-grace-2-v1-cover-modern-front.png`, `writings-on-grace-2-v1-cover-modern.pdf`, `writings-on-grace-2-v1-modern.epub`, `writings-on-grace-2-v1-modern.pdf`, `writings-on-grace-2-v1-modern-reader.html`, `writings-on-grace-2-v1-cover-modern-back.webp`, `writings-on-grace-2-v1-cover-modern-spine.webp`, `writings-on-grace-2-v1-cover-modern-front.webp`
+
+## Writings on Grace, Volume III
+
+Augustine's four works against Pelagius and his followers in the order of the critical edition, from On Man's Perfection in Righteousness to On Marriage and Desire, with our own English translation: the Latin of the Vienna critical edition (1902), typed from the printed page, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/augustine/writings-on-grace-3`
+- version v1: tag `augustine/writings-on-grace-3/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of De perfectione iustitiae hominis, De gestis Pelagii, De gratia Christi et de peccato originali and De nuptiis et concupiscentia, ed. Urba and Zycha, CSEL 42 (Vienna, 1902). Method and list: source/SOURCES.md <https://archive.org/details/CorpusScriptorumEcclesiasticorumLatinorum42>, `source/writings-on-grace-3-1902.thml.xml` (sha256 `cb70acee99c247a3…`)
+- witness: The Benedictines' text in Migne, Patrologia Latina 44 (Paris, 1845), compared by machine word by word <https://archive.org/details/patrologiaecursu0044mign>
+- files: `writings-on-grace-3-v1-cover-front.png`, `writings-on-grace-3-v1-cover.pdf`, `writings-on-grace-3-v1.epub`, `writings-on-grace-3-v1.pdf`, `writings-on-grace-3-v1-reader.html`, `writings-on-grace-3-v1-compare.html`, `writings-on-grace-3-v1-parallel.html`, `writings-on-grace-3-v1-cover-back.webp`, `writings-on-grace-3-v1-cover-spine.webp`, `writings-on-grace-3-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 68,964 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## Writings on Grace, Volume III (Modern English)
+
+Our English translation of Augustine's four works against Pelagius and his followers in the order of the critical edition, from On Man's Perfection in Righteousness to On Marriage and Desire, made from the Latin of the Vienna critical edition (1902) and checked against it section by section, with notes.
+
+- folder: `books/augustine/writings-on-grace-3`
+- version v1: tag `augustine/writings-on-grace-3/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (augustine/writings-on-grace-3/v1).
+- files: `writings-on-grace-3-v1-cover-modern-front.png`, `writings-on-grace-3-v1-cover-modern.pdf`, `writings-on-grace-3-v1-modern.epub`, `writings-on-grace-3-v1-modern.pdf`, `writings-on-grace-3-v1-modern-reader.html`, `writings-on-grace-3-v1-cover-modern-back.webp`, `writings-on-grace-3-v1-cover-modern-spine.webp`, `writings-on-grace-3-v1-cover-modern-front.webp`
+
+## Writings on Grace, Volume IV
+
+Augustine's last four books on grace, with our own English translation: the Benedictines' Latin, typed from the printed page, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/augustine/writings-on-grace-4`
+- version v1: tag `augustine/writings-on-grace-4/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of four books of Augustine on grace, Patrologia Latina 44-45 (Paris, 1845). Method and list: source/SOURCES.md <https://archive.org/details/patrologiaecursu0044mign>, `source/writings-on-grace-4-1845.thml.xml` (sha256 `12a0970434b38c62…`)
+- witness: Other machine readings of the same volumes, compared word by word <https://archive.org/details/patrologiaecursu0045mign>
+- files: `writings-on-grace-4-v1-cover-front.png`, `writings-on-grace-4-v1-cover.pdf`, `writings-on-grace-4-v1.epub`, `writings-on-grace-4-v1.pdf`, `writings-on-grace-4-v1-reader.html`, `writings-on-grace-4-v1-compare.html`, `writings-on-grace-4-v1-parallel.html`, `writings-on-grace-4-v1-cover-back.webp`, `writings-on-grace-4-v1-cover-spine.webp`, `writings-on-grace-4-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 54,344 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## Writings on Grace, Volume IV (Modern English)
+
+Our English translation of Augustine's last four books on grace, made from the Benedictines' Latin and checked against it section by section, with notes.
+
+- folder: `books/augustine/writings-on-grace-4`
+- version v1: tag `augustine/writings-on-grace-4/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (augustine/writings-on-grace-4/v1).
+- files: `writings-on-grace-4-v1-cover-modern-front.png`, `writings-on-grace-4-v1-cover-modern.pdf`, `writings-on-grace-4-v1-modern.epub`, `writings-on-grace-4-v1-modern.pdf`, `writings-on-grace-4-v1-modern-reader.html`, `writings-on-grace-4-v1-cover-modern-back.webp`, `writings-on-grace-4-v1-cover-modern-spine.webp`, `writings-on-grace-4-v1-cover-modern-front.webp`
+
 ## The Gospel Minister’s Maintenance Vindicated
 
 Keach's The Gospel Minister's Maintenance Vindicated from the printing of 1689, EEBO-TCP A47561, the transcription's slips corrected from the page images.
@@ -343,12 +724,12 @@ Fidelity to the source (counted from the TEI's record of every decision; ./fgb c
 Spurgeon's All of Grace in the words of the 1886 printing (New York, Robert Carter & Brothers), newly transcribed from the page images, in place of CCEL's reworded text.
 
 - folder: `books/charles-spurgeon/all-of-grace`
-- version v2: tag `charles-spurgeon/all-of-grace/modern/v2`, signed off 2026-11-22 by Courtney
+- version v3: tag `charles-spurgeon/all-of-grace/modern/v3`, signed off 2026-12-31 by Courtney
 - template: fgbooks 0.14.0
-- print: Lulu revision 2 of the Modern English paperback, a Lulu book of its own
+- print: Lulu revision 3 of the Modern English paperback, a Lulu book of its own
 - its text follows the Classic v17
 - sign-off note: Based on: the Classic v17 (charles-spurgeon/all-of-grace/v17).
-- files: `all-of-grace-v2-modern.pdf`, `all-of-grace-v2-cover-modern.pdf`, `all-of-grace-v2-cover-modern-front.png`, `all-of-grace-v2-modern.epub`, `all-of-grace-v2-modern-reader.html`, `all-of-grace-v2-cover-modern-back.webp`, `all-of-grace-v2-cover-modern-spine.webp`, `all-of-grace-v2-cover-modern-front.webp`
+- files: `all-of-grace-v3-modern.epub`, `all-of-grace-v3-modern.pdf`, `all-of-grace-v3-cover-modern-front.png`, `all-of-grace-v3-cover-modern.pdf`, `all-of-grace-v3-modern-reader.html`, `all-of-grace-v3-cover-modern-back.webp`, `all-of-grace-v3-cover-modern-spine.webp`, `all-of-grace-v3-cover-modern-front.webp`
 
 ## Morning and Evening
 
@@ -391,6 +772,38 @@ Tools: the folder as at v1; the ebook as colophon 0.84.0 builds it (morning-and-
 
 Print: the same as v1, page for page (Lulu revision 1).
 - files: `morning-and-evening-v1-cover-modern-front.png`, `morning-and-evening-v1.1-modern.epub`, `morning-and-evening-v1-cover-vol-1-modern.pdf`, `morning-and-evening-v1-cover-vol-2-modern.pdf`, `morning-and-evening-v1-vol-1-modern.pdf`, `morning-and-evening-v1-vol-2-modern.pdf`, `morning-and-evening-v1.1-modern-reader.html`, `morning-and-evening-v1.1-modern-daily.html`, `morning-and-evening-v1-cover-vol-1-modern-back.webp`, `morning-and-evening-v1-cover-vol-1-modern-spine.webp`, `morning-and-evening-v1-cover-vol-1-modern-front.webp`, `morning-and-evening-v1-cover-vol-2-modern-back.webp`, `morning-and-evening-v1-cover-vol-2-modern-spine.webp`, `morning-and-evening-v1-cover-vol-2-modern-front.webp`
+
+## The Unity of the Catholic Church and Other Treatises
+
+Eleven treatises of Cyprian of Carthage, among them The Unity of the Catholic Church, On the Lapsed, On the Lord's Prayer, On Mortality and On Works and Alms, with our own English translation: the Latin of Hartel's critical edition (1868), typed from the printed page, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/cyprian/on-the-unity-of-the-church`
+- version v1: tag `cyprian/on-the-unity-of-the-church/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of eleven treatises of Cyprian, ed. Hartel, CSEL 3.1 (Vienna, 1868). Method and list: source/SOURCES.md <https://archive.org/details/sthascicaecilic00hartgoog>, `source/tractatus-1868.thml.xml` (sha256 `60584016ebb637d8…`)
+- witness: Another machine reading of the same print, compared word by word
+- files: `on-the-unity-of-the-church-v1-cover-front.png`, `on-the-unity-of-the-church-v1-cover.pdf`, `on-the-unity-of-the-church-v1.epub`, `on-the-unity-of-the-church-v1.pdf`, `on-the-unity-of-the-church-v1-reader.html`, `on-the-unity-of-the-church-v1-compare.html`, `on-the-unity-of-the-church-v1-parallel.html`, `on-the-unity-of-the-church-v1-cover-back.webp`, `on-the-unity-of-the-church-v1-cover-spine.webp`, `on-the-unity-of-the-church-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 50,977 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## The Unity of the Catholic Church and Other Treatises (Modern English)
+
+Our English translation of eleven treatises of Cyprian of Carthage, made from the Latin of Hartel's critical edition (1868) and checked against it section by section, with notes.
+
+- folder: `books/cyprian/on-the-unity-of-the-church`
+- version v1: tag `cyprian/on-the-unity-of-the-church/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (cyprian/on-the-unity-of-the-church/v1).
+- files: `on-the-unity-of-the-church-v1-cover-modern-front.png`, `on-the-unity-of-the-church-v1-cover-modern.pdf`, `on-the-unity-of-the-church-v1-modern.epub`, `on-the-unity-of-the-church-v1-modern.pdf`, `on-the-unity-of-the-church-v1-modern-reader.html`, `on-the-unity-of-the-church-v1-cover-modern-back.webp`, `on-the-unity-of-the-church-v1-cover-modern-spine.webp`, `on-the-unity-of-the-church-v1-cover-modern-front.webp`
 
 ## On Simony
 
@@ -593,20 +1006,16 @@ Bunyan's Pilgrim's Progress, both parts, as CCEL gives it (Logos's text of the 1
 Bunyan's The Resurrection of the Dead, and Eternal Judgment in the words and italics of the first edition (1665), the only one printed in his lifetime: the EEBO-TCP transcription checked against the page images, its slips and gaps read from the page, in modern spelling.
 
 - folder: `books/john-bunyan/the-resurrection-of-the-dead`
-- version v1.1: tag `john-bunyan/the-resurrection-of-the-dead/v1.1`, signed off 2026-12-05 by Courtney
+- version v2: tag `john-bunyan/the-resurrection-of-the-dead/v2`, signed off 2026-12-31 by Courtney
 - template: fgbooks 0.15.0
-- print: Lulu revision 1 of this paperback
-- a point version: an improved ebook after Lulu revision 1; the print PDFs are that revision's (v1, built from its tag)
-- sign-off note: Print: changed since v1 (the-resurrection-of-the-dead.pdf: 24 page(s) differ: 5, 71, 73, 77, 79, 81, 83, 87, 89, 93, 95, 99 ...); not a Lulu revision.
-
-Chapter 7 short title dropped from contents and running heads
+- print: Lulu revision 2 of this paperback
 - source: EEBO-TCP A30200: The Resurrection of the Dead, and Eternall Judgement (London: Francis Smith, [1665]; Wing B5581), the first edition, keyed from the British Library copy (EEBO image set 102285): source/SOURCES.md <https://github.com/textcreationpartnership/A30200>, `source/A30200.tcp.xml` (sha256 `d1ccc8339760d53e…`)
 - source: Our corrections to the transcription (CC0): 42 places where the TCP differs from the 1665 page, each read on the page image of the same British Library copy, with its evidence <https://archive.org/details/bim_early-english-books-1641-1700_the-resurrection-of-the-_bunyan-john_1665>, `source/A30200.supplied.xml` (sha256 `9693dfd1e869982b…`)
 - witness: The 1665 first edition, EEBO microfilm of the British Library copy (archive.org, 199 page images), read with Kraken and Tesseract for the light pass; every gap and unread mark filled from it: source/SOURCES.md <https://archive.org/details/bim_early-english-books-1641-1700_the-resurrection-of-the-_bunyan-john_1665>
 - witness: The Greatness of the Soul, Sighs from Hell, and The Resurrection of the Dead (Philadelphia: American Baptist Publication Society, [1850]), a modernized reprint, archive.org OCR; places to look only <https://archive.org/details/greatnessofsouls00buny>
 - witness: The Works of John Bunyan, ed. George Offor (Glasgow: Blackie, 1853-55), vol. 2, archive.org OCR; places to look only <https://archive.org/details/worksofjohnbunya02buny>
 - witness: Monergism's ebook of The Resurrection of the Dead (an Offor-type modernized text), read through the Wayback Machine, 2026-12-01; places to look only <https://www.monergism.com/thethreshold/sdg/bunyan/>
-- files: `the-resurrection-of-the-dead-v1-cover-front.png`, `the-resurrection-of-the-dead-v1.1.epub`, `the-resurrection-of-the-dead-v1.pdf`, `the-resurrection-of-the-dead-v1-cover.pdf`, `the-resurrection-of-the-dead-v1.1-reader.html`, `the-resurrection-of-the-dead-v1.1-compare.html`, `the-resurrection-of-the-dead-v1-cover-back.webp`, `the-resurrection-of-the-dead-v1-cover-spine.webp`, `the-resurrection-of-the-dead-v1-cover-front.webp`
+- files: `the-resurrection-of-the-dead-v2-cover-front.png`, `the-resurrection-of-the-dead-v2-cover.pdf`, `the-resurrection-of-the-dead-v2.epub`, `the-resurrection-of-the-dead-v2.pdf`, `the-resurrection-of-the-dead-v2-reader.html`, `the-resurrection-of-the-dead-v2-compare.html`, `the-resurrection-of-the-dead-v2-cover-back.webp`, `the-resurrection-of-the-dead-v2-cover-spine.webp`, `the-resurrection-of-the-dead-v2-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
@@ -1317,22 +1726,22 @@ Samuel Rutherford's Letters, all 365 in Andrew Bonar's order by date: Parts I an
 Samuel Rutherford's Lex, Rex (London, 1644), forty-four Questions on the power of kings and the rights of the people; in modern spelling from the EEBO-TCP transcription of the 1644 printing (Thomason copy), checked against page images of the Oxford copy and the 1843 Edinburgh reprint, with the Oxford copy's fuller errata list applied.
 
 - folder: `books/samuel-rutherford/lex-rex`
-- version v1: tag `samuel-rutherford/lex-rex/v1`, signed off 2026-12-18 by Courtney
+- version v2: tag `samuel-rutherford/lex-rex/v2`, signed off 2026-12-31 by Courtney
 - template: fgbooks 0.15.0
-- print: Lulu revision 1 of this paperback
+- print: Lulu revision 2 of this paperback
 - source: EEBO-TCP A57975: Lex, Rex (London, John Field, 7 October 1644; Wing R2386; Thomason copy) <https://github.com/textcreationpartnership/A57975>, `source/A57975.tcp.xml` (sha256 `9958a32bcd6f0628…`)
 - source: The transcription's keying slips corrected to the 1644 page (135 places), each read on the page images (the TCP file untouched; the illegible places are read in source/gaps.py) <https://archive.org/details/lexrexlawandpri00maxwgoog>, `source/A57975.supplied.xml` (sha256 `a245f80a1488f9ba…`)
 - witness: The 1644 printing, the Oxford copy (Google scan, archive.org): local OCR (Kraken and Tesseract) collated with the TCP; it lacks about 26 pages, which the Bodleian copy below supplies <https://archive.org/details/lexrexlawandpri00maxwgoog>
 - witness: The 1644 printing, the same Oxford copy in the Bodleian's complete scan (the second issue, with the 18-line errata): the missing pages and the gaps on them read here; its leaf pp. 154-155 and 376-377 is missing in every scan found, so those pages rest on the TCP and the 1843 reprint <https://purl.ox.ac.uk/uuid/1b7f8381616947fd937cb918792e19d0>
 - witness: Lex, Rex, or The Law and the Prince (Edinburgh, 1843 reprint): a third witness for the collation, the gaps and the two missing leaves <https://archive.org/details/lexrexorlawprinc00ruth>
-- files: `lex-rex-v1-cover-front.png`, `lex-rex-v1-cover.pdf`, `lex-rex-v1.epub`, `lex-rex-v1.pdf`, `lex-rex-v1-reader.html`, `lex-rex-v1-compare.html`, `lex-rex-v1-cover-back.webp`, `lex-rex-v1-cover-spine.webp`, `lex-rex-v1-cover-front.webp`
+- files: `lex-rex-v2-cover-front.png`, `lex-rex-v2-cover.pdf`, `lex-rex-v2.epub`, `lex-rex-v2.pdf`, `lex-rex-v2-reader.html`, `lex-rex-v2-compare.html`, `lex-rex-v2-cover-back.webp`, `lex-rex-v2-cover-spine.webp`, `lex-rex-v2-cover-front.webp`
 
 Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
 
-- 218,416 printed words; 87.1% as printed
-- changed in form only (spelling, case, punctuation): 27,324 words (12.5%)
-- grammar modernized (hath -> has, thou -> you): 17 words (0.0%)
-- changed in wording (emendations): 810 words (0.4%); 148 words added, 400 removed
+- 218,416 printed words; 86.9% as printed
+- changed in form only (spelling, case, punctuation): 27,641 words (12.7%)
+- grammar modernized (hath -> has, thou -> you): 59 words (0.0%)
+- changed in wording (emendations): 816 words (0.4%); 148 words added, 402 removed
 - gaps in the transcription: 1156, 1156 restored, 0 left open
 - notes: 0 added by the editor, 2 printed notes left out
 
@@ -1341,12 +1750,44 @@ Fidelity to the source (counted from the TEI's record of every decision; ./fgb c
 Samuel Rutherford's Lex, Rex (London, 1644), forty-four Questions on the power of kings and the rights of the people; in modern spelling from the EEBO-TCP transcription of the 1644 printing (Thomason copy), checked against page images of the Oxford copy and the 1843 Edinburgh reprint, with the Oxford copy's fuller errata list applied.
 
 - folder: `books/samuel-rutherford/lex-rex`
-- version v1: tag `samuel-rutherford/lex-rex/modern/v1`, signed off 2026-12-18 by Courtney
+- version v2: tag `samuel-rutherford/lex-rex/modern/v2`, signed off 2026-12-31 by Courtney
 - template: fgbooks 0.15.0
+- print: Lulu revision 2 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v2
+- sign-off note: Based on: the Classic v2 (samuel-rutherford/lex-rex/v2).
+- files: `lex-rex-v2-cover-modern-front.png`, `lex-rex-v2-cover-modern.pdf`, `lex-rex-v2-modern.epub`, `lex-rex-v2-modern.pdf`, `lex-rex-v2-modern-reader.html`, `lex-rex-v2-cover-modern-back.webp`, `lex-rex-v2-cover-modern-spine.webp`, `lex-rex-v2-cover-modern-front.webp`
+
+## The Apology and Other Writings
+
+Tertullian's Apology, his defense of the Christians before the governors of the Roman empire (197), with The Testimony of the Soul and To Scapula, and our own English translation: the Latin of the critical editions (1919, 1890, 1853), typed from the printed page, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/tertullian/the-apology`
+- version v1: tag `tertullian/the-apology/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of the Apologeticum, ed. J.-P. Waltzing (1919), De testimonio animae, ed. A. Reifferscheid and G. Wissowa (CSEL 20, 1890), and Ad Scapulam, ed. F. Oehler (1853). Method and list: source/SOURCES.md <https://archive.org/details/waltzingtertullienapologe>, `source/apologeticum-1919.thml.xml` (sha256 `ec27d4499ba6901b…`)
+- witness: Rauschen, Florilegium patristicum 6 (Bonn, 1912), and other machine readings of the same print, compared word by word
+- files: `the-apology-v1-cover-front.png`, `the-apology-v1-cover.pdf`, `the-apology-v1.epub`, `the-apology-v1.pdf`, `the-apology-v1-reader.html`, `the-apology-v1-compare.html`, `the-apology-v1-parallel.html`, `the-apology-v1-cover-back.webp`, `the-apology-v1-cover-spine.webp`, `the-apology-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 24,042 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## The Apology and Other Writings (Modern English)
+
+Our English translation of Tertullian's Apology, The Testimony of the Soul and To Scapula, made from the Latin of the critical editions (1919, 1890, 1853) and checked against it paragraph by paragraph, with notes.
+
+- folder: `books/tertullian/the-apology`
+- version v1: tag `tertullian/the-apology/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
 - print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
 - its text follows the Classic v1
-- sign-off note: Based on: the Classic v1 (samuel-rutherford/lex-rex/v1).
-- files: `lex-rex-v1-cover-modern-front.png`, `lex-rex-v1-cover-modern.pdf`, `lex-rex-v1-modern.epub`, `lex-rex-v1-modern.pdf`, `lex-rex-v1-modern-reader.html`, `lex-rex-v1-cover-modern-back.webp`, `lex-rex-v1-cover-modern-spine.webp`, `lex-rex-v1-cover-modern-front.webp`
+- sign-off note: Based on: the Classic v1 (tertullian/the-apology/v1).
+- files: `the-apology-v1-cover-modern-front.png`, `the-apology-v1-cover-modern.pdf`, `the-apology-v1-modern.epub`, `the-apology-v1-modern.pdf`, `the-apology-v1-modern-reader.html`, `the-apology-v1-cover-modern-back.webp`, `the-apology-v1-cover-modern-spine.webp`, `the-apology-v1-cover-modern-front.webp`
 
 ## The Crook in the Lot
 
@@ -1414,12 +1855,12 @@ Fidelity to the source (counted from the TEI's record of every decision; ./fgb c
 Brooks's Precious Remedies Against Satan's Devices from the second edition (1653, corrected and enlarged), lightly modernized, its lost Greek and Hebrew restored from the 1652 and 1658 printings and the text proofread twice against Grosart's edition (1866).
 
 - folder: `books/thomas-brooks/precious-remedies-against-satans-devices`
-- version v1: tag `thomas-brooks/precious-remedies-against-satans-devices/modern/v1`, signed off 2026-11-22 by Courtney
+- version v2: tag `thomas-brooks/precious-remedies-against-satans-devices/modern/v2`, signed off 2026-12-31 by Courtney
 - template: fgbooks 0.14.0
-- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- print: Lulu revision 2 of the Modern English paperback, a Lulu book of its own
 - its text follows the Classic v3
 - sign-off note: Based on: the Classic v3 (thomas-brooks/precious-remedies-against-satans-devices/v3).
-- files: `precious-remedies-against-satans-devices-v1-modern.pdf`, `precious-remedies-against-satans-devices-v1-cover-modern.pdf`, `precious-remedies-against-satans-devices-v1-cover-modern-front.png`, `precious-remedies-against-satans-devices-v1-modern.epub`, `precious-remedies-against-satans-devices-v1-modern-reader.html`, `precious-remedies-against-satans-devices-v1-cover-modern-back.webp`, `precious-remedies-against-satans-devices-v1-cover-modern-spine.webp`, `precious-remedies-against-satans-devices-v1-cover-modern-front.webp`
+- files: `precious-remedies-against-satans-devices-v2-cover-modern-front.png`, `precious-remedies-against-satans-devices-v2-cover-modern.pdf`, `precious-remedies-against-satans-devices-v2-modern.epub`, `precious-remedies-against-satans-devices-v2-modern.pdf`, `precious-remedies-against-satans-devices-v2-modern-reader.html`, `precious-remedies-against-satans-devices-v2-cover-modern-back.webp`, `precious-remedies-against-satans-devices-v2-cover-modern-spine.webp`, `precious-remedies-against-satans-devices-v2-cover-modern-front.webp`
 
 ## The Secret Key of Heaven
 
@@ -1599,6 +2040,39 @@ Thomas Watson's A Divine Cordial (1663), in modern spelling from the EEBO-TCP tr
 - sign-off note: Based on: the Classic v3 (thomas-watson/a-divine-cordial/v3).
 - files: `a-divine-cordial-v2-modern.pdf`, `a-divine-cordial-v2-cover-modern.pdf`, `a-divine-cordial-v2-cover-modern-front.png`, `a-divine-cordial-v2-modern.epub`, `a-divine-cordial-v2-modern-reader.html`, `a-divine-cordial-v2-cover-modern-back.webp`, `a-divine-cordial-v2-cover-modern-spine.webp`, `a-divine-cordial-v2-cover-modern-front.webp`
 
+## The Commonitory, with Phoebadius and Leporius
+
+Vincent of Lérins's Commonitory, on how to tell the catholic faith from heresy, with Phoebadius of Agen's Against the Arians, the Recantation of Leporius and the African bishops' letter about him, and our own English translation: the Latin of the editions of 1915, 1845, 1846 and 1911, typed from the printed page, and a new translation into modern English checked against it, with notes.
+
+- folder: `books/vincent-of-lerins/the-commonitory`
+- version v1: tag `vincent-of-lerins/the-commonitory/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of this paperback
+- source: Our transcription (CC0) of the Commonitorium, ed. R. S. Moxon (1915), Phoebadius, Contra Arianos (Migne, 1845, corrected from Durengues, 1927), Leporius, Libellus emendationis (Migne, 1846), and Augustine, Letter 219 (CSEL 57, 1911). Method and list: source/SOURCES.md <https://archive.org/details/commonitoriumofv00vinc>, `source/commonitorium-1915.thml.xml` (sha256 `d69ab86e815cff9c…`)
+- witness: Other machine readings of the same print, compared word by word
+- witness: Le livre de saint Phebade contre les Ariens, ed. J. Durengues (Agen, 1927), which prints the Leiden manuscript exactly <https://gallica.bnf.fr/ark:/12148/bpt6k755031>
+- files: `the-commonitory-v1-cover-front.png`, `the-commonitory-v1-cover.pdf`, `the-commonitory-v1.epub`, `the-commonitory-v1.pdf`, `the-commonitory-v1-reader.html`, `the-commonitory-v1-compare.html`, `the-commonitory-v1-parallel.html`, `the-commonitory-v1-cover-back.webp`, `the-commonitory-v1-cover-spine.webp`, `the-commonitory-v1-cover-front.webp`
+
+Fidelity to the source (counted from the TEI's record of every decision; ./fgb coverage):
+
+- 22,575 printed words; 100.0% as printed
+- changed in form only (spelling, case, punctuation): 0 words (0.0%)
+- grammar modernized (hath -> has, thou -> you): 0 words (0.0%)
+- changed in wording (emendations): 0 words (0.0%); 0 words added, 0 removed
+- gaps in the transcription: none
+
+## The Commonitory, with Phoebadius and Leporius (Modern English)
+
+Our English translation of Vincent of Lérins's Commonitory, Phoebadius of Agen's Against the Arians, the Recantation of Leporius and the African bishops' letter about him, made from the Latin and checked against it paragraph by paragraph, with notes.
+
+- folder: `books/vincent-of-lerins/the-commonitory`
+- version v1: tag `vincent-of-lerins/the-commonitory/modern/v1`, signed off 2026-12-31 by Courtney
+- template: fgbooks 0.16.0
+- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- its text follows the Classic v1
+- sign-off note: Based on: the Classic v1 (vincent-of-lerins/the-commonitory/v1).
+- files: `the-commonitory-v1-cover-modern-front.png`, `the-commonitory-v1-cover-modern.pdf`, `the-commonitory-v1-modern.epub`, `the-commonitory-v1-modern.pdf`, `the-commonitory-v1-modern-reader.html`, `the-commonitory-v1-cover-modern-back.webp`, `the-commonitory-v1-cover-modern-spine.webp`, `the-commonitory-v1-cover-modern-front.webp`
+
 ## Of Domestical Duties
 
 Gouge's Of Domesticall Duties (1622), all eight treatises in four volumes, in modern spelling with his wording kept; the transcription corrected against the 1622 page images, its Greek and Hebrew restored, six missing pages supplied from a second 1622 copy, and the printer's errata applied.
@@ -1698,9 +2172,9 @@ Fidelity to the source (counted from the TEI's record of every decision; ./fgb c
 Perkins's Christian Oeconomie (1609), translated from the Latin by Thomas Pickering, in modern spelling from the EEBO-TCP transcription; footnotes kept in the original spelling; readings corrected and words the transcription left out restored from the 1609 page images.
 
 - folder: `books/william-perkins/christian-economy`
-- version v1: tag `william-perkins/christian-economy/modern/v1`, signed off 2026-11-22 by Courtney
+- version v2: tag `william-perkins/christian-economy/modern/v2`, signed off 2026-12-31 by Courtney
 - template: fgbooks 0.14.0
-- print: Lulu revision 1 of the Modern English paperback, a Lulu book of its own
+- print: Lulu revision 2 of the Modern English paperback, a Lulu book of its own
 - its text follows the Classic v5
 - sign-off note: Based on: the Classic v5 (william-perkins/christian-economy/v5).
-- files: `christian-economy-v1-modern.pdf`, `christian-economy-v1-cover-modern.pdf`, `christian-economy-v1-cover-modern-front.png`, `christian-economy-v1-modern.epub`, `christian-economy-v1-modern-reader.html`, `christian-economy-v1-cover-modern-back.webp`, `christian-economy-v1-cover-modern-spine.webp`, `christian-economy-v1-cover-modern-front.webp`
+- files: `christian-economy-v2-modern.epub`, `christian-economy-v2-modern.pdf`, `christian-economy-v2-cover-modern-front.png`, `christian-economy-v2-cover-modern.pdf`, `christian-economy-v2-modern-reader.html`, `christian-economy-v2-cover-modern-back.webp`, `christian-economy-v2-cover-modern-spine.webp`, `christian-economy-v2-cover-modern-front.webp`

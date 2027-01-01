@@ -1,0 +1,5 @@
+== Retractationum Liber Secundus: De Opere Monachorum
+
+1\. Vt de opere monachorum librum scriberem, illa necessitas conpulit, quod cum apud Carthaginem monasteria esse coepissent, alii se suis manibus transigebant optemperantes apostolo, alii uero ita ex oblationibus religiosorum uiuere uolebant, ut nihil operantes, unde necessaria uel haberent uel supplerent, se potius implere praeceptum apostolicum existimarent atque iactarent, ubi dominus ait: #emph[respicite uolatilia caeli et lilia agri]. unde etiam iam inter laicos inferioris propositi, sed tamen studio feruentes existere coeperant tumultuosa certamina, quibus ecclesia turbaretur, aliis hoc, aliis aliud defendentibus. huc accedebat, quod criniti erant quidam eorum, qui operandum non esse dicebant. unde contentiones hinc rixantium, inde quasi pugnantium pro partium studiis augebantur. propter haec uenerabilis senex Aurelius, ecclesiae ipsius ciuitatis episcopus, ut hinc aliquid scriberem iussit, et feci.
+
+2\. Hic liber sic incipit: #emph[Iussioni tuae, sancte frater Aureli].

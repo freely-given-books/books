@@ -28,6 +28,7 @@
   plate-height: 4.5in,
   plate-dy: 2.36in,
   spine-title: none,
+  spine-volume: none, // a volume of a set: its Roman numeral, upright under the title on the spine
   spine-author: none, // none: `by`; false: the title alone
   ..rest,
 ) = {
@@ -49,7 +50,13 @@
     band: (height: BAND-HEIGHT, fill: band, text: ON-BAND, accent: RULE),
     title: [], author: [], title-y: -6in,
     art: front,
-    spine-title: if spine-title != none { spine-title } else { title.join([ ]) },
+    spine-title: {
+      if spine-title != none { spine-title } else { title.join([ ]) }
+      if spine-volume != none {
+        h(2.2em)
+        context box(baseline: measure(spine-volume).width / 2 - 0.326em.to-absolute(), rotate(-90deg, reflow: true, spine-volume))
+      }
+    },
     spine-author: if spine-author != none { spine-author } else { by },
     ink: INK, accent: band, label: band, paper: rgb("#F3EDE0"),
     drawn-diamonds: true,
