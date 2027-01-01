@@ -1,0 +1,24 @@
+# Release record of The Enchiridion and Other Books on the Faith: what this edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, augustine/enchiridion-and-other-books-on-the-faith/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Six works in which Augustine teaches the faith simply, the Enchiridion first, with our own English translation: the Latin typed from the best public-domain editions, and a new translation into modern English checked against it, with notes."
+
+[[source]]
+file = "source/enchiridion-and-other-books.thml.xml"
+description = "Our transcription (CC0) of six works of Augustine on the faith (Krabinger, 1861; Patrologia Latina 40, 1845; CSEL 25, 1, 1891, and 41, 1900). Method and list: source/SOURCES.md"
+url = "https://archive.org/details/saureliiaugusti01augugoog"
+sha256 = "391a8732486ea7f4cfc342cc530d4ee6a9c99d9bf37d24887ec4e8de7db0227e"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The Benedictines' text in Migne, Patrologia Latina 40 (Paris, 1845), compared word by word, and the source of the chapter and section numbers"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_40"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (augustine/enchiridion-and-other-books-on-the-faith/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+summary = "Our English translation of six works in which Augustine teaches the faith simply, the Enchiridion first, made from the Latin of the best public-domain editions and checked against it section by section, with notes."
+# The Classic version whose text it follows.
+based_on = "v1"
