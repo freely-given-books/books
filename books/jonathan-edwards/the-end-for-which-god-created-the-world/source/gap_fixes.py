@@ -13,7 +13,7 @@ _READ = [
     (43, "s", "regard to was the happiness"), (60, "as", "as a man that seeks an ornament"), (62, "ſ", "Let your light so shine"),
     (62, "ation", "his conversation aright"), (62, "ing", "Concerning which last place"), (67, "ire", "aims and desires"),
     (68, "ſ", "ultimately sought"), (70, "r", "God's glory, or the praise of his glory"), (76, "this", "parts of this wonderful work"),
-    (76, "work,", "this wonderful work, adds"), (76, "a", "adds"), (78, "f", "obedience to the faith"), (78, "f", "hast not fainted"),
+    (76, "work, ", "this wonderful work, adds"), (76, "a", "adds"), (78, "f", "obedience to the faith"), (78, "f", "hast not fainted"),
     (80, "5", "Isai. 45. 3"), (81, "th", "which he hath afore prepared"), (82, "2", "Psal. 22. 21, 22"), (83, "cleave", "caused to cleave unto me"),
     (85, "t", "cut thee not off"), (86, "f", "cause my fury to rest"), (86, "f", "often spoken of as exercising"), (87, "t", "to a person, to whose interest"),
     (88, "thing", "The same thing may be argued (the t not inked)"), (89, "ow", "all power given him"), (93, "o", "The noun Cobhèdh"), (95, "f", "found light"),

@@ -61,7 +61,7 @@
   title-y: 0.85in,
   seal: press-seal,
   title: [The End for Which],
-  tail: [God Created the World],
+  tail: box(inset: (top: 0.17in))[God Created the World],
   spine-title: [The End for Which God Created the World],
   author: [Jonathan Edwards],
   spine-author: [Edwards],
@@ -74,7 +74,7 @@
   epigraph: [
     The beams of glory come from God, and are something of God, and are refunded back again to their
     original. So that the whole is of God, and in God, and to God; and God is the beginning, middle and
-    end in this affair.
+    end~in~this~affair.
   ],
   epigraph-source: [Chapter II, Section VII],
 )

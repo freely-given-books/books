@@ -5,7 +5,7 @@
 
 // The first of Edwards's Two Dissertations (1765), published alone.
 #show: book.with(
-  title: [The End for Which God Created the World],
+  title: [The End for Which God Created the~World],
   subtitle: [A Dissertation],
   author: "Jonathan Edwards",
   publishing-info: publisher-page(note: [
@@ -17,8 +17,8 @@
 
 // the outline: every level full width, each numbered point marked by its level
 #show: outline-marks
-// left-hand running head: the chapter; right-hand: the section
-#show: part-running-heads
+// left-hand running head: the chapter (before Chapter I, the book); right-hand: the section
+#show: part-running-heads.with(names: ("Chapters": [The End for Which God Created the World]))
 // the chapter pages carry each chapter's own title
 #show: part-page-notes.with((
   "Chapter I": [Wherein is considered, what reason teaches concerning this affair],
@@ -30,6 +30,17 @@
 // the section titles are the 1765 printing's own, whole sentences: set smaller than a short title
 #show heading.where(level: 2): it => { show text: set text(size: 14pt, hyphenate: false); it }
 
+// "1 Kgs", "v. 12", "i. e." and the like are not parted at the end of a line
+#show regex("\b[123] (Sam|Kgs|Chr|Cor|Thess|Tim|Pet|John|Peter|Corinthians)\b"): it => it.text.replace(" ", "\u{a0}")
+#show regex("\b(v|vv|ch|chap|pos|sect|obj)\. \d"): it => it.text.replace(" ", "\u{a0}")
+#show regex("\b(i\. e|e\. g)\."): it => it.text.replace(" ", "\u{a0}")
+// an italic closing quotation mark or question mark leans into the word after it: a hair of space
+#show emph: it => {
+  it
+  let last = if it.body.has("children") { it.body.children.last() } else { it.body }
+  if last.func() == smartquote or last.at("text", default: "").ends-with("?") { h(0.08em) }
+}
+
 #metadata[The Preface of 1765] <short>
 // its last lines would stand alone on the next page: its spacing set a little closer (page-fit skill)
 #[
@@ -37,7 +48,11 @@
   #include "chapters/typ/preface.typ"
 ]
 #metadata[Introduction] <short>
-#include "chapters/typ/introduction.typ"
+// the line under its title stands a little nearer the title than the text
+#[
+  #show align: it => v(-0.6em) + it + v(0.6em)
+  #include "chapters/typ/introduction.typ"
+]
 
 = Chapter I
 
