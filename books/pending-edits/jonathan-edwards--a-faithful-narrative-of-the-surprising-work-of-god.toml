@@ -1,0 +1,37 @@
+# Pending edits of jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god: see README.md.
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/preface-boston-ministers.typ"
+current = "tidings of his departure from them, he cheered their drooping"
+change = "tidings of his departure from them, He cheered their drooping"
+why = "the print capitalizes this pronoun for God, Christ or the Spirit; the shared noun list (nouns.py) lowercased it (EDITION-RULES 3)"
+found = 2027-01-01
+source = "a read of every pronoun the machine pass lowered, after the fault was found in A Farewell Sermon"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/preface-boston-ministers.typ"
+current = "of his Spirit, in which he was present to"
+change = "of his Spirit, in which He was present to"
+why = "the print capitalizes this pronoun for God, Christ or the Spirit; the shared noun list (nouns.py) lowercased it (EDITION-RULES 3)"
+found = 2027-01-01
+source = "a read of every pronoun the machine pass lowered, after the fault was found in A Farewell Sermon"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/preface-boston-ministers.typ"
+current = "And accordingly his anger] is"
+change = "And accordingly His anger] is"
+why = "the print capitalizes this pronoun for God, Christ or the Spirit; the shared noun list (nouns.py) lowercased it (EDITION-RULES 3)"
+found = 2027-01-01
+source = "a read of every pronoun the machine pass lowered, after the fault was found in A Farewell Sermon"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/narrative.typ"
+current = "one is, thy will be done, and"
+change = "one is, Thy will be done, and"
+why = "the print capitalizes this pronoun for God, Christ or the Spirit; the shared noun list (nouns.py) lowercased it (EDITION-RULES 3)"
+found = 2027-01-01
+source = "a read of every pronoun the machine pass lowered, after the fault was found in A Farewell Sermon"
