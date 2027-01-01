@@ -90,14 +90,28 @@
   place(dx: bx - 0.04in, dy: by + 0.31in, circle(radius: 0.02in, fill: honey-light))
 })
 
-// edition: a Modern English edition's label, if one is ever made
-#let cover(edition: none) = plate-cover(
+// the back's words; the Modern English cover (cover-modern.typ) gives its own wording
+#let classic-epigraph = [
+  There is a difference between having a rational judgment that honey is sweet,
+  and having a sense of its sweetness. A man may have the former, that knows not
+  how honey tastes; but a man can't have the latter unless he has an idea of the
+  taste of honey in his mind.
+]
+
+// edition: the Modern English edition's label
+#let cover(edition: none, epigraph: classic-epigraph) = plate-cover(
   edition: edition,
   ground: ground,
   // the picture in a frame of gold, between the title block and the seal
   art: box(width: 4.25in, height: 6.875in,
-    place(dx: 0.55in, dy: 2.3in, block(width: 3.15in, height: 2.6in, clip: true,
-      stroke: 0.6pt + gold, comb(3.15in, 2.6in)))),
+    // lower on the Modern English cover, clear of its label
+    if edition == none {
+      place(dx: 0.55in, dy: 2.3in, comb(3.15in, 2.6in))
+      place(dx: 0.55in, dy: 2.3in, rect(width: 3.15in, height: 2.6in, stroke: 0.6pt + gold))
+    } else {
+      place(dx: 0.55in, dy: 2.48in, comb(3.15in, 2.42in))
+      place(dx: 0.55in, dy: 2.48in, rect(width: 3.15in, height: 2.42in, stroke: 0.6pt + gold))
+    }),
   // the pocket trim as the default too (./fgb build passes it for the print
   // cover, but the ebook's front is rendered without it), as Sinners' cover does
   trim-width: 4.25in,
@@ -115,12 +129,7 @@
   accent: gold,
   label: gold,
   paper: rgb("#121722"),
-  epigraph: [
-    There is a difference between having a rational judgment that honey is sweet,
-    and having a sense of its sweetness. A man may have the former, that knows not
-    how honey tastes; but a man can't have the latter unless he has an idea of the
-    taste of honey in his mind.
-  ],
+  epigraph: epigraph,
   epigraph-source: [A Divine and Supernatural Light],
 )
 
