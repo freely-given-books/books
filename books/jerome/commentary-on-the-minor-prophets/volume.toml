@@ -1,0 +1,26 @@
+# Jerome's Commentary on the Minor Prophets in print: 2 paperbacks, one set, signed off together. Print only
+# (English; the editor, 2026-12-28); the Latin and the English side by side are on the commentary site.
+# The volumes are set from the masters named in texts; how: README.md.
+title = "Commentary on the Minor Prophets"
+author = "Jerome"
+texts = [
+  "jerome/commentaries/hosea",
+  "jerome/commentaries/joel",
+  "jerome/commentaries/amos",
+  "jerome/commentaries/obadiah",
+  "jerome/commentaries/jonah",
+  "jerome/commentaries/micah",
+  "jerome/commentaries/nahum",
+  "jerome/commentaries/habakkuk",
+  "jerome/commentaries/zephaniah",
+  "jerome/commentaries/haggai",
+  "jerome/commentaries/zechariah",
+  "jerome/commentaries/malachi",
+]
+print = ["commentary-on-the-minor-prophets-vol-1.typ", "commentary-on-the-minor-prophets-vol-2.typ"]
+covers = ["cover-vol-1.typ", "cover-vol-2.typ"]
+# one inside margin for both volumes
+inside = 1.125
+note_pages = true
+# makes the print text (text/) from the masters; --check says whether it is what they give
+maker = "make.py"

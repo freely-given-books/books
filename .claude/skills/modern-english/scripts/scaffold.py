@@ -15,10 +15,11 @@ NOTE_HTML = ('<p class="note">Scripture is quoted from the Berean Standard Bible
              '“you” (the older “ye”); a plain “you” is singular or general.</p>')
 
 c = (B / "cover.typ").read_text()
-assert c.count("\n#plate-cover(") == 1
-c = c.replace("\n#plate-cover(", "\n// edition: the Modern English edition's label (cover-modern.typ)\n"
-              "#let cover(edition: none) = plate-cover(\n  edition: edition,", 1).rstrip() + "\n\n#cover()\n"
-(B / "cover.typ").write_text(c)
+if "#let cover(edition:" not in c:   # newer covers (stage 4 of the Classic) already take the edition
+    assert c.count("\n#plate-cover(") == 1
+    c = c.replace("\n#plate-cover(", "\n// edition: the Modern English edition's label (cover-modern.typ)\n"
+                  "#let cover(edition: none) = plate-cover(\n  edition: edition,", 1).rstrip() + "\n\n#cover()\n"
+    (B / "cover.typ").write_text(c)
 (B / "cover-modern.typ").write_text(
     "// The Modern English edition's cover: the Classic cover (cover.typ), labelled\n"
     "// (MODERN-ENGLISH-RULES.md: same art and colours, a small label and a spine mark).\n"

@@ -1,0 +1,24 @@
+# Release record of The Apostolic Fathers: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, apostolic-fathers/the-apostolic-fathers/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "The Apostolic Fathers in J. B. Lightfoot's English with his introductions, transcribed from the 1891 printing: 1 and 2 Clement, the seven letters of Ignatius, Polycarp, the Martyrdom of Polycarp, the Didache, Barnabas and To Diognetus."
+
+[[source]]
+file = "source/lightfoot-1891.thml.xml"
+description = "Our transcription of the English translations and introductions in The Apostolic Fathers, ed. J. B. Lightfoot and J. R. Harmer (London: Macmillan, 1891) (CC0): the translations begun from CCEL's text and corrected to the 1891 pages, the introductions typed from them. Method: source/SOURCES.md"
+url = "https://archive.org/details/apostolicfathers00lighuoft"
+sha256 = "f850b909e88afa57cb7538d91f948c8beddd78010959f19c51dd0cba418a3dd6"
+
+[[witness]]
+description = "The 1907 reprint of the same book: pp. 98-99, missing in the 1891 scan, and a check of the introductions"
+url = "https://archive.org/details/cu31924024254744"
+
+# The new translation: a paperback and ebook of its own, signed off
+# on its own (apostolic-fathers/the-apostolic-fathers/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+summary = "A new translation of the Apostolic Fathers from the Greek of Karl Bihlmeyer's edition (Tübingen, 1924), in modern English: 1 and 2 Clement, the seven letters of Ignatius, Polycarp, the Martyrdom of Polycarp, the Didache, Barnabas and To Diognetus, with notes, and with J. B. Lightfoot's introductions of 1891."
+# The Classic version whose text it follows.
+based_on = "v1"

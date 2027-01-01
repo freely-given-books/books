@@ -1,0 +1,83 @@
+# Pending edits of thomas-gouge/the-surest-way-of-thriving: see README.md. Found 9 on 2026-12-12 (a scan for the colophon faults found on The Young Man's Guide).
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch13-ministers.typ"
+current = "are converted unto God, #emph[act.] 26. 18."
+change = "are converted unto God, Acts 26:18."
+why = "an \"Act.\" reference left unconverted: colophon's nouns.py lowercased \"act\", so refstyle missed it"
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch13-ministers.typ"
+current = "in the way of life, #emph[act.] 10. 6. 34."
+change = "in the way of life, Acts 10:6, 34."
+why = "an \"Act.\" reference left unconverted: colophon's nouns.py lowercased \"act\", so refstyle missed it"
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch12-means.typ"
+current = "which she did,] act. 9. 36."
+change = "which she did,] Acts 9:36."
+why = "an \"Act.\" reference left unconverted: colophon's nouns.py lowercased \"act\", so refstyle missed it"
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch12-means.typ"
+current = "to give much alms,] act. 10. 2."
+change = "to give much alms,] Acts 10:2."
+why = "an \"Act.\" reference left unconverted: colophon's nouns.py lowercased \"act\", so refstyle missed it"
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch01-the-text-opened.typ"
+current = "#emph[Cornelius,] act. 10. 34."
+change = "#emph[Cornelius,] Acts 10:34."
+why = "an \"Act.\" reference left unconverted: colophon's nouns.py lowercased \"act\", so refstyle missed it"
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch05-testimonies.typ"
+current = "on Deut 26:12, 13. Layeth down"
+change = "on Deut 26:12, 13, layeth down"
+why = "refstyle capitalized the word after a reference's stop mid-sentence"
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch05-testimonies.typ"
+current = "need, than to let it lye unprofitable"
+change = "need, than to let it lie unprofitable"
+why = "old spelling the spelling pass missed: the dictionary accepts \"lye\""
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch10-exhortation.typ"
+current = "that are sent abroad to lye in foreign"
+change = "that are sent abroad to lie in foreign"
+why = "old spelling the spelling pass missed: the dictionary accepts \"lye\""
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/ch13-ministers.typ"
+current = "people of God, when they lye under any"
+change = "people of God, when they lie under any"
+why = "old spelling the spelling pass missed: the dictionary accepts \"lye\""
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+

@@ -1,0 +1,11 @@
+# Pending edits of william-gouge/domestical-duties: see README.md. Found 1 on 2026-12-12 (a scan for the colophon faults found on The Young Man's Guide).
+
+[[edit]]
+edition = "classic"
+where = "chapters/typ/vol-2/01-seeking-marriage.typ"
+current = "the bruit beasts"
+change = "the brute beasts"
+why = "old spelling the spelling pass missed (bruit = brute, the beast)"
+found = 2026-12-12
+source = "a scan for the colophon faults found on The Young Man's Guide"
+

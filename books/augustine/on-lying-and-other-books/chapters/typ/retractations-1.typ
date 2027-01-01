@@ -1,0 +1,5 @@
+== Retractationum Liber Primus: De Mendacio
+
+1\. Item de mendacio scripsi librum, qui etsi cum aliquo labore intellegitur, habet tamen non inutilem ingenii et mentis administrationem magisque moribus ad ueriloquium diligendum proficit. hunc quoque auferre statueram de opusculis meis, quia et obscurus et anfractuosus et omnino molestus mihi uidebatur, propter quod eum nec edideram. deinde, cum postea scripsissem alterum, cuius titulus est: contra mendacium, multo magis istum non esse decreueram et iusseram, sed non est factum. itaque in ista retractatione opusculorum meorum cum eum incolumem repperissem, etiam ipsum retractatum manere praecepi, maxime quia in eo nonnulla sunt necessaria, quae in illo altero non sunt. propterea uero illius inscriptio est: contra mendacium, istius autem: de mendacio, quoniam per illum totum oppugnatio est aperta mendacii, istius autem magna pars in inquisitionis disputatione uersatur; ad eundem tamen finem uterque dirigitur.
+
+2\. Hic liber sic incipit: #emph[Magna quaestio est de mendacio].

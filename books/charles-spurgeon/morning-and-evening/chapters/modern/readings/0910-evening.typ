@@ -1,0 +1,13 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[September 10 ◆ Evening][September 10]
+
+#text-line[#emph[“Evening wolves.”]]
+
+#text-ref[Habakkuk 1:8]
+
+While I was preparing the present volume, this particular expression came back to me so frequently that, in order to be rid of its constant persistence, I decided to give a page to it. The evening wolf, maddened by a day of hunger, was fiercer and more ravenous than he would have been in the morning. May the furious creature not represent our doubts and fears after a day of turmoil of mind, losses in business, and perhaps unkind taunts from our fellow men? How our thoughts howl in our ears, “Where is your God?” How voracious and greedy they are, swallowing up all suggestions of comfort, and remaining as hungry as before! Great Shepherd, slay these evening wolves, and make Your sheep lie down in green pastures, undisturbed by insatiable unbelief. How like evening wolves the fiends of hell are! for when the flock of Christ is in a cloudy and dark day, and their sun seems to be going down, they hasten to tear and to devour. They will hardly attack the Christian in the daylight of faith, but in the gloom of soul conflict they fall on him. O You who have laid down Your life for the sheep, preserve them from the fangs of the wolf.
+
+False teachers who craftily and busily hunt for the precious life, devouring men by their falsehoods, are as dangerous and detestable as evening wolves. Darkness is their element, deceit is their character, destruction is their end. We are most in danger from them when they wear the sheep’s skin. Blessed is he who is kept from them, for thousands are made the prey of savage wolves that enter within the fold of the church.
+
+What a wonder of grace it is when fierce persecutors are converted! for then the wolf dwells with the lamb, and men of cruel, ungovernable dispositions become gentle and teachable. O Lord, convert many such: for such we will pray tonight.

@@ -1,0 +1,9 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[September 5 ◆ Evening][September 5]
+
+#text-line[#emph[“Have you entered the springs of the sea?”]]
+
+#text-ref[Job 38:16]
+
+Some things in nature must remain a mystery to the most intelligent and enterprising investigators. Human knowledge has bounds beyond which it cannot pass. Universal knowledge is for God alone. If this is so in the things that are seen and temporary, I may rest assured that it is even more so in matters spiritual and eternal. Why then have I been torturing my brain with speculations about destiny and will, fixed fate, and human responsibility? These deep and dark truths I am no more able to comprehend than to find out the deep that lies beneath, from which old ocean draws her watery stores. Why am I so curious to know the reason of my Lord’s providences, the motive of His actions, the design of His visitations? Will I ever be able to clasp the sun in my fist, and hold the universe in my palm? Yet these are like a drop in a bucket compared with the Lord my God. Let me not strive to understand the infinite, but spend my strength in love. What I cannot gain by intellect I can possess by affection; and let that be enough for me. I cannot penetrate the heart of the sea, but I can enjoy the healthful breezes that sweep over its face, and I can sail over its blue waves with favorable winds. If I could enter the springs of the sea, the feat would serve no useful purpose either to myself or to others; it would not save the sinking ship, or give back the drowned mariner to his weeping wife and children; nor would my solving deep mysteries help me a single bit, for the least love for God, and the simplest act of obedience to Him, are better than the profoundest knowledge. My Lord, I leave the infinite to You, and ask You to put far from me such a love for the tree of knowledge as might keep me from the tree of life.

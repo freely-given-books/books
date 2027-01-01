@@ -1,0 +1,710 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| spacing | 715 |
+| emendation | 491 |
+| spelling | 371 |
+| punctuation | 99 |
+| grammar | 1 |
+
+## emendation
+
+- [part-1.typ note] . xx . → 20:
+- [part-1.typ note] xxii → 22
+- [part-1.typ note] . xi . → 11:
+- [part-1.typ note] lxix → 69
+- [part-1.typ note] xxi → 
+- [part-1.typ] Matth . xxiii . → Matt 23:
+- [part-1.typ] . viii . → 8:
+- [part-1.typ] xiii → 13
+- [part-1.typ] Isai . lvi . → Isa 56:
+- [part-1.typ] . ii . → 2:
+- [part-1.typ] . xiv . → 14:
+- [part-1.typ] Matth . xv . → Matt 15:
+- [part-1.typ] . lxviii . → 68:
+- [part-1.typ] . xxxiv . → 34:
+- [part-1.typ] . v . → 5:
+- [part-1.typ] ix → 9
+- [part-1.typ] Matth . xviii . → Matt 18:
+- [part-1.typ] iii → 3
+- [part-1.typ] Joh . vi . → John 6:
+- [part-1.typ] Kings → Sam
+- [part-1.typ] x → 10
+- [part-1.typ] xv → 15
+- [part-1.typ] Kings → Sam
+- [part-1.typ] xi → 11
+- [part-1.typ] . xi . → 11:
+- [part-1.typ] xx → 20
+- [part-1.typ] Isai . xxxix . → Isa 39:
+- [part-1.typ] . iv . 16 → 4:30
+- [part-1.typ] . iv . → 4:
+- [part-1.typ] Matth . v . → Matt 5:
+- [part-1.typ] Joh . xv . → John 15:
+- [part-1.typ] . v . → 5:
+- [part-1.typ] . xxv . → 25:
+- [part-1.typ] Matth . xxviii . → Matt 28:
+- [part-1.typ] Ephes . vi . → Eph 6:
+- [part-1.typ] Isai . vi . → Isa 6:
+- [part-1.typ] . i . → 1:
+- [part-1.typ] . iii . → 3:
+- [part-1.typ] . iii . → 3:
+- [part-1.typ] . iii . → 3:
+- [part-1.typ] Matth . xxv . → Matt 25:
+- [part-1.typ] Matth . xxiii . → Matt 23:
+- [part-1.typ] Isai . lviii . → Isa 58:
+- [part-1.typ] . xxi . → 21:
+- [part-1.typ] Kings → Sam
+- [part-1.typ] ii → 2
+- [part-1.typ] . xii . → 12:
+- [part-1.typ] Cant . vii . → Song 7:
+- [part-1.typ] . xxxviii . 8 → 38:6
+- [part-1.typ] viii → 8
+- [part-1.typ] Apoc . iii . → Rev 3:
+- [part-1.typ] . i . → 1:
+- [part-1.typ] . x . → 10:
+- [part-1.typ] . vi . → 6:
+- [part-2.typ] Isai . lii . → Isa 52:
+- [part-2.typ] . xxviii . → 28:
+- [part-2.typ] Isai . xl . → Isa 40:
+- [part-2.typ] . xxix . → 29:
+- [part-2.typ] . xxix . → 29:
+- [part-2.typ] . vi . → 6:
+- [part-2.typ] . xxviii . → 28:
+- [part-2.typ] . ii . → 2:
+- [part-2.typ] i → 1
+- [part-2.typ] . cxxxviii . → 139:
+- [part-2.typ] Joh . x . → John 10:
+- [part-2.typ] Isai . lvi . → Isa 56:
+- [part-2.typ] . xiii . → 13:
+- [part-2.typ] . ii . → 2:
+- [part-2.typ] Tit . i . → Titus 1:
+- [part-2.typ] Malac . ii . → Mal 2:
+- [part-2.typ] Isai . lviii . → Isa 58:
+- [part-2.typ] ii → 2
+- [part-2.typ] . xxviii . → 28:
+- [part-2.typ] . xxviii . → 28:
+- [part-2.typ] . cxxxi . → 132:
+- [part-2.typ] ix → 9
+- [part-2.typ] 49 → 50
+- [part-2.typ] . xii . → 12:
+- [part-2.typ] . xxviii . → 28:
+- [part-2.typ] ix → 9
+- [part-2.typ] 49 → 50
+- [part-2.typ] Levit . xv . → Lev 15:
+- [part-2.typ] xvii → 17
+- [part-2.typ] . iv . → 4:
+- [part-2.typ] . xii . → 12:
+- [part-2.typ] . vii . → 7:
+- [part-2.typ] . xi . → 11:
+- [part-2.typ] . ix . → 9:
+- [part-2.typ] . v . → 5:
+- [part-2.typ] . xxviii . → 28:
+- [part-2.typ] vi → 6
+- [part-2.typ] vii → 7
+- [part-2.typ] . ix . → 9:
+- [part-2.typ] . xxv . → 25:
+- [part-2.typ] . ix . → 9:
+- [part-2.typ] xli → 41
+- [part-2.typ] 25 → 34
+- [part-2.typ] Isai . xiv . → Isa 14:
+- [part-2.typ] . xv . → 15:
+- [part-2.typ] x → 10
+- [part-2.typ] . i . 23 → 1:24
+- [part-2.typ] . ii . → 2:
+- [part-2.typ] . iv . → 4:
+- [part-2.typ] . iv . → 4:
+- [part-2.typ] . xxxii . → 32:
+- [part-2.typ] . v . → 5:
+- [part-2.typ] Matth . xx . → Matt 20:
+- [part-2.typ] Matth . xxiv . → Matt 24:
+- [part-2.typ] . iv . → 4:
+- [part-2.typ] ii → 2
+- [part-2.typ] . xxxiv . → 34:
+- [part-2.typ] x → 10
+- [part-2.typ] . ix . → 9:
+- [part-2.typ] . xxiii . → 23:
+- [part-2.typ] xxi → 21
+- [part-2.typ] xvi → 16
+- [part-2.typ] . ii . → 2:
+- [part-2.typ] . vi . → 6:
+- [part-2.typ] . xviii . → 18:
+- [part-2.typ] . iv . → 4:
+- [part-2.typ] . iv . → 4:
+- [part-2.typ] Matth . vii . → Matt 7:
+- [part-2.typ] . v . → 5:
+- [part-2.typ] . v . → 5:
+- [part-2.typ] . xliv . → 44:
+- [part-2.typ] . xiii . → 13:
+- [part-2.typ] . xxiv . → 34:
+- [part-2.typ] Galat . ii . → Gal 2:
+- [part-2.typ] . xii . → 12:
+- [part-2.typ] . x . → 10:
+- [part-2.typ] . i . → 1:
+- [part-2.typ] Isai . lvii . → Isa 57:
+- [part-2.typ] . cxxviii . → 129:
+- [part-2.typ] . viii . → 8:
+- [part-2.typ] . viii . → 8:
+- [part-2.typ] Colos . iii . → Col 3:
+- [part-2.typ] Galat . vi . → Gal 6:
+- [part-2.typ] . iv . → 4:
+- [part-2.typ] . xi . → 11:
+- [part-2.typ] . xix . → 19:
+- [part-2.typ] . iv . → 4:
+- [part-2.typ] . cix . → 119:
+- [part-2.typ] . xxv . → 25:
+- [part-2.typ] . iii . → 3:
+- [part-3.typ note] xl → 40
+- [part-3.typ note] cxli → 141
+- [part-3.typ note] cxli → 140
+- [part-3.typ note] cxxxviii → 138
+- [part-3.typ note] xlix → 49:7
+- [part-3.typ note] 9 . → 
+- [part-3.typ note] Ps → Ps 139
+- [part-3.typ note] cxxxiv . → 
+- [part-3.typ note] Ps → Ps 120
+- [part-3.typ note] cxx . → 
+- [part-3.typ note] liv → 54
+- [part-3.typ note] Ps → Ps 40
+- [part-3.typ note] xl . → 
+- [part-3.typ note] cviii → 108
+- [part-3.typ note] cv → 105
+- [part-3.typ note] lxxiii → 73
+- [part-3.typ note] li → 51:9
+- [part-3.typ note] 3 . → 
+- [part-3.typ note] xcv → 95
+- [part-3.typ note] xxxiv → 34
+- [part-3.typ note] lxxv → 75
+- [part-3.typ note] li → 51
+- [part-3.typ note] lv → 55
+- [part-3.typ] . v . → 5:
+- [part-3.typ] Isai . liv . → Isa 54:
+- [part-3.typ] xlviii → 48
+- [part-3.typ] . vi . → 6:
+- [part-3.typ] vi → 6
+- [part-3.typ] . xviii . → 18:
+- [part-3.typ] . xii . → 12:
+- [part-3.typ] vi → 6
+- [part-3.typ] Joh . xvi . → John 16:
+- [part-3.typ] Coloss . iii . → Col 3:
+- [part-3.typ] . vi . → 6:
+- [part-3.typ] . vi . → 6:
+- [part-3.typ] . i . → 1:
+- [part-3.typ] Revel . iv . → Rev 4:
+- [part-3.typ] . xxiv . → 24:
+- [part-3.typ] . xvi . → 16:
+- [part-3.typ] Coloss . iii . → Col 3:
+- [part-3.typ] . vi . → 6:
+- [part-3.typ] Ephes . vi . → Eph 6:
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] . i . → 1:
+- [part-3.typ] . viii . → 8:
+- [part-3.typ] xi → 11
+- [part-3.typ] xiii → 13
+- [part-3.typ] Jerem . iii . → Jer 3:
+- [part-3.typ] Isai . liv . → Isa 54:
+- [part-3.typ] Galat . iii . → Gal 3:
+- [part-3.typ] Philipp . iv . → Phil 4:
+- [part-3.typ] . i . → 1:
+- [part-3.typ] iii → 3
+- [part-3.typ] . v . → 5:
+- [part-3.typ] . i . → 1:
+- [part-3.typ] ii → 2
+- [part-3.typ] . xiii . → 13:
+- [part-3.typ] . xix . → 19:
+- [part-3.typ] Eccles . vii . 9 → Eccl 7:8
+- [part-3.typ] . xliii . → 43:
+- [part-3.typ] Galat . vi . → Gal 6:
+- [part-3.typ] . xvi . → 16:
+- [part-3.typ] xxi → 21
+- [part-3.typ] . xxix . → 29:
+- [part-3.typ] . xiii . → 13:
+- [part-3.typ] Ephes . iv . → Eph 4:
+- [part-3.typ] vi → 6
+- [part-3.typ] Matth . vii . → Matt 7:
+- [part-3.typ] vi → 6
+- [part-3.typ] Wisd . ii . → Wis 2:
+- [part-3.typ] . iv . → 4:
+- [part-3.typ] . xiv . → 14:
+- [part-3.typ] Joh . xvi . → John 16:
+- [part-3.typ] . xvi . → 16:
+- [part-3.typ] Matth . x . → Matt 10:
+- [part-3.typ] . cxxxix . 10 → 140:9
+- [part-3.typ] Jerem . ix . → Jer 9:
+- [part-3.typ] Isai . xxxiv . → Isa 34:
+- [part-3.typ] . x . → 10:
+- [part-3.typ] Wisd . i . → Wis 1:
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] Zephan . i . → Zeph 1:
+- [part-3.typ] . vi . → 6:
+- [part-3.typ] . i . → 1:
+- [part-3.typ] . lxxvii . → 78:
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] . xii . → 12:
+- [part-3.typ] . xxxiii . 20 → 34:19
+- [part-3.typ] x → 10
+- [part-3.typ] . xii . → 12:
+- [part-3.typ] . xxii . → 22:
+- [part-3.typ] . ii . → 2:
+- [part-3.typ] . xx . → 20:
+- [part-3.typ] Joh . iv . → John 4:
+- [part-3.typ] . viii . → 8:
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] . xxvii . → 27:
+- [part-3.typ] . v . → 5:
+- [part-3.typ] Isai . ix . 13 → Jer 15:7
+- [part-3.typ] Jer . xv . 6 → Isa 9:13
+- [part-3.typ] . li . → 51:
+- [part-3.typ] . xxii . → 22:
+- [part-3.typ] . xxiv . → 24:
+- [part-3.typ] . vi . → 6:
+- [part-3.typ] . v . → 5:
+- [part-3.typ] . xxxix . → 39:
+- [part-3.typ] . vii . → 7:
+- [part-3.typ] Eccles . xx . → Ecclus 20:
+- [part-3.typ] Eccles . iii . → Eccl 3:
+- [part-3.typ] . cxl . → 140:
+- [part-3.typ] . xxv . → 25:
+- [part-3.typ] . xvii . → 17:
+- [part-3.typ] xviii → 18
+- [part-3.typ] xxvi → 26
+- [part-3.typ] . cxxxix . → 139:
+- [part-3.typ] . x . → 10:
+- [part-3.typ] Isai . xxxii . → Isa 32:
+- [part-3.typ] i → 1
+- [part-3.typ] iii → 3
+- [part-3.typ] Matth . xii . → Matt 12:
+- [part-3.typ] . xix . → 19:
+- [part-3.typ] . xxi . → 21:
+- [part-3.typ] Matth . xii . → Matt 12:
+- [part-3.typ] . xx . → 20:
+- [part-3.typ] Eccles . xi . → Eccl 11:
+- [part-3.typ] . xxxii . 24 → 32:19
+- [part-3.typ] . iv . → 4:
+- [part-3.typ] . iv . → 4:
+- [part-3.typ] Tit . ii . → Titus 2:
+- [part-3.typ] . xxv . → 25:
+- [part-3.typ] . ii . → 2:
+- [part-3.typ] xviii → 18
+- [part-3.typ] . xv . → 15:
+- [part-3.typ] xvi → 16
+- [part-3.typ] Isai . lxvi . → Isa 66:
+- [part-3.typ] . x . → 10:
+- [part-3.typ] Psal . cxxxvii . → Ps 137:
+- [part-3.typ] Matth . xx . → Matt 20:
+- [part-3.typ] . x . → 10:
+- [part-3.typ] Philip . ii . → Phil 2:
+- [part-3.typ] xli → 41
+- [part-3.typ] 25 → 34
+- [part-3.typ] . x . → 10:
+- [part-3.typ] . xii . → 12:
+- [part-3.typ] Ephes . iv . → Eph 4:
+- [part-3.typ] . i . → 1:
+- [part-3.typ] xv → 15
+- [part-3.typ] Joh . v . → John 5:
+- [part-3.typ] . i . → 1:
+- [part-3.typ] xvi → 16
+- [part-3.typ] . xxxii . → 32:
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] . xxxix . → 39:
+- [part-3.typ] xxv → 25
+- [part-3.typ] . i . → 1:
+- [part-3.typ] . xiv . → 14:
+- [part-3.typ] Coloss . ii . 25 → Col 2:23
+- [part-3.typ] xviii → 18
+- [part-3.typ] Isai . lviii . → Isa 58:
+- [part-3.typ] lxx . → LXX
+- [part-3.typ] Zach . vii . → Zech 7:
+- [part-3.typ] xxi → 21
+- [part-3.typ] Matth . xv . → Matt 15:
+- [part-3.typ] . vi . → 6:
+- [part-3.typ] . xiii . → 13:
+- [part-3.typ] . viii . → 8:
+- [part-3.typ] Tit . i . → Titus 1:
+- [part-3.typ] Philip . iii . → Phil 3:
+- [part-3.typ] . iv . → 4:
+- [part-3.typ] . xiv . → 14:
+- [part-3.typ] . v . → 5:
+- [part-3.typ] . iv . → 4:
+- [part-3.typ] xvii → 17
+- [part-3.typ] . ix . → 9:
+- [part-3.typ] Matth . vi . → Matt 6:
+- [part-3.typ] xiv → 14
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] . ix . → 9:
+- [part-3.typ] viii → 8
+- [part-3.typ] vi → 6
+- [part-3.typ] . xii . → 12:
+- [part-3.typ] iv → 4
+- [part-3.typ] Matth . vi . → Matt 6:
+- [part-3.typ] xii → 12
+- [part-3.typ] Matth . xxv . → Matt 25:
+- [part-3.typ] . ii . → 2:
+- [part-3.typ] Isai . v . → Isa 5:
+- [part-3.typ] Eccles . v . 9 → Eccl 5:10
+- [part-3.typ] . xxviii . → 28:
+- [part-3.typ] . xx . → 20:
+- [part-3.typ] Matth . xvi . → Matt 16:
+- [part-3.typ] Matth . vi . → Matt 6:
+- [part-3.typ] . cxii . → 112:
+- [part-3.typ] . xxi . → 21:
+- [part-3.typ] Psal . xlviii . → Ps 48:
+- [part-3.typ] iii → 3
+- [part-3.typ] Isai . lxi . → Isa 61:
+- [part-3.typ] . xxi . 28 → 21:27
+- [part-3.typ] . xxxiv . → 34:
+- [part-3.typ] . v . → 5:
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] . xii . → 12:
+- [part-3.typ] . iv . → 4:
+- [part-3.typ] . cl . → 150:
+- [part-3.typ] ix → 9
+- [part-3.typ] iii → 3
+- [part-3.typ] Matth . v . → Matt 5:
+- [part-3.typ] Joh . xiv . → John 14:
+- [part-3.typ] . cxxxviii . → 138:
+- [part-3.typ] . xxxii . → 32:
+- [part-3.typ] . xxv . → 25:
+- [part-3.typ] Matth . x . → Matt 10:
+- [part-3.typ] Chron . xix . → Chr 19:
+- [part-3.typ] . cxix . → 119:
+- [part-3.typ] . xii . → 12:
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] Matth . xiii . → Matt 13:
+- [part-3.typ] . vi . → 6:
+- [part-3.typ] Matth . v . → Matt 5:
+- [part-3.typ] xli → 41
+- [part-3.typ] 14 → 23
+- [part-3.typ] xli → 41
+- [part-3.typ] 7 → 16
+- [part-3.typ] xxiii → 23
+- [part-3.typ] i → 1
+- [part-3.typ] . xxxi . → 31:
+- [part-3.typ] . ii . → 2:
+- [part-3.typ] . iv . → 4:
+- [part-3.typ] . ii . → 2:
+- [part-3.typ] . xvi . → 16:
+- [part-3.typ] . v . → 5:
+- [part-3.typ] . liii . → 53:
+- [part-3.typ] . xx . 32 → 20:30
+- [part-3.typ] . xi . → 11:
+- [part-3.typ] . xlviii . → 48:
+- [part-3.typ] . xxxii . → 32:
+- [part-3.typ] Matth . xxv . → Matt 25:
+- [part-3.typ] xx → 20
+- [part-3.typ] . xxii . → 22:
+- [part-3.typ] Isai . vi . → Isa 6:
+- [part-3.typ] . xi . → 11:
+- [part-3.typ] . xxxix . → 39:
+- [part-3.typ] Cant . viii . → Song 8:
+- [part-3.typ] . xxxii . → 32:
+- [part-3.typ] xxiv → 24
+- [part-3.typ] . xxxii . 10 → 32:7
+- [part-3.typ] ii → 2
+- [part-3.typ] . iv . → 4:
+- [part-3.typ] Eccles . xi . → Eccl 11:
+- [part-3.typ] . xxxvi . → 36:
+- [part-3.typ] . i . → 1:
+- [part-3.typ] . vii . → 7:
+- [part-3.typ] Cant . ii . → Song 2:
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] . cvii . → 107:
+- [part-3.typ] . xv . → 15:
+- [part-3.typ] . civ . → 104:
+- [part-3.typ] . lxxii . → 72:
+- [part-3.typ] xvi → 16
+- [part-3.typ] . xxiv . → 24:
+- [part-3.typ] . xi . → 11:
+- [part-3.typ] . vii . → 7:
+- [part-3.typ] Galat . vi . → Gal 6:
+- [part-3.typ] . vii . → 7:
+- [part-3.typ] . xix . → 19:
+- [part-3.typ] . vii . → 7:
+- [part-3.typ] . vii . → 7:
+- [part-3.typ] . vi . → 6:
+- [part-3.typ] . xiii . → 13:
+- [part-3.typ] . vii . → 7:
+- [part-3.typ] ix → 9
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] . xxiii . → 23:
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] Isai . xxx . → Isa 30:
+- [part-3.typ] Isai . lvi . → Isa 56:
+- [part-3.typ] . xiv . → 14:
+- [part-3.typ] Matth . xix . → Matt 19:
+- [part-3.typ] Isai . xxiii . → Isa 23:
+- [part-3.typ] vii → 7
+- [part-3.typ] xv → 15
+- [part-3.typ] . lxxix . 6 → 80:5
+- [part-3.typ] . l . → 50:
+- [part-3.typ] Isai . xliii . → Isa 43:
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] . xciv . → 94:
+- [part-3.typ] . xi . → 11:
+- [part-3.typ] . xxxiv . → 34:
+- [part-3.typ] . xxxi . → 32:
+- [part-3.typ] . ii . → 2:
+- [part-3.typ] . vii . → 7:
+- [part-3.typ] Isai . i . → Isa 1:
+- [part-3.typ] . xxxiv . → 34:
+- [part-3.typ] iv → 4
+- [part-3.typ] . xxiii . → 23:
+- [part-3.typ] . vii . → 7:
+- [part-3.typ] . lxxiv . → 74:
+- [part-3.typ] . l . → 50:
+- [part-3.typ] . vi . → 6:
+- [part-3.typ] ii → 2
+- [part-3.typ] Isai . iii . → Isa 3:
+- [part-3.typ] . xviii . → 18:
+- [part-3.typ] xii → 12
+- [part-3.typ] . liv . → 54:
+- [part-3.typ] . xxiii . → 23:
+- [part-3.typ] . xxiii . → 23:
+- [part-3.typ] Cant . iii . → Song 3:
+- [part-3.typ] Cant . vii . → Song 7:
+- [part-3.typ] . iv . 4 → 21:12
+- [part-3.typ] xxiii . 2 → 14
+- [part-3.typ] . i . → 1:
+- [part-3.typ] . xix . → 19:
+- [part-3.typ] Matth . xxiii . → Matt 23:
+- [part-3.typ] . i . → 1:
+- [part-3.typ] ii → 2
+- [part-3.typ] ix → 9
+- [part-3.typ] xxii → 22
+- [part-3.typ] . xviii . → 18:
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] . ii . → 2:
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] Matth . xxiii . → Matt 23:
+- [part-3.typ] Matth . vi . → Matt 6:
+- [part-3.typ] Matth . v . → Matt 5:
+- [part-3.typ] Matth . vi . → Matt 6:
+- [part-3.typ] Matth . v . → Matt 5:
+- [part-3.typ] . viii . → 8:
+- [part-3.typ] ii → 11
+- [part-3.typ] . xix . → 19:
+- [part-3.typ] addressed → addressed to
+- [part-3.typ] . xiii . → 13:
+- [part-3.typ] xii → 12
+- [part-3.typ] . iii . → 3:
+- [part-3.typ] . xxxiv . → 34:
+- [part-3.typ] . xxi . → 21:
+- [part-3.typ] xxxviii → 38
+- [part-3.typ] . xiii . → 13:
+- [part-3.typ] . xv . → 15:
+- [part-4.typ note] lxviii → 78
+- [part-4.typ note] xxx → 30
+- [part-4.typ note] cxix → 119
+- [part-4.typ] . xxxii . → 32:
+- [part-4.typ] xvi → 16
+- [part-4.typ] . lxvii . → 77:
+- [part-4.typ] . xxix . → 29:
+- [part-4.typ] . cxix . → 119:
+
+## grammar
+
+- behoveth → behooveth
+
+## punctuation
+
+- [part-1.typ note] . → :
+- [part-1.typ note] . → :
+- [part-1.typ note] . → 
+- [part-1.typ note] . → 21
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → ,
+- [part-3.typ note] . → :
+- [part-3.typ note] . → :
+- [part-3.typ note] . → :
+- [part-3.typ note] . → :
+- [part-3.typ note] . → :
+- [part-3.typ note] . → :
+- [part-3.typ note] . → :
+- [part-3.typ note] . → :
+- [part-3.typ note] . → :
+- [part-3.typ note] . → :
+- [part-3.typ note] . → :
+- [part-3.typ note] . → :
+- [part-3.typ note] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → ,
+- [part-3.typ] . → ,
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → ,
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-4.typ note] . → :
+- [part-4.typ note] . → :
+- [part-4.typ note] . → :
+- [part-4.typ] . → :
+
+## spelling
+
+- shew → show (×31)
+- neighbours → neighbors (×28)
+- labour → labor (×21)
+- shewn → shown (×18)
+- neighbour → neighbor (×16)
+- honour → honor (×14)
+- shews → shows (×14)
+- favour → favor (×13)
+- learnt → learned (×11)
+- colour → color (×10)
+- shewing → showing (×10)
+- defence → defense (×9)
+- labours → labors (×8)
+- fulfil → fulfill (×6)
+- offence → offense (×5)
+- shewed → showed (×5)
+- unskilful → unskillful (×5)
+- James → Jas (×4)
+- ardour → ardor (×4)
+- axe → ax (×4)
+- endeavour → endeavor (×4)
+- favours → favors (×4)
+- fervour → fervor (×4)
+- honoured → honored (×4)
+- offences → offenses (×4)
+- pourtrayed → portrayed (×4)
+- pretence → pretense (×4)
+- succour → succor (×4)
+- vigour → vigor (×4)
+- Kings → Kgs (×3)
+- behaviour → behavior (×3)
+- defences → defenses (×3)
+- honourable → honorable (×3)
+- pourtray → portray (×3)
+- stedfastly → steadfastly (×3)
+- unskilfulness → unskillfulness (×3)
+- Judæa → Judaea (×2)
+- clamour → clamor (×2)
+- endeavoured → endeavored (×2)
+- endeavours → endeavors (×2)
+- enquired → inquired (×2)
+- gulph → gulf (×2)
+- labouring → laboring (×2)
+- licence → license (×2)
+- marvellous → marvelous (×2)
+- neighbour’s → neighbor’s (×2)
+- odours → odors (×2)
+- plough → plow (×2)
+- ploughs → plows (×2)
+- skilful → skillful (×2)
+- splendour → splendor (×2)
+- spued → spewed (×2)
+- stedfast → steadfast (×2)
+- Endeavouring → Endeavoring
+- Idumæans → Idumaeans
+- Levit → Lev
+- Tobit → Tob
+- armour → armor
+- behoves → behooves
+- calmess → calmness
+- clangour → clangor
+- died → dyed
+- disfavour → disfavor
+- dishonourable → dishonorable
+- favourably → favorably
+- favoured → favored
+- fulfilment → fulfillment
+- gulphs → gulfs
+- honours → honors
+- humour → humor
+- humoured → humored
+- humours → humors
+- immoveably → immovably
+- lustre → luster
+- marvellously → marvelously
+- neighbourhood → neighborhood
+- neighbouring → neighboring
+- neighbours’ → neighbors’
+- odour → odor
+- palæstra → palaestra
+- ploughed → plowed
+- pourtraying → portraying
+- practise → practice
+- saleable → salable
+- salvavation → salvation
+- seige → siege
+- sepulchres → sepulchers
+- sever → severs
+- shall → shalt
+- spue → spew
+- strengthed → strengthened
+- subtility → subtlety
+- subtilty → subtlety
+- succoured → succored
+- succours → succors
+- witholding → withholding
+- woful → woeful
+

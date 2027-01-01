@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected as the source is read (colophon/sources.py);
+  the TCP file itself is untouched. The 1650 printing decides: the copy the TCP was keyed from,
+  on the EEBO film (work/theses-sabbaticae/scan-1650, image k = the TCP's k-th page break), read
+  with Kraken (CATMuS-Print fondue large, on the CPU) and Tesseract and collated with the TCP
+  (work/theses-sabbaticae/collate); where the film is too faint the 1649 first printing
+  (Princeton photographs, scan-1649), another setting of the same words, shows them. Places at
+  TCP gaps are filled in gaps.py (GAP_FIXES); a fix here takes out the keyer's misreading next
+  to such a gap.
+
+  fix/@pb: the printed page (each part numbers its own pages, so before + tcp + after must be
+  found once over every page of that number). print: what is printed in place of tcp. evidence:
+  kept in a comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread, read on the page images of the 1650 printing.</desc>
+    <!-- Next to gaps (stage 1a, 2026-12-08): the keyer read part of a blotted word. -->
+    <fix pb="1" before="as that they " tcp="can fear" print="can" after=""
+         evidence="Part II p. 1 (1650 img 215): 'that they can scarcely be discerned'; the keyer's 'fear' is the 'scar' of scarcely (long s and c read as f and e), the rest lost in the gap (1649 img 181 the same words)"/>
+    <fix pb="64" before="shewen) " tcp="to that It" print="to that" after=""
+         evidence="Part III p. 64 (1650 img 278): 'to that Iewish Sabbath'; the keyer's 'It' is the 'Ie' of the blotted word, which the gap holds (1649 img 242 'that Jewish Sabbath')"/>
+    <fix pb="64" before="" tcp="on changed" print="changed" after=""
+         evidence="Part III p. 64 (1650 img 278): 'Divine will and Institut[i]-/on changed'; the keyer's 'on' is the word's last syllable, which the gap now holds whole (1649 img 242 'Institution')"/>
+    <fix pb="71" before="" tcp="ther" print="therwise" after=""
+         evidence="Part III p. 71 (1650 img 285): 'that o-/therwise it had been enough to say'; 'wise' blotted, the keyer's gap after 'ther' holds 'it' (the same words in Thesis 72)"/>
+    <fix pb="62" before="" tcp="ll-horse" print="il-horse" after=""
+         evidence="Part IV p. 96, printed 62 (1650 img 310): 'mil-horse and legal Christian' (m, i, one l); the keyer read 'il' as 'll' after the gap (m)"/>
+    <!-- Collation of the front matter and Parts II-IV (stage 1a, 2026-12-08). -->
+    <fix pb="24" before="if they thought most " tcp="meet" print="meer" after=", but"
+         evidence="collation 2026-12-08, Part II p. 24 (1650 img 238): the 1650 prints 'if they thought most meer, but' (a printer's slip; the 1649, img 203, has 'meet', which the reading text follows); the keyer set the sense, not the print"/>
+    <fix pb="93" before="but these " tcp="are" print="and" after=" such like sinnes"
+         evidence="collation 2026-12-08, Part IV p. 93 (1650 img 307): 'but these and such like sinnes on the Sabbath Day are double sinnes'; Kraken and Tesseract read 'and'"/>
+    <fix pb="80" before="kindle fire upon this " tcp="lay" print="day" after=","
+         evidence="collation 2026-12-08, Part IV p. 80 (1650 img 294), Thesis 7: 'forbidden to kindle fire upon this day, Exod. 35.3.'; the d at the line's start is weakly inked (its bowl faint), which the keyer read as l; the 1649 has 'upon this day'"/>
+    <!-- Next to gaps in Part I (stage 1b, 2026-12-08). -->
+    <fix pb="1" before="principium dat " tcp="esso" print="esse" after=" qua finis"
+         evidence="Part I p. 1 margin (1650 img 29), Gibieuf: 'Deus qua principium dat esse, qua finis firmat'; 'esso' is no Latin word, the film's small type has the e (1649 img 27 'esse')"/>
+    <fix pb="8" before="" tcp="et" print="er" after=". Pral."
+         evidence="Part I p. 8 margin (1650 img 36): 'Camer. Pral. in cap. Mat. 16'; the keyer read the r after the gap as t (1649 img 33 'Camer.')"/>
+    <fix pb="18" before="" tcp="aecopt" print="aecept" after=""
+         evidence="Part I p. 18 margin (1650 img 46): 'Praeceptorum moralium triplex est gradus'; the keyer read the second e as o"/>
+    <fix pb="71" before="" tcp="l" print="t" after=" with the law as too hard"
+         evidence="Part I p. 71 (1650 img 99): 'doth not find fault with the law'; the l is lost in the gap, the keyer read the t as l (1649 img 83 'fault')"/>
+    <fix pb="204" before="that so he may " tcp="s" print="f" after=""
+         evidence="Part I p. 104, printed 204 (1650 img 130): 'that so he may fly to the end thereof'; the keyer read the f as long s (1649 the same words)"/>
+    <!-- Collation of Part I (stage 1b, 2026-12-08); each place read on the 1650 film. -->
+    <fix pb="16" before="with his owne " tcp="worhsip" print="worship" after=", according"
+         evidence="collation 2026-12-08 (candidate 1113), Part I p. 16 (1650 img 44): 'to worship him with his owne worship, according to the second Commandment'"/>
+    <fix pb="17" before="suitable duty, " tcp="" print=" and " after="that be"
+         evidence="collation 2026-12-08 (127), Part I p. 17 (1650 img 45): 'a comely and suitable duty, and that be-/cause herein man followes the example of God'; the keyer dropped 'and'"/>
+    <fix pb="18" before="because it was not " tcp="" print=" in " after="it self imi"
+         evidence="collation 2026-12-08 (131), Part I p. 18 (1650 img 46): 'because it was not in it self imi-/table'; the keyer dropped 'in'"/>
+    <fix pb="20" before="(as we " tcp="lay" print="say" after=")"
+         evidence="collation 2026-12-08 (1120), Part I p. 20 (1650 img 48): 'consequenter only (as we say) and by externall light' (long s read as l)"/>
+    <fix pb="20" before="may be " tcp="suffiently" print="sufficiently" after=" knowne"
+         evidence="collation 2026-12-08 (1122), Part I p. 20 (1650 img 48): 'may be sufficiently knowne by the contrary'"/>
+    <fix pb="21" before="but divine determination " tcp="of" print="is" after=" twofold"
+         evidence="collation 2026-12-08 (139), Part I p. 21 (1650 img 49): 'but divine determination is twofold. 1. Of such things'; both OCRs 'is'"/>
+    <fix pb="21" before="many times onely " tcp="detemines" print="determines" after=" to that"
+         evidence="collation 2026-12-08 (1125), Part I p. 21 (1650 img 49): 'the Commandment which many times onely determines to that which is good'"/>
+    <fix pb="34" before="" tcp="Matt." print="Matth." after=""
+         evidence="collation 2026-12-08 (1149), Part I p. 34 (1650 img 61): 'righteousnesse toward man, Matth. 22. 37, 39.'"/>
+    <fix pb="112" before="That the " tcp="promise" print="promises" after=" of the Gosp"
+         evidence="collation 2026-12-08 (1349), Part I p. 112 (1650 img 138): italic 'That the promises of the Gospel do belong to a sinner'"/>
+    <fix pb="139" before="That some time " tcp="he" print="be" after=" set apart"
+         evidence="collation 2026-12-08 (544 = 1390), Part I p. 139 (1650 img 165): italic 'That some time be set apart, but not morall in respect of the letter'"/>
+    <fix pb="145" before="all the particular " tcp="Jaws" print="laws" after=" which it contains"
+         evidence="collation 2026-12-08 (1402), Part I p. 145 (1650 img 171): 'all the particular laws which it contains are homogeneall parts'"/>
+    <fix pb="145" before="no part of the Law " tcp="of" print="to" after=" Christians"
+         evidence="collation 2026-12-08 (1405), Part I p. 145 (1650 img 171): 'it is no part of the Law to Christians'; the 1649 (img 144) 'to'"/>
+    <!-- Proofread (stage 3, 2026-12-08): a full read by Claude readers, each settled on the OCRs or the film. -->
+    <fix pb="49" before="which I " tcp="lift" print="list" after=" not to" evidence="Part I p. 49 (1650 img 77, read): long s, 'which I liſt not to mention'; Kraken list; 1649 img 65 same words"/>
+    <fix pb="76" before="vers. " tcp="27" print="77" after=". So that if the question" evidence="Part I p. 76 (1650 img 104): verse 77 printed (Ps 119:77); the keyer read 77 as 27"/>
+    <fix pb="79" before="" tcp="ions" print="ons" after=" upon earth" evidence="Part I p. 79 (1650 img 107): affecti-/ons, Kraken and Tesseract agree; the keyer doubled the i at the line break"/>
+    <fix pb="83" before="and I " tcp="with" print="wish" after=" that those" evidence="Part I p. 83 (1650 img 111): and I wish that those; Kraken and Tesseract read wish (long s), the keyer with"/>
+    <fix pb="100" before="" tcp="Perable" print="Pemble" after="" evidence="Part I p. 100 (1650 img 128): saith learned Pemble; Kraken and Tesseract read Pemble, as the 1649"/>
+    <fix pb="112" before="suroris Dei " tcp="slagellum" print="flagellum" after="" evidence="Part I p. 112 (1650 img 138): flagellum, both OCRs read the f; the keyer s"/>
+    <fix pb="164" before="may be " tcp="saîd" print="said" after=" to be" evidence="TCP keyed a circumflex; print has said (sense; stray keying mark)"/>
+    <fix pb="7" before="fearefull " tcp="left" print="lest" after=" they lose" evidence="Kraken 1650 reads lest; 1649 lest; TCP keyed f for long s"/>
+    <fix pb="69" before="so it " tcp="yeelde" print="yeelds" after=" a more" evidence="Part III p. 69 (1650 img 283): Tesseract reads 'yeelds 3 mare then probable argument'; the keyer's final e is the s; reading 'yields' follows"/>
+    <fix pb="72" before="was it not " tcp="left" print="lest" after=" the Sabbath" evidence="Part III p. 72 (1650 img 286), Thesis 94: the image shows the long-s + t ligature as in Magistrate on the line above (leſt); Kraken reads 'lest'; the keyer took the ligature for ft; reading 'lest' follows"/>
+    <fix pb="71" before="naturall day) " tcp="left" print="lest" after=" mans heart" evidence="Part III p. 71 (1650 img 285): Kraken reads 'lest mans heart' (it gives long s as s); the image at film resolution shows a st ligature as on p. 72; the sense needs lest; reading follows"/>
+    <!-- Modern stage 4 (Classic suspects, 2026-12-10) -->
+    <fix pb="82" before="froth of the " tcp="sume" print="fume" after=" of the bottomlesse" evidence="Part I p. 82 (1650 img 110, read at 250 dpi): 'the very filth of the froth of the fume of the bottomlesse pit', the f with its bar as in filth and froth beside it; Kraken fume; the keyer s"/>
+    <!-- Fable read of the Modern (2026-12-10): Junius's two Latin terms, each followed by Shepard's English. -->
+    <fix pb="12" before="" tcp="vill" print="vilis" after="" evidence="Part II p. 12 (1650 img 226), Thesis 22: read at 300 dpi, the italic 'Ci-/vilis or Civil'; the keyer took the -is for a second l, so the Classic read 'civil or civil'"/>
+    <fix pb="12" before="" tcp="Ceremoniall" print="Ceremonialis" after="" evidence="Part II p. 12 (1650 img 226), Thesis 22: the italic 'Ceremonialis or Ceremonial' at 300 dpi; the keyer read 'Ceremoniall'"/>
+  </corrections>
+</supplement>

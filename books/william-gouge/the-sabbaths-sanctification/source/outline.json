@@ -1,0 +1,25 @@
+{
+ "files": [
+  "part-1-grounds.typ",
+  "part-2-directions.typ",
+  "part-3-proofs.typ",
+  "part-4-aberrations.typ",
+  "part-5-motives.typ"
+ ],
+ "labels": [
+  "A.",
+  "Q."
+ ],
+ "overrides": {
+  "part-2-directions.typ:2\\. #emph[By observing things permitted.": 1,
+  "part-2-directions.typ:2\\. #emph[Private.] Acts 16:13.": 1,
+  "part-2-directions.typ:5\\. #emph[Blessing the people.] Num 6:23": 1,
+  "part-2-directions.typ:2\\. #emph[Praying and praising God.] Act": 1,
+  "part-2-directions.typ:2\\. #emph[Such as hinder them,] Matt 12:": 1,
+  "part-2-directions.typ:2\\. #emph[Food.] Luke 14:1.": 1,
+  "part-2-directions.typ:2\\. #emph[With like respect to the manne": 1,
+  "part-2-directions.typ:2\\. #emph[Extraordinary.]": 1,
+  "part-2-directions.typ:2\\. #emph[Keeping sick and impotent pers": 1,
+  "part-2-directions.typ:2\\. #emph[Making up breaches of water.]": 1
+ }
+}

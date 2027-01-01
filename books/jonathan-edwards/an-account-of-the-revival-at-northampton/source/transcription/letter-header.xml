@@ -1,0 +1,23 @@
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title>Continuation of the state of religion at Northampton in the county of Hampshire, about a hundred miles westward of Boston; by the Rev. Mr. Edwards, in a letter to the Rev. Mr. Prince, dated Dec. 12. 1743</title>
+<author>Edwards, Jonathan, 1703-1758.</author>
+</titleStmt>
+<editionStmt><edition>First printing: The Christian History, Numbers 46-48 (Boston: S. Kneeland and T. Green for T. Prince jun., 14, 21 and 28 January 1744), transcribed for Freely Given Books</edition></editionStmt>
+<publicationStmt>
+<publisher>Freely Given Books</publisher>
+<availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0: this transcription of a public-domain print is dedicated to the public domain.</licence></availability>
+</publicationStmt>
+<sourceDesc>
+<biblFull>
+<titleStmt><title>The Christian History, containing accounts of the revival and propagation of religion in Great-Britain and America</title><author>Prince, Thomas, 1687-1758.</author></titleStmt>
+<publicationStmt><publisher>Printed by S. Kneeland and T. Green, for T. Prince, jun.</publisher><pubPlace>Boston</pubPlace><date>1744</date></publicationStmt>
+<notesStmt><note>Transcribed from the archive.org scans sim_christian-history-containing-accounts_1744-01-14_46, _1744-01-21_47 and _1744-01-28_48 (weekly Numbers, pp. 367-381 of the volume).</note></notesStmt>
+</biblFull>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<projectDesc><p>Each page was read from the scan by a reader correcting a Tesseract draft (italics from the slant of the type), then checked against Kraken (CATMuS-Print) and Tesseract. The long s is transcribed as s; line-end hyphens as &lt;g ref="char:EOLhyphen"/&gt;; page breaks carry the printed page numbers.</p></projectDesc>
+</encodingDesc>
+</teiHeader>

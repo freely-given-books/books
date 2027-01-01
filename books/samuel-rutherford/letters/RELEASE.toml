@@ -1,0 +1,53 @@
+# Release record of Letters (Rutherford): what this edition is made from. ./fgb release checks
+# it; the editor signs a version off with a signed tag, samuel-rutherford/letters/vN.
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Samuel Rutherford's Letters, all 365 in Andrew Bonar's order by date: Parts I and II from the EEBO-TCP transcription of Joshua Redivivus (1664), Part III from our own transcription of the 1675 edition, and the fourteen letters first printed by Bonar from his 1863 edition; in modern spelling."
+
+[[source]]
+file = "source/A57970.tcp.xml"
+description = "EEBO-TCP A57970: Joshua Redivivus, or Mr Rutherfoord's Letters (Rotterdam?, 1664; Wing R2381), Parts I and II"
+url = "https://github.com/textcreationpartnership/A57970"
+sha256 = "e50c2db06405b49ba387b9cc0080c6fc107f67834034386e99a8134b7d84160d"
+
+[[source]]
+file = "source/A57970.supplied.xml"
+description = "The supplement: the TCP's keying slips corrected to the 1664 page images, and the two other transcriptions added after the 1664 text (<add src>); the TCP file untouched, its illegible places read in source/gaps.py"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_joshua-redivivus_rutherford-samuel_1664"
+sha256 = "983cedeb9d3a4bc9758ee558d94e30b0010daf8a6054a4908644291776456b84"
+
+[[source]]
+file = "source/R1675-part3.xml"
+description = "Our transcription of the Third Part of Mr Rutherfoord's Letters, the third edition (1675), 68 letters: three local OCRs (Kraken, PaddleOCR, PaddleOCR-VL) collated word by word, the disagreements read on the page images (README.md)"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_rutherfoords-letters-_rutherford-samuel-r_1675"
+sha256 = "ee1f628dc7f4dc18c81cc09876dac38c3ed64d333f463864f345ba9f294b7ed8"
+
+[[source]]
+file = "source/B1863-later.xml"
+description = "The fourteen letters first printed after 1675, from Andrew A. Bonar's first edition (Edinburgh, 1863, vol. II): the Project Gutenberg text of his 1891 edition, checked word by word against the 1863 page images' OCR and set to the 1863 readings"
+url = "https://archive.org/details/letsamuelr02ruth"
+sha256 = "53ef0b6e50977fc16dffdf5267a20b03efac2acae0652ddf37b31a2856b6e9d9"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "The 1664 printing, page images: local OCR (Kraken, PaddleOCR, PaddleOCR-VL); every gap of the TCP read on the page"
+url = "https://archive.org/details/bim_early-english-books-1641-1700_joshua-redivivus_rutherford-samuel_1664"
+
+[[witness]]
+description = "Bonar's edition of 1891 (Project Gutenberg 42557): the order and numbers of the letters, and the check of doubtful Part III readings"
+url = "https://www.gutenberg.org/ebooks/42557"
+
+[[witness]]
+description = "Bonar's first edition (Edinburgh, 1863), vol. I"
+url = "https://archive.org/details/letsamr01ruth"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (samuel-rutherford/letters/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The catalog uses the book's summary above; give the Modern its own only if needed:
+# summary = ""
+# The Classic version whose text it follows: the Classic's first sign-off (v1); sign the Classic first.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []

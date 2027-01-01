@@ -1,0 +1,9 @@
+#import "../../../reading.typ": chapter, text-line, text-ref
+
+#chapter[July 10 ◆ Evening][July 10]
+
+#text-line[#emph[“And there was evening, and there was morning — the first day.”]]
+
+#text-ref[Genesis 1:5]
+
+The evening was “darkness” and the morning was “light,” and yet #emph[the two together are called by the name that is given to the light alone]! This is somewhat remarkable, but it has an exact analogy in spiritual experience. In every believer there is darkness and light, and yet he is not to be named a sinner because there is sin in him, but he is to be named a saint because he possesses some degree of holiness. This will be a most comforting thought to those who are mourning their infirmities, and who ask, “Can I be a child of God while there is so much darkness in me?” Yes; for you, like the day, do not take your name from the evening, but from the morning; and you are spoken of in the word of God as if you were even now perfectly holy, as you soon will be. You are called the child of light, though there is darkness in you still. You are named after what is the predominant quality in the sight of God, which will one day be the only principle remaining. Observe that #emph[the evening comes first]. By nature we are darkness first in order of time, and the gloom is often first in our mournful awareness, driving us to cry out in deep self-abasement, “God, have mercy on me, a sinner!” The place of the morning is second; it dawns when grace overcomes nature. It is a blessed aphorism of John Bunyan, “That which is last lasts forever.” That which is first yields in due season to the last; but nothing comes after the last. So though you are by nature darkness, once you become light in the Lord, there is no evening to follow; “your sun will no longer set.” The first day in this life is an evening and a morning; but the second day, when we will be with God forever, will be a day with no evening, but one sacred, high, eternal noon.

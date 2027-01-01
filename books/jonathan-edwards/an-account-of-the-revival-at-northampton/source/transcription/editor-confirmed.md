@@ -1,0 +1,2 @@
+- 2026-12-05, proofread of the letter: p. 381 "Party-/Spirit" is a real hyphen in the print (was joined as "PartySpirit"); now "Party-Spirit". Signature line "NORTHAMPTON, Decemb. 12. 1743." is as printed (line break after "Decemb.").
+- 2026-12-05 (Vikunja #211): "soon became" in the reading text (print "soon become", kept in the as-printed layer); "an Hope. or Opinion" read with a comma in the reading text. Both as recommended.

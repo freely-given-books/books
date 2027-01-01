@@ -1,0 +1,241 @@
+# Release record of Exposition of the Old Testament: a print set made from its masters
+# (volume.toml texts). ./fgb release checks it; the editor signs a version
+# off with a signed tag, john-gill/exposition-of-the-old-testament/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the set, its source.
+summary = "John Gill's Exposition of the Old Testament, a comment on every verse, in fourteen paperback volumes: newly transcribed from the first edition (London, the Prophets 1757–58, the rest 1763–66), in modern spelling, with his two prefaces and every note."
+
+# Notes set a page from their marker or broken over a page that the editor
+# accepts, each by its message:
+accepted_print = [
+  "exposition-of-the-old-testament-vol-1.pdf: a footnote is set on page 6, its marker on page 5 (2 of them)",
+  "exposition-of-the-old-testament-vol-1.pdf: a footnote is set on page 51, its marker on page 52",
+  "exposition-of-the-old-testament-vol-1.pdf: a footnote is set on page 130, its marker on page 131",
+  "exposition-of-the-old-testament-vol-1.pdf: a footnote is set on page 300, its marker on page 301",
+  "exposition-of-the-old-testament-vol-3.pdf: a footnote is set on page 74, its marker on page 75",
+  "exposition-of-the-old-testament-vol-3.pdf: a footnote is set on page 208, its marker on page 209",
+  "exposition-of-the-old-testament-vol-4.pdf: a footnote is set on page 24, its marker on page 25",
+  "exposition-of-the-old-testament-vol-4.pdf: a footnote is set on page 191, its marker on page 192",
+  "exposition-of-the-old-testament-vol-7.pdf: a footnote is set on page 6, its marker on page 5",
+  "exposition-of-the-old-testament-vol-7.pdf: a footnote is broken over from page 440 to page 441",
+  "exposition-of-the-old-testament-vol-7.pdf: a footnote is set on page 444, its marker on page 443",
+  "exposition-of-the-old-testament-vol-9.pdf: a footnote is set on page 359, its marker on page 360",
+  "exposition-of-the-old-testament-vol-10.pdf: a footnote is broken over from page 281 to page 282",
+  "exposition-of-the-old-testament-vol-10.pdf: a footnote is set on page 420, its marker on page 421",
+  "exposition-of-the-old-testament-vol-11.pdf: a footnote is broken over from page 174 to page 175",
+  "exposition-of-the-old-testament-vol-11.pdf: a footnote is set on page 175, its marker on page 174",
+  "exposition-of-the-old-testament-vol-11.pdf: a footnote is set on page 249, its marker on page 250",
+  "exposition-of-the-old-testament-vol-11.pdf: a footnote is broken over from page 397 to page 398",
+  "exposition-of-the-old-testament-vol-11.pdf: a footnote is broken over from page 520 to page 521",
+  "exposition-of-the-old-testament-vol-12.pdf: a footnote is broken over from page 419 to page 420",
+  "exposition-of-the-old-testament-vol-12.pdf: a footnote is broken over from page 455 to page 456",
+  "exposition-of-the-old-testament-vol-13.pdf: a footnote is broken over from page 8 to page 9",
+  "exposition-of-the-old-testament-vol-13.pdf: a footnote is broken over from page 480 to page 481",
+  "exposition-of-the-old-testament-vol-14.pdf: a footnote is set on page 346, its marker on page 345",
+  "exposition-of-the-old-testament-vol-14.pdf: a footnote is set on page 399, its marker on page 398",
+  "exposition-of-the-old-testament-vol-14.pdf: a footnote is broken over from page 564 to page 565",
+  "exposition-of-the-old-testament-vol-14.pdf: a footnote is set on page 565, its marker on page 564",
+]
+
+# The transcriptions this set is made from, written by
+# ./fgb release record john-gill/exposition-of-the-old-testament from the masters' folders.
+
+[[source]]
+file = "../exposition/prefaces/source/prefaces.tcp.xml"
+description = "An Exposition of the Old and New Testaments: the three prefaces; The first editions: New Testament vol. 1 (1746), pp. iii-xviii; Prophets vol. 1 (1757), pp. iii-xiv; Old Testament vol. 1 (1763), pp. iii-viii, transcribed for Freely Given Books"
+sha256 = "832a687794e457a9c25ff2e259a7194d6adccd05e76a43d32e5ca133d7fee548"
+
+[[source]]
+file = "../exposition/genesis/source/genesis-1763.tcp.xml"
+description = "An Exposition of the Old Testament: Genesis; The first edition, 1763-66, vol. 1 (the 1763 volume), pp. 1-290, transcribed for Freely Given Books"
+sha256 = "570a734f45bf080bedcef1fe590fea90ccbc9d8eea51c563f519af64380c8cb4"
+
+[[source]]
+file = "../exposition/exodus/source/exodus-1763.tcp.xml"
+description = "An Exposition of the Old Testament: Exodus; The first edition, 1763-66, vol. 1 (the 1763 volume), pp. 291-500, transcribed for Freely Given Books"
+sha256 = "3ae9a86e1cd116844f2d9c1b08e93ee898a96e3130c5f64c53f42856c348c4d3"
+
+[[source]]
+file = "../exposition/leviticus/source/leviticus-1763.tcp.xml"
+description = "An Exposition of the Old Testament: Leviticus; The first edition, 1763-66, vol. 1 (the 1763 volume), pp. 501-654, transcribed for Freely Given Books"
+sha256 = "8037d8329f4138f93f7c241aae800a45bef2f01800aa4e0d5206fef074455c2e"
+
+[[source]]
+file = "../exposition/numbers/source/numbers-1763.tcp.xml"
+description = "An Exposition of the Old Testament: Numbers; The first edition, 1763-66, vol. 1 (the 1763 volume), pp. 655-809, transcribed for Freely Given Books"
+sha256 = "470abfd3e72c01183f4690ae2a1b90cf59d7d8d9c844b4b37f71221e40307331"
+
+[[source]]
+file = "../exposition/deuteronomy/source/deuteronomy-1764.tcp.xml"
+description = "An Exposition of the Old Testament: Deuteronomy; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 1-163, transcribed for Freely Given Books"
+sha256 = "acbd632b285255962339c763b7a654d2e5eca61fc24cee7330e50caee26d0cf5"
+
+[[source]]
+file = "../exposition/joshua/source/joshua-1764.tcp.xml"
+description = "An Exposition of the Old Testament: Joshua; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 164-257, transcribed for Freely Given Books"
+sha256 = "427836790663271dc8d9eedd12597dc71918febca4958cb36a535c1237781ee5"
+
+[[source]]
+file = "../exposition/judges/source/judges-1764.tcp.xml"
+description = "An Exposition of the Old Testament: Judges; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 258-364, transcribed for Freely Given Books"
+sha256 = "d6ebf6772f54df2755ea7a2335a4550a11b038d30d2ad39e7ed670f73c726b10"
+
+[[source]]
+file = "../exposition/ruth/source/ruth-1765.tcp.xml"
+description = "An Exposition of the Old Testament: the Book of Ruth; The first edition, 1763-66, vol. 2 (the 1765 volume), pp. 365-382, transcribed for Freely Given Books"
+sha256 = "2266aa5dafec70bcd6fe6b3e474b2f0b797e3407bfeb02b3b5ae68d83d406717"
+
+[[source]]
+file = "../exposition/1samuel/source/1samuel-1764.tcp.xml"
+description = "An Exposition of the Old Testament: 1 Samuel; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 383-527, transcribed for Freely Given Books"
+sha256 = "ec377f842c0be38b928771c3a6101341badf2c4ebe726b6e5c3748bbcf1130af"
+
+[[source]]
+file = "../exposition/2samuel/source/2samuel-1764.tcp.xml"
+description = "An Exposition of the Old Testament: 2 Samuel; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 528-625, transcribed for Freely Given Books"
+sha256 = "ac5adfe0dd5da60e3c20629ed25e2f04c045d3c608c7f0b302e725460e7519ee"
+
+[[source]]
+file = "../exposition/1kings/source/1kings-1764.tcp.xml"
+description = "An Exposition of the Old Testament: 1 Kings; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 626-720, transcribed for Freely Given Books"
+sha256 = "f04250be24f74eb8f0c97302d36f23e8435741e10a1e96a3a8c5ce1761ccba45"
+
+[[source]]
+file = "../exposition/2kings/source/2kings-1764.tcp.xml"
+description = "An Exposition of the Old Testament: 2 Kings; The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 721-790, transcribed for Freely Given Books"
+sha256 = "e22b99c47113edef115dddf1cb0771315b8c41899d2beddbb3c259edea028aaa"
+
+[[source]]
+file = "../exposition/1chronicles/source/1chronicles-1765.tcp.xml"
+description = "An Exposition of the Old Testament: 1 Chronicles; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 1-45, transcribed for Freely Given Books"
+sha256 = "2798fb560f15682d7bdb2fdf4682534419b22cc1aed57a63934e7654ff2b23e4"
+
+[[source]]
+file = "../exposition/2chronicles/source/2chronicles-1765.tcp.xml"
+description = "An Exposition of the Old Testament: 2 Chronicles; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 46-96, transcribed for Freely Given Books"
+sha256 = "1d0480db03cd070e93c785ea3ac37c7a500986ebe4c9dd2de41621ab2fbdfa34"
+
+[[source]]
+file = "../exposition/ezra/source/ezra-1765.tcp.xml"
+description = "An Exposition of the Old Testament: Ezra; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 97-120, transcribed for Freely Given Books"
+sha256 = "453be2d5a79e96f7928b4399b4ae38025a4a000a8489bef56c2d7a640d527990"
+
+[[source]]
+file = "../exposition/nehemiah/source/nehemiah-1765.tcp.xml"
+description = "An Exposition of the Old Testament: Nehemiah; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 121-152, transcribed for Freely Given Books"
+sha256 = "8d76a4e3255ef14f81d012910f8fb0d8b9a1d6c570227683cf00873cc6b6ffd2"
+
+[[source]]
+file = "../exposition/esther/source/esther-1765.tcp.xml"
+description = "An Exposition of the Old Testament: Esther; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 153-177, transcribed for Freely Given Books"
+sha256 = "20a604afe464a7606510b4095d2cd6d3408e1763920946d40e5eaa3f2394aa30"
+
+[[source]]
+file = "../exposition/job/source/job-1765.tcp.xml"
+description = "An Exposition of the Old Testament: Job; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 178-490, transcribed for Freely Given Books"
+sha256 = "e1497cc6710a1c68e93deeb3ad724e368ed69737832748c9f6cd4f36f8377da2"
+
+[[source]]
+file = "../exposition/psalms/source/psalms-1765.tcp.xml"
+description = "An Exposition of the Old Testament: Psalms; The first edition, 1763-66, vol. 3 (the 1765 volume), pp. 491-773, and vol. 4 (also dated 1765), pp. 3-305, transcribed for Freely Given Books"
+sha256 = "beb76719a492071f8dd4f1541e42c1075c07db7570316e7de7db8d0d68d89bdb"
+
+[[source]]
+file = "../exposition/proverbs/source/proverbs-1765.tcp.xml"
+description = "An Exposition of the Old Testament: Proverbs; The first edition, 1763-66, vol. 4 (the 1765 volume), pp. 306-511, transcribed for Freely Given Books"
+sha256 = "0dd936c5e093ba37125462ce48827c1ffc4bd8b0ccec8070419a12931aac4d38"
+
+[[source]]
+file = "../exposition/ecclesiastes/source/ecclesiastes-1765.tcp.xml"
+description = "An Exposition of the Old Testament: Ecclesiastes; The first edition, 1763-66, vol. 4 (the 1765 volume), pp. 512-587, transcribed for Freely Given Books"
+sha256 = "ce2614914fb0f03401038d620506e5476da35ea740317ca7c592f0fa7cfea06d"
+
+[[source]]
+file = "../exposition/song-of-solomon/source/song-of-solomon-1765.tcp.xml"
+description = "An Exposition of the Old Testament: The Song of Solomon; The first edition, 1763-66, vol. 4 (the 1765 volume), pp. 588-645, transcribed for Freely Given Books"
+sha256 = "ed6e275feeeb1c7a8f1545e09cedc7d9e48588bcb240168061aaa2cbfc1d2b67"
+
+[[source]]
+file = "../exposition/isaiah/source/isaiah-1757.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Isaiah; The first edition, 1757-58, vol. 1 (the 1757 volume), pp. 1-374, transcribed for Freely Given Books"
+sha256 = "96e932f3341c8ef7778818b3d9809da0048527e83e3bbd27a1ad053805fa1f55"
+
+[[source]]
+file = "../exposition/jeremiah/source/jeremiah-1757.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Jeremiah; The first edition, 1757-58, vol. 1 (the 1757 volume), pp. 375-657, transcribed for Freely Given Books"
+sha256 = "d46a6dac047ba5f6be0fc6dad661db13db566f770abce6f9f1fd8a31741360b4"
+
+[[source]]
+file = "../exposition/lamentations/source/lamentations-1757.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Lamentations; The first edition, 1757-58, vol. 1 (the 1757 volume), pp. 658-690, transcribed for Freely Given Books"
+sha256 = "cb6418a07709c8e19cd765d97a2cc92ce01a128269523e88b9c1e91255bb98c5"
+
+[[source]]
+file = "../exposition/ezekiel/source/ezekiel-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Ezekiel; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 3-256, transcribed for Freely Given Books"
+sha256 = "ebad9a67b556ca4c92a0bf1ee6a9ab00f951391a9565d422bc19d7cfc12d705b"
+
+[[source]]
+file = "../exposition/daniel/source/daniel-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Daniel; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 257-357, transcribed for Freely Given Books"
+sha256 = "76d89e8d76344af0e81a1088dbb451a96c2ef9b67236fb917243fecb2b9f369f"
+
+[[source]]
+file = "../exposition/hosea/source/hosea-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Hosea; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 358-435, transcribed for Freely Given Books"
+sha256 = "f9588972d4ad712248189bbaa1122652ee1114fbf70acdb110a07fbc81f21a49"
+
+[[source]]
+file = "../exposition/joel/source/joel-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Joel; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 436-455, transcribed for Freely Given Books"
+sha256 = "0a0d86e1b983074e6fd98f37e6e7a2f707a62d85636de7a2fba383f58cf4c6a4"
+
+[[source]]
+file = "../exposition/amos/source/amos-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Amos; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 456-499, transcribed for Freely Given Books"
+sha256 = "bcc5b5d986d6a6d62a179a4e6859bd35dba5245c71be2126e2190687499f3ccd"
+
+[[source]]
+file = "../exposition/obadiah/source/obadiah-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Obadiah; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 500-507, transcribed for Freely Given Books"
+sha256 = "9d0c4ae7024a57afc3752a9ed9bdef28a575b8f273034cfa320af747d86b6c31"
+
+[[source]]
+file = "../exposition/jonah/source/jonah-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Jonah; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 508-524, transcribed for Freely Given Books"
+sha256 = "68099893dbb86dd1dd5336a73a8f7a976c0dbd2b1cc4313db8d55f616b319510"
+
+[[source]]
+file = "../exposition/micah/source/micah-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Micah; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 525-566, transcribed for Freely Given Books"
+sha256 = "91accb1d2550e58624b8c294da16be57b1e1d4aaf5c5ce035f735ad240b74752"
+
+[[source]]
+file = "../exposition/nahum/source/nahum-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Nahum; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 567-582, transcribed for Freely Given Books"
+sha256 = "f52390bd7183d5baf1be558338f29d78207493ab4fbf2d1e852fca0f3973d37d"
+
+[[source]]
+file = "../exposition/habakkuk/source/habakkuk-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Habakkuk; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 583-611, transcribed for Freely Given Books"
+sha256 = "dde82fa1cdf0e362cc0be2de34e97d2fe7adb811090f48138e07adbac4a77d42"
+
+[[source]]
+file = "../exposition/zephaniah/source/zephaniah-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Zephaniah; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 612-633, transcribed for Freely Given Books"
+sha256 = "92b421615ac319eaee45551f21d5ea70493b65892d48032d4942ab0b6f3b7eaf"
+
+[[source]]
+file = "../exposition/haggai/source/haggai-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Haggai; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 634-645, transcribed for Freely Given Books"
+sha256 = "c2438a836360ae069f4c1e12e75a8e5b0390072a60c6805ffa53919910d56a3b"
+
+[[source]]
+file = "../exposition/zechariah/source/zechariah-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Zechariah; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 646-717, transcribed for Freely Given Books"
+sha256 = "673b51c92e8e404f347eeca60962a5395cbbab1ffb416f2c2945599c178b798b"
+
+[[source]]
+file = "../exposition/malachi/source/malachi-1758.tcp.xml"
+description = "An Exposition of the Books of the Prophets of the Old Testament: Malachi; The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 718-741, transcribed for Freely Given Books"
+sha256 = "86e98995cf22da252316b29bf0fc6a559deae0be17ee12ff716d4c18f2dbac9b"

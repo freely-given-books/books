@@ -1,0 +1,51 @@
+# Release record of Morning and Evening: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, charles-spurgeon/morning-and-evening/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Spurgeon's Morning by Morning (1866) and Evening by Evening (1868) in their first text, newly transcribed from the first New York printings' page images with the London first printings' wording, in place of the later revised text most editions follow; one ebook day by day, two paperbacks."
+
+[[source]]
+file = "source/morning-and-evening.thml.xml"
+description = "The two transcriptions below in one ThML book, day by day (source/transcription/combine.py): the file the pipeline reads"
+url = ""
+sha256 = "dfdb0845522af24cfbc785a9faf2a6f49400617bd9174014063a4ba290db3a35"
+
+[[source]]
+file = "source/transcription/morning-1866.thml.xml"
+description = "Our transcription (CC0) of Morning by Morning (New York: Sheldon and Company, 1866): Kraken OCR of the archive.org scan voted on with Tesseract, other copies' OCR, London 1866 and CCEL, doubts read on the page images; London's wording where it differs: work/morning-and-evening/transcription/REPORT.md"
+url = "https://archive.org/details/morningbymorning01spur"
+sha256 = "9df4d77ac7935dbb7e57c2b8db935e0b37339fec26773e1684b591cf6d2c2cca"
+
+[[source]]
+file = "source/transcription/evening-1868.thml.xml"
+description = "Our transcription (CC0) of Evening by Evening (New York: Robert Carter and Brothers, 1868), made the same way with London 1868 (\"Fifteenth Thousand\"): work/morning-and-evening/transcription-evening/REPORT.md"
+url = "https://archive.org/details/eveningbyevenin00spur"
+sha256 = "5b54da0679f9be64aa0eb6324e60adae20e165e7166d27288a4a9a4733b2f247"
+
+[[source]]
+file = "source/morneve.ccel.witness.xml"
+description = "CCEL ThML of Morning and Evening, Spurgeon's later revised text, kept untouched as a witness only (it voted on words in the transcription)"
+url = "https://www.ccel.org/ccel/s/spurgeon/morneve.xml"
+sha256 = "3512797ae879d4fdbdcde90e5ebc04299e501658fd8fb6c09977c2e2648ad0a4"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "Morning by Morning, London: Passmore and Alabaster, 1866 (Google Books Fec_AAAAcAAJ, its OCR text): the wording where it differs from New York's"
+url = "https://books.google.com/books?id=Fec_AAAAcAAJ"
+
+[[witness]]
+description = "Evening by Evening, London: Passmore and Alabaster, 1868, \"Fifteenth Thousand\" (Google Books tddf9C4dlUMC, its OCR text): the wording where it differs from New York's"
+url = "https://books.google.com/books?id=tddf9C4dlUMC"
+
+[[witness]]
+description = "Tesseract and archive.org's OCR of other New York copies, voters in the transcription (2026-12-06): work/morning-and-evening/transcription*/REPORT.md"
+url = "https://archive.org/details/eveningbyevenin00spur"
+
+[modern]
+# Its own summary: the book's speaks of the first text as transcribed, which the Modern is not.
+summary = "Spurgeon's Morning by Morning and Evening by Evening in modern English, from the first text of 1866 and 1868: every reading whole, his voice kept, Scripture from the Berean Standard Bible and plural you marked you⁺; one ebook day by day, two paperbacks."
+# The Classic version whose text it follows.
+based_on = "v1"
+# Stray footnotes in its print PDF the editor accepts, each by its message:
+# accepted_print = []

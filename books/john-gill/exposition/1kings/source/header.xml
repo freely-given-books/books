@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title>An Exposition of the Old Testament: 1 Kings</title>
+<author>Gill, John, 1697-1771.</author>
+</titleStmt>
+<editionStmt><edition>The first edition, 1763-66, vol. 2 (the 1764 volume), pp. 626-720, transcribed for Freely Given Books</edition></editionStmt>
+<publicationStmt>
+<publisher>Freely Given Books</publisher>
+<availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0: this transcription of a public-domain print is dedicated to the public domain.</licence></availability>
+</publicationStmt>
+<sourceDesc>
+<biblFull>
+<titleStmt><title>An Exposition of the Old Testament</title><author>Gill, John, 1697-1771.</author></titleStmt>
+<editionStmt><edition>The first edition, 1763-66, vol. 2 (the 1764 volume).</edition></editionStmt>
+<publicationStmt><publisher>London</publisher><date>1764</date></publicationStmt>
+<notesStmt><note>Transcribed from the colour scan of the 1764 volume (Internet Archive expositionofoldt0002gill, images 0632-0726 = pp. 626-720). Every page typed cold from the image, the notes twice, every Hebrew and Greek run and every place where two readings differed settled on the image, and the whole compared with a later electronic text. The long s is kept as printed (ſ); line-end hyphens are &lt;g ref="char:EOLhyphen"/&gt;; Gill's drop capitals are marked &lt;hi rend="dropcap"&gt;.</note></notesStmt>
+</biblFull>
+</sourceDesc>
+</fileDesc>
+</teiHeader>

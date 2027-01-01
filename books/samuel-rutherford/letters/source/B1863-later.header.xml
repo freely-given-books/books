@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title>Letters of Samuel Rutherford first printed after 1675</title>
+<author>Rutherford, Samuel, 1600?-1661.</author>
+</titleStmt>
+<editionStmt><edition>The fourteen letters not in the 1664 or 1675 printings, from Andrew A. Bonar's first edition (Edinburgh, 1863), transcribed for Freely Given Books</edition></editionStmt>
+<publicationStmt>
+<publisher>Freely Given Books</publisher>
+<availability><licence target="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0: this transcription of a public-domain print is dedicated to the public domain.</licence></availability>
+</publicationStmt>
+<sourceDesc>
+<biblFull>
+<titleStmt><title>Letters of Samuel Rutherford, with biographical sketches of his correspondents</title><author>Rutherford, Samuel, 1600?-1661.</author><editor>Andrew A. Bonar</editor></titleStmt>
+<publicationStmt><pubPlace>Edinburgh</pubPlace><publisher>William P. Kennedy</publisher><date>1863</date></publicationStmt>
+<notesStmt><note>Bonar's letters 283, 290, 306, 307, 325, 327, 336, 337, 340, 343, 346, 355, 356 and 365, which he took from manuscripts (the Wodrow MSS., the Balcarras Papers), from the Christian Instructor of January 1839 and from the Town Council of Edinburgh's original; the first print of each that we hold is Bonar's 1863 edition, vol. II (archive.org letsamuelr02ruth). Each letter's div/@n is Bonar's number.</note></notesStmt>
+</biblFull>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<projectDesc><p>Text from the Project Gutenberg transcription (no. 42557) of Bonar's edition of 1891, checked word by word against the OCR of the 1863 edition (long s folded); every difference was looked at and the 1863 reading kept (work/rutherford-letters/later/: diff-1863.tsv, readings-1863.tsv; tools/build_later.py). Bonar's own matter is left out: his numbers, introductions, summary lines, footnotes. The long s of the 1863 print is transcribed as s.</p></projectDesc>
+</encodingDesc>
+</teiHeader>

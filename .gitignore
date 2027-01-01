@@ -21,6 +21,8 @@ __pycache__/
 # repository (./fgb pdf / epub). Add a book's folder here when it moves.
 books/charles-spurgeon/all-of-grace/*.pdf
 books/charles-spurgeon/all-of-grace/*.epub
+books/charles-spurgeon/morning-and-evening/*.pdf
+books/charles-spurgeon/morning-and-evening/*.epub
 books/john-bunyan/the-pilgrims-progress/*.pdf
 books/john-bunyan/the-pilgrims-progress/*.epub
 books/anonymous/the-anatomy-of-simon-magus/*.pdf
@@ -42,10 +44,14 @@ books/jonathan-edwards/true-grace-distinguished/*.pdf
 books/jonathan-edwards/true-grace-distinguished/*.epub
 books/thomas-gouge/the-surest-way-of-thriving/*.pdf
 books/thomas-gouge/the-surest-way-of-thriving/*.epub
+books/thomas-gouge/the-young-mans-guide/*.pdf
+books/thomas-gouge/the-young-mans-guide/*.epub
 books/john-bunyan/grace-abounding/*.pdf
 books/john-bunyan/grace-abounding/*.epub
 books/benjamin-keach/the-gospel-ministers-maintenance-vindicated/*.pdf
 books/benjamin-keach/the-gospel-ministers-maintenance-vindicated/*.epub
+books/john-bunyan/the-resurrection-of-the-dead/*.pdf
+books/john-bunyan/the-resurrection-of-the-dead/*.epub
 books/thomas-brooks/precious-remedies-against-satans-devices/*.pdf
 books/thomas-brooks/precious-remedies-against-satans-devices/*.epub
 books/john-owen/the-mortification-of-sin/*.pdf
@@ -87,3 +93,30 @@ books/thomas-watson/a-divine-cordial/*.epub
 
 # a plate cover's ground pass (colophon fgb.cover_ground), rebuilt with every cover
 books/*/*/.cover*-ground.png
+translations/*/*/*/.cover*-ground.png
+books/richard-sibbes/the-bruised-reed/*.pdf
+books/richard-sibbes/the-bruised-reed/*.epub
+books/jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god/*.pdf
+books/jonathan-edwards/the-distinguishing-marks-of-a-work-of-the-spirit-of-god/*.epub
+books/jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god/*.pdf
+books/jonathan-edwards/a-faithful-narrative-of-the-surprising-work-of-god/*.epub
+books/jonathan-edwards/an-account-of-the-revival-at-northampton/*.pdf
+books/jonathan-edwards/an-account-of-the-revival-at-northampton/*.epub
+books/jonathan-edwards/a-surprising-work-of-god/*.pdf
+books/jonathan-edwards/a-surprising-work-of-god/*.epub
+
+books/john-wyclif/wyclif-on-simony/*.pdf
+books/john-wyclif/wyclif-on-simony/*.epub
+books/jan-hus/hus-on-simony/*.pdf
+books/jan-hus/hus-on-simony/*.epub
+
+books/apostolic-fathers/the-apostolic-fathers/*.pdf
+books/apostolic-fathers/the-apostolic-fathers/*.epub
+
+books/gregory-the-great/the-pastoral-rule/*.pdf
+books/gregory-the-great/the-pastoral-rule/*.epub
+
+books/gregory-the-great/on-simony/*.pdf
+books/gregory-the-great/on-simony/*.epub
+books/augustine/homilies-on-first-john/*.pdf
+books/augustine/homilies-on-first-john/*.epub

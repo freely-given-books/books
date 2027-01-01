@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Words the TCP transcription misread, corrected to the 1676 print as the source is read
+  (colophon/sources.py); the TCP file itself is untouched. Each read on the page image of the
+  archive.org scan of the 1676 printing (scan page = printed page + 14), 2026-12-12
+  (work/young-mans-guide/slips/readings.md, crops in slips/crops).
+
+  fix/@pb: the printed page.  before + tcp + after: the transcription's text there (in one text
+  node; any white space matches any white space), found exactly once on that page.  print: what
+  is printed in place of tcp.  evidence: kept in a comment in the TEI.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words the TCP transcription misread or left out, corrected to the print (archive.org scan of the 1676 printing).</desc>
+    <fix pb="43" before="" tcp="thristy" print="thrifty" after="World,"
+         evidence="p. 43 (scan 57): 'Commodity is the great argument of the thrifty World', italic f with its crossbar (slips/crops/thristy-z.png)"/>
+    <fix pb="71" before="upon a man" tcp="pasiio" print="passio"
+         evidence="p. 71 (scan 85): 'If you look upon a man passio-/nately angry', the ſſ ligature (slips/crops/pasiionately.png)"/>
+    <fix pb="73" before="quam qui" tcp="sortissima" print="fortissima" after="Vin"
+         evidence="p. 73 (scan 87): 'Fortior est qui se, quam qui fortissima Vin-/cit Moenia', italic f with its crossbar; the Latin needs fortissima (slips/crops/sortissima-z.png)"/>
+    <fix pb="94" before="a narrow" tcp="warch" print="watch" after="over"
+         evidence="p. 94 (scan 108): 'Keep a narrow watch over thy tongue', italic t, not r (slips/crops/warch2-t.png)"/>
+    <fix pb="97" before="" tcp="Rahah" print="Rabah" after=","
+         evidence="p. 97 (scan 111): italic 'Rabah,', b and h transposed by the printer (closed bowl third, open hooked h fifth; the 1680 resetting, scan 120, prints 'Rahab' with the two shapes the other way round); the reading text corrects it to Rahab (slips/crops/rahah-600.png, 1680-rahab.png)"/>
+    <fix pb="104" before="bring forth as" tcp="favoury" print="savoury"
+         evidence="p. 104 (scan 118): 'able to bring forth as savoury discour-/ses', long s (nub on the left only), not f (slips/crops/favoury-600.png)"/>
+    <fix pb="107" before="" tcp="Iam" print="Jam" after="."
+         evidence="p. 107 (scan 121): 'or to no purpose, Jam. 1. 26.', italic J with its descender (James 1:26) (slips/crops/iam.png)"/>
+    <fix pb="121" before="come but" tcp="abugbear" print="a bugbear" after="?"
+         evidence="p. 121 (scan 135): 'Is the judgement to come but / a bugbear?', a thin space after the line-initial a (slips/crops/abugbear-600.png)"/>
+    <fix pb="124" before="It" tcp="dulletb" print="dulleth" after="the Wit,"
+         evidence="p. 124 (scan 138): 'It dulleth the Wit, infatuateth the Mind', the italic h, the same sort as in infatuateth (slips/crops/dulletb.png)"/>
+    <!-- read 2026-12-12 from the Qwen 4 proofread flags (proof/settled.md) -->
+    <fix pb="1" before="nor the years draw" tcp="night" print="nigh" after=","
+         evidence="p. 1 (scan 15): italic 'nor the / years draw nigh, when thou shalt say' (Eccl 12:1); no t; 1680 'nigh' (proof/crops/f01.png)"/>
+    <fix pb="5" before="time that can" tcp="he" print="be" after="given"
+         evidence="p. 5 (scan 19): italic 'the fittest time that can be given unto God', the closed bowl of b (the h of this italic ends in an open leg); 1680 'can be given' (proof/crops/t03-canbe.png)"/>
+    <fix pb="58" before="shall be made" tcp="sat" print="fat" after="."
+         evidence="p. 58 (scan 72): italic 'the Soul of the diligent shall be made fat' (Prov 13:4), f with its crossbar; 1680 'made fat' (proof/crops/z29-fat.png)"/>
+    <fix pb="71" before="pure hands" tcp="he" print="be" after="lift up"
+         evidence="p. 71 (scan 85): italic 'pure hands be lift up without wrath' (1 Tim 2:8), the closed bowl of b beside the open-legged h of hands; 1680 'be lift up' (proof/crops/t38-hands.png)"/>
+    <!-- read 2026-12-12 from the Modern drafters' suspects (slips/drafter-suspects.md) -->
+  <fix pb="54" before="retain the" tcp="favour" print="savour" after="of such"
+         evidence="p. 54 (scan 68): 'thou shalt retain the ſavour of such a gracious beginning', long s (nub on the left only, as in 'ſuch' beside it; the f of 'of' has the full crossbar); Gouge's own repeat on p. 103 reads 'retain the savour of so good a beginning' (slips/crops/ds-r33-favour-600.png, ds-r33-such-600.png)"/>
+    <!-- read 2026-12-12 in the Classic sample read (proof/sample-read.md) -->
+    <fix pb="27" before="thereby thou deceivest thine own" tcp="Soule" print="Soul." after=""
+       evidence="p. 27 (scan 41): 'know that thereby thou deceiveſt thine own Soul.' at the line's end, then 'For no reſolution'; the stop sits low after the l, no e (tcp-collate/crops/sp01z-1676.png, proof/crops/sp01z-right.png, 600 dpi); 1680 'thine own Soul. For no resolution' (scan 41)"/>
+  </corrections>
+</supplement>

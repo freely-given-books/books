@@ -1,0 +1,1225 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| punctuation | 562 |
+| emendation | 325 |
+| spelling | 311 |
+| case | 282 |
+| spacing | 273 |
+| italic | 208 |
+| level | 59 |
+| gap | 44 |
+| grammar | 15 |
+| skipped | 8 |
+| inset | 6 |
+| split | 3 |
+
+## split
+
+- [exercitation-1.typ] paragraph → 1 split(s) at (
+- [exercitation-3.typ] paragraph → 1 split(s) at First
+- [exercitation-3.typ] paragraph → 1 split(s) at First
+
+## skipped
+
+- [to-the-reader.typ] new ¶ before 'Christian' → not a paragraph (e.g. a list heading); kept as is
+- [exercitation-2.typ] new ¶ before '〈 in non-Latin alphabet 〉' → not a paragraph (e.g. a list heading); kept as is
+- [exercitation-2.typ] new ¶ before '〈 in non-Latin alphabet 〉' → not a paragraph (e.g. a list heading); kept as is
+- [exercitation-2.typ] new ¶ before '〈 in non-Latin alphabet 〉' → not a paragraph (e.g. a list heading); kept as is
+- [exercitation-2.typ] new ¶ before '〈 in non-Latin alphabet 〉' → not a paragraph (e.g. a list heading); kept as is
+- [exercitation-2.typ] new ¶ before '〈 in non-Latin alphabet 〉' → not a paragraph (e.g. a list heading); kept as is
+- [exercitation-2.typ] new ¶ before '〈 in non-Latin alphabet 〉' → not a paragraph (e.g. a list heading); kept as is
+- [exercitation-2.typ] new ¶ before '〈 in non-Latin alphabet 〉' → not a paragraph (e.g. a list heading); kept as is
+
+## gap
+
+- [exercitation-1.typ] ἀλήθεια ἡ κατ᾽ ἐυσέβειαν → ἀλήθεια ἡ κατ᾽ εὐσέβειαν
+- [exercitation-1.typ] λόγον σοφίας ἐν ἐθελοθρησκείᾳ, καὶ ταπεινοφροτύνῃ καὶ ἀφειδίᾳ σώματος → λόγον σοφίας ἐν ἐθελοθρησκείᾳ, καὶ ταπεινοφροσύνῃ καὶ ἀφειδίᾳ σώματος
+- [exercitation-1.typ] שבתין → שבתון
+- [exercitation-1.typ] יהיו שתי לשונות בפסיק אחד → יהיו שתי לשונות בפסוק אחד
+- [exercitation-1.typ] πρώτη ἡβδομάδος → πρώτη ἑβδομάδος
+- [exercitation-1.typ] σάββατον δευτερόπρωτον; ἐπειδὴ δεύτερον μὲν ἦν τοῦ πάσχα, πρῶτον δὲ τῶν ἀζύμων· εἰ οὖν σάββατον εἴρηται μὴ θαυμίσῃς· σάββατον γὰρ πᾶσαν ἑορτὴν ἐκάλουν → σάββατον δευτερόπρωτον; ἐπειδὴ δεύτερον μὲν ἦν τοῦ πάσχα, πρῶτον δὲ τῶν ἀζύμων· εἰ οὖν σάββατον εἴρηται μὴ θαυμάσῃς· σάββατον γὰρ πᾶσαν ἑορτὴν ἐκάλουν
+- [exercitation-1.typ] εἰ δὲ σαββάτῳ ἔιρηται μὴ θαυμάσῃς· σάββατον γὰρ πᾶσαν ἑορτὴν καλοῦσι → εἰ δὲ σαββάτῳ εἴρηται μὴ θαυμάσῃς· σάββατον γὰρ πᾶσαν ἑορτὴν καλοῦσι
+- [exercitation-1.typ] ולפי שהמועדים נקראים מקדאי קדש שפירושו שכל המועדים הם קרואים מן השבת שנקרא קדש ולכן השבת הוא ראש המועדים כולם וכולם נקראו בשמו שבת שבתון → ולפי שהמועדים נקראים מקראי קדש שפירושו שכל המועדים הם קרואים מן השבת שנקרא קדש ולכן השבת הוא ראש המועדים כולם וכולם נקראו בשמו שבת שבתון
+- [exercitation-1.typ] τὴν δὲ τοῦ ἡλίου ἡμέραν, κοινῇ πάντες τὴν συνέλευσιν ποιοῦμεθα → τὴν δὲ τοῦ ἡλίου ἡμέραν, κοινῇ πάντες τὴν συνέλευσιν ποιούμεθα
+- [exercitation-2.typ] קדש והבדיל לכבוד ולתפארת את יום השביעי בעבור שבהכנסתו נשלמה ונגמרה מלאכת שמים וארץ כמו האדם בעשותו מלאכה יקרה יטשה אחר גמירתה משתה ויום טוג → קדש והבדיל לכבוד ולתפארת את יום השביעי בעבור שבהכנסתו נשלמה ונגמרה מלאכת שמים וארץ כמו האדם בעשותו מלאכה יקרה יעשה אחר גמירתה משתה ויום טוב
+- [exercitation-2.typ] ἀπὸ τῆς φάσεως τῆς σελένης → ἀπὸ τῆς φάσεως τῆς σελήνης
+- [exercitation-2.typ] נבדל מעסקי הטולם → נבדל מעסקי העולם
+- [exercitation-2.typ] וישמר משמרתו → וישמר משמרתי
+- [exercitation-2.typ] Ἕπτα δὲ πάντα τέτυκτο ἐν οὐρανῷ ἀστερόεντι → Ἑπτὰ δὲ πάντα τέτυκται ἐν οὐρανῷ ἀστερόεντι
+- [exercitation-2.typ] ὁ τῶν ἕπτα ἀριθμὸς → ὁ τῶν ἑπτὰ ἀριθμὸς
+- [exercitation-2.typ] Ἑβδομάτη δ’ ἆυτις λαμπρὸν φάος ἠλιοίο → Ἑβδομάτη δ’ αὖτις λαμπρὸν φάος ἠελίοιο
+- [exercitation-2.typ] Ἑβδομόν ἦμαρ ἔην καὶ τῷ τετέλετο ἅπαντα → Ἕβδομον ἦμαρ ἔην καὶ τῷ τετέλεστο ἅπαντα
+- [exercitation-2.typ] Ἑβδομάτη δὴ οἱ τετελέσμενα πάντα τέτυκται → Ἑβδομάτη δὴ οἱ τετελεσμένα πάντα τέτυκται
+- [exercitation-2.typ] Ἑβδόμη ἐν πρωτοῖσι, καὶ ἑβδόμη ἐστὶ τελειή → Ἑβδόμη ἐν πρώτοισι, καὶ ἑβδόμη ἐστὶ τελείη
+- [exercitation-2.typ] οὐδ' ἔστιν οὐ πόλις Ἑλλήνων, ὀυδὲ τισῶν οὐδὲ Βάρβαρος, οὐδὲ ἓν ἔθνος, ἔνθα μὴ τὸ τῆς ἑβδομάδος ἣν ἀργοῦμεν ἡμεῖς τὸ ἔθος οὐ διαπεφοίτηκεν → οὐδ' ἔστιν οὐ πόλις Ἑλλήνων, οὐδητισοῦν οὐδὲ Βάρβαρος, οὐδὲ ἓν ἔθνος, ἔνθα μὴ τὸ τῆς ἑβδομάδος ἣν ἀργοῦμεν ἡμεῖς τὸ ἔθος οὐ διαπεφοίτηκεν
+- [exercitation-2.typ] שבוע זות → שבוע זאת
+- [exercitation-2.typ] זות → זאת
+- [exercitation-2.typ] ἐκεῖνό γε μὴν συμπεφώνηται πᾶσιν ἀνθρώποις ἑπτὰ μόνας εἶναι ἡμέρας, ἅιτινες εἰς ἑαυτὰς ἀνακυκλουμέναι τὸν ὅλον ποιοῦσι χρόνον → ἐκεῖνό γε μὴν συμπεφώνηται πᾶσιν ἀνθρώποις ἑπτὰ μόνας εἶναι ἡμέρας, αἵτινες εἰς ἑαυτὰς ἀνακυκλουμέναι τὸν ὅλον ποιοῦσι χρόνον
+- [exercitation-2.typ] μόνος ἄρα τὴν ἀιτίαν τοῦ ἑβδομαδικοῦ τῶν ἡμέρων ἀριθμοῦ θεόθεν ἐμπνευσθεὶς ὁ μέγας τοῖς ἀνθρώποις ἀποδέδωκε Μουσῆς → μόνος ἄρα τὴν αἰτίαν τοῦ ἑβδομαδικοῦ τῶν ἡμερῶν ἀριθμοῦ θεόθεν ἐμπνευσθεὶς ὁ μέγας τοῖς ἀνθρώποις ἀποδέδωκε Μουσῆς
+- [exercitation-2.typ] παρ' ἑβραίοις καλεῖται σάββατον, ἑλλήνιστι ἑρμενεύεται ἑβδομὰς → παρ' ἑβραίοις καλεῖται σάββατον, Ἑλληνιστὶ ἑρμηνεύεται ἑβδομὰς
+- [exercitation-2.typ] לעדבה → לעבדה
+- [exercitation-2.typ] טגיד דברו ליטקב חקיו ומשפטיו לישראל → מגיד דברו ליעקב חקיו ומשפטיו לישראל
+- [exercitation-2.typ] no → no,
+- [exercitation-3.typ] Ἔσθειν ἀλλήλους, ἔπει οὐ δίκη ἐστὶν ἐπ' αὐτοῖς → Ἔσθειν ἀλλήλους, ἐπεὶ οὐ δίκη ἐστὶν ἐπ' αὐτοῖς
+- [exercitation-3.typ] κοινὸν δὲ, τὸ κατὰ φύσιν· ἔστι γὰρ ὃ μαντεύονταί τι πάντες φύσει κοινὸν δίκαιον ἢ ἀδικὸν καὶ μηδεμία κοινωνία πρὸς ἀλλήλους, κἂν ἦ, μήδε συνθήκη → κοινὸν δὲ, τὸ κατὰ φύσιν· ἔστι γὰρ ὃ μαντεύονταί τι πάντες φύσει κοινὸν δίκαιον ἢ ἄδικον καὶ μηδεμία κοινωνία πρὸς ἀλλήλους, κἂν ᾖ, μηδὲ συνθήκη
+- [exercitation-3.typ] πανταχοῦ τὴν αὐτὴν ἔχει δύναμιν, καὶ οὐ τῷ δόκειν ἢ μή → πανταχοῦ τὴν αὐτὴν ἔχει δύναμιν, καὶ οὐ τῷ δοκεῖν ἢ μή
+- [exercitation-3.typ] ποιον ἔθνος ἐστὶ, πρὸς τῶν θεῶν, ἔξω τοῦ οὐ προσκυνήσεις θεοῖς ἑτέροις, καὶ τοῦ μνήσθητι τῶν σαββάτων, ὃ μὴ τὰς ἄλλας οἴεται χρῆναι φυλάττειν ἐντολάς → ποῖον ἔθνος ἐστὶ, πρὸς τῶν θεῶν, ἔξω τοῦ οὐ προσκυνήσεις θεοῖς ἑτέροις, καὶ τοῦ μνήσθητι τῶν σαββάτων, ὃ μὴ τὰς ἄλλας οἴεται χρῆναι φυλάττειν ἐντολάς
+- [exercitation-5.typ] עתיד עולם → עתיד עולם.
+- [exercitation-5.typ] עלהעחיך לבא לעולם שכולו שבת ומנוחה והם ימי המשיח → על העתיד לבא לעולם שכולו שבת ומנוחה והם ימי המשיח
+- [exercitation-5.typ] τα ἔργα → τὰ ἔργα
+- [exercitation-5.typ] acitation → a citation
+- [exercitation-5.typ] ὁ ἐισελθὼν → ὁ εἰσελθὼν
+- [exercitation-5.typ] ἀυτὸς → αὐτὸς
+- [exercitation-5.typ] τὰ ἔργα ἀυτοῦ → τὰ ἔργα αὐτοῦ
+- [exercitation-5.typ] τῇ τοῦ ἡλίου λεγομένῃ ἡμέρᾳ πάντων κατὰ πόλεις ἢ ἀγρους μενόντων. ἐπὶ τὸ αὐτὸ συνέλευσις γίνεται → τῇ τοῦ ἡλίου λεγομένῃ ἡμέρᾳ πάντων κατὰ πόλεις ἢ ἀγροὺς μενόντων. ἐπὶ τὸ αὐτὸ συνέλευσις γίνεται
+- [exercitation-5.typ] μασβωθαιοῖ → μασβωθαῖοι
+- [exercitation-5.typ] ταῖς κυριακαῖς ἡμέραις ἡμῖν τὰ παραπλήσια ἐις μνήμην τοῦ σωτηρίου ἀναστάσεως τέλουν → ταῖς κυριακαῖς ἡμέραις ἡμῖν τὰ παραπλήσια εἰς μνήμην τοῦ σωτηρίου ἀναστάσεως τέλουν
+- [exercitation-5.typ] κατακυριέυει → κατακυριεύει
+- [exercitation-6.typ] fnding → finding
+
+## emendation
+
+- [exercitation-1.typ] Chap . → Chapter
+- [exercitation-1.typ] Chap . IV → Chapter 4
+- [exercitation-1.typ] Eccles . → Eccl
+- [exercitation-1.typ] Tit . → Titus
+- [exercitation-1.typ] every where → everywhere
+- [exercitation-1.typ] it self → itself
+- [exercitation-1.typ] it self → itself
+- [exercitation-1.typ] it self → itself
+- [exercitation-1.typ] it self → itself
+- [exercitation-1.typ] it self → itself
+- [exercitation-1.typ] our selves → ourselves
+- [exercitation-1.typ] our selves → ourselves
+- [exercitation-1.typ] . Of → of
+- [exercitation-1.typ] it self → itself
+- [exercitation-1.typ] it self → itself
+- [exercitation-1.typ] it self → itself
+- [exercitation-1.typ] our selves → ourselves
+- [exercitation-1.typ] our selves → ourselves
+- [exercitation-1.typ] any where → anywhere
+- [exercitation-1.typ] Chap . → Chapter
+- [exercitation-1.typ] Gen . → Genesis
+- [exercitation-1.typ] fore - runner → forerunner
+- [exercitation-1.typ] Chap . → Chapter
+- [exercitation-1.typ] Chap . → Chapter
+- [exercitation-1.typ] . And → and
+- [exercitation-1.typ] Levit . → Lev
+- [exercitation-1.typ] your selves → yourselves
+- [exercitation-1.typ] Levit . → Lev
+- [exercitation-1.typ] Chron . → Chr
+- [exercitation-1.typ] Chap . → Chapter
+- [exercitation-1.typ] Levit . → Lev
+- [exercitation-1.typ] fore - fathers → forefathers
+- [exercitation-1.typ] second → seventh
+- [exercitation-1.typ] Levit . → Lev
+- [exercitation-1.typ] Matth . → Matt
+- [exercitation-1.typ] 11 → 1
+- [exercitation-1.typ] . And → and
+- [exercitation-1.typ] All → §. 14 All
+- [exercitation-1.typ] Revel . → Rev
+- [exercitation-1.typ] . 2 . → 23:
+- [exercitation-1.typ] Numb . → Num
+- [exercitation-1.typ] Psal . → Ps
+- [exercitation-1.typ] Matth . → Matt
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] . And → and
+- [exercitation-2.typ] Numb . → Num
+- [exercitation-2.typ] our selves → ourselves
+- [exercitation-2.typ] Numb . → Num
+- [exercitation-2.typ] Numb . → Num
+- [exercitation-2.typ] Numb . → Num
+- [exercitation-2.typ] Psal . → Psalm
+- [exercitation-2.typ] 4 → 4:3
+- [exercitation-2.typ] 5 , 6 → 4
+- [exercitation-2.typ] Gen . → Genesis
+- [exercitation-2.typ] Psal . → Ps
+- [exercitation-2.typ] first → sixth
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] some thing → something
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] The → (2.) The
+- [exercitation-2.typ] Numb . → Num
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] to morrow → tomorrow
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] 91 → 95
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] no where → nowhere
+- [exercitation-2.typ] any where → anywhere
+- [exercitation-2.typ] what ever → whatever
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] what ever → whatever
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] Exod . → Exodus
+- [exercitation-2.typ] Chap . → Chapter
+- [exercitation-2.typ] 141 → 14
+- [exercitation-2.typ] Nehem . → Neh
+- [exercitation-2.typ] our selves → ourselves
+- [exercitation-2.typ] any where → anywhere
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] Chap . → Chapter
+- [exercitation-2.typ] who ever → whoever
+- [exercitation-2.typ] Matth . → Matt
+- [exercitation-2.typ] it self → itself
+- [exercitation-2.typ] Matth . → Matt
+- [exercitation-2.typ] mans → . Man's
+- [exercitation-2.typ] where ever → wherever
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] Matth . → Matt
+- [exercitation-3.typ] when ever → whenever
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] some thing → something
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] and → 
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] Heb . → Hebrews
+- [exercitation-3.typ] every where → everywhere
+- [exercitation-3.typ] Psal . → Ps
+- [exercitation-3.typ] Psal . → Ps
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] Habbuk . → Hab
+- [exercitation-3.typ] every where → everywhere
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] ar se → arose
+- [exercitation-3.typ] to day → today
+- [exercitation-3.typ] our selves → ourselves
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] Foundatiin → foundation in
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] our selves → ourselves
+- [exercitation-3.typ] our selves → ourselves
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] our selves → ourselves
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it → 
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] our selves → ourselves
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] . That → that
+- [exercitation-3.typ] no where → nowhere
+- [exercitation-3.typ] no where → nowhere
+- [exercitation-3.typ] to → 
+- [exercitation-3.typ] any where → anywhere
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] our selves → ourselves
+- [exercitation-3.typ] . Expression → expression
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] our selves → ourselves
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] our selves → ourselves
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] Chap . → Chapter
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] . & → and
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] Matth . → Matt
+- [exercitation-3.typ] Matth . → Matt
+- [exercitation-3.typ] 50 → 
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] Psal . → Ps
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] our selves → ourselves
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] our selves → ourselves
+- [exercitation-3.typ] it self → itself
+- [exercitation-3.typ] unthe → unto the
+- [exercitation-3.typ] it → it is
+- [exercitation-3.typ] it self → itself
+- [exercitation-4.typ] or → on
+- [exercitation-4.typ] every where → everywhere
+- [exercitation-4.typ] ( 1 . ) → First,
+- [exercitation-4.typ] , ) → (
+- [exercitation-4.typ] it self → itself
+- [exercitation-4.typ] 4 → 
+- [exercitation-4.typ] it self → itself
+- [exercitation-4.typ] Nehem . → Neh
+- [exercitation-4.typ] no where → nowhere
+- [exercitation-4.typ] a → 
+- [exercitation-4.typ] Numb . → Num
+- [exercitation-4.typ] Partly → , partly
+- [exercitation-4.typ] it self → itself
+- [exercitation-4.typ] to morrow → tomorrow
+- [exercitation-4.typ] the → 
+- [exercitation-4.typ] to morrow → tomorrow
+- [exercitation-4.typ] it self → itself
+- [exercitation-4.typ] he → 
+- [exercitation-4.typ] Chap . → Chapter
+- [exercitation-4.typ] 51 → 11
+- [exercitation-4.typ] it self → itself
+- [exercitation-4.typ] it self → itself
+- [exercitation-4.typ] 14 , → 
+- [exercitation-4.typ] it self → itself
+- [exercitation-4.typ] where ever → wherever
+- [exercitation-4.typ] Levit . → Lev
+- [exercitation-4.typ] every where → everywhere
+- [exercitation-4.typ] Levit . → Lev
+- [exercitation-5.typ] Lords - day → Lord's Day
+- [exercitation-5.typ] Lords - day → Lord's Day
+- [exercitation-5.typ] Lords - day → Lord's Day
+- [exercitation-5.typ] Lords - day → Lord's Day
+- [exercitation-5.typ] 5 → 3
+- [exercitation-5.typ] Psal . → Isa
+- [exercitation-5.typ] chap . → Chapter
+- [exercitation-5.typ] Pet → Pet 3:13
+- [exercitation-5.typ] 3 13 → 
+- [exercitation-5.typ] Psal . → Psalm
+- [exercitation-5.typ] Ephes . → Eph
+- [exercitation-5.typ] Ephes . → Eph
+- [exercitation-5.typ] Jerem . → Jer
+- [exercitation-5.typ] every where → everywhere
+- [exercitation-5.typ] law - giver → lawgiver
+- [exercitation-5.typ] Chap . → Chapter
+- [exercitation-5.typ] Chap . → Chapter
+- [exercitation-5.typ] Joh . → John
+- [exercitation-5.typ] Psal . → Ps
+- [exercitation-5.typ] 1 → 2
+- [exercitation-5.typ] Joh . → John
+- [exercitation-5.typ] Joh . → John
+- [exercitation-5.typ] Lords - day → Lord's Day
+- [exercitation-5.typ] . To → to
+- [exercitation-5.typ] it self → itself
+- [exercitation-5.typ] . v . → :
+- [exercitation-5.typ] it self → itself
+- [exercitation-5.typ] Gods → 2. God's
+- [exercitation-5.typ] First → §. 16 First
+- [exercitation-5.typ] Gen . → Genesis
+- [exercitation-5.typ] . Rest → rest
+- [exercitation-5.typ] it self → itself
+- [exercitation-5.typ] Psal . → Ps
+- [exercitation-5.typ] be → he
+- [exercitation-5.typ] Act . → Acts
+- [exercitation-5.typ] Lords - day → Lord's Day
+- [exercitation-5.typ] it self → itself
+- [exercitation-5.typ] Lords - day → Lord's Day
+- [exercitation-5.typ] hence forward → henceforward
+- [exercitation-5.typ] no where → nowhere
+- [exercitation-5.typ] Act → Acts 13:14
+- [exercitation-5.typ] 14 → 
+- [exercitation-5.typ] 16 → 
+- [exercitation-5.typ] 13 → 
+- [exercitation-5.typ] Chap → 
+- [exercitation-5.typ] Chap . → Chapter
+- [exercitation-5.typ] Act . → Acts
+- [exercitation-5.typ] it self → itself
+- [exercitation-5.typ] where by → whereby
+- [exercitation-5.typ] G → q
+- [exercitation-5.typ] decultsanct → de cult
+- [exercitation-5.typ] Lib → sanct. lib
+- [exercitation-5.typ] Psal . → Ps
+- [exercitation-5.typ] it self → itself
+- [exercitation-5.typ] Lords - day → Lord's Day
+- [exercitation-5.typ] Lords - day → Lord's Day
+- [exercitation-5.typ] Lords - day → Lord's Day
+- [exercitation-5.typ] Lords - day → Lord's Day
+- [exercitation-5.typ] Lords - day → Lord's Day
+- [exercitation-5.typ] mis - apprehension → misapprehension
+- [exercitation-5.typ] . And → and
+- [exercitation-5.typ] super - addition → superaddition
+- [exercitation-5.typ] our selves → ourselves
+- [exercitation-5.typ] Lords - day → Lord's Day
+- [exercitation-5.typ] 45 → 15
+- [exercitation-5.typ] - days → day's
+- [exercitation-5.typ] it self → itself
+- [exercitation-5.typ] our selves → ourselves
+- [exercitation-5.typ] it self → itself
+- [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] Joh . → John
+- [exercitation-6.typ] Chron . → Chr
+- [exercitation-6.typ] my self → myself
+- [exercitation-6.typ] pretencebe → pretense be
+- [exercitation-6.typ] fore - mentioned → forementioned
+- [exercitation-6.typ] Abstructaeque ; → Abstractaeque
+- [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] vers → v
+- [exercitation-6.typ] Psal . → Ps
+- [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] Lords - day → Lord's Day
+- [exercitation-6.typ] Chap . → Chapter
+- [exercitation-6.typ] re enforcement → reinforcement
+- [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] Joh . → John
+- [exercitation-6.typ] Luk . → Luke
+- [exercitation-6.typ] Ephes . → Eph
+- [exercitation-6.typ] 2 → (2.
+- [exercitation-6.typ] our selves → ourselves
+- [exercitation-6.typ] Lords - day → Lord's Day
+- [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] with → without
+- [exercitation-6.typ] Lords - day → Lord's Day
+- [exercitation-6.typ] Lords - day → Lord's Day
+- [exercitation-6.typ] our selves → ourselves
+- [exercitation-6.typ] vers → v
+- [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] Lords - day → Lord's Day
+- [exercitation-6.typ] Lords - day → Lord's Day
+- [exercitation-6.typ] Lords - day → Lord's Day
+- [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] our selves → ourselves
+- [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] our selves → ourselves
+- [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] my self → myself
+- [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] it self → itself
+- [exercitation-6.typ] - days → day's
+
+## grammar
+
+- lyeth → lieth (×8)
+- whilest → whilst (×5)
+- sussiceth → sufficeth
+- tyeth → tieth
+
+## punctuation
+
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → ,
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] - → 
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → ,
+- [exercitation-1.typ] . → ,
+- [exercitation-1.typ] . → ,
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → ,
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → ,
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → ,
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → ,
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → ,
+- [exercitation-1.typ] . → ,
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → ,
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → 
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → ,
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → :
+- [exercitation-1.typ] . → ,
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] ▪ → ,
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → . (1.)
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → 7:
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → .)
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] ▪ → ,
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → ,
+- [exercitation-2.typ] . → :
+- [exercitation-2.typ] . → 
+- [exercitation-2.typ] . → :
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] & → and
+- [exercitation-3.typ] & → and
+- [exercitation-3.typ] & → and
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] § → 
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → .)
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → . (1.)
+- [exercitation-3.typ] . → 
+- [exercitation-3.typ] . → :
+- [exercitation-3.typ] . → ,
+- [exercitation-3.typ] . → .)
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → ,
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → ,
+- [exercitation-4.typ] § → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → ,
+- [exercitation-4.typ] . → ,
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → ,
+- [exercitation-4.typ] . → ,
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] - → 
+- [exercitation-4.typ] . → ,
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → ,
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → ,
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → ,
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → ,
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → ,
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → ,
+- [exercitation-4.typ] . → 
+- [exercitation-4.typ] . → :
+- [exercitation-4.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → . (
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] § → §.
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → . Chapter 16:
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → ter
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → :
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → ,
+- [exercitation-5.typ] . → 
+- [exercitation-5.typ] . → :
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → ,
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] ; → 
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → ,
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → ,
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → ,
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → ,
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → .)
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → ,
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → ,
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+- [exercitation-6.typ] . → 
+- [exercitation-6.typ] . → :
+
+## case
+
+- Lib → lib (×26)
+- Judgment → judgment (×25)
+- day → Day (×23)
+- And → and (×18)
+- That → that (×10)
+- The → the (×10)
+- De → de (×9)
+- acts → Acts (×8)
+- Labor → labor (×7)
+- P → p (×7)
+- Where → where (×7)
+- Which → which (×7)
+- In → in (×6)
+- Judgments → judgments (×6)
+- Ad → ad (×5)
+- He → he (×5)
+- It → it (×3)
+- To → to (×3)
+- A → a (×2)
+- C → c (×2)
+- Considered → considered (×2)
+- Do → do (×2)
+- Neighbor → neighbor (×2)
+- Not → not (×2)
+- Speaking → speaking (×2)
+- WE → We (×2)
+- Was → was (×2)
+- Whereby → whereby (×2)
+- Who → who (×2)
+- With → with (×2)
+- Words → words (×2)
+- man → Man (×2)
+- revelation → Revelation (×2)
+- the → The (×2)
+- After → after
+- An → an
+- Apud → apud
+- Are → are
+- As → as
+- Ascribes → ascribes
+- Both → both
+- Calls → calls
+- Con → con
+- Condemn → condemn
+- Cont → cont
+- Declaring → declaring
+- Defining → defining
+- Did → did
+- Endeavors → endeavors
+- Favor → favor
+- Flaming → flaming
+- For → for
+- From → from
+- Having → having
+- IT → It
+- Is → is
+- Joins → joins
+- Just → just
+- Leg → leg
+- Namely → namely
+- On → on
+- Or → or
+- Proposed → proposed
+- Proves → proves
+- Pursues → pursues
+- Read → read
+- Refers → refers
+- S → s
+- Sac → sac
+- Saith → saith
+- Sect → sect
+- Shows → shows
+- So → so
+- Stromat → stromat
+- Tells → tells
+- Though → though
+- Whereon → whereon
+- Whose → whose
+- blessing → Blessing
+- church → Church
+- command → Command
+- consideration → Consideration
+- divine → Divine
+- foundation → Foundation
+- granting → Granting
+- instruction → Instruction
+- light → Light
+- magnes → Magnes
+- morally → Morally
+- natural → Natural
+- necessity → Necessity
+- objections → Objections
+- opinion → Opinion
+- penalty → Penalty
+- rest → Rest
+- things → Things
+- time → Time
+- vindication → Vindication
+- wooden → Wooden
+
+## spelling
+
+- Gods → God's (×55)
+- Lords → Lord's (×26)
+- days → day's (×17)
+- mens → men's (×11)
+- humane → human (×10)
+- Chap → ch (×9)
+- lye → lie (×8)
+- mans → man's (×8)
+- then → than (×7)
+- 1 → 1. (×6)
+- Apostles → Apostle's (×6)
+- 2 → 2. (×5)
+- 3 → 3. (×5)
+- Jews → Jews' (×4)
+- peoples → people's (×3)
+- 8 → 8: (×2)
+- Christs → Christ's (×2)
+- God → God. (×2)
+- Obedidience → obedience (×2)
+- Psal → Ps (×2)
+- dye → die (×2)
+- v → vv (×2)
+- 1 → (1
+- 19 → 19:
+- 22 → 22.
+- 4 → (4
+- 4 → 4.
+- 4 → 4:
+- 5 → 5.
+- 6 → (6
+- 6 → 6.
+- Affertion → Assertion
+- Antolychum → Autolycum
+- Authemius → Anthemius
+- Canreades → Carneades
+- Capilular → Capitular
+- Chaldaeáns → Chaldeans
+- Chap → Chapter
+- Decacalogue → Decalogue
+- Decalogne → Decalogue
+- Declararion → Declaration
+- Ditinction → Distinction
+- Ect → etc
+- Excelency → Excellency
+- Exodus → Exod
+- Fositive → Positive
+- Gentiles → Gentiles'
+- Gods → God
+- Hefiod → Hesiod
+- Hicrome → Hierome
+- Iitle → Title
+- Juvenals → Juvenal's
+- Laetius → Latius
+- Mahomets → Mahomet's
+- Miss → Moses
+- Moralc → Morale
+- Moses → Moses's
+- Natitions → nations
+- Numb → Num
+- Obserservance → Observance
+- Offendor → Offender
+- Pakstine → Palestine
+- Parasecue → Parasceue
+- Plutarcb → Plutarch
+- Preceps → precepts
+- Profanes → Profaneness
+- Sabbaths → Sabbath's
+- Saorifices → sacrifices
+- Solenm → Solemn
+- Syncallus → Syncellus
+- Toke → Yoke
+- Tradion → Tradition
+- Travel → travail
+- Tuse → Tusc
+- adversaries → adversaries'
+- aná → and
+- asserunt → afferunt
+- assirm → affirm
+- assirunt → asserunt
+- celeberemus → celebremus
+- choram → chorum
+- choreaes → choreas
+- churches → churches'
+- clocata → elocata
+- cum → eum
+- days → days'
+- dedirated → dedicated
+- deiverted → diverted
+- digg → dig
+- end → and
+- esign → Design
+- fall → full
+- feek → seek
+- fupposition → supposition
+- guam → quam
+- htigant → litigant
+- immorial → immemorial
+- infisted → insisted
+- invarilably → invariably
+- it → it.
+- justorum → ipsorum
+- knwon → known
+- lands → land's
+- minds → mind's
+- natarally → naturally
+- necessity → necessity.
+- nunne → nonne
+- of → off
+- omuium → omnium
+- ones → one's
+- ows → owes
+- peace → peace.
+- preeisely → precisely
+- promise → promise.
+- question → question.
+- readers → reader's
+- recludet → recludat
+- redder → reader
+- rulers → rulers'
+- sauctify → sanctify
+- searce → scarce
+- self → itself
+- sittle → little
+- stea' → steal
+- stedfast → steadfast
+- taht → that
+- than → then
+- thencé → thence
+- tho → the
+- tightly → rightly
+- travel → travail
+- usesulness → usefulness
+- vertually → virtually
+- whereever → wherever
+- whither → whether
+- wonld → would
+- workship → worship
+- worlds → world's
+- writers → writer's
+

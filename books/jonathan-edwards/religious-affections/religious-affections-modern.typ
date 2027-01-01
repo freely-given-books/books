@@ -2,6 +2,7 @@
 // its text from chapters/modern, paragraph for paragraph with chapters/typ.
 #import "@local/fgbooks:0.15.0": *
 #import "../../../scripts/outline_marks.typ": outline-marks
+#import "stray-notes.typ": keep-text
 
 #show: book.with(
   title: [Religious Affections],
@@ -17,7 +18,7 @@
         — 1 Peter 1:8
 
       #v(2em)
-      #text(size: 8pt)[Scripture is quoted from the Berean Standard Bible, kept closer to the author’s own Bible where his argument rests on its wording; capitals for God in quotations (He, His) follow the BSB. “You#super[+]” marks a plural “you” (the older “ye”), once in a sentence; a plain “you” is singular or general.]
+      #text(size: 8pt)[Scripture is quoted from the Berean Standard Bible, kept closer to the author’s own Bible where his argument rests on its wording; capitals for God in quotations (He, His) follow the BSB. “You#super[+]” marks every plural “you” (the older “ye”); a plain “you” is singular or general.]
       ]
     ]
   ],
@@ -39,6 +40,10 @@
   if h < 2.2in { block(breakable: false, it) } else { it }
 }
 
+// Sign XII's note 87 (Preston) kept whole on its page: its paragraph's word spacing
+// wider (stray-notes.typ keep-text, print_check's footnote warning)
+#show: keep-text.with(("This fruit of holy practice": "s++",))
+
 // the outline: every level full width, each numbered point marked by its level
 #show: outline-marks
 
@@ -54,7 +59,11 @@
 #include "chapters/modern/part-1/02-what-the-affections-are.typ"
 
 #metadata((part: [Part I])) <kicker>
-#include "chapters/modern/part-1/03-religion-in-the-affections.typ"
+// page fit: the chapter would end on a few lines alone; its letter spacing set so it falls well (page-fit skill)
+#[
+  #set text(tracking: -0.01em)
+  #include "chapters/modern/part-1/03-religion-in-the-affections.typ"
+]
 
 #metadata((part: [Part I])) <kicker>
 #include "chapters/modern/part-1/04-inferences.typ"
@@ -103,7 +112,7 @@
 // its last lines would stand alone on the next page: its letter spacing a little tighter
 // brings them back (print_check's page warning)
 #[
-  #set text(tracking: -0.02em)
+  #set text(tracking: 0.01em)
   #include "chapters/modern/part-2/sign-10.typ"
 ]
 
@@ -170,7 +179,15 @@
 #include "chapters/modern/part-3/sign-10.typ"
 
 #metadata((part: [Part III], sections: [Sign XI])) <kicker>
-#include "chapters/modern/part-3/sign-11.typ"
+// a long sign's notes kept on their markers' pages (print_check): letter spacing a little tighter
+#[
+  #set text(tracking: -0.005em)
+  #include "chapters/modern/part-3/sign-11.typ"
+]
 
 #metadata((part: [Part III], sections: [Sign XII])) <kicker>
-#include "chapters/modern/part-3/sign-12.typ"
+// a long sign's notes kept on their markers' pages (print_check): letter spacing a little looser
+#[
+  #set text(tracking: 0.0035em)
+  #include "chapters/modern/part-3/sign-12.typ"
+]

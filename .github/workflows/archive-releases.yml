@@ -1,0 +1,85 @@
+# Every books release's files (all its assets, the record files included) into
+# the R2 bucket's archive/: content-addressed under archive/sha256/<hash>, with
+# archive/<tag>/SHA256SUMS and archive/<tag>/manifest.json per release
+# (cloudflare/files/archive.py). Each asset is checked against its release's
+# SHA256SUMS first; a release with a mismatch is not archived and the run fails.
+# Then the whole archive is verified: every hash of every manifest present with
+# its size. Run by hand only, before the old GitHub release files are deleted
+# (IMPLEMENTATION-PLAN PR 6); running it again sends only what is missing.
+# The files Worker serves nothing under archive/, and upload.py never prunes it.
+#
+# Secrets: R2_ACCESS_KEY_ID, R2_SECRET_ACCESS_KEY. Variables: R2_ACCOUNT_ID, R2_BUCKET.
+name: Archive releases
+
+on:
+  workflow_dispatch:
+    inputs:
+      tags:
+        description: "Release tags, space-separated (empty: every release)"
+        required: false
+      verify_only:
+        description: "Only verify the archive (send nothing)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency: r2-archive
+
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      R2_ACCOUNT_ID: ${{ vars.R2_ACCOUNT_ID }}
+      R2_BUCKET: ${{ vars.R2_BUCKET }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: cloudflare/files
+
+      - run: pip install --quiet boto3==1.35.99
+
+      - name: The releases
+        id: tags
+        env:
+          TAGS: ${{ inputs.tags }}
+        run: |
+          tags=${TAGS:-$(gh release list -R "$GITHUB_REPOSITORY" -L 1000 --json tagName --jq '.[].tagName' | sort | tr '\n' ' ')}
+          echo "releases: $tags"
+          echo "tags=$tags" >> "$GITHUB_OUTPUT"
+
+      - name: Archive
+        if: ${{ !inputs.verify_only }}
+        env:
+          TAGS: ${{ steps.tags.outputs.tags }}
+        run: |
+          failed=""
+          for tag in $TAGS; do
+            dir="$RUNNER_TEMP/rel/$tag"
+            mkdir -p "$dir"
+            echo "::group::$tag"
+            gh release download "$tag" -R "$GITHUB_REPOSITORY" -D "$dir"
+            python cloudflare/files/archive.py archive "$tag" "$dir" || failed="$failed $tag"
+            rm -rf "$dir"   # a release at a time: the largest is about 490 MB
+            echo "::endgroup::"
+          done
+          if [ -n "$failed" ]; then
+            echo "::error::not archived:$failed"
+            exit 1
+          fi
+
+      - name: Verify the archive
+        if: ${{ always() && steps.tags.outcome == 'success' }}
+        env:
+          TAGS: ${{ steps.tags.outputs.tags }}
+        run: |
+          rc=0
+          python cloudflare/files/archive.py verify $TAGS > verify.txt || rc=$?
+          cat verify.txt
+          { echo '```'; cat verify.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          exit $rc

@@ -40,16 +40,21 @@ disagree. `verify.py` proves that.
 ## "Do this book": the runbook
 
 When the user names a book and says to do it, run these stages in order without stopping,
-following `EDITION-RULES.md` (read it first). Stop only for its section 6 (a real choice of
-base, the wording batch, grammar modernization, the cover colour, sign-off). Work on a books
-branch named for the book; long job outputs go in `~/Projects/fgbooks/work/<book>/`.
+following `EDITION-RULES.md` (read it first). Stop only for its section 7 (a real choice of
+base, the wording batch, grammar modernization, the cover colour, offered with the image proposal
+of the cover-design skill, sign-off), each asked as a Vikunja card (`PROCESS.md`, flow A) while
+the work goes on. Work on a books branch named for the book; long job outputs go in
+`~/Projects/fgbooks/work/<book>/`. These steps are stages 0-5 of `PROCESS.md`, one worker per
+stage, briefed from `.claude/skills/BRIEF-TEMPLATE.md`; each stage's exit checklist is there.
 
 1. **Sources.** The TCP (or CCEL ThML), Monergism and sermonindex witnesses, and scans of the
    base printing and of the author's other lifetime editions (archive.org
    `bim_early-english-books-*`), each cached under `work/<book>/scan-<year>/` with a README.
    Choose the base by the rules' section 1; stop only if it leaves a real choice.
-2. **OCR.** Kraken + Tesseract on each scan (`./fgb ocr run`, one GPU job at a time; a
-   `run_ocr.sh` in the work folder runs them in sequence).
+2. **OCR.** Kraken + PaddleOCR PP-OCRv6 + PaddleOCR-VL on each scan (`./fgb ocr run BUNDLE
+   kraken --alto`, `paddle --lang en`, `paddlevl`; one GPU job at a time; a `run_ocr.sh` in the
+   work folder runs them in sequence). PROCESS.md stage 1 has the choice by print (Czech: PP-OCRv6
+   + Tesseract) and the fallback, Kraken + Tesseract, when PaddleOCR cannot run.
 3. **The as-printed layer.** `./fgb collate` the TCP against the base printing's OCR, read the
    candidates on the page (`./fgb crops`), slips into the supplement's `<corrections>`. Every
    gap and every Greek/Hebrew passage read from the page images into `GAP_FIXES`.
@@ -59,11 +64,13 @@ branch named for the book; long job outputs go in `~/Projects/fgbooks/work/<book
    real wording changes listed for the editor in one batch, the rest decided by the rules.
 6. **Outline levels.** `./fgb outline BOOK` (a later edition with distinct marks as `witness`
    in `source/outline.json`), settle each "?" by sense in `outline.json`, `--write`, sync.
-7. **Proofread** by the policy (`./fgb proof`, `gapmark`, `marked`; colophon's CLAUDE.md).
+7. **Proofread** by the policy (`./fgb proof`, `gapmark`, `marked`; colophon's CLAUDE.md); a
+   piece under about 15k words gets one Sonnet read instead of the GPU pass (the editor,
+   2026-12-06).
 8. **Build and clean.** `./fgb build`; clear every `page:` warning (a heading at a page's foot,
    a short chapter ending) and stray footnote before the draft; check print, EPUB, reader and
    the site's Then & Now; no "non-Latin alphabet" placeholder anywhere.
-9. **Draft** to Nextcloud, the site preview refreshed; the cover's colour from the editor; then
+9. **Draft** to Nextcloud (`PROCESS.md` stage 5), the site preview refreshed; the cover's colour from the editor; then
    the editor's review, ready mark and sign-off.
 
 Every question the editor answers along the way goes into `EDITION-RULES.md` in the same
@@ -367,16 +374,19 @@ The TCP is not letter-perfect: in Perkins it left out "Lombard," and
 "though" and misread six words ("of" for "or", "contimencie", "this wife",
 "better them wine", "them master", "bough"), all found after review and an
 outside proofread. Before a TCP book is called ready, collate its orig layer
-with OCR of the scan it was keyed from: Kraken and Tesseract through
+with OCR of the scan it was keyed from: Kraken, PP-OCRv6 and PaddleOCR-VL through
 colophon's `ocr/` (a bundle per scan under `work/<book>/`, one engine at a
 time), or an earlier witness export's
 `source/ocr/<scan>.{glm,tesseract}.witness.txt`:
 
 ```sh
 S=~/Projects/fgbooks/work/<book>/<scan>      # source/<scan>.pdf inside
-./fgb ocr run $S tesseract && ./fgb ocr run $S kraken      # Kraken: $FGB_KRAKEN, $FGB_KRAKEN_MODEL
-./fgb ocr export $S tesseract && ./fgb ocr export $S kraken
-./fgb collate <book> ~/Projects/fgbooks/work/<book>/tcp-collate $S.kraken.witness.txt $S.tesseract.witness.txt
+./fgb ocr run $S kraken && ./fgb ocr run $S paddle && ./fgb ocr run $S paddlevl
+#   Kraken: $FGB_KRAKEN, $FGB_KRAKEN_MODEL; PaddleOCR: $FGB_PADDLE_PYTHON
+for e in kraken paddle paddlevl; do ./fgb ocr export $S $e; done
+./fgb collate <book> ~/Projects/fgbooks/work/<book>/tcp-collate \
+    $S.kraken.witness.txt $S.paddle.witness.txt $S.paddlevl.witness.txt --agree 2
+# fallback, the old way (no GPU, PaddleOCR broken): tesseract + kraken, both witnesses, no --agree
 ./fgb crops ~/Projects/fgbooks/work/<book>/tcp-collate/candidates.json $S ~/Projects/fgbooks/work/<book>/tcp-collate/crops
 ```
 
@@ -503,8 +513,9 @@ images, a full proofread) go to subagents:
 ## Decide vs ask
 
 `EDITION-RULES.md` at the repository root is the rulebook: follow it without asking. Its last
-section lists the only things that stop a book for the editor (a real choice of base, the batch
-of wording changes, grammar modernization, the cover colour, sign-off). Everything else you
+section (section 7) lists the only things that stop a book for the editor (a real choice of base,
+the batch of wording changes, grammar modernization, the cover colour, sign-off); each is a
+Vikunja card (`PROCESS.md`, flow A), never only PR text. Everything else you
 decide, with evidence notes: macrons and gaps (read from the page images), keying slips, layout by
 the house typesetting rules, mechanical fixes, anything `verify.py` can prove.
 

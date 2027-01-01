@@ -1,0 +1,2282 @@
+# Nahum, John Gill’s Exposition. The first edition, 1757-58, vol. 2 (the 1758 volume), pp. 567-582. As printed.
+# Format as jude/orig.final.txt: #page <printed> <frame>; #head/#sig/#catch = furniture; #block h|a|b; printed lines; {x} = note marker;
+# #notes = one note per line 'x | text'; long s as printed (ſ); italics marked <i>..</i>; #dropcap X before the line a drop cap begins;
+
+#page 567 f571
+#head [ 567 ]
+#block h
+N A H U M.
+#block a
+#dropcap T
+THIS book is called in the <i>Vulgate Latin</i>
+verſion, <i>the prophecy of Nahum</i>; and in
+the <i>Syriac</i> and <i>Arabic</i> verſions, <i>the pro-</i>
+<i>phecy of the prophet Nahum</i>; and in ch. i. 1. it is
+called <i>the book of the viſion of Nahum</i>; which is
+very ſingular; and from whence we learn of what
+place this prophet was; but of this more will be
+ſaid on that verſe. His name ſignifies <i>conſolation</i>;
+and tho’ the ſubject of his prophecy chiefly relates
+to the deſtruction of the <i>Aſſyrian</i> empire, and of
+<i>Nineveh</i>, the chief city of it; yet this was a com-
+fort to the people of the <i>Jews</i>, that an enemy ſo
+powerful, and who was ſo troubleſome to them,
+and whom they dreaded, ſhould one day be de-
+ſtroyed. In what age <i>Nahum</i> lived, is not ſaid;
+and writers very much diſagree about it. Some
+make him to be the moſt ancient of all the pro-
+phets; who ſuppoſe him to propheſy of the de-
+ſtruction of <i>Nineveh</i>, before the reigns of <i>Joaſh</i>
+king of <i>Judah</i>, and <i>Jehu</i> king of <i>Iſrael</i>, as <i>Hue-</i>
+<i>tius</i>{a} obſerves; and others bring him down as
+low, placing him after <i>Ezekiel</i>, in the times of <i>Ze-</i>
+<i>dekiah</i>, as <i>Clemens</i> of <i>Alexandria</i>{b}; neither of which
+is likely. The <i>Jewiſh</i> chronologers{c} generally
+make him to live in the times of <i>Manaſſeh</i>, and ſo
+<i>Abarbinel</i>; but <i>Joſephus</i>{d}, with more probability,
+puts him in the times of <i>Jotham</i>; tho’ perhaps
+what the greater number of interpreters give into
+may be righteſt; as that he lived in the times of
+<i>Hezekiah</i>, and was cotemporary with <i>Iſaiah</i>, <i>Hoſea</i>,
+<i>Amos</i>, and <i>Micah</i>; and that this prophecy was de-
+livered out after the ten tribes were carried captive
+#block b
+by the king of <i>Aſſyria</i>, which was in the ſixth year
+of <i>Hezekiah</i>, and before <i>Sennacherib</i>’s invaſion of
+<i>Judea</i>, and ſiege of <i>Jeruſalem</i>, which was in the
+fourteenth year of his reign; and which is thought
+to be referred to in the <i>firſt</i> chapter of this pro-
+phecy. Mr. <i>Whiſton</i>{e} places him in A. M. 3510,
+and of the <i>Julian</i> period 3988, and before the æra
+of Chriſt 726; and ſays, that he foretold the de-
+ſtruction of <i>Nineveh</i> 115 years before it came to
+paſs, ſo ſays <i>Joſephus</i>{f}. How long this prophet
+lived, and where he died, and was buried, is un-
+certain. <i>Pſeudo-Epiphanius</i>{g} ſays, he died and was
+buried in <i>Begabar</i>. <i>Iſidore</i>{h} ſays, it was in <i>Beth-</i>
+<i>afarim</i>; both which are to be corrected by <i>Doro-</i>
+<i>theus</i>, who calls the place <i>Bethabara</i>, as <i>Huetius</i>{i}
+obſerves; the ſame where <i>John</i> was baptizing,
+<i>John</i> i. 28. but <i>Benjamin</i> of <i>Tudela</i>{k} ſays, his grave
+was to be ſeen in a place called <i>Ein-ſiphla</i>, in the
+land of <i>Chaldea</i>; and ſpeaks of a ſynagogue of
+this prophet in the province of <i>Aſſyria</i>{l}; but on
+theſe things we cannot depend. Of the authority
+of this prophecy there need be no doubt, as ap-
+pears from the inſcription of the book, the ſubli-
+mity and majeſty of the ſtile, and its agreement
+with other prophets; ſee ch. i. 15. compared with
+<i>Iſ.</i> lii. 7. and the accompliſhment of the prophe-
+cies contained in it, which reſpect the ruin of the
+<i>Aſſyrian</i> empire, and particularly <i>Nineveh</i>, the me-
+tropolis of it; the cauſe of which were their ſins
+and tranſgreſſions, the inhabitants thereof were
+guilty of, and are pointed at in it.
+#block h
+C H A P. I.
+#block a
+#dropcap T
+THIS chapter begins with the title of the
+book, ſhewing the ſubject-matter of it; and
+deſcribing the pen-man of it by his name and
+country, ꝟ. 1. which is followed with a preface to
+the whole book; ſetting forth the majeſty of a
+jealous and revenging God; the power of his wrath
+and fury; of which inſtances are given, in exciting
+tempeſts; drying up the ſea and the rivers; making
+the moſt fruitful mountains barren, which tremble
+before him; yea even the whole world, and the
+inhabitants thereof, his indignation being intole-
+rable; and yet he is ſlow to anger, good to them
+that truſt in him, whom he knows, and whoſe
+protection he is in a time of trouble, ꝟ. 2, 3, 4,
+5, 6, 7. Next the deſtruction of the <i>Aſſyrian</i> em-
+pire, and of the city of <i>Nineveh</i>, is propheſied of;
+and is repreſented as an utter and an entire de-
+ſtruction, and which would come upon them ſud-
+denly and unawares, whilſt they were in their cups,
+#block b
+ꝟ. 8, 9, 10. A particular perſon among them is
+ſpoken of, deſcribed as a deſigning wicked man,
+an enemy to the Lord and his people, thought to
+be <i>Sennacherib</i> king of <i>Aſſyria</i>, ꝟ. 11. from whoſe
+evil deſigns, yoke and bondage the <i>Jews</i> ſhould
+be delivered; and he and his poſterity be cut off,
+becauſe of his vileneſs, ꝟ. 12, 13, 14. and the
+chapter is concluded with tidings of joy to <i>Judah</i>,
+who are exhorted to keep their feaſts, and perform
+their vows on this occaſion, ꝟ. 15.
+ꝟ. 1. <i>The burden of Nineveh</i>, &c.] Of the city
+of <i>Nineveh</i>, and the greatneſs of it, ſee the notes
+on <i>Jonah</i> i. 2. and iii. 3. <i>Jonah</i> was ſent to this
+city to threaten it with ruin for its ſins; at that
+time the king and all his people humbled them-
+ſelves and repented, and the threatened deſtruction
+was averted; but they relapſing to their former
+iniquities, this prophet foretels what would be
+#catch their
+#notes
+a | Demonſtr. Evangel. prop. 4. p. 298.
+b | Strom. l. 1. p. 329.
+c | Seder Olam Rabba, c. 20. p. 55. & Zuta. p. 105. Juchaſin, fol. 12 2. Tzemach David, fol. 15. 1. Shalſhelet Hakabala, fol. 12. 1.
+d | Antiq. l. 9. c. 11. §. 3.
+e | Chronological Tables, cent. 8.
+f | Antiq. l. 9. c. 11. §. 3.
+g | De Proph. Vit. & Inter. c. 17.
+h | De Vit. & Mort. Sanct. c. 46.
+i | Ut ſupra.
+k | Itinerarium, p. 80.
+l | Ibid. p. 62.
+
+#page 568 f572
+#head 568 <i>N A H U M.</i> Ch. i. ꝟ. 2—4.
+#block a
+their certain fate; very rightly therefore the <i>Tar-</i>
+<i>gum</i>, and ſome other <i>Jewiſh</i> writings{m} obſerve,
+that <i>Jonah</i> propheſied againſt this city of old;
+and that <i>Nahum</i> propheſied after him a conſider-
+able time, perhaps at an hundred years diſtance.
+This prophecy is called a <i>burden</i>; it was taken up
+by the prophet at the command of the Lord, and
+was carried or ſent by him to <i>Nineveh</i>; and was
+an hard, heavy, grievous and burdenſome pro-
+phecy to that city, predicting its utter ruin and
+deſolation; and which, as <i>Joſephus</i>{n} ſays, came to
+paſs 115 years after this prophecy; and which
+event is placed by the learned <i>Uſher</i>{o} in the year
+of the world 3378, and of the <i>Julian</i> period 4088,
+and which was 626 years before Chriſt; and by
+others{p} in the year of the world 3403, of the flood
+1747, before Chriſt 601; but by Dean <i>Prideaux</i>{q}
+and Mr. <i>Whiſton</i>{r}, in the year before Chriſt 612:
+<i>the book of the viſion of Nahum the Elkoſhite</i>; no
+other prophecy is called a <i>book</i> but this, as <i>Abar-</i>
+<i>binel</i> obſerves; and gives this reaſon for it, be-
+cauſe the other prophets immediately declared their
+prophecies, as <i>Jonah</i>; but <i>Nahum</i> never went to
+the <i>Ninevites</i>, but wrote his prophecy in a book,
+and ſent it to them. It is called <i>the book of the</i>
+<i>viſion</i>; what it contains being made known to him
+by the Lord in a viſion, as was common; hence
+the prophets are called ſeers; and the prophet is
+deſcribed by the place of his birth, an <i>Elkoſhite</i>;
+tho’ ſome think he is ſo called from his father,
+whoſe name was <i>Helkeſi</i>, and ſaid to be a prophet
+too, as <i>Jerom</i> relates; and with this agrees the
+<i>Targum</i>, which calls him <i>Nahum</i> of the houſe or
+family of <i>Koſhi</i>; but <i>Jarchi</i> ſays, that <i>Elkoſh</i> was
+the name of his city; <i>Aben Ezra</i> and <i>Kimchi</i> are
+in doubt which to refer it to, whether to his city,
+or to his anceſtors; but there ſeems no reaſon to
+doubt, but that he is ſo called from his native
+place; ſince <i>Jerom</i>{s} ſays, that there was a village
+in <i>Galilee</i> called <i>Helkeſi</i> in his days, and which he
+had ſeen; tho’ ſcarce any traces of the old buildings
+could be diſcerned, it was ſo fallen to ruin, yet
+known to the <i>Jews</i>; and was ſhewn him by one
+that went about with him; and which is, by <i>Heſy-</i>
+<i>chius</i>{t} the preſbyter placed in the tribe of <i>Simeon</i>.
+This is another inſtance, beſides that of <i>Jonah</i>,
+diſproving the aſſertion of the <i>Jews</i>, that no pro-
+phet roſe out of <i>Galilee</i>, <i>John</i> vii. 52.
+ꝟ. 2. <i>God</i> is <i>jealous, and the Lord revengeth</i>, &c.]
+He is jealous of his own honour and glory, and
+for his own worſhip and ordinances; and will not
+give his glory to another, nor his praiſe to graven
+images; and therefore will puniſh all idolaters, and
+particularly the idolatrous <i>Aſſyrians</i>: he is jealous
+for his people, and cannot bear to ſee them in-
+jured; and will avenge the affronts that are offered,
+and the indignities done unto them: <i>the Lord re-</i>
+<i>vengeth, and</i> is <i>furious</i>; or, is <i>maſter of wrath</i>{u};
+full of it, or has it at his command; can reſtrain
+it, and let it out as he pleaſes, which man cannot
+do; a furious and paſſionate man, who has no
+rule over his ſpirit. The Lord’s revenging is re-
+peated for the confirmation of it; yea it is a third
+time obſerved, as follows; which ſome of the
+<i>Jewiſh</i> writers think has reſpect to the three times
+the king of <i>Aſſyria</i> carried the people of <i>Iſrael</i> cap-
+tive, and for which the Lord would be revenged
+#block b
+on him, and puniſh him: <i>the Lord will take ven-</i>
+<i>geance on his adverſaries</i>; on all his adverſaries;
+particularly the <i>Aſſyrians</i> are here meant, who were
+both the enemies of him, and of his people. The
+<i>Targum</i> explains it, “that hate his people:” ven-
+geance belongs to the Lord, and he will repay it
+ſooner or later; if not immediately, he will here-
+after; for it follows: <i>and he reſerveth</i> wrath <i>for</i>
+<i>his enemies</i>; and them for that; if not in this
+world, yet in the world to come; he lays it up
+among his treaſures, and brings it forth at his
+pleaſure. The word <i>wrath</i> is not in the text; it
+is not ſaid what he reſerves for the enemies of
+himſelf and church; it is inconceivable and inex-
+preſſible.
+ꝟ. 3. <i>The Lord</i> is <i>ſlow to anger</i>, &c.] He is
+not in haſte to execute it; he takes time for it,
+and gives men ſpace for repentance. <i>Nineveh</i> had
+had a proof of this when it repented at the preach-
+ing of <i>Jonah</i>, upon which the Lord deferred the
+execution of his wrath; but leſt they ſhould pre-
+ſume upon this, and conclude the Lord would
+always bear with them, tho’ they had returned to
+their former impieties; they are let to know, that
+this his forbearance was not owing to want of power
+or will in him to puniſh: ſince he is <i>great in power</i>,
+<i>and will not at all acquit</i> the wicked; he is able to
+execute the wrath he threatens, and will by no
+means clear the guilty, or let them go free and un-
+puniſhed; tho’ he moves ſlowly, as he may ſeem
+in the execution of his judgments, yet they ſhall
+ſurely be brought on his enemies, and be fully ac-
+compliſhed: <i>the Lord</i> hath <i>his way in the whirl-</i>
+<i>wind, and in the ſtorm, and the clouds</i> are <i>the duſt</i>
+<i>of his feet</i>; he ſpoke to <i>Job</i> out of the whirlwind;
+he deſcended on mount <i>Sinai</i> in a ſtorm and tem-
+peſt; and the clouds are his chariots; in which he
+rides ſwiftly; and which, for their appearance and
+number, are like the duſt raiſed by a multitude of
+horſemen riding full ſpeed. The wrath of God
+may be compared to a whirlwind, and a ſtorm,
+which is ſometimes haſtily and ſuddenly executed
+upon men: reſpect ſeems to be had to the armies
+of the <i>Medes</i> and <i>Chaldeans</i> againſt the <i>Aſſyrians</i>;
+who, as the <i>Babylonians</i> againſt the <i>Jews</i>, came up
+as clouds, and their chariots as the whirlwind,
+<i>Jer.</i> iv. 13. and the figures beautifully deſcribe
+the numbers of them, the force with which they
+came; and in an elegant manner repreſent the vaſt
+quantity of duſt raiſed by an army in full march;
+at the head of which was the Lord himſelf, or-
+dering, directing and ſucceeding, before whom none
+can ſtand.
+ꝟ. 4. <i>He rebuketh the ſea, and maketh it dry</i>,
+&c.] As he did the <i>Red-ſea</i>, when the children
+of <i>Iſrael</i> paſſed thro’ it as on dry land; which
+ſhows his power and ſovereignty over it; that it
+is at his command, as a ſervant at his maſter’s;
+and ſince the wind and ſea obey him, what is it he
+cannot do? ſee <i>Iſ.</i> l. 2. and li. 10: <i>and drieth up</i>
+<i>all the rivers</i>; that is, he can do it if he will; as
+he divided the waters of <i>Jordan</i>, thro’ the midſt
+of which the <i>Iſraelites</i> paſſed on dry ground; and
+will dry up the river <i>Euphrates</i>, to make way for
+the kings of the eaſt; and as for <i>Tigris</i>, on the
+banks of which the city of <i>Nineveh</i> ſtood, of which
+the inhabitants boaſted, and in which they truſted
+#catch for
+#sig 4
+#notes
+m | Tzemach David, fol. 15. 1.
+n | Antiq. l. 9. c. 11. §. 3.
+o | Annales Vet. Teſt. A. M. 3378.
+p | Univerſal Hiſtory, Vol. IV. p. 331.
+q | Connexion, &c par. 1. B. 1. p. 47, 48.
+r | Chronological Tables, cent. 9.
+s | Proœm. in Nahum.
+t | Apud Reland. Paleſtina Illuſtrata, Tom. II. p. 748.
+u | {he:בעל חמה} dominus iræ, Calvin, Vatablus, Grotius; dominus excandeſcentiæ, Piſcator, Tarnovius; dominus iræ æſtuantis, <i>ſive</i> fervoris, Burkius.
+
+#page 569 f573
+#head Ch. i. ꝟ. 5—8. <i>N A H U M.</i> 569
+#block a
+for their ſecurity, he could dry up, and make way
+for the enemy to enter in; or make that their
+enemy, and overflow them with it, as he did; ſee
+ꝟ. 8. ch. ii. 8. By the <i>ſea</i> and <i>rivers</i> may be
+meant the whole <i>Aſſyrian</i> empire, and many na-
+tions and people, as <i>Jarchi</i> and <i>Abarbinel</i> interpret
+it, of whom it conſiſted; ſee <i>Jer.</i> li. 36. <i>Rev.</i> xvii.
+15: <i>Baſhan languiſheth, and Carmel, and the flower</i>
+<i>of Lebanon languiſheth</i>; when the Lord reſtrains
+the heavens from giving rain, then <i>Baſhan</i> famous
+for its fat paſtures and fruitful meadows, and <i>Car-</i>
+<i>mel</i> for its rich corn-fields, and <i>Lebanon</i> for its tall
+ſhadowy cedars, theſe, and the glory of all, wither
+and fade away, being parched and dried up for
+want of moiſture. Theſe were places in the land
+of <i>Iſrael</i>, but may be put for like flouriſhing and
+fruitful hills and countries in the land of <i>Aſſyria</i>,
+which ſhould become deſolate; ſee <i>Pſ.</i> cvii. 33,
+34.
+ꝟ. 5. <i>The mountains quake at him, and the hills</i>
+<i>melt</i>, &c.] As <i>Sinai</i> of old did, when the Lord
+deſcended on it, <i>Exod.</i> xix. 18. <i>Judg.</i> v. 5. <i>Moun-</i>
+<i>tains</i> may figuratively ſignify kings and princes;
+and <i>hills</i> large countries, as <i>Jarchi</i> and <i>Abarbinel</i>
+obſerve, and the inhabitants of them; particularly
+the kingdoms and nations belonging to the <i>Aſſy-</i>
+<i>rian</i> empire, which would tremble and quake, and
+their hearts melt with fear, when they ſhould hear
+of the deſtruction of <i>Nineveh</i> their chief city; and
+of the devaſtation made by the enemy there and
+in other parts, under the direction of the Lord of
+hoſts; his power and providence ſucceeding him:
+<i>and the earth is burnt at his preſence</i>; either when
+he withholds rain from it, and ſo it becomes parched
+and burnt up with the heat of the ſun; or when
+he rains fire and brimſtone on it, as he did on
+<i>Sodom</i> and <i>Gomorrah</i>; or conſumes any part of it
+with thunder and lightning, as he ſometimes does;
+nay, if he but touch the mountains, they ſmoke;
+ſee <i>Pſ.</i> civ. 32: <i>yea, the world, and all that dwell</i>
+<i>therein</i>; as in the laſt day, at the general confla-
+gration, when the world, and all the wicked in-
+habitants of it, will be burnt up; ſee 2 <i>Pet.</i>
+iii. 10.
+ꝟ. 6. <i>Who can ſtand before his indignation?</i> &c.]
+No creature whatever; no man nor body of men;
+not <i>Nineveh</i>, and the inhabitants of it; nor the
+whole <i>Aſſyrian</i> empire: <i>and who can abide in the</i>
+<i>fierceneſs of his anger?</i> not the great men of the
+earth; not kings or generals of armies; not king-
+doms and nations, ever ſo numerous and power-
+ful; but all muſt be conſumed by him, who is a
+conſuming fire; ſee <i>Jer.</i> x. 10. <i>Rev.</i> vi. 15, 16,
+17: <i>his fury</i> is <i>poured out like fire</i>; or like metal
+that is melted by fire, and poured out by the force
+of it; or like fire of lightning poured out of the
+heavens, which is quick, powerful and penetra-
+ting, and there is no reſiſting it: <i>and the rocks are</i>
+<i>thrown down by him</i>; by the Lord, by his wrath
+and fury; kingdoms that ſeemed as ſtrong and im-
+moveable as rocks, and mountains are thrown
+down; as ſuch have been by the force of fire
+burſting from the midſt of them, as <i>Ætna</i>, <i>Ve-</i>
+<i>ſuvius</i>, and others.
+ꝟ. 7. <i>The Lord</i> is <i>good</i>, &c.] To <i>Iſrael</i>, as the
+<i>Targum</i> adds; to <i>Hezekiah</i> and his people, that
+betook themſelves to him, and put their truſt in
+him; whom he defended and preſerved from the
+king of <i>Aſſyria</i>, to whom he was dreadful and ter-
+#block b
+rible, deſtroying his army in one night by an
+angel; and ſo delivered the king of <i>Judah</i>, and
+the inhabitants of <i>Jeruſalem</i> from that terror that
+had ſeized them, and that danger they were ex-
+poſed unto; and ſo the Lord is good in himſelf,
+in the perfections of his nature, in the works of
+his hands, in all his perſons to his people, that
+fear him, truſt in him, and ſeek him, and wait
+for him, and on him: <i>a ſtrong hold in the day of</i>
+<i>trouble</i>; or, he is <i>good for a ſtrong hold</i>{w}, &c. it
+was a day of trouble, rebuke and blaſphemy with
+<i>Hezekiah</i> and his people, when they were beſieged
+by the army of <i>Sennacherib</i> king of <i>Aſſyria</i>, and
+had received from <i>Rabſhakeh</i> by his orders a railing
+and reproaching letter; and then the Lord was a
+ſtrong hold to them, to whom they betook them-
+ſelves, and he protected and defended them. The
+whole time of this life is a time of trouble to the
+ſaints, tho’ it is but a day, a ſhort time; in which
+they meet with much from their own corrupt
+hearts, and the ſin that dwells in them; from ſa-
+tan and his temptations; from carnal profeſſors,
+their principles and practices; and from a profane
+and perſecuting world; and from the Lord him-
+ſelf, who ſometimes lays his afflicting hand upon
+them, and hides his face from them; and yet he
+is their rock and their refuge, their ſtrong tower
+and place of defence; where they find ſafety and
+plenty in all their times of diſtreſs and want: <i>and</i>
+<i>he knoweth them that truſt in him</i>; in his word, as
+the <i>Targum</i>; and they are ſuch that know him,
+and are ſenſible of the vanity of all other objects
+of truſt; who betake themſelves to him for ſhelter
+and protection; lean and ſtay themſelves upon
+him, and commit all unto him, and expect all
+from him: theſe he knows, loves, and has the
+ſtrongeſt affection for; he approves of them, and
+commends their faith and confidence; he takes
+notice of them, viſits them, and makes himſelf
+known unto them, even in their adverſity; he
+owns and acknowledges them as his own, claims
+his right in them now, and will confeſs them here-
+after; and he takes care of them that they periſh
+not, whoever elſe do; ſee <i>Pſ.</i> i. 6. 2 <i>Tim.</i> ii. 18,
+19. he knows the neceſſities of thoſe that truſt in
+him, as <i>Jarchi</i>; he knows them for their good,
+takes care of them, provides for them, and watches
+over them, as <i>Kimchi.</i> The ancients formerly had
+their {grc:γνωστηρας} and {grc:μυνητας}, <i>notores</i>{x}, ſuch as knew
+them, and were their patrons and defenders; as
+when a <i>Roman</i> citizen was condemned to be whip-
+ped or crucified in a province where he was not
+known, and claimed the <i>Roman</i> privileges, ſuch
+perſons were his witneſſes and advocates; and thus
+the Lord is repreſented as one that knows his peo-
+ple, and is their patron and advocate. The good-
+neſs of God expreſſed in this text, is ſet off with a
+foil, by the terribleneſs of his wrath and vengeance
+againſt his enemies.
+ꝟ. 8. <i>But with an over-running flood he will make</i>
+<i>an utter end of the place thereof</i>, &c.] Of <i>Nineveh</i>,
+againſt whom this prophecy was, and upon whom
+it lay as a burden, ꝟ. 1. and now, tho’ the Lord
+was good to them that truſt in him, and a ſtrong
+hold to them in a time of trouble; yet he was de-
+termined to deſtroy their enemies the <i>Aſſyrians</i>, and
+<i>Nineveh</i> their chief city; and that by the means
+of a powerful army, which, like a flood or inun-
+dation of water breaking in, over-runs and car-
+#catch ries
+#sig VOL. II. N . 40. 7 E
+#notes
+w | {he:טוב יהוה למעון} bonus Dominus ad robur, Burkius; bonus eſt Jehovah in arcem, Cocceius.
+x | Dannhaver. apud Burkium in loc. Vid. Turnebi Adverſar. l. 29. c. 36.
+
+#page 570 f574
+#head 570 <i>N A H U M.</i> Ch. i. ꝟ. 9—11.
+#block a
+ries all before it; and very fitly may the <i>Medes</i>
+and <i>Babylonians</i>, who joined together in an expe-
+dition againſt <i>Nineveh</i>, be compared to ſuch a
+flood for their number and force; ſince, as the
+hiſtorian tells{y} us, they were no leſs than four
+hundred thouſand men: tho’ this may be literally
+underſtood; for as the ſame writer{z} obſerves,
+“there was an oracle received by the <i>Ninevites</i>
+“from their anceſtors, that <i>Nineveh</i> could never
+“be taken by any, unleſs the river (on which it
+“ſtood) firſt became an enemy to it; and ſo it
+“was, that in the third year of the ſiege, the
+“river being ſwelled with continual rains, over-
+“flowed part of the city, and broke down the
+“wall for the ſpace of twenty furlongs; hence
+“the king concluded the oracle was fulfilled, and
+“gave up all hopes of ſafety; and thro’ the
+“breach of the wall the enemy entered, and took
+“the city;” and an <i>utter end</i> was made of it, and
+of the place of it, inſomuch that hiſtorians and
+geographers diſagree about it; ſome ſay it was
+ſituated upon the river <i>Euphrates</i>, others upon the
+river <i>Tigris</i>, which is the righteſt; ſome ſay on
+the eaſt of that river, others on the weſt; ſome
+will have it to be above the river <i>Lycus</i>, and
+others below it: ſo true is that of <i>Lucian</i>{a}, that
+<i>Nineveh</i> is now entirely loſt, and no traces of it
+remain; nor can one eaſily ſay where it once was;
+and travellers in general, both ancient and mo-
+dern, agree that it lies wholly in ruins, and is an
+heap of rubbiſh. <i>Benjamin Tudelenſis</i>{b}, who tra-
+velled into theſe parts in the twelfth century, re-
+lates, that between <i>Almozal</i> or <i>Moſul</i>, and <i>Nineveh</i>,
+is only a bridge, and it <i>(Nineveh)</i> is a waſte;
+but there are villages, and many towers. <i>Haitho</i>
+an <i>Armenian</i>{c}, who wrote more than an hundred
+years after the former, ſays, “this city <i>(Nineveh)</i>
+“at preſent is wholly deſtroyed; but by what yet
+“appears in it, it may be firmly believed that it
+“was one of the greateſt cities in the world.”
+Monſieur <i>Thevenot</i>{d}, who was upon the ſpot in
+the laſt century, obſerves, “on the other ſide of
+“the river <i>(Tigris</i>, from that on which <i>Moſul</i>
+“ſtands) at the end of the bridge begins the
+“place, where, in ancient times, ſtood the fa-
+“mous city of <i>Nineveh</i>.—There is nothing of it,
+“(adds he) now to be ſeen, but ſome hillocks,
+“which (they ſay) are its foundations, the houſes
+“being underneath; and theſe reach a good way
+“below the city of <i>Moſul</i>:” <i>and darkneſs ſhall</i>
+<i>purſue his enemies</i>; the enemies of God and his peo-
+ple, who would make ſuch a devaſtation of <i>Ni-</i>
+<i>neveh</i>; even he would cauſe all manner of cala-
+mities, often ſignified in ſcripture by <i>darkneſs</i>, to
+follow and overtake them; ſo that they ſhould be
+brought into the moſt uncomfortable and diſtreſſed
+condition imaginable.
+ꝟ. 9. <i>What do ye imagine againſt the Lord?</i> &c.]
+O ye <i>Ninevites</i> or <i>Aſſyrians</i>; do you think you can
+fruſtrate the deſigns of the Lord, reſiſt his power, and
+hinder him from executing what he has threatened
+and has determined to do? or what miſchief is it
+you deviſe againſt his people, which is the ſame as a-
+gainſt himſelf? can you believe that you ſhall proſper
+and ſucceed, and your ſchemes be carried into exe-
+cution, when he, the all-wiſe and all-powerful being,
+oppoſes you? <i>he will make an utter end</i>; of you,
+#block b
+as before declared, and will ſave his people; which
+may be depended on will certainly be the caſe:
+<i>affliction ſhall not riſe up the ſecond time</i>; either this
+ſhould be the laſt effort the <i>Aſſyrians</i> would make
+upon the <i>Jews</i>, which they made under <i>Senna-</i>
+<i>cherib</i>, and this the laſt time they would afflict
+them; or rather their own deſtruction ſhould be
+ſo complete, that there would be no need to re-
+peat the ſtroke, or give another blow; the buſineſs
+would be done at once. This ſeems to contradict
+a notion of ſome hiſtorians and chronologers, who
+ſuppoſe that <i>Nineveh</i> was deſtroyed at two different
+times, and by different perſons of the ſame na-
+tions; and ſo the whole <i>Aſſyrian</i> empire was twice
+ruined, which is not likely in itſelf, and ſeems
+contrary to this paſſage; for tho’ ſome aſcribe it
+to <i>Arbaces</i> the <i>Mede</i>, and <i>Beleſis</i> the <i>Babylonian</i>, as
+<i>Diodorus Siculus</i>{e}; and others to <i>Cyaxares</i> the <i>Mede</i>,
+as <i>Herodotus</i>{f}, and to <i>Nebuchadnezzar</i> the firſt,
+or <i>Nabopolaſſar</i> the <i>Babylonian</i>, in a later period:
+ſo <i>Tobit</i>{g} ſays, it was taken by <i>Nebuchadnezzar</i>,
+and <i>Ahaſuerus</i> the ſame with the <i>Cyaxares</i> of <i>Hero-</i>
+<i>dotus</i>; yet all ſeem to agree that it was taken by
+the conjunct forces of the <i>Medes</i> and <i>Babylonians</i>;
+and there are ſome things ſimilar{h} in all theſe ac-
+counts, which ſhew that there was but one de-
+ſtruction of <i>Nineveh</i>, and of the <i>Aſſyrian</i> empire.
+ꝟ. 10. <i>For while they be folden together</i> as <i>thorns</i>,
+&c.] Like them, uſeleſs and unprofitable, hurt-
+ful and pernicious, fit only for burning, and being
+bundled together, are prepared for it; and which
+is not only expreſſive of the bad qualities of the
+<i>Ninevites</i>, and of the danger they were in, and
+what they deſerved; but of the certainty of their
+ruin, no more being able to ſave themſelves from
+it, than a bundle of thorns from the devouring
+fire: <i>and while they are drunken</i> as <i>drunkards</i>; dead
+drunk, no more able to help themſelves than a
+drunken man that is fallen; or who were as eaſily
+thrown down as a drunken man is with the leaſt
+touch; tho’ there is no need to have recourſe to a
+figurative ſenſe, ſince the <i>Ninevites</i> were actually
+drunk when they were attacked by their enemy,
+as the hiſtorian relates{i}; that the king of <i>Aſſyria</i>
+being elated with his fortune, and thinking him-
+ſelf ſecure, feaſted his army, and gave them large
+quantities of wine; and while the whole army were
+indulging themſelves, the enemy having notice of
+their negligence and drunkenneſs by deſerters, fell
+upon them unawares in the night, when diſordered
+and unprepared, and made a great ſlaughter among
+them, and forced the reſt into the city, and in a
+little time took it: <i>they ſhall be devoured as ſtubble</i>
+<i>fully dry</i>; as eaſily, and as inevitably, and irre-
+coverably.
+ꝟ. 11. <i>There is one come out of thee</i>, &c.] That
+is, out of <i>Nineveh</i>, as the <i>Targum</i> explains it;
+meaning <i>Sennacherib</i>, who had his royal ſeat and
+palace there; or <i>Rabſhakeh</i>, that was ſent from
+hence by him with a railing and blaſpheming letter
+to the king of <i>Judah</i>, and the inhabitants of <i>Jeru-</i>
+<i>ſalem.</i> This is ſaid to be at the preſent time of
+writing this prophecy, tho’ it was after it, becauſe
+of the certainty of it, as is uſual in prophetic lan-
+guage; unleſs it can be thought that this pro-
+phecy was delivered out exactly at the time when
+<i>Sennacherib</i> had entered <i>Judea</i>, and was before the
+#catch walls
+#sig 3
+#notes
+y | Diodor. Sicul. l. 2. p. 111. Ed. Rhodom.
+z | Ibid. p. 113, 114.
+a | {grc:Επισκοπ}. ſive contemplantes, in fine.
+b | Itinerarium, p. 62.
+c | Apud Bochart. Phaleg, l. 4. c. 20. p. 255.
+d | Travels, Par. 1. B. 1. c. 11. p. 52.
+e | Bibliothec. l. 2. p. 110, 111.
+f | L. 1. ſive Clio, c. 106.
+g | Ch. 14, 15.
+h | See the Univerſal Hiſtory, Vol. IV. c. 8. §. 5. & Vol. V. p. 22. Margin, & Nicolai Abrami Pharus Vet. Teſt. l. 6. c. 19. p. 165.
+i | Diodor. Sicul. l. 2. p. 112.
+
+#page 571 f575
+#head Ch. i. ꝟ. 12—14. <i>N A H U M.</i> 571
+#block a
+walls of <i>Jeruſalem</i>; but not yet diſcomfited, as
+after predicted: <i>that imagineth evil againſt the Lord</i>;
+againſt the people of the Lord, as the <i>Targum</i>;
+formed a ſcheme to invade the land of <i>Judea</i>, take
+the fenced cities thereof, and ſeize upon <i>Jeruſalem</i>
+the metropolis of the nation, and carry the king,
+princes, and all the people captive, as <i>Salmaneſer</i>
+his father had carried away the ten tribes: <i>a wicked</i>
+<i>counſellor</i>; or, <i>a counſellor of Belial</i>{k}; who, by
+<i>Rabſhakeh</i>, adviſed <i>Iſrael</i> not to regard their king,
+nor truſt in their God, but ſurrender themſelves
+up to him, 2 <i>Kings</i> xviii. 29, 30, 31.
+ꝟ. 12. <i>Thus ſaith the Lord, tho’ they</i> be <i>quiet</i>,
+<i>and likewiſe many</i>, &c.] The <i>Aſſyrian</i> army under
+<i>Sennacherib</i> before <i>Jeruſalem</i>, tho’ they were quiet
+and ſecure, and thought themſelves out of all
+danger; not at all fearing that the beſieged would
+ſally out againſt them, they being ſo numerous,
+and therefore betook themſelves to ſleep and reſt:
+<i>yet thus ſhall they be cut down</i>; or <i>ſhorn</i>{l}; as the
+wool is ſhorn off the back of a ſheep with ſheers;
+or graſs or corn is mowed with a ſcythe; or elſe
+as the hair of a man’s head and beard are ſhaved
+with a razor; which ſometimes was done, not only
+in a way of ignominy and contempt, as <i>David</i>’s
+ſervants were ſerved by <i>Hanun</i>, 2 <i>Sam.</i> x. 4. but
+as a token of ſervitude; hence thoſe words of the
+poet{m}, “after thou art a ſervant, doſt thou let
+“thy hair grow?” upon which it is obſerved{n},
+that it belongs to freemen to let the hair grow;
+and ſo the philoſopher ſays{o}, to let the hair grow,
+or to nouriſh it, is commendable with a <i>Lacedemo-</i>
+<i>nian</i>, for it is a ſign of liberty; for it is not
+for him who lets his hair grow to do any ſervile
+work; and it was uſual with conquerors to ſhave
+the conquered, and ſuch as were carried captives{p},
+which ſome think is referred to in <i>Deut.</i> xxxii. 42.
+and render the latter clauſe of that verſe, “and
+“there ſhall be captivity, by reaſon of the head
+“of nakedneſs of the enemy;” that is, there
+ſhould be captives whoſe heads ſhould be made
+bare, or ſhaved by the enemy the conqueror{q};
+hence the king of <i>Aſſyria</i> when a conqueror, is
+compared to a ſharp razor, that ſhould ſhave the
+head, and feet, and beard, even all ſorts of peo-
+ple, <i>Iſ.</i> vii. 20. but now he and his army ſhould
+be ſhaved themſelves; that is, conquered, ſlain,
+or taken captives, and become ſlaves, and treated
+with contempt; all which may be taken into the
+ſenſe of this phraſe, and ſerve to illuſtrate it: <i>when</i>
+<i>he ſhall paſs thro’</i>; when the angel ſhould paſs thro’
+the camp of the <i>Aſſyrians</i>, then were they cut down
+by him in great numbers, a hundred and fourſcore
+and five thouſand ſlain at once, 2 <i>Kings</i> xix. 35:
+<i>tho’ I have afflicted thee, I will afflict thee no more</i>;
+or <i>any longer</i>{r}; tho’ the Lord had afflicted the
+people of the <i>Jews</i> by the <i>Aſſyrian</i> king, the rod
+of his anger, again and again, yet after this he
+would afflict them no more by him; for other-
+wiſe they were afflicted afterwards, yet not by the
+<i>Aſſyrians</i>, but by the <i>Babylonians</i>, <i>Syrians</i> and <i>Ro-</i>
+<i>mans.</i> Some underſtand this, as before, of the
+<i>Ninevites</i> and <i>Aſſyrians</i>, that ſhould be utterly de-
+ſtroyed at once, and their affliction ſhould not be
+a ſecond time; ſee ꝟ. 9. ſo <i>Abarbinel</i>: or, <i>I will</i>
+#block b
+<i>not hear thee any more</i>{s}; as he did formerly, when
+they repented at the preaching of <i>Jonah.</i>
+ꝟ. 13. <i>For now will I break his yoke from off</i>
+<i>thee</i>, &c.] The <i>Aſſyrian</i> yoke from off the <i>Jews</i>,
+who had been obliged to pay tribute, or ſend pre-
+ſents to the king of <i>Aſſyria</i>, from the times of
+<i>Ahaz</i>; and were in bondage, whilſt ſhut up and
+beſieged by his army, and the country all around
+laid under contribution; from all which they were
+delivered, when his army was in that dreadful
+manner deſtroyed: <i>and will burſt the bonds in ſun-</i>
+<i>der</i>; and ſet thee entirely free from the bondage
+of the enemy, and all fear of it; a type of that
+freedom from the yoke of ſin, ſatan, and the
+law, which the people of God have by Jeſus
+Chriſt.
+ꝟ. 14. <i>And the Lord hath given a commandment</i>
+<i>concerning thee</i>, &c.] This is directed to <i>Senna-</i>
+<i>cherib</i> king of <i>Aſſyria</i>, as the <i>Targum</i> expreſſes it;
+and ſo <i>Jarchi</i> and <i>Kimchi</i>; and ſignifies the decree
+of God concerning him, what he had determined
+to do with him, and how things would be ordered
+in providence towards him, agreeable to his de-
+ſign and reſolution: <i>that no more of thy name be</i>
+<i>ſown</i>; which is not to be underſtood, that he
+ſhould have no ſon and heir to ſucceed him; for
+<i>Eſarhaddon</i> his ſon reigned in his ſtead, 2 <i>Kings</i>
+xix. 37. and after him, according to <i>Ptolemy</i>’s ca-
+non, <i>Saoſduchinus</i> and <i>Chyniladanus</i>; but the me-
+mory of his name ſhould not be ſpread in the
+earth; or the fame of it, with any marks of ho-
+nour and glory, but of ſhame and diſgrace. So
+the <i>Targum</i>, “neither ſhall be any memory of
+“thy name any more:” <i>out of the houſe of thy</i>
+<i>gods will I cut off the graven image, and the molten</i>
+<i>image</i>; called <i>the houſe of Niſroch his god</i>, 2 <i>Kings</i>
+xix. 37. where he was ſlain; and ſome ſay, that
+after that it ceaſed to be a place of worſhip, being
+polluted with his blood. <i>Joſephus</i>{t} calls it his
+own temple, where he uſually worſhipped, for which
+he had a peculiar regard, and for his god <i>Niſroch</i>;
+but who this deity was, is not certain. <i>Selden</i>
+ſays{u}, he knew nothing, nor had read any thing
+of him, but what is mentioned in the ſcripture.
+Some of the <i>Jewiſh</i> writers{w} take it to be a plank
+of <i>Noah</i>’s ark; and Mr. <i>Baſnage</i>{x} is of opinion,
+that it is <i>Janus</i> repreſented by <i>Noah</i>’s ark, who
+had two faces, before and behind; a fit emblem
+of <i>Noah</i>, who ſaw two worlds, one before, and
+another after the flood. Some ſay <i>Dagon</i> the god
+of the <i>Philiſtines</i> is meant, which is not likely; ſee
+the note on <i>Iſ.</i> xxxvii. 38. but be he who he will,
+there were other idols beſides him, both graven
+and molten, in this temple, as is here expreſſed;
+very probably here ſtood an image of <i>Belus</i> or
+<i>Pul</i>, the firſt <i>Aſſyrian</i> monarch, and who was dei-
+fied; and perhaps <i>Adrammelech</i> the god of the <i>Se-</i>
+<i>pharvites</i> was another, ſince one of <i>Sennacherib</i>’s ſons
+bore this name; and it was uſual with the <i>Aſſy-</i>
+<i>rians</i>, <i>Chaldeans</i> and <i>Babylonians</i> to give the names
+of their gods to their princes, or inſert them in
+theirs: here alſo might be the <i>Aſſyrian Venus</i>, <i>Der-</i>
+<i>ceto</i>, <i>Semiramis</i>, and others: fiſhes alſo were wor-
+ſhipped by the <i>Aſſyrians</i>, in honour of <i>Derceto</i>; and
+doves in remembrance of <i>Semiramis</i>, ſaid to be
+#catch nouriſhed
+#notes
+k | {he:יועץ בליעל} conſulens Belijahal, Montanus; conſiliarius Belijaal, Burkius.
+l | {he:נגוזו} tonſi, Junius & Tremellius, Piſcator.
+m | {grc:Επειτα δητα δουλος ων κομην εχεις}; Ariſtophanes in Avibus, p. 584.
+n | Scholia Græc. in ib.
+o | Ariſtotel. Rhetor, l. 1. c. 9.
+p | Tonſa comas imo Barathri claudere receſſu. Claudian in Ruffin. l. 1. prope finem. Vid. Barthium in ib.
+q | Lydius de re militari, l. 6. c. 6. p. 237.
+r | {he:לא עוד} non ultra, Pagninus, Montanus; non amplius, Junius & Tremellius, Piſcator, Cocceius.
+s | {he:לא אענך עוד} non exaudiam te amplius, Burkius.
+t | Antiq. l. 10. c. 1. §. 5.
+u | De Dis Syris, Syntagm. 2. c. 10. p. 329.
+w | Vid. Jarchi in Iſaiam, c. 37, 38.
+x | In Calmet’s Dictionary, in the word Samaritans.
+
+#page 572 f576
+#head 572 <i>N A H U M.</i> Ch. i. ꝟ. 15.
+#block a
+nouriſhed by one in her infancy, and turned into
+one at her death; hence thoſe creatures became
+ſacred in <i>Aſſyria</i>, and were not ſuffered to be
+touched and killed, as <i>Philo</i> obſerved at <i>Aſcalon</i>;
+ſee the note on <i>Hoſ.</i> xi. 11. and <i>Lucian</i>{y} at <i>Hiero-</i>
+<i>polis</i> in <i>Syria</i>; where he ſays, of all birds they
+think the dove moſt holy; ſo that they count it
+very unlawful to touch them, and if by chance
+they do, they reckon themſelves unclean that whole
+day; hence you may ſee them frequently in their
+houſes, converſing familiarly with them, generally
+feeding on the ground, without any fear; and he
+alſo ſays{z}, the <i>Aſſyrians</i> ſacrifice to a dove, and
+which he muſt have known, ſince he himſelf was
+an <i>Aſſyrian</i>, as he tells us; but whatever theſe
+graven and molten images were, it is here pre-
+dicted they ſhould be utterly demoliſhed. The
+ſenſe is, that whereas <i>Sennacherib</i>’s empire ſhould
+be deſtroyed, and his capital taken; the temple
+where he worſhipped would be defaced, and all
+his gods he gloried of, all his images, both graven
+and molten, would be cut to pieces, falling into
+the conqueror’s hands, as was uſual in ſuch caſes;
+theſe would not be able to defend him or his, or
+ſecure them from the vengeance of God, whom
+he had blaſphemed: <i>I will make thy grave, for</i>
+<i>thou art vile</i>; the <i>Targum</i> is, “there will I put
+“thy grave;” that is, in the houſe of thy god,
+as <i>Aben Ezra</i>, <i>Jarchi</i>, <i>Kimchi</i> and <i>Ben Melech</i> in-
+terpret it; where he was ſlain by two of his ſons,
+as before obſerved; and this judgment came upon
+him by the will of God, becauſe he was a looſe,
+vile creature; becauſe he had vilified the true God,
+and reproached him, as unable to deliver <i>Hezekiah</i>
+and his people out of his hands. The <i>Targum</i>
+paraphraſes it, “becauſe this is eaſy before me;”
+what the Lord could eaſily do, make his idol-
+temple his grave; or however, take away his life,
+and lay his honour in the duſt: or it may be ren-
+dered, <i>I will put</i> upon <i>thy grave, that thou art</i>
+<i>vile</i>{a}; he, who thought to have a ſuperb monu-
+ment over his grave, and an epitaph inſcribed on
+it to his immortal honour, as kings uſed to have;
+this ſhall be the ſepulchral inſcription, “here lies
+“a vile, wicked and contemptible man;” ſo <i>Abar-</i>
+<i>binel.</i> There was a ſtatue of this king in an <i>Egyp-</i>
+<i>tian</i> temple, as <i>Herodotus</i>{b} relates, according, as
+many think, with this inſcription on it, “who-
+“ſoever looks on me, let him be religious;” tho’
+I rather think it was a ſtatue of <i>Sethon</i> the prieſt
+of <i>Vulcan</i>, and laſt king of <i>Egypt</i>. Here ends the
+firſt chapter in ſome <i>Hebrew</i> copies, and in the
+<i>Syriac</i> and <i>Arabic</i> verſions, and in <i>Aben Ezra</i>.
+ꝟ. 15. <i>Behold upon the mountains</i>, &c.] Of the
+#block b
+land of <i>Iſrael</i>, as the <i>Targum</i>; or thoſe about <i>Je-</i>
+<i>ruſalem: the feet of him that bringeth good things</i>;
+ſee how they come one after another with the news
+of the havock and ſlaughter made in the army of
+<i>Sennacherib</i> by an angel in one night; of his flight,
+and of the death of him by the hands of his two
+ſons; and after that, of the deſtruction of <i>Ni-</i>
+<i>neveh</i>, and of the whole <i>Aſſyrian</i> empire; all which
+were good tidings to the <i>Jews</i>, to whom the <i>Aſſy-</i>
+<i>rians</i> were implacable enemies, and whoſe power
+the <i>Jews</i> dreaded; and therefore it muſt be good
+news to them to hear of their defeat and ruin, and
+the meſſengers that brought it muſt be welcome
+to them: <i>that publiſheth peace</i>; to the <i>Jewiſh</i> na-
+tion, who might from hence hope for peaceable
+and proſperous times: like expreſſions with theſe
+are uſed in <i>Iſ.</i> lii. 7. on account of the return of
+the <i>Jews</i> from the <i>Babyloniſh</i> captivity; and are
+applied by the apoſtle to goſpel-times and goſpel-
+preachers, <i>Rom.</i> x. 15. as theſe may alſo, and ex-
+preſs the good tidings of victory obtained by Chriſt
+over ſin, ſatan, the world, hell and death; and of
+ſalvation wrought out, and peace made by him;
+it being uſual for the prophets abruptly and at once
+to riſe from temporal to ſpiritual and eternal things,
+particularly to what concern the Meſſiah, and the
+goſpel-diſpenſation; ſee the note on <i>Iſ.</i> lii. 7: <i>O</i>
+<i>Judah, keep thy ſolemn feaſts</i>; of the paſſover, pen-
+tecoſt and tabernacles; which had been interrupted
+or omitted thro’ the invaſion of the land, and the
+ſiege of <i>Jeruſalem</i>, by the enemy; but now he
+being gone and ſlain, they had full liberty, and
+were at leiſure to attend theſe ſolemnities: <i>perform</i>
+<i>thy vows</i>; which they had made when in diſtreſs,
+when the enemy was in their land, and before their
+city; promiſing what they would do, if it pleaſed
+God to deliver them out of his hands, and now
+they were delivered; and therefore it was incum-
+bent on them to make good their promiſes, and
+eſpecially to offer up their thankſgivings to God
+for ſuch a mercy; ſee <i>Pſ.</i> l. 14. and lxvi. 13, 14.
+<i>Eccl.</i> v. 4, 5: <i>for the wicked ſhall no more paſs thro’</i>
+<i>thee, he is utterly cut off</i>; or <i>Belial</i>, the counſellor
+of <i>Belial</i>, as in ꝟ. 11. the king of <i>Aſſyria</i>; who,
+tho’ he had paſſed thro’ their land, had invaded
+it, and made devaſtation in it, ſhould do ſo no
+more; being dead, cut off in a judicial way, thro’
+the juſt judgment of God, ſuffering his ſons to
+take away his life whilſt in the midſt of his ido-
+latrous worſhip; and this may reach, not only to
+him, and his ſeed after him being wholly cut off,
+but to the whole <i>Aſſyrian</i> empire, who ſhould
+none of them ever give any further trouble to
+<i>Judah</i>.
+#block h
+C H A P. II.
+#block a
+#dropcap T
+THIS chapter gives an account of the de-
+ſtruction of the city of <i>Nineveh</i>; deſcribes
+the inſtruments of it, as very terrible and power-
+ful, and not to be reſiſted, ꝟ. 1, 2, 3, 4. The
+manner of taking it; the flight of its inhabitants;
+and the ſpoil of its riches and treaſures, ꝟ. 5—10.
+and the king and the princes thereof compared to
+a lion, and a lion’s whelp, are inſulted as being
+without a den or dwelling place, becauſe of their
+cruelty and ravening, for which the Lord was a-
+#block b
+gainſt them, and threatened them with utter ruin,
+which he brought upon them, ꝟ. 11, 12, 13.
+ꝟ. 1. <i>He that daſheth in pieces</i> is <i>come up before</i>
+<i>thy face</i>, &c.] O <i>Nineveh</i>, or land of <i>Aſſyria</i>;
+for this is not to be underſtood of <i>Sennacherib</i>’s
+coming up againſt <i>Jeruſalem</i>, as <i>Kimchi</i>; but of
+<i>Nebuchadnezzar</i> againſt <i>Nineveh</i>, as <i>Aben Ezra</i>;
+not <i>Nebuchadnezzar</i> the Great, who, the <i>Jewiſh</i>
+chronologers ſay{c}, took <i>Nineveh</i> in the firſt year
+#catch of
+#sig 4
+#notes
+y | De Dea Syria.
+z | In Jupiter Tragœdus.
+a | {he:אשים קברך כי קלות}.
+b | {grc:Εστ’ έμε τις ορεων, ευσεβης εστω}. Euterpe, ſive l. 2. c. 141.
+c | Seder Olam Rabba, c. 24. p. 69.
+
+#page 573 f577
+#head Ch. ii. ꝟ. 2—5. <i>N A H U M.</i> 573
+#block a
+of his reign; but his father, <i>Nebuchadnezzar</i> the
+Firſt, called <i>Nabopolaſſar</i>, who, with <i>Cyaxares</i> or
+<i>Ahaſuerus</i> the <i>Mede</i>, joined their forces againſt <i>Ni-</i>
+<i>neveh</i>, and took it, <i>Tobit</i> xiv. 15. and theſe toge-
+ther, the <i>Chaldeans</i> and <i>Medes</i>, are the <i>daſher in</i>
+<i>pieces</i>; or, <i>the hammer</i>{d}, as the word may be ren-
+dered; and ſo <i>Babylon</i>, over which one of theſe
+kings reigned, is called the hammer of the whole
+earth, <i>Jer.</i> l. 23. theſe came up openly, boldly,
+to the face of the king of <i>Aſſyria</i>, attacked him
+in his metropolis, not fearing his ſtrength and
+numbers: <i>keep the munition</i>; this and what fol-
+low are ſpoken ironically to the <i>Aſſyrian</i> king, and
+inhabitants of <i>Nineveh</i>, to take care of their towers
+and garriſons, and fortify them, and fill them with
+ſoldiers: <i>and watch the way</i>; in which the enemy
+came; ſecure the paſſes and avenues that lead to
+their city; ſtop his march, and prevent his acceſs:
+<i>make</i> thy <i>loins ſtrong</i>; put on armour, gird on the
+ſword, prepare for war: <i>fortify</i> thy <i>power mightily</i>;
+increaſe thine army, exert all thy ſtrength and cou-
+rage, and do all that is in thy power to do, to op-
+poſe the enemy, and defend thyſelf; and when all
+is done, it will be in vain.
+ꝟ. 2. <i>For the Lord hath turned away the excellency</i>
+<i>of Jacob, as the excellency of Iſrael</i>, &c.] Or, <i>will</i>
+<i>render</i> a recompence for, or revenge <i>the pride of</i>
+<i>Jacob</i>{e}; all that inſolence, and thoſe injuries done
+in a proud and haughty manner by <i>Sennacherib</i>
+king of <i>Aſſyria</i> to the two tribes of <i>Judah</i> and <i>Ben-</i>
+<i>jamin</i>; invading their land, taking their fenced ci-
+ties, and beſieging their metropolis; and in an
+audacious manner threatning them with utter de-
+ſtruction, unleſs they ſurrendered; and alſo by <i>Sal-</i>
+<i>maneſer</i>, another king of <i>Aſſyria</i>, who had beſieged
+and took <i>Samaria</i> the capital city of <i>Iſrael</i> or the
+ten tribes, and had carried them captive; and now
+<i>Aſſyria</i>, tho’ it had been the rod of God’s anger,
+and the inſtrument of his chaſtiſement and cor-
+rection of his people, muſt in its turn ſuffer and
+ſmart for all this: <i>for the emptiers have emptied</i>
+<i>them out</i>; the <i>Aſſyrians</i>, partly by their exactions
+and tributes they demanded, and partly by their
+ſpoil and plunder, had ſtripped <i>Iſrael</i> and <i>Judah</i> of
+all, or the greateſt part of their ſubſtance, wealth
+and treaſure: <i>and marred their vine-branches</i>; their
+children, their ſons and daughters, ſlaying them,
+or carrying them captive. <i>Iſrael</i> and <i>Judah</i> are
+often compared to a vine, and ſo their poſterity
+to branches: or <i>corrupted</i>{f} them, with ſuperſtition
+and idolatry. The <i>Targum</i> interprets it of their
+renowned cities; theſe, and towns and villages,
+being to the land as branches to the vine; and
+which had been ranſacked and pillaged by the <i>Aſſy-</i>
+<i>rians</i>, and now they ſhould be paid in their own
+coin.
+ꝟ. 3. <i>The ſhield of his mighty men is made red</i>,
+&c.] The ſhields of the ſoldiers in the armies of
+the <i>Babylonians</i> and <i>Medes</i>, thoſe daſhers in pieces
+that would come up againſt <i>Nineveh</i> ſhould be red;
+either with the blood of the ſlain, or thus coloured
+on purpoſe to inject terror to their enemies: or
+this may expreſs the luſtre of them, which being
+gilded, or made of gold or braſs, in the rays of
+the ſun glittered, and looked of a fiery red; ſee
+1 <i>Maccab.</i> vi. 39: <i>the valiant men are in ſcarlet</i>;
+#block b
+the generals and other officers of the army were
+clothed in ſcarlet; partly to ſhew their greatneſs
+and nobleneſs, and partly to ſtrike their enemies
+with terror, and to hide their blood ſhould they
+be wounded, and ſo keep up their own ſpirits, and
+not encourage their enemies: <i>the chariots</i> ſhall be
+<i>with flaming torches in the day of his preparation</i>;
+that is, when the <i>Medes</i> and <i>Chaldeans</i>, under their
+reſpective commander or commanders, ſhall pre-
+pare for the ſiege of the city, and to make their
+onſet and attack upon it; the chariots uſed by them
+in war, which was common in thoſe times, would
+have flaming torches in them; either to guide
+them in the night, or to ſet fire to houſes or tents
+they ſhould meet with, or to terrify the enemy:
+or <i>the chariots</i> ſhall be <i>as flaming torches</i>{g}; they
+ſhould run with ſuch ſwiftneſs, that the wheels be-
+ing of iron, or caſed with it, ſhould ſtrike fire
+upon the ſtones in ſuch quantities, that they ſhould
+look like torches flaming: <i>and the fir-trees ſhall be</i>
+<i>terribly ſhaken</i>; with the motion of the chariots;
+or this may be interpreted of ſpears and lances,
+and ſuch like inſtruments of war made of fir; which
+ſhould be in ſuch great numbers, and with ſo much
+activity uſed againſt the <i>Ninevites</i>, that it would
+look like ſhaking a foreſt of fir-trees. The <i>Tar-</i>
+<i>gum</i> interprets theſe of the great men and generals
+of their armies, glittering in dyed garments; and
+<i>Kimchi</i>’s father, of the princes and great men of
+the city of <i>Nineveh</i>, who would be ſeized with ter-
+ror, and reel about like drunken men; and ſo all
+that follows in the next verſe.
+ꝟ. 4. <i>The chariots ſhall rage in the ſtreets</i>, &c.]
+In the ſtreets of <i>Nineveh</i> when taken; where they
+ſhall be drove in a furious manner from place to
+place, the men in them breathing out ſlaughter
+and death wherever they came. <i>Kimchi</i> under-
+ſtands this of the chariots of the <i>Ninevites</i>; who
+ſhall drive about in them in the ſtreets of the city
+like mad men; not daring to go out to fight the
+enemy, being mightier and more numerous than
+they. <i>They ſhall juſtle one againſt another in the</i>
+<i>broad ways</i>; becauſe of their numbers, and the
+haſte they ſhall make to ſpoil and plunder the city;
+or the <i>Ninevites</i> ſhall juſtle one againſt another, in
+their hurry and confuſion, to make their eſcape.
+<i>They ſhall ſeem like torches</i>; either the chariots of
+the <i>Medes</i> and <i>Chaldeans</i>, for the reaſons given in
+the preceding verſe; or they themſelves, becauſe
+of their fierceneſs and cruelty; or the faces of the
+<i>Ninevites</i>, being covered with ſhame, ſo <i>Kimchi</i>;
+ſee <i>Iſ.</i> xiii. 8. <i>They ſhall run like the lightnings</i>; ex-
+ceeding ſwiftly, with irreſiſtible force and power:
+the above writer interprets this of the <i>Ninevites</i>
+alſo, running from one end of their city to the
+other in the utmoſt confuſion, not knowing what
+to do; but the whole of theſe two verſes ſeem to
+be a deſcription of their enemies.
+ꝟ. 5. <i>He ſhall recount his worthies</i>, &c.] Either
+the daſher in pieces, ꝟ. 1. the kings of <i>Babylon</i>
+and <i>Media</i>, ſhall call together their general officers,
+and muſter the forces under them, and put them
+in mind of their duty, and recount the actions of
+their anceſtors in former times, in order to ani-
+mate and encourage them to the ſiege and attack
+of the city of <i>Nineveh</i>; or the king of <i>Aſſyria</i>
+#catch ſhall
+#sig Vol. II. N°. 40. 7 F
+#notes
+d | {he:מפיץ} malleus, Druſius, Tarnovius.
+e | {he:כי שב יהוה את גאון יעקב} ulciſcitur enim Jehova adhibitam in Jacobæos ſuperbiam, Caſtalio; reponit Deus Aſſyrio illam ſuperbiam quam ipſe in Jacobo & Iſraele exercuit, Grotius; quia reddidit ſuperbiam, &c. Tirinus.
+f | {he:שחתו} corruperunt, Pagninus, Montanus, Junius & Tremellius, Piſcator, Vatablus, Burkius.
+g | So {he:ב} is ſometimes uſed as {he:כ}. See Nold. Concord. Ebr. Part. p. 162. N°. 728. So Piſcator, and the Tigurine verſion.
+
+#page 574 f578
+#head 574 <i>N A H U M.</i> Ch. ii. ꝟ. 6—9.
+#block a
+ſhall recount and muſter up his nobles, and the
+troops under them, to ſally out againſt the enemy,
+and meet him in the field, and give him battel:
+<i>they ſhall ſtumble in their walk</i>; being many, and
+in haſte to obey the orders of their commander,
+ſhall ſtumble and fall upon one another; or elſe
+the <i>Ninevites</i> in their march out againſt the enemy
+ſhall be diſcomfited and flee before him, or be di-
+ſpirited and flee back again: <i>they ſhall make haſte to</i>
+<i>the wall thereof</i>; of <i>Nineveh</i>; that is, the <i>Medes</i>
+and <i>Chaldeans</i> ſhall make haſte thither to break it
+down or ſcale it; or the <i>Ninevites</i> failing in their
+ſally out, ſhall betake themſelves in all haſte to
+their city-walls, and defend themſelves under the
+protection of them: <i>and the defence ſhall be pre-</i>
+<i>pared</i>; or the <i>covering</i>; the word{h} uſed has the
+ſignification of a booth or tent, to cover and pro-
+tect; here it ſignifies ſomething that was prepared,
+either by the beſiegers to cover them from the
+darts and ſtones of the beſieged, as they made their
+approaches to the walls; or which the beſieged
+covered themſelves with, from the aſſaults of the
+beſiegers; rather the former.
+ꝟ. 6. <i>The gates of the rivers ſhall be opened</i>, &c.]
+Of <i>Diava</i> and <i>Adiava</i>, or <i>Lycus</i> and <i>Caprus</i>, be-
+tween which, according to ſome writers{i}, <i>Nineveh</i>
+was ſituated; or the gates of the city, which lay
+neareſt to the river <i>Tigris</i>, are meant; or that river
+itſelf, the plural for the ſingular, which overflow-
+ing, brake down the walls of the city 20 furlongs,
+and opened a way for the <i>Medes</i> and <i>Chaldeans</i> to
+enter in; of which ſee ch. i. 8: <i>and the palace ſhall</i>
+<i>be diſſolved</i>; by the inundation, or deſtroyed by
+the enemy; meaning the palace of the king, which
+might be ſituated near the river; or the temple of
+<i>Niſroch</i> the <i>Aſſyrian</i> deity, or <i>Jupiter Belus</i>; for
+the ſame word{k} ſignifies a temple, as well as pa-
+lace.
+ꝟ. 7. <i>And Huzzab ſhall be led away captive</i>, &c.]
+The <i>Targum</i> tranſlates it, the queen; and <i>Jarchi</i>
+and <i>Aben Ezra</i>, after <i>R. Samuel</i>, take it to be the
+name of the queen of <i>Aſſyria</i>; ſo called, as every
+queen might, from her ſtanding at the king’s
+right-hand, <i>Pſ.</i> xlv. 9. who, when the royal pa-
+lace was deſtroyed, was taken out, and carried
+captive with the reſt, who before was in a well-
+ſettled and tranquil ſtate and condition: or perhaps
+the king himſelf is deſigned, who may be repre-
+ſented as a woman, as follows, for his effeminacy;
+converſing only with women; imitating their voice;
+wearing their apparel; and doing their work, ſpin-
+ning, <i>&c.</i> which is the character hiſtorians{l} give
+of the laſt king of the <i>Aſſyrians</i>: ſome{m} take it to
+be the idol <i>Venus</i>, worſhipped by the <i>Ninevites</i>:
+tho’ it may be meant either of the palace itſelf, as
+<i>Kimchi</i>’s father, which was firm and well eſtabliſh-
+ed; or rather <i>Nineveh</i> itſelf, thought to be ſtable
+and ſecure, the inhabitants of which ſhould be
+carried into a ſtrange land: <i>ſhe ſhall be brought up</i>;
+the queen, or the king, out of the palace or pri-
+vate retirement, where they were in peace and
+ſafety; or <i>Nineveh</i>, and the inhabitants of it, out
+of their ſecure ſtate and condition: <i>and her maids</i>
+<i>ſhall lead her</i>; her maids of honour, ſupporting her
+on the right hand and left, ready to ſink and faint
+under her misfortunes: this may alſo be under-
+ſtood of towns and villages, and the inhabitants of
+them, that ſhould go into captivity along with <i>Ni-</i>
+#block b
+<i>neveh: as with the voice of doves tabering upon their</i>
+<i>breaſts</i>; mourning like doves, inwardly and ſecretly,
+not daring to expreſs their ſorrow more publickly,
+becauſe of their enemies; but knocking and beat-
+ing upon their breaſts, as men do upon tabrets or
+drums, thereby expreſſing the inward grief of their
+minds; ſee <i>Ezek.</i> vii. 16.
+ꝟ. 8. <i>But Nineveh is of old like a pool of water</i>,
+&c.] This was a very ancient city, built by <i>Nim-</i>
+<i>rod</i>, as ſome ſay; or rather by <i>Aſhur</i>, as appears
+from <i>Gen.</i> x. 10, 11. and it was like a fiſh-pool,
+full of people, as it was in the times of <i>Jonah</i>,
+who for their number may be compared both to
+water and to fiſh; and likewiſe full of wealth and
+riches, which for their inſtability may be ſignified
+by water alſo; and moreover, like a pool of
+ſtanding water, had never been liable to any com-
+motions and diſturbances, but had remained from
+the beginning in a tranquil and proſperous ſtate;
+beſides, ſome regard may be had in a literal ſenſe
+to its ſituation, being watered by the river <i>Tigris</i>,
+and which was for its profit and defence: ſo ſome
+copies of the <i>Septuagint</i> read the words, “<i>Nineveh</i>
+“is like a pool of water, the waters are her walls:”
+and the <i>Syriac</i> verſion is, “<i>Nineveh</i> is as a lake of
+“water, and is among the waters;” ſee ꝟ. 6:
+<i>yet they ſhall flee away</i>; the waters out of the pool,
+the ſluices being opened, or the banks broken
+down; or the people out of the city, breaches being
+made in its walls, or its gates opened, and the
+enemy entring; when every one would flee for his
+life, and make his eſcape in the beſt manner he
+could: <i>ſtand</i>, <i>ſtand</i>, ſhall they cry; either the ge-
+nerals and officers of the king of <i>Aſſyria</i>’s army,
+to the ſoldiers running away; or the more coura-
+geous inhabitants of the city, to thoſe that were
+timorous and ſeized with a pannic, fleeing in the
+utmoſt conſternation; or the enemy, as <i>Kimchi</i>,
+who ſhall call to them to ſtop, promiſing to ſpare
+their lives upon a ſurrender of them to them: <i>but</i>
+<i>none ſhall look back</i>; and ſtand to hear what is ſaid
+unto them, but make the beſt of their way, and
+flee with all their might and main.
+ꝟ. 9. <i>Take ye the ſpoil of ſilver, take the ſpoil of</i>
+<i>gold</i>, &c.] Of which there was a great quantity in
+this rich and populous city: theſe are the words
+of the prophet, or of the Lord by the prophet, to
+the <i>Medes</i> and <i>Chaldeans</i>, to ſeize the ſpoil of the
+city, now fallen into their hands; ſuggeſting that
+this was by the order and will of God, tho’ they
+ſaw it not: or of the generals of the army of the
+<i>Medes</i> and <i>Babylonians</i>; giving leave to the com-
+mon ſoldiers to take part of the plunder, there be-
+ing enough for them all, officers and private men:
+<i>for</i> there is <i>none end of the ſtore, and glory, out of</i>
+<i>all the pleaſant furniture</i>; no end of the wealth
+which had been hoarded up, and of their houſhold-
+goods and rich apparel, which their coffers, houſes,
+and wardrobes were full of, the value of which
+could not be told. The king of <i>Aſſyria</i>, perceiving
+that he, his family, and his wealth were like to
+fall into the hands of the enemy, cauſed a pile of
+wood to be raiſed, and in it heaped his gold, ſil-
+ver, and royal apparel, and incloſing himſelf, his
+eunuchs and concubines in it, ſet fire to it, and
+deſtroyed himſelf and them. It is ſaid{n}, there
+were no leſs in this pile than a thouſand myriads of
+talents of gold, which are about fourteen hundred
+#catch millions
+#notes
+h | {he:הסוכך} operimentum, Pagninus, Montanus; integumentum, Calvin; teſtudo, Vatablus, Grotius, Cocceius, Burkius.
+i | Vid. Fuller. Miſcel. Sacr. l. 3. c. 6.
+k | {he:ההיכל} templum, V. L. Junius & Tremellius, Piſcator, Druſius, Cocceius.
+l | Diodor. Sicul. l. 2. p. 109, 110.
+m | Gebhardus apud Burkium in loc.
+n | Athenæus apud Rollin’s Ancient Hiſtory, &c. Vol. II. p. 31, 32. See the Univerſal Hiſtory, Vol. IV. p. 306.
+
+#page 575 f579
+#head Ch. ii. ꝟ. 10—13. <i>N A H U M.</i> 575
+#block a
+millions ſterling, and ten times as many talents of
+ſilver, together with apparel and furniture unſpeak-
+able; and yet after all this, the princes of the <i>Ba-</i>
+<i>bylonians</i> and <i>Medes</i> carried off vaſt quantities. The
+<i>Babylonian</i> prince loaded ſeveral ſhips with the
+aſhes of the pile, and a large quantity of gold
+and ſilver, diſcovered to him by an eunuch, a
+deſerter; and the <i>Median</i> prince, what of the gold
+and ſilver left out of the pile, which were many
+talents, that fell into his hands, he ſent to <i>Ecba-</i>
+<i>tana</i>, the royal city of <i>Media</i>{o}.
+ꝟ. 10. <i>She is empty, and void, and waſte</i>, &c.]
+The city of <i>Nineveh</i>, empty of inhabitants, being
+killed, or having fled; and ſtript of all its trea-
+ſures and riches by the enemies; its walls and
+houſes demoliſhed, and pulled down, and laid in
+ruins, and become an heap of rubbiſh; ſee the
+note on ch. i. 8. Various words are here uſed
+to aſcertain and confirm the thing; and there is an
+elegant <i>paronomaſia</i> or likeneſs of ſounds, which
+our language will not expreſs: <i>and the heart melt-</i>
+<i>eth</i>; the heart of every inhabitant of <i>Nineveh</i>
+melted with fear at the approach of their enemies,
+their entrance into the city, and plunder of it;
+flowed like water, or melted like wax; ſee <i>Pſ.</i> xxii.
+14: <i>and the knees ſmite together</i>; like people in a
+fright, and when a pannic has ſeized them; and
+as it was with <i>Belſhazzar</i>, <i>Dan.</i> v. 6: <i>and much</i>
+<i>pain is in all loins</i>; like that of women in travail;
+or of perſons in a ſudden fright, which gives them
+a pain in their backs at once: <i>and the faces of them</i>
+<i>all gather blackneſs</i>; like a pot, as the <i>Targum</i>
+adds; being in great diſtreſs and diſconſolation,
+which make men appear in a diſmal hue, and their
+countenances look very dark and gloomy; ſee
+<i>Jael</i> ii. 6.
+ꝟ. 11. <i>Where is the dwelling of the lions?</i> &c.]
+Of the kings of <i>Aſſyria</i>, comparable to lions for
+their ſtrength, courage and cruelty, tyranny and
+oppreſſion; ſuch as <i>Pul</i>, <i>Tiglath-Pileſer</i>, <i>Salmaneſer</i>,
+and <i>Sennacherib</i>. So the <i>Targum</i>, “where are the
+“habitations of kings;” theſe are the words, either
+of the prophet, or of the people that had ſeen
+this city in its glory, and now ſee it in its ruins;
+and ſo deſolate and waſte, as that it could ſcarcely
+be ſaid where it once ſtood: <i>and the feeding place</i>
+<i>of the young lions?</i> the ſons of the kings of <i>Aſſy-</i>
+<i>ria</i>, the princes of the blood, and who were of
+the ſame blood, temper and diſpoſition of their
+anceſtors, and were born, brought up, and edu-
+cated in <i>Nineveh</i> the royal city. So the <i>Targum</i>,
+“and the dwelling houſes of the princes,” or go-
+vernors: <i>where the lion</i>, even <i>the old lion walked</i>;
+not <i>Nebuchadnezzar</i>, as <i>Jerom</i>, who entered into
+<i>Nineveh</i> the den of thoſe lions, or ſeat of the <i>Aſſy-</i>
+<i>rians</i>, and took it, and walked about in it, as the
+conqueror and poſſeſſor of it; but rather <i>Nimrod</i>
+that old lion and tyrant, if he was the firſt founder
+of this city, as ſome ſay; tho’ it does not ſeem ſo
+much to deſign any particular perſon, but the kings
+of <i>Aſſyria</i> in general, even the moſt cruel and ſavage,
+as the old lion is. So the <i>Targum</i> in the plural num-
+ber, “whither the kings went:” <i>and the lion’s whelp</i>,
+<i>and none made</i> them <i>afraid</i>; there were none to re-
+ſiſt their power, curb their inſolence, and put a
+ſtop to their cruelty and oppreſſion; or make them
+afraid of purſuing ſuch methods. The <i>Targum</i>
+is, “there they leave their children, even as a
+#block b
+“lion that continues in hunting with confidence,
+“and there is none that terrifies.”
+ꝟ. 12. <i>The lion did tear in pieces enough for his</i>
+<i>whelps</i>, &c.] The metaphor is ſtill continued;
+and the kings of <i>Aſſyria</i> are compared to lions that
+hunt for their prey, and having found it, tear it
+in pieces, and carry home a ſufficiency for their
+whelps. It is a notion that is advanced by ſome
+writers, as <i>Herodotus</i>{p}, that the lioneſs, the ſtrongeſt
+and boldeſt creature, brings forth but once in its
+life, and then but one; which <i>Gellius</i>{q} confutes
+by the teſtimonies of <i>Homer</i> and <i>Ariſtotle</i>; and it
+appears from the prophet here to be a falſe one,
+as well as from <i>Ezek.</i> xix. 2, 3. thus the <i>Aſſyrians</i>
+made war on other nations, and pillaged and
+plundered them, to enlarge their dominions, pro-
+vide for their poſterity, and enrich their children:
+<i>and ſtrangled for his lioneſſes</i>; that is, ſtrangled
+other beaſts, as the lion firſt does, when it ſeizes
+a creature, and then tears it in pieces, and brings
+it to the ſhe-lion in the den with its whelps. Theſe
+<i>lioneſſes</i> deſign the wives and concubines of the
+kings of <i>Aſſyria</i>, among whom they parted the
+ſpoils of their neighbours. So the <i>Targum</i>, “kings
+“bring rapine to their wives, and a prey to their
+“children;” that is, riches, which they have taken
+from others by force and rapine: thus <i>Cicero</i>{r} ob-
+ſerves of the kings of <i>Perſia</i> and <i>Syria</i>, that they
+had many wives, and gave cities to them after this
+manner; this city for their head-dreſs, this for the
+neck, and the other for the hair; the expences of
+them: <i>and filled his holes with prey, and his dens</i>
+<i>with ravine</i>; as the lion fills his dens and lurking-
+holes with the prey he has ſeized and ravened; ſo
+the kings of <i>Aſſyria</i> filled their palaces, treaſures,
+magazines, towers, cities and towns with the wealth
+and riches they took by force from other nations;
+as the <i>Targum</i>, “and they filled their treaſuries
+“with rapine, and their palaces with ſpoil.”
+ꝟ. 13. <i>Behold, I</i> am <i>againſt thee, ſaith the</i>
+<i>Lord of hoſts</i>, &c.] Againſt <i>Nineveh</i>, and the
+whole <i>Aſſyrian</i> empire, for ſuch rapine, violence
+and oppreſſion their kings had been guilty of;
+and if he, who is the Lord of hoſts, of all the
+armies of heaven and earth, was againſt them,
+nothing but ruin muſt inevitably enſue: or, <i>I</i> come
+<i>unto thee</i>{s}; or will ſhortly come unto thee, and
+reckon with thee for all this; will viſit thee in a
+way of wrath and vengeance. The <i>Targum</i> is,
+“behold I will ſend my fury upon thee:” <i>and I</i>
+<i>will burn her chariots in the ſmoke</i>; either thoſe in
+which the inhabitants of <i>Nineveh</i> rode in great
+ſplendor about the city; or thoſe which were uſed
+in war with their enemies; and this he would do
+<i>in the ſmoke</i>; or, <i>unto ſmoke</i>, as the <i>Vulgate Latin</i>
+verſion; or, <i>into ſmoke</i>, as the <i>Syriac</i>{t}; eaſily,
+quickly, at once, ſuddenly, ſo that they ſhould
+evaporate into ſmoke, and be no more; or, with
+fire, as the <i>Targum</i>; that is, as <i>Kimchi</i> interprets
+it, with a great fire, whoſe ſmoke is ſeen afar off;
+and may be figuratively underſtood of the ſmoke
+of divine wrath, as <i>Aben Ezra</i> explains it: <i>and</i>
+<i>the ſword ſhall devour thy young lions</i>; the ſwords of
+the <i>Medes</i> and <i>Chaldeans</i> ſhall deſtroy the princes,
+the ſons of their king. The <i>Targum</i> interprets
+this of towns or villages deſtroyed thereby: <i>and I</i>
+<i>will cut off thy prey from the earth</i>; cut them off
+that they ſhould no more prey upon their neigh-
+#catch bours;
+#sig 4
+#notes
+o | Diodor. Sicul. l. 2. p. 114, 115.
+p | Thalia, ſive l. 3. c. 108.
+q | Noctes Atticæ, l. 13. c. 7.
+r | Orat. 8. in Verrem, l. 3. p. 509.
+s | {he:הנני אליךָ} ad te venturus ſum, Vatablus; ego ad te venio, Druſius.
+t | {he:בעשן} in fumum, Junius & Tremellius, Piſcator.
+
+#page 576 f580
+#head 576 <i>N A H U M.</i> Ch. iii. ꝟ. 1—4.
+#block a
+bours; and what they had got ſhould be taken
+away from them, and be of no uſe to them: <i>and</i>
+<i>the voice of thy meſſengers ſhall no more be heard</i>;
+in foreign courts, demanding homage and ſub-
+jection; exacting and collecting tribute; blaſphe-
+ming the God of heaven, and menacing his peo-
+ple, as <i>Rabſhakeh</i> a meſſenger of one of theſe kings
+did; and which is mentioned by moſt of the <i>Jewiſh</i>
+commentators, as being then a recent thing. Some
+render it, <i>the voice</i>, or <i>noiſe of thy jaw-teeth</i>{u};
+#block b
+alluding to the lion’s breaking the bones of its
+prey, which is done with a great noiſe; ſignifying,
+that ſuch cruelty and oppreſſion the <i>Aſſyrians</i> had
+been guilty of ſhould be uſed no more; or rather,
+as <i>R. Judah ben Balaam</i> obſerves, as it ſignifies the
+noiſe of the teeth devouring the prey, it is as if
+it was ſaid, I will cut off thy prey from the earth;
+and <i>Ben Melech</i> ſays, that in the <i>Perſian</i> language,
+grinding ſtones are expreſſed by this word, and
+teeth are called grinders; ſee <i>Eccl.</i> xii. 3.
+#block h
+C H A P. III.
+#block a
+#dropcap I
+IN this chapter is contained the prophecy of
+the deſtruction of <i>Nineveh</i>, and with it the
+whole <i>Aſſyrian</i> empire; the cauſes of which, be-
+ſides thoſe before-mentioned, were the murders,
+lies and robberies it was full of, ꝟ. 1. for which
+it ſhould be ſwiftly and cruelly deſtroyed, ꝟ. 2, 3.
+as alſo its whoredoms and witchcrafts, or idolatry,
+by which nations and families were ſeduced, ꝟ. 4.
+and hence ſhe ſhould be treated as an harlot; her
+nakedneſs expoſed, and ſhe caſt out with con-
+tempt, and mocked at by all, ꝟ. 5, 6, 7. and all
+thoſe things ſhe placed her confidence in, are ſhewn
+to be of no avail; as her ſituation and fortreſſes,
+as ſhe might learn from the caſe of <i>No Amon</i>,
+ꝟ. 8, 9, 10, 11, 12. nor the number of her in-
+habitants, which were weak as women; nor even
+her merchants, captains, nobles, and king him-
+ſelf, ꝟ. 13, 14, 15, 16, 17, 18. nor the people
+ſhe was in alliance with, who would now mock
+at her, her caſe being irrecoverable and incurable,
+ꝟ. 19.
+ꝟ. 1. <i>Wo to the bloody city</i>, &c.] <i>Nineveh</i>, in
+which many murders were daily commited; inno-
+cent blood ſhed; the lives of men taken away,
+under the colour of juſtice, by falſe witneſſes, and
+other unlawful methods; and which was continu-
+ally making war with neighbouring nations, and
+ſhedding their blood, which it ſtuck not at, to
+enlarge its wealth and dominions; and therefore
+<i>wo</i> is denounced againſt it; and it is threatened
+with the righteous judgments of God, with all
+ſorts of calamity and diſtreſs: or, <i>O bloody city</i>,
+as the <i>Septuagint</i>; for the word uſed is vocative,
+and expreſſive of calling, as <i>Aben Ezra</i> and <i>Kim-</i>
+<i>chi</i> obſerve: <i>it</i> is <i>all full of lies</i> and <i>robbery</i>; the
+palace and court; the houſes of noblemen and
+common perſons were full of flattery and deceit;
+men of high degree were a lie, and men of low
+degree vanity; no man could truſt another, or be-
+lieve what he ſaid; there were no truth, honeſty,
+and faithfulneſs in converſation or commerce; their
+warehouſes were full of goods, got by rapine and
+violence; and their ſtreets full of robbers and rob-
+beries: <i>the prey departeth not</i>; they go on in
+making a prey of their neighbours, in pillaging
+and plundering their ſubſtance; they repent not of
+ſuch evil practices, nor deſiſt from them; or be-
+cauſe of the above ſins they ſhall fall a prey to the
+enemy, who will not ceaſe plundering them till
+he has utterly ſtript them of all they have; and
+who is repreſented in the next verſe as juſt at
+hand.
+#block b
+ꝟ. 2. <i>The noiſe of a whip</i>, &c.] Of a horſe-
+man or chariot-driver whipping his horſes to make
+ſpeed to <i>Nineveh</i>, and enter into it, ſo near as to
+be heard by the inhabitants of it; and is thus re-
+preſented in order to ſtrike terror into them: <i>and</i>
+<i>the noiſe of the ratling of the wheels</i>; that is, of
+the chariots upon the ſtones, whoſe drivers drove
+<i>Jehu</i>-like, making the utmoſt haſte they could to
+get in firſt, and ſeize the prey: <i>and of the pranſing</i>
+<i>horſes</i>; or bounding ſteeds upon a full gallop;
+either with horſemen on them riding full ſpeed to
+partake of the booty; or in chariots, in which
+they caper and pranſe, and ſhake the ground as
+they go; hence it follows: <i>and of the jumping cha-</i>
+<i>riots</i>; which, thro’ the ſwiftneſs of the motion,
+ſeem to leap and dance as they run along.
+ꝟ. 3. <i>The horſeman lifteth up both the bright</i>
+<i>ſword, and the glittering ſpear</i>, &c.] Or, <i>the flame</i>
+<i>of the ſword, and the lightning of the ſpear</i>{w}; he
+rides with a drawn ſword, which being brandiſhed
+to and fro, looks like a flame of fire; or with a
+ſpear made of poliſhed iron, or ſteel, which, when
+vibrated and moved to and fro, glitters like light-
+ning; a large number of which entring the city,
+muſt be terrible to the inhabitants of it: <i>and</i> there
+is <i>a multitude of ſlain, and a great number of car-</i>
+<i>caſes</i>; of dead men lying in the ſtreets, pierced
+and ſlain with the bright ſword and glittering ſpear
+of the <i>Medes</i> and <i>Chaldeans: and</i> there is <i>none end</i>
+<i>of their corpſes</i>; the number of them could not be
+told; they lay ſo thick in all parts of the city,
+that there was no telling them: <i>they ſtumble upon</i>
+<i>their corpſes</i>; the <i>Ninevites</i> in fleeing, and endea-
+vouring to make their eſcape, and the <i>Medes</i> and
+<i>Chaldeans</i> purſuing them.
+ꝟ. 4. <i>Becauſe of the multitudes of the whoredoms</i>
+<i>of the well-favoured harlot</i>, &c.] Meaning <i>Ni-</i>
+<i>neveh</i>; which, as it was an ancient city, was a
+well built one; full of ſtately and beautiful build-
+ings, the ſeat of the kings of <i>Aſſyria</i>, and the me-
+tropolis of the nation, and abounded with wealth
+and riches; perhaps here may be an alluſion to the
+name of the city, and to the ſignification of it;
+for <i>Nineveh</i> may have its name from the beauty
+of it, and be read in <i>Hebrew</i> {he:נאי נוה} or {he:נוי},
+and may ſignify a beautiful or pleaſant habitation;
+ſo <i>Hillerus</i>{x} and <i>Cocceius</i>{y} give the etymology of
+it; which agrees with its delightful ſituation on the
+banks of the river <i>Tigris</i>, and the ſtately edifices
+in it, as the king’s palace, and others; juſt as
+<i>Zion</i> is ſaid to be <i>beautiful for ſituation, the joy of</i>
+<i>the whole earth</i>, <i>Pſ.</i> xlviii. 2. and the epithet of
+<i>well-favoured</i>, well agrees with an harlot, whoſe
+#catch beauty
+#sig 4
+#notes
+u | {he:קול מלאככה} vox dentium molarium, Calvin.
+w | {he:להב חרב וברק חנית} flammam gladii & fulgorem haſtæ, Piſcator; flammam gladii & fulgur haſtæ, Cocceius; flamma gladii & fulgur lanceæ, Burkius.
+x | Onomaſtic. Sacr. p. 304, 431, 898.
+y | Comment. in Jonam, c. 1. 2.
+
+#page 577 f581
+#head Ch. iii. ꝟ. 5—8. <i>N A H U M.</i> 577
+#block a
+beauty is engaging and enſnaring, as <i>Lais</i>, and
+others; particularly <i>Semiramis</i>, the wife of <i>Ninus</i>,
+from whom it is generally thought <i>Nineveh</i> had
+its name, was firſt an harlot, and one of exceed-
+ing beauty, who ſurpaſſed all others in it; on ac-
+count of which ſhe was beloved by the king of
+<i>Aſſyria</i>, and after a ſhort time made his wife, and
+then he delivered the government of the kingdom
+to her{z}; yea <i>Sardanapalus</i> the laſt, and at this
+time the preſent king of the <i>Aſſyrians</i>, was very
+effeminate, uſed to dreſs himſelf in womens cloaths,
+imitate a woman’s voice, and paint his face, and
+even his whole body; and by other tricks and en-
+ticements of harlots, made himſelf more laſcivious,
+and behaved more lewdly, than any harlot{a}; in
+ſhort, all the <i>Aſſyrian</i> women muſt be harlots, ſince
+they were obliged once in their life-time to lie
+with a ſtranger in the temple of <i>Venus</i>, whom the
+<i>Aſſyrians</i> call <i>Mylitta</i>, as <i>Herodotus</i>{b} and <i>Strabo</i>{c}
+relate; to all which here may be an alluſion: and
+particularly the inhabitants of this city had all the
+arts of addreſs and inſinuation to deceive others,
+as harlots have; and both men and women very
+probably were given to whoredom and adultery in
+a literal ſenſe, as is generally the caſe where luxury
+and intemperance abound; and eſpecially were
+groſsly guilty of idolatry, which in ſcripture is
+frequently expreſſed by whoredom and adultery;
+worſhipping <i>Bel</i>, <i>Niſroch</i>, and other deities. and
+which was highly provoking to God; and there-
+fore for theſe things, his judgments came upon
+them, before and after-deſcribed: <i>the miſtreſs of</i>
+<i>witchcrafts</i>; thoroughly verſed in ſuch wicked and
+deviliſh practices, literally underſtood; ſee <i>Iſ.</i> xlvii.
+9, 12. for the <i>Aſſyrians</i>, as well as the <i>Babylonians</i>
+and <i>Chaldeans</i>, were addicted to ſuch diabolical arts,
+as appears from a paſſage in <i>Theocritus</i>{d}, which
+<i>Grotius</i> has alſo quoted; where one is repreſented,
+ſaying, that ſhe kept in her box or cheſt very per-
+nicious poiſons, which ſhe had learned from an
+<i>Aſſyrian</i> gueſt. The alluſion ſeems to be to phil-
+tres, and other tricks uſed by harlots to beſot
+young men, and bewitch and captivate them: like-
+wiſe this city and its inhabitants were well verſed
+in all the arts of flattery, deceit and carnal policy;
+and in all the charms of wealth, riches, luxury
+and ſenſuality, the pomp of ſuperſtition and ido-
+latry, to draw in kingdoms and nations into ſub-
+jection to them: <i>that ſelleth nations thro’ her whore-</i>
+<i>doms, and families thro’ her witchcrafts</i>; enſlaved
+whole kingdoms, and brought them under her
+power and dominion, to be her vaſſals; and was
+the inſtrument, not only of corporal ſervitude,
+but of their ſelling themſelves to work wickedneſs,
+by committing ſpiritual fornication or idolatry;
+into which multitudes were led by her influence
+and example, and particularly the kingdoms and
+families of <i>Iſrael</i> and <i>Judah</i>; ſee 2 <i>Kings</i> xvi. 10.
+<i>Ezek.</i> xxiii. 5, 7, 11, 12. In theſe whoredoms and
+witchcrafts, as well as in her blood-thirſtineſs, lies
+and oppreſſion, <i>Nineveh</i> was a type of the whore
+of <i>Rome</i>; ſee <i>Rev.</i> xvii. 12, 5, 6. and xviii. 23.
+ꝟ. 5. <i>Behold I</i> am <i>againſt thee, ſaith the Lord of</i>
+<i>hoſts</i>, &c.] Becauſe her doings were againſt him;
+ſee the note on ch. ii. 13: <i>and I will diſcover thy</i>
+<i>ſkirts upon thy face</i>; turn up the ſkirts of her gar-
+#block b
+ments over her head, and thereby diſcover what
+ſhould be concealed, than which nothing is more
+diſagreeable and abominable to modeſt perſons;
+it is here threatened ſhe ſhould be uſed in cha-
+racter as an harlot, or as women oftentimes are
+by rude ſoldiers, when a city is taken by them:
+<i>and I will ſhew the nations thy nakedneſs, and the</i>
+<i>kingdoms thy ſhame</i>; all her charms ſhall be taken
+away, and ſhe become odious as an harlot to her
+former lovers; all her impoſtures, arts and tricks,
+and ſhameful actions will be diſcovered; and her
+aims and views at univerſal monarchy will be ſeen,
+and her weakneſs to effect it made to appear; and,
+upon the whole, will become the object of the ſcorn
+and deriſion of kingdoms and nations.
+ꝟ. 6. <i>And I will caſt abominable filth upon thee</i>,
+&c.] As dirt and dung, or any, or every thing
+that is abominable and filthy; and which is thrown
+at harlots publickly diſgraced, and as uſed to be
+at perſons when carted. The meaning is, that this
+city and its inhabitants ſhould be ſtripped of every
+thing that was great and glorious in them, and
+ſhould be reduced to the utmoſt ſhame and igno-
+miny: <i>and make thee vile</i>; mean, abject, contemp-
+tible, the offscouring of all things; rejected and
+diſeſteemed of all; had in no manner of repute or
+account, but in the utmoſt abhorrence: <i>and I will</i>
+<i>ſet thee as a gazing ſtock</i>; to be looked and laughed
+at: or, <i>for an example</i>{e}; to others, that they may
+ſhun the evils and abominations <i>Nineveh</i> had been
+guilty of, or expect the ſame diſgrace and puniſh-
+ment. <i>Kimchi</i> interprets it, <i>as dung</i>{f}; to be no
+more reckoned of than that, or to be made a dung-
+hil of; and ſo many others interpret it: or, <i>for a</i>
+<i>looking-glaſs</i>{g}; that others may look into, and take
+warning, and avoid the ſins that have brought on
+ſuch calamities.
+ꝟ. 7. <i>And it ſhall come to paſs</i>, that <i>all they that</i>
+<i>look upon thee, ſhall flee from thee</i>, &c.] As ſome-
+thing loathſome and abominable, not fit to be come
+near unto, or touched; and as aſtoniſhed and a-
+mazed at an object ſo forlorn and miſerable, and
+leſt they ſhould partake of the ſame puniſhment:
+<i>and ſay, Nineveh is laid waſte</i>; utterly deſtroyed;
+its walls broke down, its houſes demoliſhed, its
+ſubſtance plundered, and its inhabitants killed, or
+carried captive; who could have thought it, when
+it was once ſo ſtately, rich and powerful; but ſo
+it is indeed! <i>who ſhall bemoan her?</i> there are none
+left in her to do it; and as for others, her neigh-
+bours, whom ſhe has oppreſſed and cruelly uſed,
+theſe will laugh and rejoice, inſtead of lamenting
+her caſe: <i>whence ſhall I ſeek comforters for thee?</i>
+none from among her inhabitants, being all de-
+ſtroyed, or carried into a foreign land; and none
+from among the nations round about, who will
+rather deride and inſult, than pity and comfort;
+ſo wretched and miſerable would her caſe be!
+ꝟ. 8. <i>Art thou better than populous No</i>, &c.]
+Or <i>No-Amon</i>, a city in <i>Egypt</i> ſo called, not becauſe
+the kings of <i>Egypt</i> were nurſed and brought up
+there, as <i>Jarchi</i> and <i>Abarbinel</i>; ſee <i>Prov.</i> viii. 30.
+but from <i>Ham</i> the ſon of <i>Noah</i>, whoſe land <i>Egypt</i>
+was; or from <i>Jupiter-Ammon</i>, worſhipped there.
+<i>No-Amon</i> ſignifies the manſion or palace of <i>Ham</i>,
+or <i>Hamon</i>: the <i>Egyptians</i>, as <i>Herodotus</i> ſays{h}, call
+#catch <i>Jupiter</i>
+#sig Vol. II. N°. XLI. 7 G
+#notes
+z | Diodor. Sicul. l. 2. p. 93. 107. Ed. Rhodoman.
+a | Ibid. p. 109, 110.
+b | Clio, ſive l. 1. c. 199.
+c | Geograph. l. 16. p. 513.
+d | Pharmaceutria, ſive Idyll. 2. prope finem.
+e | {he:כרואי}, {grc:εις παραδειγμα}, Sept. in exemplum, Druſius, Tarnovius; ſicut ſpectaculum, Burkius.
+f | Tanquam ſtercus, Munſter, Montanus, Vatablus, Calvin, Cocceius.
+g | Ut ſpeculum, Junius & Tremellius, Piſcator, Quiſtorpius.
+h | L. 2. ſive Euterpe, c. 42.
+
+#page 578 f582
+#head 578 <i>N A H U M.</i> Ch. iii. ꝟ. 8.
+#block a
+<i>Jupiter</i> by the name of <i>Ammon</i>. The <i>Targum</i> in-
+terprets it, of <i>Alexandria</i> the Great, a city ſo called
+long after this, when it was rebuilt by <i>Alexander</i>
+the Great; ſo <i>Jarchi</i>, <i>Kimchi</i> and <i>Ben Melech</i> un-
+derſtand it: others take <i>Dioſpolis</i> or <i>Thebes</i> to be
+meant, famous in <i>Homer</i>{i} for its hundred gates;
+tho’ ſome think this was not the number of the
+gates of the city, but of the temples in it; and
+others are of opinion, that theſe were ſo many pa-
+laces of princes{k}. The city was built by <i>Oſiris</i>;
+or according to others, by <i>Buſiris</i>, and ſeems more
+likely to be the place here meant; ſince here was a
+temple dedicated to <i>Jupiter</i>, called by the <i>Egyp-</i>
+<i>tians Ammon</i>, as <i>Diodorus Siculus</i>{l} relates, and was
+a very large and populous city. Indeed, accord-
+ing to the above hiſtorian, it was in compaſs but
+an hundred and forty furlongs{m}; which is to be
+underſtood of the city when firſt built, and before
+it was enlarged; for it muſt have been a great
+deal larger in after-times, if we may judge of it
+by its ruins. <i>Strabo</i>{n}, who was an eye-witneſs of
+them quickly after its laſt deſtruction by <i>Cornelius</i>
+<i>Gallus</i>, ſays, the footſteps of its largeneſs were
+ſeen fourſcore furlongs in length, or ten miles;
+and even this was but ſmall, in compariſon of
+what it was before it was deſtroyed by <i>Cambyſes</i>,
+when it is ſaid to reach four hundred and twenty
+furlongs, or fifty-two miles and a half{o}. It was
+the metropolis of all <i>Egypt</i>; and formerly the
+whole country was called after its name, as <i>Hero-</i>
+<i>dotus</i>{p} obſerves. The accounts given of its inha-
+bitants are incredible, and particularly of the ſol-
+diers it ſent out; according to the epitaph of
+<i>Rhampſes</i>, ſeven hundred thouſand ſoldiers dwelt
+in it; which number <i>Diodorus Siculus</i>{q} gives to all
+the people in <i>Egypt</i>; but tho’ it may ſeem too large
+for <i>Thebes</i>, muſt be too little for all <i>Egypt</i>; eſpe-
+cially if what <i>Agrippa</i> in <i>Joſephus</i>{r} ſays is right,
+that <i>Egypt</i> from <i>Ethiopia</i> and the borders of <i>India</i>
+to <i>Alexandria</i>, had no leſs than 7,500,000 inhabi-
+tants: however, if <i>Pomponius Mela</i>{s} may be cre-
+dited; when it was neceſſary, the hundred pa-
+laces in <i>Thebes</i> could each of them ſend out ten
+thouſand armed men, or, as ſome ſay, twenty thou-
+ſand; and if what <i>Diodorus Siculus</i>{t} affirms is true,
+that twenty thouſand chariots uſed to go out from
+thence to war; this ſhews it to have been a very
+populous city indeed, and might well be called
+<i>populous No</i>; but now it is utterly deſtroyed, firſt
+by the <i>Aſſyrians</i> and <i>Babylonians</i>, then by the <i>Per-</i>
+<i>ſians</i>, and laſt of all by the <i>Romans</i>; the firſt de-
+ſtruction muſt be here referred to, if this city is
+deſigned. <i>Strabo</i>{u} ſays, in his time it was only
+inhabited in villages; and <i>Juvenal</i>{w} ſpeaks of it
+as wholly lying in ruins; and <i>Pauſanias</i>{x} making
+mention of it with other cities which abounded
+with riches, ſays, they were reduced to the for-
+tune of a middling private man, yea were brought
+to nothing. It is now, or what is built on the
+ſpot, or near it, called <i>Luxxor</i>, or <i>Lukorcen</i>{y}.
+Some{z} think the city <i>Memphis</i> is meant, ſo <i>Vi-</i>
+<i>tringa</i> on <i>Iſ.</i> xix. 5. ſee the notes on <i>Ezek.</i> xxx.
+#block b
+14, 15. this was for many ages the metropolis of
+all <i>Egypt. Strabo</i>{a} calls it a large and <i>populous</i>
+city, and full of men, and ſecond to <i>Alexandria</i>
+in his time. The compaſs of it when firſt built,
+was an 150 furlongs{b}; but now there is no more
+remaining of it, than if there had never been ſuch
+a city; nay it is not eaſy to ſay where it once
+ſtood: now <i>Nineveh</i> is aſked, or its inhabitants,
+if it could be thought that their city was in a
+better and ſafer condition than this city; it might
+indeed according to the account of it by hiſto-
+rians, and as in the prophecy of <i>Jonah</i>, be larger,
+and its inhabitants more numerous, but not better
+fortified, which ſeems to be the thing chiefly re-
+ſpected, as follows: <i>that was ſituate among the ri-</i>
+<i>vers</i>; the canals of the river <i>Nile</i>: that had <i>the</i>
+<i>waters round about it</i>; moated on every ſide, either
+naturally or artificially: <i>whoſe rampart</i> was <i>the ſea</i>,
+<i>and her wall</i> was <i>from the ſea</i>; which agrees with
+<i>Alexandria</i>, according to the deſcription of it by
+<i>Strabo</i>{c}, <i>Solinus</i>{d}, and <i>Joſephus</i>{e}, which had two
+ſeas on each ſide it; the <i>Egyptian-ſea</i> on the north,
+and the lake <i>Mareotis</i> on the ſouth, as well as had
+the canals of the <i>Nile</i> running into it from va-
+rious parts; and is repreſented as very difficult of
+acceſs, thro’ the ſea, rivers, and marſhy places
+about it; and beſides, might have a wall towards
+the ſea, as by this account it ſhould ſeem, as well
+as the ſea itſelf was a wall and rampart to it: and
+this deſcription may alſo agree with <i>Dioſpolis</i> or
+<i>Thebes</i>, which, tho’ more inland, yet, as <i>Bochart</i>{f}
+obſerves, it had, as all <i>Egypt</i> had, the two ſeas,
+the <i>Red-ſea</i>, and the <i>Mediterranean-ſea</i>, and the
+canals of the <i>Nile</i>, which might be ſaid to be as
+a rampart to it. So <i>Iſocrates</i>{g} ſays of all <i>Egypt</i>,
+that it is fortified with an immortal wall, the <i>Nile</i>,
+which not only affords a defence, but ſufficient
+food, and is inſuperable and inexpugnable; nor
+is it unuſual, as to call rivers and lakes ſeas, ſo
+particularly the <i>Nile</i>, and its canals; ſee <i>Iſ.</i> xi. 15.
+and xviii. 1. <i>Ezek.</i> xxxii. 2. and in the <i>Alcoran</i>,
+the <i>Nile</i> is often called a ſea{h}. There is another
+<i>Dioſpolis</i> in <i>Egypt</i>, near <i>Mendes</i>, which, as <i>Strabo</i>{i}
+ſays, had lakes about it; but this being a more
+obſcure place, is not likely to be intended here;
+tho’ father <i>Calmet</i>{k} is of opinion, that it is here
+meant; it being ſituated in the <i>Delta</i>, on one of
+the arms of the <i>Nile</i>, between <i>Buſiris</i> to the ſouth,
+and <i>Mendes</i> to the north. The deſcription ſeems
+to agree better with <i>Memphis</i>, whoſe builder <i>Ucho-</i>
+<i>reus</i>, as <i>Diodorus Siculus</i>{l} ſays, choſe a very con-
+venient place for it, where the <i>Nile</i> divided itſelf
+into many parts, and made the <i>Delta</i>, ſo called
+from its figure; and which he made wonderfully
+ſtrong, after this manner: whereas the <i>Nile</i> flowed
+round the city, being built within the ancient bed
+of it, and at its increaſe would overflow it; he caſt
+up a very great mound or rampart to the ſouth,
+which was a defence againſt the ſwell of the river,
+and was of the uſe of a fortreſs againſt enemies by
+land; and on the other parts all about he dug a
+large and deep lake, which received a very great
+#catch deal
+#sig 1
+#notes
+i | Iliad. 9. ꝟ. 381.
+k | Vid. Mela de ſitu orbis, l. 1. c. 9. Diodor. Sicul. l. 1. p. 43.
+l | Bibliothec. l. 1. p. 14, 42. Ed. Rhodoman.
+m | Ibid. p. 42.
+n | Geograph. l. 16. p. 561. Ed. Cauſabon.
+o | See the Univerſal Hiſtory, Vol. I. p. 396.
+p | Euterpe, ſive l. 2. c. 15.
+q | Ut ſupra, p. 27.
+r | De bello Jud. l. 2. c. 16. §. 4.
+s | De ſitu orbis, l. 1. c. 9.
+t | Ut ſupra, p. 43. Vid. Homer, ut ſupra.
+u | Ut ſupra.
+w | Vetus Theba centum jacet obruta portis. Satyr. 15. l. 6.
+x | Arcadica, ſive l. 8. p. 509. Ed. Hanau.
+y | Norden’s Travels in Egypt and Nubia, Vol. II. p. 61, 62.
+z | So Hillerus, Onomaſt. Sacr. p. 571, 572. & Burkius in loc.
+a | Geograph. l. 17. p. 555.
+b | Diodor. Sicul. Bibliothec. l. 1. p. 46.
+c | Geograph. l. 17. p. 545.
+d | Polyhiſtor. c. 45.
+e | De bello Jud. l. 2. c. 16. §. 4.
+f | Phaleg, l. 1. c. 1. col. 6, 7.
+g | Buſiris, p. 437.
+h | Vid. Schultens in Job xiv. 11.
+i | Geograph. l. 17. p. 551.
+k | Dictionary, in the word Dioſpolis.
+l | Ut ſupra.
+
+#page 579 f583
+#head Ch. iii. ꝟ. 9—12. <i>N A H U M.</i> 579
+#block a
+deal of the river, and filled every place about the
+city, but where the mound (or rampart) was built,
+and ſo made it amazingly ſtrong; whence the kings
+after him left <i>Thebes</i>, and had their palace and
+court here; and ſo <i>Herodotus</i>, who makes <i>Menes</i>
+to be the builder of it, ſays{m}, that without
+the city he cauſed lakes to be dug from the river
+to the north, and to the weſt, for to the eaſt the
+<i>Nile</i> itſelf bounded it; and <i>Joſephus</i>{n}, who alſo
+makes <i>Minæus</i> or <i>Menes</i>, the firſt <i>Pharaoh</i>, to be
+the builder of it, ſpeaks of that and the ſea toge-
+ther, as if not far off each other: now, if a city
+ſo populous, and ſo well fortified by art and nature,
+as each of theſe were, was taken, and its inhabi-
+tants carried captive; <i>Nineveh</i> could not depend on
+her numbers or ſituation for ſafety, which were
+not more or better than this.
+ꝟ. 9. <i>Ethiopia and Egypt</i> were <i>her ſtrength</i>, &c.]
+That is, the ſtrength, ſupport, protection and de-
+fence of <i>No</i>, whether <i>Alexandria</i>, or <i>Thebes</i>, or
+<i>Memphis: Egypt</i> was, for theſe cities were in it,
+and ſubject to it; or if this was a free city, as
+ſome think, yet in alliance with <i>Egypt</i>, and under
+its protection; and in like connexion it was with
+<i>Ethiopia</i>, that is, <i>Arabia</i>, a country that lay near
+to it; and yet, tho’ it was ſtrengthened by ſuch
+powerful neighbours and allies, it was not ſecure
+from the devaſtation of the enemy: <i>and it</i> was
+<i>infinite</i>; or there was <i>no end</i>{o}; of its ſtrength, or
+of the number of its allies, or the forces they were
+able to bring in its defence. The <i>Ethiopians</i> were
+very numerous, as may be learnt from 2 <i>Chron.</i>
+xiv. 9. and ſo were the <i>Egyptians</i>, to whom ſome
+interpreters ſtrictly connect this ſentence. In the
+times of <i>Amaſis</i>, as <i>Mela</i>{p} relates, there were twenty
+thouſand cities inhabited in it; and <i>Joſephus</i>{q} ſays,
+there were in it ſeven hundred and fifty myriads of
+men; as <i>Sethon</i> king of <i>Egypt</i>, and <i>Tirhakah</i> king
+of <i>Ethiopia</i> were about this time the allies of the
+<i>Jews</i>, in whom they truſted, no doubt they were
+confederate together, and ſo both the ſtrength of
+this city; ſee <i>Iſ.</i> xxxvi. 6. and xxxvii. 9: <i>Put</i>
+<i>and Lubim were thy helpers</i>; <i>Put</i> or the <i>Putim</i> were
+the people of the <i>Moors</i>, that dwelt in <i>Mauritania</i>;
+and <i>Lubim</i> were the <i>Lybians</i> that bordered on <i>Egypt</i>,
+and whoſe country is ſometimes reckoned a part of
+it. The <i>Jews</i>{r} ſay, <i>Lybia</i> is <i>Egypt</i>; ſee <i>Acts</i> ii. 10.
+theſe ſeveral people were the confederates of <i>No</i>;
+and helped them, not only by their commerce
+with them, but in time of war aſſiſted them againſt
+their enemies; and yet, tho’ ſo ſtrengthened by
+alliances were not ſafe and ſecure; and therefore
+<i>Nineveh</i> could not depend upon ſuch helps and
+helpers.
+ꝟ. 10. <i>Yet</i> was <i>ſhe carried away, ſhe went into</i>
+<i>captivity</i>, &c.] Not by <i>Nebuchadnezzar</i>; tho’ this
+city was afterwards taken, and its inhabitants car-
+ried captive by that monarch, as was foretold,
+<i>Jer.</i> xlvi. 25. but the prophet here does not pre-
+dict an event to be accompliſhed, and inſtance in
+that, and argue from it, which could have no
+effect on <i>Nineveh</i> and its inhabitants, or be an ex-
+ample or terror to them; but refers to what had
+been done, a recent fact, and which they were
+well acquainted with. <i>Aben Ezra</i> ſays, this city
+<i>No</i> was a city of the land of <i>Egypt</i>, which the
+#block b
+king of the <i>Chaldeans</i> took as he went to <i>Nineveh</i>;
+but when, and by whom it was taken, is no where
+ſaid. According to Biſhop <i>Uſher</i>{s} and Dean <i>Pri-</i>
+<i>deaux</i>{t}, the deſtruction of the city of <i>Thebes</i> was
+by <i>Sennacherib</i>, in his expedition againſt <i>Egypt</i>,
+which he haraſſed for three years together, from
+one end to the other; at which time <i>Sevechus</i> the
+ſon of <i>Sabacon</i> or <i>So</i> the <i>Ethiopian</i> was king of
+<i>Egypt</i>; and <i>Egypt</i> and <i>Ethiopia</i> were as one country,
+and helped each other; but could not ſecure this
+city from falling into the hands of <i>Sennacherib</i>,
+about three years before he beſieged <i>Jeruſalem</i>;
+and ſo, according to Mr. <i>Whiſton</i>{u}, it was de-
+ſtroyed three years before the army of <i>Sennacherib</i>
+was deſtroyed at <i>Jeruſalem: her young children alſo</i>
+<i>were daſhed in pieces at the top of all the ſtreets</i>;
+againſt the walls of the houſes, or upon the ſtones
+and pavements of the ſtreets; which cruelties were
+often uſed by conquerors upon innocent babes at
+the ſacking of cities, <i>Pſ.</i> cxxxvii. 9. <i>Iſ.</i> xiii. 16:
+<i>and they caſt lots for her honourable men</i>; the ſol-
+diers did, who ſhould have them, and ſell them
+for ſlaves; which was done without any regard to
+their birth and breeding, <i>Joel</i> iii. 3: <i>and all her</i>
+<i>great men were bound in chains</i>; as nobles may be
+meant by <i>honourable</i> men, by <i>great men</i> may be de-
+ſigned the gentry, merchants, and others; theſe
+were taken, and bound in iron-chains, hand-cuffed
+and pinioned, and ſo led captive into a foreign land;
+and <i>Nineveh</i> might expect the ſame treatment.
+ꝟ. 11. <i>Thou alſo ſhalt be drunken</i>, &c.] This
+is ſaid to <i>Nineveh</i>, whoſe turn would be next to
+drink of the cup of the wrath of God, and be in-
+ebriated with it, ſo that they ſhould not know
+where they were, or what they did; and be as un-
+able to guide and help themſelves, as a drunken
+man. So the <i>Targum</i>, “thou alſo ſhalt be like
+“to a drunken man;” this was literally true of
+<i>Nineveh</i> when taken; ſee ch. i. 10: <i>thou ſhalt be</i>
+<i>hid</i>; or, <i>thou ſhalt be</i>, as if thou waſt not; as <i>Ni-</i>
+<i>neveh</i> is at this day, <i>hid</i> from the ſight of men,
+not to be ſeen any more. So the <i>Targum</i>, “thou
+“ſhalt be ſwallowed up or deſtroyed.” The <i>Sep-</i>
+<i>tuagint</i>, <i>Vulgate Latin</i> and <i>Arabic</i> verſions render
+it, <i>deſpiſed</i>; or the meaning is, ſhe ſhould <i>hide</i>
+<i>herſelf</i>{w}; or be lurking about thro’ ſhame, as
+drunken, or thro’ fear of her enemies: <i>thou alſo</i>
+<i>ſhalt ſeek ſtrength, becauſe of the enemy</i>; ſeek to
+others to help them againſt the enemy, not being
+able with their own ſtrength to face them: or,
+ſeek ſtrength <i>of the enemy</i>{x}; beg their lives of
+him, and their bread; pray for quarter, and de-
+ſire to be taken under his protection; to ſo low
+and mean a ſtate and condition ſhould <i>Nineveh</i> and
+its inhabitants be reduced, who had given laws
+to all about them, and had been a terror to
+them.
+ꝟ. 12. <i>All thy ſtrong holds</i> ſhall be like <i>fig-trees</i>
+<i>with the firſt ripe figs</i>, &c.] Upon them, or like
+them: <i>and the firſt ripe figs</i>; which are eaſily ſhook
+and gathered; and ſo eaſily ſhould the fortreſſes and
+towers of <i>Nineveh</i>, in which they truſted for ſafety,
+be taken by the enemy, not only one, but all of
+them: <i>if they be ſhaken, they ſhall even fall into</i>
+<i>the mouth of the eater</i>; as ſuch ripe fruit is very
+deſirable, and the mouth of a man is open and
+#catch ready
+#notes
+m | Euterpe, ſive l. 2. c. 99.
+n | Antiq. l. 8. c. 6. §. 2. & l. 2. c. 10. §. 1.
+o | {he:ואין קצה} non eſt finis, Pagninus, Montanus, Munſter, Cocceius.
+p | De orbis ſitu, l. 1. c. 9.
+q | De bello Jud. l. 2. c. 16. §. 4.
+r | T. Hieroſ. Celaim, c. 8. fol. 31. 3.
+s | Annales Vet. Teſt. A. M. 3292.
+t | Connexion, par. 1. B. 1. p. 22, 23.
+u | Chronological Tables, cent. 8.
+w | {he:נעלמה} latitans, Junius & Tremelliius, Piſcator; abſcondes te, Vatablus; eris abſcondita, Burkius.
+x | {he:מאויב}, {grc:εξ εχθρων}, Sept. ab hoſte, Montanus, Calvin, Druſius, Grotius, Cocceius.
+
+#page 580 f584
+#head 580 <i>N A H U M.</i> Ch. iii. ꝟ. 13—16.
+#block a
+ready for them; ſo if he gives the tree but the
+leaſt ſhake, they’ll fall into his mouth, or about
+him in great plenty: in like manner, as the for-
+treſſes of <i>Nineveh</i>, being of importance, were de-
+ſirable by the <i>Chaldeans</i> and <i>Medes</i>, and for which
+they were gaping; ſo upon the leaſt aſſault they
+would fall into their hands; ſee <i>Rev.</i> vi. 13.
+ꝟ. 13. <i>Behold, thy people in the midſt of thee</i> are
+<i>women</i>, &c.] Or like women, weak and feeble,
+fearful and timorous; frighted at the firſt approach
+of the enemy; run away, and run up and down
+in the utmoſt conſternation and diſtreſs, having
+neither ſkill nor courage to oppoſe them; ſome
+regard may be had to the effeminacy of their king;
+ſee ch. ii. 7. The ſenſe is, they ſhould be at once
+diſpirited, and loſe all ſtrength of mind and body,
+and have neither heads nor hearts to form ſchemes,
+and execute them in their own defence; and thus
+ſhould they be, even in the midſt of the city, upon
+their own ground, where, if any where, it might
+be thought they would exert themſelves, and play
+the man, ſince their all lay at ſtake: this was an-
+other thing they truſted in, the multitude of their
+people, even of their ſoldiers; but theſe would be
+of no avail, ſince they would loſe all their mili-
+tary ſkill and bravery: <i>the gates of thy land ſhall</i>
+<i>be ſet wide open to thine enemies</i>; inſtead of guard-
+ing the paſſes and avenues, they would abandon
+them to the enemy; and inſtead of ſecuring the
+gates and paſſages, they would run away from
+them; and the enemy would find as eaſy acceſs as
+if they were thrown open on purpoſe for them;
+perhaps this may reſpect the gates of the rivers
+being opened by the inundation, which threw down
+the wall, and made a way into the city; ſee ch.
+ii. 6: <i>the fire ſhall devour thy bars</i>; with which
+their gates had been ſhut, but now opened, and
+in the enemies hands; who would ſet fire to them,
+that the way to go in and out might be open and
+free.
+ꝟ. 14. <i>Draw thee waters for the ſiege</i>, &c.] Be-
+fore the ſiege is begun, fetch water from the river,
+wells or fountains without the city, and fill ciſterns,
+and ſuch like receptacles of water with them; that
+there may be ſufficiency of it to hold out, which
+is often wanting in long ſieges; the want of which
+gives great diſtreſs to the beſieged: this is put for
+all neceſſary proviſions, which ſhould be made when
+a city is in danger of being blocked up: this and
+what follows are ſaid ironically; ſignifying, let
+them do what they would or could for their ſup-
+port and ſecurity, it would be all in vain: <i>fortify</i>
+<i>thy ſtrong holds</i>; repair the old fortifications, and
+add new ones to them; fill them with ſoldiers,
+arms and ammunition: <i>go into clay, and tread the</i>
+<i>morter: make ſtrong the brick-kiln</i>; repair the brick-
+kilns, keep them in good order; employ men in
+digging clay, and treading it, and making it into
+bricks, and burning them in the kiln, that there
+be no want of bricks to repair the fortifications,
+or ſuch breaches as might be made by the enemy.
+Bricks were much uſed inſtead of ſtone in thoſe
+countries; but when they had done their utmoſt,
+they would not be able to ſecure themſelves, and
+keep out the enemy.
+ꝟ. 15. <i>There ſhall the fire devour thee</i>, &c.] In
+the ſtrong-holds, made ever ſo firm and ſecure;
+either the fire of divine wrath; or the fire of the
+enemy they ſhould put into them; or the enemy
+#block b
+himſelf, as <i>Kimchi</i>; and ſo the <i>Targum</i>, “thither
+“ſhall come upon thee people who are as ſtrong
+“as fire:” <i>the ſword ſhall cut thee off: it ſhall</i>
+<i>eat thee up as the canker-worm</i>; that is, the ſword
+of the <i>Medes</i> and <i>Chaldeans</i> ſhall utterly deſtroy
+thee, as the canker-worm is deſtroyed by rain or
+fire; or rather, as that creature deſtroys all herbs,
+plants and trees it falls upon, and makes clear
+riddance of them, ſo ſhould it be with <i>Nineveh</i>:
+<i>make thyſelf many as the canker-worm: make thyſelf</i>
+<i>many as the locuſt</i>; which go in ſwarms, innumer-
+able, and make the air <i>heavy</i> in which they fly,
+and the earth on which they fall, as the word{y}
+ſignifies. The locuſt has one of its names, <i>Arbah</i>,
+in <i>Hebrew</i>, from the large numbers of them; ſo
+a multitude of men, and large armies, are often
+ſignified in ſcripture to be like graſhoppers or lo-
+cuſts for their numbers; ſee <i>Judg.</i> vi. 5. and vii.
+12. and <i>Jer.</i> xlvi. 23. So <i>Sithalces</i> king of <i>Thrace</i>
+is repreſented{z} as ſwearing whilſt he was ſacrificing,
+that he would aſſiſt the <i>Athenians</i>, having an army
+that would come like locuſts, that is, in ſuch num-
+bers; for ſo the <i>Greek Scholiaſt</i> on the place ſays,
+the word uſed ſignifies a ſort of locuſts: the ſenſe is,
+gather together as many ſoldiers, and as large an
+army as can be obtained to meet the enemy, or
+cauſe him to break up the ſiege: and ſo we find{a}
+the king of <i>Aſſyria</i> did; for perceiving his king-
+dom in great danger, he ſent into all his provinces
+to raiſe ſoldiers, and prepare every thing for the
+ſiege; but all to no purpoſe, which is here iro-
+nically ſuggeſted. The word in the <i>Miſnic</i> lan-
+guage, as <i>Kimchi</i> obſerves, has the ſignification of
+ſweeping; and ſome render it, <i>ſweep as the locuſt</i>{b};
+which ſweeps away, and conſumes the fruits of
+the earth; ſo ſweep with the beſom of deſtruction,
+as <i>Jarchi</i>, either their enemies, ſarcaſtically ſpoken,
+or be thou ſwept by them.
+ꝟ. 16. <i>Thou haſt multiplied thy merchants above</i>
+<i>the ſtars of heaven</i>, &c.] An hyperbolical ex-
+preſſion, ſetting forth the great number of mer-
+chants that were in <i>Nineveh</i>, and in the land of
+<i>Aſſyria</i>; who either were the natives of the place,
+or came thither for the ſake of merchandiſe, which
+ſerve to enrich a nation, and therefore are encou-
+raged to ſettle; and from whom, in a time of war,
+much benefit might be expected; being able to
+furniſh with money, which is the ſinews of war,
+as well as to give intelligence of the deſigns of
+foreign princes, they trading abroad: <i>the canker-</i>
+<i>worm ſpoileth, and fleeth away</i>; or <i>puts off</i>{c} its
+cloaths, diſrobes and changes its form; or breaks
+out with force, as the <i>Septuagint</i>, out of its former
+worm-ſtate, and appears a beautiful butterfly, and
+then flies away. The word is rendered a cater-
+pillar, <i>Pſ.</i> cv. 34. <i>Jer.</i> li. 14, 27. and what we
+tranſlate <i>ſpoileth</i>, is uſed of ſtripping or putting
+off of cloaths, 1 <i>Sam.</i> xix. 24. <i>Cant.</i> v. 3. and the
+ſenſe may be, that tho’ their merchants were mul-
+tiplied above the ſtars of heaven, in which there
+may be an alluſion to the increaſe of caterpillars,
+ꝟ. 15. yet, as the caterpillar drops its cloaths, and
+flies away, ſo their merchants, thro’ fear of the
+enemy, would depart in haſte, or be ſuddenly
+ſtripped of their riches, which make themſelves
+wings, and fly away, <i>Prov.</i> xxiii. 5. Theſe mer-
+chants, at their beginning might be low and mean,
+but increaſing, adorning and inriching themſelves
+in a time of peace, fled away in a time of war:
+#catch or,
+#sig 1
+#notes
+y | {he:התכבך} aggravate, Montanus; onerate, Tigurine verſion; gravem effice te, Burkius.
+z | Ariſtophan. in Acharnenſ. Act. 1. Scen. 1.
+a | Diodor. Sicul. l. 2. p. 113.
+b | So R. Sol. Urbin. Ohel Moed, fol. 39. 1.
+c | {he:פשט} exſpoliavit, De Dieu; proprie eſt, exuere, veſtem detrahere & exſpoliare, De Dieu.
+
+#page 581 f585
+#head Ch. iii. ꝟ. 17—19. <i>N A H U M.</i> 581
+#block a
+or, <i>ſpreads itſelf</i>{d}, <i>and flies away</i>; ſo theſe creatures
+ſpread themſelves on the earth, and devour all they
+can, and then ſpread their wings, and are gone;
+ſuggeſting, that in like manner the merchants of
+<i>Nineveh</i> would ſerve them; get all they could by
+merchandiſe among them, and then betake them-
+ſelves elſewhere; and eſpecially in a time of war,
+which is prejudicial to merchandiſe; and hence
+nothing was to be expected from them, or any
+dependence had upon them.
+ꝟ. 17. <i>Thy crowned men</i> are <i>as the locuſts</i>, &c.]
+Tributary kings, and hired officers, as ſome think,
+who might be diſtinguiſhed by what they wore on
+their heads; or their own princes and nobles, who
+wore coronets or diadems; unleſs their religious
+perſons are meant, their nazarites and devotees,
+their prieſts; theſe were like locuſts for their num-
+ber, fear and flight in time of danger, and for
+their ſpoil of the poor; and ſome locuſts have
+been ſeen with little crowns on their heads, as thoſe
+in <i>Rev.</i> ix. 7. which had <i>on their heads as it were</i>
+<i>crowns like gold.</i> In the year 1542 came locuſts
+out of <i>Turkiſh Sarmatia</i>, into <i>Auſtria</i>, <i>Sileſia</i>, <i>Lu-</i>
+<i>ſatia</i> and <i>Miſnia</i>, which had on their heads little
+crowns{e}. In the year 1572 a vehement wind
+brought large troops of locuſts out of <i>Turky</i> into
+<i>Poland</i>, which did great miſchief, and were of a
+golden colour{f}; and <i>Ælianus</i>{g} ſpeaks of locuſts
+in <i>Arabia</i>, marked with golden coloured figures;
+and mention is made in the <i>Targum</i> on <i>Jer.</i> li. 27.
+of the ſhining locuſt, ſhining like gold: <i>and thy</i>
+<i>captains as the great graſhoppers</i>; or, <i>locuſts of lo-</i>
+<i>cuſts</i>{h}; thoſe of the biggeſt ſize. The <i>Vulgate</i>
+<i>Latin</i> renders the word for captains, <i>thy little ones</i>,
+junior princes, or officers of leſs dignity and au-
+thority; theſe were, as the <i>Targum</i> paraphraſes it,
+as the worms of locuſts; but rather as the locuſts
+themſelves, many and hurtful: <i>which camp in the</i>
+<i>hedges, in the cold day</i>; in the cold part of the
+day, the night; when they get into the hedges of
+fields, gardens and vineyards in great numbers,
+like an army, and therefore ſaid to encamp like one:
+but <i>when the ſun ariſeth, they flee away, and their</i>
+<i>place is not known where they</i> are; whither they are
+fled, as the <i>Targum</i>; ſo theſe captains or half-
+pay officers, ſwarmed in great numbers about the
+city, and in the provinces, whilſt it was a time of
+peace, and they were indulged in ſloth, and en-
+joyed much eaſe and proſperity; but when war
+broke out, and the heat of it began to be felt,
+theſe diſappeared, and went into their own coun-
+tries, from whence they came, with the auxiliaries
+and hired troops; nor could they be found where
+they were, or be called upon to do their duty: this
+is true of locuſts in a literal ſenſe, who flee away
+when the ſun riſes; hence the <i>Arabs</i>, as <i>Bochart</i>
+ſays{i}, elegantly expreſs this by the word <i>Aſcaara</i>;
+ſignifying, that when the ſun comes to the lo-
+cuſt, it goes away. According to <i>Macrobius</i>{k}, both
+<i>Apollo</i> and <i>Hercules</i> are names for the ſun; and both
+theſe are ſurnamed from their power in driving
+away locuſts: <i>Hercules</i> was called <i>Cornopion</i> by the
+<i>Œteans</i>, becauſe he delivered them from the lo-
+cuſts{l}; and <i>Apollo</i> was called <i>Parnopius</i> by the
+<i>Grecians</i>, becauſe when the country was hurt by
+#block b
+locuſts, he drove them out of it, as <i>Pauſanias</i>{m}
+relates; who obſerves, that they were drove out
+they knew, but in what manner they ſay not; for
+his own part he ſays, he knew them thrice de-
+ſtroyed at mount <i>Sipylus</i>, but not in the ſame way;
+one time a violent wind drove them out; another
+time a prodigious heat killed them; and a third
+time they periſhed by ſudden cold; and ſo, ac-
+cording to the text here, the cold ſends them to
+the hedges, and the heat of the ſun obliges them to
+quit their ſtation.
+ꝟ. 18. <i>Thy ſhepherds ſlumber, O king of Aſſyria</i>,
+&c.] Who this king of <i>Aſſyria</i> was is not eaſy to
+ſay; ſome think <i>Eſarhaddon</i>, who is the laſt of
+the kings of <i>Aſſyria</i> the ſcriptures ſpeak of; ac-
+cording to <i>Diodorus Siculus</i>{n}, <i>Sardanapalus</i> was the
+laſt of theſe kings, and in him the <i>Aſſyrian</i> mo-
+narchy ended; tho’ according to <i>Alexander Poly-</i>
+<i>hiſtor</i>{o}, <i>Saracus</i>, perhaps the <i>Chyniladanus</i> of <i>Pto-</i>
+<i>lemy</i>, was king when <i>Nineveh</i> was deſtroyed: it is
+very likely that <i>Sardanapalus</i> and <i>Saracus</i> deſign
+the ſame perſon, tho’ ſet at a great diſtance by hi-
+ſtorians; ſince the ſame things are ſaid of the one
+as of the other; particularly that when they ſaw
+their danger, they burnt themſelves and theirs in
+the royal palace at <i>Nineveh</i>; nor is it probable,
+that the ſame city with the empire ſhould be de-
+ſtroyed and ſubverted twice by the ſame people,
+the <i>Medes</i> and <i>Babylonians</i> uniting together; and it
+is remarkable, that the double deſtruction of this
+city and empire is related by different hiſtorians;
+and thoſe that ſpeak of the one, ſay nothing of
+the other: but this king, be he who he will, his
+caſe was very bad, his <i>ſhepherds ſlumbered</i>; his mi-
+niſters of ſtate, his counſellors, ſubordinate magi-
+ſtrates in provinces and cities, and particularly in
+<i>Nineveh</i>; his generals and officers in his army were
+careleſs and negligent of their duty, and gave them-
+ſelves up to ſloth and eaſe; and which alſo was
+his own character, as hiſtorians agree in; or they
+were dead, ſlumbering in their graves, and ſo could
+be of no ſervice to him: <i>thy nobles ſhall dwell</i> in
+the duſt; be brought very low, into a very mean
+and abject condition; their honour ſhall be laid in
+the duſt, and they be trampled upon by every one:
+or, <i>they ſhall ſleep</i>{p}; that is, die, and be buried,
+as the <i>Vulgate Latin</i> renders it: or, <i>ſhall dwell in</i>
+<i>ſilence</i>, as others{q}; have their habitation in the
+ſilent grave, being cut off by the enemy; ſo that
+this prince would have none of his mighty men to
+truſt in, but ſee himſelf ſtript of all his vain con-
+fidences: <i>thy people is ſcattered upon the mountains</i>,
+<i>and no man gathereth</i> them; like ſheep without a
+ſhepherd, which being frighted by beaſts of prey,
+run here and there, and there is none to get them
+together, and bring them back again; ſo the ſub-
+jects of this king, being terrified at the approach of
+the <i>Medes</i> and <i>Babylonians</i>, forſook their cities, and
+fled to the mountains; where they were ſcattered
+about, having no leader and commander to gather
+them together, and put them in regular order to
+face and oppoſe the enemy. So the <i>Targum</i> inter-
+prets it, “the people of thine armies.”
+ꝟ. 19. <i>There is no healing of thy bruiſe</i>, &c.]
+Made by the fatal blow given to the empire by
+#catch the
+#sig Vol. II. N°. 41. 7 H
+#sig 4
+#notes
+d | Diffundit ſe, Munſter, ſo the Targum; effunditur, Cocceius.
+e | Vid. Frantzii Hiſt. Animal. Sacr. par. 5. c. 4. p. 799.
+f | Ibid. p. 798.
+g | Hiſt. Animal. l. 10. c. 13.
+h | {he:כגוב גובי} ut locuſtæ locuſtarum, Vatablus, Pagninus, Montanus; ſicut locuſta locuſtarum, Burkius.
+i | Hierozoic. par. 2. c. 2. col. 458.
+k | Saturnal. l. 1. c. 17. p. 335. & c. 20. p. 362.
+l | Strabo. Geograph. l. 13. p. 422.
+m | Attica, ſive l. 1. p. 44.
+n | Bibliothec. l. 2. p. 109, 115.
+o | Apud Syncell. p. 210.
+p | {he:ישכבו} dormiant, Piſcator; ſo Ben Melech interprets it, the reſt of death.
+q | Habitarunt in ſilentio, Buxtorf, Druſius.
+
+#page 582 f586
+#head 582 <i>N A H U M.</i> Ch. iii. ꝟ. 19.
+#block a
+the taking of <i>Nineveh</i>; the ruin of it was irre-
+parable and irrecoverable; the city of <i>Nineveh</i> was
+no more, and the <i>Aſſyrian</i> empire ſunk, and never
+roſe again: or, <i>there is no contraction of thy bruiſe</i>{r};
+as when a wound is healed, or near it, the ſkin
+round about is wrinkled and contracted. The <i>Tar-</i>
+<i>gum</i> is, “there is none that grieves at thy breach;”
+ſo the <i>Syriac</i> verſion; ſo far from it, that they re-
+joiced at it, as in a following clauſe: <i>thy wound is</i>
+<i>grievous</i>; to be borne; the pain of it intolerable;
+an old obſtinate one, inveterate and incurable: or,
+is <i>weak</i>, or <i>ſickly</i>{s}; which had brought a ſickneſs
+and weakneſs on the ſtate, out of which it would
+never be recovered: <i>all that hear the bruit of thee</i>;
+the fame, the report of the deſtruction of <i>Nineveh</i>,
+and of the ruin of the <i>Aſſyrian</i> empire, and the
+king of it, <i>ſhall clap the hands over thee</i>; for joy;
+ſo far were they from lending an helping hand in
+the time of diſtreſs, that they clapped both hands
+together, to expreſs the gladneſs of their hearts at
+hearing ſuch news: <i>for upon whom hath not thy</i>
+<i>wickedneſs paſſed continually?</i> to which of thy neigh-
+bours haſt thou not been troubleſome and inju-
+rious? which of them haſt thou not oppreſſed,
+#block b
+and uſed with violence and cruelty? what province
+or city but have felt the weight of thine hand, have
+been haraſſed with wars, and diſtreſſed with tributes
+and exactions? and therefore it is no wonder they
+rejoice at thy fall. The deſtruction of this city,
+and ſo of the whole empire, is placed by Dr. <i>Pri-</i>
+<i>deaux</i> in the 29th year of <i>Joſiah</i>’s reign, and in the
+year 612 before Chriſt; and by what <i>Joſephus</i> ſays{t},
+it appears to have been but a little while before
+<i>Joſiah</i> was ſlain by <i>Pharaoh-Necho</i>, who came out
+with an army to <i>Euphrates</i>, to make war upon the
+<i>Medes</i> and <i>Babylonians</i>; who, he ſays, had over-
+turned the <i>Aſſyrian</i> empire; being jealous, as it
+ſeems, of their growing power. Learned men
+juſtly regret the loſs of the <i>Aſſyriaca</i> of <i>Abyde-</i>
+<i>nus</i>, and of the hiſtory of the <i>Aſſyrians</i> by <i>Hero-</i>
+<i>dotus</i>, who promiſed{u} it; but whether he fini-
+ſhed it or no, is not certain; however it is not
+extant; and in one place, ſpeaking of the <i>Medes</i>
+attacking <i>Nineveh</i>, and taking it, he ſays{w}, but
+how they took it, I ſhall ſhow in another hiſtory;
+all which had they come to light, and been con-
+tinued, might have been of ſingular uſe in explain-
+ing this prophecy.
+#catch HABAKKUK,
+#notes
+r | {he:אין כהה} nulla eſt contractio, Junius & Tremellius, Burkius.
+s | {he:נחלה} infirmata, Pagninus, Montanus ægritudine plena, Vatablus; ægra, Junius & Tremellius, Piſcator, Druſius, Burkius.
+t | Antiq. l. 10. c. 5. §. 1.
+u | L. 1. ſive Clio, c. 184.
+w | Ibid. c. 106.

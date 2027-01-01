@@ -9,8 +9,8 @@
 | case | 430 |
 | italic | 327 |
 | level | 207 |
-| gap | 57 |
-| grammar | 17 |
+| gap | 55 |
+| grammar | 2 |
 | merge | 2 |
 | note moved | 1 |
 | skipped | 1 |
@@ -72,9 +72,7 @@
 - [part-3/sign-12.typ note] thoro' → thorough
 - [part-3/sign-12.typ] doth → Doth
 - [part-3/sign-12.typ] Zechariab → Zechariah
-- [part-3/sign-12.typ] loueth → loveth
 - [part-3/sign-12.typ] materially agreable → materially agreeable
-- [part-3/sign-12.typ] loueth → loveth
 - [part-3/sign-12.typ] And they are called by this name, because hereby professors are try'd and proved of what sort they be, whether they be really what they profess and appear to be; and because in them, the reality of a supream love to God is brought to the test of experiment and fact; they are the proper proofs, in which it is truly determined by experience, whether men have a thorough disposition of heart to cleave to God or no; Deut. 8. 2. And thou shalt remember all the way which the Lord thy God led thee, these forty years in the wilderness, to humble thee, and to prove thee, whether thou wouldst keep his commandments or no. Judges 2. 21, 22. I also will not henceforth drive out any from before them, of the nations which Joshua left when he died; that thro' them I may prove Israel, whether they will keep the → And they are called by this name, because hereby professors are tried and proved of what sort they be, whether they be really what they profess and appear to be; and because in them, the reality of a supreme love to God is brought to the test of experiment and fact; they are the proper proofs, in which it is truly determined by experience, whether men have a thorough disposition of heart to cleave to God or no; Deut 8:2. And thou shalt remember all the way which the Lord thy God led thee, these forty years in the wilderness, to humble thee, and to prove thee, whether thou wouldst keep his commandments or no. Judg 2:21, 22. I also will not henceforth drive out any from before them, of the nations which Joshua left when he died; that through them I may prove Israel, whether they will keep the
 - [part-3/sign-12.typ] is, that in practice, grace, in Scripture style, is said to be made perfect, or to be finished. So the apostle James says, Jam. 2. 22. Seest thou how faith wrought with his works, and by works was faith made perfect, or finished (as the word in the original properly signifies.) So the love of God is said to be made perfect, or finished, in keeping his commandments; 1 John 2. 4, 5. He that saith, I know him, and keepeth not his commandments, is a liar, and the truth is not in him; but whoso keepeth his word, in him verily is the love of God perfected. The commandment → is, that in practice, grace, in Scripture style, is said to be made perfect, or to be finished. So the apostle James says, Jas 2:22. Seest thou how faith wrought with his works, and by works was faith made perfect, or finished (as the word in the original properly signifies.) So the love of God is said to be made perfect, or finished, in keeping his commandments; 1 John 2:4, 5. He that saith, I know him, and keepeth not his commandments, is a liar, and the truth is not in him; but whoso keepeth his word, in him verily is the love of God perfected. The commandment
 - [part-3/sign-12.typ] thus → Thus
@@ -151,7 +149,7 @@
 - [part-1/03-religion-in-the-affections.typ] Matth . → Matt
 - [part-1/03-religion-in-the-affections.typ] Tit . → Titus
 - [part-1/03-religion-in-the-affections.typ] Matth . → Matt
-- [part-1/03-religion-in-the-affections.typ] that loueth another, hath fulfilled the law. And ver. 10. Love is the fulfilling of the law. And Gal. 5. 14. For all the law is fulfilled in one word, even in this, thou shalt love thy neighbour as thy self. → that loveth another, hath fulfilled the law. And v. 10. Love is the fulfilling of the law. And Gal 5:14. For all the law is fulfilled in one word, even in this, thou shalt love thy neighbor as thy self.
+- [part-1/03-religion-in-the-affections.typ] that loveth another, hath fulfilled the law. And ver. 10. Love is the fulfilling of the law. And Gal. 5. 14. For all the law is fulfilled in one word, even in this, thou shalt love thy neighbour as thy self. → that loveth another, hath fulfilled the law. And v. 10. Love is the fulfilling of the law. And Gal 5:14. For all the law is fulfilled in one word, even in this, thou shalt love thy neighbor as thy self.
 - [part-1/03-religion-in-the-affections.typ] Tim . → Timothy
 - [part-1/03-religion-in-the-affections.typ] Cor . → Corinthians
 - [part-1/03-religion-in-the-affections.typ] em inent → eminent
@@ -811,8 +809,6 @@
 
 ## grammar
 
-- loueth → loveth (×14)
-- LOUETH → LOVETH
 - Togeth → Together
 - judgeth → judged
 
