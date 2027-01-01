@@ -28,6 +28,7 @@ sermons and the Charge. The sermons' titles stay as printed (so "Excellency" in 
 | 1 Tim 3:5, 6; 2 Tim 2:15; Isa 28:26 (woven in) | *govern the church of God*; *a novice*; *a workman who does not need to be ashamed*; *instructs in discretion* | the steward's rule, the unlearned teacher, and *discretion* are his points |
 | Hos 14:5–7 (woven in) | *like the lily*; *revive like the grain, and blossom like the vine, with a fragrance like the wine of Lebanon* | the saints' souls *revive* and grow |
 | 2 Cor 4:6, 7 | BSB (“our hearts”) | the Classic prints "into your hearts"; the verse, in the KJV too, has *our* |
+| Titus 2:7 (woven in) | *In doctrine he must show purity* | the light must be "pure, without mixtures" (BSB: integrity, which today reads as personal honesty) |
 | the rest | BSB as it is | "jars of clay" is taken up in his prose, and for Gideon's pitchers |
 
 ### The Watchman’s Duty and Account
@@ -71,7 +72,8 @@ sermons and the Charge. The sermons' titles stay as printed (so "Excellency" in 
 | 1 Thess 2:19 | “our crown of rejoicing” | his refrain |
 | Isa 30:20 | “Your teachers will no longer hide themselves—with your own eyes you will see them.” | he applies it to ministers (BSB: your Teacher, Him) |
 | Heb 2:16; Isa 54:10; 60; 61 (woven in) | *he does not take hold of angels, but he takes hold of the descendants of* Abraham; the rest BSB turned into his own sentence | "as the words are in the original" |
-| the rest | BSB as it is, some cut short | “seventy-two”, Luke 10:17, is the BSB’s |
+| Luke 10:17 | “The seventy returned with joy …” | his number, as in The Watchman on Luke 10:7 (BSB: seventy-two) |
+| the rest | BSB as it is, some cut short | |
 
 ### Christ the Example of Ministers
 
@@ -155,7 +157,7 @@ his lowercase "he, his".
 | depositum | kept: he explains it ("a great treasure") |
 | betrust, betrustment | entrust, trust |
 | wanting; want (of necessities) | lacking; need |
-| temporal interest; temporal good things, affairs | worldly interest; kept |
+| temporal interest; temporal good things, affairs | worldly interest, but earthly where he recommends it beside the spiritual; kept |
 | interest (on money) | kept |
 | suffer (allow, bear with) | allow; bear with |
 | execute (an office) | carry out |
