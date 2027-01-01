@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Places the TCP transcription misread, corrected as the source is read (colophon/sources.py); the TCP file itself is
+  untouched. Every page of the 1742 printing (Princeton Theological Seminary copy, archive.org somethought00edwa) was typed
+  a second time from its picture without sight of the transcription, the two were compared word by word and point by point,
+  and each difference was settled on the page (2027-01-01). Written by work/some-thoughts/mkfix.py. Image fNNN = printed page + 12.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words and points the TCP transcription misread or left out, read on the page images of the 1742 printing.</desc>
+    <fix pb="iv" before="ask " tcp="Pordon," print="Pardon," after=" and beg"
+         evidence="1742 preface p. iv (image f012): 'so I ask Pardon, and beg'"/>
+    <fix pb="iv" before="Season" tcp="" print="." after=""
+         evidence="1742 preface p. iv (image f012): 'such an extraordinary Season. PART I.'"/>
+    <fix pb="6" before="censured, to " tcp="sit" print="fit" after=" them for"
+         evidence="1742 p. 6 (image f018): 'wrongfully censured, to fit them for'; fi ligature, bar through the stem"/>
+    <fix pb="14" before="received a " tcp="lafting" print="lasting" after=" Wound"
+         evidence="1742 p. 14 (image f026): 'Persons received a lasting Wound to'; long s + t ligature"/>
+    <fix pb="19" before="presently " tcp="aftér" print="after" after=" be taken"
+         evidence="1742 p. 19 (image f031): 'Life should presently after be taken'"/>
+    <fix pb="26" before="Church of " tcp="GOD," print="God;" after=" &amp; such"
+         evidence="1742 p. 26 (image f038): 'the Church of God; &amp; such'; small capitals"/>
+    <fix pb="28" before="May " tcp="5," print="5." after=" 1742."
+         evidence="1742 p. 28 (image f040): '“Congregation.” Windsor, May 5. 1742. Timothy'"/>
+    <fix pb="37" before="Things" tcp="," print="" after=" that GOD"
+         evidence="1742 p. 37 (image f049): 'of the good Things that GOD'"/>
+    <fix pb="37" before="first" tcp="," print="" after=" enquiring"
+         evidence="1742 p. 37 (image f049): 'Altar Ed, without first enquiring into'"/>
+    <fix pb="39" before="the " tcp="Church" print="Chureh" after=" of GOD."
+         evidence="1742 p. 39 (image f051): 'Society, or the Chureh of God.'; misprint in the original"/>
+    <fix pb="41" before=" 2. " tcp="10." print="16." after=" and v."
+         evidence="1742 p. 41 (image f053): '2 Tim. 2. 16. and v.'"/>
+    <fix pb="42" before="would " tcp="not" print="nct" after=" in a little"
+         evidence="1742 p. 42 (image f054): 'and Contentions, would nct in a'; c for o, misprint (or a broken o); read as likely"/>
+    <fix pb="44" before="Means" tcp="," print="" after=" and Methods"
+         evidence="1742 p. 44 (image f056): 'Respect to the Means and Methods'"/>
+    <fix pb="44" before="little " tcp="tought;" print="taught;" after=" so that"
+         evidence="1742 p. 44 (image f056): 'them but little taught; so that'"/>
+    <fix pb="45" before="all " tcp="Indiguation" print="Indignation" after=" and no"
+         evidence="1742 p. 45 (image f057): 'there be all Indignation and no'"/>
+    <fix pb="45" before="affected" tcp="" print="." after=" with a"
+         evidence="1742 p. 45 (image f057): 'Persons are extraordinarily affected. with a'; small low mark like a period, at the line end; read as likely"/>
+    <fix pb="46" before="Discretion, or " tcp="han't" print="ha’nt" after=" some Person"
+         evidence="1742 p. 46 (image f058): '&amp; Discretion, or ha’nt some Person'"/>
+    <fix pb="47" before="16. 9, " tcp="10." print="10," after=" 11. "
+         evidence="1742 p. 47 (image f059): 'Job 16. 9, 10, 11. He'; worn comma, tail faint; read as likely"/>
+    <fix pb="51" before="hear " tcp="the" print="tbe" after=" Word of"
+         evidence="1742 p. 51 (image f063): 'Disposition to hear tbe Word of'; misprint in the original"/>
+    <fix pb="54" before="another " tcp="for" print="sort" after=" of People;"
+         evidence="1742 p. 54 (image f066): 'transformed into another sort of People;'"/>
+    <fix pb="54" before="Talk" tcp="" print="," after=" and their"
+         evidence="1742 p. 54 (image f066): 'Thoughts, and their Talk, and their'"/>
+    <fix pb="56" before="Wonders of " tcp="CHRIST'S" print="Christ’s" after=" dying"
+         evidence="1742 p. 56 (image f068): 'the Wonders of Christ’s dying Love,'; small capitals, s after the apostrophe small"/>
+    <fix pb="57" before="Advancement of " tcp="CHRIST'S" print="Christ’s" after=" Kingdom"
+         evidence="1742 p. 57 (image f069): 'the Advancement of Christ’s Kingdom in'; small capitals, s after the apostrophe small"/>
+    <fix pb="61" before="do it" tcp="," print="" after=" with great"
+         evidence="1742 p. 61 (image f073): 'we do, do it with great'"/>
+    <fix pb="64" before="Effect" tcp="" print="s" after=" on the"
+         evidence="1742 p. 64 (image f076): 'ascend thither. These Effects on the'"/>
+    <fix pb="66" before="educate" tcp="" print="d" after=" in that"
+         evidence="1742 p. 66 (image f078): 'neither converted, nor educated in that'"/>
+    <fix pb="70" before="overcome" tcp="'" print="" after=" the Strength"
+         evidence="1742 p. 70 (image f082): 'affecting as to overcome the Strength'"/>
+    <fix pb="71" before="great " tcp="lamonting" print="lamenting" after=" of Ingratitude,"
+         evidence="1742 p. 71 (image f083): 'experienced: A great lamenting of Ingratitude,'"/>
+    <fix pb="72" before="Religion, " tcp="servent" print="fervent" after=" in their"
+         evidence="1742 p. 72 (image f084): 'lively in Religion, fervent in their'"/>
+    <fix pb="73" before="Body to " tcp="saint:" print="faint:" after=" An universal"
+         evidence="1742 p. 73 (image f085): 'the Body to faint: An universal'"/>
+    <fix pb="73" before="felt to " tcp="servent" print="fervent" after=" Love and"
+         evidence="1742 p. 73 (image f085): 'Disposition felt to fervent Love and'"/>
+    <fix pb="74" before="that " tcp="it" print="is" after=" now in"
+         evidence="1742 p. 74 (image f086): 'of GOD, that is now in'"/>
+    <fix pb="74" before="they shal" tcp="" print="l " after=""
+         evidence="1742 p. 74 (image f086): 'Food, and they shall dwell in the'; line break between the words"/>
+    <fix pb="74" before="in a" tcp="" print="n" after=" Ocean"
+         evidence="1742 p. 74 (image f086): 'and swim in an Ocean of'"/>
+    <fix pb="74" before="s" tcp="e" print="i" after="ring to"
+         evidence="1742 p. 74 (image f086): 'of these Longings, desiring to follow'; de-|siring"/>
+    <fix pb="76" before="sensible" tcp="," print="" after=" and immediate"
+         evidence="1742 p. 76 (image f088): 'with; frequent, plain, sensible and immediate'"/>
+    <fix pb="76" before="wiped " tcp="away," print="away;" after=" all former"
+         evidence="1742 p. 76 (image f088): 'all Tears wiped away; all former'"/>
+    <fix pb="76" before="good, " tcp="find" print="said" after=" the Person"
+         evidence="1742 p. 76 (image f088): 'Oh how good, said the Person'"/>
+    <fix pb="77" before="Exercises of " tcp="Devotion:" print="Devotion;" after=" but worldly"
+         evidence="1742 p. 77 (image f089): 'other Exercises of Devotion; but worldly'"/>
+    <fix pb="78" before="are " tcp="Matters" print="Mattets" after=" of Indifference,"
+         evidence="1742 p. 78 (image f090): 'in themselves are Mattets of Indifference,'; misprint in the original"/>
+    <fix pb="78" before="and " tcp="melanchely" print="melancholy" after=" Countenance,"
+         evidence="1742 p. 78 (image f090): 'a demure and melancholy Countenance, or'"/>
+    <fix pb="78" before="glorious " tcp="Distraction." print="Distraction!" after=" If Agitations"
+         evidence="1742 p. 78 (image f090): 'beneficent, beatifical, glorious Distraction! If Agitations'"/>
+    <fix pb="79" before="Thing" tcp="s" print="" after=" as a glorious"
+         evidence="1742 p. 79 (image f091): 'is such a Thing as a'"/>
+    <fix pb="80" before="behave " tcp="themselves'" print="themselves?" after=" That is,"
+         evidence="1742 p. 80 (image f092): 'they will behave themselves? That is,'"/>
+    <fix pb="80" before="Acting" tcp="" print="s" after=" of it"
+         evidence="1742 p. 80 (image f092): 'subside, and the Actings of it'"/>
+    <fix pb="80" before="Affection" tcp="s" print="" after=", and Heat"
+         evidence="1742 p. 80 (image f092): 'their Flash of Affection, and Heat'"/>
+    <fix pb="83" before="glorious, a" tcp="" print="s" after=" it concerns"
+         evidence="1742 p. 83 (image f095): 'all others glorious, as it concerns'"/>
+    <fix pb="85" before="have to " tcp="Appearence," print="Appearance," after=" been turned"
+         evidence="1742 p. 85 (image f097): 'that have to Appearance, been turned'"/>
+    <fix pb="86" before="for " tcp="fix," print="six," after=" eight"
+         evidence="1742 p. 86 (image f098): 'Power; and for six, eight or'; long s + i ligature"/>
+    <fix pb="86" before="still " tcp="abiding:" print="abiding?" after=" And how"
+         evidence="1742 p. 86 (image f098): 'the Change still abiding? And how'"/>
+    <fix pb="86" before="which " tcp="formers" print="formerly" after=" would"
+         evidence="1742 p. 86 (image f098): 'one of which formerly would have'"/>
+    <fix pb="89" before="and " tcp="fullen," print="sullen," after=" when all"
+         evidence="1742 p. 89 (image f101): 'appear silent and sullen, when all'"/>
+    <fix pb="90" before="Manne" tcp="" print="r" after=" comes"
+         evidence="1742 p. 90 (image f102): 'in an extraordinary Manner comes down'"/>
+    <fix pb="92" before="thus " tcp="faith" print="saith" after=" the Lord"
+         evidence="1742 p. 92 (image f104): '16. Therefore thus saith the Lord'"/>
+    <fix pb="92" before="ward, " tcp="and" print="aud" after=" be broken,"
+         evidence="1742 p. 92 (image f104): 'and fall backward, aud be broken,'; misprint in the original"/>
+    <fix pb="92" before="and " tcp="ominent" print="eminent" after=" Manner"
+         evidence="1742 p. 92 (image f104): 'a peculiar and eminent Manner manifested'"/>
+    <fix pb="93" before="Verse" tcp="s" print="" after=" 9. "
+         evidence="1742 p. 93 (image f105): 'says to them, Verse 9. Stay'"/>
+    <fix pb="95" before="will " tcp="be" print="he" after=" not learn"
+         evidence="1742 p. 95 (image f107): 'Wicked, yet will he not learn'; italic h"/>
+    <fix pb="96" before="the " tcp="Church:" print="Church ;" after=" and withal"
+         evidence="1742 p. 96 (image f108): 'God in the Church ; and withal'"/>
+    <fix pb="98" before="Purchase of Redem" tcp="" print="p" after=""
+         evidence="1742 p. 98 (image f110): 'the Purchase of Redemption: So, as'; Redemp-|tion"/>
+    <fix pb="103" before="Simple, " tcp="insightens" print="inlightens" after=" the Eyes,"
+         evidence="1742 p. 103, the footnote (image f115): 'makes wise the Simple, inlightens the Eyes'"/>
+    <fix pb="103" before="10. " tcp="13." print="18." after=""
+         evidence="1742 p. 103, the footnote (image f115): 'of ver. 4. in Rom. 10. 18.'"/>
+    <fix pb="104" before=" 4" tcp="" print="7" after=". which"
+         evidence="1742 p. 104 (image f116): 'the Sanctuary, Ezek. 47. which was'"/>
+    <fix pb="104" before="Water" tcp="" print="s" after=" undoubtedly"
+         evidence="1742 p. 104 (image f116): 'to East; which Waters undoubtedly represent'"/>
+    <fix pb="105" before="bear so " tcp="so so." print="to do." after=""
+         evidence="1742 p. 105 (image f117): 'to forbear so to do. It is'"/>
+    <fix pb="106" before="will " tcp="finite" print="smite" after=" the Heathen,"
+         evidence="1742 p. 106 (image f118): 'the Lord will smite the Heathen,'"/>
+    <fix pb="107" before="the " tcp="Paschan" print="Paschal" after=" Lamb,"
+         evidence="1742 p. 107 (image f119): 'Jesus Christ, the Paschal Lamb, that'"/>
+    <fix pb="108" before="his " tcp="Tabernacle" print="Tahernacle" after=" amongst"
+         evidence="1742 p. 108 (image f120): 'set up his Tahernacle amongst Men.'; misprint in the original"/>
+    <fix pb="109" before="Belly " tcp="small slow" print="shall flow" after=" Rivers"
+         evidence="1742 p. 109 (image f121): 'of his Belly shall flow Rivers of'"/>
+    <fix pb="111" before="acknowle" tcp="d" print="" after="ge GOD"
+         evidence="1742 p. 111 (image f123): 'not arise and acknowlege God in'"/>
+    <fix pb="112" before="until " tcp="be" print="he" after=" hath driven"
+         evidence="1742 p. 112 (image f124): 'the Lord, until he hath driven'; italic h"/>
+    <fix pb="113" before="" tcp="Deborab" print="Deborah" after=""
+         evidence="1742 p. 113 (image f125): 'God; which makes Deborah exultingly to'; italic h"/>
+    <fix pb="114" before="acknowle" tcp="d" print="" after="ge the"
+         evidence="1742 p. 114 (image f126): 'they did not acknowlege the Hand'"/>
+    <fix pb="116" before="This" tcp="" print="," after=" in all"
+         evidence="1742 p. 116 (image f128): 'Judg. Chap. 8. This, in all'"/>
+    <fix pb="118" before="weaned; " tcp="left" print="lest" after=" we should"
+         evidence="1742 p. 118 (image f130): 'he was weaned; lest we should'; long s + t ligature"/>
+    <fix pb="119" before="Souls " tcp="as" print="at" after=" their"
+         evidence="1742 p. 119 (image f131): 'God gives Souls at their Conversion.'; worn t"/>
+    <fix pb="122" before="" tcp="Siscra?" print="Sisera?" after=" Judg."
+         evidence="1742 p. 122 (image f134): 'from Heaven against Sisera? Judg. 5.'"/>
+    <fix pb="122" before="the " tcp="Wise" print="Wife" after=" of "
+         evidence="1742 p. 122 (image f134): 'on Jael, the Wife of Heber,'; broken f, bar goes through the stem"/>
+    <fix pb="123" before="shall " tcp="be" print="he" after=" be, that"
+         evidence="1742 p. 123 (image f135): '9, Happy shall he be, that'; italic h"/>
+    <fix pb="125" before="cree" tcp="" print=" ;" after=" "
+         evidence="1742 p. 126 (image f138): 'declare the Decree ; the Lord'; De-|cree ; (the last syllable opens the page)"/>
+    <fix pb="126" before="won't " tcp="how" print="bow" after=" to him;"
+         evidence="1742 p. 126 (image f138): 'him, or won’t bow to him'"/>
+    <fix pb="126" before="and " tcp="Righteousness," print="Righteousuess," after=" his right"
+         evidence="1742 p. 126 (image f138): 'Truth, Meekness and Righteousuess, his right'; misprint in the original"/>
+    <fix pb="127" before="Days,) " tcp="and" print="And" after=" with "
+         evidence="1742 p. 127 (image f139): 'the latter Days,) And with what'"/>
+    <fix pb="128" before="Part" tcp="y" print="" after=" by the"
+         evidence="1742 p. 128 (image f140): 'and such a Part by the'"/>
+    <fix pb="136" before="remarkable" tcp="." print="" after=" Judgments"
+         evidence="1742 p. 136 (image f148): 'a Time of remarkable Judgments on'; only a stain after the word"/>
+    <fix pb="137" before="were " tcp="berest" print="bereft" after=" of Reason,"
+         evidence="1742 p. 137 (image f149): 'Spirit, or were bereft of Reason,'"/>
+    <fix pb="137" before="Peace; " tcp="left" print="lest" after=" they expose"
+         evidence="1742 p. 137 (image f149): 'of the Peace; lest they expose'"/>
+    <fix pb="137" before=" " tcp="Jeholada" print="Jehoiada" after=" "
+         evidence="1742 p. 137 (image f149): 'the Stead of Jehoiada the Priest,'"/>
+    <fix pb="137" before="thus " tcp="faith" print="saith" after=" the"
+         evidence="1742 p. 137 (image f149): 'v. Therefore, thus saith the LORD,'"/>
+    <fix pb="138" before="shall " tcp="be" print="he" after=" behold"
+         evidence="1742 p. 138 (image f150): 'People, neither shall he behold the'"/>
+    <fix pb="139" before="every " tcp="senced" print="fenced" after=" Wall."
+         evidence="1742 p. 139 (image f151): 'and upon every fenced Wall. Not'"/>
+    <fix pb="143" before="themselves " tcp="loss," print="less," after=" than they"
+         evidence="1742 p. 143 (image f155): 'and enjoy themselves less, than they'"/>
+    <fix pb="145" before="among" tcp="" print="st" after=" the People,"
+         evidence="1742 p. 145 (image f157): 'that were found amongst the People,'"/>
+    <fix pb="153" before="Thus " tcp="faith" print="saith" after=" the Lord"
+         evidence="1742 p. 153 (image f165): '6. 11. Thus saith the Lord'"/>
+    <fix pb="154" before="Ver. " tcp="3." print="2." after=" "
+         evidence="1742 p. 154 (image f166): 'pardoned. And Ver. 2. The Voice'; misprint in the original"/>
+    <fix pb="154" before="thus " tcp="faith" print="saith" after=" the Lord,"
+         evidence="1742 p. 154 (image f166): 'Jerusalem, saying, thus saith the Lord,'"/>
+    <fix pb="157" before="may " tcp="be hold" print="uphold" after=" their"
+         evidence="1742 p. 157 (image f169): 'that we may uphold their Comfort.'"/>
+    <fix pb="157" before="as Men" tcp="," print="" after=" reject"
+         evidence="1742 p. 157 (image f169): 'as long as Men reject Christ,'; line end, no stop"/>
+    <fix pb="157" before="the " tcp="Devil so" print="Devil;" after=" (as the"
+         evidence="1742 p. 157 (image f169): 'Children of the Devil; (as the'"/>
+    <fix pb="158" before="began to " tcp="slinch," print="flinch," after=" should"
+         evidence="1742 p. 158 (image f170): 'Patient began to flinch, should withdraw'"/>
+    <fix pb="159" before="Gospel " tcp="affords;" print="affords :" after=" but this"
+         evidence="1742 p. 159 (image f171): 'that the Gospel affords : but this'"/>
+    <fix pb="159" before="other Pe" tcp="r" print="" after="formances,"
+         evidence="1742 p. 159 (image f171): 'Prayers or other Peformances, past, present'; misprint in the original"/>
+    <fix pb="160" before="the " tcp="Truth;" print="Truth," after=" yet the"
+         evidence="1742 p. 160 (image f172): 'it be the Truth, yet the'"/>
+    <fix pb="160" before="" tcp="viction: But that Terror which arises from Con" print="" after="" n="1"
+         evidence="1742 p. 160 (image f172): the clause 'But that Terror which arises from Conviction' is printed once only; the transcription has it twice"/>
+    <fix pb="161" before="shine" tcp="" print="," after=" then to"
+         evidence="1742 p. 161 (image f173): 'has begun to shine, then to'"/>
+    <fix pb="161" before="more " tcp="selly," print="fully," after=" and the"
+         evidence="1742 p. 161 (image f173): 'come in more fully, and the'; worn letters"/>
+    <fix pb="161" before="Effects of " tcp="a," print="it," after=" and oftentimes"
+         evidence="1742 p. 161 (image f173): 'happy Effects of it, and oftentimes'"/>
+    <fix pb="161" before="in it " tcp="many" print="; any" after=" more,"
+         evidence="1742 p. 161 (image f173): 'be in it ; any more, than'"/>
+    <fix pb="161" before="hurtful " tcp="Tender " print="" after=""
+         evidence="1742 p. 161 (image f173): 'not of an hurtful Tendency, but'; worn letters"/>
+    <fix pb="163" before="" tcp="Job." print="Joh." after=""
+         evidence="1742 p. 163 (image f175): 'Hearers. Isai. 6. 10. Joh. 9.39. Math. 13.14.'"/>
+    <fix pb="166" before="to be " tcp="diligont" print="diligent" after=" in them:"
+         evidence="1742 p. 166 (image f178): 'ought to be diligent in them:'"/>
+    <fix pb="173" before="" tcp="." print="" after=""
+         evidence="1742 p. 173 (image f185): 'strongly seized, that they'; no stop after that"/>
+    <fix pb="174" before="uncommon " tcp="circumstances," print="Circumstances," after=" will set"
+         evidence="1742 p. 174 (image f186): 'in these uncommon Circumstances, will set'"/>
+    <fix pb="177" before="the " tcp="Wise" print="Wife" after=" shall"
+         evidence="1742 p. 177 (image f189): 'Husband with the Wife shall be'"/>
+    <fix pb="182" before="Formality of" tcp="," print="" after=" but one"
+         evidence="1742 p. 182 (image f194): 'observe the Formality of but one'"/>
+    <fix pb="182" before="the " tcp="Prophecy" print="Prophets" after=" speak,"
+         evidence="1742 p. 182 (image f194): '14.29,30,31. Let the Prophets speak, two,'"/>
+    <fix pb="182" before="by, " tcp="be" print="let" after=" the first"
+         evidence="1742 p. 182 (image f194): 'that sitteth by, let the first'"/>
+    <fix pb="182" before="prophecy, " tcp="on," print="one" after=" by one,"
+         evidence="1742 p. 182 (image f194): 'may all prophecy, one by one,'"/>
+    <fix pb="182" before="rejoycing " tcp="in" print="iu" after=" GOD, I"
+         evidence="1742 p. 182 (image f194): 'and heavenly rejoycing iu God, I'; misprint in the original, turned n"/>
+    <fix pb="183" before="will " tcp="he" print="be" after=" disposed"
+         evidence="1742 p. 183 (image f195): 'more they will be disposed to'"/>
+    <fix pb="184" before="under to " tcp="consine" print="confine" after=" our selves"
+         evidence="1742 p. 184 (image f196): 'are under to confine our selves'"/>
+    <fix pb="184" before="more " tcp="consine" print="confine" after=" us to"
+         evidence="1742 p. 184 (image f196): 'does any more confine us to'"/>
+    <fix pb="184" before="Lamb, be " tcp="consined" print="confined" after=" only to"
+         evidence="1742 p. 184 (image f196): 'the Lamb, be confined only to'"/>
+    <fix pb="187" before="Principle, " tcp="left" print="lest" after=" they should"
+         evidence="1742 p. 187 (image f199): 'an evil Principle, lest they should'"/>
+    <fix pb="187" before="who were " tcp="fore" print="sore" after=" displeased"
+         evidence="1742 p. 187 (image f199): 'Scribes, who were sore displeased at'"/>
+    <fix pb="187" before="were " tcp="fore" print="sore" after=" displeased,"
+         evidence="1742 p. 187 (image f199): 'David, they were sore displeased, and'"/>
+    <fix pb="187" before="" tcp="faith" print="saith" after=" unto"
+         evidence="1742 p. 187 (image f199): 'say? And Jesus saith unto them,'"/>
+    <fix pb="188" before="Conduct of " tcp="those" print="these" after=" that have"
+         evidence="1742 p. 188 (image f200): 'the Conduct of these that have'; thin bar of e visible in the enlargement"/>
+    <fix pb="189" before="of Irr" tcp="a" print="e" after=""
+         evidence="1742 p. 189 (image f201): 'the Cry of Irregularity and Imprudence'; Irre-gularity over the line end"/>
+    <fix pb="189" before="themselves, " tcp="left" print="lest" after=" they should"
+         evidence="1742 p. 189 (image f201): 'suspicious of themselves, lest they should'"/>
+    <fix pb="191" before="Hand" tcp="" print="s," after=" with which"
+         evidence="1742 p. 191 (image f203): 'of Christ, his Hands, with which'"/>
+    <fix pb="191" before="Religion" tcp="" print="," after=" so much"
+         evidence="1742 p. 191 (image f203): 'the Enemies of Religion, so much'; comma partly inked"/>
+    <fix pb="191" before="strictly " tcp="right," print="right;" after=""
+         evidence="1742 p. 191 (image f203): 'strictly right; but they encourage'"/>
+    <fix pb="194" before="Ghost" tcp="" print="," after=" and out"
+         evidence="1742 p. 194 (image f206): 'of the Holy Ghost, and out'"/>
+    <fix pb="194" before="taken " tcp="Captian" print="Captive" after=" by the"
+         evidence="1742 p. 194 (image f206): 'should be taken Captive by the'"/>
+    <fix pb="196" before="and " tcp="servent" print="fervent" after=" Friend,"
+         evidence="1742 p. 196 (image f208): 'their hearty and fervent Friend, (tho’'"/>
+    <fix pb="196" before="chief " tcp="Inler" print="Inlet" after=" of Smoke"
+         evidence="1742 p. 196 (image f208): '’Tis the chief Inlet of Smoke'"/>
+    <fix pb="197" before="will " tcp="be" print="he" after=" guide"
+         evidence="1742 p. 197 (image f209): 'The Meek will he guide in'"/>
+    <fix pb="198" before="vital &amp; " tcp="servent" print="fervent" after=" Piety."
+         evidence="1742 p. 198 (image f210): 'against vital &amp; fervent Piety. But'"/>
+    <fix pb="199" before="Pride " tcp="consists," print="consists." after=" much in"
+         evidence="1742 p. 199 (image f211): 'proud, their Pride consists. much in'; a round point, no comma tail; may be a broken comma; read as likely"/>
+    <fix pb="201" before="Hearts" tcp="" print="," after=" for his"
+         evidence="1742 p. 201 (image f213): 'great Searcher of Hearts, for his'"/>
+    <fix pb="201" before="is a " tcp="level." print="Fool." after=""
+         evidence="1742 p. 201 (image f213): 'Heart is a Fool. God's own'; worn l"/>
+    <fix pb="205" before="too " tcp="had" print="bad" after=" for them;"
+         evidence="1742 p. 205 (image f217): 'no Terms too bad for them;'"/>
+    <fix pb="205" before="Zeal and Boldness for " tcp="CHRIST" print="CHIRST" after="!"
+         evidence="1742 p. 205 (image f217): 'Boldness for CHIRST !'; misprint in the original"/>
+    <fix pb="212" before="and " tcp="surious" print="furious" after=" the World"
+         evidence="1742 p. 212 (image f224): 'more clamorous and furious the World'"/>
+    <fix pb="212" before="silent " tcp="and" print="aud" after=" still"
+         evidence="1742 p. 212 (image f224): 'the more silent aud still will'; misprint in the original, turned n"/>
+    <fix pb="213" before="Persecution" tcp="." print="" after=" It becomes"
+         evidence="1742 p. 213 (image f225): 'about Opposition and Persecution It becomes'; no stop printed, only a wide space"/>
+    <fix pb="214" before="147. " tcp="6," print="6." after=" "
+         evidence="1742 p. 214 (image f226): 'Ground. Psal. 147. 6. He will'"/>
+    <fix pb="214" before="will " tcp="be say" print="he slay" after=" the Wicked."
+         evidence="1742 p. 214 (image f226): 'his Lips will he slay the Wicked.'; l short, as if its top is lost; could be a misprint siay; read as likely"/>
+    <fix pb="215" before="was so " tcp="sierce," print="fierce," after=" and drew"
+         evidence="1742 p. 215 (image f227): 'Peter was so fierce, and drew'"/>
+    <fix pb="215" before="with. I " tcp="defire" print="desire" after=" it may"
+         evidence="1742 p. 215 (image f227): 'fault with. I desire it may'"/>
+    <fix pb="217" before="Concerns and" tcp="." print="" after=" Behaviour,"
+         evidence="1742 p. 217 (image f229): 'our religious Concerns and Behaviour, as'"/>
+    <fix pb="219" before="from " tcp="my" print="any" after=" Body,"
+         evidence="1742 p. 219 (image f231): 'receive Instruction from any Body, agreable'"/>
+    <fix pb="219" before="that " tcp="prosess" print="profess" after=" to have"
+         evidence="1742 p. 219 (image f231): 'in all that profess to have'"/>
+    <fix pb="221" before="must" tcp="" print=" WE" after=" fetch"
+         evidence="1742 p. 221 (image f233): 'ye Rebels, must WE fetch Water'"/>
+    <fix pb="222" before="and " tcp="exaited" print="exalted" after=" him, and"
+         evidence="1742 p. 222 (image f234): 'highly favoured and exalted him, and'"/>
+    <fix pb="227" before="'em " tcp="sail" print="fail" after=" in the"
+         evidence="1742 p. 227 (image f239): 'have seen ’em fail in the'; blurred ending, f clear"/>
+    <fix pb="227" before="divine" tcp="." print="" after=" Discoveries,"
+         evidence="1742 p. 227 (image f239): 'have had great divine Discoveries, and'"/>
+    <fix pb="232" before="" tcp="Bataam" print="Balaam" after=""
+         evidence="1742 p. 232 (image f244): 'more than what Balaam had from'"/>
+    <fix pb="233" before="And so the " tcp="Spirit" print="Spitit" after=" of GOD"
+         evidence="1742 p. 233 (image f245): 'And so the Spitit of God'; misprint in the original"/>
+    <fix pb="240" before="Reason " tcp="for.)" print="for,)" after=" without"
+         evidence="1742 p. 240 (image f252): 'give no Reason for,) without any'"/>
+    <fix pb="240" before="enlarged" tcp="" print="," after=" and affected"
+         evidence="1742 p. 240 (image f252): 'they were much enlarged, and affected'; small broken comma, set off after a space; read as likely"/>
+    <fix pb="244" before="that it" tcp="s" print="" after=" ought"
+         evidence="1742 p. 244 (image f256): 'restrain’d, and that it ought to'"/>
+    <fix pb="247" before="great " tcp="Forefight," print="Foresight," after=" and a"
+         evidence="1742 p. 247 (image f259): 'Business, requires great Foresight, and a'"/>
+    <fix pb="247" before="discompose &amp; " tcp="ruftle" print="ruffle" after=" the Minds"
+         evidence="1742 p. 247 (image f259): 'they discompose &amp; ruffle the Minds'"/>
+    <fix pb="249" before="needlessly to " tcp="reffie" print="ruffle" after=" and disturb"
+         evidence="1742 p. 249 (image f261): 'not needlessly to ruffle and disturb'"/>
+    <fix pb="252" before="might be " tcp="railed," print="raised," after=" to clog"
+         evidence="1742 p. 252 (image f264): 'that might be raised, to clog'"/>
+    <fix pb="252" before="" tcp="haved" print="" after=" themselves never"
+         evidence="1742 pp. 251-252 (image f264): be-|haved over the page turn; the transcription has the catchword as well"/>
+    <fix pb="253" before="tles, " tcp="left" print="lest" after=" they should"
+         evidence="1742 p. 253 (image f265): 'into old Bottles, lest they should'"/>
+    <fix pb="255" before=" " tcp="Hist," print="Hist." after=" of the"
+         evidence="1742 p. 255 (image f267): 'him. See Sleiden’s Hist. of the'; t partly uninked"/>
+    <fix pb="258" before="finally " tcp="bastle" print="baffle" after=" all that"
+         evidence="1742 p. 258 (image f270): 'them, &amp; finally baffle all that'"/>
+    <fix pb="260" before="sweet " tcp="Compiacence" print="Complacence" after=" in GOD;"
+         evidence="1742 p. 260 (image f272): 'and finding sweet Complacence in GOD;'"/>
+    <fix pb="261" before="as in " tcp="meet" print="meer" after=" natural"
+         evidence="1742 p. 261 (image f273): 'Nature, as in meer natural Principles;'"/>
+    <fix pb="264" before="for " tcp="it," print="it;" after=" But more"
+         evidence="1742 p. 264 (image f276): 'themselves fit for it; But more'"/>
+    <fix pb="266" before="indiscreet" tcp="." print="" after=" Zeal,"
+         evidence="1742 p. 266 (image f278): 'vain Imaginations, Superstition, indiscreet Zeal, and'"/>
+    <fix pb="266" before="pe" tcp="n" print="r" after="s,"
+         evidence="1742 p. 266 (image f278): 'ye Generation of Vipers, &amp;c. and'; Vi-pers over the page turn"/>
+    <fix pb="267" before="come " tcp="is" print="in" after=" some Respect"
+         evidence="1742 p. 267 (image f279): 'they all come in some Respect'"/>
+    <fix pb="272" before="such a " tcp="Case;" print="Case," after=" as I have"
+         evidence="1742 p. 272 (image f284): 'in such a Case, as I'"/>
+    <fix pb="276" before="cessities; " tcp="he" print="He" after=" knew it"
+         evidence="1742 p. 276 (image f288): 'for our Necessities; He knew it'"/>
+    <fix pb="277" before="Spirit of " tcp="Bondage." print="Bondage:" after=" And therefore"
+         evidence="1742 p. 277 (image f289): 'and Spirit of Bondage: And therefore'"/>
+    <fix pb="277" before="ing " tcp="of:" print="of." after=" The Revelation"
+         evidence="1742 p. 277 (image f289): 'am now speaking of. The Revelation'"/>
+    <fix pb="278" before="Causa " tcp="sine" print="sinᵉ" after=" qua non"
+         evidence="1742 p. 278 (image f290): 'Occasion, or Causa sinᵉ qua non'; the e stands raised at the line end (slipped type); the word is sine"/>
+    <fix pb="278" before="qua " tcp="non;" print="non," after=""
+         evidence="1742 p. 278 (image f290): 'Causa sine qua non, that high'"/>
+    <fix pb="278" before="Occasion of " tcp="them:" print="them;" after=" but the"
+         evidence="1742 p. 278 (image f290): 'the Occasion of them; but the'"/>
+    <fix pb="279" before="Love of " tcp="CHRIST:" print="Christ." after=" And the"
+         evidence="1742 p. 279 (image f291): 'the Love of Christ. And the'; one dot only, raised (slipped type)"/>
+    <fix pb="281" before="and " tcp="Imaginary" print="imaginary" after=" Part,"
+         evidence="1742 p. 281 (image f293): 'the natural and imaginary Part, and'"/>
+    <fix pb="283" before="such" tcp="" print=" a" after=" Degeneracy"
+         evidence="1742 p. 283 (image f295): 'Subject of such a Degeneracy of'"/>
+    <fix pb="288" before="could " tcp="with" print="wish" after=" himself"
+         evidence="1742 p. 288 (image f300): 'them, and could wish himself accursed'"/>
+    <fix pb="292" before="these " tcp="Causes:" print="Causes;" after=" in some"
+         evidence="1742 p. 292 (image f304): 'several of these Causes; in some'"/>
+    <fix pb="293" before="Work " tcp="had" print="has" after=" been to"
+         evidence="1742 p. 293 (image f305): 'their first Work has been to'"/>
+    <fix pb="300" before="glad " tcp="the:" print="that" after=" GOD has"
+         evidence="1742 p. 300 (image f312): 'I am glad that God has'"/>
+    <fix pb="301" before="dangerous to " tcp="opposed is" print="oppose this" after=" Work,"
+         evidence="1742 p. 301 (image f313): 'exceeding dangerous to oppose this Work, for'"/>
+    <fix pb="301" before="for " tcp="these" print="those" after=" that are"
+         evidence="1742 p. 301 (image f313): 'be possible for those that are'"/>
+    <fix pb="303" before="not " tcp="favour" print="savour" after=" of that"
+         evidence="1742 p. 303 (image f315): 'that does not savour of that'; long s, no bar on the right"/>
+    <fix pb="304" before="seeing GOD " tcp="has" print="had" after=" no De"
+         evidence="1742 p. 304 (image f316): 'Elisha, seeing God had no Design'"/>
+    <fix pb="309" before="applied to " tcp="Teaching." print="Teaching:" after=" Indeed"
+         evidence="1742 p. 309 (image f321): 'when applied to Teaching: Indeed in'"/>
+    <fix pb="312" before="one " tcp="another;" print="another," after=" it ought"
+         evidence="1742 p. 312 (image f324): 'and admonish one another, it ought'"/>
+    <fix pb="312" before="Rule" tcp="" print=";" after=" but it"
+         evidence="1742 p. 312 (image f324): 'is a general Rule; but it'"/>
+    <fix pb="312" before="Head" tcp="" print="s" after=" of Families"
+         evidence="1742 p. 312 (image f324): 'to extend to Heads of Families'"/>
+    <fix pb="312" before="Governours. " tcp="Not" print="Nor" after=" can it"
+         evidence="1742 p. 312 (image f324): 'Teachers and Governours. Nor can it'"/>
+    <fix pb="319" before="Streets be " tcp="oftentatious," print="ostentatious," after=" then it"
+         evidence="1742 p. 319 (image f331): 'the Streets be ostentatious, then it'; long s and t joined, no bar on the right"/>
+    <fix pb="330" before="openly " tcp="offended;" print="offended," after=" in the"
+         evidence="1742 p. 330 (image f342): 'they have openly offended, in the'"/>
+    <fix pb="335" before="the " tcp="Work," print="Work;" after=" but besides"
+         evidence="1742 p. 335 (image f347): 'Hindrances of the Work; but besides'"/>
+    <fix pb="335" before="are obliged " tcp="to" print="to," after=""
+         evidence="1742 p. 335 (image f347): 'we are obliged to, as we'"/>
+    <fix pb="337" before="Salvation, to " tcp="relinguish" print="relinquish" after=" their"
+         evidence="1742 p. 337 (image f349): 'eternal Salvation, to relinquish their Scheme.'"/>
+    <fix pb="337" before="their " tcp="Scheme," print="Scheme." after=" Now is"
+         evidence="1742 p. 337 (image f349): 'to relinquish their Scheme. Now is'"/>
+    <fix pb="341" before="the " tcp="Wise" print="Wife" after=""
+         evidence="1742 p. 341 (image f353): 'Husband with the Wife (i. e.'"/>
+    <fix pb="346" before="Pulpit" tcp="" print="s" after="."
+         evidence="1742 p. 346 (image f358): 'preach in their Pulpits. Two Things,'"/>
+    <fix pb="347" before="Appearance " tcp="or" print="of" after=" such Coldness"
+         evidence="1742 p. 347 (image f359): 'Attempts, the Appearance of such Coldness'; f lightly printed at the line end"/>
+    <fix pb="348" before="the " tcp="Christ an" print="Christian" after=" Cause,"
+         evidence="1742 p. 348 (image f360): 'engaged in the Christian Cause, with'; broken letter: only the dot and foot of the second i show"/>
+    <fix pb="349" before="origin" tcp="" print="i" after="al and"
+         evidence="1742 p. 349 (image f361): 'those Societies; the originial and main'; misprint in the original"/>
+    <fix pb="353" before="selves " tcp="Treasares" print="Treasures" after=" in Heaven."
+         evidence="1742 p. 353 (image f365): 'up for themselves Treasures in Heaven.'; u lightly printed"/>
+    <fix pb="354" before="our " tcp="temperal" print="temporal" after=" Goods."
+         evidence="1742 p. 354 (image f366): 'Disposal of our temporal Goods. The'"/>
+    <fix pb="361" before="humble, " tcp="servent" print="fervent" after=" and incessant"
+         evidence="1742 p. 361 (image f373): 'with their humble, fervent and incessant'"/>
+    <fix pb="362" before="Minister" tcp="s" print="" after=". The Inhabitants"
+         evidence="1742 p. 362 (image f374): 'join with the Minister. The Inhabitants'"/>
+    <fix pb="363" before="continued " tcp="Luke warmness" print="Lukewarmness &amp; Unprofitableness;" after=" not omitting"
+         evidence="1742 p. 363 (image f375): 'past long continued Lukewarmness &amp; Unprofitableness; not omitting'"/>
+    <fix pb="367" before="Mercy" tcp="" print="," after=" and not"
+         evidence="1742 p. 367 (image f379): 'I will have Mercy, and not'; comma very faint at the line end; read as likely"/>
+    <fix pb="368" before="were " tcp="in" print="at" after=" such Times,"
+         evidence="1742 p. 368 (image f380): 'of Duties,but were at such Times,always'"/>
+    <fix pb="368" before="as the Prophets " tcp="complain" print="complain," after=""
+         evidence="1742 p. 368 (image f380): 'the Prophets complain,Isa.58. four'"/>
+    <fix pb="369" before="and " tcp="Sounds are" print="Sounds,are" after=" the cheapest"
+         evidence="1742 p. 369 (image f381): 'Gestures, Words and Sounds,are the cheapest'"/>
+    <fix pb="369" before="&amp; as " tcp="they" print="many" after=" as you"
+         evidence="1742 p. 369 (image f381): 'please, &amp; as many as you'"/>
+    <fix pb="370" before="Thus " tcp="faith" print="saith" after=" the Lord;"
+         evidence="1742 p. 370 (image f382): 'Isa. 56.1. Thus saith the Lord;'"/>
+    <fix pb="370" before="but " tcp="" print="al" after="so spiritual"
+         evidence="1742 p. 370 (image f382): 'temporal Benefits, but also spiritual Blessings,'"/>
+    <fix pb="370" before="Discoveries" tcp="" print="," after=" and spiritual"
+         evidence="1742 p. 370 (image f382): 'the Heart,in divine Discoveries, and spiritual'"/>
+    <fix pb="371" before="cast " tcp="cut," print="out," after=" to thy"
+         evidence="1742 p. 371 (image f383): 'that are cast out, to thy'"/>
+    <fix pb="371" before="cover " tcp="him &amp;" print="him,&amp;" after=" that thou"
+         evidence="1742 p. 371 (image f383): 'that thou cover him,&amp; that thou'"/>
+    <fix pb="371" before="forth as" tcp="," print="" after=" the Morning,"
+         evidence="1742 p. 371 (image f383): 'Light break forth as the Morning,'"/>
+    <fix pb="371" before="and he " tcp="shalt" print="shall" after=" say, Here"
+         evidence="1742 p. 371 (image f383): 'cry, and he shall say, Here'"/>
+    <fix pb="371" before="out " tcp="the" print="thy" after=" Soul to"
+         evidence="1742 p. 371 (image f383): 'thou draw out thy Soul to'"/>
+    <fix pb="373" before=" " tcp="Wise." print="Wife." after=" So "
+         evidence="1742 p. 373 (image f385): 'to be Isaac’s Wife. So Cornelius'"/>
+    <fix pb="375" before="the " tcp="Apostle Days:" print="Apostles Days :" after=" And so"
+         evidence="1742 p. 375 (image f387): 'Jerusalem in the Apostles Days : And so'"/>
+    <fix pb="375" before="spread it" tcp="" print="s" after=" happy"
+         evidence="1742 p. 375 (image f387): 'and has spread its happy Influences'"/>
+    <fix pb="375" before="World" tcp="" print=" ;" after=" it was"
+         evidence="1742 p. 375 (image f387): 'of the World ; it was'"/>
+    <fix pb="375" before="this " tcp="Day, in" print="Duty,in" after=" the Time"
+         evidence="1742 p. 375 (image f387): 'abound in this Duty,in the Time'"/>
+    <fix pb="377" before="the " tcp="flow," print="slow," after=" par"
+         evidence="1742 p. 377 (image f389): 'only to the slow, partial and'; long s and l joined, no bar on the right"/>
+    <fix pb="377" before="vincing" tcp="," print="" after=" "
+         evidence="1742 p. 377 (image f389): 'Means, for the convincing the Country'; con-|vincing, no comma"/>
+    <fix pb="378" before=" p" tcp="." print="" after=" 82. l"
+         evidence="1742 p. 378 (image f390): '12. read Over-powering. p 82. l'"/>
+    <fix pb="378" before="114 l" tcp="." print="" after=" 8 r. "
+         evidence="1742 p. 378 (image f390): 'Habitable. p 114 l 8 r.'"/>
+    <fix pb="378" before=" p" tcp="." print="" after=" 131 l"
+         evidence="1742 p. 378 (image f390): 'r sit still. p 131 l.'"/>
+    <fix pb="378" before="131 l" tcp="" print="." after=" 29 r "
+         evidence="1742 p. 378 (image f390): 'still. p 131 l. 29 r'"/>
+    <fix pb="378" before="159 " tcp="r." print="l" after=" 18 "
+         evidence="1742 p. 378 (image f390): 'Woman. p. 159 l 18 dele'"/>
+    <fix pb="378" before=" 18 " tcp="delc" print="dele" after=" "
+         evidence="1742 p. 378 (image f390): '159 l 18 dele or p.'; second e and l lightly printed"/>
+    <fix pb="378" before="p 185" tcp="." print="" after=" l. 26"
+         evidence="1742 p. 378 (image f390): 'r tends p 185 l. 26'"/>
+    <fix pb="378" before="26 r" tcp="" print="." after=" "
+         evidence="1742 p. 378 (image f390): '185 l. 26 r. one with.'"/>
+    <fix pb="378" before="196 l" tcp="." print="" after=" 31 r "
+         evidence="1742 p. 378 (image f390): 'Works. p. 196 l 31 r'"/>
+    <fix pb="378" before="233 l" tcp="." print="" after=" 10 r."
+         evidence="1742 p. 378 (image f390): 'brutish. p. 233 l 10 r.'"/>
+    <fix pb="378" before=" p" tcp="." print="" after=" 254 l."
+         evidence="1742 p. 378 (image f390): 'r found by. p 254 l'; tail of the p broken"/>
+    <fix pb="378" before="used" tcp="." print="" after=""
+         evidence="1742 p. 378 (image f390): '15 r. be used p. 284'"/>
+  </corrections>
+</supplement>

@@ -1,0 +1,1351 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| case | 1217 |
+| punctuation | 945 |
+| spacing | 469 |
+| spelling | 393 |
+| emendation | 295 |
+| italic | 210 |
+| gap | 2 |
+| skipped | 2 |
+
+## skipped
+
+- [part-1.typ] merge at 'I' → no paragraph before it
+- [part-1.typ] merge at 'Windsor' → not a paragraph
+
+## gap
+
+- [part-2.typ] come → came
+- [part-5.typ] holy → Holy
+
+## emendation
+
+- [part-1.typ] Isai . → Isa
+- [part-1.typ] Joh . → John
+- [part-1.typ] Isai . → Isa
+- [part-1.typ] Luk . → Luke
+- [part-1.typ] Thes . → Thess
+- [part-1.typ] . And → and
+- [part-1.typ] Tim . → Timothy
+- [part-1.typ] Psal . → Ps
+- [part-1.typ] Psal . → Psalm
+- [part-1.typ] . And → and
+- [part-1.typ] Chron . → Chr
+- [part-1.typ] Luk . → Luke
+- [part-1.typ] Luk . → Luke
+- [part-1.typ] somuch → so much
+- [part-1.typ] . As → as
+- [part-1.typ] Psal . → Ps
+- [part-1.typ] . And → and
+- [part-1.typ] . And → and
+- [part-1.typ] . And → and
+- [part-1.typ] TIMOTHY EDWARDS . → 
+- [part-1.typ] 5 → 5, 1742
+- [part-1.typ] 1742 → TIMOTHY EDWARDS
+- [part-1.typ] & extraordinary → andextraordinary
+- [part-1.typ] Psal . → Ps
+- [part-1.typ] act . → Acts
+- [part-1.typ] . And chap → and ch
+- [part-1.typ] . To → to
+- [part-1.typ] Cant . → Song
+- [part-1.typ] King . → Kgs
+- [part-1.typ] Psal . → Ps
+- [part-1.typ] Tim . → Timothy
+- [part-1.typ] . And → ;
+- [part-1.typ] . And → ;
+- [part-1.typ] 2 → 1
+- [part-1.typ] to → do
+- [part-2.typ note] & 6 → and6
+- [part-2.typ note] ver → v
+- [part-2.typ note] . And → and
+- [part-2.typ note] ver → v
+- [part-2.typ note] . In → in
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] Math . → Matt
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] . And → and
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] ver → v
+- [part-2.typ] . Preceding → preceding
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] . Speaks → speaks
+- [part-2.typ] . Applies → applies
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] . Speaking → speaking
+- [part-2.typ] Zech . → Zechariah
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] . Shows → shows
+- [part-2.typ] church → church of
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] Hos . → Hosea
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] Ch . → Chapter
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] Kin . → Kgs
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] . And → and
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] . And → and
+- [part-2.typ] Zech . → Zechariah
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] . And → and
+- [part-2.typ] . At → at
+- [part-2.typ] Act . → Acts
+- [part-2.typ] Rev . → Revelation
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] ver → v
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] acknowle ge GOD → acknowlege God
+- [part-2.typ] ver → v
+- [part-2.typ] Rev . → Revelation
+- [part-2.typ] acknowle ge → acknowlege
+- [part-2.typ] Chap . → Chapter
+- [part-2.typ] Chron . → Chr
+- [part-2.typ] Psal . → Ps
+- [part-2.typ] Chron . → Chr
+- [part-2.typ] . To → to
+- [part-2.typ] Act . → Acts
+- [part-2.typ] chap → 
+- [part-2.typ] . And → and
+- [part-2.typ] Psal . → Psalm
+- [part-2.typ] Ver → V
+- [part-2.typ] Psal . → Ps
+- [part-2.typ] ver → v
+- [part-2.typ] ver → v
+- [part-2.typ] ver → v
+- [part-2.typ] Ver . → Verse
+- [part-2.typ] . & → and
+- [part-2.typ] Chap . → Chapter
+- [part-2.typ] Prov . → Proverbs
+- [part-2.typ] . To → to
+- [part-2.typ] Ver . → Verses
+- [part-2.typ] Psal . → Ps
+- [part-2.typ] Chro . → Chr
+- [part-2.typ] King . → Kgs
+- [part-2.typ] Chro . → Chr
+- [part-2.typ] ver → v
+- [part-2.typ] Ver . → Verse
+- [part-2.typ] ver → vv
+- [part-2.typ] ver → v
+- [part-2.typ] Psal . → Ps
+- [part-2.typ] Rev . → Revelation
+- [part-2.typ] Chap . → Chapter
+- [part-2.typ] . And → and
+- [part-2.typ] Chap . → Chapter
+- [part-2.typ] . And → and
+- [part-2.typ] Chap . → Chapter
+- [part-2.typ] . And → and
+- [part-2.typ] Chron . → Chr
+- [part-2.typ] . At → at
+- [part-2.typ] Matth . → Matt
+- [part-2.typ] . Throughout → throughout
+- [part-2.typ] . Throughout → throughout
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] ver → v
+- [part-2.typ] ver → v
+- [part-2.typ] . & → and
+- [part-2.typ] ver → v
+- [part-2.typ] . At → at
+- [part-2.typ] Jud . → Judg
+- [part-3.typ] Isai , → Isa
+- [part-3.typ] Isai . → Isaiah
+- [part-3.typ] ver → v
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] Ver . → Verses
+- [part-3.typ] Chap . → Chapter
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] . At → at
+- [part-3.typ] Isai . → Isaiah
+- [part-3.typ] Mat . → Matt
+- [part-3.typ] Joh . → John
+- [part-3.typ] or → 
+- [part-3.typ] Pe formances → Peformances
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] Joh . → John
+- [part-3.typ] Math . → Matt
+- [part-3.typ] Act . → Acts
+- [part-3.typ] act . → Acts
+- [part-3.typ] Joh . → John
+- [part-3.typ] . & → ,
+- [part-3.typ] Isai . → Isaiah
+- [part-3.typ] . At → at
+- [part-3.typ] ver → vv
+- [part-3.typ] Over - throw → overthrow
+- [part-3.typ] Zech . → Zechariah
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] Isai . → Isaiah
+- [part-3.typ] ver → v
+- [part-3.typ] Jer . → Jeremiah
+- [part-3.typ] Cant . → Song
+- [part-3.typ] . Which → which
+- [part-3.typ] ver → v
+- [part-3.typ] ver → v
+- [part-3.typ] . And → and
+- [part-3.typ] for → with
+- [part-3.typ] Isai . → Isaiah
+- [part-3.typ] . When → when
+- [part-3.typ] Mat . → Matthew
+- [part-4.typ] Isai . → Isa
+- [part-4.typ] Zech . → Zechariah
+- [part-4.typ] Tit . → Titus
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] over - throw → overthrow
+- [part-4.typ] Eph . → Ephesians
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] Isai . → Isa
+- [part-4.typ] Psal . → Psalm
+- [part-4.typ] Ver . → Verses
+- [part-4.typ] Pet . → Peter
+- [part-4.typ] Jam . → James
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] Tim . → Timothy
+- [part-4.typ] . Is → is
+- [part-4.typ] act . → Acts
+- [part-4.typ] Rom . → Romans
+- [part-4.typ] Luk . → Luke
+- [part-4.typ] . & → ;
+- [part-4.typ] found → found by
+- [part-4.typ] Mat . → Matt
+- [part-4.typ] Isa . → Isaiah
+- [part-4.typ] Jam . → Jas
+- [part-4.typ] 11 → 1
+- [part-4.typ] . To → to
+- [part-4.typ] Joh . → John
+- [part-4.typ] mark . → Mark
+- [part-4.typ] he → be
+- [part-4.typ] . & → and
+- [part-4.typ] . To → to
+- [part-4.typ] but → 
+- [part-4.typ] Rom . → Romans
+- [part-4.typ] . Mentions → mentions
+- [part-4.typ] insomuch → inso much
+- [part-4.typ] act . → Acts
+- [part-4.typ] Isa . → Isaiah
+- [part-4.typ] & rottenness → androttenness
+- [part-4.typ] Jam . → Jas
+- [part-4.typ] Tit . → Titus
+- [part-4.typ] Tim . → Timothy
+- [part-4.typ] Thes . → Thess
+- [part-4.typ] Chron . → Chr
+- [part-4.typ] Mat . → Matthew
+- [part-4.typ] streets & → streetsand
+- [part-4.typ] Isa . → Isaiah
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] Psal . → Ps
+- [part-5.typ] Isai . → Isa
+- [part-5.typ] Isai . → Isa
+- [part-5.typ] Psal . → Ps
+- [part-5.typ] Psal . → Ps
+- [part-5.typ] Psal . → Ps
+- [part-5.typ] . And Matth . → and Matt
+- [part-5.typ] Philip . → Phil
+- [part-5.typ] Eccles . → Eccl
+- [part-5.typ] Isa . → Isaiah
+- [part-5.typ] . And chap → and ch
+- [part-5.typ] . At → at
+- [part-5.typ] . And → and
+- [part-5.typ] Psal . → Ps
+- [part-5.typ] . And → ;
+- [part-5.typ] . And → ;
+- [part-5.typ] . And → ;
+- [part-5.typ] . And → ;
+- [part-5.typ] . And → ;
+- [part-5.typ] . And → and
+- [part-5.typ] Joh . → John
+- [part-5.typ] Isa . → Isaiah
+- [part-5.typ] . Of → of
+- [part-5.typ] Isai . → Isaiah
+- [part-5.typ] . The → the
+- [part-5.typ] Cor . → Corinthians
+- [part-5.typ] . Says → says
+- [part-5.typ] Luk . → Luke
+- [part-5.typ] Matth . → Matt
+- [part-5.typ] . At → at
+- [part-5.typ] Deut . → Deuteronomy
+- [part-5.typ] . But → but
+- [part-5.typ] Jer . → Jeremiah
+- [part-5.typ] cold & heartless → coldandheartless
+- [part-5.typ] & only → andonly
+- [part-5.typ] i → 
+- [part-5.typ] Sam . → Samuel
+- [part-5.typ] continuance & increase → continuanceandincrease
+- [part-5.typ] & greater → andgreater
+- [part-5.typ] Ezek . → Ezekiel
+- [part-5.typ] grace & supplication → graceandsupplication
+- [part-5.typ] Isa . → Isaiah
+- [part-5.typ] act . → Acts
+- [part-5.typ] Luk . → Luke
+- [part-5.typ] Matth . → Matt
+- [part-5.typ] . At → at
+- [part-5.typ] & 6 → and6
+- [part-5.typ] & frequently → andfrequently
+- [part-5.typ] Mat . → Matt
+- [part-5.typ] Isa . → Isaiah
+- [part-5.typ] . And → and
+- [part-5.typ] . And → and
+- [part-5.typ] . Ten → ten
+- [part-5.typ] . Seven → seven
+- [part-5.typ] . Four → four
+- [part-5.typ] ver → v
+- [part-5.typ] Mat . → Matt
+- [part-5.typ] Jam . → James
+- [part-5.typ] . From → from
+- [part-5.typ] 2d → 
+- [part-5.typ] chap → 2
+- [part-5.typ] ver → 
+- [part-5.typ] Luk . → Luke
+- [part-5.typ] . The → the
+- [part-5.typ] Ver . → Verses
+- [part-5.typ] . 7th v . → :7,
+- [part-5.typ] Rear - ward → rearward
+- [part-5.typ] Psal . → Psalm
+- [part-5.typ] Joh . → John
+- [part-5.typ] Gen . → Genesis
+- [part-5.typ] . And → and
+- [part-5.typ] Luk . → Luke
+- [part-5.typ] Mat . → Matt
+- [part-5.typ] Act . → Acts
+- [part-5.typ] . At → at
+- [part-5.typ] Isai . → Isa
+
+## punctuation
+
+- [preface.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] & → and
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → n
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → n
+- [part-1.typ] . → :
+- [part-1.typ] & → and
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] & → and
+- [part-1.typ] . → ,
+- [part-1.typ] . → ,
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] - → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] - → 
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → 
+- [part-1.typ] . → us
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → us
+- [part-1.typ] . → :
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] . → :
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] — → 
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] - → 
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] — → 
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] - → 
+- [part-1.typ] & → and
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-2.typ note] . → :
+- [part-2.typ note] & → and
+- [part-2.typ note] & → and
+- [part-2.typ note] . → 
+- [part-2.typ note] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] - → 
+- [part-2.typ] - → 
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → ,
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → ah
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] - → 
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] , → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] - → 
+- [part-2.typ] & → and
+- [part-3.typ] - → 
+- [part-3.typ] - → 
+- [part-3.typ] - → 
+- [part-3.typ] - → 
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] - → 
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] - → 
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] - → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] - → 
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] - → 
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → ,
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] - → 
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] - → 
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] , → , with
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → ,
+- [part-5.typ] , → /
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] - → 
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] - → 
+- [part-5.typ] - → 
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → 
+- [part-5.typ] & → and
+- [part-5.typ] . → t
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → n
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → ,
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] - → 
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] & → ,
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] - → 
+
+## case
+
+- GOD → God (×822)
+- CHRIST → Christ (×190)
+- LORD → Lord (×26)
+- JESUS → Jesus (×24)
+- And → and (×23)
+- King → king (×18)
+- holy → Holy (×17)
+- Lay → lay (×11)
+- Of → of (×11)
+- New → new (×6)
+- SPIRIT → Spirit (×5)
+- A → a (×4)
+- Co → co (×4)
+- Which → which (×4)
+- As → as (×3)
+- Lamb → lamb (×3)
+- SAVIOR → Savior (×3)
+- Are → are (×2)
+- I → i (×2)
+- JEHOVAH → Jehovah (×2)
+- Palm → palm (×2)
+- Re → re (×2)
+- Stiff → stiff (×2)
+- That → that (×2)
+- The → the (×2)
+- To → to (×2)
+- With → with (×2)
+- An → an
+- By → by
+- COMFORTER → Comforter
+- Earthly → earthly
+- Free → free
+- Hard → hard
+- He → he
+- In → in
+- Lift → lift
+- Long → long
+- Mocking → mocking
+- Moth → moth
+- Much → much
+- My → my
+- Perhaps → perhaps
+- Pre → pre
+- Public → public
+- Spitting → spitting
+- Their → their
+- Throughout → throughout
+- When → when
+- Who → who
+- mark → Mark
+
+## spelling
+
+- 'em → ’em (×144)
+- 'tis → ’tis (×108)
+- 'Tis → ’Tis (×58)
+- 'till → ’till (×40)
+- chap → ch (×12)
+- it's → its (×6)
+- v → vv (×4)
+- Psal → Ps (×2)
+- tho'ts → thoughts (×2)
+- 'Till → ’Till
+- 'waked → waked
+- Isai → Isa
+- Joshua → Josh
+- bring → brings
+- fathers → teachers
+- habitual → habitable
+- opposes → oppresses
+- pouring → powering
+- prescribed → subscribed
+- set → sit
+- tend → tends
+- ths → the
+- treasure → treasuring
+- weak'ned → weakened
+- women → woman
+- work → works
+
