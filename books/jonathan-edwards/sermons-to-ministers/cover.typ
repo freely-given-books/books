@@ -103,10 +103,10 @@
   label: copper,
   paper: rgb("#16363A"),
   epigraph: [
-    They should exercise a meek and condescending spirit to the mean and weak
-    and poor, and should as it were wash the feet of Christ's disciples;
-    considering how Christ condescended to them … and abased himself to wash
-    their feet.
+    Ministers should be animated in this work by a great love to the souls of
+    men … They should exercise a meek and condescending spirit to the mean and
+    weak and poor, and should as it were wash the feet of Christ's disciples;
+    considering how Christ condescended to them.
   ],
   epigraph-source: [Christ the Great Example of Gospel Ministers],
 )
