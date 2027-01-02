@@ -78,6 +78,11 @@ BSB unless listed. Quote only what Edwards quotes; he often stops short.
 | Ps 18:25 | “To the merciful You show Yourself merciful”; v. 26 “to the crooked You show Yourself crooked” | like for like is his proof (BSB: faithful; shrewd) |
 | Rom 12:16 | “condescend to men of low estate” → “associate with the lowly”; “Mind not high things” → “Do not set your⁺ minds on high things” | humility *stoops*; (BSB: enjoy the company of; Do not be proud) |
 | Titus 2:14 | “… to redeem us from all iniquity and to purify for Himself a special people, zealous for good works.” | *iniquity* as 13:6, *good works* = practice |
+| 1 John 3:18 | “let us love not in word and speech, but in deed and truth” | his *deeds* of love (BSB: in action) |
+| Eph 4:12 | “to perfect the saints for works of ministry” | *perfect*, Lecture XV (BSB: equip) |
+| Eccl 7:9 | “anger rests in the bosom of fools” | anger that *rests* (BSB: settles in the lap of a fool) |
+| Ps 141:5 | “Let the righteous man strike me; it shall be a kindness” | *a kindness*, as he takes it up |
+| Dan 10:11 | “a man greatly beloved” | the degrees of love, Lectures II and XVI (BSB: highly precious) |
 
 ## Headings
 
@@ -151,7 +156,12 @@ BSB unless listed. Quote only what Edwards quotes; he often stops short.
 | I would (show, notice) | I wish to (show, notice) |
 | proper, properly | true, strictly; by sense |
 | love to (God, men) | kept, as in the Sermons to Ministers |
-| temporal (good things) | earthly |
+| temporal (good, interests, sufferings) | earthly |
+| impotence | powerlessness |
+| virtually (worshiped) | in effect |
+| romance (a story) | novel |
+| well-doing | doing good |
+| subjects (of love; beside its objects) | kept: he explains it himself, "the hearts in which it dwells" (Lecture XVI) |
 | external | outward |
 | becoming | fitting |
 | immediate | direct |
