@@ -1,0 +1,1044 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| spacing | 602 |
+| emendation | 573 |
+| punctuation | 402 |
+| level | 335 |
+| spelling | 147 |
+| case | 15 |
+| italic | 4 |
+
+## emendation
+
+- [lecture-01.typ] Corinthians → Cor
+- [lecture-01.typ] xiii → 13
+- [lecture-01.typ] viii → 8
+- [lecture-01.typ] xv → 15
+- [lecture-01.typ] . I . → 1:
+- [lecture-01.typ] . Ii . → 2:
+- [lecture-01.typ] . v . → 5:
+- [lecture-01.typ] , xiv . → 4:
+- [lecture-01.typ] iii → 3
+- [lecture-01.typ] . Iv . → 4:
+- [lecture-01.typ] . Xiii . → 13:
+- [lecture-01.typ] Ephesians → Eph
+- [lecture-01.typ] iv → 4
+- [lecture-01.typ] xi → 2
+- [lecture-01.typ] . Ii . → 2:
+- [lecture-01.typ] x → 10
+- [lecture-01.typ] x → 10
+- [lecture-01.typ] xxiv → 24
+- [lecture-01.typ] xiii → 13
+- [lecture-01.typ] , i . → 1:
+- [lecture-01.typ] xxii → 22
+- [lecture-01.typ] xxii → 22
+- [lecture-01.typ] xiii → 13
+- [lecture-01.typ] v → 5
+- [lecture-01.typ] ii → 2
+- [lecture-01.typ] Galatians → Gal
+- [lecture-01.typ] v → 5
+- [lecture-01.typ] v → 5
+- [lecture-01.typ] v → 5
+- [lecture-01.typ] xvi → 16
+- [lecture-01.typ] ii → 2
+- [lecture-01.typ] v → 5
+- [lecture-01.typ] Revelations → Rev
+- [lecture-01.typ] xv → 15
+- [lecture-01.typ] iii → 3
+- [lecture-01.typ] ix → 9
+- [lecture-01.typ] xvii → 17
+- [lecture-01.typ] XV → 15
+- [lecture-01.typ] v → 5
+- [lecture-01.typ] . Iv . → 4:
+- [lecture-01.typ] Cant . Ii . → Song
+- [lecture-01.typ] 2 → 2:3
+- [lecture-01.typ] . Iii . → 3:
+- [lecture-01.typ] And → ,
+- [lecture-01.typ] iii → 3
+- [lecture-01.typ] v → 5
+- [lecture-02.typ] . Xiii . → 13:
+- [lecture-02.typ] Num . Xi . → Numbers 11:
+- [lecture-02.typ] . Vii . → 7:
+- [lecture-02.typ] . Ii . → 2:
+- [lecture-02.typ] . v . → 5:
+- [lecture-02.typ] . Vi . → 6:
+- [lecture-02.typ] . Xxi . → 21:
+- [lecture-02.typ] . Ii . → 2:
+- [lecture-02.typ] ii → 2
+- [lecture-02.typ] Matt . Xvi . → Mark 16:
+- [lecture-02.typ] Psal . Cvi . → Ps 106:
+- [lecture-02.typ] . Xi . → 11:
+- [lecture-02.typ] . Xix . → 19:
+- [lecture-02.typ] xxii → 22
+- [lecture-02.typ] xiv → 14
+- [lecture-02.typ] . I . → 1:
+- [lecture-02.typ] . Ix . → 9:
+- [lecture-02.typ] x → 10
+- [lecture-02.typ] ex traordinary → extraordinary
+- [lecture-02.typ] xiv → 14
+- [lecture-02.typ] . Ii . → 2:
+- [lecture-02.typ] . Ii . → 2:
+- [lecture-02.typ] Matt . X . → Matthew 10:
+- [lecture-02.typ] Psal . Xv . → Ps 15:
+- [lecture-02.typ] xvii → 17
+- [lecture-02.typ] cxix . Throughout → 119 throughout
+- [lecture-02.typ] . Vii . → 7:
+- [lecture-02.typ] x → 10
+- [lecture-02.typ] . Iv . → 4:
+- [lecture-02.typ] Cor . Viii . → Corinthians 8:
+- [lecture-02.typ] Heb . Vi . → Hebrews 6:
+- [lecture-02.typ] Matt . Xiii . → Matthew 13:
+- [lecture-02.typ] xi → 11
+- [lecture-02.typ] . Xii , → 12:
+- [lecture-02.typ] . Xii . → 12:
+- [lecture-02.typ] . Xxii . → 22:
+- [lecture-03.typ] . Xiii . → 13:
+- [lecture-03.typ] iv → 4
+- [lecture-03.typ] xviii → 18
+- [lecture-03.typ] Psalm → Ps
+- [lecture-03.typ] l → 50
+- [lecture-03.typ] Chronicles → Chr
+- [lecture-03.typ] xxix → 29
+- [lecture-03.typ] i → 1
+- [lecture-03.typ] . Lxxviii . → 78:
+- [lecture-03.typ] i → 1
+- [lecture-03.typ] ii → 2
+- [lecture-04.typ] Corinthians → Cor
+- [lecture-04.typ] xiii → 13
+- [lecture-04.typ] Galatians , v . → Gal 5:
+- [lecture-04.typ] Ephesians → Eph
+- [lecture-04.typ] iv → 4
+- [lecture-04.typ] Colosians → Col
+- [lecture-04.typ] iii → 3
+- [lecture-04.typ] v → 5
+- [lecture-04.typ] . Cxl . → 140:
+- [lecture-04.typ] iii → 3
+- [lecture-04.typ] v → 5
+- [lecture-04.typ] xxi → 21
+- [lecture-04.typ] Corinthians → Cor
+- [lecture-04.typ] vi → 6
+- [lecture-04.typ] xxxiv → 34
+- [lecture-04.typ] ii → 2
+- [lecture-04.typ] i → 1
+- [lecture-04.typ] Ephesians → Eph
+- [lecture-04.typ] iv → 4
+- [lecture-04.typ] xvi → 16
+- [lecture-04.typ] viii → 8
+- [lecture-04.typ] iii → 3
+- [lecture-04.typ] xix → 19
+- [lecture-04.typ] Ephesians → Eph
+- [lecture-04.typ] iv → 4
+- [lecture-04.typ] x → 10
+- [lecture-04.typ] x → 10
+- [lecture-04.typ] x → 10
+- [lecture-04.typ] vii → 7
+- [lecture-04.typ] viii → 8
+- [lecture-04.typ] x → 10
+- [lecture-04.typ] x → 10
+- [lecture-04.typ] ix → 9
+- [lecture-04.typ] Psalm → Ps
+- [lecture-04.typ] xli → 41
+- [lecture-04.typ] v → 5
+- [lecture-04.typ] Thessalonians → Thess
+- [lecture-04.typ] iii → 3
+- [lecture-04.typ] x → 10
+- [lecture-04.typ] tur moil → turmoil
+- [lecture-04.typ] xvi → 16
+- [lecture-04.typ] iii → 3
+- [lecture-04.typ] xiii → 13
+- [lecture-04.typ] xxix → 29
+- [lecture-04.typ] xix → 19
+- [lecture-04.typ] xiv → 14
+- [lecture-04.typ] Ecclesiastes → Eccl
+- [lecture-04.typ] vii → 7
+- [lecture-04.typ] xiv → 14
+- [lecture-04.typ] xx → 20
+- [lecture-04.typ] vii → 7
+- [lecture-04.typ] iv → 4
+- [lecture-04.typ] Psalm → Ps
+- [lecture-04.typ] xviii → 18
+- [lecture-04.typ] vii → 7
+- [lecture-04.typ] vi → 6
+- [lecture-04.typ] xii → 12
+- [lecture-05.typ] Corinthians → Cor
+- [lecture-05.typ] xiii → 13
+- [lecture-05.typ] xii → 12
+- [lecture-05.typ] xxv → 25
+- [lecture-05.typ] vi → 6
+- [lecture-05.typ] . Ii . → 2:
+- [lecture-05.typ] vi → 6
+- [lecture-05.typ] Galatians → Gal
+- [lecture-05.typ] vi → 6
+- [lecture-05.typ] iii → 3
+- [lecture-05.typ] x → 10
+- [lecture-05.typ] v → 5
+- [lecture-05.typ] v → 5
+- [lecture-05.typ] xii → 12
+- [lecture-05.typ] Thessalonians → Thess
+- [lecture-05.typ] v → 5
+- [lecture-05.typ] iii → 3
+- [lecture-05.typ] vi → 6
+- [lecture-05.typ] vi → 6
+- [lecture-05.typ] xiv → 14
+- [lecture-05.typ] iv → 4
+- [lecture-05.typ] Corinthians → Cor
+- [lecture-05.typ] ix → 9
+- [lecture-05.typ] xii → 12
+- [lecture-05.typ] Deuteronomy → Deut
+- [lecture-05.typ] xv → 15
+- [lecture-05.typ] Corinthians → Cor
+- [lecture-05.typ] ix → 9
+- [lecture-05.typ] Deuteronomy → Deut
+- [lecture-05.typ] xv → 15
+- [lecture-05.typ] xi → 11
+- [lecture-05.typ] Corinthians → Cor
+- [lecture-05.typ] ix → 9
+- [lecture-05.typ] ii → 2
+- [lecture-05.typ] iii → 3
+- [lecture-05.typ] ii → 2
+- [lecture-05.typ] xii → 12
+- [lecture-05.typ] xxii → 22
+- [lecture-05.typ] Corinthians → Cor
+- [lecture-05.typ] viii → 8
+- [lecture-05.typ] i → 1
+- [lecture-05.typ] Psalm → Ps
+- [lecture-05.typ] xviii → 18
+- [lecture-05.typ] xx → 20
+- [lecture-05.typ] Ecclesiastes → Eccl
+- [lecture-05.typ] xi → 11
+- [lecture-05.typ] xix → 19
+- [lecture-05.typ] vi → 6
+- [lecture-05.typ] xi → 11
+- [lecture-05.typ] xxxii → 32
+- [lecture-05.typ] xxviii → 28
+- [lecture-05.typ] Corinthians → Cor
+- [lecture-05.typ] ix → 9
+- [lecture-05.typ] that → 
+- [lecture-05.typ] x → 10
+- [lecture-05.typ] Psalm → Ps
+- [lecture-05.typ] xli → 41
+- [lecture-05.typ] xii → 12
+- [lecture-05.typ] xiv → 14
+- [lecture-05.typ] Psalm cxii . → Ps 112
+- [lecture-05.typ] xxv → 25
+- [lecture-06.typ] . Xiii . → 13:
+- [lecture-06.typ] xi → 11
+- [lecture-06.typ] xxvii → 37
+- [lecture-06.typ] v → 5
+- [lecture-06.typ] v → 5
+- [lecture-06.typ] xxxvii → 37
+- [lecture-06.typ] xxxvii → 37
+- [lecture-06.typ] xvi → 16
+- [lecture-06.typ] Philippians → Phil
+- [lecture-06.typ] iv → 4
+- [lecture-06.typ] xii → 12
+- [lecture-06.typ] 10 → 15
+- [lecture-06.typ] xiii → 13
+- [lecture-06.typ] Corinthians → Cor
+- [lecture-06.typ] iii → 3
+- [lecture-06.typ] Corinthians → Cor
+- [lecture-06.typ] xii → 12
+- [lecture-06.typ] Galatians → Gal
+- [lecture-06.typ] v → 5
+- [lecture-06.typ] vi → 6
+- [lecture-06.typ] iii → 3
+- [lecture-06.typ] iii → 3
+- [lecture-06.typ] v → 5
+- [lecture-06.typ] ii → 2
+- [lecture-06.typ] And → ,
+- [lecture-06.typ] vi → 6
+- [lecture-06.typ] xiv → 14
+- [lecture-06.typ] xiii → 13
+- [lecture-06.typ] xvii → 17
+- [lecture-06.typ] iii → 3
+- [lecture-06.typ] xiv → 14
+- [lecture-06.typ] iv → 4
+- [lecture-06.typ] iv → 4
+- [lecture-07.typ] Corinthians → Cor
+- [lecture-07.typ] xiii → 13
+- [lecture-07.typ] Psalm → Ps
+- [lecture-07.typ] cxiii → 113
+- [lecture-07.typ] xii → 12
+- [lecture-07.typ] xviii → 18
+- [lecture-07.typ] . Is → is
+- [lecture-07.typ] vi → 6
+- [lecture-07.typ] xlii → 42
+- [lecture-07.typ] Psalm → Ps
+- [lecture-07.typ] li → 51
+- [lecture-07.typ] lvii → 57
+- [lecture-07.typ] v → 5
+- [lecture-07.typ] xv . → 
+- [lecture-07.typ] iv → 4
+- [lecture-07.typ] xxxii → 32
+- [lecture-07.typ] vii → 7
+- [lecture-07.typ] Psalm → Ps
+- [lecture-07.typ] cxv → 115
+- [lecture-07.typ] xiii → 13
+- [lecture-07.typ] Jeremiah → Jer
+- [lecture-07.typ] xlv → 45
+- [lecture-07.typ] xii → 12
+- [lecture-07.typ] xxiii → 23
+- [lecture-07.typ] Philippians → Phil
+- [lecture-07.typ] ii → 2
+- [lecture-07.typ] Ephesians → Eph
+- [lecture-07.typ] iii → 3
+- [lecture-07.typ] xii → 12
+- [lecture-07.typ] ii → 2
+- [lecture-07.typ] xii → 12
+- [lecture-07.typ] Corinthians → Cor
+- [lecture-07.typ] vi → 6
+- [lecture-07.typ] v → 5
+- [lecture-07.typ] xiii → 13
+- [lecture-07.typ] iii → 3
+- [lecture-07.typ] v → 5
+- [lecture-07.typ] Psalm → Ps
+- [lecture-07.typ] clxi → 141
+- [lecture-07.typ] vii → 7
+- [lecture-07.typ] Philippians → Phil
+- [lecture-07.typ] ii → 2
+- [lecture-07.typ] x → 10
+- [lecture-07.typ] xiii . → 
+- [lecture-07.typ] xx → 20
+- [lecture-07.typ] xii → 12
+- [lecture-07.typ] iii → 3
+- [lecture-07.typ] Habakkuk → Hab
+- [lecture-07.typ] ii → 2
+- [lecture-07.typ] iv → 4
+- [lecture-07.typ] iii → 3
+- [lecture-07.typ] xvi → 16
+- [lecture-07.typ] vi → 6
+- [lecture-07.typ] xxix → 29
+- [lecture-07.typ] xxii → 22
+- [lecture-07.typ] xxiii → 23
+- [lecture-08.typ] . Xiii . → 13:
+- [lecture-08.typ] ii → 2
+- [lecture-08.typ] xix → 19
+- [lecture-08.typ] ii → 2
+- [lecture-08.typ] iii → 3
+- [lecture-08.typ] Philippians → Phil
+- [lecture-08.typ] ii → 2
+- [lecture-08.typ] xii → 12
+- [lecture-08.typ] Ephesians → Eph
+- [lecture-08.typ] vi → 6
+- [lecture-08.typ] Corinthians → Cor
+- [lecture-08.typ] x → 10
+- [lecture-08.typ] Philippians → Phil
+- [lecture-08.typ] ii → 2
+- [lecture-08.typ] Corinthians → Cor
+- [lecture-08.typ] x → 10
+- [lecture-08.typ] Corinthians → Cor
+- [lecture-08.typ] x → 10
+- [lecture-08.typ] xv → 15
+- [lecture-08.typ] Colossians → Col
+- [lecture-08.typ] iii → 3
+- [lecture-08.typ] 2 → 12
+- [lecture-08.typ] iii → 3
+- [lecture-08.typ] Psalm → Ps
+- [lecture-08.typ] xxxvii → 37
+- [lecture-08.typ] xiii → 13
+- [lecture-08.typ] Galatians → Gal
+- [lecture-08.typ] vi → 6
+- [lecture-08.typ] Jeremiah → Jer
+- [lecture-08.typ] xxix → 29
+- [lecture-08.typ] vii → 7
+- [lecture-08.typ] vi → 6
+- [lecture-08.typ] xiv → 4
+- [lecture-08.typ] ix → 9
+- [lecture-08.typ] xxxii → 32
+- [lecture-08.typ] Corinthians → Cor
+- [lecture-08.typ] ix → 9
+- [lecture-08.typ] xiii → 13
+- [lecture-08.typ] xxi → 21
+- [lecture-08.typ] iii → 3
+- [lecture-08.typ] of → or
+- [lecture-08.typ] xii → 12
+- [lecture-08.typ] Leviticus → Lev
+- [lecture-08.typ] xix → 19
+- [lecture-08.typ] xxii → 22
+- [lecture-08.typ] xiii → 13
+- [lecture-08.typ] Leviticus → Lev
+- [lecture-08.typ] xix → 19
+- [lecture-08.typ] re . Spect → respect
+- [lecture-08.typ] xv → 15
+- [lecture-08.typ] v → 5
+- [lecture-08.typ] Matt . Xxv . → Matthew 25:
+- [lecture-08.typ] . Vi . → 6:
+- [lecture-08.typ] i → 1
+- [lecture-08.typ] . Xii . → 12:
+- [lecture-08.typ] . Xii . → 12:
+- [lecture-08.typ] . Xix . → 19:
+- [lecture-08.typ] . Iii . → 3:
+- [lecture-09.typ] Corinthians → Cor
+- [lecture-09.typ] xiii → 13
+- [lecture-09.typ] iv → 4
+- [lecture-09.typ] . v . → 5:
+- [lecture-09.typ] . Xii . → 12:
+- [lecture-09.typ] Leviticus → Lev
+- [lecture-09.typ] xix → 19
+- [lecture-09.typ] xii → 12
+- [lecture-09.typ] iv → 4
+- [lecture-09.typ] iii → 3
+- [lecture-09.typ] . v . → 5:
+- [lecture-09.typ] i → 1
+- [lecture-09.typ] Ecc . Vii . → Eccl 7:
+- [lecture-09.typ] . Iv . → 4:
+- [lecture-09.typ] . v . → 5:
+- [lecture-09.typ] ii → 2
+- [lecture-09.typ] xxii → 22
+- [lecture-09.typ] xxix → 29
+- [lecture-10.typ] . Xiii . → 13:
+- [lecture-10.typ] vi → 6
+- [lecture-10.typ] Psalm → Ps
+- [lecture-10.typ] xv → 15
+- [lecture-10.typ] xvii → 17
+- [lecture-10.typ] us → as
+- [lecture-10.typ] xviii → 18
+- [lecture-10.typ] . Ii . → 2:
+- [lecture-10.typ] iv → 4
+- [lecture-10.typ] xiv → 14
+- [lecture-10.typ] Psalm → Ps
+- [lecture-10.typ] l → 50
+- [lecture-10.typ] iii → 3
+- [lecture-10.typ] ii → 2
+- [lecture-10.typ] Psalm → Ps
+- [lecture-10.typ] xv → 15
+- [lecture-10.typ] i → 1
+- [lecture-10.typ] Corinthians → Cor
+- [lecture-10.typ] iv → 4
+- [lecture-10.typ] ii → 2
+- [lecture-11.typ] Corinthians → Cor
+- [lecture-11.typ] xiii → 13
+- [lecture-11.typ] Ephesians → Eph
+- [lecture-11.typ] ii → 2
+- [lecture-11.typ] Ephesians → Eph
+- [lecture-11.typ] i → 1
+- [lecture-11.typ] xv → 15
+- [lecture-11.typ] xvii → 17
+- [lecture-11.typ] Colossians → Col
+- [lecture-11.typ] i → 1
+- [lecture-11.typ] . I . → 1:
+- [lecture-11.typ] ii → 2
+- [lecture-11.typ] 1 → 2
+- [lecture-11.typ] Corinthians → Cor
+- [lecture-11.typ] v → 5
+- [lecture-11.typ] ix → 9
+- [lecture-11.typ] 15 → 14
+- [lecture-11.typ] i → 1
+- [lecture-11.typ] Ephesians → Eph
+- [lecture-11.typ] ii → 2
+- [lecture-11.typ] Thes . Iv . → Thess 4:
+- [lecture-11.typ] i → 1
+- [lecture-11.typ] v → 5
+- [lecture-11.typ] Psalm → Ps
+- [lecture-11.typ] xiv → 14
+- [lecture-11.typ] Jeremiah → Jer
+- [lecture-11.typ] xxii → 22
+- [lecture-11.typ] ii → 2
+- [lecture-11.typ] And → ,
+- [lecture-11.typ] . Xvii . → 17:
+- [lecture-11.typ] iii → 3
+- [lecture-11.typ] Galatians → Gal
+- [lecture-11.typ] v → 5
+- [lecture-11.typ] ii → 2
+- [lecture-11.typ] with → will
+- [lecture-11.typ] xxviii → 28
+- [lecture-11.typ] xlii → 42
+- [lecture-11.typ] viii → 8
+- [lecture-11.typ] xxxi → 31
+- [lecture-11.typ] i → 1
+- [lecture-11.typ] iii → 3
+- [lecture-11.typ] ii → 2
+- [lecture-11.typ] xiii → 13
+- [lecture-11.typ] iii → 3
+- [lecture-11.typ] vii → 7
+- [lecture-11.typ] xiv → 14
+- [lecture-11.typ] xiv → 14
+- [lecture-11.typ] Ephesians → Eph
+- [lecture-11.typ] v → 5
+- [lecture-11.typ] Corinthians → Cor
+- [lecture-11.typ] vi → 6
+- [lecture-11.typ] Galatians → Gal
+- [lecture-11.typ] v → 5
+- [lecture-11.typ] viii → 8
+- [lecture-11.typ] xxxix → 39
+- [lecture-12.typ] . Xiii . → 13:
+- [lecture-12.typ] Cor . v , → Corinthians 5:
+- [lecture-12.typ] Rom . v . → Romans 5:
+- [lecture-12.typ] . Viii . → 8:
+- [lecture-12.typ] xiv → 14
+- [lecture-12.typ] . Xii . → 12:
+- [lecture-12.typ] x → 10
+- [lecture-12.typ] Philippians → Phil
+- [lecture-12.typ] iii → 3
+- [lecture-12.typ] . Vi . → 6:
+- [lecture-12.typ] xi → 11
+- [lecture-12.typ] . X . → 10:
+- [lecture-12.typ] xiv → 14
+- [lecture-12.typ] xi → 11
+- [lecture-12.typ] ii → 2
+- [lecture-12.typ] xii → 12
+- [lecture-12.typ] viii → 8
+- [lecture-12.typ] . Iv . → 4:
+- [lecture-12.typ] . Xi . → 11:
+- [lecture-12.typ] xiv → 14
+- [lecture-12.typ] xiv → 14
+- [lecture-12.typ] . Xvi . → 16:
+- [lecture-12.typ] . X . → 10:
+- [lecture-12.typ] ii → 2
+- [lecture-12.typ] . Xiv . → 14:
+- [lecture-12.typ] . Viii . → 8:
+- [lecture-12.typ] xv → 15
+- [lecture-12.typ] v → 5
+- [lecture-12.typ] i → 1
+- [lecture-12.typ] . Iv . → 4:
+- [lecture-12.typ] xiii → 13
+- [lecture-12.typ] Jeremiah → Jer
+- [lecture-12.typ] xii → 12
+- [lecture-12.typ] . v . → 5:
+- [lecture-12.typ] vi → 6
+- [lecture-12.typ] Philippians → Phil
+- [lecture-12.typ] i → 1
+- [lecture-12.typ] i → 1
+- [lecture-12.typ] . Iii . → 3:
+- [lecture-12.typ] . Xix . → 19:
+- [lecture-12.typ] Thes . I . → Thess 1:
+- [lecture-12.typ] ii → 2
+- [lecture-12.typ] viii → 8
+- [lecture-12.typ] . Ii . → 2:
+- [lecture-12.typ] iii → 3
+- [lecture-12.typ] Psalm → Ps
+- [lecture-12.typ] xliv → 44
+- [lecture-12.typ] Psalm → Ps
+- [lecture-12.typ] cxix → 119
+- [lecture-12.typ] . Xxvi . → 26:
+- [lecture-12.typ] iii . → 3
+- [lecture-12.typ] vi → 6
+- [lecture-12.typ] . Xii . → 12:
+- [lecture-13.typ] . Xiii . → 13:
+- [lecture-13.typ] Psalm → Ps
+- [lecture-13.typ] cxlvii → 147
+- [lecture-13.typ] iv → 4
+- [lecture-13.typ] v → 5
+- [lecture-13.typ] . Viii . → 8:
+- [lecture-13.typ] iv → 4
+- [lecture-13.typ] . v . → 5:
+- [lecture-13.typ] Galatians → Gal
+- [lecture-13.typ] v → 5
+- [lecture-13.typ] ii → 2
+- [lecture-13.typ] . Xii . → 12:
+- [lecture-13.typ] Psalm → Ps
+- [lecture-13.typ] ix → 9
+- [lecture-13.typ] iii → 3
+- [lecture-13.typ] iv → 4
+- [lecture-13.typ] ii → 2
+- [lecture-13.typ] . v . → 5:
+- [lecture-13.typ] i → 1
+- [lecture-13.typ] Colos . Iii . → Col 3:
+- [lecture-13.typ] Cor . Iii . → Corinthians 3:
+- [lecture-13.typ] Thes . v . → Thessalonians 5:
+- [lecture-13.typ] vii → 7
+- [lecture-14.typ] . Xiii . → 13:
+- [lecture-14.typ] . I . → 1:
+- [lecture-14.typ] Psalm → Ps
+- [lecture-14.typ] xxxvii → 37
+- [lecture-14.typ] . Xxxii . → 32:
+- [lecture-14.typ] . Xviii . → 18:
+- [lecture-14.typ] xiv → 4
+- [lecture-14.typ] vi → 6
+- [lecture-14.typ] x → 10
+- [lecture-14.typ] 27 → 28
+- [lecture-14.typ] . Viii . → 8:
+- [lecture-14.typ] . I . → 1:
+- [lecture-14.typ] . I . → 1:
+- [lecture-14.typ] . Ii . → 2:
+- [lecture-14.typ] . Ii . → 2:
+- [lecture-14.typ] . Ii . → 2:
+- [lecture-14.typ] . I . → 1:
+- [lecture-14.typ] . Vi . → 6:
+- [lecture-14.typ] . v . → 5:
+- [lecture-15.typ] . Xiii . → 13:
+- [lecture-15.typ] ii → 2
+- [lecture-15.typ] xiv → 14
+- [lecture-15.typ] . Iii . → 3:
+- [lecture-15.typ] viii → 8
+- [lecture-16.typ] . Xxi . → 21:
+- [lecture-16.typ] chil dren → children
+- [lecture-16.typ] per fectly → perfectly
+- [lecture-16.typ] . Ix . 23 → 10:11
+- [lecture-16.typ] . Iv . → 4:
+- [lecture-16.typ] xix → 19
+- [lecture-16.typ] xxxvii → 37
+- [lecture-16.typ] . Viii . → 8:
+- [lecture-16.typ] Matt . Xviii . → Matthew 18:
+- [lecture-16.typ] . Viii . → 8:
+- [lecture-16.typ] . Xxi . → 21:
+- [lecture-16.typ] . Iv . → 4:
+- [lecture-16.typ] . Xxi . → 21:
+- [lecture-16.typ] . I . → 1:
+- [lecture-16.typ] . Xxii . → 22:
+- [lecture-16.typ] . Iii . → 3:
+- [lecture-16.typ] . Xxii . → 22:
+- [lecture-16.typ] . I . → 1:
+- [lecture-16.typ] i → 1
+- [lecture-16.typ] viii → 8
+- [lecture-16.typ] . Ii . → 2:
+- [lecture-16.typ] . Xxii . → 22:
+
+## punctuation
+
+- [lecture-01.typ] . → :
+- [lecture-01.typ] - → –
+- [lecture-01.typ] . → 
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → 
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] - → –
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] - → –
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] - → –
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-01.typ] - → –
+- [lecture-01.typ] . → .”
+- [lecture-01.typ] . → :
+- [lecture-01.typ] . → :
+- [lecture-02.typ] . → 
+- [lecture-02.typ] . → 
+- [lecture-02.typ] . → :
+- [lecture-02.typ] , → 
+- [lecture-02.typ] . → :
+- [lecture-02.typ] . → :
+- [lecture-02.typ] . → . 2
+- [lecture-02.typ] , → 
+- [lecture-02.typ] . → :
+- [lecture-02.typ] . → :
+- [lecture-02.typ] - → –
+- [lecture-02.typ] , → 
+- [lecture-02.typ] . → :
+- [lecture-02.typ] - → –
+- [lecture-02.typ] . → :
+- [lecture-02.typ] . → :
+- [lecture-02.typ] - → –
+- [lecture-02.typ] ? → .
+- [lecture-03.typ] . → 
+- [lecture-03.typ] . → :
+- [lecture-03.typ] . → :
+- [lecture-03.typ] . → :
+- [lecture-03.typ] . → :
+- [lecture-03.typ] . → :
+- [lecture-03.typ] . → :
+- [lecture-03.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → 
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] - → –
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] , → 
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-04.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → 
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] ; → ;”
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → 
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] - → –
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-05.typ] . → :
+- [lecture-06.typ] . → 
+- [lecture-06.typ] , → 
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] - → –
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] ? → .
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-06.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → 
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] , → :15
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] - → :13–
+- [lecture-07.typ] . → :
+- [lecture-07.typ] - → –
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-07.typ] . → :
+- [lecture-08.typ] . → 
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] - → –
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-08.typ] . → :
+- [lecture-09.typ] . → :
+- [lecture-09.typ] . → 
+- [lecture-09.typ] . → :
+- [lecture-09.typ] . → :
+- [lecture-09.typ] . → :
+- [lecture-09.typ] . → :
+- [lecture-09.typ] . → :
+- [lecture-09.typ] . → :
+- [lecture-09.typ] . → :
+- [lecture-09.typ] . → :
+- [lecture-09.typ] . → :
+- [lecture-10.typ] . → 
+- [lecture-10.typ] . → :
+- [lecture-10.typ] . → :
+- [lecture-10.typ] - → –
+- [lecture-10.typ] . → :
+- [lecture-10.typ] . → :
+- [lecture-10.typ] . → :
+- [lecture-10.typ] . → :
+- [lecture-10.typ] . → :
+- [lecture-10.typ] . → :
+- [lecture-10.typ] . → :
+- [lecture-10.typ] . → :
+- [lecture-10.typ] , → :
+- [lecture-10.typ] - → –
+- [lecture-10.typ] . → :
+- [lecture-10.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → 
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] - → –
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] - → –
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → :
+- [lecture-11.typ] . → ?
+- [lecture-12.typ] . → 
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] - → –
+- [lecture-12.typ] . → :
+- [lecture-12.typ] - → –
+- [lecture-12.typ] ; → ,
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] , → –
+- [lecture-12.typ] . → :
+- [lecture-12.typ] - → –
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] , → 
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-12.typ] . → :
+- [lecture-13.typ] . → 
+- [lecture-13.typ] . → :
+- [lecture-13.typ] . → :
+- [lecture-13.typ] . → :
+- [lecture-13.typ] . → :
+- [lecture-13.typ] - → –
+- [lecture-13.typ] . → :
+- [lecture-13.typ] . → :
+- [lecture-13.typ] . → :
+- [lecture-13.typ] . → :
+- [lecture-13.typ] . → :
+- [lecture-13.typ] . → :
+- [lecture-13.typ] . → :
+- [lecture-13.typ] . → :
+- [lecture-14.typ] . → 
+- [lecture-14.typ] . → :
+- [lecture-14.typ] . → :
+- [lecture-14.typ] . → :
+- [lecture-14.typ] . → :
+- [lecture-15.typ] . → 
+- [lecture-15.typ] . → :
+- [lecture-15.typ] . → :
+- [lecture-15.typ] . → 
+- [lecture-15.typ] . → :
+- [lecture-16.typ] ” → ” — 1 Cor 13:8–10
+- [lecture-16.typ] . → :
+- [lecture-16.typ] . → :
+- [lecture-16.typ] . → 
+- [lecture-16.typ] . → :
+- [lecture-16.typ] . → :
+- [lecture-16.typ] , → 
+
+## case
+
+- And → and (×4)
+- For → for (×2)
+- father → Father (×2)
+- Charity → charity
+- Giving → giving
+- He → he
+- Saith → saith
+- The → the
+- Those → those
+- Who → who
+
+## spelling
+
+- Romans → Rom (×23)
+- Proverbs → Prov (×19)
+- Matthew → Matt (×18)
+- James → Jas (×14)
+- Peter → Pet (×12)
+- Genesis → Gen (×7)
+- Timothy → Tim (×7)
+- Isaiah → Isa (×6)
+- Samuel → Sam (×6)
+- Hebrews → Heb (×5)
+- Esther → Esth (×3)
+- Exodus → Exod (×2)
+- Hosea → Hos (×2)
+- Saviour’s → Savior’s (×2)
+- Daniel → Dan
+- Ezekiel → Ezek
+- Numbers → Num
+- Zechariah → Zech
+- acconnt → account
+- any → any,
+- buisness → business
+- cxcellence → excellence
+- devouriug → devouring
+- draws → draw
+- grace → grace.
+- inasmuch → insomuch
+- least → last
+- others’ → other’s
+- other’s → others’
+- prophesy → prophecy
+- tnat → that
+- uithout → without
+- understandtng → understanding
+- viz → viz.
+- whc → who
+
