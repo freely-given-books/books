@@ -158,3 +158,34 @@ Edwards speaks to the public, hardly ever to "you"; nearly every *you* is in Scr
 ## Divine pronouns
 
 Lowercase in Edwards's prose and in woven words, as the Classic has them; capitalized inside BSB quotations.
+
+## Settled while drafting (2027-01-01)
+
+| Edwards | Modern English |
+|---|---|
+| mortify (pride, corruption); frame(s) of spirit | kept |
+| "Charity, or divine love" | Divine love |
+| Canticles; the spouse | the Song of Solomon; the bride |
+| made himself vile (David, 2 Sam 6:22) | made himself contemptible; "I will be yet more contemptible" |
+| Jehovah; Jehovah-Nissi | Yahweh; Yahweh Is My Banner |
+| divinity (the study); "the divinity of this work" | theology; that this work is divine |
+| speculative (knowledge) | theoretical |
+| primitive Christians | early Christians |
+| humiliation | humbling |
+| mischievous | harmful |
+| vicious | immoral, corrupt |
+| vain (persons, company, talk) | empty, frivolous |
+| immediate (revelation, influence) | direct |
+| public performances (of ministers) | public services |
+| parts | talents |
+| infidelity | unbelief |
+| temporal death | bodily death |
+| generality | most |
+| succeed (a minister, means) | give success to |
+| disaffected; despicable | ill-disposed; contemptible |
+| typical; antitype | a type of; antitype kept |
+| lecture | weekday sermon |
+| corn; husbandman | grain; farmer |
+| ensign | banner |
+| dispensation(s) of providence | act, work, dealings of providence; the gospel / legal dispensation → the gospel age, the dispensation of the law |
+| 1 John 3:18; Ps 2:12 | “in deed”; “perish from the way” |
