@@ -1,6 +1,6 @@
 == The Importance of the Doctrine
 
-V. and last thing proposed, which is to consider the #emph[importance of this doctrine.]
+I come now to the V. and last thing proposed, which is to consider the #emph[importance of this doctrine.]
 
 I know there are many that make as though this controversy was of no great importance; that it is chiefly a matter of nice speculation, depending on certain subtle distinctions, which many that make use of them don't understand themselves; and that the difference is not of such consequence, as to be worth the being zealous about; and that more hurt is done by raising disputes about it, than good.
 

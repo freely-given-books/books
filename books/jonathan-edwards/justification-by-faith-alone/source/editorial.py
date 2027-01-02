@@ -61,10 +61,10 @@ DISCOURSES = ["Justification by Faith Alone", "Pressing into the Kingdom of God"
 JUSTIFICATION = [
     ("justification-1.typ", "The Text and the Doctrine", None),
     ("justification-2.typ", "The Meaning of the Doctrine", "I. I would explain the Meaning"),
-    ("justification-3.typ", "The Evidence of Its Truth", "II. Place, to the Proof"),
+    ("justification-3.typ", "The Evidence of Its Truth", "I now proceed in the"),
     ("justification-4.typ", "How Evangelical Obedience Is Concerned in It", "Having thus conſidered the Evidence"),
     ("justification-5.typ", "Objections Answered", "I now proceed to the"),
-    ("justification-6.typ", "The Importance of the Doctrine", "V. and laſt Thing propoſed"),
+    ("justification-6.typ", "The Importance of the Doctrine", "I come now to the"),
 ]
 FILES = ["justification", "pressing", "ruth", "justice", "excellency"]
 

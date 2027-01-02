@@ -1,6 +1,6 @@
 == The Evidence of Its Truth
 
-II. Place, #emph[to the proof of it,] which I shall endeavor to produce in the following arguments,
+I now proceed in the II. place, #emph[to the proof of it,] which I shall endeavor to produce in the following arguments,
 
 #pad(left: 2.0em)[#par(first-line-indent: (amount: 12pt, all: true))[First. Such is #emph[our case,] and the #emph[state of things,] that neither faith, nor any other qualification, or act, or course of acts #emph[does,] or can render it #emph[suitable] or #emph[fit] that a person should have an interest in the Savior, and so a title to his benefits, on account of any excellency therein, or any other way than only as something in him may unite him to the Savior. It is not #emph[suitable] that God should give fallen man an interest in Christ and his merits, as a testimony of his respect to any thing whatsoever as a loveliness in him; and that because ’tis not meet till a sinner is actually justified, that any thing in him should be accepted of God, as any excellency or amiableness of his person; or that God by any act, should in any manner or degree testify any pleasedness with him, or favor towards him, on the account of any thing inherent in him; and that for two reasons, 1. Because the nature of things will not admit of it. 2. Because an antecedent divine constitution stands in the way of it.]]
 

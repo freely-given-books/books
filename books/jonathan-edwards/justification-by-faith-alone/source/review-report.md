@@ -3,15 +3,15 @@
 | kind | count |
 | --- | --- |
 | spelling | 726 |
-| case | 641 |
+| case | 643 |
 | punctuation | 624 |
 | emendation | 548 |
-| spacing | 429 |
+| spacing | 432 |
 | level | 397 |
 | italic | 179 |
 | gap | 18 |
 | grammar | 5 |
-| merge | 2 |
+| merge | 5 |
 | note moved | 1 |
 
 ## gap
@@ -1348,6 +1348,7 @@
 - Particularly → particularly
 - Patience → patience
 - Penalty → penalty
+- Place → place
 - Precepts → precepts
 - Pro → pro
 - RUTH → Ruth
@@ -1369,6 +1370,7 @@
 - There → there
 - Therefore → therefore
 - Therein → therein
+- Thing → thing
 - Thrust → thrust
 - Unrighteous → unrighteous
 - Verse → verse
