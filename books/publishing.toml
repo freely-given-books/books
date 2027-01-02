@@ -236,6 +236,11 @@ description = "Three of Jonathan Edwards's writings on the revival in New Englan
 year = 1731
 description = "Edwards's first published sermon, on 1 Corinthians 1:29–31, preached at the Boston lecture: the redeemed have all their good of God, through God and in God, so that all the glory is his."
 
+["jonathan-edwards/some-thoughts-concerning-the-revival"]
+# year: the title page's (the repository's rule)
+year = 1742
+description = "Edwards on the revival of 1740 to 1742, its defense and its correction, in five parts: that it is a glorious work of God; that all are bound to acknowledge and promote it; wherein its friends have been wrongly blamed; what they must correct, spiritual pride and censoriousness first; and what ought to be done to promote it."
+
 ["jonathan-edwards/religious-affections"]
 year = 1746
 description = "How to tell true religion from its counterfeits: true religion lies much in holy affections, but strong feelings prove nothing by themselves. Twelve signs that are no signs, and twelve that mark grace truly, the chief of them Christian practice."
