@@ -51,12 +51,20 @@
 }
 
 #metadata[The Preface of 1765] <short>
-#include "chapters/modern/preface.typ"
+// page fit: spacing set a little differently, so that it does not end on a few lines alone
+#[
+  #set text(tracking: -0.02em)
+  #include "chapters/modern/preface.typ"
+]
 #metadata[Introduction] <short>
 // the line under its title stands a little nearer the title than the text
 #[
   #show align: it => v(-0.6em) + it + v(0.6em)
+  // page fit: spacing set a little differently, so that it does not end on a few lines alone
+#[
+  #set text(tracking: -0.005em)
   #include "chapters/modern/introduction.typ"
+]
 ]
 
 = Chapter I
@@ -81,8 +89,16 @@
 #metadata[IV. For His Name and for His Praise] <short>
 #include "chapters/modern/chapter-2/section-4.typ"
 #metadata[V. Imparting Good to the Creature] <short>
-#include "chapters/modern/chapter-2/section-5.typ"
+// page fit: spacing set a little differently, so that it does not end on a few lines alone
+#[
+  #set text(spacing: 105%)
+  #include "chapters/modern/chapter-2/section-5.typ"
+]
 #metadata[VI. The Glory and the Name of God] <short>
 #include "chapters/modern/chapter-2/section-6.typ"
 #metadata[VII. The Ultimate End Is But One] <short>
-#include "chapters/modern/chapter-2/section-7.typ"
+// page fit: spacing set a little differently, so that it does not end on a few lines alone
+#[
+  #set text(tracking: -0.005em)
+  #include "chapters/modern/chapter-2/section-7.typ"
+]

@@ -157,6 +157,8 @@ keeps apart are never given the same word.
 | subservient to | serving |
 | on the whole | all things considered |
 | don't, can't (his), ’tis | does not, cannot, it is |
+| exceeding (adjective); their best frames | surpassing; best frames of heart |
+| pretended dictates of reason | what are claimed to be the dictates of reason |
 | chap., ver. | chapter, verse (in running text), as the Classic's references have them |
 
 Kept as they are: agent, operation, work(s), providence, creation (the act; the things made), moral government, the scriptures, objective ground,
@@ -221,6 +223,7 @@ Where the Classic's verse has it and the BSB has not, it goes back in. These rec
 | Heb 1:3 | “the radiance of His glory” | |
 | Isa 60:21; 61:3 | “… that I may be glorified”; “that they may be called trees of righteousness, the planting of the #smallcaps[Lord], that He may be glorified” | |
 | Isa 42:8 | “My glory I will not give to another, nor My praise to idols.” | |
+| Isa 43:6 | “Bring My sons from afar”; in section 2.3, where he quotes the chapter as “wholly a promise”, “I will bring My sons from afar” | as he quotes it there |
 | Isa 43:7 | “… whom I have created for My glory …” | |
 | 1 Cor 10:31 | “So whether you⁺ eat or drink or whatever you⁺ do, do it all to the glory of God.” | |
 
