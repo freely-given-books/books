@@ -1,0 +1,27 @@
+# Release record of The End for Which God Created the World: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, jonathan-edwards/the-end-for-which-god-created-the-world/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "The first of Edwards's Two Dissertations, published alone, in modern spelling from the Evans-TCP transcription of the first printing (Boston, 1765), corrected against page images of the same printing."
+
+[[source]]
+file = "source/N07809.tcp.xml"
+description = "Evans-TCP N07809: Two Dissertations (Boston, S. Kneeland, 1765), of which this edition has the first"
+url = "https://github.com/textcreationpartnership/N07809"
+sha256 = "71d2bd56ffffccb1d22b32451d5a50b61765d0c45d22ad15355fd6d1778a310c"
+
+[[source]]
+file = "source/N07809.supplied.xml"
+description = "Words and points the transcription misread, corrected to the page images of the 1765 printing"
+url = "https://archive.org/details/twodissertations00edwa"
+sha256 = "3db0a243c5da3e9d52c47f65999126b80ee85567cb6d4e24a366aa66b7987860"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "Scan of the 1765 printing, Princeton Theological Seminary copy (archive.org; lacks pp. 57-58): gaps and doubtful places read on the page images, collated by three OCR readings"
+url = "https://archive.org/details/twodissertations00edwa"
+
+[[witness]]
+description = "Scan of the 1765 printing, the Eighteenth Century Collections copy (archive.org): pp. 57-58, and second witness throughout, by three OCR readings"
+url = "https://archive.org/details/bim_eighteenth-century_two-dissertations-i-co_edwards-jonathan-the-e_1765"
