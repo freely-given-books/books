@@ -180,6 +180,10 @@ The titles of the discourses stay as printed. Made from two tables in the work f
 | malefactor | criminal |
 | under the notion of | as, considered as |
 | eligible | preferable |
+| allow (admit as true); allow a Savior, a pardon under a notion | grant; accept … in that light ("allow" kept for permit) |
+| regardless of (careless of) | heedless of |
+| imposition | unjustly imposed on |
+| opposers | opponents |
 | hateful, hatefulness | hateful kept; of the sinner in God's sight likewise |
 
 ## Key verses (BSB, adjusted where he leans on the word)
