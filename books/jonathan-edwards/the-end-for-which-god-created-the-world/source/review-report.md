@@ -2,9 +2,9 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 913 |
+| punctuation | 914 |
 | spacing | 736 |
-| emendation | 443 |
+| emendation | 444 |
 | case | 357 |
 | spelling | 338 |
 | level | 47 |
@@ -375,6 +375,7 @@
 - [chapter-2/section-6.typ] . And → and
 - [chapter-2/section-6.typ] Isai . → Isa
 - [chapter-2/section-6.typ] . And → and
+- [chapter-2/section-6.typ] or → of
 - [chapter-2/section-6.typ] Psal . → Ps
 - [chapter-2/section-6.typ] Isai . → Isa
 - [chapter-2/section-6.typ] Ver . 10 → Verse 16
@@ -485,6 +486,7 @@
 - [chapter-1/section-3.typ] & → and
 - [chapter-1/section-3.typ] & → and
 - [chapter-1/section-4.typ] & → and
+- [chapter-1/section-4.typ] . → ?
 - [chapter-1/section-4.typ] & → and
 - [chapter-1/section-4.typ] & → and
 - [chapter-1/section-4.typ] & → and
