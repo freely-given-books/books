@@ -1,0 +1,370 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| spelling | 342 |
+| punctuation | 190 |
+| case | 153 |
+| emendation | 35 |
+| spacing | 22 |
+| gap | 9 |
+| italic | 2 |
+| merge | 2 |
+
+## gap
+
+- [justification-2.typ] or → 
+- [justification-5.typ] they → 
+- [justification-5.typ] that → 
+- [pressing-1.typ] of → 
+- [pressing-2.typ] ather → other
+- [justice-1.typ] or → Or
+- [justice-2.typ] Sabbath- → Sabbath
+- [excellency-1.typ] condemning → contemning
+- [excellency-2.typ] for → For
+
+## emendation
+
+- [justification-2.typ] he → the believer
+- [justification-2.typ] hethat → he that
+- [justification-3.typ] that → that a
+- [justification-3.typ] s → 
+- [justification-3.typ] in nite → infinite
+- [justification-3.typ] Pro position → proposition
+- [justification-3.typ] Christ → Christ should
+- [justification-3.typ] fedeal . Head → federal head
+- [justification-3.typ] s → 
+- [justification-4.typ] Iiid → third
+- [justification-5.typ] because → that
+- [justification-5.typ] he → 
+- [justification-5.typ] andset → and set
+- [justification-5.typ] and → that
+- [justification-5.typ] he → he might
+- [justification-5.typ] 'ti → ’tis
+- [justification-5.typ] Scape - Goat → scapegoat
+- [justification-5.typ] Scape - Goat → scapegoat
+- [justification-5.typ] should → shall
+- [justification-5.typ] fied → 
+- [justification-5.typ] 's → 
+- [justification-6.typ] Co venant → Covenant
+- [justification-6.typ] Knowle ge → knowledge
+- [pressing-2.typ] s → 
+- [pressing-2.typ] y → v
+- [pressing-2.typ] morestrong → more strong
+- [justice-2.typ] what → 
+- [justice-2.typ] so ever → soever
+- [justice-2.typ] there → there were
+- [excellency-1.typ] 6 → 12
+- [excellency-1.typ] 15 → 2
+- [excellency-1.typ] After he had patiently → He
+- [excellency-1.typ] endured → endured the cross
+- [excellency-1.typ] he obtained → despising
+- [excellency-1.typ] promise → shame
+
+## punctuation
+
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] & → and
+- [preface.typ] . → 
+- [justification-1.typ] & → and
+- [justification-1.typ] & → and
+- [justification-1.typ] , → 
+- [justification-1.typ] & → and
+- [justification-2.typ] , → 
+- [justification-2.typ] & → and
+- [justification-2.typ] & → and
+- [justification-2.typ] & → and
+- [justification-2.typ] & → and
+- [justification-2.typ] & → and
+- [justification-2.typ] & → and
+- [justification-2.typ] & → and
+- [justification-2.typ] . → 
+- [justification-2.typ] . → 
+- [justification-2.typ] . → 
+- [justification-2.typ] . → 
+- [justification-2.typ] & → and
+- [justification-3.typ note] , → 
+- [justification-3.typ note] . → 
+- [justification-3.typ note] . → 
+- [justification-3.typ note] . → 
+- [justification-3.typ note] , → 
+- [justification-3.typ] & → and
+- [justification-3.typ] & → and
+- [justification-3.typ] & → and
+- [justification-3.typ] & → and
+- [justification-3.typ] . → 
+- [justification-3.typ] : → 
+- [justification-3.typ] , → 
+- [justification-3.typ] . → 
+- [justification-3.typ] . → 
+- [justification-3.typ] . → 
+- [justification-3.typ] , → 
+- [justification-3.typ] . → 
+- [justification-3.typ] . → 
+- [justification-3.typ] , → 
+- [justification-3.typ] . → 
+- [justification-3.typ] , → 
+- [justification-3.typ] . → 
+- [justification-3.typ] , → 
+- [justification-3.typ] . → 
+- [justification-3.typ] - → 
+- [justification-3.typ] , → 
+- [justification-3.typ] , → 
+- [justification-3.typ] ; → 
+- [justification-3.typ] , → 
+- [justification-3.typ] , → 
+- [justification-3.typ] . → 
+- [justification-3.typ] , → 
+- [justification-3.typ] : → 
+- [justification-3.typ] . → 
+- [justification-3.typ] , → 
+- [justification-3.typ] . → 
+- [justification-3.typ] , → 
+- [justification-3.typ] , → 
+- [justification-3.typ] , → 
+- [justification-3.typ] , → 
+- [justification-4.typ] . → 
+- [justification-4.typ] . → 
+- [justification-4.typ] , → 
+- [justification-4.typ] , → 
+- [justification-4.typ] , → 
+- [justification-5.typ] , → 
+- [justification-5.typ] , → 
+- [justification-5.typ] . → 
+- [justification-5.typ] , → 
+- [justification-5.typ] & → and
+- [justification-5.typ] , → 
+- [justification-5.typ] , → 
+- [justification-5.typ] . → 
+- [justification-5.typ] & → and
+- [justification-5.typ] . → 
+- [justification-5.typ] . → 
+- [justification-5.typ] . → 
+- [justification-5.typ] . → 
+- [justification-5.typ] & → and
+- [justification-5.typ] & → and
+- [justification-5.typ] , → 
+- [justification-5.typ] , → 
+- [justification-5.typ] - → fied
+- [justification-5.typ] & → and
+- [justification-5.typ] & → and
+- [justification-5.typ] & → and
+- [justification-5.typ] & → and
+- [justification-6.typ] . → 
+- [justification-6.typ] & → and
+- [justification-6.typ] & → and
+- [justification-6.typ] & → and
+- [pressing-1.typ] & → and
+- [pressing-1.typ] & → and
+- [pressing-1.typ] , → , and
+- [pressing-1.typ] & → and
+- [pressing-1.typ] , → 
+- [pressing-1.typ] & → and
+- [pressing-1.typ] ; → 
+- [pressing-1.typ] & → and
+- [pressing-1.typ] , → 
+- [pressing-1.typ] . → 
+- [pressing-1.typ] , → 
+- [pressing-2.typ] & → and
+- [pressing-2.typ] & → and
+- [pressing-2.typ] , → 
+- [pressing-2.typ] , → 
+- [pressing-2.typ] & → and
+- [pressing-2.typ] & → and
+- [pressing-2.typ] & → and
+- [pressing-2.typ] , → 
+- [pressing-2.typ] , → 
+- [pressing-2.typ] & → and
+- [pressing-2.typ] , → 
+- [pressing-2.typ] & → and
+- [pressing-2.typ] ; → 
+- [pressing-2.typ] , → 
+- [pressing-2.typ] & → and
+- [pressing-2.typ] & → and
+- [pressing-2.typ] & → and
+- [pressing-2.typ] ; → 
+- [ruth-1.typ] , → 
+- [ruth-1.typ] & → and
+- [ruth-1.typ] & → and
+- [ruth-1.typ] , → 
+- [ruth-1.typ] & → and
+- [ruth-1.typ] & → and
+- [ruth-2.typ] & → and
+- [ruth-2.typ] & → and
+- [ruth-2.typ] , → ;
+- [justice-1.typ] & → and
+- [justice-1.typ] , → 
+- [justice-1.typ] & → and
+- [justice-1.typ] , → 
+- [justice-1.typ] . → 
+- [justice-1.typ] & → and
+- [justice-1.typ] . → 
+- [justice-1.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] . → 
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] , → 
+- [justice-2.typ] & → and
+- [justice-2.typ] . → 
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] . → 
+- [justice-2.typ] . → 
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [justice-2.typ] & → and
+- [excellency-1.typ] & → and
+- [excellency-1.typ] & → and
+- [excellency-1.typ] & → and
+- [excellency-1.typ] & → and
+- [excellency-1.typ] , → 
+- [excellency-1.typ] . → 
+- [excellency-1.typ] ; → 
+- [excellency-1.typ] , → 
+- [excellency-1.typ] & → and
+- [excellency-1.typ] , → 
+- [excellency-2.typ] & → and
+- [excellency-2.typ] ; → 
+- [excellency-2.typ] , → 
+- [excellency-2.typ] ! → 
+- [excellency-2.typ] , → 
+- [excellency-2.typ] , → 
+- [excellency-2.typ] & → and
+- [excellency-2.typ] . → 
+- [excellency-2.typ] & → and
+- [excellency-2.typ] & → and
+- [excellency-2.typ] ; → 
+- [excellency-2.typ] ; → 
+- [excellency-2.typ] . → 
+- [excellency-2.typ] . → 
+- [excellency-2.typ] . → 
+
+## case
+
+- That → that (×18)
+- And → and (×13)
+- holy → Holy (×11)
+- Of → of (×7)
+- At → at (×6)
+- As → as (×5)
+- In → in (×5)
+- But → but (×4)
+- GOD → God (×4)
+- P → p (×4)
+- Unition → unition (×4)
+- Which → which (×3)
+- Are → are (×2)
+- Because → because (×2)
+- By → by (×2)
+- How → how (×2)
+- If → if (×2)
+- Its → its (×2)
+- Speaking → speaking (×2)
+- The → the (×2)
+- Where → where (×2)
+- and → And (×2)
+- mark → Mark (×2)
+- A → a
+- Banqueting → banqueting
+- Believing → believing
+- Bri → bri
+- Compared → compared
+- Condes → condes
+- Dead's → dead's
+- Denoting → denoting
+- Dost → dost
+- Foal → foal
+- Forgiving → forgiving
+- He → he
+- Herein → herein
+- I → i
+- Is → is
+- JEHOVAH → Jehovah
+- Judaizing → judaizing
+- LAMB → Lamb
+- LION → Lion
+- LORD → Lord
+- Marshes → marshes
+- Modishness → modishness
+- Now → now
+- Or → or
+- Rejecting → rejecting
+- Seems → seems
+- Speaks → speaks
+- Spirit → spirit
+- Than → than
+- Then → then
+- There → there
+- Therein → therein
+- They → they
+- Throughout → throughout
+- To → to
+- Was → was
+- While → while
+- With → with
+- Without → without
+- Yea → yea
+- both → Both
+- for → For
+- if → If
+- obedience → Obedience
+- sincerity → Sincerity
+- there → There
+- works → Works
+
+## spelling
+
+- 'tis → ’tis (×199)
+- 'Tis → ’Tis (×79)
+- 'em → ’em (×19)
+- 'till → ’till (×8)
+- it's → its (×4)
+- 'chosen → chosen
+- 'principle → principle
+- Amamazement → amazement
+- Belivers → believers
+- Parlyings → parleyings
+- Righteoussne → righteousne
+- Sythian → Scythian
+- Thiug → thing
+- adeclarative → declarative
+- agreeble → agreeable
+- anavoidable → unavoidable
+- betwen → between
+- brake → broke
+- calls → called
+- condemnned → condemned
+- disrested → distressed
+- dur → endure
+- e're → ere
+- faith → saith
+- grace → graces
+- hear → here
+- inclin → incline
+- inriching → enriching
+- pervese → perverse
+- preaing → preaching
+- preceding → proceeding
+- refuses → refutes
+- them → then
+- therefor → therefore
+- unworthiness → worthiness
+- whatsover → whatsoever
+- you → your
+- your's → yours
+
