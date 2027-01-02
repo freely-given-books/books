@@ -73,7 +73,9 @@ BSB unless listed. Quote only what Edwards quotes; he often stops short.
 | Jas 3:14, 16 | “bitter envy and strife”; “For where there is envy and strife, there will be disorder and every evil practice.” | *envy*, *strife* (BSB: jealousy and selfish ambition) |
 | Phil 2:3 | “Let nothing be done through strife or empty pride, but in humility let each esteem others better than himself.” | *esteem others better* (BSB: consider others more important) |
 | Prov 10:12 | “Hatred stirs up strife, but love covers all sins.” | BSB nearly |
-| Jas 2:15, 16; 1 John 3:16–19; Luke 2:14; Rom 12:19; Matt 25:40; Jas 3:13 | BSB | |
+| Jas 2:15, 16; 1 John 3:16–19; Luke 2:14; Rom 12:19; Matt 25:40 | BSB | |
+| Jas 3:13 | BSB, with “in the meekness of wisdom” | his word *meekness* (BSB: in the humility that comes from wisdom) |
+| Ps 18:25 | “To the merciful You show Yourself merciful”; v. 26 “to the crooked You show Yourself crooked” | like for like is his proof (BSB: faithful; shrewd) |
 | Rom 12:16 | “condescend to men of low estate” → “associate with the lowly”; “Mind not high things” → “Do not set your⁺ minds on high things” | humility *stoops*; (BSB: enjoy the company of; Do not be proud) |
 | Titus 2:14 | “… to redeem us from all iniquity and to purify for Himself a special people, zealous for good works.” | *iniquity* as 13:6, *good works* = practice |
 
@@ -148,6 +150,21 @@ BSB unless listed. Quote only what Edwards quotes; he often stops short.
 | viz.; i. e.; etc. | namely; that is; and so on |
 | I would (show, notice) | I wish to (show, notice) |
 | proper, properly | true, strictly; by sense |
+| love to (God, men) | kept, as in the Sermons to Ministers |
+| temporal (good things) | earthly |
+| external | outward |
+| becoming | fitting |
+| immediate | direct |
+| devils; the devil | demons; kept |
+| divines | kept |
+| forward, forwardness | eager, eagerness |
+| liberal, liberality | generous, generosity |
+| cordial, hearty | heartfelt, wholehearted |
+| quickening | life-giving, enlivening |
+| mischief | harm |
+| disposal (God’s) | ordering |
+| construction (put on words) | interpretation |
+| by-ends | private ends |
 | the Apostle; the Savior | the apostle; the Savior |
 | Holy Ghost | Holy Spirit |
 
