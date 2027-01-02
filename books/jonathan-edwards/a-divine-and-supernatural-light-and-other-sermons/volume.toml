@@ -1,0 +1,14 @@
+# A Divine and Supernatural Light, and Other Sermons: a print volume of four of Edwards's printed
+# sermons, in the order they were printed (the editor, 2027-01-02: "Let's combine and do 5.5x8.5").
+# Each is still its own book, with its own TEI, ebook, page on the site and sign-off; none has a paperback
+# of its own. Sinners (on sale by itself) and Sermons to Ministers are not in it.
+title = "A Divine and Supernatural Light, and Other Sermons"
+author = "Jonathan Edwards"
+books = [
+  "jonathan-edwards/god-glorified-in-mans-dependence",
+  "jonathan-edwards/a-divine-and-supernatural-light",
+  "jonathan-edwards/a-farewell-sermon",
+  "jonathan-edwards/true-grace-distinguished",
+]
+# the print files: the Classic, and the Modern English edition (the books' chapters/modern)
+print = ["a-divine-and-supernatural-light-and-other-sermons.typ", "a-divine-and-supernatural-light-and-other-sermons-modern.typ"]
