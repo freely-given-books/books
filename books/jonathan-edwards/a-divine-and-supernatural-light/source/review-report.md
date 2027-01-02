@@ -10,11 +10,13 @@
 | italic | 21 |
 | spacing | 10 |
 | heading | 4 |
+| gap | 3 |
 | grammar | 1 |
-| gap | 1 |
 
 ## gap
 
+- [preface.typ] prevail'd → prevailed
+- [preface.typ] from an Aim → from an aim
 - [sermon.typ] he → He
 
 ## emendation

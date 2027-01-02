@@ -9,5 +9,8 @@
 | Modern witness | sermonindex.net PDF (a CCEL-type modern text, no preface); Monergism's page (behind Cloudflare, not fetched). | `work/divine-and-supernatural-light/sources/web/` |
 
 The University of Nebraska-Lincoln's *Electronic Texts in American Studies* 57 (ed. Reiner Smolinski)
-reproduces the 1734 first edition with its preface; it refuses scripted downloads, so the preface's
-gap fills (by sense) wait to be checked against it or another copy of the 1734.
+is set from the 1734 first edition, with its preface (courtesy of the American Antiquarian Society; one
+emendation stated). A witness only, never the text. The editor supplied the PDF on 2027-01-02
+(`work/divine-and-supernatural-light/sources/web/unl-etas57-smolinski.pdf`): the preface's 26 gap fills
+were read from it (five changed: "don't", "here", "prevail'd", "from an Aim", "I apprehend"), and the
+whole sermon was compared with the TCP word by word.
