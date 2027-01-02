@@ -45,6 +45,7 @@ Found in reading the edition through, and corrected in the reading text in the s
 
 | p. | as printed | corrected | why |
 | --- | --- | --- | --- |
+| 18 | Jehaziel | Jahaziel | the prophet's name in 2 Chr 20:14 |
 | 41 | 2 Tim. 6. 4, 5 | 1 Tim 6:4, 5 | 2 Timothy has four chapters; the words are in 1 Timothy |
 | 102 | [Isaiah] Chap. 18. 19. | ch. 41:18, 19 | "I will open rivers in high places" |
 | 102 | Isai. 24. 19. | Isaiah 24:16 | "From the uttermost part of the earth have we heard songs" |
@@ -63,6 +64,7 @@ Found in reading the edition through, and corrected in the reading text in the s
 | 315 | viz. “What I am going to do, will be for the Dishonour of Christ and Religion: And so | the quotation closed after "religion" | the mark opens and is never closed |
 | 331 | Matth. 5. 9. | Matt 5:5 | the meek shall inherit the earth |
 | 337 | Thy Gates shall he open continually | shall be open | Isa 60:11 |
+| 340 | Deut. 2. 16. | Deut 8:16 | "that he might humble thee … to do thee good at thy latter end"; 2:16 is only the death of the men of war |
 | 368 | Jer. 2. seven first Verses | Jer 7, seven first verses | moral duties set above the temple worship; chapter 2 has nothing of it |
 
 Points only, set right where the print's stop cuts a sentence: p. 24 "1 Cor. 2. 9. Yet it", p. 141 "Ver. 10. & 23, 28. and", p. 164 "what
