@@ -35,7 +35,11 @@
 #metadata[Introduction to the 1852 Edition] <short>
 #include "chapters/modern/introduction.typ"
 #metadata[I. Love, the Sum of All Virtue] <short>
-#include "chapters/modern/lecture-01.typ"
+// page fit: word spacing a little open, so that the lecture does not end on a few lines
+#[
+  #set text(spacing: 105%)
+  #include "chapters/modern/lecture-01.typ"
+]
 #metadata[II. More Excellent than Extraordinary Gifts] <short>
 #include "chapters/modern/lecture-02.typ"
 #metadata[III. All in Vain Without Love] <short>
@@ -51,7 +55,11 @@
 #metadata[VIII. The Opposite of a Selfish Spirit] <short>
 #include "chapters/modern/lecture-08.typ"
 #metadata[IX. The Opposite of an Angry Spirit] <short>
-#include "chapters/modern/lecture-09.typ"
+// page fit: word spacing a little open, so that the lecture does not end on a few lines
+#[
+  #set text(spacing: 103%)
+  #include "chapters/modern/lecture-09.typ"
+]
 #metadata[X. The Opposite of a Censorious Spirit] <short>
 #include "chapters/modern/lecture-10.typ"
 #metadata[XI. True Grace Tends to Holy Practice] <short>
@@ -65,8 +73,8 @@
 #metadata[XV. The Spirit Forever Imparted] <short>
 #include "chapters/modern/lecture-15.typ"
 #metadata[XVI. Heaven, a World of Love] <short>
-// its last lines would stand alone on the last page: its spacing opened a little (page-fit skill)
+// page fit: word spacing a little open, so that the lecture does not end on a few lines
 #[
-  #set text(spacing: 106%)
+  #set text(spacing: 108%)
   #include "chapters/modern/lecture-16.typ"
 ]
