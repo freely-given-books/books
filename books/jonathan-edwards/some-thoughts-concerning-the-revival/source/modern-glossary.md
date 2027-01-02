@@ -189,3 +189,18 @@ Lowercase in Edwards's prose and in woven words, as the Classic has them; capita
 | ensign | banner |
 | dispensation(s) of providence | act, work, dealings of providence; the gospel / legal dispensation → the gospel age, the dispensation of the law |
 | 1 John 3:18; Ps 2:12 | “in deed”; “perish from the way” |
+
+## Settled in the whole-book check (2027-01-01)
+
+| Edwards | Modern English |
+|---|---|
+| "no bloody, hell-peopling charity" (Part IV) | kept: his image, and his opponents' word; the charity he means himself → charitable judgment |
+| pathetical(ly) | moving |
+| engagedness (of heart, mind) | earnestness |
+| agreeable to (a verse, a promise) | in keeping with; to God's word, rules, will → in agreement with, agreeable to |
+| "Not but that" | I do not deny that |
+| proper to, proper only for (belonging to) | belongs to, belongs only to |
+| Exod 35:29 | “whose hearts made them willing brought a willing offering” (he goes on: a willing and cheerful heart) |
+| Judg 5:14 | “The rulers came down from Machir” (he argues of civil rulers) |
+| Isa 32:15 | “Then the wilderness will be a fruitful field” |
+| Acts 27:9 | “because the feast was already past” (*feast* as Edwards prints it; KJV and BSB “fast”) |
