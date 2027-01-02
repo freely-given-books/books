@@ -19,3 +19,11 @@ url = "https://archive.org/details/charityanditsfr01edwagoog"
 [[witness]]
 description = "The London edition of 1852 (James Nisbet), another setting of the same text: compared, never followed"
 url = "https://archive.org/details/charityitsfruits00edwa"
+
+# The Modern English edition: a paperback and ebook of its own, signed off
+# on its own (jonathan-edwards/charity-and-its-fruits/modern/vN: ./fgb release sign BOOK --modern), with
+# its own Lulu revisions. A change to this table holds back only it.
+[modern]
+# The Classic version whose text it follows: set once that Classic is signed (its next
+# version), before the Modern is signed.
+based_on = "v1"

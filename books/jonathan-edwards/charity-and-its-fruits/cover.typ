@@ -75,7 +75,15 @@
   place(top + left, line(start: (m - 2.0in, foot), end: (m + 2.0in, foot), stroke: (paint: leaf-2, thickness: 3pt, cap: "round")))
 })
 
-#let cover(edition: none) = plate-cover(
+// edition, back-words, back-source: set by the Modern English edition (cover-modern.typ)
+#let cover(
+  edition: none,
+  back-words: [
+    Every saint in heaven is as a flower in that garden of God, and holy love is the fragrance and sweet odor
+    that they all send forth, and with which they fill the bowers of that paradise~above.
+  ],
+  back-source: [Heaven, a World of Charity, or Love],
+) = plate-cover(
   edition: edition,
   trim-width: tw,
   trim-height: th,
@@ -94,11 +102,8 @@
   accent: gold,
   label: gold,
   paper: rgb("#21436B"),
-  epigraph: [
-    Every saint in heaven is as a flower in that garden of God, and holy love is the fragrance and sweet odor
-    that they all send forth, and with which they fill the bowers of that paradise~above.
-  ],
-  epigraph-source: [Heaven, a World of Charity, or Love],
+  epigraph: back-words,
+  epigraph-source: back-source,
 )
 
 #cover()

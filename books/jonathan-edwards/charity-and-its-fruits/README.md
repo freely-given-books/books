@@ -8,6 +8,8 @@ printing, in modern spelling.
 | --- | --- |
 | `chapters/typ/` | the 1852 introduction and one file for each lecture |
 | `charity-and-its-fruits.typ` | print edition |
+| `chapters/modern/` | the Modern English edition's text, paragraph for paragraph with `chapters/typ`; its choices in `source/modern-glossary.md` |
+| `charity-and-its-fruits-modern.typ`, `cover-modern.typ`, `ebook-front-modern.html` | the Modern English edition: print, cover, ebook front |
 | `cover.typ` | the Lulu cover wrap on `scripts/plate_cover.typ` |
 | `ebook-front.html`, `ebook-override.css` | ebook front matter and style |
 | `source/CF1852.tcp.xml`, `source/transcription/` | the transcription, as printed, and how it was made |

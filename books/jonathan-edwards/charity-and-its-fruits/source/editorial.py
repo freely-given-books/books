@@ -69,5 +69,7 @@ def LAYOUT(root):
 
 
 EPUB = {"title": "Charity and Its Fruits", "author": "Jonathan Edwards", "file": "charity-and-its-fruits.epub",
-        "front": "ebook-front.html", "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["charity-and-its-fruits.typ"]
+        "front": "ebook-front.html", "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "charity-and-its-fruits-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["charity-and-its-fruits.typ", "charity-and-its-fruits-modern.typ"]
