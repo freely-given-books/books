@@ -5,15 +5,16 @@
 | spelling | 342 |
 | punctuation | 190 |
 | case | 153 |
-| emendation | 35 |
+| emendation | 37 |
 | spacing | 22 |
-| gap | 9 |
+| gap | 10 |
 | italic | 2 |
 | merge | 2 |
 
 ## gap
 
 - [justification-2.typ] or → 
+- [justification-5.typ] it is → 
 - [justification-5.typ] they → 
 - [justification-5.typ] that → 
 - [pressing-1.typ] of → 
@@ -36,6 +37,7 @@
 - [justification-3.typ] s → 
 - [justification-4.typ] Iiid → third
 - [justification-5.typ] because → that
+- [justification-5.typ] this → the
 - [justification-5.typ] he → 
 - [justification-5.typ] andset → and set
 - [justification-5.typ] and → that
@@ -60,6 +62,7 @@
 - [excellency-1.typ] endured → endured the cross
 - [excellency-1.typ] he obtained → despising
 - [excellency-1.typ] promise → shame
+- [excellency-1.typ] same → 
 
 ## punctuation
 
