@@ -57,8 +57,10 @@ OUTLINE_MARKS = True
 
 EPUB = {"title": "A Divine and Supernatural Light", "author": "Jonathan Edwards",
         "file": "a-divine-and-supernatural-light.epub", "front": "ebook-front.html",
-        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["a-divine-and-supernatural-light.typ"]
+        "cover": "cover.typ", "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "a-divine-and-supernatural-light-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["a-divine-and-supernatural-light.typ", "a-divine-and-supernatural-light-modern.typ"]
 
 # Every gap of the TCP, read from page images (EDITION-RULES 2). No free scan of the 1734
 # printing exists, so the sermon's gaps (27-99) were read on the best early printing with a free
