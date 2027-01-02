@@ -125,6 +125,35 @@ keeps apart are never given the same word.
 | viz.; i. e.; &c., etc. | namely; that is; and so on (in a broken-off quotation: etc., outside the quotation marks) |
 | Pos. 1. (chapter 2, section 2) | Position 1. |
 | Obj., Object.; Ans. | Objection; Answer |
+| contrive, contrivance | plan, planning |
+| communicate of, diffuse of (his fullness) | impart something of, diffuse something of |
+| non-entity; defect, defective | non-being; deficiency, deficient |
+| just, justly (correct, correctly) | right, rightly |
+| argues (shows) | is evidence of |
+| love to | love for |
+| strict, strictness (of union) | close, closeness |
+| propriety in | belonging to; ownership of |
+| futurition | future existence |
+| insist on (a subject) | dwell on |
+| eventually | in the outcome |
+| conversation (way of life) | conduct |
+| fabric (of the universe) | structure |
+| society (a man's love of it) | companionship |
+| state (rules, ends) | settle |
+| considerable | important |
+| indifferent and disinterested | neutral and impartial |
+| conjunctly | together |
+| antecedent to | prior to |
+| public affection | affection for the public |
+| vicious | a vice |
+| specious; cavils; obnoxious to | plausible; petty objections; open to |
+| condescension | stooping down |
+| humor (of a crowd) | whim |
+| from time to time | time and again |
+| manifest (adjective) | clear |
+| doubtless; pretended | undoubtedly; claimed |
+| subservient to | serving |
+| on the whole | all things considered |
 | don't, can't (his), ’tis | does not, cannot, it is |
 | chap., ver. | chapter, verse (in running text), as the Classic's references have them |
 
@@ -146,7 +175,7 @@ Where the Classic's verse has it and the BSB has not, it goes back in. These rec
 | Isa 44:6; 48:12; Rev 1:8, 11, 17; 21:6; 22:13 | “I am the first and I am the last”; “the Alpha and the Omega … the Beginning and the End, the First and the Last”; Rev 1:8 with “the Beginning and the End”, 1:11 with “I am the Alpha and the Omega, the First and the Last” | God as first and last *end*; he quotes words the BSB's text lacks |
 | Rom 11:36 | “For from Him and through Him and to Him are all things.” | |
 | Col 1:16 | “For by Him all things were created … All things were created by Him and for Him.” | as in Sermons to Ministers; *by*, *for* are the argument (BSB: in Him; through Him) |
-| Heb 2:10 | “For it was fitting for Him, for whom are all things and by whom are all things …”, in his order | he takes up *fitting* |
+| Heb 2:10 | “For it was fitting for Him, for whom are all things and by whom are all things …” | he takes up *fitting*; the verse's own order (Edwards turns it round) |
 | Prov 16:4 | “The #smallcaps[Lord] has made all things for Himself” | the proof itself (BSB: for His purpose) |
 | Ps 50:23 | “He who offers praise glorifies Me, and to him who rights his way I will show the salvation of God.” | *praise*, *glorifies* (BSB: sacrifices a thank offering honors) |
 | John 7:18 | “He who speaks on his own authority seeks his own glory, but He who seeks the glory of the One who sent Him is true, and there is no unrighteousness in Him.” | |
@@ -169,7 +198,7 @@ Where the Classic's verse has it and the BSB has not, it goes back in. These rec
 | Isa 6:3 | “Holy, holy, holy is the #smallcaps[Lord] of Hosts; the whole earth is full of His glory.” | |
 | Ps 148:13 | “Let them praise the name of the #smallcaps[Lord], for His name alone is excellent; His glory is above the earth and the heavens.” | *excellent*, *glory* (BSB: exalted; splendor) |
 | Ps 8:1, 9 | “O #smallcaps[Lord], our Lord, how excellent is Your name in all the earth! You have set Your glory above the heavens.” | *excellent* (BSB: majestic) |
-| Jer 13:11 | “For just as a loincloth clings to a man’s waist, so I have made the whole house of Israel and the whole house of Judah cling to Me, declares the #smallcaps[Lord], so that they might be to Me for a people, and for a name, and for a praise, and for a glory.” (only the parts he quotes) | *name*, *praise*, *glory* (BSB: renown) |
+| Jer 13:11 | “For just as a sash clings to a man’s waist, so I have made the whole house of Israel and the whole house of Judah cling to Me, declares the #smallcaps[Lord], so that they might be to Me for a people, and for a name, and for a praise, and for a glory.” (only the parts he quotes) | *name*, *praise*, *glory* (BSB: renown); *sash*, his “girdle”: he speaks of girdles worn for ornament and as badges of dignity (BSB: loincloth) |
 | Deut 26:19 | “and to set you high above all nations in praise, in name, and in honor” | |
 | Phil 1:11 | “filled with the fruits of righteousness, which are through Jesus Christ, to the praise and glory of God” | |
 | Eph 1:5, 6, 12, 14 | “He predestined us for adoption as His sons through Jesus Christ, to Himself, according to the good pleasure of His will, to the praise of the glory of His grace”; vv. 12, 14: “to the praise of His glory” | |
@@ -178,6 +207,12 @@ Where the Classic's verse has it and the BSB has not, it goes back in. These rec
 | 2 Cor 4:15 | “For all things are for your⁺ sakes” | *for your sakes* (BSB: for your benefit) |
 | 2 Tim 2:10 | “I endure all things for the sake of the elect, so that they too may obtain the salvation that is in Christ Jesus, with eternal glory.” | |
 | John 17:10 | “All Mine are Yours, and Yours are Mine, and I am glorified in them.” | |
+| Isa 46:13 | “… for Israel My glory” | *glory* (BSB: splendor) |
+| John 17:21, 23 | “be one in Us”; “made perfect in one” | *one* |
+| Eph 5:30 | “of His flesh, and of His bones” kept | the close union, as in Sermons to Ministers |
+| Isa 44:23; 49:3; 60:19 | “glorified Himself”; “I will be glorified”; “your glory” | *glory* (BSB: displays his glory, etc.) |
+| John 15:8; 17:4 | “By this My Father is glorified”; “I have finished the work” | |
+| 1 Cor 6:20 | “in your⁺ body and in your⁺ spirit, which are His” | expounded |
 | Heb 1:3 | “the radiance of His glory” | |
 | Isa 60:21; 61:3 | “… that I may be glorified”; “that they may be called trees of righteousness, the planting of the #smallcaps[Lord], that He may be glorified” | |
 | Isa 42:8 | “My glory I will not give to another, nor My praise to idols.” | |
