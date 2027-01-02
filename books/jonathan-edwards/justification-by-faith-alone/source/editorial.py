@@ -134,5 +134,7 @@ OUTLINE_MARKS = True
 
 EPUB = {"title": "Justification by Faith Alone, and Other Discourses", "author": "Jonathan Edwards",
         "file": "justification-by-faith-alone.epub", "front": "ebook-front.html", "cover": "cover.typ",
-        "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["justification-by-faith-alone.typ"]
+        "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "justification-by-faith-alone-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["justification-by-faith-alone.typ", "justification-by-faith-alone-modern.typ"]

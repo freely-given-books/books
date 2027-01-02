@@ -80,7 +80,13 @@
   dish(rx, ry + 1.72in, 0.80in)
 })
 
-#let cover(edition: none) = plate-cover(
+// edition, epigraph: the Modern English edition gives its own (cover-modern.typ)
+#let classic-epigraph = [
+  Put all the labor, and pains, and long continued difficulties and strugglings … in the scale against
+  salvation, and how little does it subtract … What is either added or subtracted, is lighter than vanity,
+  and a thing worthy of no consideration, when compared with that infinite benefit that is~obtained.
+]
+#let cover(edition: none, epigraph: classic-epigraph) = plate-cover(
   edition: edition,
   trim-width: tw,
   trim-height: th,
@@ -100,11 +106,7 @@
   accent: red,
   label: ink,
   paper: rgb("#F3D9A0"),
-  epigraph: [
-    Put all the labor, and pains, and long continued difficulties and strugglings … in the scale against
-    salvation, and how little does it subtract … What is either added or subtracted, is lighter than vanity,
-    and a thing worthy of no consideration, when compared with that infinite benefit that is~obtained.
-  ],
+  epigraph: epigraph,
   epigraph-source: [Pressing into the Kingdom of God],
 )
 

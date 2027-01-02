@@ -10,6 +10,8 @@ another copy of the same printing.
 | --- | --- |
 | `chapters/typ/` | the preface; the first discourse in six files, the other four in two each |
 | `justification-by-faith-alone.typ` | print edition: a part page for each discourse |
+| `chapters/modern/` | the Modern English edition's text, paragraph for paragraph with `chapters/typ`; its choices in `source/modern-glossary.md` |
+| `justification-by-faith-alone-modern.typ`, `cover-modern.typ`, `ebook-front-modern.html` | the Modern English edition: print, cover, ebook front |
 | `cover.typ` | the Lulu cover wrap on `scripts/plate_cover.typ` |
 | `ebook-front.html`, `ebook-override.css` | ebook front matter and style |
 | `source/N03467.tcp.xml`, `N03467.supplied.xml` | the transcription, untouched, and its corrections |
