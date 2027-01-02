@@ -2,12 +2,13 @@
 
 | kind | count |
 | --- | --- |
-| punctuation | 591 |
-| spelling | 576 |
-| emendation | 372 |
-| spacing | 359 |
-| case | 209 |
-| italic | 74 |
+| spelling | 588 |
+| punctuation | 588 |
+| level | 399 |
+| emendation | 376 |
+| spacing | 360 |
+| case | 250 |
+| italic | 76 |
 | gap | 13 |
 | merge | 2 |
 
@@ -166,6 +167,7 @@
 - [justification-5.typ] it self → itself
 - [justification-5.typ] should → shall
 - [justification-5.typ] Matth . → Matthew
+- [justification-5.typ] not → 
 - [justification-5.typ] thy self → thyself
 - [justification-5.typ] my self → myself
 - [justification-5.typ] Matth . → Matt
@@ -210,10 +212,12 @@
 - [pressing-1.typ] Matth . → Matt
 - [pressing-2.typ] our selves → ourselves
 - [pressing-2.typ] my self → myself
+- [pressing-2.typ] Tho' → . Though
 - [pressing-2.typ] s → 
 - [pressing-2.typ] our selves → ourselves
 - [pressing-2.typ] our selves → ourselves
 - [pressing-2.typ] your self → yourself
+- [pressing-2.typ] 7 → 6
 - [pressing-2.typ] your self → yourself
 - [pressing-2.typ] your self → yourself
 - [pressing-2.typ] your self → yourself
@@ -228,6 +232,7 @@
 - [pressing-2.typ] my self → myself
 - [pressing-2.typ] y → v
 - [pressing-2.typ] Isai . → Isa
+- [pressing-2.typ] than → 
 - [pressing-2.typ] morestrong → more strong
 - [pressing-2.typ] your self → yourself
 - [pressing-2.typ] . That → that
@@ -475,7 +480,7 @@
 - [justification-3.typ] . → :
 - [justification-3.typ] . → ,
 - [justification-3.typ] . → 
-- [justification-3.typ] : → 
+- [justification-3.typ] : → .
 - [justification-3.typ] . → :
 - [justification-3.typ] . → :
 - [justification-3.typ] . → 
@@ -538,7 +543,6 @@
 - [justification-3.typ] . → :
 - [justification-3.typ] , → 
 - [justification-3.typ] : → 
-- [justification-3.typ] . → 
 - [justification-3.typ] , → 
 - [justification-3.typ] . → 
 - [justification-3.typ] , → 
@@ -823,7 +827,6 @@
 - [justice-1.typ] , → 
 - [justice-1.typ] . → 
 - [justice-1.typ] & → and
-- [justice-1.typ] . → 
 - [justice-1.typ] & → and
 - [justice-2.typ] . → :
 - [justice-2.typ] . → :
@@ -843,7 +846,6 @@
 - [justice-2.typ] . → :
 - [justice-2.typ] . → 
 - [justice-2.typ] . → :
-- [justice-2.typ] . → 
 - [justice-2.typ] . → :
 - [justice-2.typ] & → and
 - [justice-2.typ] & → and
@@ -998,6 +1000,7 @@
 
 ## case
 
+- Spirit → spirit (×42)
 - That → that (×14)
 - st → St (×13)
 - And → and (×12)
@@ -1072,7 +1075,6 @@
 - Seems → seems
 - Sense → sense
 - Speaking → speaking
-- Spirit → spirit
 - Than → than
 - The → the
 - Then → then
@@ -1108,11 +1110,13 @@
 - chap → ch (×13)
 - others → others' (×12)
 - 'till → till (×8)
-- Tho' → Though (×8)
+- Tho' → Though (×7)
 - saints → saints' (×7)
 - thro' → through (×7)
 - 2 → 2: (×5)
 - 9 → 9: (×5)
+- 2 → 2. (×4)
+- 4 → 4. (×4)
 - 10 → 10: (×3)
 - 20 → 20: (×3)
 - altho' → although (×3)
@@ -1129,6 +1133,7 @@
 - 'chosen → chosen
 - 'principle → principle
 - 'tis → ’Tis
+- 1 → 1.
 - 1 → 1:
 - 12 → 12:
 - 13 → 13:
@@ -1140,12 +1145,15 @@
 - 21 → 21:
 - 22 → 22:
 - 26 → 26:
+- 3 → 3.
 - 30 → 30:
 - 32 → 32:
 - 39 → 39:
 - 4 → 4:
 - 40 → 40:
 - 49 → 49:
+- 5 → 5.
+- 6 → 6.
 - 6 → 6:
 - 65 → 65:
 - Altho' → Although
@@ -1191,6 +1199,7 @@
 - preceding → proceeding
 - refuses → refutes
 - rewards → reward's
+- salvation → salvation.
 - sinners → sinners'
 - souls → souls'
 - them → them;

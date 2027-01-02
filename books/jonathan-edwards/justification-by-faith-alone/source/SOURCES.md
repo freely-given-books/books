@@ -34,3 +34,9 @@ Person"), p. 21 "in-/nite", p. 46 "preceeding", p. 63 "acted in them", p. 68 "Na
 second Part", p. 133 no "&" before "actually", p. 216 "when God calls", p. 262 "at this same Time".
 The two paragraphs stand at the foot of p. 81 and run on to p. 82 ("... the Thing that was to be proved."); the paragraph
 on David they belong after is the second of p. 78 ("And that it is so ... as depending on it.").
+
+**Titles of God and of Christ:** the print gives every noun a capital. The edition lowers the common nouns and keeps the capital where a title
+names God or Christ himself, as in *Some Thoughts*. "Spirit" has a capital only for the Holy Spirit ("a forgiving spirit", "the body without
+the spirit"). The print's capital He, Him and Thou inside a sentence stay.
+
+**Corrections** of the print, its own list and the others: `errata.md`.

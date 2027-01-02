@@ -1,6 +1,6 @@
 == How Evangelical Obedience Is Concerned in It
 
-Having thus considered the evidence of the truth of the doctrine, I proceed now to the third thing proposed, viz. #emph[To show in what sense the acts of a christian life, or of evangelical obedience, may be looked upon to be concerned in this affair.]
+#par(first-line-indent: (amount: 12pt, all: true))[Having thus considered the evidence of the truth of the doctrine, I proceed now to the third thing proposed, viz. #emph[To show in what sense the acts of a christian life, or of evangelical obedience, may be looked upon to be concerned in this affair.]]
 
 From what has been said already, it is manifest that they cannot have any concern in this affair as #emph[good works,] or by virtue of any moral goodness in them; not as works of the law, or as that moral excellency, or any part of it, that is the answering or fulfillment of that great, and universal, and everlasting law or covenant of works, that the great Lawgiver has established, as the highest and unalterable rule of judgment; which Christ alone answers, or does any thing towards it.
 
