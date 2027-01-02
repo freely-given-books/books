@@ -1,0 +1,1141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Places the TCP transcription misread, corrected as the source is read (colophon/sources.py); the TCP file itself is
+  untouched. The whole text was compared with an independent reading of the 1738 printing (British Library copy, Google Books
+  RdthAAAAcAAJ) and each difference judged on the page picture (2027-01-01). Written by work/five-discourses/mkfix.py.
+-->
+<supplement xmlns="http://www.tei-c.org/ns/1.0">
+  <corrections xml:id="tcp-corrections">
+    <desc>Words and points the TCP transcription misread or left out, read on the page images of the 1738 printing.</desc>
+    <fix pb="284" before="" tcp="▪" print="." after="" n="3"
+         evidence="1738 p. 284: '1 Eat. O Friends. Drink, yea'"/>
+    <fix pb="284" before="" tcp="▪" print="." after="" n="2"
+         evidence="1738 p. 284: 'communicating himself to them. So that'"/>
+    <fix pb="284" before="" tcp="▪" print=";" after="" n="1"
+         evidence="1738 p. 284: 'him after his Resurrection; John 20.'"/>
+    <fix pb="272" before="" tcp="▪" print="," after="" n="2"
+         evidence="1738 p. 272: 'that come to him, and receives'"/>
+    <fix pb="272" before="" tcp="▪" print=";" after="" n="1"
+         evidence="1738 p. 272: 'shall be accepted; for he'; the transcription has the sign for a stop it could not read"/>
+    <fix pb="254" before="" tcp="▪" print="." after="" n="2"
+         evidence="1738 p. 254: 'here in this World. John 14 31.'; gap, no stop after World; none after John"/>
+    <fix pb="254" before="" tcp="▪" print="," after="" n="1"
+         evidence="1738 p. 254: 'he suffered from Men, not for'"/>
+    <fix pb="226" before="" tcp="▪" print="" after="" n="2"
+         evidence="1738 p. 226: 'of them; how considerable do they'"/>
+    <fix pb="226" before="" tcp="▪" print="." after="" n="1"
+         evidence="1738 p. 226: 'as particularly, John 6. 37. He'; faint stop; read as likely"/>
+    <fix pb="221" before="" tcp="▪" print="." after="" n="2"
+         evidence="1738 p. 221: 'not be cast off. But you'"/>
+    <fix pb="221" before="" tcp="▪" print="" after="" n="1"
+         evidence="1738 p. 221: 'Men Salvation through him, and has'; small square mark after the comma, not a letter; read as likely"/>
+    <fix pb="202" before="" tcp="▪" print="." after="" n="2"
+         evidence="1738 p. 202: 'fall or no. For Chance'; the transcription has the sign for a stop it could not read"/>
+    <fix pb="202" before="" tcp="▪" print="," after="" n="1"
+         evidence="1738 p. 202: 'or Government, or Authority'; the transcription has the sign for a stop it could not read"/>
+    <fix pb="138" before="" tcp="▪" print="." after="" n="2"
+         evidence="1738 p. 138: 'all clear and open. there would'; a round point, no tail; read as likely"/>
+    <fix pb="138" before="" tcp="▪" print="," after="" n="1"
+         evidence="1738 p. 138: 'for Persons to encounter, to employ'"/>
+    <fix pb="112" before="" tcp="▪" print="," after="" n="2"
+         evidence="1738 p. 112: 'in their general Nature, are distinct'"/>
+    <fix pb="112" before="" tcp="▪" print="," after="" n="1"
+         evidence="1738 p. 112: 'where the latter Words, as we'"/>
+    <fix pb="104" before="" tcp="▪" print="" after="" n="2"
+         evidence="1738 p. 104: 'and turn to God Both these'; gap, no stop"/>
+    <fix pb="104" before="" tcp="▪" print="." after="" n="1"
+         evidence="1738 p. 104: 'which, or about Sin. This is'"/>
+    <fix pb="89" before="" tcp="▪" print="," after="" n="2"
+         evidence="1738 p. 89: 'be accepted of God, as any'"/>
+    <fix pb="89" before="" tcp="▪" print="." after="" n="1"
+         evidence="1738 p. 89: 'Sight, through Jesus Christ. And hence'"/>
+    <fix pb="88" before="viz" tcp="" print="." after="" n="1"
+         evidence="1738 p. 88: 'has been supposed, viz. That we'; small stop"/>
+    <fix pb="85" before="" tcp="▪" print="," after="" n="2"
+         evidence="1738 p. 85: 'been just now shown, how that'"/>
+    <fix pb="85" before="" tcp="▪" print="," after="" n="1"
+         evidence="1738 p. 85: 'utter unworthiness, truly closed, and fallen'"/>
+    <fix pb="84" before="" tcp="▪" print="," after="" n="2"
+         evidence="1738 p. 84: 'Obedience; whereas in Truth, Obedience has'"/>
+    <fix pb="84" before="" tcp="▪" print="," after="" n="1"
+         evidence="1738 p. 84: 'of our modern Divines, who hold'"/>
+    <fix pb="72" before="" tcp="▪" print="," after="" n="1"
+         evidence="1738 p. 72: 'or deserved any Thing, it was'"/>
+    <fix pb="69" before="" tcp="▪" print="," after="" n="3"
+         evidence="1738 p. 69: 'Part of Moses's Law, which'; the transcription has the sign for a stop it could not read"/>
+    <fix pb="69" before="" tcp="▪" print="." after="" n="2"
+         evidence="1738 p. 69: 'Commands of our Parents. And thus'; faint stop"/>
+    <fix pb="69" before="" tcp="▪" print="," after="" n="1"
+         evidence="1738 p. 69: 'such Things being supposed, as Abraham's'"/>
+    <fix pb="68" before="" tcp="▪" print="." after="" n="2"
+         evidence="1738 p. 68: 'laying down his Life. It was'; gap, no stop"/>
+    <fix pb="68" before="" tcp="▪" print=":" after="" n="1"
+         evidence="1738 p. 68: 'or fail'd of obeying: For altho''"/>
+    <fix pb="67" before="" tcp="▪" print="," after="" n="2"
+         evidence="1738 p. 67: 'we are justified by, It can'"/>
+    <fix pb="67" before="" tcp="▪" print="." after="" n="1"
+         evidence="1738 p. 67: 'received of my Father. John 18.'"/>
+    <fix pb="66" before="" tcp="▪" print="," after="" n="1"
+         evidence="1738 p. 66: 'Righteousness, or moral Goodness, it must'"/>
+    <fix pb="65" before="" tcp="▪" print="," after="" n="1"
+         evidence="1738 p. 65: 'by one Man's Disobedience, many were'; tail of the comma nearly lost; read as likely"/>
+    <fix pb="63" before="" tcp="▪" print="" after="" n="1"
+         evidence="1738 p. 63: 'they were performed indeed And therefore,'; gap, no stop"/>
+    <fix pb="62" before="" tcp="▪" print=";" after="" n="2"
+         evidence="1738 p. 62: 'obey and to suffer; in which'"/>
+    <fix pb="62" before="" tcp="▪" print="," after="" n="1"
+         evidence="1738 p. 62: 'to Christ's becoming Man, and being'"/>
+    <fix pb="58" before="" tcp="▪" print="." after="" n="5"
+         evidence="1738 p. 59: 'you keep the Law. And this'"/>
+    <fix pb="58" before="" tcp="▪" print="." after="" n="4"
+         evidence="1738 p. 59: 'every Tittle. Such a'; the transcription has the sign for a stop it could not read"/>
+    <fix pb="58" before="" tcp="▪" print="." after="" n="3"
+         evidence="1738 p. 58: 'eternal Life, Rom. 4. 4. To'"/>
+    <fix pb="58" before="" tcp="▪" print="," after="" n="2"
+         evidence="1738 p. 58: 'exact Obedience to the Law, seems'; the transcription has the sign for a stop it could not read"/>
+    <fix pb="58" before="" tcp="▪" print="" after="" n="1"
+         evidence="1738 p. 58: 'Vol. 2d of his Works. p'"/>
+    <fix pb="46" before="" tcp="▪" print="," after="" n="3"
+         evidence="1738 p. 46: 'whose Iniquities are forgiven, and whose'"/>
+    <fix pb="46" before="" tcp="▪" print="." after="" n="2"
+         evidence="1738 p. 46: '4▪ 6, 7, 8. Even as'"/>
+    <fix pb="46" before="" tcp="▪" print="." after="" n="1"
+         evidence="1738 p. 46: 'by Rom. 4. 6, 7, 8'; no stop can be seen in the scanned copy; the transcription has the sign for a stop it could not read, and the sense wants one"/>
+    <fix pb="45" before="" tcp="▪" print="" after="" n="2"
+         evidence="1738 p. 45: 'in Rom. 4. 4 Now to'; gap, no stop"/>
+    <fix pb="45" before="" tcp="▪" print="" after="" n="1"
+         evidence="1738 p. 45: 'in Rom 11. 6 And if'; gap, no stop"/>
+    <fix pb="42" before="" tcp="▪" print="" after="" n="3"
+         evidence="1738 p. 42: '4, 5, 6, 7 For we'; gap, no stop"/>
+    <fix pb="42" before="" tcp="▪" print="" after="" n="2"
+         evidence="1738 p. 42: 'this may be the 9. Argument,'; line ends here, no stop"/>
+    <fix pb="42" before="" tcp="▪" print="," after="" n="1"
+         evidence="1738 p. 42: 'Religion, and serving God, of our'"/>
+    <fix pb="40" before="" tcp="▪" print="" after="" n="4"
+         evidence="1738 p. 40: '9▪ 4, 5, 6 Speak not'; gap, no stop"/>
+    <fix pb="40" before="" tcp="▪" print="." after="" n="3"
+         evidence="1738 p. 40: 'that in Deut. 9. 4, 5,'"/>
+    <fix pb="40" before="" tcp="▪" print="." after="" n="2"
+         evidence="1738 p. 40: 'the Righteousness of God. Here 'tis'; small faint stop; read as likely"/>
+    <fix pb="40" before="" tcp="▪" print="." after="" n="1"
+         evidence="1738 p. 40: 'evident by Rom. 10. 3. For'"/>
+    <fix pb="38" before="" tcp="▪" print="," after="" n="2"
+         evidence="1738 p. 38: 'condemning the Jews for, is their'"/>
+    <fix pb="38" before="" tcp="▪" print="" after="" n="1"
+         evidence="1738 p. 38: 'of were moral Works And not'; gap, no stop"/>
+    <fix pb="15" before="" tcp="▪" print="." after="" n="4"
+         evidence="1738 p. 15: 'of another-? Chap. 5. 12. But'"/>
+    <fix pb="15" before="" tcp="▪" print="." after="" n="3"
+         evidence="1738 p. 15: 'last Day. Chap. 5. 38, 39,'"/>
+    <fix pb="15" before="" tcp="▪" print="." after="" n="2"
+         evidence="1738 p. 15: '36, 37, 38, 39. He that'; small faint stop; read as likely"/>
+    <fix pb="15" before="" tcp="▪" print="." after="" n="1"
+         evidence="1738 p. 15: 'signify Faith. John 6. 35, 36,'"/>
+    <fix pb="vi" before="" tcp="▪" print="." after="" n="1"
+         evidence="1738 p. vi: 'printing them. Happy'; no stop can be seen in the scanned copy; the transcription has the sign for a stop it could not read, and the sense wants one"/>
+    <fix pb="unknown:004239_0002_1004048327820B50" before="that " tcp="over" print="ever" after=" has been,"
+         evidence="1738 preface (PDF 8): 'to them that ever has been,'"/>
+    <fix pb="iii" before="Things" tcp="." print=":" after=" But their"
+         evidence="1738 preface (PDF 10): 'natural Account of Things: But their'; upper dot faint; read as likely"/>
+    <fix pb="iv" before="" tcp="It" print="If" after=" the"
+         evidence="1738 preface (PDF 11): '&amp; careful Distinction? If the Distinctions'; broken f"/>
+    <fix pb="iv" before="Vertue, " tcp="he" print="be" after=" as"
+         evidence="1738 preface (PDF 11): 'our own Vertue, be as plain'"/>
+    <fix pb="v" before="improving " tcp="thoſe" print="theſe" after=" Diſcourſes"
+         evidence="1738 preface (PDF 12): 'fail of improving these Discourses to'"/>
+    <fix pb="2" before="viz" tcp="" print="." after=" believing"
+         evidence="1738 p. 2: 'is here denoted, viz. believing on'; stop very faint; read as likely"/>
+    <fix pb="2" before="" tcp="—" print=".- " after="They"
+         evidence="1738 p. 2: 'that justifies the Ungodly.- They that oppose'; long rule after the stop"/>
+    <fix pb="4" before="Saying" tcp="" print="," after=" bleſſed"
+         evidence="1738 p. 4: 'Ver. 7, 8. Saying, blessed are'; small comma; read as likely"/>
+    <fix pb="4" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 4: 'mentioned, as a Sinner, &amp; consequently'"/>
+    <fix pb="5" before="Puniſhment" tcp="" print="," after=" but alſo"
+         evidence="1738 p. 5: 'any Obligation to Punishment, but also'"/>
+    <fix pb="5" before="Sins" tcp=":" print=";" after=""
+         evidence="1738 p. 5: 'the Remission of Sins; if it'"/>
+    <fix pb="7" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 7: 'admitted to Communion in, or Participation'"/>
+    <fix pb="7" before="Apoſtle" tcp="" print="," after=" Rom. 4"
+         evidence="1738 p. 7: 'according to the Apostle, Rom. 4'"/>
+    <fix pb="7" before="Rom. 4" tcp="" print="." after=" 25. "
+         evidence="1738 p. 7: 'the Apostle Rom. 4. 25. Who'; only a faint trace of the stop; read as likely"/>
+    <fix pb="7" before="John" tcp="." print="" after=" 5. 24"
+         evidence="1738 p. 7: 'he opposes to Condemnation, John 5. 24'; comma after Condemnation, no stop after John"/>
+    <fix pb="7" before="5. 24" tcp="" print="." after=" "
+         evidence="1738 p. 7: 'Condemnation, John. 5. 24. Verily I'"/>
+    <fix pb="8" before="either" tcp="" print=":" after=" affirmed"
+         evidence="1738 p. 8: 'the Condition is either: affirmed or'; broken stop, specks of a colon; read as likely"/>
+    <fix pb="8" before="Juſtification" tcp="" print="," after=" ſhall"
+         evidence="1738 p. 8: 'Things with which Justification, shall be,'; broken comma among specks; read as likely"/>
+    <fix pb="8" before="not be" tcp="," print=";" after=" and therefore"
+         evidence="1738 p. 8: 'it will not be; and therefore'"/>
+    <fix pb="9" before="with " tcp="j" print="J" after="uſtifica"
+         evidence="1738 p. 9: 'inseparable connection with Justification that the'"/>
+    <fix pb="10" before="tified" tcp="" print="." after=""
+         evidence="1738 p. 10: 'which we are Justified. If Christ'"/>
+    <fix pb="11" before="eternal " tcp="life;" print="Life;" after=" and therefore"
+         evidence="1738 p. 11: 'right to eternal Life; and therefore'"/>
+    <fix pb="11" before="are " tcp="Juſtified" print="juſtified" after=" "
+         evidence="1738 p. 11: 'that we are justified BY Faith,'"/>
+    <fix pb="12" before="" tcp="Excellent" print="Excellency" after=""
+         evidence="1738 p. 12: 'Respect to the Excellency or Goodness'"/>
+    <fix pb="12" before="in us" tcp="" print="," after=" whatſoever,"
+         evidence="1738 p. 12: 'or Acts, in us, whatsoever, that'"/>
+    <fix pb="13" before="viz" tcp="" print="." after=""
+         evidence="1738 p. 13: 'will readily allow, viz. that there'"/>
+    <fix pb="13" before="in Chriſt," tcp="" print=" :" after=""
+         evidence="1738 p. 13: 'being in Christ, : being Members'; a faint colon after the comma, perhaps specks; read as likely"/>
+    <fix pb="14" before="it is" tcp="" print="," after=" in thoſe"
+         evidence="1738 p. 14: 'accepted. So it is, in those'"/>
+    <fix pb="15" before="ſenſe in " tcp="scripture" print="Scripture" after=" ſaid to"
+         evidence="1738 p. 15: 'some sense in Scripture said to'"/>
+    <fix pb="15" before="this Act" tcp="" print="." after=""
+         evidence="1738 p. 15: 'to be this Act. I don't'"/>
+    <fix pb="15" before="that " tcp="ſore" print="fore" after=" mention'd"
+         evidence="1738 p. 15: 'comes into that fore mention'd Union'"/>
+    <fix pb="15" before="caſt out" tcp="" print="." after="; For I"
+         evidence="1738 p. 15: 'no wise cast out.; For I'; misprint in the original, two stops"/>
+    <fix pb="15" before="ſent me" tcp="" print="." after=" ver. 40."
+         evidence="1738 p. 15: 'him that sent me. ver. 40.'"/>
+    <fix pb="15" before="have Life" tcp="" print="." after=""
+         evidence="1738 p. 15: 'ye might have Life. ver. 43,'; stop stands high"/>
+    <fix pb="15" before="me not" tcp=":" print=";" after=" if another"
+         evidence="1738 p. 15: 'ye receive me not; if another'; broken semicolon; read as likely"/>
+    <fix pb="15" before="ceive" tcp="" print="." after=" How can"
+         evidence="1738 p. 15: 'him ye will receive. How can'"/>
+    <fix pb="17" before="the " tcp="son" print="Son" after=" hath Life,"
+         evidence="1738 p. 17: 'that hath the Son hath Life,'"/>
+    <fix pb="17" before="have Life" tcp="," print="." after=""
+         evidence="1738 p. 17: 'ye might have Life. And there'"/>
+    <fix pb="18" before="would be" tcp=";" print="," after=" if he"
+         evidence="1738 p. 18: 'from what would be, if he'"/>
+    <fix pb="19" before=" 2" tcp="" print="." after=" 9. "
+         evidence="1738 p. 19: 'all boasting, Eph. 2. 9. Rom'; faint stop; read as likely"/>
+    <fix pb="19" before="Rom" tcp="" print="." after=""
+         evidence="1738 p. 19: 'Eph. 2 9. Rom. 3. 27.'; faint stop; read as likely"/>
+    <fix pb="20" before="Firſt" tcp="" print="." after=" Such is"
+         evidence="1738 p. 20: 'in the following Arguments, First. Such is'; comma, then a stop after First"/>
+    <fix pb="20" before="Perſon" tcp="" print="s" after=" ſhould"
+         evidence="1738 p. 20: 'or fit that Persons should have'"/>
+    <fix pb="21" before="the in" tcp="fi" print="" after=""
+         evidence="1738 p. 21: 'strangely against the innite evil of'; misprint in the original: in-nite over the line end, for infinite"/>
+    <fix pb="21" before="to God" tcp="." print="," after=" "
+         evidence="1738 p. 21: 'the Creature to God, 'tis worthless'"/>
+    <fix pb="22" before="mentioning" tcp="." print="," after=") is, that"
+         evidence="1738 p. 22: 'thought hardly worth mentioning,) is, that'"/>
+    <fix pb="22" before="heinous" tcp="" print="," after=" is to"
+         evidence="1738 p. 22: 'to be infinitely heinous, is to'"/>
+    <fix pb="22" before="aggravation" tcp="" print="," after=""
+         evidence="1738 p. 22: 'respect to that aggravation, the worthiness'"/>
+    <fix pb="24" before="Chriſt" tcp="," print=";" after=" or having"
+         evidence="1738 p. 24: 'as being in Christ; or having'; specks around it; read as likely"/>
+    <fix pb="25" before="Grace " tcp="of" print="or" after=" Favour,"
+         evidence="1738 p. 25: 'Acts of Grace or Favour, in'"/>
+    <fix pb="25" before="2" tcp="" print="." after=" A divine"
+         evidence="1738 p. 25: 'Excellency in him. 2. A divine'; two faint specks, perhaps 2:; read as likely"/>
+    <fix pb="27" before="for " tcp="ſailing" print="failing" after=" of it;"
+         evidence="1738 p. 27: 'punish us for failing of it;'; worn letter, no clear bar; f or long s; settled by the sense"/>
+    <fix pb="28" before="can " tcp="n" print="" after="ever come"
+         evidence="1738 p. 28: 'alone we can ever come to'"/>
+    <fix pb="29" before="State" tcp="," print=";" after=" and it"
+         evidence="1738 p. 29: 'in a justified State; and it'; upper dot small; read as likely"/>
+    <fix pb="29" before="Obedience" tcp="," print=";" after=" as much"
+         evidence="1738 p. 29: 'of future sincere Obedience; as much'; upper dot small; read as likely"/>
+    <fix pb="26" before="included" tcp="" print="," after=" or whether"
+         evidence="1738 p. 30: 'Ceremonial Law ben't included, or whether'; small mark, stop or comma; read as likely"/>
+    <fix pb="31" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 31: 'in Gal. 3. 17'; no stop can be seen in the scanned copy; the transcription has the sign for a stop it could not read, and the sense wants one"/>
+    <fix pb="32" before="Chap" tcp="" print="." after=" 11. 6."
+         evidence="1738 p. 32: 'without Works, And Chap. 11. 6.'; faint stop; read as likely"/>
+    <fix pb="33" before="Grace. " tcp="St" print="So" after=" Eph. 2"
+         evidence="1738 p. 33: 'no more Grace. So Eph. 2'; broken letter (o)"/>
+    <fix pb="33" before="Eph. 2" tcp="" print="." after=" 8, 9"
+         evidence="1738 p. 33: 'Grace. St Eph. 2. 8, 9'"/>
+    <fix pb="33" before="8, 9" tcp="" print="." after=" For by"
+         evidence="1738 p. 33: 'Eph. 2 8, 9. For by'"/>
+    <fix pb="33" before="v" tcp="" print="." after=""
+         evidence="1738 p. 33: 'with the 9th v. There he'"/>
+    <fix pb="33" before="" tcp="▪" print="" after=""
+         evidence="1738 p. 33: 'Blood. And so he goes on'"/>
+    <fix pb="34" before="afterward" tcp="" print="." after=" ver. 23.)"
+         evidence="1738 p. 34: 'repeated over again, afterward. ver. 23.)'"/>
+    <fix pb="34" before="" tcp="▪" print=":" after=""
+         evidence="1738 p. 34: 'of the Mosaic Administration: They are'; broken stop, perhaps a semicolon; read as likely"/>
+    <fix pb="34" before="uſed" tcp="." print="," after=" "
+         evidence="1738 p. 34: 'I have already used, viz. That'"/>
+    <fix pb="35" before=" i" tcp="" print="." after=" e. The"
+         evidence="1738 p. 35: 'transgress the Law. i. e. The'"/>
+    <fix pb="35" before="Chap" tcp="" print="." after=" 3"
+         evidence="1738 p. 35: 'to that Doctrine, Chap. 3. 20. That'"/>
+    <fix pb="35" before=" 3" tcp="" print="." after=" 20. That"
+         evidence="1738 p. 35: 'to that Doctrine, Chap. 3. 20. That'"/>
+    <fix pb="36" before="'tis by the Law's forbidding Sin" tcp="" print="." after=" "
+         evidence="1738 p. 36: 'the Law's forbidding Sin. Chap. 7.'"/>
+    <fix pb="37" before="worketh Wrath" tcp=";" print="," after=" "
+         evidence="1738 p. 37: 'the Law worketh Wrath, for where'"/>
+    <fix pb="37" before="Chap" tcp="" print="." after=" 7"
+         evidence="1738 p. 37: 'Transgression: And so, Chap. 7. 13. That'; stop after 7 a mere trace; read as likely"/>
+    <fix pb="37" before=" 7" tcp="" print="." after=" 13. "
+         evidence="1738 p. 37: 'Transgression: And so, Chap. 7. 13. That'; stop after 7 a mere trace; read as likely"/>
+    <fix pb="37" before="Works" tcp="" print="?" after=" "
+         evidence="1738 p. 37: 'what Law? of Works? Nay; but'"/>
+    <fix pb="38" before="Works " tcp="left" print="leſt" after=" any Man"
+         evidence="1738 p. 38: 'Not of Works lest any Man'"/>
+    <fix pb="38" before="Adultery" tcp="" print="." after=" doſt thou"
+         evidence="1738 p. 38: 'should not commit Adultery. dost thou'"/>
+    <fix pb="40" before="Thing" tcp="" print="." after=" It is"
+         evidence="1738 p. 40: 'signifying the same Thing. It is'"/>
+    <fix pb="40" before="neſs" tcp="" print="," after=" have not"
+         evidence="1738 p. 40: 'establish their own Righteousness, have not'"/>
+    <fix pb="40" before="Scriptures" tcp="" print="," after=" where"
+         evidence="1738 p. 40: 'Agreement with other Scriptures, where we'; small mark standing off the word, stop or comma; read as likely"/>
+    <fix pb="41" before="v" tcp="" print="." after=" Not for"
+         evidence="1738 p. 41: 'in the 6. v. Not for'"/>
+    <fix pb="41" before="18. 9" tcp="" print="." after=" &amp;c.—"
+         evidence="1738 p. 41: 'Sense; Luke 18. 9. &amp;c.-And he'"/>
+    <fix pb="42" before="of the ceremonial Law" tcp="" print="," after=" "
+         evidence="1738 p. 42: 'of the ceremonial Law, viz. What'; small mark, stop or comma; read as likely"/>
+    <fix pb="42" before="Tit" tcp="" print="." after=""
+         evidence="1738 p. 42: 'the Apostle in Tit. 3. 3,'"/>
+    <fix pb="42" before="fooliſh" tcp="" print="," after=" diſobedient,"
+         evidence="1738 p. 42: 'also were sometimes foolish, disobedient, deceived,'"/>
+    <fix pb="44" before="uſes" tcp="" print="," after=" that he"
+         evidence="1738 p. 44: 'the Expression he uses, that he'"/>
+    <fix pb="45" before="juſtified by Grace" tcp="." print="," after=""
+         evidence="1738 p. 45: 'are justified by Grace, v. 7.'"/>
+    <fix pb="45" before="Rom" tcp="" print="." after=""
+         evidence="1738 p. 45: 'Works as in Rom. 11. 6▪'; faint stop; read as likely"/>
+    <fix pb="45" before="us by Works of the Law" tcp="" print="." after=""
+         evidence="1738 p. 45: 'Works of the Law. 10. The'; small broken stop; read as likely"/>
+    <fix pb="46" before="proved " tcp="proceeding" print="preceeding" after=" on the"
+         evidence="1738 p. 46: 'may be proved preceeding on the'; misprint in the original"/>
+    <fix pb="47" before="Summer" tcp="" print="." after=" I acknowledged"
+         evidence="1738 p. 47: 'the drought of Summer. I acknowledged'"/>
+    <fix pb="47" before="the " tcp="argument;" print="Argument;" after=" if our"
+         evidence="1738 p. 47: 'here is the Argument; if our'"/>
+    <fix pb="47" before="that " tcp="place," print="Place," after=" "
+         evidence="1738 p. 47: 'taken from that Place, Rom 10.'"/>
+    <fix pb="47" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 47: 'on this wise, &amp;c. Here two'; no stop can be seen in the scanned copy; the transcription has the sign for a stop it could not read, and the sense wants one"/>
+    <fix pb="48" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 48: 'Justification by the Law, in the'"/>
+    <fix pb="48" before="this Chap" tcp="" print="." after=" "
+         evidence="1738 p. 48: 'v, of this Chap. For they'"/>
+    <fix pb="49" before="Faith " tcp="faith" print="ſaith" after=" "
+         evidence="1738 p. 49: 'Righteousness of Faith saith otherwise, and'"/>
+    <fix pb="50" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 50: 'glorified; Rom. 4. 16. Therefore it'"/>
+    <fix pb="55" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 55: 'Account, as the other, There is'"/>
+    <fix pb="55" before="v. 1" tcp="" print="2" after=". the next"
+         evidence="1738 p. 55: 'them, (as v. 12. the next'"/>
+    <fix pb="56" before="Obedience, in" tcp="" print="," after=" order"
+         evidence="1738 p. 56: 'a positive Obedience, in, order to'; low mark after the word; read as likely"/>
+    <fix pb="57" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 57: 'Way of being obeyed. But now'"/>
+    <fix pb="58" before="Righteouſneſs" tcp="," print=";" after=" before"
+         evidence="1738 p. 58: 'Righteousness is no Righteousness; before a'; upper dot close to the s; read as likely"/>
+    <fix pb="58" before="properly under" tcp="" print="-  " after=""
+         evidence="1738 p. 58: 'of Righteousness, properly under-  stood, lies in'; quotation mark in the margin at each line start"/>
+    <fix pb="58" before="and " tcp="being" print="bring" after=" Death"
+         evidence="1738 p. 59: 'of Immortality, and bring Death upon'"/>
+    <fix pb="58" before="Righteous: " tcp="Theſe" print="Thoſe" after=" who have"
+         evidence="1738 p. 59: 'to the Righteous: Those who have'"/>
+    <fix pb="58" before="Unjuſt, i e" tcp="" print="." after=" exact"
+         evidence="1738 p. 59: 'or Unjust, i e. exact Performers,'; no stop after i"/>
+    <fix pb="58" before="viz" tcp="" print="." after=""
+         evidence="1738 p. 59: 'Testament tells us, viz. in the'; faint stop"/>
+    <fix pb="58" before="Moſes" tcp="," print="." after=""
+         evidence="1738 p. 59: 'Law delivered by Moses. John 1'"/>
+    <fix pb="58" before="John 1" tcp="" print="." after=" 17. "
+         evidence="1738 p. 59: 'by Moses, John 1. 17. The'"/>
+    <fix pb="58" before="Diſtinction" tcp="" print="." after=" Rom. 2."
+         evidence="1738 p. 59: 'without any other Distinction. Rom. 2.'"/>
+    <fix pb="58" before="the " tcp="Heavers" print="Hearers" after=" of the"
+         evidence="1738 p. 59: '13. Not the Hearers of the'"/>
+    <fix pb="60" before="longing" tcp="," print="" after=" to us,"
+         evidence="1738 p. 60: 'Righteousness, some way belonging to us,'"/>
+    <fix pb="61" before=" " tcp="he" print="be" after=" reckon'd"
+         evidence="1738 p. 61: 'Christ's Obedience should be reckon'd to'"/>
+    <fix pb="61" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 61: 'Man's Guilt upon him, he himself'; tail of the comma nearly lost, looks like a full stop; read as likely"/>
+    <fix pb="61" before=" " tcp="" print="'" after="till"
+         evidence="1738 p. 61: 'not be acquitted, 'till he had'"/>
+    <fix pb="62" before="Heb" tcp="" print="." after=""
+         evidence="1738 p. 62: 'as our forerunner. Heb. 6. 20. We are'"/>
+    <fix pb="62" before=" 6" tcp="" print="." after=" 20"
+         evidence="1738 p. 62: 'as our forerunner. Heb. 6. 20. We are'"/>
+    <fix pb="62" before=" 20" tcp="" print="." after=" We are"
+         evidence="1738 p. 62: 'as our forerunner. Heb. 6. 20. We are'"/>
+    <fix pb="63" before="acted in " tcp="then," print="them," after=" and then"
+         evidence="1738 p. 63: 'Christ acted in them, and then'"/>
+    <fix pb="64" before="" tcp="5. 9" print=" 5. 9." after=""
+         evidence="1738 p. 64: 'they do in Rev. 5. 9. 3. Justification'"/>
+    <fix pb="67" before=" I, " tcp="ſo" print="lo" after=" I come;"
+         evidence="1738 p. 67: 'Then said I, lo I come;'"/>
+    <fix pb="68" before="Nature" tcp="" print="s" after=" of the"
+         evidence="1738 p. 68: 'nothing in the Natures of the'"/>
+    <fix pb="70" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 70: 'as well as others, have Atonement'"/>
+    <fix pb="70" before="Rom" tcp="" print="." after=""
+         evidence="1738 p. 70: '12, 1•. and Rom. 8. 3,'; only a small speck of the stop shows; read as likely"/>
+    <fix pb="71" before="Croſs" tcp="" print="." after=" Heb. 5."
+         evidence="1738 p. 71: 'Death of the Cross. Heb. 5.'"/>
+    <fix pb="71" before="5. 8" tcp="" print="." after=" "
+         evidence="1738 p. 71: 'Cross Heb. 5. 8. Though he'"/>
+    <fix pb="74" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 74: 'God's Favour and Acceptance, before we'"/>
+    <fix pb="74" before="vour" tcp="" print="." after=""
+         evidence="1738 p. 74: 'Fruit of God's Favour. Indeed, neither'"/>
+    <fix pb="75" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 75: 'which he rewards her, by giving'"/>
+    <fix pb="76" before="viz" tcp="" print="." after=""
+         evidence="1738 p. 76: 'of another Point, viz. Whether any'"/>
+    <fix pb="77" before="Philip. 3" tcp="" print="." after=" 9. "
+         evidence="1738 p. 77: 'in him. Philip. 3. 9. That'; faint stop"/>
+    <fix pb="77" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 77: 'Acceptance to Life depends. God in'"/>
+    <fix pb="78" before="2 Sam" tcp="" print="." after=" 12. 13."
+         evidence="1738 p. 78: 'speaks of, 2 Sam. 12. 13.'"/>
+    <fix pb="80" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 80: 'of obtaining these Blessings. And so'"/>
+    <fix pb="81" before="them but" tcp="," print="" after=" Dung that"
+         evidence="1738 p. 81: 'do count them but Dung that'"/>
+    <fix pb="81" before="thus " tcp="fought" print="ſought" after=" to at"
+         evidence="1738 p. 81: 'that he thus sought to attain'; long s"/>
+    <fix pb="81" before="Repentance" tcp="" print="," after=""
+         evidence="1738 p. 81: 'future Faith and Repentance, are respected'; faint comma"/>
+    <fix pb="82" before="the " tcp="Thing" print="Thiug" after=" that was"
+         evidence="1738 p. 82: 'which is the Thiug that was'; misprint in the original (turned n)"/>
+    <fix pb="82" before="Well" tcp="," print=":" after=" becauſe"
+         evidence="1738 p. 82: 'Rom 11. 20. Well: because of'; broken italic colon"/>
+    <fix pb="83" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 83: 'in Word or Deed, to do'"/>
+    <fix pb="84" before="anſwer " tcp="objections." print="Objections." after=""
+         evidence="1738 p. 84: 'viz To answer Objections. Object. 1 We'"/>
+    <fix pb="84" before="Object" tcp="" print="." after=""
+         evidence="1738 p. 84: 'viz To answer Objections. Object. 1 We'"/>
+    <fix pb="84" before="Rom. 2" tcp="" print="." after=" 7"
+         evidence="1738 p. 84: 'Obedience, in Rom. 2. 7. To them'; faint stops"/>
+    <fix pb="84" before=" 7" tcp="" print="." after=" "
+         evidence="1738 p. 84: 'Obedience, in Rom. 2. 7. To them'; faint stops"/>
+    <fix pb="87" before="Object" tcp="" print="." after=""
+         evidence="1738 p. 87: 'leaves the Body. Object. 3. Our'"/>
+    <fix pb="88" before="Objection" tcp="." print="," after=" I would"
+         evidence="1738 p. 88: 'Part of this Objection, I would'"/>
+    <fix pb="89" before="his " tcp="Eves." print="Eyes." after=" So Heb."
+         evidence="1738 p. 89: 'precious in his Eyes. So Heb.'"/>
+    <fix pb="89" before="by him" tcp="" print="." after=""
+         evidence="1738 p. 89: 'the Father by him. To act'"/>
+    <fix pb="91" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 91: 'do after this manner, he might'"/>
+    <fix pb="91" before="truly " tcp="he" print="be" after=" ſaid to"
+         evidence="1738 p. 91: 'he might truly be said to'"/>
+    <fix pb="91" before="Grace" tcp="s" print="" after=" to"
+         evidence="1738 p. 91: 'Gratitude, and other Grace towards God,'"/>
+    <fix pb="92" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 92: 'what would have been, if Man'"/>
+    <fix pb="92" before="43. 4" tcp="" print="." after=" "
+         evidence="1738 p. 92: 'Account. Isai 43. 4. Since thou'; small stop"/>
+    <fix pb="92" before="that he " tcp="all" print="alſo" after=" ſets a"
+         evidence="1738 p. 92: 'follows, that he also sets a'"/>
+    <fix pb="92" before="valuable" tcp="" print=" in" after=" his Eyes,"
+         evidence="1738 p. 92: 'is more valuable in his Eyes,'"/>
+    <fix pb="94" before="maintain'd" tcp="" print="." after=" 'Tis no"
+         evidence="1738 p. 94: 'Doctrine we have maintain'd. 'Tis no'; small stop"/>
+    <fix pb="94" before="ſays Col" tcp="" print="." after=" 1. 24."
+         evidence="1738 p. 94: 'his Sufferings, says Col. 1. 24.'"/>
+    <fix pb="94" before="Matth" tcp="" print="." after=" 25. 35,"
+         evidence="1738 p. 94: 'same Purpose is Matth. 25. 35,'"/>
+    <fix pb="95" before="Dutifulneſs" tcp="," print=";" after=" but that"
+         evidence="1738 p. 95: 'Reward for his Dutifulness; but that'"/>
+    <fix pb="96" before="2, 3" tcp="" print="." after=" Chap."
+         evidence="1738 p. 96: 'Chap. 12. 2, 3. Chap. 13.'"/>
+    <fix pb="96" before="Glory" tcp="" print="." after=" The Saints"
+         evidence="1738 p. 96: 'to such exceeding Glory. The Saints'"/>
+    <fix pb="97" before="Prince, " tcp="of" print="or" after=" ſhould"
+         evidence="1738 p. 97: 'of a Prince, or should be'; blotted r"/>
+    <fix pb="97" before="lue " tcp="in" print="on" after=" their"
+         evidence="1738 p. 97: 'a high Value on their V•i•ue•'; o broken, only its left curve shows; read as likely"/>
+    <fix pb="97" before="Performance" tcp="" print="s" after=". Their"
+         evidence="1738 p. 97: 'their V•i•ue• and Performances. Their meek'"/>
+    <fix pb="97" before="Offering" tcp="" print="s" after=" are "
+         evidence="1738 p. 97: 'pleasant Fruits, their Offerings are an'"/>
+    <fix pb="97" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 97: 'the Foundation of it. The Thing'"/>
+    <fix pb="97" before="World" tcp="." print="," after=""
+         evidence="1738 p. 97: 'to obtain that World, &amp;c. And Luke'"/>
+    <fix pb="97" before=" &amp;c" tcp="" print="." after=" And Luke"
+         evidence="1738 p. 97: 'to obtain that World, &amp;c. And Luke'"/>
+    <fix pb="97" before="ſuffer" tcp="" print="." after=""
+         evidence="1738 p. 97: 'which ye also suffer. There is'"/>
+    <fix pb="98" before="Reſpect to " tcp="the" print="this" after=" "
+         evidence="1738 p. 98: 'With Respect to this second Part'"/>
+    <fix pb="101" before="Cor. 12" tcp="" print="." after=" 18 "
+         evidence="1738 p. 101: '&amp;c. 1 Cor. 12. 18 God'"/>
+    <fix pb="101" before="Object" tcp="" print="." after=""
+         evidence="1738 p. 101: 'abound in them. Object. 4 It'"/>
+    <fix pb="102" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 102: 'Unworthiness of their Unbelief. The admitting'"/>
+    <fix pb="103" before="preciou" tcp="" print="s" after=" Gift,"
+         evidence="1738 p. 103: 'any great and precious Gift, but'; s broken"/>
+    <fix pb="103" before="Acts 13" tcp="" print="." after=" 46"
+         evidence="1738 p. 103: 'to understand Acts 13. 46. It was'; only a speck of the stop after 46; read as likely"/>
+    <fix pb="103" before=" 46" tcp="" print="." after=" "
+         evidence="1738 p. 103: 'to understand Acts 13. 46. It was'; only a speck of the stop after 46; read as likely"/>
+    <fix pb="103" before="conſiſt" tcp="" print="." after=""
+         evidence="1738 p. 103: 'in great Part consist. But it'"/>
+    <fix pb="103" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 103: 'and that is Faith. Faith and'; space before the stop"/>
+    <fix pb="103" before="Juſtification, " tcp="not" print="nor" after=" are they"
+         evidence="1738 p. 103: 'Conditions of Justification, nor are they'"/>
+    <fix pb="104" before="from" tcp="" print="." after=" Acts 26."
+         evidence="1738 p. 104: 'what is turned from. Acts 26.'"/>
+    <fix pb="104" before="Chap" tcp="" print="." after=" 15. 7,"
+         evidence="1738 p. 104: 'likewise perish; And Chap. 15. 7,'"/>
+    <fix pb="104" before="periſh" tcp=";" print="." after=""
+         evidence="1738 p. 104: 'shall all likewise perish. And Chap'"/>
+    <fix pb="105" before="3. 9" tcp="" print="." after=" "
+         evidence="1738 p. 105: '2 Pet. 3. 9. The Lord'; a second speck above the stop makes it look like a colon; page blotted; read as likely"/>
+    <fix pb="105" before="ward" tcp="" print="," after=" not wil"
+         evidence="1738 p. 105: 'Long-suffering to us ward, not willing'; comma without its tail; read as likely"/>
+    <fix pb="105" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 105: 'should come to Repentance. 'Tis plain'; gap, no stop"/>
+    <fix pb="105" before="Now, 'ti" tcp="" print="s" after=" true,"
+         evidence="1738 p. 105: 'Now, 'tis true'; the s is broken"/>
+    <fix pb="105" before="blotted out" tcp=":" print=";" after=" But if"
+         evidence="1738 p. 105: 'may be blotted out; But if'; blotted; read as likely"/>
+    <fix pb="105" before="What i" tcp="" print="s" after=" Converſion,"
+         evidence="1738 p. 105: 'What is Conversion'; the s is broken"/>
+    <fix pb="105" before="Chriſt" tcp="" print="," after=" or the"
+         evidence="1738 p. 105: 'Soul's closing with Christ, or the'"/>
+    <fix pb="106" before="that i" tcp="" print="s" after=" called"
+         evidence="1738 p. 106: 'that is called Faith'; the s is broken"/>
+    <fix pb="106" before="evangelical Repentance" tcp="" print="." after=""
+         evidence="1738 p. 106: 'it is evangelical Repentance. or Repentance'; misprint for a comma in the original, or its tail lost"/>
+    <fix pb="106" before="Saying unto the People, that they ſhould believe on him" tcp="" print="," after=""
+         evidence="1738 p. 106: 'should believe on him, &amp;c. are'"/>
+    <fix pb="107" before="Mediator. 3" tcp="" print="." after=" That this"
+         evidence="1738 p. 107: 'by the Mediator. 3. That this'"/>
+    <fix pb="108" before="miſed" tcp=":" print=";" after=" If Repentance"
+         evidence="1738 p. 108: 'of Sins is promised; If Repentance'"/>
+    <fix pb="108" before="Pſalm 32" tcp="" print="." after=" ſpeaking"
+         evidence="1738 p. 108: 'Psalmist in Psalm 32. speaking of'"/>
+    <fix pb="108" before="the " tcp="Men" print="Man" after=" whoſe"
+         evidence="1738 p. 108: 'Blessedness of the Man whose Transgression'"/>
+    <fix pb="109" before="Paul" tcp="" print="," after=""
+         evidence="1738 p. 109: 'therefore the Apostle Paul, in the'"/>
+    <fix pb="109" before="the " tcp="p" print="P" after="ro"
+         evidence="1738 p. 109: 'to which the Promise is made.'; broken at the line end, capital P"/>
+    <fix pb="111" before="Table" tcp="." print=":" after=" Then Jeſus"
+         evidence="1738 p. 111: 'from their Master's Table: Then Jesus'"/>
+    <fix pb="111" before="thee" tcp="," print=";" after=" but ſay"
+         evidence="1738 p. 111: 'to come unto thee; but say'"/>
+    <fix pb="112" before="1. 15" tcp="" print="." after=" "
+         evidence="1738 p. 112: 'in Mark 1. 15. Repent ye,'; only a speck of the stop; read as likely"/>
+    <fix pb="112" before="forementioned" tcp="" print="." after=" Matth."
+         evidence="1738 p. 112: 'distinct, than those forementioned. Matth. 21.'"/>
+    <fix pb="112" before="21. 32" tcp="" print="." after=" "
+         evidence="1738 p. 112: 'forementioned Matth. 21. 32. And ye'"/>
+    <fix pb="112" before="19 4" tcp="" print="." after=" ſeems"
+         evidence="1738 p. 112: 'in Acts 19 4. seems to'"/>
+    <fix pb="112" before="Acts " tcp="20 21" print="20. 21." after=" "
+         evidence="1738 p. 112: 'together, is Acts 20. 21. Testifying both'"/>
+    <fix pb="112" before="jected" tcp="." print="," after=" that in"
+         evidence="1738 p. 112: 'It may be objected, that in'"/>
+    <fix pb="112" before="Place" tcp="." print="," after=" Faith"
+         evidence="1738 p. 112: 'that in this Place, Faith and'"/>
+    <fix pb="113" before="deſcribed" tcp="." print="," after=" is indeed"
+         evidence="1738 p. 113: 'that has been described, is indeed'"/>
+    <fix pb="113" before="an, prea" tcp="" print="ch" after=""
+         evidence="1738 p. 113: 'preach-/ing the Baptism'"/>
+    <fix pb="113" before="Acts 5" tcp="" print="." after=" 31. "
+         evidence="1738 p. 113: 'all Nations. Acts 5. 31. Him'; faint stop; read as likely"/>
+    <fix pb="113" before="Sins" tcp="" print="." after=" Chap 2"
+         evidence="1738 p. 113: 'and Forgiveness of Sins. Chap 2,'; faint stop"/>
+    <fix pb="113" before="Chap 2" tcp="," print="." after=" 38"
+         evidence="1738 p. 113: 'of Sins Chap 2. 38. Repent, and'"/>
+    <fix pb="113" before=" 38" tcp="" print="." after=" Repent,"
+         evidence="1738 p. 113: 'of Sins Chap 2. 38. Repent, and'"/>
+    <fix pb="113" before="41, 42" tcp="" print="." after=" "
+         evidence="1738 p. 113: '26 40, 41, 42. Job 33.'; faint stop"/>
+    <fix pb="113" before=" " tcp="32. 5" print="32 5." after=" "
+         evidence="1738 p. 113: '27, 28. Psalm 32 5. Prov. 28'; gap, no stop"/>
+    <fix pb="113" before=" 28" tcp="" print="." after=" 13. "
+         evidence="1738 p. 113: '32. 5 Prov. 28. 13. Jer.'"/>
+    <fix pb="114" before="" tcp="fied" print="- fied," after=" "
+         evidence="1738 p. 114: 'a Man is justi- fied, and not'"/>
+    <fix pb="116" before="of St" tcp="" print="." after=" "
+         evidence="1738 p. 116: 'this Passage of St. James, that'"/>
+    <fix pb="118" before="34, 35" tcp="" print="." after=" "
+         evidence="1738 p. 118: 'Context. Verse 34, 35. Out of'"/>
+    <fix pb="118" before="conſidered" tcp="" print="," after=" that he"
+         evidence="1738 p. 118: ''tis to be considered, that he'"/>
+    <fix pb="118" before="Rom. 2" tcp="" print="." after=" 5."
+         evidence="1738 p. 118: 'of God, Rom. 2. 5. To'"/>
+    <fix pb="118" before="latter" tcp="" print="." after=" Senſe,"
+         evidence="1738 p. 118: 'understood in the latter. Sense, for'; small stop, close to the next word; misprint or speck; read as likely"/>
+    <fix pb="118" before="alike concerned" tcp="" print="." after=""
+         evidence="1738 p. 118: 'Fitness, is alike concerned. And therefore'"/>
+    <fix pb="119" before="Words a" tcp="" print="s" after=" "
+         evidence="1738 p. 119: 'So such Words as justify, condemn,'"/>
+    <fix pb="119" before="us to" tcp="" print="." after=" For 'tis"
+         evidence="1738 p. 119: 'naturally lead us to. For 'tis'"/>
+    <fix pb="120" before="" tcp="▪" print="'s" after=""
+         evidence="1738 p. 120: 'of God, concerning Abraham's Sincerity, manifested'; damaged apostrophe"/>
+    <fix pb="121" before="of, Gen" tcp="" print="." after=" 22. 12"
+         evidence="1738 p. 121: 'have Account of, Gen. 22. 12'"/>
+    <fix pb="121" before="22. 12" tcp="" print="." after=" "
+         evidence="1738 p. 121: 'of, Gen 22. 12. Now I'"/>
+    <fix pb="121" before="Evidence" tcp="" print="." after=""
+         evidence="1738 p. 121: 'Works as an Evidence. And where'"/>
+    <fix pb="121" before="Jericho" tcp="" print="." after=""
+         evidence="1738 p. 121: 'to spy out Jericho. This was'"/>
+    <fix pb="121" before="Faith. Heb" tcp="" print="." after=" 11"
+         evidence="1738 p. 121: 'of her Faith. Heb. 11. 31. By Faith'; tight setting, faint stops; read as likely"/>
+    <fix pb="121" before=" 11" tcp="" print="." after=" 31"
+         evidence="1738 p. 121: 'of her Faith. Heb. 11. 31. By Faith'; tight setting, faint stops; read as likely"/>
+    <fix pb="121" before=" 31" tcp="" print="." after=" "
+         evidence="1738 p. 121: 'of her Faith. Heb. 11. 31. By Faith'; tight setting, faint stops; read as likely"/>
+    <fix pb="121" before="but this" tcp="" print="." after=""
+         evidence="1738 p. 121: 'of her but this. 4. If'"/>
+    <fix pb="124" before=" Gal" tcp="" print="." after=" 1. 6,"
+         evidence="1738 p. 124: 'him be accursed. Gal. 1. 6,'; very faint stop; read as likely"/>
+    <fix pb="124" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 124: 'Holy Ghost in them. And doubtless'"/>
+    <fix pb="124" before="the Co" tcp="n" print="" after="venant"
+         evidence="1738 p. 124: 'lies, between the Covenant of Grace,'"/>
+    <fix pb="125" before="by Rom" tcp="" print="." after=" 4"
+         evidence="1738 p. 125: 'is evident by Rom. 4, 16 Therefore'; faint stop after Rom; comma after 4"/>
+    <fix pb="125" before=" 4" tcp="" print="," after=" 16 "
+         evidence="1738 p. 125: 'is evident by Rom. 4, 16 Therefore'; faint stop after Rom; comma after 4"/>
+    <fix pb="125" before="Chap. 3" tcp="" print="." after=" 20, 24"
+         evidence="1738 p. 125: 'Grace. And, Chap. 3. 20, 24'"/>
+    <fix pb="125" before="freely" tcp="" print="," after=" by his"
+         evidence="1738 p. 125: 'his Sight;-Being justified freely, by his'; small broken comma; read as likely"/>
+    <fix pb="125" before="Grace" tcp="," print=";" after=" otherwiſe"
+         evidence="1738 p. 125: 'is no more Grace; otherwise Work'"/>
+    <fix pb="125" before="Gal. " tcp="5 4" print="5. 4." after=" "
+         evidence="1738 p. 125: 'more Work. Gal. 5. 4. Whosoever of'"/>
+    <fix pb="126" before="Chap" tcp="" print="." after=" 1. Verſe"
+         evidence="1738 p. 126: 'is not another, Chap. 1. Verse'"/>
+    <fix pb="126" before="firſt" tcp="" print="." after=" Covenant,"
+         evidence="1738 p. 126: 'Grace and the first. Covenant, must'; stop stands just before Covenant; stray type or speck; read as likely"/>
+    <fix pb="126" before="fied" tcp="" print="." after=""
+         evidence="1738 p. 126: 'Sinner may be justified. Something beyond'; faint stop"/>
+    <fix pb="126" before="Knowle" tcp="d" print="" after="ge of this,"
+         evidence="1738 p. 126: 'come to the Knowlege of this,'"/>
+    <fix pb="126" before="dom" tcp="." print="," after=" &amp; Righteouſneſs,"
+         evidence="1738 p. 126: 'made unto us, Wisdom, &amp; Righteousness,'"/>
+    <fix pb="127" before="needleſs. Gal. 5 4" tcp="" print="." after=" "
+         evidence="1738 p. 127: 'needless. Gal. 5 4. Christ is'; faint stop; none after 5"/>
+    <fix pb="127" before="Redemption. Gal" tcp="" print="." after=" 2"
+         evidence="1738 p. 127: 'Work of Redemption. Gal. 2. 21. If'"/>
+    <fix pb="127" before=" 2" tcp="" print="." after=" 21. "
+         evidence="1738 p. 127: 'Work of Redemption. Gal. 2. 21. If'"/>
+    <fix pb="127" before="nothing" tcp="" print="." after=" I have"
+         evidence="1738 p. 127: 'have shewn are nothing. I have'"/>
+    <fix pb="129" before="that God" tcp="" print="," after=" himſelf"
+         evidence="1738 p. 129: 'of Justification that God, himself has'"/>
+    <fix pb="129" before="appointed" tcp="" print="." after=" So that"
+         evidence="1738 p. 129: 'God himself has appointed. So that'"/>
+    <fix pb="129" before="himſelf" tcp="" print="," after=" for certain"
+         evidence="1738 p. 129: 'read that he himself, for certain'"/>
+    <fix pb="129" before="Righteouſneſs of God" tcp="" print="." after=""
+         evidence="1738 p. 129: 'the Righteousness of God. And this'"/>
+    <fix pb="129" before="than the other" tcp="" print="." after=""
+         evidence="1738 p. 129: 'rather than the other. That is,'"/>
+    <fix pb="130" before="cloſe " tcp="'" print="" after="with it,"
+         evidence="1738 p. 130: 'would immediately close with it, and'"/>
+    <fix pb="131" before="viz." tcp="" print=" in" after=" preaching"
+         evidence="1738 p. 131: 'the Baptist consisted, viz. in preaching the'; gap, no stop"/>
+    <fix pb="133" before="him " tcp="&amp;" print="," after=" actually"
+         evidence="1738 p. 133: 'come immediately before him, actually introduce'"/>
+    <fix pb="133" before="auguration" tcp="," print=";" after=" as he"
+         evidence="1738 p. 133: 'in his solemn Inauguration; as he'"/>
+    <fix pb="134" before="quiry" tcp="" print="." after=" Luke 3"
+         evidence="1738 p. 134: 'made the same Inquiry. Luke 3'"/>
+    <fix pb="134" before="Luke 3" tcp="" print="." after=" 12"
+         evidence="1738 p. 134: 'same Inquiry Luke 3. 12, &amp; 14.'; specks after 3, comma after 12; read as likely"/>
+    <fix pb="134" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 134: 'same Inquiry Luke 3. 12, &amp; 14.'; specks after 3, comma after 12; read as likely"/>
+    <fix pb="134" before="11. 12" tcp="" print="." after=" "
+         evidence="1738 p. 134: 'Force. Matth. 11. 12. From the'"/>
+    <fix pb="135" before="ſome " tcp="Degrees of the" print="conſiderable" after=" Awakenings"
+         evidence="1738 p. 135: 'are under some considerable Awakenings of God's'"/>
+    <fix pb="135" before="truly ſo" tcp="" print="," after=" have "
+         evidence="1738 p. 135: 'to be truly so, have strong'"/>
+    <fix pb="135" before="Condition" tcp="," print=";" after=" and to"
+         evidence="1738 p. 135: 'of a natural Condition; and to'"/>
+    <fix pb="135" before="" tcp="▪" print=";" after=""
+         evidence="1738 p. 135: 'God, this Concern prevails; above all'"/>
+    <fix pb="135" before="in him" tcp=":" print=";" after=" there"
+         evidence="1738 p. 135: 'strong Resolutions in him; there must'"/>
+    <fix pb="137" before="4" tcp="" print="." after=" Preſſing"
+         evidence="1738 p. 137: 'Endeavours go together. 4. Pressing into'"/>
+    <fix pb="137" before="getting into the Kingdom of God" tcp="" print="." after=""
+         evidence="1738 p. 137: 'the Kingdom of God. Persons may'"/>
+    <fix pb="137" before="that is" tcp="" print="," after=" beſide"
+         evidence="1738 p. 137: 'something else that is, beside their'"/>
+    <fix pb="137" before="Minds" tcp="" print="," after=" they can't"
+         evidence="1738 p. 137: 'engaged in their Minds, they can't'; small broken comma; read as likely"/>
+    <fix pb="140" before="" tcp="way" print="why" after=""
+         evidence="1738 p. 140: 'II. To shew why the Kingdom'"/>
+    <fix pb="140" before="" tcp="Periſhing" print="periſhing" after=" Neceſſity"
+         evidence="1738 p. 140: 'are in a perishing Necessity of'"/>
+    <fix pb="141" before="will be " tcp="funk" print="ſunk" after=" down into"
+         evidence="1738 p. 141: 'They will be sunk down into'"/>
+    <fix pb="142" before="Truth: So" tcp="" print="," after=" that there"
+         evidence="1738 p. 142: 'Justice, and Truth: So, that there'; page has many specks; read as likely"/>
+    <fix pb="142" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 142: 'should be thus sought, because of'"/>
+    <fix pb="143" before="Buſineſs" tcp="" print="," after=" unleſs"
+         evidence="1738 p. 143: 'engaged in this Business, unless it'"/>
+    <fix pb="144" before="Earneſtnes" tcp=";" print="" after="s without"
+         evidence="1738 p. 144: 'to a thorough Earnestness without some'"/>
+    <fix pb="144" before="Neighbour" tcp="" print="." after=" 'Tis in"
+         evidence="1738 p. 144: 'and towards your Neighbour. 'Tis in'"/>
+    <fix pb="144" before="the Might" tcp="" print="," after=""
+         evidence="1738 p. 144: 'with all the Might, he has,'; blotted; read as likely"/>
+    <fix pb="145" before="Anſ" tcp="" print="." after=""
+         evidence="1738 p. 145: 'Righteousness of it. Ans. There is'"/>
+    <fix pb="148" before="Salvation" tcp="," print=";" after=" if it"
+         evidence="1738 p. 148: 'most advantagiously seeking Salvation; if it'"/>
+    <fix pb="149" before=" " tcp="hear" print="bear" after=" to part"
+         evidence="1738 p. 149: 'could not bear to part with'; and the catchword of p. 148"/>
+    <fix pb="149" before="taken" tcp="" print="," after=" and how"
+         evidence="1738 p. 149: 'Pains they have taken, and how'"/>
+    <fix pb="149" before="more" tcp="," print=";" after=" how long"
+         evidence="1738 p. 149: 'they can do more; how long'"/>
+    <fix pb="149" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 149: 'extend Mercy to them, but turns'"/>
+    <fix pb="152" before="Favour" tcp="" print="," after=" after"
+         evidence="1738 p. 152: 'Sense of God's Favour, after but'"/>
+    <fix pb="153" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 153: 'Expression in the Text, and after'"/>
+    <fix pb="153" before="" tcp="chathed" print="cloathed" after=" in white"
+         evidence="1738 p. 153: 'on Mount Sion, cloathed in white'; lo run together; read as likely"/>
+    <fix pb="153" before="Waiting, " tcp="'" print="" after="will then"
+         evidence="1738 p. 153: 'SelfDenial, this Waiting, will then look'; stray mark before will; read as likely"/>
+    <fix pb="153" before="4th" tcp="" print="." after=" Direction."
+         evidence="1738 p. 153: 'to all Eternity. 4th. Direction. Improve'"/>
+    <fix pb="154" before="remarkable " tcp="price" print="Price" after=" put into"
+         evidence="1738 p. 154: 'special and remarkable Price put into'"/>
+    <fix pb="154" before="6. 34" tcp="" print="." after=" And Days"
+         evidence="1738 p. 154: 'Vengeance, Prov 6. 34. And Days'"/>
+    <fix pb="154" before="32. 34" tcp="" print="." after=" And ſo"
+         evidence="1738 p. 154: 'Sin, Exod. 32. 34. And so'"/>
+    <fix pb="154" before="Luke 19" tcp="" print="." after=" 44. "
+         evidence="1738 p. 154: 'Mercy; as Luke 19. 44. And'"/>
+    <fix pb="155" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 155: 'one Stone upon another, because thou'"/>
+    <fix pb="155" before=" 55" tcp="" print="." after=" 6. If"
+         evidence="1738 p. 155: 'he is near, Isai. 55. 6. If you'; faint stop between 55 and 6; read as likely"/>
+    <fix pb="156" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 156: 'his Name call you, as one'"/>
+    <fix pb="156" before="" tcp="v" print="y" after="ing Bleſſings"
+         evidence="1738 p. 156: 'to deal forth saying Blessings to'; y with a tail; misprint in the original; read as likely"/>
+    <fix pb="157" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 157: 'is more chain'd up, than at'"/>
+    <fix pb="158" before="Iſai. 66" tcp="" print="." after=" 7, 8."
+         evidence="1738 p. 158: 'that Prophecy, Isai. 66. 7, 8.'; faint stop"/>
+    <fix pb="158" before="Darkneſs" tcp="," print="." after=" And yet,"
+         evidence="1738 p. 158: 'and groping in Darkness. And yet,'"/>
+    <fix pb="159" before="" tcp="▪" print=";" after=""
+         evidence="1738 p. 159: 'their Convictions is new; which when'"/>
+    <fix pb="160" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 160: 'wept over it, saying, If thou'"/>
+    <fix pb="161" before="but " tcp="Little" print="little" after=" moved."
+         evidence="1738 p. 161: 'and be but little moved. And'"/>
+    <fix pb="161" before="" tcp="h" print="b" after="ability"
+         evidence="1738 p. 161: 'Case in all Probability will be'"/>
+    <fix pb="161" before="" tcp="▪" print=";" after=""
+         evidence="1738 p. 161: 'destroyed by the Romans; in a'; broken semicolon; read as likely"/>
+    <fix pb="162" before="Thing" tcp="" print="," after=" as it"
+         evidence="1738 p. 162: 'of such a Thing, as it'; small comma"/>
+    <fix pb="164" before="Life" tcp=":" print=" ;" after=" One Moment's"
+         evidence="1738 p. 164: 'escape for thy Life ; One Moment's'"/>
+    <fix pb="164" before="awaken'd" tcp="" print="." after=" 'Tis an"
+         evidence="1738 p. 164: 'as yet remain unawaken'd. 'Tis an'; very faint stop; read as likely"/>
+    <fix pb="164" before="" tcp="▪" print="" after=""
+         evidence="1738 p. 164: 'some of this Sort I would'; gap, no stop"/>
+    <fix pb="166" before="fear it" tcp="" print="." after="—How dark"
+         evidence="1738 p. 166: 'Reason to fear it.-How dark doth'"/>
+    <fix pb="166" before="many " tcp="p" print="P" after="er"
+         evidence="1738 p. 166: 'at so many Persons Doors, and'"/>
+    <fix pb="167" before="your " tcp="part" print="Part" after=" good with"
+         evidence="1738 p. 167: 'to make your Part good with'"/>
+    <fix pb="169" before="6. 7" tcp="." print="," after=" 8. that"
+         evidence="1738 p. 169: 'of, Heb 6. 7, 8. that'"/>
+    <fix pb="170" before="and is " tcp="high" print="nigh" after=" unto curſing,"
+         evidence="1738 p. 170: 'rejected, and is nigh unto cursing,'"/>
+    <fix pb="171" before="ſuch" tcp="—" print=".- " after="Happy are"
+         evidence="1738 p. 171: 'commonly found among such.- Happy are they'"/>
+    <fix pb="171" before="ſucceed" tcp="" print="." after=" What is"
+         evidence="1738 p. 171: 'that you will succeed. What is'; specks after it; read as likely"/>
+    <fix pb="172" before="Temptations" tcp="" print="." after="—By all"
+         evidence="1738 p. 172: 'guard against such Temptations.-By all Means'"/>
+    <fix pb="172" before="Egypt" tcp="" print=":" after=""
+         evidence="1738 p. 172: 'back again into Egypt: Otherwise if'"/>
+    <fix pb="173" before="RUTH " tcp="1." print="I." after=" 16."
+         evidence="1738 p. 173: 'DISCOURSE, III. RUTH I. 16. AND'"/>
+    <fix pb="174" before="Rev" tcp="" print="." after=""
+         evidence="1738 p. 174: 'she is represented, Rev. 12. at'"/>
+    <fix pb="174" before="Hearken" tcp="" print="," after=" O Daughter,"
+         evidence="1738 p. 174: 'Psalm 45. 10. Hearken, O Daughter,'; small comma with a short tail; read as likely"/>
+    <fix pb="175" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 175: 'Turn again my Daughters, go your'"/>
+    <fix pb="175" before="back" tcp="" print="," after=" unto her"
+         evidence="1738 p. 175: 'law is gone back, unto her'"/>
+    <fix pb="175" before="that " tcp="the" print="ſhe" after=" was thus"
+         evidence="1738 p. 175: 'that she was thus resolved'"/>
+    <fix pb="175" before="ven her" tcp="" print="," after=" as "
+         evidence="1738 p. 175: 'full Reward given her, as Boaz'"/>
+    <fix pb="176" before="inlighten'd" tcp="" print="," after=" and have"
+         evidence="1738 p. 176: 'Satan, some are inlighten'd, and have'"/>
+    <fix pb="176" before="another" tcp="," print=";" after=" yet in"
+         evidence="1738 p. 176: 'converse one with another; yet in'"/>
+    <fix pb="177" before="Hand" tcp="" print="s" after=", and does"
+         evidence="1738 p. 177: 'Things in his Hands, and does'"/>
+    <fix pb="178" before="16. 3" tcp="" print="." after=" They are"
+         evidence="1738 p. 178: 'Earth, Psalm 16. 3. They are'; very faint stop; read as likely"/>
+    <fix pb="178" before="Portion" tcp=":" print=" ;" after=" His Power"
+         evidence="1738 p. 178: 'Salvation, and their Portion ; His Power'"/>
+    <fix pb="179" before="8 23" tcp="" print="." after=" "
+         evidence="1738 p. 179: 'them. Zech. 8 23. Thus faith'"/>
+    <fix pb="179" before="Thus " tcp="faith" print="ſaith" after=" the Lord"
+         evidence="1738 p. 179: '8 23 Thus saith the Lord'; long s"/>
+    <fix pb="179" before="their" tcp="." print="" after=" Neigh"
+         evidence="1738 p. 179: 'the Skirt of their Neighbours and'"/>
+    <fix pb="180" before="Vanity, in " tcp="unproſitable" print="unprofitable" after=" and ſinful"
+         evidence="1738 p. 180: 'in Vanity, in unprofitable and sinful'"/>
+    <fix pb="181" before="from " tcp="wanted" print="wonted" after=" Ways of"
+         evidence="1738 p. 181: 'may refrain from wonted Ways of'; o worn at the top"/>
+    <fix pb="181" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 181: 'whither he went. Thus, it was'"/>
+    <fix pb="182" before="again" tcp="" print="." after=" They were"
+         evidence="1738 p. 182: 'Difficulties once and again. They were'"/>
+    <fix pb="183" before="" tcp="O pah" print="Orpah" after=""
+         evidence="1738 p. 183: 'not really; as Orpah seemed at'; r thin but there; italic h"/>
+    <fix pb="183" before="firſt" tcp="." print="," after=" to chooſe"
+         evidence="1738 p. 183: 'pah seemed at first, to choose'"/>
+    <fix pb="185" before="follow" tcp="" print="," after=" them into"
+         evidence="1738 p. 185: 'that you will follow, them into'; mark at the line end, right edge of the page; could be dirt; read as likely"/>
+    <fix pb="185" before="not now" tcp="" print="," after=" follow"
+         evidence="1738 p. 185: 'will you not now, follow them'; mark at the line end, right edge of the page; could be dirt; read as likely"/>
+    <fix pb="185" before="hope" tcp=";" print=" :" after=" Let it"
+         evidence="1738 p. 185: 'have Reason to hope : Let it'"/>
+    <fix pb="186" before="" tcp="25" print=" 25." after=" at the"
+         evidence="1738 p. 186: 'Oil, as the Wise, Matth. 25. at the'; long s in Wise; stop after 25"/>
+    <fix pb="186" before="Right " tcp="Hard," print="Hand," after=" while"
+         evidence="1738 p. 186: 'at the Right Hand, while you'"/>
+    <fix pb="187" before="you, " tcp="I" print="1" after=" "
+         evidence="1738 p. 187: 'Judgment upon you, 1 Cor 6.'; old-style figure 1"/>
+    <fix pb="187" before="and " tcp="overlaſting" print="everlaſting" after=" Contempt."
+         evidence="1738 p. 187: 'to Shame and everlasting Contempt. And'"/>
+    <fix pb="189" before="Numb. 10" tcp="" print="." after=" 29. "
+         evidence="1738 p. 189: 'to you. Numb. 10. 29. We'"/>
+    <fix pb="189" before="Chap" tcp="" print="." after=" 19"
+         evidence="1738 p. 189: 'had been said, Chap. 19. 7, 8,'; faint stop, specks round it; read as likely"/>
+    <fix pb="189" before=" 19" tcp="" print="." after=" 7, 8,"
+         evidence="1738 p. 189: 'had been said, Chap. 19. 7, 8,'; faint stop, specks round it; read as likely"/>
+    <fix pb="190" before="ſays, Come" tcp="" print="." after=""
+         evidence="1738 p. 190: 'in her, says, Come. So that'"/>
+    <fix pb="190" before="Ezek. 47" tcp="" print="." after=" 9, 10,"
+         evidence="1738 p. 190: 'were healed. Ezek. 47. 9, 10,'"/>
+    <fix pb="190" before="10, 11" tcp="" print="." after=" "
+         evidence="1738 p. 190: '47 9, 10, 11. And it'"/>
+    <fix pb="190" before="Chap 28" tcp="" print="." after=" 24. "
+         evidence="1738 p. 190: 'believed. And Chap 28. 24. And'; very faint stop; read as likely"/>
+    <fix pb="194" before="Gentiles" tcp="," print="." after=""
+         evidence="1738 p. 194: 'distinguished from the Gentiles. The Things'"/>
+    <fix pb="195" before="Righteouſneſs" tcp="" print="." after=""
+         evidence="1738 p. 195: 'from our own Righteousness. 2. To'"/>
+    <fix pb="195" before="ſays" tcp="" print="," after=" may well"
+         evidence="1738 p. 195: 'that the Law says, may well'"/>
+    <fix pb="196" before="let it" tcp="" print="," after=" be never"
+         evidence="1738 p. 196: 'of Punishment, let it, be never'"/>
+    <fix pb="196" before="love him" tcp=":" print=";" after=" The Crime"
+         evidence="1738 p. 196: 'Obligation to love him; The Crime'"/>
+    <fix pb="196" before="Heinous" tcp="" print="," after=" as he"
+         evidence="1738 p. 196: 'more or less Heinous, as he'; short comma; read as likely"/>
+    <fix pb="196" before="honour him" tcp=":" print=";" after=" The Fault"
+         evidence="1738 p. 196: 'Obligations to honour him; The Fault'"/>
+    <fix pb="197" before="Sam. 2" tcp="" print="." after=" 25. "
+         evidence="1738 p. 197: 'God. 1 Sam. 2. 25. If'"/>
+    <fix pb="197" before="Lord" tcp="." print="," after=" Who ſhall"
+         evidence="1738 p. 197: 'sin against the Lord, Who shall'"/>
+    <fix pb="198" before="it, Gen" tcp="" print="." after=" 39 9."
+         evidence="1738 p. 198: 'afraid of it, Gen. 39 9.'; faint stop; read as likely"/>
+    <fix pb="198" before="51. 4" tcp="" print="." after=" "
+         evidence="1738 p. 198: 'it. Psalm 51. 4. Against thee,'; faint stop; read as likely"/>
+    <fix pb="198" before="only" tcp="" print="," after=" have I"
+         evidence="1738 p. 198: 'Against thee, thee only, have I'"/>
+    <fix pb="198" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 198: 'at all in Sin, confutes himself,'"/>
+    <fix pb="199" before="perverſe" tcp="—" print=". - " after="Men will"
+         evidence="1738 p. 199: 'are insincere and perverse. - Men will mention'"/>
+    <fix pb="200" before="taſting, &amp;c" tcp="" print="." after=" are on"
+         evidence="1738 p. 200: 'seeing, hearing, tasting, &amp;c. are only'"/>
+    <fix pb="201" before="falling" tcp="—" print=". - " after="'Tis unreaſonable"
+         evidence="1738 p. 201: 'or Men from falling. - 'Tis unreasonable to'"/>
+    <fix pb="201" before="Threatenings" tcp="" print="," after=" &amp; the"
+         evidence="1738 p. 201: 'Laws, Promises, or Threatenings, &amp; the'"/>
+    <fix pb="202" before="the " tcp="liberty" print="Liberty" after=" of the"
+         evidence="1738 p. 202: 'all infringe the Liberty of the'"/>
+    <fix pb="202" before="Creature" tcp="" print=":" after=" 'Tis "
+         evidence="1738 p. 202: 'liberty of the Creature: 'Tis •'"/>
+    <fix pb="203" before="3" tcp="" print="." after=" When Men"
+         evidence="1738 p. 203: 'injurious to Mankind. 3. When Men'"/>
+    <fix pb="204" before="all " tcp="thoſe" print="theſe" after=" Things,"
+         evidence="1738 p. 204: 'should order all these Things, according'"/>
+    <fix pb="204" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 204: 'all other Beings are. He is'"/>
+    <fix pb="205" before="another" tcp="" print="," after=" been ſpent?"
+         evidence="1738 p. 205: 'Heads, one after another, been spent?'; worn comma, low dot; read as likely"/>
+    <fix pb="208" before="Vermine " tcp="ſeeding" print="feeding" after=" with Delight"
+         evidence="1738 p. 208: 'filthy Vermine feeding with Delight'"/>
+    <fix pb="208" before="Hold of " tcp="ſoul" print="foul" after=" Spi"
+         evidence="1738 p. 208: 'an Hold of foul Spirits'"/>
+    <fix pb="208" before="you " tcp="Practiced" print="practiced" after=" in Company!"
+         evidence="1738 p. 208: 'Uncleanness have you practiced in Company!'"/>
+    <fix pb="209" before="you " tcp="Practiced" print="practiced" after=" in your"
+         evidence="1738 p. 209: 'many of you practiced in your'"/>
+    <fix pb="209" before="that you" tcp="," print="" after=" own Heart"
+         evidence="1738 p. 209: 'your Neighbours, that you own Heart'"/>
+    <fix pb="209" before="God's " tcp="children," print="Children," after=" with the"
+         evidence="1738 p. 209: 'Love among God's Children, with the'"/>
+    <fix pb="209" before="and " tcp="Sattiſhneſs" print="Sottiſhneſs" after=" has atten"
+         evidence="1738 p. 209: 'What Stupidity and Sottishness has atten•'; broken o; long s, not f"/>
+    <fix pb="209" before="Wickedneſs! " tcp="Which" print="which" after=" has appeared"
+         evidence="1738 p. 209: 'Course of Wickedness! which has appeared'"/>
+    <fix pb="211" before="to him" tcp=";" print=":" after=" "
+         evidence="1738 p. 211: 'real Respect to him: And why'"/>
+    <fix pb="212" before="and " tcp="Excuſe" print="excuſe" after=" your ſelf"
+         evidence="1738 p. 212: 'shun it, and excuse your self'"/>
+    <fix pb="213" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 213: 'mentioned in Psalm 66. 3. Through'; very faint stop; read as likely"/>
+    <fix pb="216" before="God " tcp="call'd?" print="calls?" after=" And yet"
+         evidence="1738 p. 216: 'hear when God calls? And yet'"/>
+    <fix pb="218" before="Rom. 2" tcp="" print="." after=" 4, 5"
+         evidence="1738 p. 218: 'intimated in Rom. 2. 4, 5'"/>
+    <fix pb="218" before="4, 5" tcp="" print="." after=" "
+         evidence="1738 p. 218: 'Rom. 2 4, 5. Or despisest'"/>
+    <fix pb="218" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 218: 'Forbearance, and Long suffering, not knowing'; worn comma; read as likely"/>
+    <fix pb="218" before="in Sin" tcp="." print=";" after=" You have"
+         evidence="1738 p. 218: 'your self in Sin; You have'; upper dot small; read as likely"/>
+    <fix pb="218" before="pardon you" tcp="" print="," after=" &amp; ſo cared"
+         evidence="1738 p. 218: 'enough to pardon you, &amp; so'"/>
+    <fix pb="219" before="Worm, a " tcp="potſherd," print="Potſherd," after=" a broken"
+         evidence="1738 p. 219: 'poor Worm, a Potsherd, a broken'"/>
+    <fix pb="219" before="Who " tcp="are" print="art" after=" thou,"
+         evidence="1738 p. 219: '9. 20. Who art thou, O'"/>
+    <fix pb="219" before=" " tcp="You" print="you" after=" have taken upon"
+         evidence="1738 p. 219: 'was big enough; you have taken'"/>
+    <fix pb="221" before="caſt off" tcp="" print="," after=" are ſaved"
+         evidence="1738 p. 221: 'not forever cast off, are saved'"/>
+    <fix pb="221" before="can be" tcp="" print="," after=" that I"
+         evidence="1738 p. 221: 'how this can be, that I'"/>
+    <fix pb="221" before="is it " tcp="Poſſible" print="poſſible" after=" that I"
+         evidence="1738 p. 221: 'How is it possible that I'"/>
+    <fix pb="222" before="in him" tcp="" print="." after=" Chriſt"
+         evidence="1738 p. 222: 'an Interest in him. Christ has'"/>
+    <fix pb="225" before="Work" tcp=";" print="" after=" of your"
+         evidence="1738 p. 225: 'sufficient for the Work of your'; dirt at the page edge; read as likely"/>
+    <fix pb="225" before="Wrath" tcp="." print=":" after=" A ſaying"
+         evidence="1738 p. 225: 'to such amazing Wrath: A saying it'; colon as A, A alone as B; upper dot smaller, dirty page; read as likely"/>
+    <fix pb="225" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 225: 'Majesty can be vindicated. but only'; round stop; letters broken, dirty page; read as likely"/>
+    <fix pb="226" before="Chriſt " tcp="ſon" print="for" after=" your Saviour,"
+         evidence="1738 p. 226: 'to have Christ for your Saviour,'"/>
+    <fix pb="226" before="caſt " tcp="cut." print="out." after=""
+         evidence="1738 p. 226: 'no wise cast out. Now, there'"/>
+    <fix pb="227" before="1" tcp="" print="." after=" 'Tis no"
+         evidence="1738 p. 227: 'be exceeding evident. 1. 'Tis no'"/>
+    <fix pb="228" before="Goſpel" tcp="" print="." after=" You ſay"
+         evidence="1738 p. 228: 'Calls of the Gospel. You say'"/>
+    <fix pb="228" before="the " tcp="influence" print="Influence" after=" of any"
+         evidence="1738 p. 228: 'or from the Influence of any'"/>
+    <fix pb="229" before="nothing" tcp="" print="," after=" &amp; weighs"
+         evidence="1738 p. 229: 'then it signifies nothing, &amp; weighs'"/>
+    <fix pb="230" before="Benefits" tcp="" print="." after=" at his"
+         evidence="1738 p. 230: 'to accept those Benefits. at his'; small stop, second speck after it; read as likely"/>
+    <fix pb="231" before="with a " tcp="kiſs;" print="Kiſs;" after=" and like"
+         evidence="1738 p. 231: 'Man with a Kiss; and like'"/>
+    <fix pb="232" before="Souls" tcp="" print="." after=" It ſometimes"
+         evidence="1738 p. 232: 'Salvation of others Souls. It sometimes'"/>
+    <fix pb="232" before="Verſes" tcp="" print="." after=""
+         evidence="1738 p. 232: 'And Chap. 2. Verses. 3, 4,'"/>
+    <fix pb="234" before="take" tcp="" print="," after=" but little"
+         evidence="1738 p. 234: 'their Bodies, but take, but little'"/>
+    <fix pb="236" before="hearken" tcp=":" print=";" after=" How juſt"
+         evidence="1738 p. 236: 'you would not hearken; How justly'; read as likely"/>
+    <fix pb="236" before="do you" tcp="" print="," after=" Blame"
+         evidence="1738 p. 236: 'therefore why do you, Blame any'; worn comma, dirt round it; read as likely"/>
+    <fix pb="237" before="Blame" tcp="" print="," after=" but your"
+         evidence="1738 p. 237: 'who can you Blame, but your'; worn comma, looks like a stop; read as likely"/>
+    <fix pb="237" before="beſtow it" tcp=":" print=".;" after=" He might"
+         evidence="1738 p. 237: 'bound to bestow it.; He might'; extra mark between it and the semicolon; read as likely"/>
+    <fix pb="239" before="Matth. 20" tcp="" print="." after=" 15. "
+         evidence="1738 p. 239: 'so much. Matth. 20. 15. Is'"/>
+    <fix pb="239" before="to Him" tcp="" print="." after=" You have"
+         evidence="1738 p. 239: 'God, than to Him. You have'"/>
+    <fix pb="239" before="by him" tcp="" print="." after=" You have"
+         evidence="1738 p. 239: 'Lust, than by him. You have'"/>
+    <fix pb="240" before="Righteouſneſs" tcp="," print=";" after=" for the"
+         evidence="1738 p. 240: 'to declare his Righteousness; for the'"/>
+    <fix pb="241" before="Face" tcp="," print=";" after=" 1 Sam"
+         evidence="1738 p. 241: 'them in the Face; 1 Sam'"/>
+    <fix pb="241" before="1 Sam" tcp="" print="." after=" 12"
+         evidence="1738 p. 241: 'the Face, 1 Sam. 12. 20 Fear'; faint stop after Sam; read as likely"/>
+    <fix pb="241" before=" 12" tcp="" print="." after=" 20 "
+         evidence="1738 p. 241: 'the Face, 1 Sam. 12. 20 Fear'; faint stop after Sam; read as likely"/>
+    <fix pb="244" before="and " tcp="to" print="lo" after=" in the"
+         evidence="1738 p. 244: 'I beheld, and lo in the'"/>
+    <fix pb="245" before=" &amp;c" tcp="—" print=". - " after="as in the"
+         evidence="1738 p. 245: 'Judah hath prevailed, &amp;c. - as in the'"/>
+    <fix pb="247" before="Chriſt" tcp="." print="," after=" as,"
+         evidence="1738 p. 247: 'such Excellencies in Christ, as, in our'"/>
+    <fix pb="248" before="James" tcp="," print="" after=" 2 5. Such"
+         evidence="1738 p. 248: 'of the World, James 2 5. Such as'; gap, no stop after 2; no comma after James"/>
+    <fix pb="248" before="their " tcp="Follow" print="Fellow" after=" Creatures,"
+         evidence="1738 p. 248: 'despised by their Fellow Creatures, Christ'"/>
+    <fix pb="249" before="Luke" tcp="." print="" after=""
+         evidence="1738 p. 249: 'Notice of Beggars, Luke 16 22.'"/>
+    <fix pb="252" before="Pſalm" tcp="." print="" after=" 45. 3."
+         evidence="1738 p. 252: 'is spoken of, Psalm 45. 3.'"/>
+    <fix pb="253" before="with " tcp="ſervent" print="fervent" after=" and effectual"
+         evidence="1738 p. 253: 'for them with fervent and effectual'; bar of f shows on the right"/>
+    <fix pb="254" before="called" tcp="" print=" ;" after=" be"
+         evidence="1738 p. 254: 'were ye called ; because Christ'"/>
+    <fix pb="254" before="" tcp="Asians" print="Arians" after=""
+         evidence="1738 p. 254: 'God, as the Arians suppose, but'; broken r"/>
+    <fix pb="254" before="John" tcp="." print="" after=" 14 31."
+         evidence="1738 p. 254: 'here in this World. John 14 31.'; gap, no stop after World; none after John"/>
+    <fix pb="254" before="John" tcp="." print="" after=" 15 10."
+         evidence="1738 p. 254: 'so I do. John 15 10.'"/>
+    <fix pb="255" before="John" tcp="." print="" after=" 15. 17."
+         evidence="1738 p. 255: 'are all Things. John 15. 17.'"/>
+    <fix pb="255" before="cumſtances, " tcp="be" print="he" after=" was wholly"
+         evidence="1738 p. 255: 'in such Circumstances, he was wholly'"/>
+    <fix pb="256" before="Pſalm" tcp="." print="" after=" 85. 10."
+         evidence="1738 p. 256: 'that are mentioned, Psalm 85. 10.'"/>
+    <fix pb="257" before="Righteouſneſs" tcp="," print=";" after=" for the"
+         evidence="1738 p. 257: 'to declare his Righteousness; for the'"/>
+    <fix pb="257" before="" tcp="▪" print=";" after=""
+         evidence="1738 p. 257: 'least Jot or Tittle; he will'; short tail; read as likely"/>
+    <fix pb="257" before="Acts" tcp="" print="." after=""
+         evidence="1738 p. 257: 'appears in Christ's Acts. I. It appears'; I. opens a new paragraph"/>
+    <fix pb="257" before="I" tcp="" print="." after=" It appears"
+         evidence="1738 p. 257: 'appears in Christ's Acts. I. It appears'; I. opens a new paragraph"/>
+    <fix pb="258" before="Lion" tcp=":" print=";" after=""
+         evidence="1738 p. 258: 'Satan, that roaring Lion; He came'"/>
+    <fix pb="259" before="Luke" tcp="." print="" after=""
+         evidence="1738 p. 259: 'as appears by Luke 8. at'"/>
+    <fix pb="259" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 259: 'in his meek, condescending, and familiar'; short tail; read as likely"/>
+    <fix pb="260" before="of Judah" tcp="" print=":" after=""
+         evidence="1738 p. 260: 'the Tribe of Judah: His wonderful'; two faint dots, a colon; read as likely"/>
+    <fix pb="260" before="Pſalm " tcp="65.7" print="65 7." after=" "
+         evidence="1738 p. 260: 'spoken of, Psalm 65 7. Who stilleth'; gap, no stop"/>
+    <fix pb="262" before="appears" tcp="" print="." after=""
+         evidence="1738 p. 262: 'his divine Glory appears. Christ's Humiliation'"/>
+    <fix pb="262" before="as at " tcp="this—Time:" print="this ſame Time:" after=" And yet"
+         evidence="1738 p. 262: 'Reputation, as at this same Time: And yet'"/>
+    <fix pb="263" before="Thou " tcp="are" print="art" after=" worthy"
+         evidence="1738 p. 263: 'Song, saying, Thou art worthy to'; blotted"/>
+    <fix pb="264" before="Pſalm" tcp="." print="" after=" 22. 14."
+         evidence="1738 p. 264: 'of that, in Psalm 22. 14.'"/>
+    <fix pb="264" before="" tcp="—" print=". - " after="And this"
+         evidence="1738 p. 264: 'midst of my Bowels. - And this was'"/>
+    <fix pb="264" before="other Way" tcp="" print="." after=" than by"
+         evidence="1738 p. 264: 'Honour, no other Way. than by'; misprint in the original: full-size dot, raised above the line; read as likely"/>
+    <fix pb="264" before="forth as" tcp="," print="" after=" Gold,"
+         evidence="1738 p. 264: 'it came forth as Gold, or'"/>
+    <fix pb="265" before=" " tcp="John. 19. 15." print="John 19.15." after=" And"
+         evidence="1738 p. 265: 'him! Crucify him. John 19.15. And they'"/>
+    <fix pb="265" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 265: 'Exaltation Philip. 2. 8, 9. He humbled'"/>
+    <fix pb="265" before=" 9" tcp="" print="." after=" "
+         evidence="1738 p. 265: 'Exaltation Philip. 2. 8, 9. He humbled'"/>
+    <fix pb="267" before="Ordinances" tcp=".—" print=", - " after="nailing"
+         evidence="1738 p. 267: 'the Hand-writing of Ordinances, - nailing it to'"/>
+    <fix pb="268" before="Exaltation in Heaven" tcp="" print="." after=""
+         evidence="1738 p. 268: 'of Exaltation in Heaven. Indeed in'"/>
+    <fix pb="268" before="Lion of the Tribe of Judah" tcp="" print="." after=""
+         evidence="1738 p. 268: 'the Tribe of Judah. Though Christ'"/>
+    <fix pb="270" before="20. 11" tcp="." print="," after=" that ſhall"
+         evidence="1738 p. 270: 'of, Rev. 20. 11, that shall'; short tail; read as likely"/>
+    <fix pb="271" before="in our" tcp="." print="" after=" Text,"
+         evidence="1738 p. 271: 'And as in our Text, he'"/>
+    <fix pb="271" before="cloſe" tcp="" print="," after=" with him"
+         evidence="1738 p. 271: 'of him, and close, with him'; comma set off from the word and dropped; read as likely"/>
+    <fix pb="273" before=" 9" tcp="" print="." after=" 6. "
+         evidence="1738 p. 273: 'is called, Isai. 9. 6. •'"/>
+    <fix pb="273" before="" tcp="▪" print="!" after=""
+         evidence="1738 p. 273: 'spit upon, by them! Behold him'"/>
+    <fix pb="274" before="of it" tcp="" print="," after=" and afraid"
+         evidence="1738 p. 274: 'in Danger of it, and afraid'"/>
+    <fix pb="275" before="Head" tcp="" print="," after=" yea, ſo"
+         evidence="1738 p. 275: 'Member to the Head, yea, so'"/>
+    <fix pb="275" before="8. 4" tcp="" print="." after=" "
+         evidence="1738 p. 275: 'as Prov. 8. 4. Unto you,'; gap, no stop"/>
+    <fix pb="275" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 275: 'shall be no Objection, Come, he'"/>
+    <fix pb="276" before="" tcp="▪" print="," after=""
+         evidence="1738 p. 276: 'will come to me, I will'"/>
+    <fix pb="276" before="Prov. 9" tcp="" print="." after=" at the"
+         evidence="1738 p. 276: 'And so, Prov. 9. at the'; raised dot"/>
+    <fix pb="280" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 280: 'be all in all. But there'"/>
+    <fix pb="281" before="peculiarly " tcp="ſitted" print="fitted" after=" to invite"
+         evidence="1738 p. 281: 'Respects, are peculiarly fitted to invite'; blotted by show-through; fi ligature; read as likely"/>
+    <fix pb="281" before="Sweetneſs" tcp="" print="." after=" But as"
+         evidence="1738 p. 281: 'the same divine Sweetness. But as'"/>
+    <fix pb="281" before="Brother" tcp="," print=";" after=" and is"
+         evidence="1738 p. 281: 'is become our Brother; and is'; read as likely"/>
+    <fix pb="282" before="give" tcp="" print="n" after=" them,"
+         evidence="1738 p. 282: '•, have I given them, that'; badly blotted, but the length is that of &quot;given&quot;; read as likely"/>
+    <fix pb="282" before="are one" tcp="," print=";" after=" I in them,"
+         evidence="1738 p. 282: 'as we are one; I in'; blotted; read as likely"/>
+    <fix pb="283" before="Head" tcp="" print=":" after=" they had"
+         evidence="1738 p. 283: 'Union with the Head: they had'; two faint dots; read as likely"/>
+    <fix pb="283" before="" tcp="▪" print=";" after=""
+         evidence="1738 p. 283: 'the Disciples on Earth; but in'; read as likely"/>
+    <fix pb="284" before="20. 17" tcp="" print="." after=" "
+         evidence="1738 p. 284: 'Resurrection▪ John 20. 17. Jesus •aith'"/>
+    <fix pb="284" before="Separation" tcp="," print=";" after=" but will"
+         evidence="1738 p. 284: '• into any Separation; but will'; specks of show-through after the comma; read as likely"/>
+    <fix pb="284" before="2" tcp="" print="." after=" By your"
+         evidence="1738 p. 284: 'us in it! 2. By your'"/>
+    <fix pb="284" before="Members" tcp="" print="," after=" of God's"
+         evidence="1738 p. 284: 'be. For being Members, of God's'; broken comma; read as likely"/>
+    <fix pb="285" before="but as " tcp="the" print="ſhe" after=" is the"
+         evidence="1738 p. 285: 'Spirit, but as she is the'"/>
+    <fix pb="285" before="Chap" tcp="" print="," after=" 16. 27."
+         evidence="1738 p. 285: 'in them. And Chap, 16. 27.'"/>
+    <fix pb="285" before="" tcp="▪" print="." after=""
+         evidence="1738 p. 285: 'than otherwise could be. Christ who'"/>
+    <fix pb="100" before="gree of each ones Capacity, by what Rule" tcp="he pleaſe;" print="" after=""
+         evidence="1738 pp. 99-100: 'to fix the Degree of each ones Capacity, by what Rule he pleases, he hath been pleased'; the transcription has the half line twice"/>
+    <fix pb="100" before="" tcp="gree of each ones Capacity, by what Rule" print="" after=""
+         evidence="1738 pp. 99-100: the same half line"/>
+    <fix pb="146" before="" tcp="ns. " print="ſs. " after="'Tis very true"
+         evidence="1738 p. 146: 'in their own Righteousness. 'Tis very true'"/>
+    <fix pb="187" before="" tcp="nſtone" print="mſtone" after=", and ſhall be ſwallowed"
+         evidence="1738 p. 187: 'Fire and Brimstone, and shall'"/>
+    <fix pb="190" before="" tcp="ged;" print="gedi," after=""
+         evidence="1738 p. 190: 'from En-gedi, even unto'"/>
+    <fix pb="272" before="" tcp="cerſion;" print="cenſion;" after=""
+         evidence="1738 p. 272: 'infinite Condescension; and Love'"/>
+    <fix pb="58" before="" tcp=" act Obedience" print="act Obedience" after=""
+         evidence="1738 p. 58 note: 'an ex-/act Obedience', one word over the line end, a quotation mark at the head of the line"/>
+    <fix pb="152" before="" tcp=" comfortable Life do I live!" print="comfortable Life do I live!" after=""
+         evidence="1738 p. 152: 'what an un-/comfortable Life', one word over the line end, a quotation mark at the head of the line"/>
+    <fix pb="152" before="" tcp=" ſantly do I ſpend" print="ſantly do I ſpend" after=""
+         evidence="1738 p. 152: 'unplea-/santly', the same"/>
+  </corrections>
+</supplement>
