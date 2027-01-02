@@ -2,7 +2,7 @@
 
 Binding for the whole book. The rule (`MODERN-ENGLISH-RULES.md` §3.6): a word that meant something else to Edwards is replaced in the text by a modern word, chosen by
 its sense in the place, never glossed. Built on the glossaries of Sermons to Ministers and Religious Affections and on the terms shared with The End and Charity.
-The titles of the discourses stay as printed. Made from work/five-discourses-modern/terms.tsv and verses.tsv by make_briefs.py; once stage 2 begins, this file is the one to edit.
+The titles of the discourses stay as printed. Made from two tables in the work folder; now edited by hand, here.
 
 ## His terms (settled before drafting)
 
@@ -66,6 +66,10 @@ The titles of the discourses stay as printed. Made from work/five-discourses-mod
 | sovereign, sovereignty | kept |
 | arbitrary, arbitrarily (of God) | sovereign, as he pleases; "not arbitrary" (of a necessary act) → not a matter of choice |
 | means (of grace), use of means | kept |
+| remission of sins | forgiveness of sins |
+| any manner of (virtue or goodness) | any kind of |
+| the subject of justification | the one who is justified |
+| acquittance; quit | acquittal; acquitted |
 
 ## False friends and old words
 
@@ -158,6 +162,25 @@ The titles of the discourses stay as printed. Made from work/five-discourses-mod
 | dissemble | pretend, put on a show |
 | expostulate | reason, plead |
 | prove (test; turn out) | test; turn out; kept for showing true |
+| inquiry (a question put) | question |
+| adjudged to | awarded |
+| procure, procured | obtain |
+| reasonable creatures | rational creatures |
+| late (work of God) | recent |
+| induce | persuade |
+| import(s) (meaning) | mean(s), meaning |
+| particularly (explain, show) | in detail, one by one; kept for especially |
+| I would (show, observe) | I will, I wish to |
+| perplexed | confused |
+| derogate from | detract from |
+| contrivance (of the gospel) | plan |
+| testify (pleasedness, respect) | show |
+| by parity of reason | by the same reasoning |
+| penmen | writers |
+| malefactor | criminal |
+| under the notion of | as, considered as |
+| eligible | preferable |
+| hateful, hatefulness | hateful kept; of the sinner in God's sight likewise |
 
 ## Key verses (BSB, adjusted where he leans on the word)
 
@@ -227,6 +250,35 @@ The titles of the discourses stay as printed. Made from work/five-discourses-mod
 | Matt 7:7 and the like | BSB |  |
 
 Every other verse: the BSB, adjusted only where he argues from a word it lacks. One verse, one rendering. you⁺ in this table = `you#super[+]`.
+
+## Settled while drafting
+
+| Edwards | Modern English |
+|---|---|
+| any manner of virtue or goodness of our own (the doctrine) | any kind of virtue or goodness of our own |
+| It concerns every one that would obtain the kingdom of God, to be pressing into it | Everyone who would obtain the kingdom of God ought to be pressing into it. |
+| ’Tis just with God eternally to cast off, and destroy sinners | It is just for God to cast off and destroy sinners eternally. |
+| There is an admirable conjunction of diverse excellencies in Jesus Christ | There is a wonderful conjunction of diverse excellencies in Jesus Christ. |
+| manifestative justification | a justification that is shown |
+| love to God, to men | kept |
+| the law's being answered | its demands being met |
+| stock (of the vine) | stem |
+| adverse scheme | opposing scheme |
+| undone | ruined |
+| doleful | sorrowful |
+| brimstone | sulfur |
+| dispensations (God's dealings with a man) | dealings; "the Old Testament dispensation" kept |
+| closets | private rooms |
+| price in your hands (Prov 17:16) | price … to buy wisdom with |
+| faulty, faultiness | blameworthy, blameworthiness |
+| undertake for (sinners) | take up, undertake to act for |
+| vicegerent; filiation; condign | deputy; sonship; that it deserves |
+| sine qua non | kept, with our translation in brackets |
+| accepted time(s) | kept |
+
+Verses adjusted while drafting: Rom 1:17 "from faith to faith"; 2:13 "justified"; 3:20b "by the law comes the knowledge of sin"; 7:7 "known"; 9:32 "the works of the law"; 10:3 "their own righteousness"; Heb 3:6 "firmly to the end";
+Gal 2:18 "destroyed"; Matt 9:13 "to repentance"; 12:37 "justified"; Acts 13:46 "judge yourselves⁺ unworthy"; Ps 40:6 "pierced"; 110:3 "in the day of Your power"; John 10:18 "commandment"; 17:21 "one in Us";
+Phil 2:6 "did not consider it robbery to be equal with God"; 3:9 "That I may be found in Him"; Ezek 47:9, 11 "heals the waters"; Amos 4:13 "what his thought is"; Mark 6:20 "did many things"; Ruth 2:12 "full"; Rev 22:17 "take it freely".
 
 ## You and you⁺
 
