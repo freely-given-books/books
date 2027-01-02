@@ -148,7 +148,7 @@ The account of a traveler taken from Flavel is another person, and has his "his"
 | John 7:37, 38 | “On the last day, that great day of the feast, Jesus stood and cried out, ‘If anyone is thirsty, let him come to Me and drink. Whoever believes in Me, … streams of living water will flow from within him.’” |
 | *cry* (Part III: Isa 58:1; 40:2, 3, 6; Jer 2:2; Jonah 1:2; Prov 8; 9:3; Isa 42:13, 14) | the word *cry, cries, cry out* stays in every verse of the list: the loudness is his argument |
 | Rom 8:14; Gal 5:18 | “For all who are led by the Spirit of God are sons of God.” “But if you⁺ are led by the Spirit, you⁺ are not under the law.” |
-| Rom 12:2 | woven: transformed by the renewing of their minds, and prove what is the good, acceptable and perfect will of God |
+| Rom 12:2 | woven: transformed by the renewing of their minds, and test and approve what is the good, acceptable and perfect will of God |
 | Matt 10:34; Luke 12:51 | “I did not come to bring peace on earth, but division” (*division*) as he quotes it |
 
 ## You
@@ -204,3 +204,15 @@ Lowercase in Edwards's prose and in woven words, as the Classic has them; capita
 | Judg 5:14 | “The rulers came down from Machir” (he argues of civil rulers) |
 | Isa 32:15 | “Then the wilderness will be a fruitful field” |
 | Acts 27:9 | “because the feast was already past” (*feast* as Edwards prints it; KJV and BSB “fast”) |
+
+## Settled in the sample read (2027-01-01)
+
+| Edwards | Modern English |
+|---|---|
+| out of the way (of erring) | out of the right way |
+| educated in (a town, a family) | brought up in |
+| loved no more, honored no more (= not more) | not loved more, not more honored |
+| once and again | more than once |
+| observed (said already) | remarked, observed |
+| allowed (admitted) | granted |
+| receivers (the poor, Christ's) | appointed to receive it for him |

@@ -93,5 +93,7 @@ OUTLINE_MARKS = True
 
 EPUB = {"title": "Some Thoughts Concerning the Present Revival of Religion in New England", "author": "Jonathan Edwards",
         "file": "some-thoughts-concerning-the-revival.epub", "front": "ebook-front.html", "cover": "cover.typ",
-        "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["some-thoughts-concerning-the-revival.typ"]
+        "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "some-thoughts-concerning-the-revival-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["some-thoughts-concerning-the-revival.typ", "some-thoughts-concerning-the-revival-modern.typ"]

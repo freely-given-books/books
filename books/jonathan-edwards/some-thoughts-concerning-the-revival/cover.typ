@@ -83,7 +83,11 @@
     stroke: (paint: rgb("#E3C48F"), thickness: 2.4pt, cap: "round")))
 })
 
-#let cover(edition: none) = plate-cover(
+// edition and epigraph: the Modern English edition's label and back wording (cover-modern.typ)
+#let cover(edition: none, epigraph: [
+  There is nothing that the church of God is in Scripture more frequently represented by than vegetables; as a
+  tree, a vine, corn, etc.—which gradually bring forth their fruit, and are first green before they are~ripe.
+]) = plate-cover(
   edition: edition,
   trim-width: tw,
   trim-height: th,
@@ -102,10 +106,7 @@
   accent: gold,
   label: gold,
   paper: rgb("#5C301A"),
-  epigraph: [
-    There is nothing that the church of God is in Scripture more frequently represented by than vegetables; as a
-    tree, a vine, corn, etc.—which gradually bring forth their fruit, and are first green before they are~ripe.
-  ],
+  epigraph: epigraph,
   epigraph-source: [Part I],
 )
 
