@@ -44,6 +44,8 @@ books/jonathan-edwards/a-divine-and-supernatural-light/*.pdf
 books/jonathan-edwards/a-divine-and-supernatural-light/*.epub
 books/jonathan-edwards/true-grace-distinguished/*.pdf
 books/jonathan-edwards/true-grace-distinguished/*.epub
+books/jonathan-edwards/a-farewell-sermon/*.pdf
+books/jonathan-edwards/a-farewell-sermon/*.epub
 books/thomas-gouge/the-surest-way-of-thriving/*.pdf
 books/thomas-gouge/the-surest-way-of-thriving/*.epub
 books/thomas-gouge/the-young-mans-guide/*.pdf
@@ -122,3 +124,5 @@ books/gregory-the-great/on-simony/*.pdf
 books/gregory-the-great/on-simony/*.epub
 books/augustine/homilies-on-first-john/*.pdf
 books/augustine/homilies-on-first-john/*.epub
+
+books/jonathan-edwards/a-divine-and-supernatural-light-and-other-sermons/*.pdf
