@@ -52,7 +52,12 @@
   limb(cx, base, 90deg, 0.72in, 11pt, 6, 1)
 })
 
-#let cover(edition: none) = plate-cover(
+// edition, epigraph: the Modern English edition's label and its wording of the back (cover-modern.typ)
+#let cover(edition: none, epigraph: [
+  The beams of glory come from God, and are something of God, and are refunded back again to their
+  original. So that the whole is of God, and in God, and to God; and God is the beginning, middle and
+  end~in~this~affair.
+]) = plate-cover(
   edition: edition,
   trim-width: tw,
   trim-height: th,
@@ -71,11 +76,7 @@
   accent: gold,
   label: gold,
   paper: rgb("#34253E"),
-  epigraph: [
-    The beams of glory come from God, and are something of God, and are refunded back again to their
-    original. So that the whole is of God, and in God, and to God; and God is the beginning, middle and
-    end~in~this~affair.
-  ],
+  epigraph: epigraph,
   epigraph-source: [Chapter II, Section VII],
 )
 

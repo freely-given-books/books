@@ -120,6 +120,10 @@ SECTIONS = {
 CHAPTERS = {1: "Wherein is considered, what reason teaches concerning this affair",
             2: "Wherein it is inquired, what is to be learned from holy scriptures, concerning God’s last end in the "
                "creation of the world"}
+# the same titles in the Modern English edition (its print file has them too)
+CHAPTERS_MODERN = {1: "In which it is considered what reason teaches concerning this matter",
+                   2: "In which it is asked what is to be learned from the holy scriptures concerning God’s last end in "
+                      "the creation of the world"}
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII"]
 
 
@@ -152,7 +156,9 @@ def LAYOUT(root):
     for c, n, _, blocks in _sections(root):
         long, short = SECTIONS[c][n - 1]
         files.append({"file": f"chapter-{c}/section-{n}.typ", "title": f"Section {ROMAN[n - 1]}. {long}", "short": short,
-                      "part": f"Chapter {ROMAN[c - 1]}. {CHAPTERS[c]}" if n == 1 else None, "parts": blocks})
+                      "part": f"Chapter {ROMAN[c - 1]}. {CHAPTERS[c]}" if n == 1 else None,
+                      "part_modern": f"Chapter {ROMAN[c - 1]}. {CHAPTERS_MODERN[c]}" if n == 1 else None,
+                      "parts": blocks})
     return files
 
 
@@ -166,5 +172,7 @@ OUTLINE_MARKS = True
 
 EPUB = {"title": "The End for Which God Created the World", "author": "Jonathan Edwards",
         "file": "the-end-for-which-god-created-the-world.epub", "front": "ebook-front.html", "cover": "cover.typ",
-        "toc_depth": 3, "css": ["../../resources/css/ebook.css", "ebook-override.css"]}
-PRINT = ["the-end-for-which-god-created-the-world.typ"]
+        "toc_depth": 3, "css": ["../../resources/css/ebook.css", "ebook-override.css"],
+        "modern": {"chapters": "chapters/modern", "file": "the-end-for-which-god-created-the-world-modern.epub",
+                   "cover": "cover-modern.typ", "front": "ebook-front-modern.html"}}
+PRINT = ["the-end-for-which-god-created-the-world.typ", "the-end-for-which-god-created-the-world-modern.typ"]

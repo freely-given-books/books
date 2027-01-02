@@ -7,6 +7,8 @@ spelling from Evans-TCP N07809, corrected to the page images of the same printin
 | --- | --- |
 | `chapters/typ/` | the preface, the introduction, and one file for each section of the two chapters |
 | `the-end-for-which-god-created-the-world.typ` | print edition |
+| `chapters/modern/` | the Modern English edition's text, paragraph for paragraph with `chapters/typ`; its choices in `source/modern-glossary.md` |
+| `the-end-for-which-god-created-the-world-modern.typ`, `cover-modern.typ`, `ebook-front-modern.html` | the Modern English edition: print, cover, ebook front |
 | `cover.typ` | the Lulu cover wrap on `scripts/plate_cover.typ` |
 | `ebook-front.html` | ebook front matter |
 | `source/N07809.tcp.xml`, `N07809.supplied.xml` | the transcription, untouched, and its corrections |
