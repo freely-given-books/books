@@ -5,7 +5,7 @@
     #set par(justify: false)
     #text(size: 0.9em, weight: 600)[Luke 16:16.]
 
-    #text(style: "italic")[THE law and the prophets were until John: Since that time the kingdom of God is preached, and every man presseth into it.]
+    #text(style: "italic")[The law and the prophets were until John: Since that time the kingdom of God is preached, and every man presseth into it.]
   ]
 ]
 

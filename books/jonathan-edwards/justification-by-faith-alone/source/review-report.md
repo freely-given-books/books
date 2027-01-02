@@ -7,7 +7,7 @@
 | level | 399 |
 | emendation | 376 |
 | spacing | 360 |
-| case | 250 |
+| case | 253 |
 | italic | 76 |
 | gap | 13 |
 | merge | 2 |
@@ -1019,6 +1019,7 @@
 - Unition → unition (×3)
 - Which → which (×3)
 - mark → Mark (×3)
+- AND → And (×2)
 - Are → are (×2)
 - How → how (×2)
 - If → if (×2)
@@ -1075,6 +1076,7 @@
 - Seems → seems
 - Sense → sense
 - Speaking → speaking
+- THE → The
 - Than → than
 - The → the
 - Then → then

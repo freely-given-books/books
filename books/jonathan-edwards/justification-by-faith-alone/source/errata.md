@@ -44,12 +44,11 @@ Sins, committed after Conversion") belong after the paragraph on David on p. 78.
 # Slips that the list does not name
 
 Corrected in the reading text in the same way. Words only run together or split, and old spellings, are not listed. Not every one was looked at again on
-the page: some may be slips of the transcription and not of the print.
+the page: some may be slips of the transcription and not of the print. "?" is a page not yet placed.
 
 | p. | as printed | corrected | why |
 | --- | --- | --- | --- |
 | 6 | rule in general, or or in a state | rule in general, or in a state |  |
-| 10 | of God, that he rather | of God, that the believer rather |  |
 | 13 | 1 Cor. 1. 3. | 1 Cor 1:30 | "Of him are ye in Christ Jesus" |
 | 15 | Chap. 5. 12. (of John) | John 1:12 | "But as many as received him" |
 | 16 | union betwen Christ | union between Christ |  |
@@ -60,8 +59,10 @@ the page: some may be slips of the transcription and not of the print.
 | 92 | works of Belivers | works of believers |  |
 | 105 | Now, 'ti true, | Now, ’tis true, |  |
 | 110 | it is not not meet to take | it is not meet to take |  |
+| 113 | about Jordan, preaing the | about Jordan, preaching the |  |
 | 121 | a sense agreeble to | a sense agreeable to |  |
 | 144 | thorough earnestnesss without | thorough earnestness without |  |
+| 148 | kind or ather; | kind or other; |  |
 | 148 | Mark 7. 18, 19, 20. | Mark 6:18, 19, 20 | Herod, who feared John |
 | 156 | to deal forth saying blessings | to deal forth saving blessings |  |
 | 158 | any other, than than some | any other, than some |  |
@@ -71,12 +72,10 @@ the page: some may be slips of the transcription and not of the print.
 | 199 | a most pervese Spirit: | a most perverse spirit: |  |
 | 211 | you are not disrested how much so ever | you are not distressed how much soever |  |
 | 249 | Barbarian, Sythian, | Barbarian, Scythian, |  |
+| 272 | infinite Condescersion; | infinite condescension; |  |
 | ? | fire and Brinstone | fire and brimstone |  |
-| ? | infinite Condescersion; | infinite condescension; |  |
 | ? | our second fedeal. Head, | our second federal head, |  |
 | ? | right-ousness. | righteousness. |  |
-| ? | about Jordan, preaing the | about Jordan, preaching the |  |
-| ? | kind or ather; | kind or other; |  |
 
 # Doubtful places, and how they were settled
 

@@ -5,7 +5,7 @@
     #set par(justify: false)
     #text(size: 0.9em, weight: 600)[Ruth 1:16.]
 
-    #text(style: "italic")[AND Ruth said, Entreat me not to leave thee, or to return from following after thee; for whither thou goest, I will go, and where thou lodgest, I will lodge; thy people shall be my people, and thy God, my God.]
+    #text(style: "italic")[And Ruth said, Entreat me not to leave thee, or to return from following after thee; for whither thou goest, I will go, and where thou lodgest, I will lodge; thy people shall be my people, and thy God, my God.]
   ]
 ]
 
