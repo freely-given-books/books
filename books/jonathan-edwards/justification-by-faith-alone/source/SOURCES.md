@@ -40,3 +40,7 @@ names God or Christ himself, as in *Some Thoughts*. "Spirit" has a capital only 
 the spirit"). The print's capital He, Him and Thou inside a sentence stay.
 
 **Corrections** of the print, its own list and the others: `errata.md`.
+
+The second copy is scanned in pure black and white, and faint stops drop out of it. Where the transcription has a stop that this
+scan does not show, or only half shows (a semicolon as a comma), the transcription stands, unless the stop is plainly wrong there
+(2027-01-01; the list is SKIP in work/five-discourses/mkfix.py).
