@@ -3,8 +3,8 @@
 | kind | count |
 | --- | --- |
 | case | 1467 |
-| punctuation | 1019 |
-| spelling | 531 |
+| punctuation | 1020 |
+| spelling | 532 |
 | spacing | 505 |
 | emendation | 497 |
 | italic | 226 |
@@ -457,7 +457,7 @@
 - [part-5.typ] . At → at
 - [part-5.typ] out - pouring → outpouring
 - [part-5.typ] out - pouring → outpouring
-- [part-5.typ] Deut . → Deuteronomy
+- [part-5.typ] 2 → 
 - [part-5.typ] out - pouring → outpouring
 - [part-5.typ] Jer . → Jeremiah
 - [part-5.typ] our selves → ourselves
@@ -1321,7 +1321,8 @@
 - [part-5.typ] & → and
 - [part-5.typ] . → 
 - [part-5.typ] . → :
-- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → 8:
 - [part-5.typ] . → ;
 - [part-5.typ] & → and
 - [part-5.typ] . → :
@@ -1737,6 +1738,7 @@
 - Isai → Isa
 - Isai → Isaiah
 - It's → Its
+- Jehaziel → Jahaziel
 - Jess → Jesse
 - Joshua → Josh
 - King → Kg
