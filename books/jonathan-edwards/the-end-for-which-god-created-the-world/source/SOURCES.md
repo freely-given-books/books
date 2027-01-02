@@ -16,3 +16,7 @@ the transcription. The 44 places the transcription could not read were all read 
 (p. 43, "as to") is already corrected in the press in both copies.
 
 The work folder is `/data/fgbooks/work/end-of-creation/`.
+
+Slips of the 1765 print corrected in the reading text (the editor, card #325, 2027-01-01): p. 94 "dignity,
+or worthiness or regard" reads "worthiness of regard"; p. 36 the question "What can remain for him ...
+enjoyment." ends with a question mark. The as-printed layer keeps both.
