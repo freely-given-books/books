@@ -23,9 +23,10 @@
 #show: part-running-heads.with(names: ("Chapters": [Justification by Faith Alone, and Other Discourses]))
 // the announced heads carry their own numerals: no bullets
 #set list(marker: [], indent: 1em)
-// a note is kept whole on its marker's page
+// a note is kept whole on its marker's page; only the long one from Locke (II. The Evidence of Its Truth) may run on,
+// or its marker's line goes over with it and leaves half a page empty
 #set text(costs: (orphan: 0%))
-#show footnote.entry: it => block(breakable: false, it)
+#show footnote.entry: it => block(breakable: repr(it.note.body).len() > 4000, it)
 #show heading.where(level: 2): it => { show text: set text(hyphenate: false); it }
 
 // "1 Cor", "v. 12", "i. e." and the like are not parted at the end of a line
@@ -43,7 +44,11 @@
 #metadata[I. The Meaning of the Doctrine] <short>
 #include "chapters/typ/justification-2.typ"
 #metadata[II. The Evidence of Its Truth] <short>
-#include "chapters/typ/justification-3.typ"
+// as in Ruth's Resolution below: it would end on two lines
+#[
+  #set text(spacing: 102%)
+  #include "chapters/typ/justification-3.typ"
+]
 #metadata[III. How Evangelical Obedience Is Concerned in It] <short>
 #include "chapters/typ/justification-4.typ"
 #metadata[IV. Objections Answered] <short>

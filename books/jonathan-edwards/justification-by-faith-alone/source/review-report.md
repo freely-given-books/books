@@ -2,7 +2,7 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 725 |
+| spelling | 726 |
 | case | 641 |
 | punctuation | 624 |
 | emendation | 548 |
@@ -1518,6 +1518,7 @@
 - Christ → Christ's
 - God → God.
 - James → Jas
+- Juda → Judah
 - Lazarus → Lazarus.
 - Lord → Lord.
 - Man' → man's

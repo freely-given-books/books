@@ -5,7 +5,7 @@
     #set par(justify: false)
     #text(size: 0.9em, weight: 600)[Rev 5:5, 6.]
 
-    #text(style: "italic")[And one of the elders saith unto me, Weep not; behold the Lion of the tribe of #emph[Juda,] the root of #emph[David,] hath prevailed to open the book, and to loose the seven seals thereof. And I beheld, and lo in the midst of the throne, and of the four beasts, and in the midst of the elders, stood a Lamb, as it had been slain—]
+    #text(style: "italic")[And one of the elders saith unto me, Weep not; behold the Lion of the tribe of #emph[Judah,] the root of #emph[David,] hath prevailed to open the book, and to loose the seven seals thereof. And I beheld, and lo in the midst of the throne, and of the four beasts, and in the midst of the elders, stood a Lamb, as it had been slain—]
   ]
 ]
 
