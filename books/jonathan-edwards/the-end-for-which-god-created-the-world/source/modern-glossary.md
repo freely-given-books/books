@@ -25,7 +25,7 @@ keeps apart are never given the same word.
 | in order to (another thing, another end) | as a means to, for the sake of (by sense) | |
 | the end is answered; to answer its end | the end is achieved; to serve its end; "answerably to" → in keeping with | |
 | for its own sake; on its own account; in itself | kept, each where he has it | |
-| final cause, efficient cause, efficient (noun) | kept; "the final term to which they all tend" → the final point to which they all tend | |
+| final cause, efficient cause, efficient (noun) | kept; the noun alone → efficient cause (chapter 1, section 4: “the efficient cause, the one who acts”); "the final term to which they all tend" → the final point to which they all tend | |
 | supposition, suppose | supposition, suppose, kept; "upon supposition of" → supposing, given; "the case being put of" → supposing | |
 
 ### What flows from God
@@ -37,7 +37,7 @@ keeps apart are never given the same word.
 | capable of communication | capable of being imparted | |
 | emanation | **emanation**, kept everywhere (never overflow, outflow, radiation) | his "flowing forth", "overflowing" stay beside it |
 | remanation | remanation, kept: his own sentence explains it | |
-| ad extra | *ad extra*, kept; where he does not translate it himself, *ad extra* \[outward\]; "or without himself" → or outside himself | |
+| ad extra | *ad extra*, kept; where he does not translate it himself, *ad extra* \[outside itself\]; "or without himself" → or outside himself | |
 | diffuse, diffusion | diffuse, diffusion, kept | |
 | diffusive disposition | disposition to diffuse itself (himself) | |
 | fullness | **fullness**, kept everywhere (never abundance, completeness); also in verses where he uses the word | |
@@ -151,6 +151,8 @@ keeps apart are never given the same word.
 | humor (of a crowd) | whim |
 | from time to time | time and again |
 | manifest (adjective) | clear |
+| convenient | suitable |
+| illustrious (of light) | shining |
 | doubtless; pretended | undoubtedly; claimed |
 | subservient to | serving |
 | on the whole | all things considered |
@@ -180,6 +182,9 @@ Where the Classic's verse has it and the BSB has not, it goes back in. These rec
 | Ps 50:23 | “He who offers praise glorifies Me, and to him who rights his way I will show the salvation of God.” | *praise*, *glorifies* (BSB: sacrifices a thank offering honors) |
 | John 7:18 | “He who speaks on his own authority seeks his own glory, but He who seeks the glory of the One who sent Him is true, and there is no unrighteousness in Him.” | |
 | John 12:27, 28 | “Now My soul is troubled, and what shall I say? Father, save Me from this hour? But for this purpose I have come to this hour. Father, glorify Your name!” | |
+| John 12:24 | “it remains alone; but if it dies, it bears much fruit” | *alone*: “without this he is alone” (BSB: only a seed) |
+| Ps 103:8; 145:8; 25:7 | “abounding in mercy”; “according to Your mercy” | *mercy* (BSB: loving devotion) |
+| Jer 33:9 | “to Me a name …, a praise, and an honor” | |
 | Phil 2:6, 7 | BSB, keeping “the form of God”, “made Himself of no reputation” | |
 | Eph 5:25 | “Husbands, love your⁺ wives, just as Christ loved the church and gave Himself up for her” | |
 | John 17:19 | “For their sakes I sanctify Myself” | *for their sakes* (BSB: For them) |
