@@ -1,0 +1,31 @@
+# Release record of Justification by Faith Alone, and Other Discourses: what this
+# edition is made from. ./fgb release checks it; the editor signs a version
+# off with a signed tag, jonathan-edwards/justification-by-faith-alone/vN (./fgb release sign).
+
+# One or two sentences for the release catalog: the edition, its source.
+summary = "Jonathan Edwards's five discourses of 1738 on the soul's salvation, Justification by Faith Alone first, in modern spelling from the Evans-TCP transcription of the first printing (Boston, 1738), corrected against page images of another copy of the same printing, the print's own errata applied."
+
+[[source]]
+file = "source/N03467.tcp.xml"
+description = "Evans-TCP N03467: Discourses on Various Important Subjects, Nearly concerning the great Affair of the Soul's Eternal Salvation (Boston, S. Kneeland and T. Green, 1738; Evans 4239)"
+url = "https://github.com/textcreationpartnership/N03467"
+sha256 = "2fedddc27a3dcb9d261b047e3b00d4f5cee4d1686ad7b38b5596ec08bd4e1ab6"
+
+[[source]]
+file = "source/N03467.supplied.xml"
+description = "Words and points the transcription misread, left out or doubled, corrected to the page images of the 1738 printing"
+url = "https://books.google.com/books?id=RdthAAAAcAAJ"
+sha256 = "d46026b94cfc2e6a95388b869ed1dfa297856cdd4379503b152dec91cc1570f8"
+
+# Copies the edition was checked against, kept or not (one per witness):
+[[witness]]
+description = "Scan of the 1738 printing, British Library copy (Google Books): the whole text compared with the transcription by machine reading, the differences and every illegible place judged on the page"
+url = "https://books.google.com/books?id=RdthAAAAcAAJ"
+
+[[witness]]
+description = "The Works of President Edwards, vol. 7 (Worcester, 1808): illegible places of discourses I and III to V"
+url = "https://archive.org/details/worksofpresident07edwa"
+
+[[witness]]
+description = "Sermons on Various Important Subjects (London, 1795): illegible places of all five discourses"
+url = "https://archive.org/details/sermonsonvarious00edwa"
