@@ -54,6 +54,7 @@ Words only run together or split, lost stops, possessives without their apostrop
 | 13 | betwen Husband and Wife | between husband and wife |  |
 | 15 | Chap. 5. 12. (of John) | John 1:12 | "But as many as received him" |
 | 16 | union betwen Christ | union between Christ |  |
+| 16 | difficultly understood now. I allow | difficultly understood now, I allow | the sentence has no end otherwise; London 1795 has the comma |
 | 23 | eligable | eligible |  |
 | 31 | would have been anavoidable | would have been unavoidable |  |
 | 33 | otherwise Grace is no more Grace (a second time) | otherwise work is no more work | Rom 11:6, quoted rightly on p. 44; Leeds 1806 |
@@ -136,7 +137,8 @@ Left as printed, or settled by the sense, and still open to question:
 | p. | the reading text has | the question |
 | --- | --- | --- |
 | iii | apprehend them; so much | the print goes on with a capital; the semicolon is the edition's |
-| 56 | second Adam. 1 Cor 15:22 | the name is nearer 15:45 ("the last Adam"); verse 22 sets Adam and Christ side by side |
+| 26 | so as to have so glorious reward | "so glorious a reward", as on pp. 71 and 128? The printings of 1795 and 1808 keep it without "a", Leeds 1806 adds it |
+| 56 | second Adam, 1 Cor 15:22 | the name is nearer 15:45 ("the last Adam"); verse 22 sets Adam and Christ side by side |
 | 58 note | it is spoke of too as it could not be otherwise | Locke may have "as if it could not" |
 | 64 | Rev 5:9 | "kings and priests" stands in verse 10 |
 | 65 | as long as 'tis evident by it as any thing can be | "as evident"? |

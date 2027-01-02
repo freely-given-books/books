@@ -2,14 +2,14 @@
 
 | kind | count |
 | --- | --- |
-| spelling | 719 |
-| case | 624 |
-| punctuation | 622 |
-| emendation | 545 |
+| spelling | 725 |
+| case | 641 |
+| punctuation | 624 |
+| emendation | 548 |
 | spacing | 429 |
 | level | 397 |
 | italic | 179 |
-| gap | 19 |
+| gap | 18 |
 | grammar | 5 |
 | merge | 2 |
 | note moved | 1 |
@@ -32,7 +32,6 @@
 - [pressing-2.typ] persons → persons,
 - [pressing-2.typ] ather → other
 - [ruth-2.typ] write → Write
-- [justice-2.typ] what → 
 - [justice-2.typ] Sabbath- → Sabbath
 - [excellency-1.typ] condemning → contemning
 
@@ -407,6 +406,7 @@
 - [justice-1.typ] it self → itself
 - [justice-2.typ] my self → myself
 - [justice-2.typ] your self → yourself
+- [justice-2.typ] what → 
 - [justice-2.typ] your self → yourself
 - [justice-2.typ] your self → yourself
 - [justice-2.typ] your self → yourself
@@ -450,6 +450,7 @@
 - [justice-2.typ] your self → yourself
 - [justice-2.typ] Isai . → Isa
 - [justice-2.typ] your self → yourself
+- [justice-2.typ] never the less → nevertheless
 - [justice-2.typ] your self → yourself
 - [justice-2.typ] your self → yourself
 - [justice-2.typ] some thing → something
@@ -564,6 +565,7 @@
 - [excellency-2.typ] . He → he
 - [excellency-2.typ] your self → yourself
 - [excellency-2.typ] Isai . → Isa
+- [excellency-2.typ] some thing → something
 - [excellency-2.typ] thence forward → thenceforward
 - [excellency-2.typ] Isai . → Isa
 - [excellency-2.typ] it self → itself
@@ -638,6 +640,7 @@
 - [justification-2.typ] . → :
 - [justification-2.typ] . → ter
 - [justification-2.typ] . → 1:
+- [justification-2.typ] . → ,
 - [justification-2.typ] & → and
 - [justification-2.typ] . → :
 - [justification-2.typ] . → :
@@ -741,6 +744,7 @@
 - [justification-3.typ] . → 
 - [justification-3.typ] . → 
 - [justification-3.typ] — → 
+- [justification-3.typ] . → ,
 - [justification-3.typ] . → 
 - [justification-3.typ] , → 
 - [justification-3.typ] ; → 
@@ -1222,11 +1226,12 @@
 - That → that (×38)
 - You → you (×34)
 - They → they (×31)
+- judge → Judge (×21)
 - Father → father (×20)
-- judge → Judge (×20)
 - It → it (×18)
 - And → and (×14)
 - His → his (×14)
+- Son → son (×13)
 - st → St (×13)
 - holy → Holy (×11)
 - old → Old (×11)
@@ -1237,11 +1242,11 @@
 - christian → Christian (×8)
 - A → a (×7)
 - As → as (×7)
-- Son → son (×7)
 - christless → Christless (×7)
 - In → in (×6)
 - Works → works (×6)
 - by → BY (×6)
+- being → Being (×5)
 - At → at (×4)
 - GOD → God (×4)
 - How → how (×4)
@@ -1254,8 +1259,9 @@
 - Though → though (×3)
 - Unition → unition (×3)
 - Vol → vol (×3)
-- being → Being (×3)
+- Who → who (×3)
 - mark → Mark (×3)
+- sovereign → Sovereign (×3)
 - AND → And (×2)
 - Are → are (×2)
 - By → by (×2)
@@ -1272,16 +1278,15 @@
 - Than → than (×2)
 - To → to (×2)
 - Where → where (×2)
-- Who → who (×2)
 - and → And (×2)
 - counselor → Counselor (×2)
 - if → If (×2)
 - jewish → Jewish (×2)
 - now → NOW (×2)
 - peace → Peace (×2)
+- prince → Prince (×2)
 - this → This (×2)
 - wonderful → Wonderful (×2)
-- 'tis → 'Tis
 - Act → act
 - Among → among
 - Approving → approving
@@ -1319,6 +1324,7 @@
 - Improve → improve
 - Infiniteness → infiniteness
 - Inheritance → inheritance
+- Inquire → inquire
 - J → j
 - JEHOVAH → Jehovah
 - Judaizing → judaizing
@@ -1353,6 +1359,7 @@
 - Satisfaction → satisfaction
 - Scheme → scheme
 - Seems → seems
+- Sew → sew
 - Sin → sin
 - So → so
 - Surely → surely
@@ -1366,7 +1373,6 @@
 - Unrighteous → unrighteous
 - Verse → verse
 - Verses → verses
-- Vindication → vindication
 - Was → was
 - What → what
 - Whelp → whelp
@@ -1398,9 +1404,11 @@
 - master → Master
 - men → Men
 - one → One
-- prince → Prince
+- potentate → Potentate
+- reasonableness → Reasonableness
 - revelations → Revelations
 - rock → Rock
+- shepherd → Shepherd
 - that → THAT
 - the → The
 - there → There
@@ -1429,16 +1437,17 @@
 - ver → verse (×5)
 - wilfully → willfully (×5)
 - 4 → 4. (×4)
+- apostles → apostle's (×4)
 - loose → lose (×4)
 - self → self- (×4)
 - 16 → 16: (×3)
 - 20 → 20: (×3)
 - 6 → 6. (×3)
 - altho' → although (×3)
-- apostles → apostle's (×3)
 - chap → chapter (×3)
 - humane → human (×3)
 - in → in- (×3)
+- 'tis → ’Tis (×2)
 - 1 → 1. (×2)
 - 10 → 10: (×2)
 - 17 → 17: (×2)
@@ -1456,17 +1465,18 @@
 - Matth → Matt (×2)
 - Tho' → though (×2)
 - beings → being's (×2)
+- is → is, (×2)
 - judges → Judg (×2)
 - mother → mother- (×2)
 - others → other's (×2)
 - sister → sister- (×2)
+- them → them. (×2)
 - then → than (×2)
 - you → your (×2)
 - 'chosen → chosen
 - 'principle → principle
 - 'ti → ’ti
-- 'tis → ’Tis
-- 'tis → “'Tis
+- 'tis → “’Tis
 - 1 → 1:
 - 10 → 10th
 - 11 → 11th
@@ -1489,6 +1499,7 @@
 - 3 → 3:
 - 30 → 30:
 - 32 → 32:
+- 32d → 32nd
 - 39 → 39:
 - 4 → 4,
 - 40 → 40:
@@ -1544,6 +1555,7 @@
 - condemnned → condemned
 - condescension → condescension.
 - debt → debt?
+- disciples → disciples'
 - disrested → distressed
 - doing → doing.
 - dur → dure
@@ -1567,7 +1579,6 @@
 - if → “If
 - inclin → incline
 - inriching → enriching
-- is → is,
 - it → it,
 - judges → Judge's
 - judges → judge's
@@ -1607,7 +1618,6 @@
 - subjects → subject's
 - that → what
 - their → there
-- them → them.
 - them → then
 - then → then.
 - there → their

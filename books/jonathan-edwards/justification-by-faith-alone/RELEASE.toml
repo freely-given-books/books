@@ -15,7 +15,7 @@ sha256 = "2fedddc27a3dcb9d261b047e3b00d4f5cee4d1686ad7b38b5596ec08bd4e1ab6"
 file = "source/N03467.supplied.xml"
 description = "Words and points the transcription misread, left out or doubled, corrected to the page images of the 1738 printing"
 url = "https://books.google.com/books?id=RdthAAAAcAAJ"
-sha256 = "b061334bcae25e1e964f26dfc37a23ab48723dfbe29fb889b4a91275ebc65f48"
+sha256 = "d46026b94cfc2e6a95388b869ed1dfa297856cdd4379503b152dec91cc1570f8"
 
 # Copies the edition was checked against, kept or not (one per witness):
 [[witness]]
