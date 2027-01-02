@@ -18,6 +18,7 @@ mislead at each of its 262 places; replaced, the book reads as he says it should
 | charity (the grace) | love |
 | charity or love; charity, or love | love (the pair says one thing twice once both words are "love") |
 | charity, or Christian love; charity, or divine love | Christian love; divine love |
+| charity, or the spirit of Christian love | the spirit of Christian love (never "love, or … love": the editor, card #323, 2027-01-01) |
 | divine charity; this charity; the spirit, the grace of charity | divine love; this love; the spirit, the grace of love |
 | charity, or a (truly) Christian spirit; charity, or true grace | love, or a (truly) Christian spirit; love, or true grace |
 | charity … she, her own | love … it, its own |

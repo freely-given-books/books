@@ -11,7 +11,7 @@
 
 #v(0.8em)
 
-#smallcaps[We have] already seen the nature and tendency of Christian love, or divine love, with respect to the evil received from others, that it “#emph[suffers long],” and also with respect to doing good to others, that it “#emph[is kind].” We now come to the feelings and conduct to which the same love will lead us with respect to the good that others possess, and the good that we ourselves possess. And with reference to the good possessed by others, the apostle declares it to be the nature and tendency of true Christian love not to envy them the possession of any good whatever which is theirs. “#emph[Love does not envy].” The teaching of these words plainly is,
+#smallcaps[We have] already seen the nature and tendency of Christian or divine love with respect to the evil received from others, that it “#emph[suffers long],” and also with respect to doing good to others, that it “#emph[is kind].” We now come to the feelings and conduct to which the same love will lead us with respect to the good that others possess, and the good that we ourselves possess. And with reference to the good possessed by others, the apostle declares it to be the nature and tendency of true Christian love not to envy them the possession of any good whatever which is theirs. “#emph[Love does not envy].” The teaching of these words plainly is,
 
 #smallcaps[That love, or a truly Christian spirit], #smallcaps[is the very opposite of an envious spirit]. In dwelling on this thought, I wish to show, 1, What the nature of an envious spirit is; 2, In what way a Christian spirit is the opposite of such a spirit; 3, The reason and evidence of the doctrine. And,
 
