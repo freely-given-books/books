@@ -1,0 +1,1811 @@
+# Review decisions carried into the enriched TEI
+
+| kind | count |
+| --- | --- |
+| case | 1467 |
+| punctuation | 1020 |
+| spelling | 532 |
+| spacing | 505 |
+| emendation | 497 |
+| italic | 226 |
+| level | 185 |
+| gap | 3 |
+| quotation | 3 |
+| split | 2 |
+
+## split
+
+- [part-2.typ] paragraph → 2 split(s) at 1, 2
+- [part-4.typ] paragraph → 3 split(s) at 1, 2, 3
+
+## gap
+
+- [part-2.typ] churches deliverance → church's deliverance
+- [part-2.typ] come → came
+- [part-5.typ] holy → Holy
+
+## emendation
+
+- [preface.typ] my self → myself
+- [preface.typ] some body → somebody
+- [preface.typ] my self → myself
+- [preface.typ] where - ever → wherever
+- [preface.typ] my self → myself
+- [part-1.typ] Isai . → Isa
+- [part-1.typ] Joh . → John
+- [part-1.typ] our selves → ourselves
+- [part-1.typ] Isai . → Isa
+- [part-1.typ] it self → itself
+- [part-1.typ] it self → itself
+- [part-1.typ] now - a - days → nowadays
+- [part-1.typ] Luk . → Luke
+- [part-1.typ] Thes . → Thess
+- [part-1.typ] . And → and
+- [part-1.typ] Tim . → Timothy
+- [part-1.typ] . The → the
+- [part-1.typ] no body → nobody
+- [part-1.typ] it self → itself
+- [part-1.typ] it self → itself
+- [part-1.typ] my self → myself
+- [part-1.typ] Psal . → Ps
+- [part-1.typ] Psal . → Psalm
+- [part-1.typ] . And → and
+- [part-1.typ] Chron . → Chr
+- [part-1.typ] Luk . → Luke
+- [part-1.typ] Luk . → Luke
+- [part-1.typ] somuch → so much
+- [part-1.typ] over - powered → overpowered
+- [part-1.typ] over - powered → overpowered
+- [part-1.typ] . As → as
+- [part-1.typ] Psal . → Ps
+- [part-1.typ] . And → and
+- [part-1.typ] . And → and
+- [part-1.typ] . And → and
+- [part-1.typ] New - → new
+- [part-1.typ] sun - shine → sunshine
+- [part-1.typ] out - pouring → outpouring
+- [part-1.typ] . Of → of
+- [part-1.typ] my self → myself
+- [part-1.typ] out - cries → outcries
+- [part-1.typ] over - flowed → overflowed
+- [part-1.typ] . Are → are
+- [part-1.typ] New - → new
+- [part-1.typ] over - powered → overpowered
+- [part-1.typ] our selves → ourselves
+- [part-1.typ] Psal . → Ps
+- [part-1.typ] act . → Acts
+- [part-1.typ] . And chap → and ch
+- [part-1.typ] . To → to
+- [part-1.typ] New - → new
+- [part-1.typ] Cant . → Song
+- [part-1.typ] King . → Kgs
+- [part-1.typ] Psal . → Ps
+- [part-1.typ] Tim . → Timothy
+- [part-1.typ] . And → ;
+- [part-1.typ] . And → ;
+- [part-1.typ] 2 → 1
+- [part-1.typ] out - pouring → outpouring
+- [part-1.typ] out - pouring → outpouring
+- [part-1.typ] out - pouring → outpouring
+- [part-1.typ] out - pouring → outpouring
+- [part-1.typ] it self → itself
+- [part-1.typ] our selves → ourselves
+- [part-1.typ] out - pouring → outpouring
+- [part-1.typ] out - cries → outcries
+- [part-1.typ] New - → new
+- [part-1.typ] our selves → ourselves
+- [part-1.typ] over - born → overborne
+- [part-1.typ] over - pouring → overpowering
+- [part-1.typ] over - bearing → overbearing
+- [part-1.typ] over - whelming → overwhelming
+- [part-1.typ] l → 
+- [part-1.typ] fore - mentioned → forementioned
+- [part-1.typ] day - time → daytime
+- [part-1.typ] out - pouring → outpouring
+- [part-1.typ] out - pourings → outpourings
+- [part-1.typ] out - pouring → outpouring
+- [part-1.typ] to → do
+- [part-1.typ] New - → new
+- [part-1.typ] out - pouring → outpouring
+- [part-1.typ] New - → new
+- [part-2.typ note] verses → 
+- [part-2.typ note] ver → v
+- [part-2.typ note] . And → and
+- [part-2.typ note] ver → v
+- [part-2.typ note] . In → in
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] Math . → Matt
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] . And → and
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] ver → v
+- [part-2.typ] . Preceding → preceding
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] . Speaks → speaks
+- [part-2.typ] . Applies → applies
+- [part-2.typ] out - pouring → outpouring
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] . Speaking → speaking
+- [part-2.typ] your selves → yourselves
+- [part-2.typ] Zech . → Zechariah
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] . Shows → shows
+- [part-2.typ] church → church of
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] Hos . → Hosea
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] 19 → 16
+- [part-2.typ] Kin . → Kgs
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] . And → and
+- [part-2.typ] some thing → something
+- [part-2.typ] out - pouring → outpouring
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] 12 → :2
+- [part-2.typ] out - pourings → outpourings
+- [part-2.typ] . And → and
+- [part-2.typ] Zech . → Zechariah
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] . And → and
+- [part-2.typ] out - pouring → outpouring
+- [part-2.typ] . At → at
+- [part-2.typ] Act . → Acts
+- [part-2.typ] Rev . → Revelation
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] ver → v
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] acknowle ge GOD → acknowledge God
+- [part-2.typ] Deut . → Num
+- [part-2.typ] ver → v
+- [part-2.typ] Rev . → Revelation
+- [part-2.typ] acknowle ge → acknowledge
+- [part-2.typ] . Chap . → 
+- [part-2.typ] Chron . → Chr
+- [part-2.typ] out - pourings → outpourings
+- [part-2.typ] Psal . → Ps
+- [part-2.typ] Chron . → Chr
+- [part-2.typ] our selves → ourselves
+- [part-2.typ] bond - woman → bondwoman
+- [part-2.typ] . To → to
+- [part-2.typ] old - → Old
+- [part-2.typ] Act . → Acts
+- [part-2.typ] chap → 
+- [part-2.typ] . And → and
+- [part-2.typ] Psal . → Psalm
+- [part-2.typ] bond - woman → bondwoman
+- [part-2.typ] bond - woman → bondwoman
+- [part-2.typ] Free - woman → freewoman
+- [part-2.typ] foot - men → footmen
+- [part-2.typ] Kings , chap . → Kgs
+- [part-2.typ] re - building → rebuilding
+- [part-2.typ] Ver → V
+- [part-2.typ] Psal . → Ps
+- [part-2.typ] 12 chap . Of → 12th chapter of
+- [part-2.typ] ver → v
+- [part-2.typ] ver → v
+- [part-2.typ] ver → v
+- [part-2.typ] Ver . → Verse
+- [part-2.typ] . & → and
+- [part-2.typ] Chap → 
+- [part-2.typ] Prov . → Proverbs
+- [part-2.typ] . To → to
+- [part-2.typ] . Psal . Ver → Psalm, vv
+- [part-2.typ] Psal . → Ps
+- [part-2.typ] Chro . → Chr
+- [part-2.typ] King . → Kgs
+- [part-2.typ] Chro . → Chr
+- [part-2.typ] ver → v
+- [part-2.typ] Ver . → Verse
+- [part-2.typ] re - building → rebuilding
+- [part-2.typ] ver → vv
+- [part-2.typ] ver → v
+- [part-2.typ] Psal . → Ps
+- [part-2.typ] Rev . → Revelation
+- [part-2.typ] our selves → ourselves
+- [part-2.typ] when ever → whenever
+- [part-2.typ] Chap → 
+- [part-2.typ] . And → and
+- [part-2.typ] Chap → 
+- [part-2.typ] . And → and
+- [part-2.typ] Chap → 
+- [part-2.typ] . And → and
+- [part-2.typ] . And → and
+- [part-2.typ] Chron . → Chr
+- [part-2.typ] your selves → yourselves
+- [part-2.typ] . At → at
+- [part-2.typ] where - ever → wherever
+- [part-2.typ] our selves → ourselves
+- [part-2.typ] fore - mentioned → forementioned
+- [part-2.typ] Matth . → Matt
+- [part-2.typ] your selves → yourselves
+- [part-2.typ] hither to → hitherto
+- [part-2.typ] spoken → spoken of
+- [part-2.typ] . Throughout → throughout
+- [part-2.typ] . Throughout → throughout
+- [part-2.typ] out - pouring → outpouring
+- [part-2.typ] our selves → ourselves
+- [part-2.typ] our selves → ourselves
+- [part-2.typ] Isai . → Isa
+- [part-2.typ] Isai . → Isaiah
+- [part-2.typ] ver → v
+- [part-2.typ] Re - building → rebuilding
+- [part-2.typ] ver → v
+- [part-2.typ] . & → and
+- [part-2.typ] ver → v
+- [part-2.typ] Re - building → rebuilding
+- [part-2.typ] re - built → rebuilt
+- [part-2.typ] . At → at
+- [part-2.typ] Jud . → Judg
+- [part-2.typ] on → on in
+- [part-2.typ] out - pourings → outpourings
+- [part-3.typ] it self → itself
+- [part-3.typ] it self → itself
+- [part-3.typ] my self → myself
+- [part-3.typ] Isai , → Isa
+- [part-3.typ] Isai . → Isaiah
+- [part-3.typ] ver → v
+- [part-3.typ] 2 → 3
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] Ver . → Verses
+- [part-3.typ] Chap . → Chapter
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] . At → at
+- [part-3.typ] Isai . → Isaiah
+- [part-3.typ] my self → myself
+- [part-3.typ] Mat . → Matt
+- [part-3.typ] Joh . → John
+- [part-3.typ] or → 
+- [part-3.typ] Pe formances → performances
+- [part-3.typ] Con viction → conviction
+- [part-3.typ] it self → itself
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] Joh . → John
+- [part-3.typ] Math . → Matt
+- [part-3.typ] Act . → Acts
+- [part-3.typ] out - pouring → outpouring
+- [part-3.typ] act . → Acts
+- [part-3.typ] Joh . → John
+- [part-3.typ] out - cry → outcry
+- [part-3.typ] . & → ,
+- [part-3.typ] Isai . → Isaiah
+- [part-3.typ] . At → at
+- [part-3.typ] ver → vv
+- [part-3.typ] Over - throw → overthrow
+- [part-3.typ] out - cries → outcries
+- [part-3.typ] out - cries → outcries
+- [part-3.typ] by - standers → bystanders
+- [part-3.typ] Zech . → Zechariah
+- [part-3.typ] Isai . → Isa
+- [part-3.typ] Isai . → Isaiah
+- [part-3.typ] ver → v
+- [part-3.typ] Jer . → Jeremiah
+- [part-3.typ] Cant . → Song
+- [part-3.typ] . Which → which
+- [part-3.typ] ver → v
+- [part-3.typ] 20 . → 10
+- [part-3.typ] it self → itself
+- [part-3.typ] ver → v
+- [part-3.typ] . And → and
+- [part-3.typ] ju → in
+- [part-3.typ] our selves → ourselves
+- [part-3.typ] our selves → ourselves
+- [part-3.typ] our selves → ourselves
+- [part-3.typ] for → with
+- [part-3.typ] Isai . → Isaiah
+- [part-3.typ] . When → when
+- [part-3.typ] Mat . → Matthew
+- [part-4.typ] Isai . → Isa
+- [part-4.typ] master - piece → masterpiece
+- [part-4.typ] Zech . → Zechariah
+- [part-4.typ] Tit . → Titus
+- [part-4.typ] it self → itself
+- [part-4.typ] it self → itself
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] no body → nobody
+- [part-4.typ] first born Son → firstborn son
+- [part-4.typ] over - born → overborne
+- [part-4.typ] it self → itself
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] it self → itself
+- [part-4.typ] Chap . → 
+- [part-4.typ] it self → itself
+- [part-4.typ] no body → nobody
+- [part-4.typ] over - whelmed → overwhelmed
+- [part-4.typ] over - throw → overthrow
+- [part-4.typ] no body → nobody
+- [part-4.typ] arch - angel → archangel
+- [part-4.typ] Eph . → Ephesians
+- [part-4.typ] it self → itself
+- [part-4.typ] it self → itself
+- [part-4.typ] where with → wherewith
+- [part-4.typ] out - cries → outcries
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] Isai . → Isa
+- [part-4.typ] mis - interpreted → misinterpreted
+- [part-4.typ] Psal . → Psalm
+- [part-4.typ] Ver . → Verses
+- [part-4.typ] Pet . → Peter
+- [part-4.typ] it self → itself
+- [part-4.typ] it self → itself
+- [part-4.typ] any → 
+- [part-4.typ] Jam . → James
+- [part-4.typ] every body → everybody
+- [part-4.typ] every body → everybody
+- [part-4.typ] some - body → somebody
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] our selves → ourselves
+- [part-4.typ] our selves → ourselves
+- [part-4.typ] your selves → yourselves
+- [part-4.typ] Tim . → Timothy
+- [part-4.typ] here after → hereafter
+- [part-4.typ] . Is → is
+- [part-4.typ] it self → itself
+- [part-4.typ] act . → Acts
+- [part-4.typ] Rom . → Romans
+- [part-4.typ] Luk . → Luke
+- [part-4.typ] . & → ;
+- [part-4.typ] Pre - meditation → premeditation
+- [part-4.typ] some times → sometimes
+- [part-4.typ] found → found by
+- [part-4.typ] it self → itself
+- [part-4.typ] Mat . → Matt
+- [part-4.typ] Isa . → Isaiah
+- [part-4.typ] Eph . → Col
+- [part-4.typ] out - pouring → outpouring
+- [part-4.typ] our selves → ourselves
+- [part-4.typ] Jam . → Jas
+- [part-4.typ] 11 → 1
+- [part-4.typ] . To → to
+- [part-4.typ] out - pouring → outpouring
+- [part-4.typ] Joh . → John
+- [part-4.typ] mark . → Mark
+- [part-4.typ] he → be
+- [part-4.typ] . Throughout → throughout
+- [part-4.typ] it self → itself
+- [part-4.typ] . & → and
+- [part-4.typ] . To → to
+- [part-4.typ] it self → itself
+- [part-4.typ] it self → itself
+- [part-4.typ] any body → anybody
+- [part-4.typ] our selves → ourselves
+- [part-4.typ] some body → somebody
+- [part-4.typ] it self → itself
+- [part-4.typ] an → on
+- [part-4.typ] stead fastly → steadfastly
+- [part-4.typ] but → 
+- [part-4.typ] our selves → ourselves
+- [part-4.typ] Rom . → Romans
+- [part-4.typ] . Mentions → mentions
+- [part-4.typ] country men → countrymen
+- [part-4.typ] over - much → overmuch
+- [part-4.typ] out - pouring → outpouring
+- [part-4.typ] a - while → awhile
+- [part-4.typ] act . → Acts
+- [part-4.typ] Isa . → Isaiah
+- [part-4.typ] my self → myself
+- [part-4.typ] Jam . → Jas
+- [part-4.typ] law giver → lawgiver
+- [part-4.typ] our selves → ourselves
+- [part-4.typ] Lay - men → laymen
+- [part-4.typ] Tit . → Titus
+- [part-4.typ] Lay - men → Laymen
+- [part-4.typ] Tim . → Timothy
+- [part-4.typ] school - masters → schoolmasters
+- [part-4.typ] Lay - man → layman
+- [part-4.typ] Thes . → Thess
+- [part-4.typ] Lay - men → laymen
+- [part-4.typ] Chron . → Chr
+- [part-4.typ] now - a - days → nowadays
+- [part-4.typ] it self → itself
+- [part-4.typ] it self → itself
+- [part-4.typ] no body → nobody
+- [part-4.typ] it self → itself
+- [part-4.typ] it self → itself
+- [part-4.typ] Mat . → Matthew
+- [part-4.typ] house - tops → housetops
+- [part-4.typ] Isa . → Isaiah
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] Psal . → Ps
+- [part-4.typ] two - fold → twofold
+- [part-4.typ] our selves → ourselves
+- [part-5.typ] our selves → ourselves
+- [part-5.typ] Isai . → Isa
+- [part-5.typ] Isai . → Isa
+- [part-5.typ] high - way → highway
+- [part-5.typ] fore - mentioned → forementioned
+- [part-5.typ] our selves → ourselves
+- [part-5.typ] our selves → ourselves
+- [part-5.typ] Psal . → Ps
+- [part-5.typ] Psal . → Ps
+- [part-5.typ] Psal . → Ps
+- [part-5.typ] . And Matth . → and Matt
+- [part-5.typ] 9 → 5
+- [part-5.typ] Philip . → Phil
+- [part-5.typ] our selves → ourselves
+- [part-5.typ] Eccles . → Eccl
+- [part-5.typ] over - hasty → overhasty
+- [part-5.typ] Isa . → Isaiah
+- [part-5.typ] . And chap → and ch
+- [part-5.typ] . At → at
+- [part-5.typ] . And → and
+- [part-5.typ] Psal . → Ps
+- [part-5.typ] . And → ;
+- [part-5.typ] . And → ;
+- [part-5.typ] . And → ;
+- [part-5.typ] . And → ;
+- [part-5.typ] . And → ;
+- [part-5.typ] . And → and
+- [part-5.typ] Joh . → John
+- [part-5.typ] Isa . → Isaiah
+- [part-5.typ] . Of → of
+- [part-5.typ] he → be
+- [part-5.typ] out - pouring → outpouring
+- [part-5.typ] Isai . → Isaiah
+- [part-5.typ] . The → the
+- [part-5.typ] Cor . → Corinthians
+- [part-5.typ] . Says → says
+- [part-5.typ] Luk . → Luke
+- [part-5.typ] Matth . → Matt
+- [part-5.typ] wine - press → winepress
+- [part-5.typ] . At → at
+- [part-5.typ] out - pouring → outpouring
+- [part-5.typ] out - pouring → outpouring
+- [part-5.typ] 2 → 
+- [part-5.typ] out - pouring → outpouring
+- [part-5.typ] Jer . → Jeremiah
+- [part-5.typ] our selves → ourselves
+- [part-5.typ] our selves → ourselves
+- [part-5.typ] our selves → ourselves
+- [part-5.typ] our selves → ourselves
+- [part-5.typ] no body → nobody
+- [part-5.typ] i → 
+- [part-5.typ] Lay - men → laymen
+- [part-5.typ] Sam . → Samuel
+- [part-5.typ] out - pourings → outpourings
+- [part-5.typ] Ezek . → Ezekiel
+- [part-5.typ] Isa . → Isaiah
+- [part-5.typ] out - pouring → outpouring
+- [part-5.typ] act . → Acts
+- [part-5.typ] Luk . → Luke
+- [part-5.typ] 12 → 
+- [part-5.typ] chap → 12th chap
+- [part-5.typ] our selves & → ourselves and
+- [part-5.typ] our selves → ourselves
+- [part-5.typ] out - pourings → outpourings
+- [part-5.typ] Matth . → Matt
+- [part-5.typ] . At → at
+- [part-5.typ] 5 . & 6 . v . Of → 5th and 6th verses of
+- [part-5.typ] our selves → ourselves
+- [part-5.typ] supper - time → suppertime
+- [part-5.typ] Mat . → Matt
+- [part-5.typ] old - → Old
+- [part-5.typ] Isa . → Isaiah
+- [part-5.typ] 12 → 12 to 18
+- [part-5.typ] to the 18 . And → and
+- [part-5.typ] . And → and
+- [part-5.typ] . And → and
+- [part-5.typ] 2 → 
+- [part-5.typ] ver → v
+- [part-5.typ] Mat . → Matt
+- [part-5.typ] Jam → James 2 from v
+- [part-5.typ] 2 . From → 
+- [part-5.typ] ver . To → to
+- [part-5.typ] 2d → 
+- [part-5.typ] chap → 2
+- [part-5.typ] ver → 
+- [part-5.typ] our selves → ourselves
+- [part-5.typ] Luk . → Luke
+- [part-5.typ] Ver . → Verses
+- [part-5.typ] all → 
+- [part-5.typ] 58 chap . Of → 58th chapter of
+- [part-5.typ] . 7th v . → :7,
+- [part-5.typ] thy self → thyself
+- [part-5.typ] Rear - ward → rearward
+- [part-5.typ] noon - day → noonday
+- [part-5.typ] Psal . → Psalm
+- [part-5.typ] Ver . → ,
+- [part-5.typ] Joh . → John
+- [part-5.typ] re - taken → retaken
+- [part-5.typ] Gen . → Genesis
+- [part-5.typ] . And → ,
+- [part-5.typ] Luk . → Luke
+- [part-5.typ] Mat . → Matt
+- [part-5.typ] Act . → Acts
+- [part-5.typ] . At → at
+- [part-5.typ] out - pouring → outpouring
+- [part-5.typ] out - pouring → outpouring
+- [part-5.typ] Isai . → Isa
+- [part-5.typ] out - pourings → outpourings
+
+## punctuation
+
+- [preface.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → ."
+- [part-1.typ] — → 
+- [part-1.typ] — → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] & → and
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → n
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → n
+- [part-1.typ] . → :
+- [part-1.typ] & → and
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → ,
+- [part-1.typ] & → and
+- [part-1.typ] . → ,
+- [part-1.typ] . → ,
+- [part-1.typ] , → , "
+- [part-1.typ] ! → !"
+- [part-1.typ] , → , "
+- [part-1.typ] . → ."
+- [part-1.typ] ! → !"
+- [part-1.typ] , → , "
+- [part-1.typ] ! → !"
+- [part-1.typ] & → and
+- [part-1.typ] . → ,
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] - → 
+- [part-1.typ] , → , "
+- [part-1.typ] ! → !"
+- [part-1.typ] & → and
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] - → 
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → 
+- [part-1.typ] . → us
+- [part-1.typ] . → :
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → :
+- [part-1.typ] . → 
+- [part-1.typ] . → us
+- [part-1.typ] . → :
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] . → 
+- [part-1.typ] & → and
+- [part-1.typ] . → :
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] — → 
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] ; → 
+- [part-1.typ] - → 
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] — → 
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-1.typ] - → 
+- [part-1.typ] & → and
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] - → 
+- [part-1.typ] & → and
+- [part-1.typ] & → and
+- [part-2.typ note] . → :
+- [part-2.typ note] & → 
+- [part-2.typ note] & → and
+- [part-2.typ note] & → and
+- [part-2.typ note] . → 
+- [part-2.typ note] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] , → , "
+- [part-2.typ] . → ."
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → . 41:
+- [part-2.typ] . → ,
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → ,
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → ,
+- [part-2.typ] - → 
+- [part-2.typ] - → 
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → 2
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → ter
+- [part-2.typ] . → ariah,
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → ,
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] ) → 
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → ah
+- [part-2.typ] . → :
+- [part-2.typ] . → ,
+- [part-2.typ] . → ,
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] & → and
+- [part-2.typ] . → :
+- [part-2.typ] . → ter
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → ter
+- [part-2.typ] . → iah,
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] - → 
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → ,
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] . → s
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] . → ,
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] , → :
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] . → ,
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] & → and
+- [part-2.typ] & → and
+- [part-2.typ] . → 
+- [part-2.typ] . → :
+- [part-2.typ] - → 
+- [part-2.typ] & → and
+- [part-3.typ] - → 
+- [part-3.typ] - → 
+- [part-3.typ] - → 
+- [part-3.typ] - → 
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] - → 
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] - → 
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → ?
+- [part-3.typ] & → and
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → ,
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] . → 
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] & → and
+- [part-3.typ] . → :
+- [part-3.typ] . → :
+- [part-3.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → ."
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] ? → ?"
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] - → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → 
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] & → and
+- [part-4.typ] . → ,
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] - → 
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] - → 
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → ,
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → ,
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] — → .
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] ; → .
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → 
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] . → :
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-4.typ] - → 
+- [part-4.typ] & → and
+- [part-4.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] - → 
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → ,
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → 8:
+- [part-5.typ] . → ;
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] , → , with
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → ,
+- [part-5.typ] , → /
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] - → 
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → ter
+- [part-5.typ] . → elation,
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] - → 
+- [part-5.typ] - → 
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] . → th
+- [part-5.typ] . → ter
+- [part-5.typ] . → thew
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] — → ,
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → ,
+- [part-5.typ] . → 
+- [part-5.typ] . → 7,
+- [part-5.typ] & → and
+- [part-5.typ] . → t
+- [part-5.typ] . → :
+- [part-5.typ] . → 
+- [part-5.typ] . → ,
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] . → n
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → ,
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] . → ,
+- [part-5.typ] & → and
+- [part-5.typ] - → 
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → 
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → . "
+- [part-5.typ] . → ."
+- [part-5.typ] . → :
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] . → :
+- [part-5.typ] & → ,
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] & → and
+- [part-5.typ] - → 
+
+## case
+
+- GOD → God (×822)
+- CHRIST → Christ (×189)
+- Spirit → spirit (×57)
+- LORD → Lord (×26)
+- JESUS → Jesus (×24)
+- And → and (×21)
+- holy → Holy (×18)
+- Acts → acts (×17)
+- King → king (×15)
+- That → that (×13)
+- master → Master (×10)
+- Lay → lay (×7)
+- Of → of (×7)
+- shepherd → Shepherd (×7)
+- A → a (×6)
+- Father → father (×6)
+- The → the (×6)
+- captain → Captain (×6)
+- sun → Sun (×6)
+- SPIRIT → Spirit (×5)
+- They → they (×5)
+- head → Head (×5)
+- high → High (×5)
+- Co → co (×4)
+- Lamb → lamb (×4)
+- New → new (×4)
+- Son → son (×4)
+- Subtlety → subtlety (×4)
+- Which → which (×4)
+- searcher → Searcher (×4)
+- As → as (×3)
+- By → by (×3)
+- He → he (×3)
+- Lord → lord (×3)
+- SAVIOR → Savior (×3)
+- Whether → whether (×3)
+- fulfilling → Fulfilling (×3)
+- most → Most (×3)
+- Ark's → ark's (×2)
+- Colonies → colonies (×2)
+- Core → core (×2)
+- God → god (×2)
+- Having → having (×2)
+- I → i (×2)
+- In → in (×2)
+- JEHOVAH → Jehovah (×2)
+- Let → let (×2)
+- Murderers → murderers (×2)
+- Palm → palm (×2)
+- Priori → priori (×2)
+- Sake → sake (×2)
+- Skins → skins (×2)
+- Stiff → stiff (×2)
+- Their → their (×2)
+- Those → those (×2)
+- To → to (×2)
+- Vapors → vapors (×2)
+- With → with (×2)
+- am → AM (×2)
+- being → Being (×2)
+- judge → Judge (×2)
+- old → Old (×2)
+- one → One (×2)
+- priest → Priest (×2)
+- Acting → acting
+- An → an
+- Are → are
+- Array → array
+- Ax → ax
+- Brethren → brethren
+- But → but
+- COMFORTER → Comforter
+- Ch → ch
+- Changers → changers
+- Chap → chap
+- Chosen → chosen
+- Demonstration → demonstration
+- Divine → divine
+- Earthly → earthly
+- Eternal → eternal
+- Example → example
+- Father's → father's
+- First → first
+- Four → four
+- Fox → fox
+- Gentleman → gentleman
+- Glorious → glorious
+- Hard → hard
+- His → his
+- Hounds → hounds
+- Human → human
+- Illustration → illustration
+- Imprecation → imprecation
+- Impulses → impulses
+- Irr → irr
+- It → it
+- Lift → lift
+- Long → long
+- Lords → lords
+- Mann → mann
+- Mocking → mocking
+- Moth → moth
+- Much → much
+- My → my
+- Natural → natural
+- Peace → peace
+- Perhaps → perhaps
+- Physic → physic
+- Place → place
+- Public → public
+- Redem → redem
+- Rest → rest
+- Seven → seven
+- Shittah → shittah
+- Shittim → shittim
+- Spitting → spitting
+- Supplications → supplications
+- Ten → ten
+- There → there
+- Vigor → vigor
+- Vipe → vipe
+- When → when
+- Who → who
+- Woman → woman
+- Worldly → worldly
+- Yet → yet
+- and → And
+- bridegroom → Bridegroom
+- but → But
+- for → For
+- heir → Heir
+- highest → Highest
+- indeed → Indeed
+- lot → Lot
+- majesty → Majesty
+- mark → Mark
+- martha → Martha
+- mighty → Mighty
+- red → Red
+- reformation → Reformation
+- sea → Sea
+- that → THAT
+- those → Those
+- what → What
+
+## spelling
+
+- 'em → ’em (×144)
+- 'tis → ’tis (×106)
+- 'Tis → ’Tis (×58)
+- 'till → ’till (×40)
+- persons → persons' (×14)
+- chap → ch (×12)
+- others → others' (×9)
+- apostles → apostles' (×7)
+- churches → church's (×7)
+- it's → its (×7)
+- apostles → apostle's (×4)
+- least → lest (×4)
+- v → vv (×4)
+- strait → straight (×3)
+- won't → wont (×3)
+- Christ’s → Christ's (×2)
+- Psal → Ps (×2)
+- carcass → carcasses (×2)
+- goats → goats' (×2)
+- hallow → halloo (×2)
+- ministers → ministers' (×2)
+- others → other's (×2)
+- person's → persons' (×2)
+- prophecy → prophesy (×2)
+- saints → saints' (×2)
+- set → sit (×2)
+- sinners → sinners' (×2)
+- tho'ts → thoughts (×2)
+- 'Till → ’Till
+- 'tis → "’Tis
+- 'tis → ’Tis
+- 'waked → waked
+- 25 → 25th
+- 90 → 90th
+- CHRIST → Christ's
+- Christians → Christians'
+- Chron → Chr
+- Chron → Chronicles
+- Cromwel → Cromwell
+- Isai → Isa
+- Isai → Isaiah
+- It's → Its
+- Jehaziel → Jahaziel
+- Jess → Jesse
+- Joshua → Josh
+- King → Kg
+- Levit → Lev
+- Matth → Matthew
+- Melchizedeck's → Melchizedek's
+- Nehem → Neh
+- Numb → Numbers
+- abundently → abundantly
+- all → al
+- always → alway
+- asses → ass's
+- badgers → badgers'
+- bare → bear
+- battle → battle)
+- behoves → behooves
+- body → anybody
+- born → borne
+- bring → brings
+- burn't → burnt
+- come → came
+- complements → compliments
+- concerns → concern
+- crys → cries
+- dont → don't
+- down → down,
+- enemies → enemies'
+- fathers → teachers
+- gate → gait
+- groundlesly → groundlessly
+- habitual → habitable
+- ha’nt → han't
+- hearers → hearers'
+- her's → hers
+- humane → human
+- lilly → lily
+- loose → lose
+- marvellously → marvelously
+- oar → ore
+- opposes → oppresses
+- ought → aught
+- parents → parents'
+- peoples → people's
+- persecution → persecution.
+- prescribed → subscribed
+- princes → prince's
+- prophesyed → prophesied
+- r → er
+- rams → rams'
+- regardlesness → regardlessness
+- religion → religion"
+- rotenness → rottenness
+- saints → saint's
+- sinᵉ → sine
+- so → also
+- souls → souls'
+- tend → tends
+- that → than
+- then → than
+- there → "There
+- ths → the
+- treasure → treasuring
+- weak'ned → weakened
+- what → "What
+- whether → whither
+- women → woman
+- work → works
+- yea → "Yea
+- years → years'
+

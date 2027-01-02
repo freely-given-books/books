@@ -1,0 +1,41 @@
+{
+ "files": [
+  "part-*.typ"
+ ],
+ "overrides": {
+  "part-1.typ:#emph[Secondly,] another way that some e": 3,
+  "part-1.typ:4\\. I would propose it to be considered,": 2,
+  "part-1.typ:III. Another foundation-error of those t": 1,
+  "part-1.typ:II. Another foundation-error of those th": 1,
+  "part-1.typ:I. They have greatly erred in the way in": 1,
+  "part-1.typ:1\\. Some make #emph[philosophy] instead ": 2,
+  "part-3.typ:I. I would take notice of some things, a": 1,
+  "part-4.typ:II. Place, to show what things ought to ": 1,
+  "part-4.typ:#emph[First] place, take notice of the c": 2,
+  "part-4.typ:#emph[Secondly,] observe some errors, th": 2,
+  "part-4.typ:As to the first of these, the errors tha": 2,
+  "part-4.typ:The first, and the worst cause of errors": 3,
+  "part-4.typ:#emph[Secondly,] another thing from when": 3,
+  "part-4.typ:#emph[Third] and last cause of the error": 3,
+  "part-4.typ:1\\. The first thing is the #emph[mixture": 4,
+  "part-4.typ:2\\. Another thing by which the devil has": 4,
+  "part-4.typ:3\\. There is another thing concerning ex": 4,
+  "part-4.typ:2d. place, to take notice of something w": 3,
+  "part-4.typ:Thus I have taken notice of the more gen": 2,
+  "part-4.typ:#emph[Second] place, to take notice of s": 2,
+  "part-4.typ:1st thing I would take notice of is cens": 3,
+  "part-4.typ:2\\. Another thing I would take notice of": 3,
+  "part-4.typ:1\\. The common people in exhorting one a": 4,
+  "part-4.typ:2\\. No man but only a minister that is d": 4,
+  "part-4.typ:Before I dismiss this head of lay-exhort": 3,
+  "part-4.typ:1\\. Speaking in the time of the solemn w": 4,
+  "part-4.typ:2\\. There ought to be a moderate restrai": 4,
+  "part-4.typ:3\\. There should also be some restraint ": 4,
+  "part-4.typ:One thing more I would take notice of be": 3,
+  "part-4.typ:1\\. The rule of Christ concerning #emph[": 4,
+  "part-4.typ:2\\. As to the thing itself, if a conside": 4,
+  "part-4.typ:3\\. It seems to me to be requisite that ": 4,
+  "part-4.typ:Thus I have taken particular notice of m": 1,
+  "part-5.typ:#emph[Third] and last place, to show pos": 1
+ }
+}
