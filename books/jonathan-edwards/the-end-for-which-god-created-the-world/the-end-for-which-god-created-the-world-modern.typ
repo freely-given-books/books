@@ -16,7 +16,7 @@
   preface: [
     #align(center + horizon)[
       #block(width: 85%)[
-        #text(size: 9pt)[Scripture is quoted from the Berean Standard Bible, kept closer to the author’s own Bible where his argument rests on its wording; capitals for God in quotations (He, His) follow the BSB. “You#super[+]” marks every plural “you” (the older “ye”); a plain “you” is singular or general.]
+        #text(size: 9pt)[Scripture is quoted from the Berean Standard Bible, kept closer to the author’s own Bible where his argument rests on its wording; capitals for God in quotations (He, His) follow the BSB. “You#super[+]” marks every plural “you” (the older “ye”); a plain “you” is singular or general. A note that begins with ‡ is ours.]
       ]
     ]
   ],
@@ -76,7 +76,11 @@
 #metadata[III. God’s Supreme Regard for Himself] <short>
 #include "chapters/modern/chapter-1/section-3.typ"
 #metadata[IV. Some Objections Considered] <short>
-#include "chapters/modern/chapter-1/section-4.typ"
+// page fit: spacing set a little differently, so that it does not end on a few lines alone
+#[
+  #set text(spacing: 104%)
+  #include "chapters/modern/chapter-1/section-4.typ"
+]
 
 = Chapter II
 
@@ -88,7 +92,7 @@
 #include "chapters/modern/chapter-2/section-3.typ"
 #metadata[IV. For His Name and for His Praise] <short>
 #include "chapters/modern/chapter-2/section-4.typ"
-#metadata[V. Imparting Good to the Creature] <short>
+#metadata[V. Communication of Good to the Creature] <short>
 // page fit: spacing set a little differently, so that it does not end on a few lines alone
 #[
   #set text(spacing: 105%)

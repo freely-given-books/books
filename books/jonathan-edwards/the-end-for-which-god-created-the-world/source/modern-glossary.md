@@ -32,9 +32,9 @@ keeps apart are never given the same word.
 
 | Edwards | Modern | Kept apart from |
 |---|---|---|
-| communicate, communication | **impart, imparting**; to communicate himself → to impart himself; "communications" → impartings, or "what is imparted" where the thing is meant | emanation; diffusion; expression; manifestation |
-| communicative (disposition) | disposition to impart itself (himself) | |
-| capable of communication | capable of being imparted | |
+| communicate, communication(s), communicated | **kept**, his term (the editor, card #324, 2027-01-01), with our one note (‡) where it first stands, Chapter I, Section II; "impart" only where he has it (I.4). The other Edwards Moderns have impart | emanation; diffusion; expression; manifestation |
+| communicative (disposition) | disposition to communicate himself | |
+| capable of communication | kept | |
 | emanation | **emanation**, kept everywhere (never overflow, outflow, radiation) | his "flowing forth", "overflowing" stay beside it |
 | remanation | remanation, kept: his own sentence explains it | |
 | ad extra | *ad extra*, kept; where he does not translate it himself, *ad extra* \[outside itself\]; "or without himself" → or outside himself | |
@@ -126,7 +126,7 @@ keeps apart are never given the same word.
 | Pos. 1. (chapter 2, section 2) | Position 1. |
 | Obj., Object.; Ans. | Objection; Answer |
 | contrive, contrivance | plan, planning |
-| communicate of, diffuse of (his fullness) | impart something of, diffuse something of |
+| communicate of, diffuse of (his fullness) | communicate something of, diffuse something of |
 | non-entity; defect, defective | non-being; deficiency, deficient |
 | just, justly (correct, correctly) | right, rightly |
 | argues (shows) | is evidence of |
