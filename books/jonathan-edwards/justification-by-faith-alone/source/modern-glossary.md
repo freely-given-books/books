@@ -56,7 +56,7 @@ The titles of the discourses stay as printed. Made from two tables in the work f
 | admirable conjunction; admirable | wonderful conjunction; wonderful |
 | conjunction; conjoined | kept; joined together |
 | diverse excellencies; (else) diverse; divers | diverse excellencies kept; very different, opposite; various |
-| condescension, condescend (Christ's, God's) | gracious stooping, stooping; stoop ("infinite highness and infinite condescension" → infinite highness and infinite gracious stooping). Never "condescension" |
+| condescension, condescend (Christ's, God's) | gracious stooping, stooping; stoop ("infinite highness and infinite condescension" → infinite highness and infinite gracious stooping). Never "condescension". Settled (stage 2). Where it stands several times close together and the sense is plain, "stooping" or "stoops" alone |
 | resignation (Christ's, to the Father) | submission |
 | meekness, lowliness, humility | kept |
 | press, pressing into (the kingdom) | kept: the sermon's own word |
@@ -273,11 +273,14 @@ Every other verse: the BSB, adjusted only where he argues from a word it lacks. 
 | faulty, faultiness | blameworthy, blameworthiness |
 | undertake for (sinners) | take up, undertake to act for |
 | vicegerent; filiation; condign | deputy; sonship; that it deserves |
+| senseless (without feeling, of the unawakened) | unfeeling; "senseless" kept for foolish |
+| beside (their business); take place (his will) | outside; prevail |
 | sine qua non | kept, with our translation in brackets |
 | accepted time(s) | kept |
 
 Verses adjusted while drafting: Rom 1:17 "from faith to faith"; 2:13 "justified"; 3:20b "by the law comes the knowledge of sin"; 7:7 "known"; 9:32 "the works of the law"; 10:3 "their own righteousness"; Heb 3:6 "firmly to the end";
 Gal 2:18 "destroyed"; Matt 9:13 "to repentance"; 12:37 "justified"; Acts 13:46 "judge yourselves⁺ unworthy"; Ps 40:6 "pierced"; 110:3 "in the day of Your power"; John 10:18 "commandment"; 17:21 "one in Us";
+Rev 5:2, 4 "to open the book and to loose its seals", "to open and read the book"; Zech 8:23 "take hold of the robe"; 1 Sam 12:20 "all this wickedness"; Phil 3:11 "obtain the resurrection";
 Phil 2:6 "did not consider it robbery to be equal with God"; 3:9 "That I may be found in Him"; Ezek 47:9, 11 "heals the waters"; Amos 4:13 "what his thought is"; Mark 6:20 "did many things"; Ruth 2:12 "full"; Rev 22:17 "take it freely".
 
 ## You and you⁺
